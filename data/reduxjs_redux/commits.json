@@ -1,0 +1,4002 @@
+[
+  {
+    "sha": "9adc267ac26e5bbb56f1e3d1a6e0e4b4f83ed4f3",
+    "message": "Merge pull request #4818 from EzioMercer/patch-1\n\nFix spacings",
+    "author": "EskiMojo14",
+    "committer": "web-flow",
+    "date": "2025-10-21T10:08:42+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/9adc267ac26e5bbb56f1e3d1a6e0e4b4f83ed4f3"
+  },
+  {
+    "sha": "4e04b74966f1656ef1d5b684bcb7bea7ddf6f685",
+    "message": "Fix spacings",
+    "author": "EzioMercer",
+    "committer": "web-flow",
+    "date": "2025-10-21T07:41:12+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/4e04b74966f1656ef1d5b684bcb7bea7ddf6f685"
+  },
+  {
+    "sha": "fc26987671f2d44a017f7e5d9c8e14c5d60c9556",
+    "message": "docs: Fix grammatical error in part-6-performance-normalization.md (#4816)",
+    "author": "BonaventureCJ",
+    "committer": "web-flow",
+    "date": "2025-10-15T15:49:09+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/fc26987671f2d44a017f7e5d9c8e14c5d60c9556"
+  },
+  {
+    "sha": "78b284438224bfde0af85094344b09676db40afb",
+    "message": "Merge pull request #4813 from BonaventureCJ/patch-2",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2025-09-15T15:06:09+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/78b284438224bfde0af85094344b09676db40afb"
+  },
+  {
+    "sha": "9573d520c12ab5a21064ec0d49e963e7d1cb71c8",
+    "message": "Docs: Fix incorrect useSelector usage in 'PostsList' Component; Update part-6-performance-normalization.md\n\nIn line 1218, the error is that this component is using the plain (untyped) useSelector hook:\r\n\r\n  const orderedPostIds = useSelector(selectPostIds)\r\n\r\nwhich is inconsistent with the recommended best practice of using the typed useAppSelector hook for Redux Toolkit with TypeScript.\r\n\r\nWhile it is supposed to be importing/using the already typed UseAppSelector from @/app/hooks:\r\n\r\nimport { useAppSelector, useAppDispatch } from '@/app/hooks':\r\n\r\n// Corrected Version:\r\n\r\n  const orderedPostIds = useAppSelector(selectPostIds)\r\n\r\n\r\n\r\nMORE DETAILS:\r\n\r\nDescription\r\nThis pull request fixes a bug in the documentation for the \"Redux Essentials\" tutorial. The PostsList component example was using the untyped useSelector hook, which is inconsistent with the recommended best practice of using the typed useAppSelector hook for Redux Toolkit with TypeScript.\r\nProblem\r\nIn the PostsList component, the following line uses the standard useSelector hook:\r\ntypescript\r\nconst orderedPostIds = useSelector(selectPostIds)\r\n\r\nThis is incorrect because the tutorial, in the app/hooks.ts file, specifically sets up and promotes the use of typed hooks (useAppSelector and useAppDispatch) to ensure type safety. Following the incorrect example could lead to TypeScript errors in a real application.\r\n\r\nSolution\r\nThis change replaces the incorrect useSelector with the correct useAppSelector to align the code with the established best practices of the tutorial.\r\n\r\nBefore\r\ntypescript\r\n// ...\r\nexport const PostsList = () => {\r\n  const dispatch = useDispatch()\r\n  const orderedPostIds = useSelector(selectPostIds) // Incorrect\r\n  // ...\r\n}\r\n\r\nAfter\r\ntypescript\r\n// ...\r\nimport { useAppSelector, useAppDispatch } from '../../app/hooks' // assuming hooks are in this relative path\r\n\r\nexport const PostsList = () => {\r\n  const dispatch = useAppDispatch()\r\n  const orderedPostIds = useAppSelector(selectPostIds) // Correct\r\n  // ...\r\n}\r\n\r\nWhy this change is important\r\n•\tConsistency: Ensures the tutorial code is consistent with its own setup, which explicitly requires the use of typed hooks for TypeScript.\r\n•\tAccuracy: Prevents confusion and potential type-related issues for developers following the tutorial.\r\n•\tBest Practice: Reinforces the proper usage of Redux Toolkit in a typed environment, which is a core benefit of the library.",
+    "author": "BonaventureCJ",
+    "committer": "web-flow",
+    "date": "2025-09-15T14:57:05+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/9573d520c12ab5a21064ec0d49e963e7d1cb71c8"
+  },
+  {
+    "sha": "6c8c3a10f6e5a35f0c4a61413d7a93a53e4f11d4",
+    "message": "Merge pull request #4810 from reduxjs/docs/remove-banner\n\nRemove Redux course banner",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2025-09-04T21:41:29+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/6c8c3a10f6e5a35f0c4a61413d7a93a53e4f11d4"
+  },
+  {
+    "sha": "10ab308beec4a26508f61f2d1026752dbd8477f9",
+    "message": "Add Next page description",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2025-09-04T21:33:29+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/10ab308beec4a26508f61f2d1026752dbd8477f9"
+  },
+  {
+    "sha": "cc2563bb1d98a944a3b11d36c7e7ff1631bb9bb1",
+    "message": "Remove Redux course banner",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2025-09-04T21:33:20+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/cc2563bb1d98a944a3b11d36c7e7ff1631bb9bb1"
+  },
+  {
+    "sha": "77e0602e75af2ffabfb1bd6a1068c8ab8b87bbfe",
+    "message": "Update part-5-async-logic.md (#4807)\n\nAt the summary part of the document, where it is stated: \"Loading state should usually be stored as an enum, like 'idle' | 'pending' | 'succeeded' | 'rejected'\". It is important to realize that the example given wasn't a TypeScript enum, but TypeScript's union of string literals. The documentation should be updated to reflect this.",
+    "author": "BonaventureCJ",
+    "committer": "web-flow",
+    "date": "2025-08-25T14:02:53+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/77e0602e75af2ffabfb1bd6a1068c8ab8b87bbfe"
+  },
+  {
+    "sha": "6e3c35b0b3bafde637c4cc92733253498c9d1561",
+    "message": "Merge pull request #4804 from kopeczech/patch-3\n\nReplace Reselect example with a more realistic one",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2025-07-24T14:32:21+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/6e3c35b0b3bafde637c4cc92733253498c9d1561"
+  },
+  {
+    "sha": "eccc5a2cb493db3b28a1ba5c75279bc917ead544",
+    "message": "Replace Reselect example with a more realistic one",
+    "author": "kopeczech",
+    "committer": "web-flow",
+    "date": "2025-07-24T10:36:11+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/eccc5a2cb493db3b28a1ba5c75279bc917ead544"
+  },
+  {
+    "sha": "44486e95424e0b3da823edd1cf3a824b6df00cf8",
+    "message": "Remove unnecessary memoization from a code example (#4803)",
+    "author": "kopeczech",
+    "committer": "web-flow",
+    "date": "2025-07-23T22:10:26+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/44486e95424e0b3da823edd1cf3a824b6df00cf8"
+  },
+  {
+    "sha": "dd97168e3f4624212189887bb9c08b28d9c57c1e",
+    "message": "Merge pull request #4802 from Orielsh/patch-1\n\nUpdate GettingStarted.md",
+    "author": "EskiMojo14",
+    "committer": "web-flow",
+    "date": "2025-07-21T15:39:35+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/dd97168e3f4624212189887bb9c08b28d9c57c1e"
+  },
+  {
+    "sha": "949d4dc2541f99f6e5666d5e50e7bef879ef418f",
+    "message": "Update GettingStarted.md\n\nupdate the link of \"Getting started\" .. of dan's videos link to the new site of egghead",
+    "author": "Orielsh",
+    "committer": "web-flow",
+    "date": "2025-07-21T15:34:19+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/949d4dc2541f99f6e5666d5e50e7bef879ef418f"
+  },
+  {
+    "sha": "217a290ab31d7b2c4c9a6fc904596ffa0ba6b9bc",
+    "message": "Merge pull request #4801 from kopeczech/patch-1\n\nReplacing map with filter in an example",
+    "author": "EskiMojo14",
+    "committer": "web-flow",
+    "date": "2025-07-20T17:47:22+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/217a290ab31d7b2c4c9a6fc904596ffa0ba6b9bc"
+  },
+  {
+    "sha": "905ca07b41435bfd11a866eb8497b27a5d24a4a7",
+    "message": "Replacing map with filter in an example",
+    "author": "kopeczech",
+    "committer": "web-flow",
+    "date": "2025-07-20T11:50:25+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/905ca07b41435bfd11a866eb8497b27a5d24a4a7"
+  },
+  {
+    "sha": "9a3692deb2cfa35708f5bf81791f4d723534a4bb",
+    "message": "docs(tutorials): update file extensions to .ts/.tsx (#4800)\n\nin essentials/part-2-app-structure\n\nSigned-off-by: Abdur Rehman <abdur.rehman@linux.com>",
+    "author": "embdur",
+    "committer": "web-flow",
+    "date": "2025-07-16T15:18:44+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/9a3692deb2cfa35708f5bf81791f4d723534a4bb"
+  },
+  {
+    "sha": "f2495915e7fc6e1e235cb7f35d83ddd7f61803e2",
+    "message": "Update these URLs and embeds to the TS tags/branches",
+    "author": "timdorr",
+    "committer": "timdorr",
+    "date": "2025-05-07T19:42:27+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/f2495915e7fc6e1e235cb7f35d83ddd7f61803e2"
+  },
+  {
+    "sha": "fb33d69a05b64e2289a85355256acaf23ad7464b",
+    "message": "chore(docs): update `remark-typescript-tools` to fix broken code blocks (#4791)",
+    "author": "aryaemami59",
+    "committer": "web-flow",
+    "date": "2025-04-24T14:52:52+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/fb33d69a05b64e2289a85355256acaf23ad7464b"
+  },
+  {
+    "sha": "111bc384a908490efc14b9fe23d34a42c70ea8e4",
+    "message": "Merge pull request #4788 from reduxjs/docs/dsv3-search-pagefind\n\nUpdate Docusaurus to v3 and switch search to Canary + Pagefind",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2025-04-21T02:33:25+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/111bc384a908490efc14b9fe23d34a42c70ea8e4"
+  },
+  {
+    "sha": "7826334b39124524d7fcf538c236180a741dea6c",
+    "message": "Switch from Algolia to Canary + Pagefind",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2025-04-21T02:29:06+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/7826334b39124524d7fcf538c236180a741dea6c"
+  },
+  {
+    "sha": "68f7f1f2ad4b7ada64c05175b521a0df4f0cfe7c",
+    "message": "Add Canary + Pagefind",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2025-04-21T02:27:38+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/68f7f1f2ad4b7ada64c05175b521a0df4f0cfe7c"
+  },
+  {
+    "sha": "2ef044e663fd1e8a76a975a1b8eac27c46dd28dd",
+    "message": "Fix assorted anchor links",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2025-04-21T02:26:58+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/2ef044e663fd1e8a76a975a1b8eac27c46dd28dd"
+  },
+  {
+    "sha": "99feca652ec7d627e1594a09617084331670220d",
+    "message": "Nuke obsolete FAQ TOCs",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2025-04-21T02:26:45+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/99feca652ec7d627e1594a09617084331670220d"
+  },
+  {
+    "sha": "6f60f929c9c3fbf856578a68ccdaf941a7ced141",
+    "message": "Update React",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2025-04-21T02:05:46+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/6f60f929c9c3fbf856578a68ccdaf941a7ced141"
+  },
+  {
+    "sha": "28be718e181a3665ed20767d81588a9a7d6f34ca",
+    "message": "Update DS config to TS",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2025-04-21T01:59:20+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/28be718e181a3665ed20767d81588a9a7d6f34ca"
+  },
+  {
+    "sha": "836486317125e294452b9f4a90632a9fa95cb8de",
+    "message": "Rename Docusaurus config to TS",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2025-04-21T01:56:15+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/836486317125e294452b9f4a90632a9fa95cb8de"
+  },
+  {
+    "sha": "33968aac42353554a54b1978f1b5c4a7d2b6e7ae",
+    "message": "Update Docusaurus to v3",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2025-04-21T01:54:42+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/33968aac42353554a54b1978f1b5c4a7d2b6e7ae"
+  },
+  {
+    "sha": "304031137aa1e7b685aee2f099996f115a49b945",
+    "message": "Merge pull request #4787 from rupeshsaha/master\n\nTypo fixed",
+    "author": "EskiMojo14",
+    "committer": "web-flow",
+    "date": "2025-04-05T12:47:09+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/304031137aa1e7b685aee2f099996f115a49b945"
+  },
+  {
+    "sha": "42e29b083b4e967c51061fa01828f1eb47711f59",
+    "message": "Merge pull request #1 from rupeshsaha/patch-1 double the in docs fixed\n\nUpdate nextjs.mdx",
+    "author": "rupeshsaha",
+    "committer": "web-flow",
+    "date": "2025-04-05T12:41:37+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/42e29b083b4e967c51061fa01828f1eb47711f59"
+  },
+  {
+    "sha": "ce5c008a4fccd42fb587ca68a27a72123895cef3",
+    "message": "Update nextjs.mdx",
+    "author": "rupeshsaha",
+    "committer": "web-flow",
+    "date": "2025-04-05T12:35:15+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/ce5c008a4fccd42fb587ca68a27a72123895cef3"
+  },
+  {
+    "sha": "ae3ff0a3228e1c15eb6490a6ec80a8020cc4f49a",
+    "message": "Merge pull request #4786 from husseinIsmail/fix-writing-tests-docs\n\nFix code block example for Writing Integration Tests With Components",
+    "author": "EskiMojo14",
+    "committer": "web-flow",
+    "date": "2025-03-19T13:09:07+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/ae3ff0a3228e1c15eb6490a6ec80a8020cc4f49a"
+  },
+  {
+    "sha": "f9c8abcfa501d2ae058cbafda642764b889978aa",
+    "message": "Fix code block example for Writing Integration Tests With Components",
+    "author": "husseinIsmail",
+    "committer": "husseinIsmail",
+    "date": "2025-03-19T00:45:15+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/f9c8abcfa501d2ae058cbafda642764b889978aa"
+  },
+  {
+    "sha": "61647ffd727756cc1d92eec227e9567264fa6e5b",
+    "message": "Merge pull request #4781 from aryaemami59/chore/ci-node-22\n\nchore: update CI Node.js version to 22",
+    "author": "EskiMojo14",
+    "committer": "web-flow",
+    "date": "2025-03-16T19:27:35+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/61647ffd727756cc1d92eec227e9567264fa6e5b"
+  },
+  {
+    "sha": "23e9ec2c3b6628e7b85ae4dc6fc083f19750ca56",
+    "message": "chore: update CI Node.js version to 22",
+    "author": "aryaemami59",
+    "committer": "aryaemami59",
+    "date": "2025-03-15T22:12:22+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/23e9ec2c3b6628e7b85ae4dc6fc083f19750ca56"
+  },
+  {
+    "sha": "f6ad1ade6b4f3982e6418b7a8c682414e5cbb8d7",
+    "message": "Merge pull request #4782 from aryaemami59/chore/ts-5.8\n\nchore: update TypeScript version to 5.8",
+    "author": "EskiMojo14",
+    "committer": "web-flow",
+    "date": "2025-03-16T00:16:50+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/f6ad1ade6b4f3982e6418b7a8c682414e5cbb8d7"
+  },
+  {
+    "sha": "5373b39d8e4298c041022e071e79a801501bf881",
+    "message": "chore: update TypeScript version to 5.8",
+    "author": "aryaemami59",
+    "committer": "aryaemami59",
+    "date": "2025-03-16T00:04:44+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/5373b39d8e4298c041022e071e79a801501bf881"
+  },
+  {
+    "sha": "9f3de7448348a9f87efc9076c23e245af29dab26",
+    "message": "Fix redux-thunk imports in docs examples (#4779)",
+    "author": "sinyakov",
+    "committer": "web-flow",
+    "date": "2025-03-04T03:13:46+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/9f3de7448348a9f87efc9076c23e245af29dab26"
+  },
+  {
+    "sha": "7130024ce3777af9d1ff067b0d600bf8953ade48",
+    "message": "Fix the link referencing React Router docs (#4775)",
+    "author": "aidinio",
+    "committer": "web-flow",
+    "date": "2025-02-20T19:09:23+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/7130024ce3777af9d1ff067b0d600bf8953ade48"
+  },
+  {
+    "sha": "0ec892052527fe25c74eeecf4391055be44aca0c",
+    "message": "Improve docs and formatting (#4774)\n\n* Add highlight to the changed lines\n\n* Add highlight to the modified code in docs\n\n* Add space to the beginning of comments that do not have one\n\n* Fix typos",
+    "author": "aidinio",
+    "committer": "web-flow",
+    "date": "2025-02-18T16:31:44+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/0ec892052527fe25c74eeecf4391055be44aca0c"
+  },
+  {
+    "sha": "6dc1c9cb119e1bbc61d8ccec91a0512bf3f5000b",
+    "message": "Merge pull request #4773 from aidinio/master\n\nFix a minor mistake in docs",
+    "author": "EskiMojo14",
+    "committer": "web-flow",
+    "date": "2025-02-17T10:30:51+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/6dc1c9cb119e1bbc61d8ccec91a0512bf3f5000b"
+  },
+  {
+    "sha": "359f7e5c1492607effa2d73dd6e368d018e11de1",
+    "message": "Fix a minor mistake in docs",
+    "author": "aidinio",
+    "committer": "aidinio",
+    "date": "2025-02-17T07:04:32+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/359f7e5c1492607effa2d73dd6e368d018e11de1"
+  },
+  {
+    "sha": "eae01f9b283de0a93d4ee6a1a2c54548990e01f3",
+    "message": "Merge pull request #4772 from lerfich/patch-2\n\nfix(rtkq-advanced-patterns): endpoint missprint",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2025-02-12T03:03:03+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/eae01f9b283de0a93d4ee6a1a2c54548990e01f3"
+  },
+  {
+    "sha": "3a313a60d1b070246a2b094447951d59497e1a9d",
+    "message": "fix(rtkq-advanced-patterns): endpoint missprint\n\nIf I understood correctly, we want just to refetch getPosts via additional id in tag, but disable the refresh of each one by getPost endpoint (which is different request).",
+    "author": "lerfich",
+    "committer": "web-flow",
+    "date": "2025-02-11T20:20:28+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/3a313a60d1b070246a2b094447951d59497e1a9d"
+  },
+  {
+    "sha": "76206b42f101c714149f653320be4cd416f4da7b",
+    "message": "Merge pull request #4769 from chamik/patch-1\n\ntypo in part-4-using-data.md",
+    "author": "EskiMojo14",
+    "committer": "web-flow",
+    "date": "2025-02-06T14:32:05+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/76206b42f101c714149f653320be4cd416f4da7b"
+  },
+  {
+    "sha": "056169888aa1d6c2651db9f7f868d6692dcc98c8",
+    "message": "typo in part-4-using-data.md",
+    "author": "chamik",
+    "committer": "web-flow",
+    "date": "2025-02-06T14:01:48+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/056169888aa1d6c2651db9f7f868d6692dcc98c8"
+  },
+  {
+    "sha": "52abf2b7044f62045579a48a3ab4b6f71c5fd319",
+    "message": "Merge pull request #4768 from lerfich/patch-1",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2025-01-26T20:40:26+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/52abf2b7044f62045579a48a3ab4b6f71c5fd319"
+  },
+  {
+    "sha": "3c808f9e0c3fdf8c27a88419684cfbab43e3a78e",
+    "message": "fix(part-4-store): misprint in text",
+    "author": "lerfich",
+    "committer": "web-flow",
+    "date": "2025-01-26T20:16:21+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/3c808f9e0c3fdf8c27a88419684cfbab43e3a78e"
+  },
+  {
+    "sha": "fa9dc9d0b4bd6423b041d68c2f5c312308ae648e",
+    "message": "Fix issue with `combineReducer` returning incorrect type when given a custom action (#4765)",
+    "author": "OliverJAsh",
+    "committer": "web-flow",
+    "date": "2025-01-23T02:09:02+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/fa9dc9d0b4bd6423b041d68c2f5c312308ae648e"
+  },
+  {
+    "sha": "d129739783b6453ef5b1d4106d28bd268bf7bf0d",
+    "message": "Fix statement on Checking Async Thunk Conditions (#4767)",
+    "author": "leontalukdar",
+    "committer": "web-flow",
+    "date": "2025-01-20T15:04:29+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/d129739783b6453ef5b1d4106d28bd268bf7bf0d"
+  },
+  {
+    "sha": "f25ed518685e1e8f10682c93c880b9d26072c541",
+    "message": "Nope, you _do_ need an explicit null",
+    "author": "timdorr",
+    "committer": "timdorr",
+    "date": "2025-01-20T15:02:47+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/f25ed518685e1e8f10682c93c880b9d26072c541"
+  },
+  {
+    "sha": "ba472102578f0967f79b61d3798c193bca75f22e",
+    "message": "Don't need an explicit null",
+    "author": "timdorr",
+    "committer": "web-flow",
+    "date": "2025-01-11T02:04:19+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/ba472102578f0967f79b61d3798c193bca75f22e"
+  },
+  {
+    "sha": "17ea636acf49054f4befbc98812a0f224433cd73",
+    "message": "Update nextjs.mdx (#4763)",
+    "author": "theperfectpunk",
+    "committer": "web-flow",
+    "date": "2025-01-10T20:39:11+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/17ea636acf49054f4befbc98812a0f224433cd73"
+  },
+  {
+    "sha": "2e65479da9d7f05c100cca5f8538d259e15ff1d3",
+    "message": "exclude menu and TOC items from the visited link styles for better UX (#4761)\n\n* exclude menu and TOC items from the visited link styles for better UX\n\nfor better UX, menu and TOC items style should indicate only one thing, which is the current read item\n\n* exclude nav items from the visited link styles for better UX",
+    "author": "Ahmed-Hakeem",
+    "committer": "web-flow",
+    "date": "2024-12-16T20:39:20+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/2e65479da9d7f05c100cca5f8538d259e15ff1d3"
+  },
+  {
+    "sha": "41403bb2d8b67f799b8eafc164d51a789c05ebd8",
+    "message": "Update part-2-app-structure.md (#4757)",
+    "author": "Patrick-Erichsen",
+    "committer": "web-flow",
+    "date": "2024-11-26T23:14:58+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/41403bb2d8b67f799b8eafc164d51a789c05ebd8"
+  },
+  {
+    "sha": "9ff849ae48187e699dd0252fcc06f2b2d2470589",
+    "message": "Merge pull request #4755 from davidsainez/patch-1\n\nFix typo in documentation: redux essentials",
+    "author": "EskiMojo14",
+    "committer": "web-flow",
+    "date": "2024-11-15T10:21:51+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/9ff849ae48187e699dd0252fcc06f2b2d2470589"
+  },
+  {
+    "sha": "5470c8cba2fea7f7049561dadbda470be7479938",
+    "message": "Fix typo in redux essentials",
+    "author": "davidsainez",
+    "committer": "web-flow",
+    "date": "2024-11-15T10:11:51+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/5470c8cba2fea7f7049561dadbda470be7479938"
+  },
+  {
+    "sha": "e841f800572c5c01491d8746168e574bc08b97ed",
+    "message": "Merge pull request #4752 from reduxjs/docs/course-banners\n\nAdd top Redux.dev banner",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2024-11-07T00:35:07+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/e841f800572c5c01491d8746168e574bc08b97ed"
+  },
+  {
+    "sha": "345bdfe486ae3ed444df58c973baf944a7e796c3",
+    "message": "Clarify import/export syntax usage",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2024-11-07T00:28:05+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/345bdfe486ae3ed444df58c973baf944a7e796c3"
+  },
+  {
+    "sha": "38932ff6140c38a04baa823762d68894acc8be1c",
+    "message": "Add top Redux.dev banner",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2024-11-07T00:27:50+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/38932ff6140c38a04baa823762d68894acc8be1c"
+  },
+  {
+    "sha": "56aaa3832bdc55b945af54093079dfdc2b311df7",
+    "message": "Merge pull request #4748 from lynnandtonic/master\n\nAdd redux.dev course callouts",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2024-11-07T00:00:30+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/56aaa3832bdc55b945af54093079dfdc2b311df7"
+  },
+  {
+    "sha": "b10703ec3710e5e1f103a09006dcaf92b5066587",
+    "message": "Docs: Update part-6-performance-normalization.md (#4750)",
+    "author": "yoles",
+    "committer": "web-flow",
+    "date": "2024-11-02T20:03:01+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/b10703ec3710e5e1f103a09006dcaf92b5066587"
+  },
+  {
+    "sha": "2526cfc5e28eeef5b6584e103136861d4e653ce3",
+    "message": "Update part-5-async-logic.md (#4747)",
+    "author": "matthiasnagel",
+    "committer": "web-flow",
+    "date": "2024-11-02T16:59:40+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/2526cfc5e28eeef5b6584e103136861d4e653ce3"
+  },
+  {
+    "sha": "b7ce658933a0df3f391f0b8c6871f61e1ac7090d",
+    "message": "add redux.dev course callouts",
+    "author": "lynnandtonic",
+    "committer": "lynnandtonic",
+    "date": "2024-10-31T22:36:11+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/b7ce658933a0df3f391f0b8c6871f61e1ac7090d"
+  },
+  {
+    "sha": "025adaac74b2834cbd05ba9b693e42bc6ea947a0",
+    "message": "Update part-4-using-data.md (#4746)\n\nFixed a typo and changed highlighting",
+    "author": "matthiasnagel",
+    "committer": "web-flow",
+    "date": "2024-10-27T19:01:30+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/025adaac74b2834cbd05ba9b693e42bc6ea947a0"
+  },
+  {
+    "sha": "05ba9d169eea062f700e1468e3beef0545ab535b",
+    "message": "fix(docs): correct grammar in part-2-app-structure tutorial regarding… (#4742)",
+    "author": "yakksiek",
+    "committer": "web-flow",
+    "date": "2024-09-19T17:01:25+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/05ba9d169eea062f700e1468e3beef0545ab535b"
+  },
+  {
+    "sha": "d6e1bc36153e704d7c5dd1c38dbec42567991175",
+    "message": "Merge pull request #4741 from GeorgeKazanchev/master\n\ndocs: fix typo",
+    "author": "EskiMojo14",
+    "committer": "web-flow",
+    "date": "2024-09-18T20:14:58+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/d6e1bc36153e704d7c5dd1c38dbec42567991175"
+  },
+  {
+    "sha": "bcae8017b07f19a1bef7db9b990a5faba5824b63",
+    "message": "docs: fix typo\n\nWe get \"selectAllPosts\" and \"selectPostById\" as a result of destructuring \"postsSlice.selectors\" field.",
+    "author": "GeorgeKazanchev",
+    "committer": "web-flow",
+    "date": "2024-09-18T18:55:21+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/bcae8017b07f19a1bef7db9b990a5faba5824b63"
+  },
+  {
+    "sha": "1099ceca7422da00708bd94acea2c7059e3595f2",
+    "message": "Merge pull request #4740 from yutax77/patch-1",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2024-09-14T02:52:06+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/1099ceca7422da00708bd94acea2c7059e3595f2"
+  },
+  {
+    "sha": "06588d058302f83719c1e4c749f4f8afeece4a41",
+    "message": "Update part-5-async-logic.md\n\nfix duplicated line and wrong status.",
+    "author": "yutax77",
+    "committer": "web-flow",
+    "date": "2024-09-14T01:53:03+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/06588d058302f83719c1e4c749f4f8afeece4a41"
+  },
+  {
+    "sha": "0035dba46ecaf1dca060fa4b3f0f38d63d3c6562",
+    "message": "Merge pull request #4739 from aryaemami59/upgrade-to-yarn-4.4.1\n\nUpdate to Yarn 4.4.1",
+    "author": "EskiMojo14",
+    "committer": "web-flow",
+    "date": "2024-09-12T12:03:06+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/0035dba46ecaf1dca060fa4b3f0f38d63d3c6562"
+  },
+  {
+    "sha": "3b03b9eb2f310c21a826ae750b6951f54a226e95",
+    "message": "Update to Yarn 4.4.1",
+    "author": "aryaemami59",
+    "committer": "aryaemami59",
+    "date": "2024-09-12T11:12:23+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/3b03b9eb2f310c21a826ae750b6951f54a226e95"
+  },
+  {
+    "sha": "4d94ae9b48b53b6d8f7ef54ad1de1331416ca5d0",
+    "message": "fix(types): getState is not bound to MiddlewareAPI (#4737)\n\nCo-authored-by: Ben Durrant <ben.j.durrant@gmail.com>\r\nCo-authored-by: Tim Dorr <timdorr@users.noreply.github.com>",
+    "author": "janeklb",
+    "committer": "web-flow",
+    "date": "2024-09-11T21:25:34+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/4d94ae9b48b53b6d8f7ef54ad1de1331416ca5d0"
+  },
+  {
+    "sha": "a3d153f384f5cd0057b6cbae0d81da05a40b0432",
+    "message": "Merge pull request #4736 from Seung-wan/fix-typo",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2024-08-29T15:47:32+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/a3d153f384f5cd0057b6cbae0d81da05a40b0432"
+  },
+  {
+    "sha": "3a8eb9bde8138bc1c572764c74b32ab5ad853fd5",
+    "message": "docs: fix typo",
+    "author": "Seung-wan",
+    "committer": "Seung-wan",
+    "date": "2024-08-29T15:37:19+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/3a8eb9bde8138bc1c572764c74b32ab5ad853fd5"
+  },
+  {
+    "sha": "a92a953735f15f9d3a3b958a293017b792b3f25c",
+    "message": "Merge pull request #4734 from abdullahhussein1/patch-1\n\ndocs: remove extra word",
+    "author": "EskiMojo14",
+    "committer": "web-flow",
+    "date": "2024-08-18T15:13:18+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/a92a953735f15f9d3a3b958a293017b792b3f25c"
+  },
+  {
+    "sha": "5a171c1db8943aec6f5797c79887a7ed05787e11",
+    "message": "docs: remove extra word",
+    "author": "abdullahhussein1",
+    "committer": "web-flow",
+    "date": "2024-08-18T14:43:05+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/5a171c1db8943aec6f5797c79887a7ed05787e11"
+  },
+  {
+    "sha": "b59da78adc107ba75b06a32f6148feab23fcee50",
+    "message": "Migrate type tests to Vitest (#4731)\n\nCo-authored-by: Tim Dorr <timdorr@users.noreply.github.com>",
+    "author": "aryaemami59",
+    "committer": "web-flow",
+    "date": "2024-08-16T18:29:21+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/b59da78adc107ba75b06a32f6148feab23fcee50"
+  },
+  {
+    "sha": "d63640faf3d010b996555384c70a9b69852617b8",
+    "message": "Run CI jobs if `yarn.lock` changes (#4732)",
+    "author": "aryaemami59",
+    "committer": "web-flow",
+    "date": "2024-08-16T13:52:58+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/d63640faf3d010b996555384c70a9b69852617b8"
+  },
+  {
+    "sha": "d098a1d6f4862caa25abd538d48675a552787368",
+    "message": "Bump TypeScript to 5.5 (#4730)",
+    "author": "aryaemami59",
+    "committer": "web-flow",
+    "date": "2024-08-16T13:52:39+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/d098a1d6f4862caa25abd538d48675a552787368"
+  },
+  {
+    "sha": "c08cb2b2707c0664eb674829d523ae8b236a5343",
+    "message": "exact prop isn't needed in React Router v6\n\nFixes #4728",
+    "author": "timdorr",
+    "committer": "timdorr",
+    "date": "2024-08-14T02:11:23+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/c08cb2b2707c0664eb674829d523ae8b236a5343"
+  },
+  {
+    "sha": "a89f1a6f5365b2d02ae64cde7a881e58a9740816",
+    "message": "Make this file a TSX file\n\nFixes #4727",
+    "author": "timdorr",
+    "committer": "timdorr",
+    "date": "2024-08-14T02:10:32+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/a89f1a6f5365b2d02ae64cde7a881e58a9740816"
+  },
+  {
+    "sha": "75befccf6338529d77a9722343bb67a72b59be1a",
+    "message": "Highlight useAppDispatch as well\n\nFixes #4726",
+    "author": "timdorr",
+    "committer": "timdorr",
+    "date": "2024-08-14T02:09:34+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/75befccf6338529d77a9722343bb67a72b59be1a"
+  },
+  {
+    "sha": "0e62b3eb6a856aa302d4ff05c581cb1793da5566",
+    "message": "Add selectCurrentUsername selector\n\nFixes #4724",
+    "author": "timdorr",
+    "committer": "timdorr",
+    "date": "2024-08-14T01:33:26+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/0e62b3eb6a856aa302d4ff05c581cb1793da5566"
+  },
+  {
+    "sha": "71242ae6f8680cf57ba0c7c51ceb19a375b56b35",
+    "message": "Merge pull request #4725 from robertgr991/patch-1\n\ndocs: fix code example typo in essentials/part-6-performance-normaliz…",
+    "author": "EskiMojo14",
+    "committer": "web-flow",
+    "date": "2024-08-12T11:08:45+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/71242ae6f8680cf57ba0c7c51ceb19a375b56b35"
+  },
+  {
+    "sha": "f88c75b2fd4641ae18a1601210d3df03461d0348",
+    "message": "docs: fix code example typo in essentials/part-6-performance-normalization.md",
+    "author": "robertgr991",
+    "committer": "web-flow",
+    "date": "2024-08-12T09:34:38+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/f88c75b2fd4641ae18a1601210d3df03461d0348"
+  },
+  {
+    "sha": "6fcaab4f2e57beb2112832980152d357a886211a",
+    "message": "Merge pull request #4665 from reduxjs/combineslices-docs",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2024-08-11T15:31:12+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/6fcaab4f2e57beb2112832980152d357a886211a"
+  },
+  {
+    "sha": "bd0250db512df7ed4f6905e6d452ef8296dd4df6",
+    "message": "Merge pull request #4714 from StankaKopalova/better-dark-theme",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2024-08-11T15:29:39+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/bd0250db512df7ed4f6905e6d452ef8296dd4df6"
+  },
+  {
+    "sha": "8a9ca01f32d7f20e52fad4b6fe7f0413b931ecea",
+    "message": "Merge pull request #4717 from reduxjs/ts5.5",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2024-08-11T15:25:40+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/8a9ca01f32d7f20e52fad4b6fe7f0413b931ecea"
+  },
+  {
+    "sha": "42cc13b2bc76fe567cc7729b466eb0525c2b8a7c",
+    "message": "Merge pull request #4706 from reduxjs/docs/essentials-revamp-ts",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2024-08-01T18:55:38+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/42cc13b2bc76fe567cc7729b466eb0525c2b8a7c"
+  },
+  {
+    "sha": "41e746beaa85980a614a26f135a4b084a87a21db",
+    "message": "Final sandbox updates",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2024-08-01T18:47:21+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/41e746beaa85980a614a26f135a4b084a87a21db"
+  },
+  {
+    "sha": "dd8d6ff4ce73c9788990c5b252729b715517b994",
+    "message": "Part 8 screenshots",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2024-07-31T20:48:49+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/dd8d6ff4ce73c9788990c5b252729b715517b994"
+  },
+  {
+    "sha": "2d1a07c24ccb0db74db41df3fc4ef0cc5f419331",
+    "message": "Part 7 screenshots and sandbox",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2024-07-31T20:25:08+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/2d1a07c24ccb0db74db41df3fc4ef0cc5f419331"
+  },
+  {
+    "sha": "e4864ca4f5780ad413d1927716bdd885844056f2",
+    "message": "Part 6 screenshots and sandbox",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2024-07-31T20:16:02+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/e4864ca4f5780ad413d1927716bdd885844056f2"
+  },
+  {
+    "sha": "945f98a55193e69984703ff7992dcb1e81599c0b",
+    "message": "Add missing code snippets for Part 8",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2024-07-31T19:47:38+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/945f98a55193e69984703ff7992dcb1e81599c0b"
+  },
+  {
+    "sha": "90b3352218696312d54a3290fcef3e94e6cb322f",
+    "message": "Screenshots and sandboxes for Parts 4 and 5",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2024-07-31T19:47:24+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/90b3352218696312d54a3290fcef3e94e6cb322f"
+  },
+  {
+    "sha": "6ad07fe226b6e4e15e54d32fd75305a26ac15507",
+    "message": "Part 3 sandbox and images",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2024-07-30T20:11:57+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/6ad07fe226b6e4e15e54d32fd75305a26ac15507"
+  },
+  {
+    "sha": "c2f038921b00bf9627d405fc8ba74258bc88624d",
+    "message": "Part 1-2 edits",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2024-07-30T19:38:57+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/c2f038921b00bf9627d405fc8ba74258bc88624d"
+  },
+  {
+    "sha": "a3358f3733ae2fce3862921ae15cf75d1f63861b",
+    "message": "Update Part 2 sandbox and images",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2024-07-30T19:38:40+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/a3358f3733ae2fce3862921ae15cf75d1f63861b"
+  },
+  {
+    "sha": "b16f3a2d212573d9d94297f8de36e22c20f86b6e",
+    "message": "Rewrite \"Optimist/Streaming Updates\" sections",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2024-07-29T23:03:12+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/b16f3a2d212573d9d94297f8de36e22c20f86b6e"
+  },
+  {
+    "sha": "ede759c6a7ccb7bd061d2d652ef2fe56c2062623",
+    "message": "Update most of Part 8",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2024-07-28T19:11:26+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/ede759c6a7ccb7bd061d2d652ef2fe56c2062623"
+  },
+  {
+    "sha": "0adf680449b83be93085b2e324c8732eb4ac4dca",
+    "message": "Update createRoot examples",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2024-07-28T17:51:59+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/0adf680449b83be93085b2e324c8732eb4ac4dca"
+  },
+  {
+    "sha": "e1ece0554d5923fbc98168477fe40ea1a5e7e6b2",
+    "message": "Update Part 7",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2024-07-28T17:17:05+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/e1ece0554d5923fbc98168477fe40ea1a5e7e6b2"
+  },
+  {
+    "sha": "13ccf687ed1c999ea24c8b9eb3c4616e5938f396",
+    "message": "Remove Replay mentions",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2024-07-28T15:43:03+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/13ccf687ed1c999ea24c8b9eb3c4616e5938f396"
+  },
+  {
+    "sha": "fed5eddff8b62fd3850167774aefcf57f550cd6f",
+    "message": "Update Part 6",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2024-07-27T22:25:58+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/fed5eddff8b62fd3850167774aefcf57f550cd6f"
+  },
+  {
+    "sha": "b11ffcaa5277907d3f24ca2cd2f7eb4cdd487955",
+    "message": "Finish part 5",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2024-07-27T18:58:49+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/b11ffcaa5277907d3f24ca2cd2f7eb4cdd487955"
+  },
+  {
+    "sha": "7b21b84cc9dbb3e9d5285b1761e948d311ea841f",
+    "message": "Stop using backticks with Promise",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2024-07-27T18:57:27+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/7b21b84cc9dbb3e9d5285b1761e948d311ea841f"
+  },
+  {
+    "sha": "696c01d68b2f7ab10bb9861b8ce00e5077304725",
+    "message": "Revamp parts 3, 4, and half of 5 based on review feedback",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2024-07-20T22:50:25+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/696c01d68b2f7ab10bb9861b8ce00e5077304725"
+  },
+  {
+    "sha": "8ea9d52957c5661259b89d8bc91d4561aaee41ec",
+    "message": "Update why-rtk-is-redux-today.md (#4719)",
+    "author": "muyangren918",
+    "committer": "web-flow",
+    "date": "2024-07-18T16:08:35+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/8ea9d52957c5661259b89d8bc91d4561aaee41ec"
+  },
+  {
+    "sha": "5e1eaef30c183c2b5ceb67da53bab4cca3f800b8",
+    "message": "add NoInfer to Ext return",
+    "author": "EskiMojo14",
+    "committer": "EskiMojo14",
+    "date": "2024-07-09T10:53:42+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/5e1eaef30c183c2b5ceb67da53bab4cca3f800b8"
+  },
+  {
+    "sha": "642a756c9af412708c993f34692af8e6737df5d3",
+    "message": "add TS 5.5 to test matrix",
+    "author": "EskiMojo14",
+    "committer": "EskiMojo14",
+    "date": "2024-07-08T14:26:41+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/642a756c9af412708c993f34692af8e6737df5d3"
+  },
+  {
+    "sha": "cec44b90f181e8e99be8a8fa45037268e7914cd0",
+    "message": "Revamp Part 2",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2024-07-07T21:18:25+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/cec44b90f181e8e99be8a8fa45037268e7914cd0"
+  },
+  {
+    "sha": "ac3a0a288c5fd15274a51639c484bf70b81f375a",
+    "message": "Add brief links to Replay for debugging",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2024-06-30T19:57:43+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/ac3a0a288c5fd15274a51639c484bf70b81f375a"
+  },
+  {
+    "sha": "8f9261ac12d71966b3ae31231988e20b09265177",
+    "message": "Tweak tutorial intro pages",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2024-06-30T19:34:18+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/8f9261ac12d71966b3ae31231988e20b09265177"
+  },
+  {
+    "sha": "1e0e65e516ad142277e663f89a9701d936b5584f",
+    "message": "Replace \"AJAX\" with \"HTTP\"",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2024-06-30T18:41:53+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/1e0e65e516ad142277e663f89a9701d936b5584f"
+  },
+  {
+    "sha": "1650a33c5a5381b86e4c3667c580e7cd1912d0b8",
+    "message": "Finish revamping Part 8",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2024-06-29T20:28:07+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/1650a33c5a5381b86e4c3667c580e7cd1912d0b8"
+  },
+  {
+    "sha": "c0cb8250383311c3e644d8d2a3f13c77a28455fa",
+    "message": "Add `AppThunk` description",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2024-06-29T20:27:54+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/c0cb8250383311c3e644d8d2a3f13c77a28455fa"
+  },
+  {
+    "sha": "f58e04d4710da2e3b6947abb081238cafd3f1773",
+    "message": "fix light theme",
+    "author": "StankaKopalova",
+    "committer": "StankaKopalova",
+    "date": "2024-06-28T05:23:07+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/f58e04d4710da2e3b6947abb081238cafd3f1773"
+  },
+  {
+    "sha": "c1d59b437624e405c8ece390a21127460b900feb",
+    "message": "adding better dark theme",
+    "author": "StankaKopalova",
+    "committer": "StankaKopalova",
+    "date": "2024-06-27T22:06:45+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/c1d59b437624e405c8ece390a21127460b900feb"
+  },
+  {
+    "sha": "d0d0e43a9f864112f74c4e082b5f6ff24fc1184d",
+    "message": "Merge pull request #4712 from ereshidov/patch-1",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2024-06-24T16:49:39+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/d0d0e43a9f864112f74c4e082b5f6ff24fc1184d"
+  },
+  {
+    "sha": "d2c81bd7b64c991c006ae4a24f45d7bcf67a1e35",
+    "message": "fix: react renderToString docs link",
+    "author": "ereshidov",
+    "committer": "web-flow",
+    "date": "2024-06-24T16:33:24+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/d2c81bd7b64c991c006ae4a24f45d7bcf67a1e35"
+  },
+  {
+    "sha": "b4737f589513fcdc77dbd16e3687bc451005357a",
+    "message": "Revamp most of Part 8",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2024-06-23T20:16:33+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/b4737f589513fcdc77dbd16e3687bc451005357a"
+  },
+  {
+    "sha": "883ee548c8cf227582fedae5d732774653e808ee",
+    "message": "Fill out Part 7",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2024-06-19T23:57:23+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/883ee548c8cf227582fedae5d732774653e808ee"
+  },
+  {
+    "sha": "db1c510d3362b11130aa45128cf95d6da2357da1",
+    "message": "Add listener middleware section",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2024-06-16T16:31:29+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/db1c510d3362b11130aa45128cf95d6da2357da1"
+  },
+  {
+    "sha": "92acadc53bdcb2a5f3755797edcc1910324b8040",
+    "message": "Mention \"pure\" and \"side effects\"",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2024-06-16T16:31:18+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/92acadc53bdcb2a5f3755797edcc1910324b8040"
+  },
+  {
+    "sha": "1ba613279fc6bc4b3429bacd804eea81d1ea9c7a",
+    "message": "Update existing Part 6 content",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2024-06-16T15:06:42+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/1ba613279fc6bc4b3429bacd804eea81d1ea9c7a"
+  },
+  {
+    "sha": "532166b4d17b2dcb5015cb41ba21860ba4f35ac2",
+    "message": "Cover thunk dispatches and thunks in slices",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2024-06-12T02:33:11+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/532166b4d17b2dcb5015cb41ba21860ba4f35ac2"
+  },
+  {
+    "sha": "8bd4f9b781a4626fdeb871f3f3bd8cba59e44221",
+    "message": "Add selectors section",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2024-06-09T19:46:37+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/8bd4f9b781a4626fdeb871f3f3bd8cba59e44221"
+  },
+  {
+    "sha": "72ed3d480b7ebb870b2d02184f623fdc1cb024c8",
+    "message": "Flesh out thunk explanations",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2024-06-09T18:35:47+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/72ed3d480b7ebb870b2d02184f623fdc1cb024c8"
+  },
+  {
+    "sha": "f9256707177e33be55c2c0e20ecfb73f711e459e",
+    "message": "Fix assorted typos",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2024-06-09T18:35:32+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/f9256707177e33be55c2c0e20ecfb73f711e459e"
+  },
+  {
+    "sha": "005feda1aec5ccf1efd865f61822e3f599dae3e2",
+    "message": "Merge pull request #4709 from reduxjs/adapter-ts-docs",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2024-06-04T14:07:22+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/005feda1aec5ccf1efd865f61822e3f599dae3e2"
+  },
+  {
+    "sha": "92aa3b95fcdb5ed3d4dff25a320daf0cdae86456",
+    "message": "add comment back",
+    "author": "EskiMojo14",
+    "committer": "EskiMojo14",
+    "date": "2024-06-04T14:03:29+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/92aa3b95fcdb5ed3d4dff25a320daf0cdae86456"
+  },
+  {
+    "sha": "6dc93633fc4fe93f86781ed74986fe728ec126c4",
+    "message": "copy over adapter TS section from RTK docs",
+    "author": "EskiMojo14",
+    "committer": "EskiMojo14",
+    "date": "2024-06-04T14:02:34+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/6dc93633fc4fe93f86781ed74986fe728ec126c4"
+  },
+  {
+    "sha": "8aa89946631fcf6684d341c2adbaa0f6980115ac",
+    "message": "Add auth and `extraReducers` section",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2024-06-04T02:40:04+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/8aa89946631fcf6684d341c2adbaa0f6980115ac"
+  },
+  {
+    "sha": "364c1cc0c80738d8d0df45e8013360f5d5974335",
+    "message": "Merge pull request #4708 from Zain-Bin-Arshad/master\n\nchore: updated docs to remove extra heading tag",
+    "author": "EskiMojo14",
+    "committer": "web-flow",
+    "date": "2024-05-29T10:43:52+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/364c1cc0c80738d8d0df45e8013360f5d5974335"
+  },
+  {
+    "sha": "419d1d3e6d87dd5f0b3f079c6f0b90b8246ca486",
+    "message": "chore: updated docs to remove extra heading tag",
+    "author": "Zain-Bin-Arshad",
+    "committer": "Zain-Bin-Arshad",
+    "date": "2024-05-29T09:42:40+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/419d1d3e6d87dd5f0b3f079c6f0b90b8246ca486"
+  },
+  {
+    "sha": "36dfbeb9d79fabb779f8caaa4115d5e119efaefb",
+    "message": "Update reaction buttons",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2024-05-17T21:01:21+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/36dfbeb9d79fabb779f8caaa4115d5e119efaefb"
+  },
+  {
+    "sha": "226526cf1bafb3df32aa204716703d9a0a261727",
+    "message": "Update author handling",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2024-05-17T20:17:59+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/226526cf1bafb3df32aa204716703d9a0a261727"
+  },
+  {
+    "sha": "a792bec32884195be5156cd18a0c219d319077cf",
+    "message": "Update post editing and payload creators",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2024-05-15T00:23:13+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/a792bec32884195be5156cd18a0c219d319077cf"
+  },
+  {
+    "sha": "28b1859d19f3bee9dffc9b828baad67a9a0ff13f",
+    "message": "Update existing Part 3 content with TS info",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2024-05-12T18:52:39+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/28b1859d19f3bee9dffc9b828baad67a9a0ff13f"
+  },
+  {
+    "sha": "1b38f388538b9a1f2492ebcd162af24489d6b138",
+    "message": "Show h4 headings in TOCs",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2024-05-12T18:23:06+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/1b38f388538b9a1f2492ebcd162af24489d6b138"
+  },
+  {
+    "sha": "a1a74c2a378ab626682bb2af0cf8187be1f7a604",
+    "message": "Add store setup instructions",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2024-05-12T17:04:04+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/a1a74c2a378ab626682bb2af0cf8187be1f7a604"
+  },
+  {
+    "sha": "3bad83083ff047457ae8bf5ba8f3aef5de6a3567",
+    "message": "Expand setup instructions with TS details",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2024-05-12T15:22:42+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/3bad83083ff047457ae8bf5ba8f3aef5de6a3567"
+  },
+  {
+    "sha": "67e60e64e428b29c0621cf4759ae39c98d3e9e13",
+    "message": "Export AppDispatch type in TS page",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2024-05-12T15:22:27+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/67e60e64e428b29c0621cf4759ae39c98d3e9e13"
+  },
+  {
+    "sha": "ef57856c0d16f0c99fce75d9252be60d1c72e15b",
+    "message": "Change base Typescript example to include AppStore type (#4704)",
+    "author": "EskiMojo14",
+    "committer": "web-flow",
+    "date": "2024-05-10T15:56:56+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/ef57856c0d16f0c99fce75d9252be60d1c72e15b"
+  },
+  {
+    "sha": "5cac9108d5e6b4ccf46bb1678fe365cedffbd746",
+    "message": "Merge pull request #4702 from nizarhmain/docs-fix-typo-nextjs\n\nFix small typo in docs",
+    "author": "EskiMojo14",
+    "committer": "web-flow",
+    "date": "2024-05-03T11:15:16+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/5cac9108d5e6b4ccf46bb1678fe365cedffbd746"
+  },
+  {
+    "sha": "149449368e5734586d1c49db03cb13068bba7d4e",
+    "message": "fixed typo",
+    "author": "nizarhmain",
+    "committer": "nizarhmain",
+    "date": "2024-05-03T09:23:04+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/149449368e5734586d1c49db03cb13068bba7d4e"
+  },
+  {
+    "sha": "4bfd4ca37128ed2f4e0eb624b30345dc725393c6",
+    "message": "Merge pull request #4701 from AbhayVAshokan/update-the-link-to-flux-documentation\n\nUpdated broken links to the Flux documentation",
+    "author": "EskiMojo14",
+    "committer": "web-flow",
+    "date": "2024-04-28T18:59:36+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/4bfd4ca37128ed2f4e0eb624b30345dc725393c6"
+  },
+  {
+    "sha": "6595e994aa8e460f7a7b786599612a6625a4cb08",
+    "message": "Updated link to the Flux documentation",
+    "author": "AbhayVAshokan",
+    "committer": "AbhayVAshokan",
+    "date": "2024-04-28T06:42:19+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/6595e994aa8e460f7a7b786599612a6625a4cb08"
+  },
+  {
+    "sha": "1d687e0a6d5b8119be2c55bcb7992a2679e8818b",
+    "message": "edit title for third party library section",
+    "author": "EskiMojo14",
+    "committer": "web-flow",
+    "date": "2024-04-20T14:30:10+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/1d687e0a6d5b8119be2c55bcb7992a2679e8818b"
+  },
+  {
+    "sha": "001654af53936ed31d2756f841d7eae567fafc91",
+    "message": "remove note about needing a static reducer",
+    "author": "EskiMojo14",
+    "committer": "web-flow",
+    "date": "2024-04-20T14:25:40+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/001654af53936ed31d2756f841d7eae567fafc91"
+  },
+  {
+    "sha": "c58086ed33b6abe0411edfd6e8ba372cfd6f66a2",
+    "message": "The old broken link to the state tree diagram has been replaced with … (#4700)",
+    "author": "loganbelew2",
+    "committer": "web-flow",
+    "date": "2024-04-19T14:27:48+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/c58086ed33b6abe0411edfd6e8ba372cfd6f66a2"
+  },
+  {
+    "sha": "487f31dafd855666b333bf70435e00eede0dedff",
+    "message": "Merge pull request #4697 from w-mbugua/patch-1\n\nFix nextjs.mdx typo",
+    "author": "EskiMojo14",
+    "committer": "web-flow",
+    "date": "2024-04-14T20:03:48+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/487f31dafd855666b333bf70435e00eede0dedff"
+  },
+  {
+    "sha": "969fc6a22dc750f28091baf334178f6cd860435f",
+    "message": "Fix nextjs.mdx typo",
+    "author": "w-mbugua",
+    "committer": "web-flow",
+    "date": "2024-04-14T17:30:43+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/969fc6a22dc750f28091baf334178f6cd860435f"
+  },
+  {
+    "sha": "5455b8d54cd188b2d4b15f7dba055a66125f09b3",
+    "message": "Merge pull request #4693 from reduxjs/docs/update-tagline",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2024-03-31T18:16:01+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/5455b8d54cd188b2d4b15f7dba055a66125f09b3"
+  },
+  {
+    "sha": "88e4276b7c785c56a60f5fb89be623f5c4e4cbcc",
+    "message": "Update tagline",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2024-03-31T17:56:35+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/88e4276b7c785c56a60f5fb89be623f5c4e4cbcc"
+  },
+  {
+    "sha": "991dad02850bc0584b5d5322ed37291334533a00",
+    "message": "Merge pull request #4691 from renchap/patch-1\n\nAdd a note to ignore `@typescript-eslint/ban-types` rule when typing middlewares",
+    "author": "EskiMojo14",
+    "committer": "web-flow",
+    "date": "2024-03-29T21:57:48+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/991dad02850bc0584b5d5322ed37291334533a00"
+  },
+  {
+    "sha": "bf9193e7bc6b4023b139c7c28b0b9964fc7a0381",
+    "message": "Add a note to ignore `@typescript-eslint/ban-types` rule when typing middlewares\n\nSee the discussion here: https://github.com/reduxjs/redux-toolkit/discussions/4312#discussioncomment-8955685",
+    "author": "renchap",
+    "committer": "web-flow",
+    "date": "2024-03-29T21:27:56+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/bf9193e7bc6b4023b139c7c28b0b9964fc7a0381"
+  },
+  {
+    "sha": "9e277ea23a4f03e775320584bc0102028f408d0a",
+    "message": "Merge pull request #4689 from joserodrigorojo/ts-docs",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2024-03-25T00:03:43+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/9e277ea23a4f03e775320584bc0102028f408d0a"
+  },
+  {
+    "sha": "18fab4b2947a7b7bfca60eb6843070d0dbe3216c",
+    "message": "TypeScript docs store export",
+    "author": "joserodrigorojo",
+    "committer": "joserodrigorojo",
+    "date": "2024-03-24T20:41:18+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/18fab4b2947a7b7bfca60eb6843070d0dbe3216c"
+  },
+  {
+    "sha": "7828a64ff6f5ab507ccf9dc60aa9f568db40922a",
+    "message": "Fix webpack 4 support by setting `target: es2017` for `redux.legacy-esm.js` (#4687)",
+    "author": "aryaemami59",
+    "committer": "web-flow",
+    "date": "2024-03-22T15:50:22+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/7828a64ff6f5ab507ccf9dc60aa9f568db40922a"
+  },
+  {
+    "sha": "81d597f2667272210e2cb3c7105f9b4ad4a1c79a",
+    "message": "Add `.gitattributes` file to make line endings more consistent (#4679)",
+    "author": "aryaemami59",
+    "committer": "web-flow",
+    "date": "2024-03-21T18:01:50+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/81d597f2667272210e2cb3c7105f9b4ad4a1c79a"
+  },
+  {
+    "sha": "a6984eb9c6d383a3fe7dae4818b2262fb043aaea",
+    "message": "Merge pull request #4686 from in-tech-gration/master\n\nUpdate deriving-data-selectors.md with call to selector with params",
+    "author": "EskiMojo14",
+    "committer": "web-flow",
+    "date": "2024-03-21T14:29:46+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/a6984eb9c6d383a3fe7dae4818b2262fb043aaea"
+  },
+  {
+    "sha": "e64954c48c56b427f498bf268a183ff7495c0ddf",
+    "message": "Update deriving-data-selectors.md",
+    "author": "kostasx",
+    "committer": "web-flow",
+    "date": "2024-03-21T14:28:07+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/e64954c48c56b427f498bf268a183ff7495c0ddf"
+  },
+  {
+    "sha": "ea466e3cf9699da65a13c99acca57ade3f5a39cc",
+    "message": "Update deriving-data-selectors.md with call to selector with params\n\nComplementary usage code for a selector that accepts input parameters. Should be helpful for newcomers.",
+    "author": "kostasx",
+    "committer": "web-flow",
+    "date": "2024-03-21T13:42:23+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/ea466e3cf9699da65a13c99acca57ade3f5a39cc"
+  },
+  {
+    "sha": "20aa126df4499293bfec9376f50afcee4ceadeb7",
+    "message": "Fix for new tsup output\n\nWaiting on egoist/tsup#1053 to revert back to .d.ts extension",
+    "author": "timdorr",
+    "committer": "timdorr",
+    "date": "2024-03-20T17:55:51+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/20aa126df4499293bfec9376f50afcee4ceadeb7"
+  },
+  {
+    "sha": "f3303a89709327707ec36fb14fc04cd768b1d602",
+    "message": "Format the code",
+    "author": "timdorr",
+    "committer": "timdorr",
+    "date": "2024-03-20T16:55:24+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/f3303a89709327707ec36fb14fc04cd768b1d602"
+  },
+  {
+    "sha": "969edb798a7eddafe3de3474fde7ee7410903c54",
+    "message": "Format the docs",
+    "author": "timdorr",
+    "committer": "timdorr",
+    "date": "2024-03-20T16:54:20+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/969edb798a7eddafe3de3474fde7ee7410903c54"
+  },
+  {
+    "sha": "30850484b5a3511265c80a416b88d9245f9d5a32",
+    "message": "Format the examples",
+    "author": "timdorr",
+    "committer": "timdorr",
+    "date": "2024-03-20T16:52:14+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/30850484b5a3511265c80a416b88d9245f9d5a32"
+  },
+  {
+    "sha": "6b77f1384e4fb62426179b753e0d03980a74fb5b",
+    "message": "Bump other deps",
+    "author": "timdorr",
+    "committer": "timdorr",
+    "date": "2024-03-20T16:48:15+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/6b77f1384e4fb62426179b753e0d03980a74fb5b"
+  },
+  {
+    "sha": "971e6c1b4f8f433bf9db451ee10fcec65eb3fb75",
+    "message": "Upgrade Prettier and ESlint.\n\nAlso fix some basic formatting.",
+    "author": "timdorr",
+    "committer": "timdorr",
+    "date": "2024-03-20T16:38:56+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/971e6c1b4f8f433bf9db451ee10fcec65eb3fb75"
+  },
+  {
+    "sha": "348c155f741f1a97e54caf6806af1c0480ad4c18",
+    "message": "Add Expo and React Native examples to CI (#4681)\n\nCo-authored-by: Tim Dorr <timdorr@users.noreply.github.com>\r\nCo-authored-by: Tim Dorr <git@timdorr.com>",
+    "author": "aryaemami59",
+    "committer": "web-flow",
+    "date": "2024-03-11T04:01:23+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/348c155f741f1a97e54caf6806af1c0480ad4c18"
+  },
+  {
+    "sha": "a1d344dd6aeb7e605a2d4439895da79783461aac",
+    "message": "Upgrade to Yarn 4 (#4680)",
+    "author": "aryaemami59",
+    "committer": "web-flow",
+    "date": "2024-03-10T03:49:53+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/a1d344dd6aeb7e605a2d4439895da79783461aac"
+  },
+  {
+    "sha": "28bc434e3859066a8ca9c026986cc9ef54c0d9d7",
+    "message": "Merge pull request #4684 from aryaemami59/update-ts-to-5.4\n\nUpdate TypeScript to 5.4",
+    "author": "EskiMojo14",
+    "committer": "web-flow",
+    "date": "2024-03-08T17:17:46+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/28bc434e3859066a8ca9c026986cc9ef54c0d9d7"
+  },
+  {
+    "sha": "d3aa34622e83214a00d205d340e3ef06651949ed",
+    "message": "Add TypeScript 5.4 to TS versions to test against during CI",
+    "author": "aryaemami59",
+    "committer": "aryaemami59",
+    "date": "2024-03-06T19:59:47+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/d3aa34622e83214a00d205d340e3ef06651949ed"
+  },
+  {
+    "sha": "4c88020c068443abbd6d244120c5363da34edb03",
+    "message": "Bump TypeScript to 5.4",
+    "author": "aryaemami59",
+    "committer": "aryaemami59",
+    "date": "2024-03-06T19:56:45+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/4c88020c068443abbd6d244120c5363da34edb03"
+  },
+  {
+    "sha": "dfcfab2d9a399c3fe19e12a47607ced44acda6b5",
+    "message": "some more type imports",
+    "author": "EskiMojo14",
+    "committer": "EskiMojo14",
+    "date": "2024-02-12T20:48:54+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/dfcfab2d9a399c3fe19e12a47607ced44acda6b5"
+  },
+  {
+    "sha": "f0593c47170d6cf6b62bce585680d1e2d337b147",
+    "message": "Merge pull request #4383 from raulsanchez1024/enable-prefer-type-only-imports\n\nEnable prefer type-only imports",
+    "author": "EskiMojo14",
+    "committer": "web-flow",
+    "date": "2024-02-12T20:47:36+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/f0593c47170d6cf6b62bce585680d1e2d337b147"
+  },
+  {
+    "sha": "02073c492a3113fac9fb0c6395b47fed8eed24b9",
+    "message": "Merge pull request #4673 from Twintails/patch-1\n\nCloses #4672 Update combineReducers.md",
+    "author": "EskiMojo14",
+    "committer": "web-flow",
+    "date": "2024-01-31T16:17:46+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/02073c492a3113fac9fb0c6395b47fed8eed24b9"
+  },
+  {
+    "sha": "ef9eee68d1c393a715bfc1d3ea1555a9f68309a4",
+    "message": "Update docs/api/combineReducers.md\n\nCo-authored-by: Ben Durrant <ben.j.durrant@gmail.com>",
+    "author": "Twintails",
+    "committer": "web-flow",
+    "date": "2024-01-31T14:45:27+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/ef9eee68d1c393a715bfc1d3ea1555a9f68309a4"
+  },
+  {
+    "sha": "98a229438282e8d7c4764eaddc9fa5b511f02c02",
+    "message": "Closes #4672 Update combineReducers.md\n\nThe Docs for Redux, in many places, cite moving to configureStore, and while createStore is still available, it is also marked as deprecated. This doc may need to update to reflect that recommendation.",
+    "author": "Twintails",
+    "committer": "web-flow",
+    "date": "2024-01-31T03:00:42+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/98a229438282e8d7c4764eaddc9fa5b511f02c02"
+  },
+  {
+    "sha": "936e134b827a2f8022d51f6a42942e935ee2a935",
+    "message": "Update counter versions\n\nFixes #4671",
+    "author": "timdorr",
+    "committer": "timdorr",
+    "date": "2024-01-30T16:11:14+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/936e134b827a2f8022d51f6a42942e935ee2a935"
+  },
+  {
+    "sha": "2107c5538aa39b1349d3ddae23b3dd3af8f327ce",
+    "message": "Merge pull request #4668 from aryaemami59/modernize-vitest-config\n\nModernize vitest config",
+    "author": "EskiMojo14",
+    "committer": "web-flow",
+    "date": "2024-01-25T13:39:12+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/2107c5538aa39b1349d3ddae23b3dd3af8f327ce"
+  },
+  {
+    "sha": "848c40d25f10ab2fe0b1c81a1cbe17ffad787608",
+    "message": "Slightly modify NPM test scripts",
+    "author": "aryaemami59",
+    "committer": "aryaemami59",
+    "date": "2024-01-25T13:03:58+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/848c40d25f10ab2fe0b1c81a1cbe17ffad787608"
+  },
+  {
+    "sha": "db3ec087322a7e9a243f9a5aeabfec2dab92fc0c",
+    "message": "Change `vitest.config.ts` to `vitest.config.mts` in CI",
+    "author": "aryaemami59",
+    "committer": "aryaemami59",
+    "date": "2024-01-25T13:02:08+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/db3ec087322a7e9a243f9a5aeabfec2dab92fc0c"
+  },
+  {
+    "sha": "db63efeb57c9a1b0f7b2c50e6cbcddf7f15e8459",
+    "message": "Fix path aliasing issues in `vitest.config.mts`",
+    "author": "aryaemami59",
+    "committer": "aryaemami59",
+    "date": "2024-01-25T13:00:16+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/db63efeb57c9a1b0f7b2c50e6cbcddf7f15e8459"
+  },
+  {
+    "sha": "85a38cfd6b00950b0bbff3e238507bf89e519b53",
+    "message": "Remove `interopDefault` from `vitest.config.mts` as it is enabled by default",
+    "author": "aryaemami59",
+    "committer": "aryaemami59",
+    "date": "2024-01-25T12:01:50+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/85a38cfd6b00950b0bbff3e238507bf89e519b53"
+  },
+  {
+    "sha": "594c2cc8532929be306c983ee152e0ba9d17e671",
+    "message": "Add `\"vitest/importMeta\"` to root `tsconfig.json`",
+    "author": "aryaemami59",
+    "committer": "aryaemami59",
+    "date": "2024-01-25T12:01:18+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/594c2cc8532929be306c983ee152e0ba9d17e671"
+  },
+  {
+    "sha": "12f8faecf89ada3bfd661a88202836130287eb75",
+    "message": "Rename `vitest.config.ts` to `vitest.config.mts`\n\n  - This change was made because the CJS build of Vite's Node API is deprecated and will be removed in Vite 6.",
+    "author": "aryaemami59",
+    "committer": "aryaemami59",
+    "date": "2024-01-25T12:00:26+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/12f8faecf89ada3bfd661a88202836130287eb75"
+  },
+  {
+    "sha": "d22dc4474a782004b9bc9cd53be8366cd8611269",
+    "message": "Bump Vitest",
+    "author": "aryaemami59",
+    "committer": "aryaemami59",
+    "date": "2024-01-25T11:54:53+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/d22dc4474a782004b9bc9cd53be8366cd8611269"
+  },
+  {
+    "sha": "df9efdc01095072464c3576d49c0a593cd230bca",
+    "message": "Merge pull request #4667 from brenoepics/patch-1",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2024-01-22T04:23:15+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/df9efdc01095072464c3576d49c0a593cd230bca"
+  },
+  {
+    "sha": "0226df0252b9d47b8d5fc46148de467b74df51fb",
+    "message": "Update README.md",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2024-01-22T04:16:31+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/0226df0252b9d47b8d5fc46148de467b74df51fb"
+  },
+  {
+    "sha": "c752ce1b9eb49d6b3d281365e515668fbbccc459",
+    "message": "Update README.md",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2024-01-22T04:08:57+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/c752ce1b9eb49d6b3d281365e515668fbbccc459"
+  },
+  {
+    "sha": "4f62bf9f997031e0f7658db1159286e56655e6a9",
+    "message": "Fix Redux logo",
+    "author": "brenoepics",
+    "committer": "web-flow",
+    "date": "2024-01-22T03:59:59+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/4f62bf9f997031e0f7658db1159286e56655e6a9"
+  },
+  {
+    "sha": "626f05c9fa9c32092901559b0727598ac20c0eea",
+    "message": "Add createDynamicMiddleware section",
+    "author": "EskiMojo14",
+    "committer": "EskiMojo14",
+    "date": "2024-01-13T20:52:32+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/626f05c9fa9c32092901559b0727598ac20c0eea"
+  },
+  {
+    "sha": "38b96485be029db29cf699754eb75dc802b67905",
+    "message": "begin writing combineSlices section",
+    "author": "EskiMojo14",
+    "committer": "EskiMojo14",
+    "date": "2024-01-13T01:49:50+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/38b96485be029db29cf699754eb75dc802b67905"
+  },
+  {
+    "sha": "1cf40fa1325916685ecf6f30cee696612c190930",
+    "message": "ensure jest-dom matchers included in types",
+    "author": "EskiMojo14",
+    "committer": "EskiMojo14",
+    "date": "2024-01-12T23:52:18+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/1cf40fa1325916685ecf6f30cee696612c190930"
+  },
+  {
+    "sha": "fca90094556e8b6984bf3e919d02abdfe37ee583",
+    "message": "Merge pull request #4663 from aryaemami59/fix-docs\n\nAdd `withTypes` to examples in docs",
+    "author": "EskiMojo14",
+    "committer": "web-flow",
+    "date": "2024-01-12T19:15:33+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/fca90094556e8b6984bf3e919d02abdfe37ee583"
+  },
+  {
+    "sha": "e4afb5e24eb621d3ae957f81b387b9103334d98c",
+    "message": "De-bump patch version",
+    "author": "aryaemami59",
+    "committer": "aryaemami59",
+    "date": "2024-01-12T18:49:27+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/e4afb5e24eb621d3ae957f81b387b9103334d98c"
+  },
+  {
+    "sha": "cd04bba7336348bfa6eebe26a7db5a75856dac90",
+    "message": "Revert de-bump for website",
+    "author": "aryaemami59",
+    "committer": "aryaemami59",
+    "date": "2024-01-12T18:49:04+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/cd04bba7336348bfa6eebe26a7db5a75856dac90"
+  },
+  {
+    "sha": "adfa38f614e9fa6195bc73731ac024a9eb16ef2f",
+    "message": "De-bump dev dependencies for website",
+    "author": "aryaemami59",
+    "committer": "aryaemami59",
+    "date": "2024-01-12T18:39:13+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/adfa38f614e9fa6195bc73731ac024a9eb16ef2f"
+  },
+  {
+    "sha": "90047c086c54cffbff37e0b0e8990f8fd3709380",
+    "message": "Bump dev dependencies for website",
+    "author": "aryaemami59",
+    "committer": "aryaemami59",
+    "date": "2024-01-12T18:35:33+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/90047c086c54cffbff37e0b0e8990f8fd3709380"
+  },
+  {
+    "sha": "ef1e6b426d5dd14e4e9b53948d38868f9911e46e",
+    "message": "Workaround CI problem by bumping patch version",
+    "author": "aryaemami59",
+    "committer": "aryaemami59",
+    "date": "2024-01-12T18:28:48+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/ef1e6b426d5dd14e4e9b53948d38868f9911e46e"
+  },
+  {
+    "sha": "e312a02cbfdc021432fdf82f5d0499483391ec5f",
+    "message": "Fix TypeScript issues inside codeblocks",
+    "author": "aryaemami59",
+    "committer": "aryaemami59",
+    "date": "2024-01-12T18:22:02+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/e312a02cbfdc021432fdf82f5d0499483391ec5f"
+  },
+  {
+    "sha": "ed769936aceeb89c3af5eb63bf6b1b2e396165cb",
+    "message": "Update dev dependencies for docs",
+    "author": "aryaemami59",
+    "committer": "aryaemami59",
+    "date": "2024-01-12T18:21:43+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/ed769936aceeb89c3af5eb63bf6b1b2e396165cb"
+  },
+  {
+    "sha": "bf029f85fc569fb830ec8cac78366e27e3dc3bc0",
+    "message": "Add `withTypes` to examples in docs",
+    "author": "aryaemami59",
+    "committer": "aryaemami59",
+    "date": "2024-01-12T17:55:42+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/bf029f85fc569fb830ec8cac78366e27e3dc3bc0"
+  },
+  {
+    "sha": "20089192356a2d0d927c055d0c15a7cc892ca2e0",
+    "message": "fixed typo in nextjs docs (#4660)\n\nCo-authored-by: Ben Durrant <ben.j.durrant@gmail.com>\r\nCo-authored-by: Tim Dorr <timdorr@users.noreply.github.com>",
+    "author": "nsklyarov",
+    "committer": "web-flow",
+    "date": "2024-01-11T05:40:47+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/20089192356a2d0d927c055d0c15a7cc892ca2e0"
+  },
+  {
+    "sha": "272fb7447f88eb805924d712e37ed8d072e63fe3",
+    "message": "[DOCS] replace root reducer with persisted reducer (#4659)",
+    "author": "SKorchinskiy",
+    "committer": "web-flow",
+    "date": "2024-01-10T18:54:15+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/272fb7447f88eb805924d712e37ed8d072e63fe3"
+  },
+  {
+    "sha": "89bcdd9953abd840164f8f583429731e4675cae3",
+    "message": "Fix counter vanilla example (#4657)\n\nCo-authored-by: renguanghui <renguanghui@ztgame.com>",
+    "author": "iqingting",
+    "committer": "web-flow",
+    "date": "2024-01-09T19:13:45+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/89bcdd9953abd840164f8f583429731e4675cae3"
+  },
+  {
+    "sha": "1ea45b97ec8ff998b4916a07b5239d5d60129028",
+    "message": "Merge pull request #4655 from lucasferrazlima/update-learning-resources-link\n\nUpdate link for Redux Middleware Tutorial - Fix #4647",
+    "author": "EskiMojo14",
+    "committer": "web-flow",
+    "date": "2024-01-03T20:31:26+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/1ea45b97ec8ff998b4916a07b5239d5d60129028"
+  },
+  {
+    "sha": "299f67ac4fd000ca7afc9da5211ba7b293b331ac",
+    "message": "Update link for Redux Middleware Tutorial",
+    "author": "lucasferrazlima",
+    "committer": "lucasferrazlima",
+    "date": "2024-01-03T20:09:22+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/299f67ac4fd000ca7afc9da5211ba7b293b331ac"
+  },
+  {
+    "sha": "28e7730d103f2eed32348ad921f04a48c0818589",
+    "message": "Merge pull request #4653 from Joshua-Prakasam/fix-typo\n\nfix: typo in usage doc",
+    "author": "EskiMojo14",
+    "committer": "web-flow",
+    "date": "2024-01-01T12:36:52+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/28e7730d103f2eed32348ad921f04a48c0818589"
+  },
+  {
+    "sha": "970ddf43ae93d94d33e293e3360ed09ee616a428",
+    "message": "fix: typo in usage doc",
+    "author": "Joshua-Prakasam",
+    "committer": "Joshua-Prakasam",
+    "date": "2024-01-01T11:40:24+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/970ddf43ae93d94d33e293e3360ed09ee616a428"
+  },
+  {
+    "sha": "315424023ff4e155a5270ffd4924352502e6d06d",
+    "message": "Merge pull request #4651 from Juneezee/master",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2023-12-30T18:23:34+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/315424023ff4e155a5270ffd4924352502e6d06d"
+  },
+  {
+    "sha": "0ca2e516a7e5b5cc97a395569ab0698016c9e6c4",
+    "message": "docs: update History of Redux with conference talk link\n\nSigned-off-by: Eng Zer Jun <engzerjun@gmail.com>",
+    "author": "Juneezee",
+    "committer": "Juneezee",
+    "date": "2023-12-30T09:06:07+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/0ca2e516a7e5b5cc97a395569ab0698016c9e6c4"
+  },
+  {
+    "sha": "e2092d1e1bf4060437f23df1e046520bbe023f1a",
+    "message": "Merge pull request #4650 from reduxjs/docs/history-page",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2023-12-30T02:00:00+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/e2092d1e1bf4060437f23df1e046520bbe023f1a"
+  },
+  {
+    "sha": "d23bd7e88b93a3af06927d7c90983bbd76777690",
+    "message": "Add \"History of Redux\" page",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-12-30T01:57:39+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/d23bd7e88b93a3af06927d7c90983bbd76777690"
+  },
+  {
+    "sha": "50b010210df25c470386f7e39a9389a4a77b3842",
+    "message": "format isPlainObject.ts",
+    "author": "EskiMojo14",
+    "committer": "EskiMojo14",
+    "date": "2023-12-23T16:44:33+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/50b010210df25c470386f7e39a9389a4a77b3842"
+  },
+  {
+    "sha": "66f955f764cb8e1a21ce42f8e4c522cdb87d056a",
+    "message": "5.0.1",
+    "author": "EskiMojo14",
+    "committer": "EskiMojo14",
+    "date": "2023-12-23T16:34:11+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/66f955f764cb8e1a21ce42f8e4c522cdb87d056a"
+  },
+  {
+    "sha": "ffb02ebdf54b918b68af3d9168dc493ec5b212fb",
+    "message": "Merge pull request #4644 from reduxjs/publish-ci\n\nAdd publish CI workflow",
+    "author": "EskiMojo14",
+    "committer": "web-flow",
+    "date": "2023-12-23T16:27:16+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/ffb02ebdf54b918b68af3d9168dc493ec5b212fb"
+  },
+  {
+    "sha": "d641945e3f7570a0ccd8494c51c4484d9403c475",
+    "message": "add me to FUNDING.yml",
+    "author": "EskiMojo14",
+    "committer": "EskiMojo14",
+    "date": "2023-12-23T16:26:31+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/d641945e3f7570a0ccd8494c51c4484d9403c475"
+  },
+  {
+    "sha": "7a2fa784b9887a00ec564dbc85734922b2a9fe43",
+    "message": "Add publish CI workflow",
+    "author": "EskiMojo14",
+    "committer": "EskiMojo14",
+    "date": "2023-12-23T16:21:52+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/7a2fa784b9887a00ec564dbc85734922b2a9fe43"
+  },
+  {
+    "sha": "fa2d899ae5f0f32593fda0b9fe5cd5ffd14a869d",
+    "message": "Merge pull request #4638 from exuanbo/patch-1\n\nfix(types/store): Unexpectedly narrowed return type of function `Store['getState']`",
+    "author": "EskiMojo14",
+    "committer": "web-flow",
+    "date": "2023-12-23T16:19:42+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/fa2d899ae5f0f32593fda0b9fe5cd5ffd14a869d"
+  },
+  {
+    "sha": "9e8a320a800470f1bca34e07e23457538148412e",
+    "message": "add type test",
+    "author": "EskiMojo14",
+    "committer": "EskiMojo14",
+    "date": "2023-12-23T11:48:22+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/9e8a320a800470f1bca34e07e23457538148412e"
+  },
+  {
+    "sha": "105e38904e442a43399a6b4174c4f6c8709a0680",
+    "message": "Merge pull request #4643 from ziayanj/patch-1\n\nUpdate why-rtk-is-redux-today.md",
+    "author": "EskiMojo14",
+    "committer": "web-flow",
+    "date": "2023-12-22T10:52:19+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/105e38904e442a43399a6b4174c4f6c8709a0680"
+  },
+  {
+    "sha": "f259beb49b746c428827babf307ab95e0a97ef0a",
+    "message": "Update why-rtk-is-redux-today.md\n\nAdded a missing space",
+    "author": "ziayanj",
+    "committer": "web-flow",
+    "date": "2023-12-22T06:41:32+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/f259beb49b746c428827babf307ab95e0a97ef0a"
+  },
+  {
+    "sha": "3cd25e11cbf6ddecd9dc3fcc4008df5448f9af30",
+    "message": "Merge pull request #4642 from factiondavid/patch-1\n\nUpdate UsageWithTypescript.md",
+    "author": "EskiMojo14",
+    "committer": "web-flow",
+    "date": "2023-12-20T18:47:38+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/3cd25e11cbf6ddecd9dc3fcc4008df5448f9af30"
+  },
+  {
+    "sha": "30b666871b3b3c5b8d520231e3a4e9e890891fda",
+    "message": "Update docs/usage/UsageWithTypescript.md\n\nCo-authored-by: Ben Durrant <ben.j.durrant@gmail.com>",
+    "author": "factiondavid",
+    "committer": "web-flow",
+    "date": "2023-12-20T18:45:07+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/30b666871b3b3c5b8d520231e3a4e9e890891fda"
+  },
+  {
+    "sha": "966621c8d5c7ba469e6c3af2c658c44d2de5617b",
+    "message": "Update UsageWithTypescript.md\n\nInclude id type for Book entity",
+    "author": "factiondavid",
+    "committer": "web-flow",
+    "date": "2023-12-20T17:18:14+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/966621c8d5c7ba469e6c3af2c658c44d2de5617b"
+  },
+  {
+    "sha": "e025f329412693d0c91d6547da697e48ae61c1f4",
+    "message": "Merge pull request #4639 from reduxjs/override-section",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2023-12-17T10:46:16+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/e025f329412693d0c91d6547da697e48ae61c1f4"
+  },
+  {
+    "sha": "7972534b95972f42f4adbb2a6c6e0786a79d4da3",
+    "message": "copy over override migration section from RTK docs",
+    "author": "EskiMojo14",
+    "committer": "EskiMojo14",
+    "date": "2023-12-16T23:29:27+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/7972534b95972f42f4adbb2a6c6e0786a79d4da3"
+  },
+  {
+    "sha": "3e9e484ff8bf1471ac08ae276ba8c52efbb5df22",
+    "message": "revert(types/store): revert type changes to `StoreEnhancerStoreCreator`",
+    "author": "exuanbo",
+    "committer": "exuanbo",
+    "date": "2023-12-16T18:09:49+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/3e9e484ff8bf1471ac08ae276ba8c52efbb5df22"
+  },
+  {
+    "sha": "2b74703f19ae287bea8b6375e3bb69a341dfa3a4",
+    "message": "fix(types/store): widen `StateExt` as type arguments",
+    "author": "exuanbo",
+    "committer": "exuanbo",
+    "date": "2023-12-16T17:46:37+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/2b74703f19ae287bea8b6375e3bb69a341dfa3a4"
+  },
+  {
+    "sha": "ba980dd784f1688c6b0590cee5adba0c05c3c30b",
+    "message": "fix(types/store): default type parameter `StateExt` in `Store`",
+    "author": "exuanbo",
+    "committer": "exuanbo",
+    "date": "2023-12-16T16:35:09+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/ba980dd784f1688c6b0590cee5adba0c05c3c30b"
+  },
+  {
+    "sha": "7876f8e99ac041a6084c0495c5f4fbc1553dda30",
+    "message": "Merge pull request #4635 from santimendoza/remove-decembersoft-no-longer-valid-link",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2023-12-12T20:43:25+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/7876f8e99ac041a6084c0495c5f4fbc1553dda30"
+  },
+  {
+    "sha": "27171b1264820bf1dc8a12bce56b6beb9a7bcc39",
+    "message": "Remove link to DecemberSoft post no longer valid.",
+    "author": "santimendoza",
+    "committer": "web-flow",
+    "date": "2023-12-12T20:37:59+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/27171b1264820bf1dc8a12bce56b6beb9a7bcc39"
+  },
+  {
+    "sha": "4bdb8aca102f6982b156e1942e200fdc88022eba",
+    "message": "Merge pull request #4634 from reduxjs/preloaded-state-partial",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2023-12-08T13:41:04+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/4bdb8aca102f6982b156e1942e200fdc88022eba"
+  },
+  {
+    "sha": "ebbb4fc2ce99928ff1ba2424bf4aea197f9a093f",
+    "message": "replace PreloadedState with Partial",
+    "author": "EskiMojo14",
+    "committer": "EskiMojo14",
+    "date": "2023-12-08T10:39:05+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/ebbb4fc2ce99928ff1ba2424bf4aea197f9a093f"
+  },
+  {
+    "sha": "cfc31458f87a74b682865940726444533aa3a163",
+    "message": "fix(isPlainObject):  support check Object.create(null) (#4633)\n\nCo-authored-by: Tim Dorr <timdorr@users.noreply.github.com>",
+    "author": "zhe-he",
+    "committer": "web-flow",
+    "date": "2023-12-06T17:41:56+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/cfc31458f87a74b682865940726444533aa3a163"
+  },
+  {
+    "sha": "0e8a7b00db58796f7a7adef6ac9ebed9420c18cb",
+    "message": "Merge pull request #4631 from DmitryScaletta/patch-1\n\nFix markdown links on Next.js page",
+    "author": "EskiMojo14",
+    "committer": "web-flow",
+    "date": "2023-12-04T18:55:53+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/0e8a7b00db58796f7a7adef6ac9ebed9420c18cb"
+  },
+  {
+    "sha": "d96799a3aa7602515b65e80064024374e454515d",
+    "message": "Fix markdown links on Next.js page",
+    "author": "DmitryScaletta",
+    "committer": "web-flow",
+    "date": "2023-12-04T18:42:24+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/d96799a3aa7602515b65e80064024374e454515d"
+  },
+  {
+    "sha": "549589e25fb98006226fe83a597bb3a03fe96362",
+    "message": "Release 5.0.0",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-12-04T04:15:11+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/549589e25fb98006226fe83a597bb3a03fe96362"
+  },
+  {
+    "sha": "0dab27044279c9443c89744f1311240e44b6bee8",
+    "message": "Merge pull request #4629 from reduxjs/docs/5.0-docs-updates",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2023-12-04T04:10:28+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/0dab27044279c9443c89744f1311240e44b6bee8"
+  },
+  {
+    "sha": "e22244258808ee545c9a3929e3483ce639bb24ed",
+    "message": "Update migration page",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-12-04T04:01:25+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/e22244258808ee545c9a3929e3483ce639bb24ed"
+  },
+  {
+    "sha": "e124f0bf9b8a4a64389485b5c4506fc0798d7f3f",
+    "message": "Merge pull request #4625 from reduxjs/docs/5.0-docs-updates",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2023-11-25T01:07:09+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/e124f0bf9b8a4a64389485b5c4506fc0798d7f3f"
+  },
+  {
+    "sha": "173ff78a5dc698172bdbbbf1b5f78570c13b6af7",
+    "message": "Kill the term \"reducing function\"",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-11-25T00:59:10+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/173ff78a5dc698172bdbbbf1b5f78570c13b6af7"
+  },
+  {
+    "sha": "3757120c92777698e5d742e75f451beb82401040",
+    "message": "Drop UMD mentions",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-11-25T00:53:14+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/3757120c92777698e5d742e75f451beb82401040"
+  },
+  {
+    "sha": "5dcefbea95a105b2655cd1d213137d919ca66039",
+    "message": "Nuke most \"ES2015\" references",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-11-25T00:37:40+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/5dcefbea95a105b2655cd1d213137d919ca66039"
+  },
+  {
+    "sha": "ddf44fe747c8360a2e6a2b42163bec2181724bfd",
+    "message": "Nuke dead \"Object spread\" page",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-11-25T00:37:24+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/ddf44fe747c8360a2e6a2b42163bec2181724bfd"
+  },
+  {
+    "sha": "47cf3a50ba7151704e6c0dc59c347a03690d0f36",
+    "message": "Add API docs for new utils",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-11-25T00:09:42+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/47cf3a50ba7151704e6c0dc59c347a03690d0f36"
+  },
+  {
+    "sha": "97d0992676207b163fa1feb4e81db137aed53910",
+    "message": "ES2015 _all_ the things!",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-11-25T00:03:52+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/97d0992676207b163fa1feb4e81db137aed53910"
+  },
+  {
+    "sha": "20061f4f127fcb4861fea2fe184c711d671fab6b",
+    "message": "Rework API docs to emphasize use of RTK and nuke outdated references",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-11-24T23:58:25+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/20061f4f127fcb4861fea2fe184c711d671fab6b"
+  },
+  {
+    "sha": "1af5e225bd1c2992b67cde84b74182a415c1d280",
+    "message": "Document that `createStore` is deprecated",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-11-24T23:22:14+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/1af5e225bd1c2992b67cde84b74182a415c1d280"
+  },
+  {
+    "sha": "846aee488bf572e6054ee700cf0446487cd47129",
+    "message": "Copy install steps to README",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-11-24T23:05:37+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/846aee488bf572e6054ee700cf0446487cd47129"
+  },
+  {
+    "sha": "79d7460d758d1de6251e7c8e72e0eaad0d984222",
+    "message": "Strip down README and move legacy content to \"Prior Art\"",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-11-24T23:04:17+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/79d7460d758d1de6251e7c8e72e0eaad0d984222"
+  },
+  {
+    "sha": "68558255d07ac64a1904c6a1c2627cfe5e0ebc4b",
+    "message": "Paste in Next.js setup doc",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-11-24T22:46:16+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/68558255d07ac64a1904c6a1c2627cfe5e0ebc4b"
+  },
+  {
+    "sha": "0ccd57d2ad78f3a2944f6cb10b6f083d8a227022",
+    "message": "Paste RTK 2.0 migration guide",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-11-24T22:44:52+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/0ccd57d2ad78f3a2944f6cb10b6f083d8a227022"
+  },
+  {
+    "sha": "905b94ed74f4b7ac2760cddc55e142a5f2c7e2f8",
+    "message": "Update React docs links",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-11-24T22:33:22+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/905b94ed74f4b7ac2760cddc55e142a5f2c7e2f8"
+  },
+  {
+    "sha": "17cb692768d169bdcabe1fe8016f5ea93e428ccd",
+    "message": "Remove url-params-polyfill usage",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-11-24T22:28:14+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/17cb692768d169bdcabe1fe8016f5ea93e428ccd"
+  },
+  {
+    "sha": "9405381c53dfd4da6062052b9e6e14f0a7ed76d2",
+    "message": "Remove url-params-polyfill dep",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-11-24T22:28:05+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/9405381c53dfd4da6062052b9e6e14f0a7ed76d2"
+  },
+  {
+    "sha": "5b4510e37d5b60c0faec17cdd91b0092849fd9a6",
+    "message": "Add errors page to sidebar",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-11-24T22:27:48+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/5b4510e37d5b60c0faec17cdd91b0092849fd9a6"
+  },
+  {
+    "sha": "0d7ef2c14453f6940644759970e450093c11b19f",
+    "message": "Release 5.0.0-rc.1",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-11-23T19:33:02+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/0d7ef2c14453f6940644759970e450093c11b19f"
+  },
+  {
+    "sha": "e2e8fe97928b9d0bcf027a9e87fb24fbd06265e5",
+    "message": "Merge pull request #4624 from reduxjs/feature/5.0-tooling-updates-2",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2023-11-23T19:31:33+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/e2e8fe97928b9d0bcf027a9e87fb24fbd06265e5"
+  },
+  {
+    "sha": "cacf745638288d1b38efd1943dd047a2ebff3e91",
+    "message": "Add lint check",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-11-23T19:27:47+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/cacf745638288d1b38efd1943dd047a2ebff3e91"
+  },
+  {
+    "sha": "a2ae5ca82fca14a537f8490bafbe73fae61f8ade",
+    "message": "Updates ts-eslint packages to match TS 5",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-11-23T19:27:40+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/a2ae5ca82fca14a537f8490bafbe73fae61f8ade"
+  },
+  {
+    "sha": "dae0da771eb3609fb6138650d6526d664957dcdf",
+    "message": "Merge pull request #4623 from reduxjs/feature/5.0-tooling-updates",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2023-11-23T19:11:41+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/dae0da771eb3609fb6138650d6526d664957dcdf"
+  },
+  {
+    "sha": "2b7af71b8a4735292a691fd215e91a28f63e669c",
+    "message": "Use actual attw CLI and handle Node18 + CRA4",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-11-23T19:06:16+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/2b7af71b8a4735292a691fd215e91a28f63e669c"
+  },
+  {
+    "sha": "c609eb75ee6de1af127785f16c49fd6d3f14f033",
+    "message": "Reformat typetests to handle mismatched TS 4.x/5.x  error locations",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-11-23T18:55:36+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/c609eb75ee6de1af127785f16c49fd6d3f14f033"
+  },
+  {
+    "sha": "9501bc4085537e032c82ad422184f13332b80cc5",
+    "message": "Add missing error message",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-11-23T18:41:20+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/9501bc4085537e032c82ad422184f13332b80cc5"
+  },
+  {
+    "sha": "c2abb27cbe9db320da81fcfde34dfe1a7b508ee6",
+    "message": "Use Node 18 in tests and update TS targets",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-11-23T18:41:06+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/c2abb27cbe9db320da81fcfde34dfe1a7b508ee6"
+  },
+  {
+    "sha": "1437fcf2a0a6e35d8784a373fedad407e2d4aa1c",
+    "message": "Bump build tooling versions",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-11-23T18:40:53+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/1437fcf2a0a6e35d8784a373fedad407e2d4aa1c"
+  },
+  {
+    "sha": "c9e06506f88926e252daf5275495eba0c04bf8e3",
+    "message": "Merge pull request #4621 from reduxjs:export-ipo\n\nexport isPlainObject",
+    "author": "EskiMojo14",
+    "committer": "web-flow",
+    "date": "2023-11-20T15:55:01+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/c9e06506f88926e252daf5275495eba0c04bf8e3"
+  },
+  {
+    "sha": "4cdafb6ddbeaae8cb6ec25b10e0f979a428f27b5",
+    "message": "export isPlainObject",
+    "author": "EskiMojo14",
+    "committer": "EskiMojo14",
+    "date": "2023-11-20T15:47:27+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/4cdafb6ddbeaae8cb6ec25b10e0f979a428f27b5"
+  },
+  {
+    "sha": "85d7f27a0f017c80798207b5e799899078a90ca0",
+    "message": "Merge pull request #4620 from reduxjs/is-action-predicate\n\nAdd isAction type predicate",
+    "author": "EskiMojo14",
+    "committer": "web-flow",
+    "date": "2023-11-20T15:35:48+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/85d7f27a0f017c80798207b5e799899078a90ca0"
+  },
+  {
+    "sha": "d44a074b6ac1f6626d11fdeffea782cb52e6007a",
+    "message": "use internal import",
+    "author": "EskiMojo14",
+    "committer": "EskiMojo14",
+    "date": "2023-11-20T15:33:47+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/d44a074b6ac1f6626d11fdeffea782cb52e6007a"
+  },
+  {
+    "sha": "7859c01b4c922e1b7b171561f91a1d605a7f8d94",
+    "message": "tests",
+    "author": "EskiMojo14",
+    "committer": "EskiMojo14",
+    "date": "2023-11-20T15:33:16+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/7859c01b4c922e1b7b171561f91a1d605a7f8d94"
+  },
+  {
+    "sha": "847264253ec4efd0227428e852b3a2eb12fb07d7",
+    "message": "Add isAction type predicate",
+    "author": "EskiMojo14",
+    "committer": "EskiMojo14",
+    "date": "2023-11-20T15:28:59+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/847264253ec4efd0227428e852b3a2eb12fb07d7"
+  },
+  {
+    "sha": "6804e81454aaa77e7d0dfcf3902055a88733aaf6",
+    "message": "Release 5.0.0-rc.0",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-11-16T03:57:27+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/6804e81454aaa77e7d0dfcf3902055a88733aaf6"
+  },
+  {
+    "sha": "06f75a36ba02be8494c90ccba384efe599a115cf",
+    "message": "Fix formatting",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-11-16T03:55:35+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/06f75a36ba02be8494c90ccba384efe599a115cf"
+  },
+  {
+    "sha": "dc78f6f0e4d967f05bcb3dbbf999c87fe6efcd28",
+    "message": "Update part-5-async-logic.md (#4617)\n\nHighlight next line as {renderedPosts} in example changes to {content} for the reader following along.",
+    "author": "kalyncoose",
+    "committer": "web-flow",
+    "date": "2023-11-15T14:35:05+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/dc78f6f0e4d967f05bcb3dbbf999c87fe6efcd28"
+  },
+  {
+    "sha": "3d80cd25ebffed1ee184935089d2cfdb9e09d373",
+    "message": "Merge pull request #4606 from koechkevin/patch-1\n\nUpdate ConfiguringYourStore.md",
+    "author": "EskiMojo14",
+    "committer": "web-flow",
+    "date": "2023-11-07T10:00:21+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/3d80cd25ebffed1ee184935089d2cfdb9e09d373"
+  },
+  {
+    "sha": "81f62d04729068dd83223a02fc2def8b6bf40ced",
+    "message": "Update ConfiguringYourStore.md\n\nUpdate documentation to use `getDefaultMiddleware().prepend(loggerMiddleware)`",
+    "author": "koechkevin",
+    "committer": "web-flow",
+    "date": "2023-11-07T07:30:19+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/81f62d04729068dd83223a02fc2def8b6bf40ced"
+  },
+  {
+    "sha": "140e8137f3651e5631271d1e85ab64e7e4dd971f",
+    "message": "Merge pull request #4613 from jason102/patch-1",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2023-11-02T20:43:00+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/140e8137f3651e5631271d1e85ab64e7e4dd971f"
+  },
+  {
+    "sha": "c125c1552b66a662e96d409b2df6919b3a6d0d57",
+    "message": "Update videos.md\n\nChanged TypeSCript to TypeScript at the bottom for the testing section.",
+    "author": "jason102",
+    "committer": "web-flow",
+    "date": "2023-11-02T20:27:01+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/c125c1552b66a662e96d409b2df6919b3a6d0d57"
+  },
+  {
+    "sha": "c30e6c9b20787af6c725e669fbb7a3263f6f8445",
+    "message": "Merge pull request #4608 from reduxjs/pr/egghead-videos\n\nadd links to egghead RTK Query tutorial",
+    "author": "phryneas",
+    "committer": "web-flow",
+    "date": "2023-10-29T14:07:46+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/c30e6c9b20787af6c725e669fbb7a3263f6f8445"
+  },
+  {
+    "sha": "d9d8426419f76c620581ceca78e0654532ef84c8",
+    "message": "more whitespace",
+    "author": "phryneas",
+    "committer": "phryneas",
+    "date": "2023-10-28T17:11:21+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/d9d8426419f76c620581ceca78e0654532ef84c8"
+  },
+  {
+    "sha": "bbd29c4255dc29755caffeed9ff4f2d9404515c2",
+    "message": "line break",
+    "author": "phryneas",
+    "committer": "phryneas",
+    "date": "2023-10-28T17:09:22+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/bbd29c4255dc29755caffeed9ff4f2d9404515c2"
+  },
+  {
+    "sha": "a56b7288a996f16c396f039af2734d987d821854",
+    "message": "add links to egghead RTK Query tutorial",
+    "author": "phryneas",
+    "committer": "phryneas",
+    "date": "2023-10-28T17:00:22+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/a56b7288a996f16c396f039af2734d987d821854"
+  },
+  {
+    "sha": "8e58a32a78aba1e1bd8829e827a0c0b2c72d72e3",
+    "message": "Update docs to MSW 2.0 | rest import discontinued and replaced by http instead (#4607)",
+    "author": "Benluv",
+    "committer": "web-flow",
+    "date": "2023-10-23T16:10:25+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/8e58a32a78aba1e1bd8829e827a0c0b2c72d72e3"
+  },
+  {
+    "sha": "18598c92d702c27d4fd1ca62663645ac7f5d8eb9",
+    "message": "Update ConfiguringYourStore.md\n\nUpdate to use specialized `getDefaultMiddleware().prepend()` to correctly preserve the types of the middleware in Typescript.",
+    "author": "koechkevin",
+    "committer": "web-flow",
+    "date": "2023-10-21T05:32:18+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/18598c92d702c27d4fd1ca62663645ac7f5d8eb9"
+  },
+  {
+    "sha": "88e4f7eb66f812613217f217cb745700efb89ceb",
+    "message": "Update ConfiguringYourStore.md\n\n`getDefaultMiddleware` has been marked as deprecated.\r\n\r\nPrefer to use the callback notation for the middleware option in configureStore to access a pre-typed getDefaultMiddleware instead.",
+    "author": "koechkevin",
+    "committer": "web-flow",
+    "date": "2023-10-20T17:50:29+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/88e4f7eb66f812613217f217cb745700efb89ceb"
+  },
+  {
+    "sha": "fc00cae8e5574da485be3e7df5aa8e897e2db264",
+    "message": "one last one",
+    "author": "raulsanchez1024",
+    "committer": "raulsanchez1024",
+    "date": "2023-09-20T13:30:51+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/fc00cae8e5574da485be3e7df5aa8e897e2db264"
+  },
+  {
+    "sha": "f2202a3171ce4b215bfc88191da3d361b545cd4b",
+    "message": "a few missed imports",
+    "author": "raulsanchez1024",
+    "committer": "raulsanchez1024",
+    "date": "2023-09-20T13:25:04+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/f2202a3171ce4b215bfc88191da3d361b545cd4b"
+  },
+  {
+    "sha": "2b1a0a31a3e9975355ecf24330c08db967bae515",
+    "message": "try again",
+    "author": "raulsanchez1024",
+    "committer": "raulsanchez1024",
+    "date": "2023-09-20T13:19:51+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/2b1a0a31a3e9975355ecf24330c08db967bae515"
+  },
+  {
+    "sha": "9b8da0862be077f0afaf8fb96d9c11aef049412b",
+    "message": "oops",
+    "author": "raulsanchez1024",
+    "committer": "raulsanchez1024",
+    "date": "2023-09-20T13:16:36+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/9b8da0862be077f0afaf8fb96d9c11aef049412b"
+  },
+  {
+    "sha": "b24dd683231621cb7e61b2c1320984163adcde6f",
+    "message": "Merge branch 'master' into enable-prefer-type-only-imports",
+    "author": "raulsanchez1024",
+    "committer": "raulsanchez1024",
+    "date": "2023-09-20T13:02:58+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/b24dd683231621cb7e61b2c1320984163adcde6f"
+  },
+  {
+    "sha": "957aed6e23624113b4d0ff6d9f277f25fca90b38",
+    "message": "add missing highlight (#4598)",
+    "author": "in-in",
+    "committer": "web-flow",
+    "date": "2023-09-10T20:46:43+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/957aed6e23624113b4d0ff6d9f277f25fca90b38"
+  },
+  {
+    "sha": "1c087cbed7e927359f4a8e612edf9a0484b2d2d5",
+    "message": "Merge pull request #4589 from BarokDG/better-dark-theme-for-detailed-explanations",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2023-08-14T14:06:46+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/1c087cbed7e927359f4a8e612edf9a0484b2d2d5"
+  },
+  {
+    "sha": "42508c0e46eb3256b3b457bd285a0b6d12e2ca4f",
+    "message": "Add color property to 'code' css declaration",
+    "author": "BarokDG",
+    "committer": "BarokDG",
+    "date": "2023-08-14T08:54:07+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/42508c0e46eb3256b3b457bd285a0b6d12e2ca4f"
+  },
+  {
+    "sha": "80bda95d58f46fb5f6cbf6996ea87d1dcf58a602",
+    "message": "Update part-5-ui-and-react.md (#4574)\n\nCo-authored-by: Ben Durrant <ben.j.durrant@gmail.com>\r\nCo-authored-by: Tim Dorr <timdorr@users.noreply.github.com>",
+    "author": "Dwake5",
+    "committer": "web-flow",
+    "date": "2023-06-23T15:10:24+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/80bda95d58f46fb5f6cbf6996ea87d1dcf58a602"
+  },
+  {
+    "sha": "0581c212bd6515d5ecff4e2c5c28aa817b6b88a9",
+    "message": "Merge pull request #4572 from reduxjs/docs/remove-ga",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2023-06-22T01:15:27+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/0581c212bd6515d5ecff4e2c5c28aa817b6b88a9"
+  },
+  {
+    "sha": "496ab2522aec1aac3d8bf04f864c27f46f070680",
+    "message": "Remove GA",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-06-22T01:07:43+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/496ab2522aec1aac3d8bf04f864c27f46f070680"
+  },
+  {
+    "sha": "23abc19061849d16760bc01264cbccbe708f8b01",
+    "message": "Merge pull request #4571 from andreaevolo/fix-obsolete-cra-template-link-4570\n\nUpdated obsolete link that pointed to an old repo for cra-template-redux",
+    "author": "EskiMojo14",
+    "committer": "web-flow",
+    "date": "2023-06-21T19:23:11+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/23abc19061849d16760bc01264cbccbe708f8b01"
+  },
+  {
+    "sha": "15bca0fc02b3632ffca3f1f0c758e5aad86bdc44",
+    "message": "Updated obsolete link that pointed to an old repo for cra-template-redux.",
+    "author": "andreaevolo",
+    "committer": "andreaevolo",
+    "date": "2023-06-21T18:32:45+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/15bca0fc02b3632ffca3f1f0c758e5aad86bdc44"
+  },
+  {
+    "sha": "9233aa678d5fb3c8ee8d193aa250844713f2929b",
+    "message": "Merge pull request #4568 from reduxjs/pr/why-rtk-is-redux-today-seriously",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2023-06-20T17:30:18+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/9233aa678d5fb3c8ee8d193aa250844713f2929b"
+  },
+  {
+    "sha": "d285f555f13f79f21317c36ff104fab4df03b35f",
+    "message": "add comment to docs",
+    "author": "phryneas",
+    "committer": "phryneas",
+    "date": "2023-06-20T17:26:42+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/d285f555f13f79f21317c36ff104fab4df03b35f"
+  },
+  {
+    "sha": "2ba3ff10c3228e885999e63967304e2e92c472c6",
+    "message": "Merge pull request #4564 from jkazimierczak/docs_fix_dead_links\n\nfix: Fix invalid links to external websites",
+    "author": "EskiMojo14",
+    "committer": "web-flow",
+    "date": "2023-06-18T21:20:02+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/2ba3ff10c3228e885999e63967304e2e92c472c6"
+  },
+  {
+    "sha": "98d96fb93c2307f72dce90bf95e3878984d95e23",
+    "message": "Fix: Fix dead external links",
+    "author": "jkazimierczak",
+    "committer": "jkazimierczak",
+    "date": "2023-06-18T19:05:01+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/98d96fb93c2307f72dce90bf95e3878984d95e23"
+  },
+  {
+    "sha": "3a5b16558eaf2b0696686bf3be57a49da4eea154",
+    "message": "Merge pull request #4563 from reduxjs/docs/switch-umami",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2023-06-18T01:09:37+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/3a5b16558eaf2b0696686bf3be57a49da4eea154"
+  },
+  {
+    "sha": "83ebc6cb11bef7873a20146aa80ad85b8c0e882c",
+    "message": "Switch to Railway Umami instance",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-06-18T01:04:21+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/83ebc6cb11bef7873a20146aa80ad85b8c0e882c"
+  },
+  {
+    "sha": "010a6fb2b736e07259aa51d528cdbc02067a6d2f",
+    "message": "fix: example build and test (#4561)",
+    "author": "gengjiawen",
+    "committer": "web-flow",
+    "date": "2023-06-14T15:42:52+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/010a6fb2b736e07259aa51d528cdbc02067a6d2f"
+  },
+  {
+    "sha": "d9082448076e99e7a5e062aa71c53eacbd99cdcb",
+    "message": "Bump vite from 4.1.1 to 4.3.9 (#4556)\n\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "nickserv",
+    "committer": "web-flow",
+    "date": "2023-06-09T02:05:34+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/d9082448076e99e7a5e062aa71c53eacbd99cdcb"
+  },
+  {
+    "sha": "873f60092236259cd9a222bf3744901cf59608b8",
+    "message": "Merge pull request #4557 from jmalk/patch-2",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2023-06-08T15:38:18+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/873f60092236259cd9a222bf3744901cf59608b8"
+  },
+  {
+    "sha": "e5ca7e3a79fd7505d243bafd429be6353b94ae41",
+    "message": "Fix name of MSW",
+    "author": "jmalk",
+    "committer": "web-flow",
+    "date": "2023-06-08T15:19:55+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/e5ca7e3a79fd7505d243bafd429be6353b94ae41"
+  },
+  {
+    "sha": "c2b9785fa78ad234c4116cf189877dbab38e7bac",
+    "message": "Fix example in why-rtk-is-redux-today.md (#4555)",
+    "author": "someden",
+    "committer": "web-flow",
+    "date": "2023-06-07T15:16:04+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/c2b9785fa78ad234c4116cf189877dbab38e7bac"
+  },
+  {
+    "sha": "4a6d2fb227ba119d3498a43fab8f53fe008be64c",
+    "message": "Release 5.0.0-beta.0",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-05-30T19:05:58+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/4a6d2fb227ba119d3498a43fab8f53fe008be64c"
+  },
+  {
+    "sha": "5a9d19b219a6d915754f263c9c79b8176818f2b7",
+    "message": "Merge pull request #4520 from EskiMojo14/unknown-action",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2023-05-30T15:43:05+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/5a9d19b219a6d915754f263c9c79b8176818f2b7"
+  },
+  {
+    "sha": "6dddd24a2b2e58f82b4479f83d6d3a6790e64326",
+    "message": "Merge pull request #4551 from zignis/patch-1",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2023-05-22T14:27:20+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/6dddd24a2b2e58f82b4479f83d6d3a6790e64326"
+  },
+  {
+    "sha": "aafb6219d6ff5b7b30753c63447c6a1940343ac7",
+    "message": "Update Installation.md",
+    "author": "zignis",
+    "committer": "web-flow",
+    "date": "2023-05-22T13:16:50+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/aafb6219d6ff5b7b30753c63447c6a1940343ac7"
+  },
+  {
+    "sha": "30cf5a5f926786a572821d592549d7794a54db33",
+    "message": "Update Installation.md",
+    "author": "zignis",
+    "committer": "web-flow",
+    "date": "2023-05-22T13:08:09+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/30cf5a5f926786a572821d592549d7794a54db33"
+  },
+  {
+    "sha": "e924eea7ba8b5a20a24952a77396938486fd0ae1",
+    "message": "Merge pull request #4550 from reduxjs/feature/docs-umami",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2023-05-21T16:43:22+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/e924eea7ba8b5a20a24952a77396938486fd0ae1"
+  },
+  {
+    "sha": "f911af2e4f3128e655714ad70c16d2ff46647697",
+    "message": "Configure Docusaurus Umami plugin",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-05-21T16:31:29+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/f911af2e4f3128e655714ad70c16d2ff46647697"
+  },
+  {
+    "sha": "6d283e13609ee56cd09f0fa4e2cfae4926b1ba5a",
+    "message": "Add Docusaurus Umami plugin",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-05-21T16:31:18+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/6d283e13609ee56cd09f0fa4e2cfae4926b1ba5a"
+  },
+  {
+    "sha": "ee9b344405bd936e3482ab29e6b9b5a75ec451de",
+    "message": "Added spaces on both sides of the dash (#4549)",
+    "author": "Mifaresss",
+    "committer": "web-flow",
+    "date": "2023-05-20T19:16:14+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/ee9b344405bd936e3482ab29e6b9b5a75ec451de"
+  },
+  {
+    "sha": "61515daf7f787798ff4d558bfcb3bbcb7bce43b2",
+    "message": "update comment with TS issue",
+    "author": null,
+    "committer": null,
+    "date": "2023-05-16T21:34:44+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/61515daf7f787798ff4d558bfcb3bbcb7bce43b2"
+  },
+  {
+    "sha": "5c518a66686f106e1b8322fad9bc6a3729bb3668",
+    "message": "add comment explaining why Action needs to be a type alias",
+    "author": null,
+    "committer": null,
+    "date": "2023-05-16T13:08:58+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/5c518a66686f106e1b8322fad9bc6a3729bb3668"
+  },
+  {
+    "sha": "20631993c1c68ce398e9b0d8a9326f17db042c6f",
+    "message": "action needs to be a type not interface",
+    "author": null,
+    "committer": null,
+    "date": "2023-05-16T12:16:06+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/20631993c1c68ce398e9b0d8a9326f17db042c6f"
+  },
+  {
+    "sha": "687e2fe771c71d9e05f5395041ee5b734cc8c884",
+    "message": "\"fix\" type",
+    "author": null,
+    "committer": null,
+    "date": "2023-05-16T10:36:44+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/687e2fe771c71d9e05f5395041ee5b734cc8c884"
+  },
+  {
+    "sha": "8c0d688cd67895ff7079543ab6499564332cf988",
+    "message": "Merge branch 'master' into unknown-action",
+    "author": null,
+    "committer": null,
+    "date": "2023-05-16T10:22:05+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/8c0d688cd67895ff7079543ab6499564332cf988"
+  },
+  {
+    "sha": "5076b4f87a3a7dd9200a64f5c6d278f50572bfc0",
+    "message": "Release 5.0.0-alpha.6",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-05-14T22:57:34+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/5076b4f87a3a7dd9200a64f5c6d278f50572bfc0"
+  },
+  {
+    "sha": "9813d3c4691943ab7efdba332a395d42467e3891",
+    "message": "Fix formatting",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-05-14T22:52:34+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/9813d3c4691943ab7efdba332a395d42467e3891"
+  },
+  {
+    "sha": "eaa0ffc003d28cf01e8f56158f95c5b2b4c513d0",
+    "message": "Merge pull request #4544 from EskiMojo14/string-action-type",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2023-05-09T15:31:53+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/eaa0ffc003d28cf01e8f56158f95c5b2b4c513d0"
+  },
+  {
+    "sha": "2952422832931f8d4bcbb7e441ff80c855b2134e",
+    "message": "Update some docs",
+    "author": "EskiMojo14",
+    "committer": "EskiMojo14",
+    "date": "2023-05-09T00:00:21+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/2952422832931f8d4bcbb7e441ff80c855b2134e"
+  },
+  {
+    "sha": "87b34913a6b433486e5ad36579a4fa5749b9393a",
+    "message": "Merge branch 'master' into string-action-type",
+    "author": "EskiMojo14",
+    "committer": "EskiMojo14",
+    "date": "2023-05-08T23:26:55+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/87b34913a6b433486e5ad36579a4fa5749b9393a"
+  },
+  {
+    "sha": "48ef0f4b2bae344a6e4eb084bde77ec1c17e14ad",
+    "message": "Merge pull request #4545 from EskiMojo14/ts-test-4.7\n\nChange TS tests to only be 4.7 onwards",
+    "author": "EskiMojo14",
+    "committer": "web-flow",
+    "date": "2023-05-08T23:26:30+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/48ef0f4b2bae344a6e4eb084bde77ec1c17e14ad"
+  },
+  {
+    "sha": "841f58145a65d622687a67d194598947b4d2a27a",
+    "message": "Change TS tests to only be 4.7 onwards",
+    "author": "EskiMojo14",
+    "committer": "EskiMojo14",
+    "date": "2023-05-08T23:19:42+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/841f58145a65d622687a67d194598947b4d2a27a"
+  },
+  {
+    "sha": "937792dccd458c67b9682c8a5158babee2e8a37c",
+    "message": "include value in message",
+    "author": "EskiMojo14",
+    "committer": "EskiMojo14",
+    "date": "2023-05-08T21:59:47+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/937792dccd458c67b9682c8a5158babee2e8a37c"
+  },
+  {
+    "sha": "1ff7eddba5df08e937c45ac24b7b437b742c773c",
+    "message": "throw error if action type is not string",
+    "author": "EskiMojo14",
+    "committer": "EskiMojo14",
+    "date": "2023-05-08T21:34:38+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/1ff7eddba5df08e937c45ac24b7b437b742c773c"
+  },
+  {
+    "sha": "043da889735891d1e07092be4aedc19de8a90ed5",
+    "message": "rm unused expect error",
+    "author": null,
+    "committer": null,
+    "date": "2023-05-05T18:55:27+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/043da889735891d1e07092be4aedc19de8a90ed5"
+  },
+  {
+    "sha": "fdf106f02082c0d2873f47a2e094de36eadd2e7d",
+    "message": "Merge branch 'master' into unknown-action",
+    "author": null,
+    "committer": null,
+    "date": "2023-05-05T18:22:44+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/fdf106f02082c0d2873f47a2e094de36eadd2e7d"
+  },
+  {
+    "sha": "8de053995a43cc377cff6f5e5f343f60732e71c1",
+    "message": "add export to typescript tutorial (#4542)",
+    "author": "yourcasualdev",
+    "committer": "web-flow",
+    "date": "2023-05-04T18:15:18+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/8de053995a43cc377cff6f5e5f343f60732e71c1"
+  },
+  {
+    "sha": "e4470bf4004375d3c2aa0d22f7c04edbd75beca9",
+    "message": "Merge pull request #4537 from reduxjs/docs/modernize-installation-steps",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2023-05-01T02:24:19+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/e4470bf4004375d3c2aa0d22f7c04edbd75beca9"
+  },
+  {
+    "sha": "d36e7f4733171b8d8f22194bf8243c266b10f496",
+    "message": "Update installation steps to point to modern templates",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-04-30T16:37:37+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/d36e7f4733171b8d8f22194bf8243c266b10f496"
+  },
+  {
+    "sha": "eb36f192aeafbe97c0227ae77b5ccc3d700bd2b9",
+    "message": "fix: outdated links (#4536)",
+    "author": "MahendraBishnoi29",
+    "committer": "web-flow",
+    "date": "2023-04-30T22:35:47+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/eb36f192aeafbe97c0227ae77b5ccc3d700bd2b9"
+  },
+  {
+    "sha": "8d6054e1b49d6acd03621649977972cfa6e5542e",
+    "message": "Merge pull request #4534 from MahendraBishnoi29/patch-5",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2023-04-28T03:17:31+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/8d6054e1b49d6acd03621649977972cfa6e5542e"
+  },
+  {
+    "sha": "f3695e896c49d04f5a6bb7f0932f4c7e77b04287",
+    "message": "fix outdated links",
+    "author": "MahendraBishnoi29",
+    "committer": "web-flow",
+    "date": "2023-04-28T02:28:11+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/f3695e896c49d04f5a6bb7f0932f4c7e77b04287"
+  },
+  {
+    "sha": "a814eb1721b86f6c8c0e870538c1cbe86179ab49",
+    "message": "Merge pull request #4533 from MahendraBishnoi29/patch-4",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2023-04-27T14:47:49+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/a814eb1721b86f6c8c0e870538c1cbe86179ab49"
+  },
+  {
+    "sha": "640742f564f3df37345ff2ef6471428f50aa48fc",
+    "message": "update react.memo link",
+    "author": "MahendraBishnoi29",
+    "committer": "web-flow",
+    "date": "2023-04-27T05:21:46+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/640742f564f3df37345ff2ef6471428f50aa48fc"
+  },
+  {
+    "sha": "1d0e692e5e9c6c030523791b107ca536ca2823fd",
+    "message": "Merge pull request #4530 from MahendraBishnoi29/patch-4",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2023-04-25T18:26:19+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/1d0e692e5e9c6c030523791b107ca536ca2823fd"
+  },
+  {
+    "sha": "785fc8b9491357ac7fdd80002dcc8847c016428e",
+    "message": "made suggested changes",
+    "author": "MahendraBishnoi29",
+    "committer": "web-flow",
+    "date": "2023-04-25T17:36:07+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/785fc8b9491357ac7fdd80002dcc8847c016428e"
+  },
+  {
+    "sha": "662f1ed1067847b920db2f21454c426fb285a979",
+    "message": "Merge pull request #4532 from jimhigson/patch-1",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2023-04-25T14:21:06+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/662f1ed1067847b920db2f21454c426fb285a979"
+  },
+  {
+    "sha": "34308acd38fa1d38495cb1a1dc89401de9fb1899",
+    "message": "Merge pull request #4531 from MahendraBishnoi29/patch-5",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2023-04-25T14:20:44+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/34308acd38fa1d38495cb1a1dc89401de9fb1899"
+  },
+  {
+    "sha": "378c92766e536ca5241a6130febf8b9daffccbcc",
+    "message": "Fix missing call to `getDefaultMiddleware`\n\n`getDefaultMiddleware.prepend` is invalid\r\n`getDefaultMiddleware().prepend` is ok",
+    "author": "jimhigson",
+    "committer": "web-flow",
+    "date": "2023-04-25T14:08:26+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/378c92766e536ca5241a6130febf8b9daffccbcc"
+  },
+  {
+    "sha": "9944978b3ea684caf6383cc0e1a69729ad0b4238",
+    "message": "update React Fragment link",
+    "author": "MahendraBishnoi29",
+    "committer": "web-flow",
+    "date": "2023-04-25T09:24:54+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/9944978b3ea684caf6383cc0e1a69729ad0b4238"
+  },
+  {
+    "sha": "b951537de944539df9e9526be0429234dc2b7aad",
+    "message": "update thunk link",
+    "author": "MahendraBishnoi29",
+    "committer": "web-flow",
+    "date": "2023-04-25T09:15:14+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/b951537de944539df9e9526be0429234dc2b7aad"
+  },
+  {
+    "sha": "8782a6e8321cb97ce0e21f77874b360593f4363c",
+    "message": "update tutorial link HTML & CSS url (#4528)",
+    "author": "elam-scottlogic",
+    "committer": "web-flow",
+    "date": "2023-04-24T16:30:32+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/8782a6e8321cb97ce0e21f77874b360593f4363c"
+  },
+  {
+    "sha": "30635355a0f4fb6783420273f8d09c0893d52424",
+    "message": "Merge pull request #4498 from dbartholomae/add_Writing_Custom_Middleware_to_docs\n\nFixes https://github.com/reduxjs/redux/issues/4472",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2023-04-23T12:30:55+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/30635355a0f4fb6783420273f8d09c0893d52424"
+  },
+  {
+    "sha": "7516da23f50081221482a081d54e211235d5bf80",
+    "message": "add separate link for `props` (#4526)",
+    "author": "MahendraBishnoi29",
+    "committer": "web-flow",
+    "date": "2023-04-22T15:07:50+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/7516da23f50081221482a081d54e211235d5bf80"
+  },
+  {
+    "sha": "f9916ad9d0549e9767065dd848033d11e9c84e77",
+    "message": "update links to latest react docs (#4524)",
+    "author": "MahendraBishnoi29",
+    "committer": "web-flow",
+    "date": "2023-04-19T16:50:28+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/f9916ad9d0549e9767065dd848033d11e9c84e77"
+  },
+  {
+    "sha": "a756061b65619a28f156c36377d8b93ae96a36e1",
+    "message": "Merge pull request #4522 from MahendraBishnoi29/patch-3",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2023-04-18T14:14:53+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/a756061b65619a28f156c36377d8b93ae96a36e1"
+  },
+  {
+    "sha": "6275fca0cb43706d6ea6cd7e7ca132780220c865",
+    "message": "fix link",
+    "author": "MahendraBishnoi29",
+    "committer": "web-flow",
+    "date": "2023-04-18T11:14:43+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/6275fca0cb43706d6ea6cd7e7ca132780220c865"
+  },
+  {
+    "sha": "517bb331b457201532af9feb298b486aeacae26b",
+    "message": "update JSX link to latest react docs",
+    "author": "MahendraBishnoi29",
+    "committer": "web-flow",
+    "date": "2023-04-18T11:08:03+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/517bb331b457201532af9feb298b486aeacae26b"
+  },
+  {
+    "sha": "2d587b95485a18c294479364f28eee929a84e3e2",
+    "message": "Merge branch 'master' into unknown-action",
+    "author": "EskiMojo14",
+    "committer": "EskiMojo14",
+    "date": "2023-04-16T21:59:26+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/2d587b95485a18c294479364f28eee929a84e3e2"
+  },
+  {
+    "sha": "b05e43256ec2bed86e1180be978b41313cf6529d",
+    "message": "Release 5.0.0-alpha.5",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-04-16T19:35:49+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/b05e43256ec2bed86e1180be978b41313cf6529d"
+  },
+  {
+    "sha": "d8926bc303eb77c24b599a5a9f2b2de03e52861e",
+    "message": "Merge pull request #4519 from EskiMojo14/mw-action-unknown\n\nfixes undefined",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2023-04-16T19:20:00+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/d8926bc303eb77c24b599a5a9f2b2de03e52861e"
+  },
+  {
+    "sha": "6add8a293c022cd933971407f91de82e07c1cd94",
+    "message": "Merge pull request #4491 from Methuselah96/preloaded-state-generic-4",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2023-04-16T19:18:00+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/6add8a293c022cd933971407f91de82e07c1cd94"
+  },
+  {
+    "sha": "3f965176d6aaafe38dfc428ff4f90bc6b7a17a91",
+    "message": "Merge pull request #4489 from Methuselah96/tests-typecheck",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2023-04-16T19:16:34+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/3f965176d6aaafe38dfc428ff4f90bc6b7a17a91"
+  },
+  {
+    "sha": "6714d1278a8e29501d84e81b69417da7c0924662",
+    "message": "Use 5.0",
+    "author": "Methuselah96",
+    "committer": "web-flow",
+    "date": "2023-04-16T19:02:32+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/6714d1278a8e29501d84e81b69417da7c0924662"
+  },
+  {
+    "sha": "d4ff42698cbf86afd443b1766b7a4718d762d242",
+    "message": "Merge branch 'master' into tests-typecheck",
+    "author": "Methuselah96",
+    "committer": "web-flow",
+    "date": "2023-04-16T18:57:10+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/d4ff42698cbf86afd443b1766b7a4718d762d242"
+  },
+  {
+    "sha": "fe3d667990d0f0b4cb63c077f8d8b9d7a2e1a3cd",
+    "message": "default dispatch to unknownaction",
+    "author": "EskiMojo14",
+    "committer": "EskiMojo14",
+    "date": "2023-04-16T14:12:21+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/fe3d667990d0f0b4cb63c077f8d8b9d7a2e1a3cd"
+  },
+  {
+    "sha": "985fdefdeb1bc5cf09b5dbd81f291bfec101e296",
+    "message": "make Action a type",
+    "author": "EskiMojo14",
+    "committer": "EskiMojo14",
+    "date": "2023-04-16T13:42:21+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/985fdefdeb1bc5cf09b5dbd81f291bfec101e296"
+  },
+  {
+    "sha": "456cc345d8ffdde5d798f8509909eb58357ae23c",
+    "message": "Encourage use of Action or UnknownAction instead of AnyAction",
+    "author": "EskiMojo14",
+    "committer": "EskiMojo14",
+    "date": "2023-04-16T00:21:25+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/456cc345d8ffdde5d798f8509909eb58357ae23c"
+  },
+  {
+    "sha": "cbde7c9b7ea3c9fe16d4587858093e3364104e37",
+    "message": "Merge branch 'mw-action-unknown' into unknown-action",
+    "author": "EskiMojo14",
+    "committer": "EskiMojo14",
+    "date": "2023-04-15T23:32:43+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/cbde7c9b7ea3c9fe16d4587858093e3364104e37"
+  },
+  {
+    "sha": "0693e5e8dad2daf3de33515db414c7e9733c55cb",
+    "message": "more type fixes",
+    "author": null,
+    "committer": null,
+    "date": "2023-04-11T17:23:37+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/0693e5e8dad2daf3de33515db414c7e9733c55cb"
+  },
+  {
+    "sha": "3f9631aab85263f1bca9150135fff8870ff145b3",
+    "message": "fix type tests - make next unknown function",
+    "author": null,
+    "committer": null,
+    "date": "2023-04-11T17:12:54+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/3f9631aab85263f1bca9150135fff8870ff145b3"
+  },
+  {
+    "sha": "3b79b52a9b6dba2a670ce9d7bbd0029a0732cf72",
+    "message": "type action as unknown",
+    "author": null,
+    "committer": null,
+    "date": "2023-04-11T17:00:38+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/3b79b52a9b6dba2a670ce9d7bbd0029a0732cf72"
+  },
+  {
+    "sha": "461b0932cf66112105df862d7c018e7488f9f486",
+    "message": "Update workflow badge (#4517)",
+    "author": "sh-cho",
+    "committer": "web-flow",
+    "date": "2023-04-10T13:51:53+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/461b0932cf66112105df862d7c018e7488f9f486"
+  },
+  {
+    "sha": "ee9d8fcff2737ed677cb45a493b16f84b20248c5",
+    "message": "Merge pull request #4516 from MahendraBishnoi29/patch-1",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2023-04-06T14:39:19+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/ee9d8fcff2737ed677cb45a493b16f84b20248c5"
+  },
+  {
+    "sha": "3832c094defeb071784e58fdaba08ca6081020dc",
+    "message": "update link to latest react docs",
+    "author": "MahendraBishnoi29",
+    "committer": "web-flow",
+    "date": "2023-04-06T11:48:41+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/3832c094defeb071784e58fdaba08ca6081020dc"
+  },
+  {
+    "sha": "ecdc7ef3695f27deb7657f3804d9f7d190a80a82",
+    "message": "Release 5.0.0-alpha.4",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-04-03T03:17:38+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/ecdc7ef3695f27deb7657f3804d9f7d190a80a82"
+  },
+  {
+    "sha": "ad5942c033a6614b3831bdeddd1c4e780e49414a",
+    "message": "Merge pull request #4512 from reduxjs/feature/more-webpack4-compat",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2023-04-03T03:08:44+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/ad5942c033a6614b3831bdeddd1c4e780e49414a"
+  },
+  {
+    "sha": "6a2bd5f43f6429f8273c7d7104a45ac0f585843d",
+    "message": "Output a separate \"legacy ESM\" artifact for Webpack 4",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-04-03T02:53:53+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/6a2bd5f43f6429f8273c7d7104a45ac0f585843d"
+  },
+  {
+    "sha": "b1dffb5bdb36bdbd2929e1b7125fc221f930e4cb",
+    "message": "Remove Rollup and most Babel packages",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-04-03T02:37:49+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/b1dffb5bdb36bdbd2929e1b7125fc221f930e4cb"
+  },
+  {
+    "sha": "cdc32026a97d38e1a9ec68d4f42ae84af1abb7e0",
+    "message": "Release 5.0.0-alpha.3",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-04-03T00:39:06+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/cdc32026a97d38e1a9ec68d4f42ae84af1abb7e0"
+  },
+  {
+    "sha": "e553648c5b0fd0456a2cd7cbc2c7cdb2b292f342",
+    "message": "Fix formatting",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-04-03T00:37:50+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/e553648c5b0fd0456a2cd7cbc2c7cdb2b292f342"
+  },
+  {
+    "sha": "aff00c9f06ff572062780f20cc8ab165fd228c37",
+    "message": "Merge pull request #4511 from reduxjs/feature/build-esm-fixes",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2023-04-03T00:33:50+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/aff00c9f06ff572062780f20cc8ab165fd228c37"
+  },
+  {
+    "sha": "19257f536b8ee2b802920b511ba574fcd1eb9800",
+    "message": "Test Redux published artifact in example build environments",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-04-03T00:16:59+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/19257f536b8ee2b802920b511ba574fcd1eb9800"
+  },
+  {
+    "sha": "2a34af8cc68166c063a61df3209ab2dba0dc13ae",
+    "message": "Use tsup to build package",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-04-03T00:14:25+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/2a34af8cc68166c063a61df3209ab2dba0dc13ae"
+  },
+  {
+    "sha": "7b9b0e9dd688d4624bf3cd05f9cf5b9983a4a59b",
+    "message": "Make side-effectful $$observable import a bit clearer",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-04-03T00:10:34+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/7b9b0e9dd688d4624bf3cd05f9cf5b9983a4a59b"
+  },
+  {
+    "sha": "8fa0ea7a901872d7c11dd98cd2ae97820e80d797",
+    "message": "Use named export for `formatProdErrorMessage`",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-04-03T00:10:06+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/8fa0ea7a901872d7c11dd98cd2ae97820e80d797"
+  },
+  {
+    "sha": "9c91a3ce36c235a04219fc5e6413355c55c98d2a",
+    "message": "Add tsup",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-04-03T00:09:44+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/9c91a3ce36c235a04219fc5e6413355c55c98d2a"
+  },
+  {
+    "sha": "d4c651c09eac6d3beb2fb3c56f93da90f2da8778",
+    "message": "Replace standard patterns for middleware with concrete examples",
+    "author": "dbartholomae",
+    "committer": "dbartholomae",
+    "date": "2023-04-02T09:12:29+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/d4c651c09eac6d3beb2fb3c56f93da90f2da8778"
+  },
+  {
+    "sha": "ac804a58126d778e19e830ad7a7732bd6b57437d",
+    "message": "Add PreloadedState generic",
+    "author": "Methuselah96",
+    "committer": "Methuselah96",
+    "date": "2023-03-26T22:19:09+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/ac804a58126d778e19e830ad7a7732bd6b57437d"
+  },
+  {
+    "sha": "36d2aef03e168d3f99f826857e1a56151b43ba2d",
+    "message": "Merge pull request #4507 from remarkablemark/patch-1",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2023-03-24T00:13:46+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/36d2aef03e168d3f99f826857e1a56151b43ba2d"
+  },
+  {
+    "sha": "b1a1027688fab30341b9cbe530c4857290f44f19",
+    "message": "docs: fix migrating-to-modern-redux.mdx",
+    "author": "remarkablemark",
+    "committer": "web-flow",
+    "date": "2023-03-23T19:35:28+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/b1a1027688fab30341b9cbe530c4857290f44f19"
+  },
+  {
+    "sha": "1133bd81849677e8b1c5619eb0d4721750f5fca3",
+    "message": "Merge pull request #4504 from ptim/patch-1",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2023-03-12T02:23:02+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/1133bd81849677e8b1c5619eb0d4721750f5fca3"
+  },
+  {
+    "sha": "dcedfa80b7fbcf28528eafb58a1a79a5e60db95c",
+    "message": "Update side-effects-approaches.mdx\n\nFix missing word (grammar)\r\n\r\nWas: \r\n\r\n> Since RxJS is a framework-agnostic library, observable users point to the fact that you can reuse knowledge of how to use it **_across different as_** a major selling point.\r\n\r\nPropose: \r\n\r\n> Since RxJS is a framework-agnostic library, observable users point to the fact that you can reuse knowledge of how to use it across different platforms as a major selling point.",
+    "author": "ptim",
+    "committer": "web-flow",
+    "date": "2023-03-12T00:08:38+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/dcedfa80b7fbcf28528eafb58a1a79a5e60db95c"
+  },
+  {
+    "sha": "223a5c0994f4e1a45db030d6da2c49702b70a5c7",
+    "message": "docs: fixes typo (#4503)\n\n* docs: fixes typo in essentials rtk query guide\n\n* docs: fixes typo in essentials rtk query guide",
+    "author": "tiwariaditya15",
+    "committer": "web-flow",
+    "date": "2023-03-11T17:15:34+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/223a5c0994f4e1a45db030d6da2c49702b70a5c7"
+  },
+  {
+    "sha": "13f39c6e2dac26b4eb201323032a4e1fc2d2265a",
+    "message": "docs: fixes typo in essentials rtk query guide (#4501)",
+    "author": "tiwariaditya15",
+    "committer": "web-flow",
+    "date": "2023-03-11T15:29:13+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/13f39c6e2dac26b4eb201323032a4e1fc2d2265a"
+  },
+  {
+    "sha": "f4c15111b0457c28065268c1032115a1e371febf",
+    "message": "fix: typo in introduction docs (#4500)",
+    "author": "idpbond",
+    "committer": "web-flow",
+    "date": "2023-03-09T04:43:18+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/f4c15111b0457c28065268c1032115a1e371febf"
+  },
+  {
+    "sha": "a68f67afb1b0c2dec3623d0ef7a5aac90d458859",
+    "message": "Use RTK Query convention for commit type examples",
+    "author": "dbartholomae",
+    "committer": "web-flow",
+    "date": "2023-03-09T03:55:29+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/a68f67afb1b0c2dec3623d0ef7a5aac90d458859"
+  },
+  {
+    "sha": "d18a1138535d93a3b0b9ab8f8914874e849b07fc",
+    "message": "Add third use case for middleware",
+    "author": "dbartholomae",
+    "committer": "web-flow",
+    "date": "2023-03-09T03:55:01+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/d18a1138535d93a3b0b9ab8f8914874e849b07fc"
+  },
+  {
+    "sha": "a7fbac048fd318bf8b626acaee6dfabb1b5dd22d",
+    "message": "Fix wording\n\nCo-authored-by: Mark Erikson <mark@isquaredsoftware.com>",
+    "author": "dbartholomae",
+    "committer": "web-flow",
+    "date": "2023-03-09T03:52:21+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/a7fbac048fd318bf8b626acaee6dfabb1b5dd22d"
+  },
+  {
+    "sha": "96eb22bbf4442bd9af93e0d05f3a3684cfeac675",
+    "message": "Fix typo\n\nCo-authored-by: Mark Erikson <mark@isquaredsoftware.com>",
+    "author": "dbartholomae",
+    "committer": "web-flow",
+    "date": "2023-03-09T03:50:20+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/96eb22bbf4442bd9af93e0d05f3a3684cfeac675"
+  },
+  {
+    "sha": "9bca47adee8b10426e8ac87a74ec99e93b7c6e8e",
+    "message": "Fix typos\n\nCo-authored-by: Mark Erikson <mark@isquaredsoftware.com>",
+    "author": "dbartholomae",
+    "committer": "web-flow",
+    "date": "2023-03-09T03:50:07+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/9bca47adee8b10426e8ac87a74ec99e93b7c6e8e"
+  },
+  {
+    "sha": "b7d3c9d81b2155d3af0dff7151e193c3147dda19",
+    "message": "Clear up wording\n\nCo-authored-by: Mark Erikson <mark@isquaredsoftware.com>",
+    "author": "dbartholomae",
+    "committer": "web-flow",
+    "date": "2023-03-09T03:49:47+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/b7d3c9d81b2155d3af0dff7151e193c3147dda19"
+  },
+  {
+    "sha": "303cbed7a0b4b8c5c5e0419137fe394cd925f14b",
+    "message": "Fix typos\n\nCo-authored-by: Mark Erikson <mark@isquaredsoftware.com>",
+    "author": "dbartholomae",
+    "committer": "web-flow",
+    "date": "2023-03-09T03:49:07+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/303cbed7a0b4b8c5c5e0419137fe394cd925f14b"
+  },
+  {
+    "sha": "891925ac8628c63626cc133fde885ff1117b5b56",
+    "message": "Format existing article that was incorrectly formatted",
+    "author": "dbartholomae",
+    "committer": "dbartholomae",
+    "date": "2023-03-08T14:18:01+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/891925ac8628c63626cc133fde885ff1117b5b56"
+  },
+  {
+    "sha": "cf1eed759eecf06fab940ad2708a95465d90c440",
+    "message": "Add documentation page \"Writing Custom Middleware\"\n\nFixes #4472",
+    "author": "dbartholomae",
+    "committer": "dbartholomae",
+    "date": "2023-03-08T05:31:10+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/cf1eed759eecf06fab940ad2708a95465d90c440"
+  },
+  {
+    "sha": "85a89005a83b5390c153bb9cb97a4e0055cb35a8",
+    "message": "Merge pull request #4496 from reduxjs/docs/tutorials-instructions",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2023-03-07T05:00:30+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/85a89005a83b5390c153bb9cb97a4e0055cb35a8"
+  },
+  {
+    "sha": "d664c72fd102aab5082d906c2fa9bc5749c9e7ca",
+    "message": "Add tips to Essentials Part 7 for RTKQ usage",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-03-07T01:34:37+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/d664c72fd102aab5082d906c2fa9bc5749c9e7ca"
+  },
+  {
+    "sha": "5714b04464485b197cdde8cbc640595c55f77c54",
+    "message": "Improve warnings and add to Fundamentals parts 1 and 5",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-03-07T01:34:21+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/5714b04464485b197cdde8cbc640595c55f77c54"
+  },
+  {
+    "sha": "ac4f4d869d8ec16176cc60b308446602313a0a3c",
+    "message": "Clarify RTK Query status and recommendations in tutorials",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-03-06T20:43:26+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/ac4f4d869d8ec16176cc60b308446602313a0a3c"
+  },
+  {
+    "sha": "42d450a13d84f9164f18c10cb8440a7826b9cc81",
+    "message": "Add \"Toolkit\" to \"Redux App Structure\" title",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-03-06T20:32:33+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/42d450a13d84f9164f18c10cb8440a7826b9cc81"
+  },
+  {
+    "sha": "f8d0e678b41306298708844ea8a2bbe4724ade11",
+    "message": "Add recommendation explanations to \"Side Effects\"",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-03-06T20:08:30+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/f8d0e678b41306298708844ea8a2bbe4724ade11"
+  },
+  {
+    "sha": "d9b86c05589fc9ab3469924476b4887277b223f1",
+    "message": "Update \"Quick Starts\" with \"Essentials\" pointer and React-Redux info",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-03-06T20:08:12+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/d9b86c05589fc9ab3469924476b4887277b223f1"
+  },
+  {
+    "sha": "87307f824beeb6028afd5ee7efe00bc410e5fc52",
+    "message": "Add \"use modern Redux\" warnings to Fundamentals pages",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-03-06T20:07:34+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/87307f824beeb6028afd5ee7efe00bc410e5fc52"
+  },
+  {
+    "sha": "04b68780841abef88c484a7d5e188850a0779eaf",
+    "message": "Minor fixes in migrating to modern redux documentation (#4494)",
+    "author": "ccsmith117",
+    "committer": "web-flow",
+    "date": "2023-02-28T03:27:06+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/04b68780841abef88c484a7d5e188850a0779eaf"
+  },
+  {
+    "sha": "f50323815b8f5d547e6ba1b96e3876f4cb7b10cd",
+    "message": "Build package in prepack instead of prepublish (#4493)",
+    "author": "Methuselah96",
+    "committer": "web-flow",
+    "date": "2023-02-22T16:18:27+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/f50323815b8f5d547e6ba1b96e3876f4cb7b10cd"
+  },
+  {
+    "sha": "c9204eee730a55da154f9cba0b6462500ff1df82",
+    "message": "Fix inconsistent semi-colons in faq section (#4490)",
+    "author": "Ssevve",
+    "committer": "web-flow",
+    "date": "2023-02-16T21:16:45+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/c9204eee730a55da154f9cba0b6462500ff1df82"
+  },
+  {
+    "sha": "26b84e8948a5a57c118b13d1429d9f7d36ab3ac1",
+    "message": "Add testing against TypeScript 5.0 beta",
+    "author": "Methuselah96",
+    "committer": "Methuselah96",
+    "date": "2023-02-15T15:34:00+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/26b84e8948a5a57c118b13d1429d9f7d36ab3ac1"
+  },
+  {
+    "sha": "f5381fad9c1ec29174e275262441ff40873ea283",
+    "message": "Use TypeSript 4.9 instead of 4.9-rc",
+    "author": "Methuselah96",
+    "committer": "Methuselah96",
+    "date": "2023-02-15T15:33:20+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/f5381fad9c1ec29174e275262441ff40873ea283"
+  },
+  {
+    "sha": "f8e84b36632c201297159f56011ecdb4ed58c3b6",
+    "message": "Remove testing against TypeScript 4.1",
+    "author": "Methuselah96",
+    "committer": "Methuselah96",
+    "date": "2023-02-15T15:30:43+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/f8e84b36632c201297159f56011ecdb4ed58c3b6"
+  },
+  {
+    "sha": "c7891a50d4ae5896bbf458c18458be2d13b57b62",
+    "message": "Trigger CI for changes to .github directory",
+    "author": "Methuselah96",
+    "committer": "Methuselah96",
+    "date": "2023-02-15T15:20:56+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/c7891a50d4ae5896bbf458c18458be2d13b57b62"
+  },
+  {
+    "sha": "a206d04507ea42e17784a5e8df626445efc2848b",
+    "message": "Run type-checking on tests in CI",
+    "author": "Methuselah96",
+    "committer": "Methuselah96",
+    "date": "2023-02-15T15:13:06+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/a206d04507ea42e17784a5e8df626445efc2848b"
+  },
+  {
+    "sha": "44e479847a1f4634491849171be63c81a13973b1",
+    "message": "Release 5.0.0-alpha.2",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-02-13T03:08:34+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/44e479847a1f4634491849171be63c81a13973b1"
+  },
+  {
+    "sha": "c8eac25cff19a56f823c8b1336baf7fe4432ecbe",
+    "message": "Add release-it config",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-02-13T03:04:39+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/c8eac25cff19a56f823c8b1336baf7fe4432ecbe"
+  },
+  {
+    "sha": "24d73640b519aab1fc711d9ba34b3c18da219323",
+    "message": "Actually build before publishing",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-02-13T03:02:42+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/24d73640b519aab1fc711d9ba34b3c18da219323"
+  },
+  {
+    "sha": "38af98ab3f30a3715d96319b8b9eed4d9809c6ec",
+    "message": "Merge pull request #4487 from reduxjs/feature/test-dist-ci",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-02-13T02:50:02+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/38af98ab3f30a3715d96319b8b9eed4d9809c6ec"
+  },
+  {
+    "sha": "4a35430f28b30e59d114d8de54ed8c9e6614edee",
+    "message": "Switch tests to Vitest",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-02-13T02:25:51+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/4a35430f28b30e59d114d8de54ed8c9e6614edee"
+  },
+  {
+    "sha": "a459be6c3d28e2c78b789ef30f25922ddca69664",
+    "message": "Remove dead \"Migrating to Redux\" docs page",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-02-13T02:31:51+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/a459be6c3d28e2c78b789ef30f25922ddca69664"
+  },
+  {
+    "sha": "c85691620b07754338015348bde8dad2b04571d6",
+    "message": "Add Vitest",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-02-13T02:25:18+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/c85691620b07754338015348bde8dad2b04571d6"
+  },
+  {
+    "sha": "0ff4d29ce8ceda623af2a88be6782bfeab8d2df7",
+    "message": "Run tests against `dist` folder",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-02-13T01:09:04+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/0ff4d29ce8ceda623af2a88be6782bfeab8d2df7"
+  },
+  {
+    "sha": "c3af089fcd105878e47fb40febd5ef9ff3d0b677",
+    "message": "Merge pull request #4485 from reduxjs/feature/yarn-3-migration",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2023-02-13T00:46:19+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/c3af089fcd105878e47fb40febd5ef9ff3d0b677"
+  },
+  {
+    "sha": "cefab33ad175ef9c586dcf5006724138f5b8d54d",
+    "message": "Replace NPM commands and lockfiles with Yarn",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-02-12T20:25:36+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/cefab33ad175ef9c586dcf5006724138f5b8d54d"
+  },
+  {
+    "sha": "792d0b4bf33b8273247b30efbdcd9a9eb6690e98",
+    "message": "Merge pull request #4484 from Methuselah96/typescript-tests-strict",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2023-02-12T20:23:06+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/792d0b4bf33b8273247b30efbdcd9a9eb6690e98"
+  },
+  {
+    "sha": "232b84a54e338b739227843442b7456c022420ab",
+    "message": "Add Yarn 3 binary and config",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-02-12T19:55:44+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/232b84a54e338b739227843442b7456c022420ab"
+  },
+  {
+    "sha": "08a38dedf8eac2b3c392454166be1b60c312a43b",
+    "message": "Enable strict mode for TypeScript tests",
+    "author": "Methuselah96",
+    "committer": "Methuselah96",
+    "date": "2023-02-12T20:08:14+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/08a38dedf8eac2b3c392454166be1b60c312a43b"
+  },
+  {
+    "sha": "db753b13f89861e31749fecee359e48cc9d45356",
+    "message": "Merge pull request #3776 from Methuselah96/next-ext-2\n\nResolves https://github.com/reduxjs/redux/issues/3768",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2023-02-12T19:51:53+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/db753b13f89861e31749fecee359e48cc9d45356"
+  },
+  {
+    "sha": "5a084a62fda9ebf39ffa969458d9950b4f051688",
+    "message": "Fix type of next parameter in StoreEnhancer type",
+    "author": "Methuselah96",
+    "committer": "Methuselah96",
+    "date": "2023-02-12T19:47:15+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/5a084a62fda9ebf39ffa969458d9950b4f051688"
+  },
+  {
+    "sha": "29d5d88876f38f39186eab53ab17329ca6bd1f1e",
+    "message": "Merge pull request #4483 from reduxjs/feature/local-tests",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2023-02-12T19:45:45+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/29d5d88876f38f39186eab53ab17329ca6bd1f1e"
+  },
+  {
+    "sha": "bad6237cc9286d811690b34ab80c53293705cf2c",
+    "message": "Add a build step and TS typetest matrix to the existing workflow",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-02-12T19:17:24+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/bad6237cc9286d811690b34ab80c53293705cf2c"
+  },
+  {
+    "sha": "dda6f1acda9db5d54ab2c90f40a64373aba60474",
+    "message": "Run tests from source instead of building first",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-02-11T18:36:58+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/dda6f1acda9db5d54ab2c90f40a64373aba60474"
+  },
+  {
+    "sha": "a5e4f9533d2098b8f1457ed55ff3e32d361544ac",
+    "message": "Merge pull request #3772 from Methuselah96/replace-reducer-rebase\n\nresolves https://github.com/reduxjs/redux/issues/3767\r\nresolves https://github.com/reduxjs/redux/issues/3482",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2023-02-12T17:30:25+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/a5e4f9533d2098b8f1457ed55ff3e32d361544ac"
+  },
+  {
+    "sha": "8edc1ff15ecf430a903a5140c4f8d23a2951ba2f",
+    "message": "Revert adding the store as a return type to replaceReducer",
+    "author": "Methuselah96",
+    "committer": "markerikson",
+    "date": "2023-01-29T02:28:52+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/8edc1ff15ecf430a903a5140c4f8d23a2951ba2f"
+  },
+  {
+    "sha": "5c6d100fb9ea2f67213164a74befd4abc53f015b",
+    "message": "Merge pull request #4481 from reduxjs/docs/modern-redux-migration",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2023-02-12T03:59:08+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/5c6d100fb9ea2f67213164a74befd4abc53f015b"
+  },
+  {
+    "sha": "8c7b38986b3fbbd127e5459f5f11aa47089f0c80",
+    "message": "Add \"Migrating to Modern Redux\" docs page",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-02-11T23:31:39+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/8c7b38986b3fbbd127e5459f5f11aa47089f0c80"
+  },
+  {
+    "sha": "ece840f7e5030ed460894f97a63196baadd9194b",
+    "message": "Merge pull request #4477 from trialforlife/patch-1",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2023-02-01T16:13:57+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/ece840f7e5030ed460894f97a63196baadd9194b"
+  },
+  {
+    "sha": "fb93e549310a9f2f2655476005597506e6a3099b",
+    "message": "Added => for arrow function definition",
+    "author": "trialforlife",
+    "committer": "web-flow",
+    "date": "2023-02-01T14:49:08+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/fb93e549310a9f2f2655476005597506e6a3099b"
+  },
+  {
+    "sha": "bc359c9054efb7a70b258defed6d101b00c4953b",
+    "message": "Merge pull request #4476 from reduxjs/feature/listeners-map",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2023-01-30T01:47:26+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/bc359c9054efb7a70b258defed6d101b00c4953b"
+  },
+  {
+    "sha": "1599aadb204a09e7b43dbb04b66582f056b3c83d",
+    "message": "Replace listeners array with a Map for better performance",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-01-30T01:20:50+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/1599aadb204a09e7b43dbb04b66582f056b3c83d"
+  },
+  {
+    "sha": "3dd80828b8d128967b20b3d3d212e62f6af522a2",
+    "message": "Release 5.0.0-alpha.1",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-01-29T00:10:45+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/3dd80828b8d128967b20b3d3d212e62f6af522a2"
+  },
+  {
+    "sha": "5ea0614b3265763974f6e9978e33c35d6430149f",
+    "message": "Merge pull request #4474 from reduxjs/feature/5.0-esm-migration",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-01-29T00:07:05+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/5ea0614b3265763974f6e9978e33c35d6430149f"
+  },
+  {
+    "sha": "1ad60874fdb0819e119d1ebbc615290fecd6063b",
+    "message": "Migrate Redux package to be full ESM\n\n- Added `type: \"module\"` and `exports` section\n- Moved build output to `/dist`\n- Updated Rollup to 3.x\n- Changed CommonJS artifact to have `.cjs` extension to placate `publint`\n- Renamed config files and `mangleErrors` script to `.cjs`",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-01-28T23:51:45+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/1ad60874fdb0819e119d1ebbc615290fecd6063b"
+  },
+  {
+    "sha": "d0a74ed36a4449fff549c0c61595694346505d05",
+    "message": "Upgrade Rollup to 3.x",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-01-28T23:49:36+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/d0a74ed36a4449fff549c0c61595694346505d05"
+  },
+  {
+    "sha": "c51e3a55dc42103aa90636389b610614a328b5e6",
+    "message": "Stop transpiling build output and drop UMD bundles",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-01-28T23:06:36+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/c51e3a55dc42103aa90636389b610614a328b5e6"
+  },
+  {
+    "sha": "fc29b7e9f3a1b80e7264e18db70b08be9434b5f9",
+    "message": "Switch package to full ESM exports",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-01-28T23:06:14+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/fc29b7e9f3a1b80e7264e18db70b08be9434b5f9"
+  },
+  {
+    "sha": "5193835bad1c83a25e594dde4f4ab0bd71b682c8",
+    "message": "Merge pull request #4473 from reduxjs/feature/5.0-createStore-deprecation",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2023-01-28T22:39:26+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/5193835bad1c83a25e594dde4f4ab0bd71b682c8"
+  },
+  {
+    "sha": "37350b2dd79e5deee1bc6bed7b2af53907d0319c",
+    "message": "Port `createStore` deprecation from 4.x branch",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-01-28T22:36:07+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/37350b2dd79e5deee1bc6bed7b2af53907d0319c"
+  },
+  {
+    "sha": "a6288423630c9afbce609cddee56653916ba88f6",
+    "message": "Remove legacy `isMinified` check",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2023-01-28T22:05:01+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/a6288423630c9afbce609cddee56653916ba88f6"
+  },
+  {
+    "sha": "6294ad226d7416d0a4df62c528134a82f9a61ead",
+    "message": "Documentation Fix for WritingTests.mdx (#4471)",
+    "author": "Offpics",
+    "committer": "web-flow",
+    "date": "2023-01-26T15:08:55+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/6294ad226d7416d0a4df62c528134a82f9a61ead"
+  },
+  {
+    "sha": "2baacb8f0616f84a59de0df89fddc61e88a4f123",
+    "message": "Update part-4-using-data.md (#4468)\n\nCo-authored-by: Tim Dorr <timdorr@users.noreply.github.com>",
+    "author": "Vsevolod-Shustov",
+    "committer": "web-flow",
+    "date": "2023-01-24T16:17:06+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/2baacb8f0616f84a59de0df89fddc61e88a4f123"
+  },
+  {
+    "sha": "a0f46101362a8037286894eb2a9ed0cf8ba8fbf7",
+    "message": "Merge pull request #4470 from hskwakr/fix-typo",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2023-01-24T15:40:42+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/a0f46101362a8037286894eb2a9ed0cf8ba8fbf7"
+  },
+  {
+    "sha": "0f8d869568f9b1aaabee8d0152528b7966f7d167",
+    "message": "Update part-8-modern-redux.md\n\nfix typo",
+    "author": "hskwakr",
+    "committer": "hskwakr",
+    "date": "2023-01-24T14:22:00+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/0f8d869568f9b1aaabee8d0152528b7966f7d167"
+  },
+  {
+    "sha": "9d4f0d8c8a66c3d255eeff6da8f7a93f74b8498a",
+    "message": "Match official TS docs style for clarity\n\nCloses #4463",
+    "author": "timdorr",
+    "committer": "web-flow",
+    "date": "2023-01-10T18:44:36+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/9d4f0d8c8a66c3d255eeff6da8f7a93f74b8498a"
+  },
+  {
+    "sha": "a7938a53581e46d463eecefe9b1561e6894e939b",
+    "message": "Merge pull request #4462 from dai-shi/patch-1",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2023-01-05T02:27:23+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/a7938a53581e46d463eecefe9b1561e6894e939b"
+  },
+  {
+    "sha": "0444717c3dfcf646552e6171c32bc5d26652a4e1",
+    "message": "Update deriving-data-selectors.md",
+    "author": "dai-shi",
+    "committer": "web-flow",
+    "date": "2023-01-05T02:14:40+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/0444717c3dfcf646552e6171c32bc5d26652a4e1"
+  },
+  {
+    "sha": "dd051061e3133b2568cbf37de1c4158e5622aa6c",
+    "message": "redux-dynamic-modules : Outdated Module (#4461)",
+    "author": "upardhi",
+    "committer": "web-flow",
+    "date": "2023-01-04T16:15:38+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/dd051061e3133b2568cbf37de1c4158e5622aa6c"
+  },
+  {
+    "sha": "4b89e8e34c2f638c9c12042a25cff19fae666338",
+    "message": "Fix \"side effects\" typos",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2022-12-27T22:50:14+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/4b89e8e34c2f638c9c12042a25cff19fae666338"
+  },
+  {
+    "sha": "9328557a7c7b9d749aebab9ebcbbf435864377dc",
+    "message": "Merge pull request #4460 from reduxjs/docs/side-effects-approaches",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2022-12-27T22:35:13+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/9328557a7c7b9d749aebab9ebcbbf435864377dc"
+  },
+  {
+    "sha": "b29e13414991566d88dc42569e214110fc8df99a",
+    "message": "Add \"Side Effects Approaches\" doc and update recommendations",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2022-12-27T21:40:11+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/b29e13414991566d88dc42569e214110fc8df99a"
+  },
+  {
+    "sha": "cb90185ff94d35b98a74dcf23fdb1e3b2234b55b",
+    "message": "Merge pull request #4459 from reduxjs/docs/docusaurus-2.2.0",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2022-12-27T19:06:29+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/cb90185ff94d35b98a74dcf23fdb1e3b2234b55b"
+  },
+  {
+    "sha": "d718e32118599af0ba11a2f6b58c5ab88a9f98e2",
+    "message": "Update docs build to include docs deps",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2022-12-27T18:58:45+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/d718e32118599af0ba11a2f6b58c5ab88a9f98e2"
+  },
+  {
+    "sha": "4e95ccc783301ce7cc591c90db9830f88f057faf",
+    "message": "Bump Docusaurus to 2.2.0",
+    "author": "markerikson",
+    "committer": "markerikson",
+    "date": "2022-12-27T18:40:56+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/4e95ccc783301ce7cc591c90db9830f88f057faf"
+  },
+  {
+    "sha": "fbfe51458ca2addf97f426d505bf2c27503a5ff1",
+    "message": "change reducer type validation place (#4452)\n\nCo-authored-by: Tim Dorr <git@timdorr.com>",
+    "author": "Ahmed-Hakeem",
+    "committer": "web-flow",
+    "date": "2022-12-15T15:20:08+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/fbfe51458ca2addf97f426d505bf2c27503a5ff1"
+  },
+  {
+    "sha": "a0754310222ad61bde675078963afb7fc038d5d7",
+    "message": "Merge pull request #4448 from jshoung/docs/remove-dead-link",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2022-12-05T15:49:27+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/a0754310222ad61bde675078963afb7fc038d5d7"
+  },
+  {
+    "sha": "89104853174e62de8ebbca4881ea14a04399f4e2",
+    "message": "Remove link to deleted tweet",
+    "author": "jshoung",
+    "committer": "jshoung",
+    "date": "2022-12-05T15:00:58+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/89104853174e62de8ebbca4881ea14a04399f4e2"
+  },
+  {
+    "sha": "9be553a2c5ba04d9d769f31e25a6dc93deb334cf",
+    "message": "Merge pull request #4447 from mariussd/patch-1",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2022-11-30T15:12:49+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/9be553a2c5ba04d9d769f31e25a6dc93deb334cf"
+  },
+  {
+    "sha": "411394313e8d063baffdea5faafb883240a83bb7",
+    "message": "Remove unnecessary space",
+    "author": "mariussd",
+    "committer": "web-flow",
+    "date": "2022-11-30T12:05:51+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/411394313e8d063baffdea5faafb883240a83bb7"
+  },
+  {
+    "sha": "7b3f76942ba2a732c024ee5872f4cad7da3e51af",
+    "message": "Merge pull request #4446 from KunwarVSuryavanshi/master",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2022-11-28T20:45:12+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/7b3f76942ba2a732c024ee5872f4cad7da3e51af"
+  },
+  {
+    "sha": "a4f4fcecf4335ca659dbd6da19065f77520d2ece",
+    "message": "Dead link removed",
+    "author": "notKvS",
+    "committer": "notKvS",
+    "date": "2022-11-28T20:29:36+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/a4f4fcecf4335ca659dbd6da19065f77520d2ece"
+  },
+  {
+    "sha": "568c92abbe20801b93e52c3101aa6c073c5c9ac7",
+    "message": "Merge pull request #4440 from warlock1996/patch-1",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2022-11-21T15:16:22+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/568c92abbe20801b93e52c3101aa6c073c5c9ac7"
+  },
+  {
+    "sha": "bbf6508daadef1cfacc107e3f8afed4983add380",
+    "message": "Update part-6-performance-normalization.md",
+    "author": "warlock1996",
+    "committer": "web-flow",
+    "date": "2022-11-21T14:43:45+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/bbf6508daadef1cfacc107e3f8afed4983add380"
+  },
+  {
+    "sha": "6564a074ba317025a888e0ea5525b1831664d3fc",
+    "message": "Fix outdated link to \"Do I have to put all my state into Redux?\" (#4439)",
+    "author": "jshoung",
+    "committer": "web-flow",
+    "date": "2022-11-21T02:37:48+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/6564a074ba317025a888e0ea5525b1831664d3fc"
+  },
+  {
+    "sha": "c2cd170b1c39c8e16239372e8c742e9c217e234a",
+    "message": "Remove outdated content in \"How do I organize nested or duplicate data in my state?\" (#4438)",
+    "author": "jshoung",
+    "committer": "web-flow",
+    "date": "2022-11-20T18:47:39+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/c2cd170b1c39c8e16239372e8c742e9c217e234a"
+  },
+  {
+    "sha": "4bbb4464b27a5bc5719d513988344e4bd37a0ec6",
+    "message": "Fix formatting",
+    "author": "timdorr",
+    "committer": "timdorr",
+    "date": "2022-11-14T01:37:57+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/4bbb4464b27a5bc5719d513988344e4bd37a0ec6"
+  },
+  {
+    "sha": "eb79318b7552fbc0e53978c27e1c3d4c3917428c",
+    "message": "Remove outdated content in \"Do I have to put all my state into Redux?\" (#4434)\n\nCo-authored-by: julian <julian@stashaway.com>",
+    "author": "jshoung",
+    "committer": "web-flow",
+    "date": "2022-11-13T19:36:23+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/eb79318b7552fbc0e53978c27e1c3d4c3917428c"
+  },
+  {
+    "sha": "cc9181d1d134651d070894103c503d0be17df721",
+    "message": "fix: codesandbox embeds mobile scrolling (#4432)",
+    "author": "JetUni",
+    "committer": "web-flow",
+    "date": "2022-11-12T03:35:25+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/cc9181d1d134651d070894103c503d0be17df721"
+  },
+  {
+    "sha": "4ebc2bcfb7c8631656ab9dd400c2578afd1b0c41",
+    "message": "grammar check for part-2-app-structure.md (#4427)",
+    "author": "LordMoMA",
+    "committer": "web-flow",
+    "date": "2022-10-28T12:49:00+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/4ebc2bcfb7c8631656ab9dd400c2578afd1b0c41"
+  },
+  {
+    "sha": "8ad084251a5b3e4617157fc52795b6284e68bc1e",
+    "message": "Merge pull request #4420 from devinrhode2/patch-1",
+    "author": "phryneas",
+    "committer": "web-flow",
+    "date": "2022-09-21T07:16:06+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/8ad084251a5b3e4617157fc52795b6284e68bc1e"
+  },
+  {
+    "sha": "f8d3fd3eee677bdee11a31bad7c9cbac65e6d97a",
+    "message": "Ignore \"More Formatting\"",
+    "author": "devinrhode2",
+    "committer": "web-flow",
+    "date": "2022-09-20T23:20:51+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/f8d3fd3eee677bdee11a31bad7c9cbac65e6d97a"
+  },
+  {
+    "sha": "7b572a635686da24f09ff246ac478345acf2ae8c",
+    "message": "Ignore \"Format all the things!\" from git blame",
+    "author": "devinrhode2",
+    "committer": "web-flow",
+    "date": "2022-09-20T23:18:22+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/7b572a635686da24f09ff246ac478345acf2ae8c"
+  },
+  {
+    "sha": "0b8b21656f7b09d624def792142e906ad251f0b4",
+    "message": "fix: type error in `UserDisplay` component example (#4417)\n\nCo-authored-by: Mark Erikson <mark@isquaredsoftware.com>",
+    "author": "MikePrus",
+    "committer": "web-flow",
+    "date": "2022-09-13T14:19:50+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/0b8b21656f7b09d624def792142e906ad251f0b4"
+  },
+  {
+    "sha": "75460c20ac857ea29e3310a97a4112e7e071c634",
+    "message": "Merge pull request #4416 from reduxjs/revert-4415-patch-1",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2022-09-10T19:11:07+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/75460c20ac857ea29e3310a97a4112e7e071c634"
+  },
+  {
+    "sha": "dcd44aaa98315c19b933ab99d9d6998fad0399ea",
+    "message": "Revert \"Update part-8-rtk-query-advanced.md (#4415)\"\n\nThis reverts commit b061be2422f66ef80c3d897bec6bc1aea28e8893.",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2022-09-10T19:06:58+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/dcd44aaa98315c19b933ab99d9d6998fad0399ea"
+  },
+  {
+    "sha": "a5ae323de73b75ef2685c661733eba494a407cb5",
+    "message": "Dependency updates and fixes",
+    "author": "timdorr",
+    "committer": "timdorr",
+    "date": "2022-09-10T18:42:38+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/a5ae323de73b75ef2685c661733eba494a407cb5"
+  },
+  {
+    "sha": "b061be2422f66ef80c3d897bec6bc1aea28e8893",
+    "message": "Update part-8-rtk-query-advanced.md (#4415)\n\nCo-authored-by: Tim Dorr <timdorr@users.noreply.github.com>",
+    "author": "blackvoidx",
+    "committer": "web-flow",
+    "date": "2022-09-10T18:30:40+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/b061be2422f66ef80c3d897bec6bc1aea28e8893"
+  },
+  {
+    "sha": "5c1fe4c2245d9a14737d6ad4b4b7f5d6e0489dba",
+    "message": "Turn it, leave it, start format it.",
+    "author": "timdorr",
+    "committer": "timdorr",
+    "date": "2022-09-10T18:30:23+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/5c1fe4c2245d9a14737d6ad4b4b7f5d6e0489dba"
+  },
+  {
+    "sha": "ab59d601c9ab00b12dae4f6575929790eec43197",
+    "message": "Merge pull request #4414 from andra961/patch-1",
+    "author": "markerikson",
+    "committer": "web-flow",
+    "date": "2022-09-08T19:01:51+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/ab59d601c9ab00b12dae4f6575929790eec43197"
+  },
+  {
+    "sha": "89a5bd9876fa0041d9fb2ba03a23c1ca0d9b1aac",
+    "message": "Add snippet for middlewares and Redux Toolkit users: improved the middleware definition in the snippet",
+    "author": "andra961",
+    "committer": "andra961",
+    "date": "2022-09-08T18:12:38+00:00",
+    "url": "https://github.com/reduxjs/redux/commit/89a5bd9876fa0041d9fb2ba03a23c1ca0d9b1aac"
+  }
+]

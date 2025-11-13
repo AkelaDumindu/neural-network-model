@@ -1,0 +1,4002 @@
+[
+  {
+    "sha": "faec091112273cbac1f1d87ebfedb9686f35f488",
+    "message": "[docs-infra] Fix broken link for DOMRect docs (#47106)",
+    "author": "Janpot",
+    "committer": "web-flow",
+    "date": "2025-10-22T16:11:10+00:00",
+    "url": "https://github.com/mui/material-ui/commit/faec091112273cbac1f1d87ebfedb9686f35f488"
+  },
+  {
+    "sha": "487f8ce5924601ea60d9487e404a776910632a9d",
+    "message": "Bump playwright to 1.55.1 [SECURITY] (#47105)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-22T08:28:22+00:00",
+    "url": "https://github.com/mui/material-ui/commit/487f8ce5924601ea60d9487e404a776910632a9d"
+  },
+  {
+    "sha": "ce6cd54ff42d4c91509921b7be2a80cc1af90249",
+    "message": "Bump actions/setup-node action to v6.0.0 (#47098)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-22T08:27:52+00:00",
+    "url": "https://github.com/mui/material-ui/commit/ce6cd54ff42d4c91509921b7be2a80cc1af90249"
+  },
+  {
+    "sha": "0dcc0e903d25cbfa5a5884193580ef366e298281",
+    "message": "Bump @netlify/functions to ^5.0.0 (#47097)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-22T08:26:53+00:00",
+    "url": "https://github.com/mui/material-ui/commit/0dcc0e903d25cbfa5a5884193580ef366e298281"
+  },
+  {
+    "sha": "cf72b934ef80d202a71fe64885a45348209a5ee8",
+    "message": "Bump react monorepo (#47093)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-22T07:29:47+00:00",
+    "url": "https://github.com/mui/material-ui/commit/cf72b934ef80d202a71fe64885a45348209a5ee8"
+  },
+  {
+    "sha": "30c75effaef1b73e483574927fd14039e9f48bd4",
+    "message": "Bump MUI infra packages (#47101)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-22T07:26:16+00:00",
+    "url": "https://github.com/mui/material-ui/commit/30c75effaef1b73e483574927fd14039e9f48bd4"
+  },
+  {
+    "sha": "dd53f69cd9f4e8bbb5aa1c36a9a64062184d0176",
+    "message": "Bump MUI X to 8.14.1 (#47096)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-21T16:10:03+00:00",
+    "url": "https://github.com/mui/material-ui/commit/dd53f69cd9f4e8bbb5aa1c36a9a64062184d0176"
+  },
+  {
+    "sha": "f81c7e2feebd7d9364e84141fe7f6184639be1c7",
+    "message": "Bump @netlify/functions to ^4.3.0 (#47095)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-21T06:25:52+00:00",
+    "url": "https://github.com/mui/material-ui/commit/f81c7e2feebd7d9364e84141fe7f6184639be1c7"
+  },
+  {
+    "sha": "2b7493b3285d6114347f2460dd0e3fbc6ade76da",
+    "message": "Bump playwright monorepo (#47090)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-21T05:24:25+00:00",
+    "url": "https://github.com/mui/material-ui/commit/2b7493b3285d6114347f2460dd0e3fbc6ade76da"
+  },
+  {
+    "sha": "72d89f203940cf0db7f3440a30cdfbf1b05f3f4b",
+    "message": "Bump pnpm to 10.18.3 (#47092)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-20T13:43:26+00:00",
+    "url": "https://github.com/mui/material-ui/commit/72d89f203940cf0db7f3440a30cdfbf1b05f3f4b"
+  },
+  {
+    "sha": "8413cef6de77fd00c73438c37f89a48702af2fb6",
+    "message": "[code-infra] Filter out @mui/joy and @mui/base from search results (#47076)",
+    "author": "Janpot",
+    "committer": "web-flow",
+    "date": "2025-10-20T08:36:26+00:00",
+    "url": "https://github.com/mui/material-ui/commit/8413cef6de77fd00c73438c37f89a48702af2fb6"
+  },
+  {
+    "sha": "26ee0f7cb3a888346381cf5168618e3da33a425a",
+    "message": "Bump next to ^15.5.6 (#47091)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-20T07:26:55+00:00",
+    "url": "https://github.com/mui/material-ui/commit/26ee0f7cb3a888346381cf5168618e3da33a425a"
+  },
+  {
+    "sha": "362058d8ae802e77f4f1091269bdc3122fc6a7a5",
+    "message": "Bump github/codeql-action action to v4.30.9 (#47089)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-20T07:25:59+00:00",
+    "url": "https://github.com/mui/material-ui/commit/362058d8ae802e77f4f1091269bdc3122fc6a7a5"
+  },
+  {
+    "sha": "2aaeb7d906fd7ff008ddeff6463c7851df0afb15",
+    "message": "Bump envinfo to ^7.18.0 (#47088)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-20T07:24:34+00:00",
+    "url": "https://github.com/mui/material-ui/commit/2aaeb7d906fd7ff008ddeff6463c7851df0afb15"
+  },
+  {
+    "sha": "6c5aa033dcb2b913bef33efbaad490f9e16520ce",
+    "message": "Bump @types/node to ^20.19.22 (#47087)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-20T07:23:18+00:00",
+    "url": "https://github.com/mui/material-ui/commit/6c5aa033dcb2b913bef33efbaad490f9e16520ce"
+  },
+  {
+    "sha": "459784143544d9b9067e4e8f51678dae935dc121",
+    "message": "Bump @react-spring/web to ^10.0.3 (#47086)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-20T07:07:35+00:00",
+    "url": "https://github.com/mui/material-ui/commit/459784143544d9b9067e4e8f51678dae935dc121"
+  },
+  {
+    "sha": "b46283e212c353160beb3e19667f1e04051a924b",
+    "message": "Bump @next/eslint-plugin-next to ^15.5.6 (#47085)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-20T06:52:00+00:00",
+    "url": "https://github.com/mui/material-ui/commit/b46283e212c353160beb3e19667f1e04051a924b"
+  },
+  {
+    "sha": "79d249f552c284fda8426503fbe553d365202305",
+    "message": "Bump @babel/runtime to ^7.28.4 (#47084)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-20T06:48:08+00:00",
+    "url": "https://github.com/mui/material-ui/commit/79d249f552c284fda8426503fbe553d365202305"
+  },
+  {
+    "sha": "dd57ab76a75f10bfe1d228b80119c03e6643a52a",
+    "message": "[docs] Replace deprecated `inputProps` with `slotProps.input` in checkbox demos (#47083)\n\nCo-authored-by: ZeeshanTamboli <zeeshan.tamboli@gmail.com>",
+    "author": "CODEKRUNCH",
+    "committer": "web-flow",
+    "date": "2025-10-18T13:21:10+00:00",
+    "url": "https://github.com/mui/material-ui/commit/dd57ab76a75f10bfe1d228b80119c03e6643a52a"
+  },
+  {
+    "sha": "90a02735697d50b3269d448dec61a30e7c82ca1a",
+    "message": "[website] Update Kombai diamond sponsor links (#47081)",
+    "author": "rluzists1",
+    "committer": "web-flow",
+    "date": "2025-10-17T15:24:37+00:00",
+    "url": "https://github.com/mui/material-ui/commit/90a02735697d50b3269d448dec61a30e7c82ca1a"
+  },
+  {
+    "sha": "447643c96d84bce156b8718860c8af816449b3e3",
+    "message": "Bump @mui/internal-code-infra to ^0.0.3-canary.31 (#47077)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-16T14:20:01+00:00",
+    "url": "https://github.com/mui/material-ui/commit/447643c96d84bce156b8718860c8af816449b3e3"
+  },
+  {
+    "sha": "068e8fee91146f33b40406aef47922ce355b7dba",
+    "message": "Bump @mui/material-v5 to 5.18.0 (#46925)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-16T13:13:57+00:00",
+    "url": "https://github.com/mui/material-ui/commit/068e8fee91146f33b40406aef47922ce355b7dba"
+  },
+  {
+    "sha": "2939c2926d3b5f43921c71e9059678dc290baa53",
+    "message": "Bump MUI infra packages (#47037)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-16T06:48:51+00:00",
+    "url": "https://github.com/mui/material-ui/commit/2939c2926d3b5f43921c71e9059678dc290baa53"
+  },
+  {
+    "sha": "cd2f4a2609d6e878dbe9bb4dcae92905f6d58324",
+    "message": "Bump globby to ^15.0.0 (#47067)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-15T14:27:30+00:00",
+    "url": "https://github.com/mui/material-ui/commit/cd2f4a2609d6e878dbe9bb4dcae92905f6d58324"
+  },
+  {
+    "sha": "82fa6bffbaef36ff4280b5cf8df42fe598b1442a",
+    "message": "[code-infra] Fix hotfix instructions (#47015)\n\nSigned-off-by: Jan Potoms <2109932+Janpot@users.noreply.github.com>\nCo-authored-by: Andrew Cherniavskii <andrew.cherniavskii@gmail.com>",
+    "author": "Janpot",
+    "committer": "web-flow",
+    "date": "2025-10-15T12:31:09+00:00",
+    "url": "https://github.com/mui/material-ui/commit/82fa6bffbaef36ff4280b5cf8df42fe598b1442a"
+  },
+  {
+    "sha": "707ece241310ecde07e8c4232f2245e4e4069af0",
+    "message": "[code-infra] Disable pigment regression tests (#47045)",
+    "author": "Janpot",
+    "committer": "web-flow",
+    "date": "2025-10-15T10:37:41+00:00",
+    "url": "https://github.com/mui/material-ui/commit/707ece241310ecde07e8c4232f2245e4e4069af0"
+  },
+  {
+    "sha": "6adfd3a2b4271069443ab1294442a96fc5b85545",
+    "message": "[code-infra] Fix moderate dependabot issue (#46946)",
+    "author": "Janpot",
+    "committer": "web-flow",
+    "date": "2025-10-15T10:03:48+00:00",
+    "url": "https://github.com/mui/material-ui/commit/6adfd3a2b4271069443ab1294442a96fc5b85545"
+  },
+  {
+    "sha": "36f3eb3ce04c6bddc905273bcb34940d706431ba",
+    "message": "[website] Update `Product Engineer - Store` role description (#47051)",
+    "author": "DanailH",
+    "committer": "web-flow",
+    "date": "2025-10-15T08:31:03+00:00",
+    "url": "https://github.com/mui/material-ui/commit/36f3eb3ce04c6bddc905273bcb34940d706431ba"
+  },
+  {
+    "sha": "a9dab8b74470469e2e0ea46e63aee444bce333eb",
+    "message": "[code-infra] Enable testing-library eslint rules (#47074)",
+    "author": "brijeshb42",
+    "committer": "web-flow",
+    "date": "2025-10-15T07:45:45+00:00",
+    "url": "https://github.com/mui/material-ui/commit/a9dab8b74470469e2e0ea46e63aee444bce333eb"
+  },
+  {
+    "sha": "6a48ed138c8969057ad96e7d57e682367b628e39",
+    "message": "[code-infra] Lint json through eslint (#47056)",
+    "author": "Janpot",
+    "committer": "web-flow",
+    "date": "2025-10-14T14:27:20+00:00",
+    "url": "https://github.com/mui/material-ui/commit/6a48ed138c8969057ad96e7d57e682367b628e39"
+  },
+  {
+    "sha": "1367a946bb31dfac763f86df78f16b65d72ce08f",
+    "message": "Bump pnpm to 10.18.2 (#47066)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-13T14:06:03+00:00",
+    "url": "https://github.com/mui/material-ui/commit/1367a946bb31dfac763f86df78f16b65d72ce08f"
+  },
+  {
+    "sha": "75b55db71892b6b0e53c03fc14c1ad4406d731de",
+    "message": "Bump playwright monorepo (#47065)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-13T14:04:21+00:00",
+    "url": "https://github.com/mui/material-ui/commit/75b55db71892b6b0e53c03fc14c1ad4406d731de"
+  },
+  {
+    "sha": "ec52d9c2edb74975690284bd144f1acb85cd19bf",
+    "message": "Bump envinfo to ^7.17.0 (#47061)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-13T14:02:08+00:00",
+    "url": "https://github.com/mui/material-ui/commit/ec52d9c2edb74975690284bd144f1acb85cd19bf"
+  },
+  {
+    "sha": "f66bc0546c4292d20f759a2f36f0053246b9aa4c",
+    "message": "Bump marked to ^16.4.0 (#47064)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-13T13:38:24+00:00",
+    "url": "https://github.com/mui/material-ui/commit/f66bc0546c4292d20f759a2f36f0053246b9aa4c"
+  },
+  {
+    "sha": "9e88d257964d43deb94d974af0aea55f69cd367e",
+    "message": "Bump eslint to ^9.37.0 (#47063)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-13T12:40:19+00:00",
+    "url": "https://github.com/mui/material-ui/commit/9e88d257964d43deb94d974af0aea55f69cd367e"
+  },
+  {
+    "sha": "a6934add5e5c50d83acc119d46104014514eb90d",
+    "message": "Bump es-toolkit to ^1.40.0 (#47062)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-13T12:37:12+00:00",
+    "url": "https://github.com/mui/material-ui/commit/a6934add5e5c50d83acc119d46104014514eb90d"
+  },
+  {
+    "sha": "39e3f6a2a3ee17920fc06763ca4ee3ad370f5886",
+    "message": "Bump react-router to ^7.9.4 (#47059)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-13T12:36:05+00:00",
+    "url": "https://github.com/mui/material-ui/commit/39e3f6a2a3ee17920fc06763ca4ee3ad370f5886"
+  },
+  {
+    "sha": "4b8334576fed0a253e375da0a2c4e8ce6613a43b",
+    "message": "Bump @slack/bolt to ^4.5.0 (#47060)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-13T12:17:41+00:00",
+    "url": "https://github.com/mui/material-ui/commit/4b8334576fed0a253e375da0a2c4e8ce6613a43b"
+  },
+  {
+    "sha": "4a539cb48d380f63bf0a507056507120b73a2749",
+    "message": "Bump markdown-to-jsx to ^7.7.15 (#47058)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-13T12:14:15+00:00",
+    "url": "https://github.com/mui/material-ui/commit/4a539cb48d380f63bf0a507056507120b73a2749"
+  },
+  {
+    "sha": "68fc8f70863f14975d9184977ece0cb4729d74b7",
+    "message": "Bump pnpm/action-setup action to v4.2.0 (#47057)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-13T12:10:39+00:00",
+    "url": "https://github.com/mui/material-ui/commit/68fc8f70863f14975d9184977ece0cb4729d74b7"
+  },
+  {
+    "sha": "dae11b9351d82daab064172fa7ad2cce0aff03d5",
+    "message": "Bump GitHub Actions (major) (#47034)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-13T10:16:44+00:00",
+    "url": "https://github.com/mui/material-ui/commit/dae11b9351d82daab064172fa7ad2cce0aff03d5"
+  },
+  {
+    "sha": "77433b6104713612e2b01af4f08c95522a748a75",
+    "message": "Bump react monorepo (#47033)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-13T09:58:57+00:00",
+    "url": "https://github.com/mui/material-ui/commit/77433b6104713612e2b01af4f08c95522a748a75"
+  },
+  {
+    "sha": "4a8a91006ec9bd6ca49cad86edb7ff08dc7cefea",
+    "message": "[docs-infra] Use published netlify cache plugin package (#47071)",
+    "author": "brijeshb42",
+    "committer": "web-flow",
+    "date": "2025-10-13T09:37:18+00:00",
+    "url": "https://github.com/mui/material-ui/commit/4a8a91006ec9bd6ca49cad86edb7ff08dc7cefea"
+  },
+  {
+    "sha": "1bf03e566f647cd50ade40d096c609b3daf3f455",
+    "message": "[examples] Remove Next.js text from React Router example (#47055)\n\nCo-authored-by: Zeeshan Tamboli <zeeshan.tamboli@gmail.com>",
+    "author": "HeinrichFilter",
+    "committer": "web-flow",
+    "date": "2025-10-13T06:38:56+00:00",
+    "url": "https://github.com/mui/material-ui/commit/1bf03e566f647cd50ade40d096c609b3daf3f455"
+  },
+  {
+    "sha": "ccde1f30af53029e7ff7086def4ad82c31e1f623",
+    "message": "[docs][autocomplete] Add note about unique key extraction for duplicate labels (#47010)\n\nSigned-off-by: Aidan <46799759+PossiblyAShrub@users.noreply.github.com>\nCo-authored-by: Zeeshan Tamboli <zeeshan.tamboli@gmail.com>",
+    "author": "PossiblyAShrub",
+    "committer": "web-flow",
+    "date": "2025-10-11T06:49:04+00:00",
+    "url": "https://github.com/mui/material-ui/commit/ccde1f30af53029e7ff7086def4ad82c31e1f623"
+  },
+  {
+    "sha": "d4070a2f4ea1a3585731051d8a99d04cbe5c61ab",
+    "message": "[code-infra] Support custom npm dist tags during release (#47021)",
+    "author": "Janpot",
+    "committer": "web-flow",
+    "date": "2025-10-09T05:33:15+00:00",
+    "url": "https://github.com/mui/material-ui/commit/d4070a2f4ea1a3585731051d8a99d04cbe5c61ab"
+  },
+  {
+    "sha": "57ae83d02aecf2eeb8cff71cdf8c28ae7b6ea0e5",
+    "message": "[website] Fix website crashing on keyboard navigation (#47043)",
+    "author": "sai6855",
+    "committer": "web-flow",
+    "date": "2025-10-08T02:04:29+00:00",
+    "url": "https://github.com/mui/material-ui/commit/57ae83d02aecf2eeb8cff71cdf8c28ae7b6ea0e5"
+  },
+  {
+    "sha": "22f9abfaf94013d180b586fede14c179253aa4aa",
+    "message": "[code-infra] Remove tsconfig `baseUrl` (#47044)",
+    "author": "Janpot",
+    "committer": "web-flow",
+    "date": "2025-10-07T09:05:58+00:00",
+    "url": "https://github.com/mui/material-ui/commit/22f9abfaf94013d180b586fede14c179253aa4aa"
+  },
+  {
+    "sha": "a85643b1ea7d6f1f61cab35bea93dba13843d504",
+    "message": "[code-infra] Centralize stylelint (#46955)",
+    "author": "Janpot",
+    "committer": "web-flow",
+    "date": "2025-10-07T08:30:26+00:00",
+    "url": "https://github.com/mui/material-ui/commit/a85643b1ea7d6f1f61cab35bea93dba13843d504"
+  },
+  {
+    "sha": "d36ae27cdb930e042dbb399e56697c70912859cd",
+    "message": "[docs][Snackbar] Fix typo in docs (#47038)",
+    "author": "sai6855",
+    "committer": "web-flow",
+    "date": "2025-10-07T06:41:19+00:00",
+    "url": "https://github.com/mui/material-ui/commit/d36ae27cdb930e042dbb399e56697c70912859cd"
+  },
+  {
+    "sha": "692fc468247229148f4d38f1d4ea3a37e6bfbc33",
+    "message": "Bump MUI X (#47032)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-06T10:34:28+00:00",
+    "url": "https://github.com/mui/material-ui/commit/692fc468247229148f4d38f1d4ea3a37e6bfbc33"
+  },
+  {
+    "sha": "99f83e1b0b27f1204a0603761aeeeea60f32a0b9",
+    "message": "Bump envinfo to ^7.15.0 (#47031)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-06T10:07:42+00:00",
+    "url": "https://github.com/mui/material-ui/commit/99f83e1b0b27f1204a0603761aeeeea60f32a0b9"
+  },
+  {
+    "sha": "8e6f2adc2d6839e0a85dd65f537368d169dd6852",
+    "message": "Bump cross-env to ^10.1.0 (#47030)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-06T10:07:00+00:00",
+    "url": "https://github.com/mui/material-ui/commit/8e6f2adc2d6839e0a85dd65f537368d169dd6852"
+  },
+  {
+    "sha": "abbdd278d066f075328c409364787fcc8b85510d",
+    "message": "Bump tailwindcss monorepo to ^4.1.14 (#47028)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-06T10:06:23+00:00",
+    "url": "https://github.com/mui/material-ui/commit/abbdd278d066f075328c409364787fcc8b85510d"
+  },
+  {
+    "sha": "ff82cf12e23a5813b782e3e869c699bea8a49daf",
+    "message": "[code-infra] Remove legacy feedback (#46981)",
+    "author": "Janpot",
+    "committer": "web-flow",
+    "date": "2025-10-06T09:47:26+00:00",
+    "url": "https://github.com/mui/material-ui/commit/ff82cf12e23a5813b782e3e869c699bea8a49daf"
+  },
+  {
+    "sha": "c20f7837419d39ebacc68f0b329ad82953f09254",
+    "message": "[code-infra] Remove repo build scripts (#47036)",
+    "author": "brijeshb42",
+    "committer": "web-flow",
+    "date": "2025-10-06T09:41:19+00:00",
+    "url": "https://github.com/mui/material-ui/commit/c20f7837419d39ebacc68f0b329ad82953f09254"
+  },
+  {
+    "sha": "889651295f34f033b184ed33c630ae5cf050988f",
+    "message": "Bump typescript to ^5.9.3 (#47029)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-06T09:21:27+00:00",
+    "url": "https://github.com/mui/material-ui/commit/889651295f34f033b184ed33c630ae5cf050988f"
+  },
+  {
+    "sha": "737a47601e519785ca84bd049fa49357a10f5709",
+    "message": "Bump react-virtuoso to ^4.14.1 (#47027)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-06T09:14:49+00:00",
+    "url": "https://github.com/mui/material-ui/commit/737a47601e519785ca84bd049fa49357a10f5709"
+  },
+  {
+    "sha": "bba57bdabb86f12127a04ae6fee0f34e06f17425",
+    "message": "Bump react-router to ^7.9.3 (#47026)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-06T09:14:02+00:00",
+    "url": "https://github.com/mui/material-ui/commit/bba57bdabb86f12127a04ae6fee0f34e06f17425"
+  },
+  {
+    "sha": "c9bca599fb8c553dc0f5c5664ca213a294d89703",
+    "message": "Bump Vite & Vitest (major) (#46965)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: Brijesh Bittu <717550+brijeshb42@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-06T08:22:29+00:00",
+    "url": "https://github.com/mui/material-ui/commit/c9bca599fb8c553dc0f5c5664ca213a294d89703"
+  },
+  {
+    "sha": "79400bac75d685bdd80796d182cd85957bf3e8aa",
+    "message": "Bump mocha to ^11.7.4 (#47025)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-05T10:01:18+00:00",
+    "url": "https://github.com/mui/material-ui/commit/79400bac75d685bdd80796d182cd85957bf3e8aa"
+  },
+  {
+    "sha": "2ecf9fe4d28e9194d789482ec07e7e84ebece114",
+    "message": "Bump @types/node to ^20.19.19 (#47023)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-05T10:00:40+00:00",
+    "url": "https://github.com/mui/material-ui/commit/2ecf9fe4d28e9194d789482ec07e7e84ebece114"
+  },
+  {
+    "sha": "23ea03a00383a19337ea537443c762d0639c5f25",
+    "message": "Bump GitHub Actions (#47024)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-05T09:08:46+00:00",
+    "url": "https://github.com/mui/material-ui/commit/23ea03a00383a19337ea537443c762d0639c5f25"
+  },
+  {
+    "sha": "2cf5320d21f9a916ce4b6f780deb25d418928aa1",
+    "message": "Bump @netlify/functions to ^4.2.7 (#47022)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-05T09:07:57+00:00",
+    "url": "https://github.com/mui/material-ui/commit/2cf5320d21f9a916ce4b6f780deb25d418928aa1"
+  },
+  {
+    "sha": "e59cf47643fa846b9fbdb4c2a890a1bbce459ca2",
+    "message": "Bump MUI infra packages (#47020)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-04T10:50:27+00:00",
+    "url": "https://github.com/mui/material-ui/commit/e59cf47643fa846b9fbdb4c2a890a1bbce459ca2"
+  },
+  {
+    "sha": "df22fa93e049e2a985e8f492e344d4aa6ce79cf6",
+    "message": "[code-infra] Publish docs from upstream (#47018)",
+    "author": "Janpot",
+    "committer": "web-flow",
+    "date": "2025-10-03T09:25:50+00:00",
+    "url": "https://github.com/mui/material-ui/commit/df22fa93e049e2a985e8f492e344d4aa6ce79cf6"
+  },
+  {
+    "sha": "b26d4746a5866f12deab1fbc599380807018ac2b",
+    "message": "[code-infra] Migrate `lodash` to `es-toolkit` (#46974)\n\nSigned-off-by: Wonsuk Choi <sukvvon@gmail.com>\nCo-authored-by: Jan Potoms <2109932+Janpot@users.noreply.github.com>",
+    "author": "sukvvon",
+    "committer": "web-flow",
+    "date": "2025-10-03T06:58:02+00:00",
+    "url": "https://github.com/mui/material-ui/commit/b26d4746a5866f12deab1fbc599380807018ac2b"
+  },
+  {
+    "sha": "28eadba9ec2899226ecbf4058b8fba1ddeab9e6d",
+    "message": "Release 7.3.4 (#47017)\n\nSigned-off-by: Jan Potoms <2109932+Janpot@users.noreply.github.com>\nCo-authored-by: Zeeshan Tamboli <zeeshan.tamboli@gmail.com>",
+    "author": "Janpot",
+    "committer": "web-flow",
+    "date": "2025-10-02T18:47:28+00:00",
+    "url": "https://github.com/mui/material-ui/commit/28eadba9ec2899226ecbf4058b8fba1ddeab9e6d"
+  },
+  {
+    "sha": "b0c15780816324fd0fb550325f730ed325b8c02c",
+    "message": "Bump MUI infra packages (#47001)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-02T15:18:40+00:00",
+    "url": "https://github.com/mui/material-ui/commit/b0c15780816324fd0fb550325f730ed325b8c02c"
+  },
+  {
+    "sha": "e9daba07b0da8cd10d99962c4d97c97e000ad959",
+    "message": "Revert \"[Tabs] Fix not scrolling to correct tab after refresh when auto scrollable (#46869)\" (#47014)",
+    "author": "ZeeshanTamboli",
+    "committer": "web-flow",
+    "date": "2025-10-02T12:19:05+00:00",
+    "url": "https://github.com/mui/material-ui/commit/e9daba07b0da8cd10d99962c4d97c97e000ad959"
+  },
+  {
+    "sha": "de830677fbbf6cdab08b311a8ddd638c566f3445",
+    "message": "[docs-infra] Sort package manager automatically (#46897)",
+    "author": "Janpot",
+    "committer": "web-flow",
+    "date": "2025-10-02T10:01:51+00:00",
+    "url": "https://github.com/mui/material-ui/commit/de830677fbbf6cdab08b311a8ddd638c566f3445"
+  },
+  {
+    "sha": "a100519350d40c92f204b2a8879cdf36a5a07b7e",
+    "message": "[code-infra] Bring @mui/lab back to unstable version (#47012)",
+    "author": "Janpot",
+    "committer": "web-flow",
+    "date": "2025-10-02T08:46:50+00:00",
+    "url": "https://github.com/mui/material-ui/commit/a100519350d40c92f204b2a8879cdf36a5a07b7e"
+  },
+  {
+    "sha": "139eaecdf5df529e8fe7458250a33be2c603d6ca",
+    "message": "[material-ui] Fix `ThemeOptions` and `createTheme*` cyclic dependency (#47007)",
+    "author": "siriwatknp",
+    "committer": "web-flow",
+    "date": "2025-10-02T01:43:48+00:00",
+    "url": "https://github.com/mui/material-ui/commit/139eaecdf5df529e8fe7458250a33be2c603d6ca"
+  },
+  {
+    "sha": "6984a79aa3ebde0ad9d1a21817de900f60b7dc90",
+    "message": "[code-infra] Fix package.json repo info for publishing (#47009)",
+    "author": "dav-is",
+    "committer": "web-flow",
+    "date": "2025-10-01T16:01:15+00:00",
+    "url": "https://github.com/mui/material-ui/commit/6984a79aa3ebde0ad9d1a21817de900f60b7dc90"
+  },
+  {
+    "sha": "7cd1872598e1b8626b15d24435a1a4ddbea4a4a1",
+    "message": "[release] v7.3.3 (#47006)",
+    "author": "dav-is",
+    "committer": "web-flow",
+    "date": "2025-10-01T15:12:01+00:00",
+    "url": "https://github.com/mui/material-ui/commit/7cd1872598e1b8626b15d24435a1a4ddbea4a4a1"
+  },
+  {
+    "sha": "987779cb41cf2a2c4d7da351ae214cea3e3ec8a0",
+    "message": "[website] Add Wispr Flow as gold sponsor (#47003)\n\nSigned-off-by: Raffaella Luzi Stoutland <136349774+rluzists1@users.noreply.github.com>\nCo-authored-by: Danail H. <hadjiatanasov@gmail.com>",
+    "author": "rluzists1",
+    "committer": "web-flow",
+    "date": "2025-10-01T13:44:06+00:00",
+    "url": "https://github.com/mui/material-ui/commit/987779cb41cf2a2c4d7da351ae214cea3e3ec8a0"
+  },
+  {
+    "sha": "8e638a9aa126b39054be1cfc30e2ed0aeae4ef23",
+    "message": "[website] Add `Price increases` section on the pricing page (#47005)",
+    "author": "DanailH",
+    "committer": "web-flow",
+    "date": "2025-09-30T16:18:06+00:00",
+    "url": "https://github.com/mui/material-ui/commit/8e638a9aa126b39054be1cfc30e2ed0aeae4ef23"
+  },
+  {
+    "sha": "dea93481fcfa9bfb21572f7e87271ebd65dc83fd",
+    "message": "[website] Add Kombai diamond sponsor (#46977)\n\nSigned-off-by: Raffaella Luzi Stoutland <136349774+rluzists1@users.noreply.github.com>\nCo-authored-by: Andrew <andrew@mui.com>\nCo-authored-by: Olivier Tassinari <oliviertassinari@users.noreply.github.com>",
+    "author": "rluzists1",
+    "committer": "web-flow",
+    "date": "2025-09-30T11:07:52+00:00",
+    "url": "https://github.com/mui/material-ui/commit/dea93481fcfa9bfb21572f7e87271ebd65dc83fd"
+  },
+  {
+    "sha": "9c005314b229d44d9466570a98fdfe4645257fca",
+    "message": "[code-infra] Publish from CI (#46851)",
+    "author": "Janpot",
+    "committer": "web-flow",
+    "date": "2025-09-30T10:08:00+00:00",
+    "url": "https://github.com/mui/material-ui/commit/9c005314b229d44d9466570a98fdfe4645257fca"
+  },
+  {
+    "sha": "411a87ab5ea796203606e268c3e756829e824130",
+    "message": "[code-infra] Convert reportBrokenLink script to ts (#47002)",
+    "author": "brijeshb42",
+    "committer": "web-flow",
+    "date": "2025-09-29T14:42:08+00:00",
+    "url": "https://github.com/mui/material-ui/commit/411a87ab5ea796203606e268c3e756829e824130"
+  },
+  {
+    "sha": "0e2c14e14f4643522804bcac0cc3586b5c09fe15",
+    "message": "[infra] Fix JSON files not being imported in TS demos (#47000)",
+    "author": "bernardobelchior",
+    "committer": "web-flow",
+    "date": "2025-09-29T12:08:02+00:00",
+    "url": "https://github.com/mui/material-ui/commit/0e2c14e14f4643522804bcac0cc3586b5c09fe15"
+  },
+  {
+    "sha": "18e0a48db2fd3667328b0135e457a668a39f15c2",
+    "message": "Bump playwright monorepo (#46991)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: ZeeshanTamboli <zeeshan.tamboli@gmail.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-29T08:39:34+00:00",
+    "url": "https://github.com/mui/material-ui/commit/18e0a48db2fd3667328b0135e457a668a39f15c2"
+  },
+  {
+    "sha": "46a85060ec8a899711936c9cd3d2261c8503e91e",
+    "message": "[Tabs] Fix not scrolling to correct tab after refresh when auto scrollable (#46869)\n\nCo-authored-by: Zeeshan Tamboli <zeeshan.tamboli@gmail.com>",
+    "author": "Jayesh-11",
+    "committer": "web-flow",
+    "date": "2025-09-28T10:23:03+00:00",
+    "url": "https://github.com/mui/material-ui/commit/46a85060ec8a899711936c9cd3d2261c8503e91e"
+  },
+  {
+    "sha": "71e7997e8a806ccb5604765efb7db876dfc162db",
+    "message": "Bump eslint to ^9.36.0 (#46995)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-28T08:46:15+00:00",
+    "url": "https://github.com/mui/material-ui/commit/71e7997e8a806ccb5604765efb7db876dfc162db"
+  },
+  {
+    "sha": "7aa84299ac279fc6c91154c6c8bb13f0da3c1142",
+    "message": "Bump react-swipeable-views to ^0.14.1 (#46994)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-28T07:30:15+00:00",
+    "url": "https://github.com/mui/material-ui/commit/7aa84299ac279fc6c91154c6c8bb13f0da3c1142"
+  },
+  {
+    "sha": "bdc9e73234f245eb492d1634c8c527d8f6d3e5d5",
+    "message": "Bump react-router to ^7.9.2 (#46993)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-28T07:27:38+00:00",
+    "url": "https://github.com/mui/material-ui/commit/bdc9e73234f245eb492d1634c8c527d8f6d3e5d5"
+  },
+  {
+    "sha": "bd28037bb888fd6a7e59365a49741b19a0d5e213",
+    "message": "Bump pnpm to 10.17.1 (#46992)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-28T07:09:50+00:00",
+    "url": "https://github.com/mui/material-ui/commit/bd28037bb888fd6a7e59365a49741b19a0d5e213"
+  },
+  {
+    "sha": "0323ba479428c374adad3de855ea8471ad624463",
+    "message": "Bump nextjs monorepo to ^15.5.4 (#46990)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-28T06:56:59+00:00",
+    "url": "https://github.com/mui/material-ui/commit/0323ba479428c374adad3de855ea8471ad624463"
+  },
+  {
+    "sha": "d045dd3c74a3d9846b7b4d024163bde2daed4b21",
+    "message": "Bump github/codeql-action action to v3.30.5 (#46989)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-28T06:51:40+00:00",
+    "url": "https://github.com/mui/material-ui/commit/d045dd3c74a3d9846b7b4d024163bde2daed4b21"
+  },
+  {
+    "sha": "718ba7eacd214a4b1cf509998fc29aa800c50631",
+    "message": "Bump babel-plugin-react-remove-properties to ^0.3.1 (#46988)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-28T06:45:04+00:00",
+    "url": "https://github.com/mui/material-ui/commit/718ba7eacd214a4b1cf509998fc29aa800c50631"
+  },
+  {
+    "sha": "0c76f411bb13e3c4c1336acd4344b4875f500c4f",
+    "message": "Bump @netlify/functions to ^4.2.6 (#46987)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-28T06:42:41+00:00",
+    "url": "https://github.com/mui/material-ui/commit/0c76f411bb13e3c4c1336acd4344b4875f500c4f"
+  },
+  {
+    "sha": "e98e41d284a75486655db1547e263ecc5ab67bdb",
+    "message": "[internal] Refactor `useForkRef` TS types: tighten `cleanupRef` and simplify ref typing (#46967)\n\nCo-authored-by: Zeeshan Tamboli <zeeshan.tamboli@gmail.com>",
+    "author": "wo-o29",
+    "committer": "web-flow",
+    "date": "2025-09-27T06:41:13+00:00",
+    "url": "https://github.com/mui/material-ui/commit/e98e41d284a75486655db1547e263ecc5ab67bdb"
+  },
+  {
+    "sha": "02f0caa49747867d7c5c384a1c72088e54f1aaf9",
+    "message": "Bump MUI infra packages (#46983)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-26T09:06:11+00:00",
+    "url": "https://github.com/mui/material-ui/commit/02f0caa49747867d7c5c384a1c72088e54f1aaf9"
+  },
+  {
+    "sha": "41300268c6c92361380c6d5b20e114508cd7c37b",
+    "message": "Bump @react-spring/web to ^10.0.3 (#46920)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-25T13:35:57+00:00",
+    "url": "https://github.com/mui/material-ui/commit/41300268c6c92361380c6d5b20e114508cd7c37b"
+  },
+  {
+    "sha": "647e6ee2cefb87f58c2ba4f28fe7880aa51b4faa",
+    "message": "[docs] Add a guide for building extensible themes (#46896)",
+    "author": "siriwatknp",
+    "committer": "web-flow",
+    "date": "2025-09-25T02:45:16+00:00",
+    "url": "https://github.com/mui/material-ui/commit/647e6ee2cefb87f58c2ba4f28fe7880aa51b4faa"
+  },
+  {
+    "sha": "292637d313d3ddfe1f1c956df6ad584712902ff2",
+    "message": "[code-infra] Update module resolution for typescript@next (#46940)",
+    "author": "Janpot",
+    "committer": "web-flow",
+    "date": "2025-09-24T09:52:55+00:00",
+    "url": "https://github.com/mui/material-ui/commit/292637d313d3ddfe1f1c956df6ad584712902ff2"
+  },
+  {
+    "sha": "3538543794d9c33295ad5e4d015ad9f1dacb0615",
+    "message": "Bump react-router to ^7.9.1 (#46960)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-23T12:29:02+00:00",
+    "url": "https://github.com/mui/material-ui/commit/3538543794d9c33295ad5e4d015ad9f1dacb0615"
+  },
+  {
+    "sha": "57396b5762c63554e4108f167d57de7293a9ff25",
+    "message": "Bump lerna to ^8.2.4 (#46958)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-23T08:00:34+00:00",
+    "url": "https://github.com/mui/material-ui/commit/57396b5762c63554e4108f167d57de7293a9ff25"
+  },
+  {
+    "sha": "e95d07e8ebc7ba0a242adeced52ee463b96e4969",
+    "message": "[docs] Add v7 community course to resources page (#46944)\n\nSigned-off-by: Ale <93217218+alelthomas@users.noreply.github.com>",
+    "author": "alelthomas",
+    "committer": "web-flow",
+    "date": "2025-09-22T14:48:18+00:00",
+    "url": "https://github.com/mui/material-ui/commit/e95d07e8ebc7ba0a242adeced52ee463b96e4969"
+  },
+  {
+    "sha": "1ba9a6e1ab930191245368d742d54118f48a155e",
+    "message": "Bump marked to ^16.3.0 (#46961)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-22T07:16:07+00:00",
+    "url": "https://github.com/mui/material-ui/commit/1ba9a6e1ab930191245368d742d54118f48a155e"
+  },
+  {
+    "sha": "b2e7dec1b11157876cfa32547401fda3b332ce54",
+    "message": "Bump @types/node to ^20.19.17 (#46957)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-22T07:14:11+00:00",
+    "url": "https://github.com/mui/material-ui/commit/b2e7dec1b11157876cfa32547401fda3b332ce54"
+  },
+  {
+    "sha": "e334993311d2654d1dbb819916317995ac28b936",
+    "message": "Bump MUI X to 8.11.3 (#46959)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-22T07:09:06+00:00",
+    "url": "https://github.com/mui/material-ui/commit/e334993311d2654d1dbb819916317995ac28b936"
+  },
+  {
+    "sha": "bc2c6f7ba72bd1599575ad4b6f5415dd1588ca79",
+    "message": "Bump @mui/internal-code-infra to ^0.0.3-canary.11 (#46956)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-22T06:51:02+00:00",
+    "url": "https://github.com/mui/material-ui/commit/bc2c6f7ba72bd1599575ad4b6f5415dd1588ca79"
+  },
+  {
+    "sha": "d8b365f0a3d830a094d65398f2d7dec46ff01d83",
+    "message": "Bump pnpm to 10.17.0 (#46962)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-21T12:43:58+00:00",
+    "url": "https://github.com/mui/material-ui/commit/d8b365f0a3d830a094d65398f2d7dec46ff01d83"
+  },
+  {
+    "sha": "3ad9475da7a51a061ac57e85d80d7f52b3280aad",
+    "message": "Bump @mui/internal-bundle-size-checker to ^1.0.9-canary.41 (#46935)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-19T14:34:16+00:00",
+    "url": "https://github.com/mui/material-ui/commit/3ad9475da7a51a061ac57e85d80d7f52b3280aad"
+  },
+  {
+    "sha": "770c1e8b8f8a2ce0868f341741208c7852a5c1c8",
+    "message": "[docs-infra] Fix markdown generation script to find correct files (#46954)",
+    "author": "siriwatknp",
+    "committer": "web-flow",
+    "date": "2025-09-19T08:01:41+00:00",
+    "url": "https://github.com/mui/material-ui/commit/770c1e8b8f8a2ce0868f341741208c7852a5c1c8"
+  },
+  {
+    "sha": "7847e5e9151c589487572dbe90c9c8943e855228",
+    "message": "[docs-infra] Fix unnecessary redirects (#46951)\n\nSigned-off-by: Jan Potoms <2109932+Janpot@users.noreply.github.com>",
+    "author": "Janpot",
+    "committer": "web-flow",
+    "date": "2025-09-18T14:58:16+00:00",
+    "url": "https://github.com/mui/material-ui/commit/7847e5e9151c589487572dbe90c9c8943e855228"
+  },
+  {
+    "sha": "c9ca97981ff459bc268ff7ccf01616b92a62757c",
+    "message": "[material-ui][locale] Split locales into separate files (#46933)\n\nSigned-off-by: Lukas Tyla <llukas.tyla@gmail.com>\nCo-authored-by: Lukas Tyla <llukas.tyla@gmail.com>",
+    "author": "christopherschroer",
+    "committer": "web-flow",
+    "date": "2025-09-18T09:45:47+00:00",
+    "url": "https://github.com/mui/material-ui/commit/c9ca97981ff459bc268ff7ccf01616b92a62757c"
+  },
+  {
+    "sha": "d06e89c8970202e96a21fc94e8dc219a3451a66e",
+    "message": "Bump MUI X to 8.11.2 (#46924)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-17T06:35:18+00:00",
+    "url": "https://github.com/mui/material-ui/commit/d06e89c8970202e96a21fc94e8dc219a3451a66e"
+  },
+  {
+    "sha": "b857742bf6a0f5013166483156aa6b9714d4eeb4",
+    "message": "Bump pnpm to 10.16.1 (#46927)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-16T23:33:31+00:00",
+    "url": "https://github.com/mui/material-ui/commit/b857742bf6a0f5013166483156aa6b9714d4eeb4"
+  },
+  {
+    "sha": "eff69c8e7608db63eb7bafd22a69b6f0cd15ed24",
+    "message": "[code-infra] Run continuous releases during ci-check (#46948)",
+    "author": "Janpot",
+    "committer": "web-flow",
+    "date": "2025-09-16T17:20:17+00:00",
+    "url": "https://github.com/mui/material-ui/commit/eff69c8e7608db63eb7bafd22a69b6f0cd15ed24"
+  },
+  {
+    "sha": "245cbc848d25aa6b15d981739799a3edf30184b5",
+    "message": "Bump github/codeql-action action to v3.30.3 (#46923)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-16T14:46:16+00:00",
+    "url": "https://github.com/mui/material-ui/commit/245cbc848d25aa6b15d981739799a3edf30184b5"
+  },
+  {
+    "sha": "b35f2060626bf6cf5ca80f6bb7f2c210459d38ef",
+    "message": "[blog] Fix year in Punta Cana retreat post (#46943)",
+    "author": "mapache-salvaje",
+    "committer": "web-flow",
+    "date": "2025-09-16T14:00:01+00:00",
+    "url": "https://github.com/mui/material-ui/commit/b35f2060626bf6cf5ca80f6bb7f2c210459d38ef"
+  },
+  {
+    "sha": "6afef273293998ee808cb4763690107bd2d4aec9",
+    "message": "Bump @types/react to ^19.1.13 (#46922)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-16T09:11:42+00:00",
+    "url": "https://github.com/mui/material-ui/commit/6afef273293998ee808cb4763690107bd2d4aec9"
+  },
+  {
+    "sha": "4c2222f2c8364c0eaea161f2a7f2b635989ac8fa",
+    "message": "Bump @types/node to ^20.19.15 (#46921)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-16T08:00:33+00:00",
+    "url": "https://github.com/mui/material-ui/commit/4c2222f2c8364c0eaea161f2a7f2b635989ac8fa"
+  },
+  {
+    "sha": "e9183d0832784227c42029ca7fdc877f1bae6ca0",
+    "message": "[docs-infra] Remove `dangerouslySetInnerHTML` for ad description (#46936)",
+    "author": "Janpot",
+    "committer": "web-flow",
+    "date": "2025-09-16T07:27:24+00:00",
+    "url": "https://github.com/mui/material-ui/commit/e9183d0832784227c42029ca7fdc877f1bae6ca0"
+  },
+  {
+    "sha": "4a24067c813ad50290f81195922d3cda0a858a52",
+    "message": "[website] Remove impersonator twitter link (#46939)\n\nCo-authored-by: Jan Potoms <2109932+Janpot@users.noreply.github.com>",
+    "author": "mapache-salvaje",
+    "committer": "web-flow",
+    "date": "2025-09-15T20:44:46+00:00",
+    "url": "https://github.com/mui/material-ui/commit/4a24067c813ad50290f81195922d3cda0a858a52"
+  },
+  {
+    "sha": "3dccbefcb41a932deca1950ea001ae16b41e58b0",
+    "message": "[blog] Punta Cana retreat post (#46892)\n\nCo-authored-by: Jan Potoms <2109932+Janpot@users.noreply.github.com>",
+    "author": "mapache-salvaje",
+    "committer": "web-flow",
+    "date": "2025-09-15T18:43:34+00:00",
+    "url": "https://github.com/mui/material-ui/commit/3dccbefcb41a932deca1950ea001ae16b41e58b0"
+  },
+  {
+    "sha": "252c1f0dedff58adc46a050507924296350aff4a",
+    "message": "[code-infra] Fix github actions check for continuous release (#46941)",
+    "author": "Janpot",
+    "committer": "web-flow",
+    "date": "2025-09-15T17:02:11+00:00",
+    "url": "https://github.com/mui/material-ui/commit/252c1f0dedff58adc46a050507924296350aff4a"
+  },
+  {
+    "sha": "310a76ee79c212cacba85ae8c1c8984d9b74c182",
+    "message": "[Autocomplete] Sync highlighted index when popup is opened (#46894)",
+    "author": "ZeeshanTamboli",
+    "committer": "web-flow",
+    "date": "2025-09-15T14:54:21+00:00",
+    "url": "https://github.com/mui/material-ui/commit/310a76ee79c212cacba85ae8c1c8984d9b74c182"
+  },
+  {
+    "sha": "71a2b1519e5ee138de35d4d02002f91d055fb885",
+    "message": "[code-infra] Address high/critical dependabot reports (#46937)",
+    "author": "Janpot",
+    "committer": "web-flow",
+    "date": "2025-09-15T14:32:55+00:00",
+    "url": "https://github.com/mui/material-ui/commit/71a2b1519e5ee138de35d4d02002f91d055fb885"
+  },
+  {
+    "sha": "ccaf003f9b56600a73119945d15d886b1052bfdd",
+    "message": "[code-infra] Update ci.yml triggers (#46860)",
+    "author": "Janpot",
+    "committer": "web-flow",
+    "date": "2025-09-15T13:19:52+00:00",
+    "url": "https://github.com/mui/material-ui/commit/ccaf003f9b56600a73119945d15d886b1052bfdd"
+  },
+  {
+    "sha": "7b4e85daf5ec7caf9cd02565f9c059e1f775ec9a",
+    "message": "[infra] Turn `literal | (string & {})` to `PropTypes.string` (#46934)",
+    "author": "siriwatknp",
+    "committer": "web-flow",
+    "date": "2025-09-15T08:07:33+00:00",
+    "url": "https://github.com/mui/material-ui/commit/7b4e85daf5ec7caf9cd02565f9c059e1f775ec9a"
+  },
+  {
+    "sha": "00f9f1f45f29995d0a7f865534d8a57e17e7fd60",
+    "message": "[docs] Improve performance of Default Theme Viewer (#46841)",
+    "author": "sai6855",
+    "committer": "web-flow",
+    "date": "2025-09-15T03:40:24+00:00",
+    "url": "https://github.com/mui/material-ui/commit/00f9f1f45f29995d0a7f865534d8a57e17e7fd60"
+  },
+  {
+    "sha": "4d326a54a7da25ecb5af0e2514779d254accb323",
+    "message": "[website] pnpm docs:sync-team\n\nI have updated the description to avoid to confuse the sales team\nthat we are building.",
+    "author": "oliviertassinari",
+    "committer": "oliviertassinari",
+    "date": "2025-09-13T22:31:28+00:00",
+    "url": "https://github.com/mui/material-ui/commit/4d326a54a7da25ecb5af0e2514779d254accb323"
+  },
+  {
+    "sha": "a0a7a28c87edda7215259f5ebe2b0906f88081bf",
+    "message": "Bump eslint to ^9.35.0 (#46883)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-12T12:59:35+00:00",
+    "url": "https://github.com/mui/material-ui/commit/a0a7a28c87edda7215259f5ebe2b0906f88081bf"
+  },
+  {
+    "sha": "2d6f03207a4f525e12288d405c51a6f69f499fbb",
+    "message": "[code-infra] Exact match for renovate file name (#46916)",
+    "author": "Janpot",
+    "committer": "web-flow",
+    "date": "2025-09-12T11:57:56+00:00",
+    "url": "https://github.com/mui/material-ui/commit/2d6f03207a4f525e12288d405c51a6f69f499fbb"
+  },
+  {
+    "sha": "7e32a251d293456daef2efc6e3ef5c3f2e67b9c4",
+    "message": "[code-infra] Disable dependency update for `@material-ui/core` in codemod (#46899)",
+    "author": "Janpot",
+    "committer": "web-flow",
+    "date": "2025-09-12T09:51:38+00:00",
+    "url": "https://github.com/mui/material-ui/commit/7e32a251d293456daef2efc6e3ef5c3f2e67b9c4"
+  },
+  {
+    "sha": "7eaca25203f8f4ec0172252131fdefc18e99e4fd",
+    "message": "[docs][Steppers] Replace TransitionProps with slotProps.transition (#46898)",
+    "author": "sai6855",
+    "committer": "web-flow",
+    "date": "2025-09-12T09:40:54+00:00",
+    "url": "https://github.com/mui/material-ui/commit/7eaca25203f8f4ec0172252131fdefc18e99e4fd"
+  },
+  {
+    "sha": "b5b51490ab8e5b7c932aa07d8eb1bc947496f1cc",
+    "message": "[material-ui][CircularProgress] Add track slot via enableTrackSlot (#46907)",
+    "author": "monam2",
+    "committer": "web-flow",
+    "date": "2025-09-12T06:15:50+00:00",
+    "url": "https://github.com/mui/material-ui/commit/b5b51490ab8e5b7c932aa07d8eb1bc947496f1cc"
+  },
+  {
+    "sha": "82e502ee22278232900907d9185cb24445bf8727",
+    "message": "Bump tailwindcss monorepo to ^4.1.13 (#46882)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-12T03:57:14+00:00",
+    "url": "https://github.com/mui/material-ui/commit/82e502ee22278232900907d9185cb24445bf8727"
+  },
+  {
+    "sha": "c5ef4f184fc6224b9fff42b4d39076f707cef3ee",
+    "message": "Bump react monorepo (#46881)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-12T03:54:27+00:00",
+    "url": "https://github.com/mui/material-ui/commit/c5ef4f184fc6224b9fff42b4d39076f707cef3ee"
+  },
+  {
+    "sha": "7bb0713fe9eb60d2e17451ce66f06ca3d4b9224a",
+    "message": "Bump pnpm to 10.15.1 (#46880)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-12T03:45:42+00:00",
+    "url": "https://github.com/mui/material-ui/commit/7bb0713fe9eb60d2e17451ce66f06ca3d4b9224a"
+  },
+  {
+    "sha": "8e94e2ee73d0fe9c1cca2f57ec7cd6213f4bb90c",
+    "message": "Bump nextjs monorepo to ^15.5.3 (#46879)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-11T13:11:49+00:00",
+    "url": "https://github.com/mui/material-ui/commit/8e94e2ee73d0fe9c1cca2f57ec7cd6213f4bb90c"
+  },
+  {
+    "sha": "467f0589dad2185e2ff2011d87b1c559f2000709",
+    "message": "Bump flexsearch to ^0.8.212 (#46875)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-11T12:30:40+00:00",
+    "url": "https://github.com/mui/material-ui/commit/467f0589dad2185e2ff2011d87b1c559f2000709"
+  },
+  {
+    "sha": "792dd68dc941ecb99a81167e6b4259feda773151",
+    "message": "Bump babel monorepo to ^7.28.4 (#46872)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-11T12:26:19+00:00",
+    "url": "https://github.com/mui/material-ui/commit/792dd68dc941ecb99a81167e6b4259feda773151"
+  },
+  {
+    "sha": "d5a4f60c4588aeefb0803eb89e9921bee09fc7e1",
+    "message": "Bump @types/node to ^20.19.13 (#46871)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-11T12:24:46+00:00",
+    "url": "https://github.com/mui/material-ui/commit/d5a4f60c4588aeefb0803eb89e9921bee09fc7e1"
+  },
+  {
+    "sha": "10108041d1fb41467d009e86c3278f6f85b4291f",
+    "message": "[code-infra] Transpile `assertion-error` in karma tests (#46909)",
+    "author": "Janpot",
+    "committer": "web-flow",
+    "date": "2025-09-11T11:40:11+00:00",
+    "url": "https://github.com/mui/material-ui/commit/10108041d1fb41467d009e86c3278f6f85b4291f"
+  },
+  {
+    "sha": "2099cb0e1f5dc26317a7a0ce3c23192c80b40f6e",
+    "message": "[internal] Fix naming to match convention",
+    "author": "oliviertassinari",
+    "committer": "oliviertassinari",
+    "date": "2025-09-10T21:56:14+00:00",
+    "url": "https://github.com/mui/material-ui/commit/2099cb0e1f5dc26317a7a0ce3c23192c80b40f6e"
+  },
+  {
+    "sha": "29aad62ada8205abfb210eb1ad89b5c27d592063",
+    "message": "[internal] Fix naming to match convention",
+    "author": "oliviertassinari",
+    "committer": "oliviertassinari",
+    "date": "2025-09-10T21:44:05+00:00",
+    "url": "https://github.com/mui/material-ui/commit/29aad62ada8205abfb210eb1ad89b5c27d592063"
+  },
+  {
+    "sha": "5ff7d13a71d13438d3b818d8da6059e0ebbddece",
+    "message": "[code-infra] Disable browserstack on circleci cron jobs (#46905)",
+    "author": "Janpot",
+    "committer": "web-flow",
+    "date": "2025-09-10T15:09:48+00:00",
+    "url": "https://github.com/mui/material-ui/commit/5ff7d13a71d13438d3b818d8da6059e0ebbddece"
+  },
+  {
+    "sha": "5681f0a0b49c90927d42e73ff3f4720431549c89",
+    "message": "[code-infra] Remove `copy-files` command usage from packages (#46902)",
+    "author": "brijeshb42",
+    "committer": "web-flow",
+    "date": "2025-09-10T15:03:25+00:00",
+    "url": "https://github.com/mui/material-ui/commit/5681f0a0b49c90927d42e73ff3f4720431549c89"
+  },
+  {
+    "sha": "9625dbe2057bfcc766cb74aab72e4ed8ed285913",
+    "message": "[code-infra] Low-hanging ts conversion (#46903)",
+    "author": "Janpot",
+    "committer": "web-flow",
+    "date": "2025-09-10T14:21:05+00:00",
+    "url": "https://github.com/mui/material-ui/commit/9625dbe2057bfcc766cb74aab72e4ed8ed285913"
+  },
+  {
+    "sha": "29f37dc2b9f644bb8a0f3ca3c7898a1c0e2acc5a",
+    "message": "[code-infra] Bring batch of changes from vitest PR (#46795)",
+    "author": "Janpot",
+    "committer": "web-flow",
+    "date": "2025-09-10T08:45:37+00:00",
+    "url": "https://github.com/mui/material-ui/commit/29f37dc2b9f644bb8a0f3ca3c7898a1c0e2acc5a"
+  },
+  {
+    "sha": "5f39c8b8dd9b2ce87f70223bbf4a1516a33d56f1",
+    "message": "Bump GitHub Actions (#46876)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-09T18:17:10+00:00",
+    "url": "https://github.com/mui/material-ui/commit/5f39c8b8dd9b2ce87f70223bbf4a1516a33d56f1"
+  },
+  {
+    "sha": "6feb49797b68101e7c82ffa20d9d8abaaf62b077",
+    "message": "Bump MUI infra packages (#46889)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-09T15:11:19+00:00",
+    "url": "https://github.com/mui/material-ui/commit/6feb49797b68101e7c82ffa20d9d8abaaf62b077"
+  },
+  {
+    "sha": "5d2ba0706901bd022a3e271e6ab8ddcd26b066ee",
+    "message": "Bump code-infra:devDependencies (major) (#46886)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: Brijesh Bittu <717550+brijeshb42@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-09T08:42:25+00:00",
+    "url": "https://github.com/mui/material-ui/commit/5d2ba0706901bd022a3e271e6ab8ddcd26b066ee"
+  },
+  {
+    "sha": "ea95d06e75c7e25c8236183310e8eda3fd07cd4a",
+    "message": "[code-infra] Remove dependency on `fs-extra` (#46755)",
+    "author": "bernardobelchior",
+    "committer": "web-flow",
+    "date": "2025-09-08T14:31:31+00:00",
+    "url": "https://github.com/mui/material-ui/commit/ea95d06e75c7e25c8236183310e8eda3fd07cd4a"
+  },
+  {
+    "sha": "d1c82178be9585beba603f99b111af202505b717",
+    "message": "[code-infra] Make error code extraction independent of build (#46865)",
+    "author": "brijeshb42",
+    "committer": "web-flow",
+    "date": "2025-09-08T10:50:27+00:00",
+    "url": "https://github.com/mui/material-ui/commit/d1c82178be9585beba603f99b111af202505b717"
+  },
+  {
+    "sha": "ef895a4362ea62a375f4f68705a5d5304e048c61",
+    "message": "Bump MUI X to 8.11.1 (#46884)",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-08T09:56:00+00:00",
+    "url": "https://github.com/mui/material-ui/commit/ef895a4362ea62a375f4f68705a5d5304e048c61"
+  },
+  {
+    "sha": "0237fda0af8d74a49d0fdcacf26d2ad721f95dd6",
+    "message": "[test] Split infinitive\n\nSame as https://github.com/mui/material-ui/pull/24884.\nWe will need an eslint rule / make the API not work at one point.",
+    "author": "oliviertassinari",
+    "committer": "oliviertassinari",
+    "date": "2025-09-08T09:42:25+00:00",
+    "url": "https://github.com/mui/material-ui/commit/0237fda0af8d74a49d0fdcacf26d2ad721f95dd6"
+  },
+  {
+    "sha": "24a4e65f650b6cb581ea4edb46260cb6cdf917f8",
+    "message": "Bump dayjs to ^1.11.18 (#46874)",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-08T08:18:23+00:00",
+    "url": "https://github.com/mui/material-ui/commit/24a4e65f650b6cb581ea4edb46260cb6cdf917f8"
+  },
+  {
+    "sha": "1f6f66195e3f40c0d0313ec9083ff9abc8380f6e",
+    "message": "Bump Vite & Vitest (#46885)",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-08T08:16:52+00:00",
+    "url": "https://github.com/mui/material-ui/commit/1f6f66195e3f40c0d0313ec9083ff9abc8380f6e"
+  },
+  {
+    "sha": "aa32ea22807e54d7cdfab653a095f627ffd2d673",
+    "message": "Bump mocha to ^11.7.2 (#46878)",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-08T08:15:31+00:00",
+    "url": "https://github.com/mui/material-ui/commit/aa32ea22807e54d7cdfab653a095f627ffd2d673"
+  },
+  {
+    "sha": "00972334a565655b49baeea76c2c16191c47ed4d",
+    "message": "Bump marked to ^16.2.1 (#46877)",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-08T08:14:33+00:00",
+    "url": "https://github.com/mui/material-ui/commit/00972334a565655b49baeea76c2c16191c47ed4d"
+  },
+  {
+    "sha": "76e2854c58b4b631a8de752b5fb80592481bc284",
+    "message": "Bump @netlify/functions to ^4.2.5 (#46870)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-08T07:36:53+00:00",
+    "url": "https://github.com/mui/material-ui/commit/76e2854c58b4b631a8de752b5fb80592481bc284"
+  },
+  {
+    "sha": "eabda77349a712cc62924411ab3beb88026aeb9b",
+    "message": "[internal] Use same option as other repositories",
+    "author": "oliviertassinari",
+    "committer": "oliviertassinari",
+    "date": "2025-09-07T19:23:10+00:00",
+    "url": "https://github.com/mui/material-ui/commit/eabda77349a712cc62924411ab3beb88026aeb9b"
+  },
+  {
+    "sha": "fed4a9957d644ad4a18ab042f98ce021a3eddc7a",
+    "message": "[docs] Fix typo in blog component MainContent (#46868)\n\nCo-authored-by: ZeeshanTamboli <zeeshan.tamboli@gmail.com>",
+    "author": "jonyen",
+    "committer": "web-flow",
+    "date": "2025-09-06T03:53:59+00:00",
+    "url": "https://github.com/mui/material-ui/commit/fed4a9957d644ad4a18ab042f98ce021a3eddc7a"
+  },
+  {
+    "sha": "9d1922a0c0b30d7939ddff9b32d8f2bb6414df4c",
+    "message": "[internal] Normalize <meta name='viewport'",
+    "author": "oliviertassinari",
+    "committer": "oliviertassinari",
+    "date": "2025-09-05T21:55:39+00:00",
+    "url": "https://github.com/mui/material-ui/commit/9d1922a0c0b30d7939ddff9b32d8f2bb6414df4c"
+  },
+  {
+    "sha": "f1aae008ee1899b6a55e0a44940d2f405065829e",
+    "message": "[internal] Normalize charset='utf-8'",
+    "author": "oliviertassinari",
+    "committer": "oliviertassinari",
+    "date": "2025-09-05T21:53:19+00:00",
+    "url": "https://github.com/mui/material-ui/commit/f1aae008ee1899b6a55e0a44940d2f405065829e"
+  },
+  {
+    "sha": "83c827c8ecda6fa9ab946086d2142ecd7a47c87e",
+    "message": "Bump MUI infra packages (#46866)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-05T14:20:56+00:00",
+    "url": "https://github.com/mui/material-ui/commit/83c827c8ecda6fa9ab946086d2142ecd7a47c87e"
+  },
+  {
+    "sha": "73191b22f9f90bf75efe338567ce54fbe2173835",
+    "message": "Bump GitHub Actions (major) (#46772)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-05T11:31:36+00:00",
+    "url": "https://github.com/mui/material-ui/commit/73191b22f9f90bf75efe338567ce54fbe2173835"
+  },
+  {
+    "sha": "36f56dfa1366cbe5fb733a9cacda79d5bf8a92bd",
+    "message": "[infra] Bump node.js version and make local usage strict (#46834)",
+    "author": "brijeshb42",
+    "committer": "web-flow",
+    "date": "2025-09-05T10:59:49+00:00",
+    "url": "https://github.com/mui/material-ui/commit/36f56dfa1366cbe5fb733a9cacda79d5bf8a92bd"
+  },
+  {
+    "sha": "cc5313ce6a2d49bad9ca99ce3b790e411671a138",
+    "message": "Bump MUI infra packages (#46855)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-04T09:50:34+00:00",
+    "url": "https://github.com/mui/material-ui/commit/cc5313ce6a2d49bad9ca99ce3b790e411671a138"
+  },
+  {
+    "sha": "48b5eef29aedd3559954b7e70dc1ec450ba4ea96",
+    "message": "[docs-infra] Display \"View as Markdown\" only on Material UI  (#46861)",
+    "author": "siriwatknp",
+    "committer": "web-flow",
+    "date": "2025-09-04T05:49:59+00:00",
+    "url": "https://github.com/mui/material-ui/commit/48b5eef29aedd3559954b7e70dc1ec450ba4ea96"
+  },
+  {
+    "sha": "fe8ec9ef468b05a3e93030cbe95dc60a4e1849da",
+    "message": "[infra] Remove \"main\" fields from publishable packages (#46856)",
+    "author": "brijeshb42",
+    "committer": "web-flow",
+    "date": "2025-09-03T15:44:30+00:00",
+    "url": "https://github.com/mui/material-ui/commit/fe8ec9ef468b05a3e93030cbe95dc60a4e1849da"
+  },
+  {
+    "sha": "914152f0a53f174046e54f31a5b901f6b5b8332e",
+    "message": "Bump @mui/internal-bundle-size-checker to ^1.0.9-canary.36 (#46854)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: Janpot <2109932+Janpot@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-02T11:20:40+00:00",
+    "url": "https://github.com/mui/material-ui/commit/914152f0a53f174046e54f31a5b901f6b5b8332e"
+  },
+  {
+    "sha": "ebd180cdd48e365aa0c5c54b6568d5efc320590d",
+    "message": "Bump MUI infra packages (#46849)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-02T05:57:49+00:00",
+    "url": "https://github.com/mui/material-ui/commit/ebd180cdd48e365aa0c5c54b6568d5efc320590d"
+  },
+  {
+    "sha": "c91a43a91a06fb1aa6fcce4e165fe444aa3cab36",
+    "message": "[docs] Update Click-Away Listener URL in Popper docs (#46853)\n\nSigned-off-by: PajLe <pavle.pajle@gmail.com>\nCo-authored-by: ZeeshanTamboli <zeeshan.tamboli@gmail.com>",
+    "author": "PajLe",
+    "committer": "web-flow",
+    "date": "2025-09-02T05:54:56+00:00",
+    "url": "https://github.com/mui/material-ui/commit/c91a43a91a06fb1aa6fcce4e165fe444aa3cab36"
+  },
+  {
+    "sha": "4997e7159dc150d37596972d3ce704b32c010a9e",
+    "message": "[website] Update Luis's avatar image (#46852)",
+    "author": "DanailH",
+    "committer": "web-flow",
+    "date": "2025-09-02T05:26:06+00:00",
+    "url": "https://github.com/mui/material-ui/commit/4997e7159dc150d37596972d3ce704b32c010a9e"
+  },
+  {
+    "sha": "857be0e3f7807c5c2e35b558fb34c6969b134409",
+    "message": "[release] v7.3.2 (#46848)",
+    "author": "siriwatknp",
+    "committer": "web-flow",
+    "date": "2025-09-02T01:52:29+00:00",
+    "url": "https://github.com/mui/material-ui/commit/857be0e3f7807c5c2e35b558fb34c6969b134409"
+  },
+  {
+    "sha": "2df7f3a450fdf663b760c4863796a8e5cd52acb6",
+    "message": "[internal] Simplify valelint CI run",
+    "author": "oliviertassinari",
+    "committer": "oliviertassinari",
+    "date": "2025-09-01T14:34:14+00:00",
+    "url": "https://github.com/mui/material-ui/commit/2df7f3a450fdf663b760c4863796a8e5cd52acb6"
+  },
+  {
+    "sha": "f05d940ccf15d1b4b48285b8d61954485f43d5c3",
+    "message": "Revert \"Bump stylelint-config-standard to ^39.0.0 (#46656)\"\n\nThis reverts commit 0ded69fcbe6eb9ad190c75c8769d39c9ec0ec904.",
+    "author": "oliviertassinari",
+    "committer": "oliviertassinari",
+    "date": "2025-09-01T12:58:39+00:00",
+    "url": "https://github.com/mui/material-ui/commit/f05d940ccf15d1b4b48285b8d61954485f43d5c3"
+  },
+  {
+    "sha": "108200dbd405087976cd042a5901805bc23d3ee2",
+    "message": "[website] Open the Store engineer role (#46845)",
+    "author": "DanailH",
+    "committer": "web-flow",
+    "date": "2025-09-01T11:18:25+00:00",
+    "url": "https://github.com/mui/material-ui/commit/108200dbd405087976cd042a5901805bc23d3ee2"
+  },
+  {
+    "sha": "a1105bb21e4a569c1261e2a7b92c367fb9402b4c",
+    "message": "[website] Add Luis to the About us page (#46844)",
+    "author": "DanailH",
+    "committer": "web-flow",
+    "date": "2025-09-01T11:18:15+00:00",
+    "url": "https://github.com/mui/material-ui/commit/a1105bb21e4a569c1261e2a7b92c367fb9402b4c"
+  },
+  {
+    "sha": "daac68819e564f84c07cf3b3c918ba854fd80451",
+    "message": "[website] Update sales roles openings (#46843)",
+    "author": "DanailH",
+    "committer": "web-flow",
+    "date": "2025-09-01T11:17:59+00:00",
+    "url": "https://github.com/mui/material-ui/commit/daac68819e564f84c07cf3b3c918ba854fd80451"
+  },
+  {
+    "sha": "0ded69fcbe6eb9ad190c75c8769d39c9ec0ec904",
+    "message": "Bump stylelint-config-standard to ^39.0.0 (#46656)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-31T14:51:04+00:00",
+    "url": "https://github.com/mui/material-ui/commit/0ded69fcbe6eb9ad190c75c8769d39c9ec0ec904"
+  },
+  {
+    "sha": "487f0e51220f5b4ffbdc177d8f56fba3c3c09352",
+    "message": "[docs] Remove outdated Next.js lint command (#46847)",
+    "author": "oliviertassinari",
+    "committer": "web-flow",
+    "date": "2025-08-31T13:52:41+00:00",
+    "url": "https://github.com/mui/material-ui/commit/487f0e51220f5b4ffbdc177d8f56fba3c3c09352"
+  },
+  {
+    "sha": "648ca6a944ad38b062f07242c91bdf0f1c69a96e",
+    "message": "Bump @types/stylis to ^4.2.7 (#46811)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-31T12:54:33+00:00",
+    "url": "https://github.com/mui/material-ui/commit/648ca6a944ad38b062f07242c91bdf0f1c69a96e"
+  },
+  {
+    "sha": "905b71e380ebd939fdfe96d221fc7abae60f8673",
+    "message": "Bump playwright monorepo (#46818)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: ZeeshanTamboli <zeeshan.tamboli@gmail.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-30T04:35:47+00:00",
+    "url": "https://github.com/mui/material-ui/commit/905b71e380ebd939fdfe96d221fc7abae60f8673"
+  },
+  {
+    "sha": "5abd13e763cc25455674feb077e92ebe51c3bb30",
+    "message": "Bump MUI infra packages (#46831)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-29T14:38:02+00:00",
+    "url": "https://github.com/mui/material-ui/commit/5abd13e763cc25455674feb077e92ebe51c3bb30"
+  },
+  {
+    "sha": "8ff63eda538d64ca3c7917328e5e60bcdbe8cf44",
+    "message": "Bump pnpm to 10.15.0 (#46819)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: Brijesh Bittu <717550+brijeshb42@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-29T09:10:21+00:00",
+    "url": "https://github.com/mui/material-ui/commit/8ff63eda538d64ca3c7917328e5e60bcdbe8cf44"
+  },
+  {
+    "sha": "d503dd7bf09d36819201cedf1c9f2b0c82ad6e6f",
+    "message": "[docs] Add `View as Markdown` to component link header (#46835)",
+    "author": "siriwatknp",
+    "committer": "web-flow",
+    "date": "2025-08-28T01:56:13+00:00",
+    "url": "https://github.com/mui/material-ui/commit/d503dd7bf09d36819201cedf1c9f2b0c82ad6e6f"
+  },
+  {
+    "sha": "24a9456a2852772ebb29391caf6ff18588e2641a",
+    "message": "[docs-infra] Set origin to generated `llms.txt` (#46833)",
+    "author": "siriwatknp",
+    "committer": "web-flow",
+    "date": "2025-08-28T01:55:26+00:00",
+    "url": "https://github.com/mui/material-ui/commit/24a9456a2852772ebb29391caf6ff18588e2641a"
+  },
+  {
+    "sha": "5cea2ba5147f68b468799c2248fac5c146196db4",
+    "message": "[docs] Add a link to open `llms.txt` (#46832)",
+    "author": "siriwatknp",
+    "committer": "web-flow",
+    "date": "2025-08-28T01:51:13+00:00",
+    "url": "https://github.com/mui/material-ui/commit/5cea2ba5147f68b468799c2248fac5c146196db4"
+  },
+  {
+    "sha": "8e9afbf5c8a4d6f6862c5e9c8b90b342353ff6b1",
+    "message": "[docs-infra] Fix AbortController error (#46408)",
+    "author": "oliviertassinari",
+    "committer": "web-flow",
+    "date": "2025-08-27T22:03:41+00:00",
+    "url": "https://github.com/mui/material-ui/commit/8e9afbf5c8a4d6f6862c5e9c8b90b342353ff6b1"
+  },
+  {
+    "sha": "41da88f24d0c2a2ccb5480a95d352a6650607080",
+    "message": "[internal] Improve useControlled() strict mode handling (#46807)\n\nSigned-off-by: Olivier Tassinari <oliviertassinari@users.noreply.github.com>",
+    "author": "oliviertassinari",
+    "committer": "web-flow",
+    "date": "2025-08-26T11:55:18+00:00",
+    "url": "https://github.com/mui/material-ui/commit/41da88f24d0c2a2ccb5480a95d352a6650607080"
+  },
+  {
+    "sha": "3634b329e07e81f2e1d0a1a39f12e03e24e13e12",
+    "message": "[docs-infra] Block than more feedback submissions (#46824)\n\nSigned-off-by: Olivier Tassinari <oliviertassinari@users.noreply.github.com>\nCo-authored-by: Jan Potoms <2109932+Janpot@users.noreply.github.com>",
+    "author": "oliviertassinari",
+    "committer": "web-flow",
+    "date": "2025-08-25T22:10:56+00:00",
+    "url": "https://github.com/mui/material-ui/commit/3634b329e07e81f2e1d0a1a39f12e03e24e13e12"
+  },
+  {
+    "sha": "37b40afd9132394d4ea8be7ba9ca734f2cd65355",
+    "message": "[code-infra] Remove some csbci references (#46797)\n\nSigned-off-by: Olivier Tassinari <oliviertassinari@users.noreply.github.com>\nCo-authored-by: Olivier Tassinari <olivier.tassinari@gmail.com>\nCo-authored-by: Olivier Tassinari <oliviertassinari@users.noreply.github.com>",
+    "author": "Janpot",
+    "committer": "web-flow",
+    "date": "2025-08-25T13:52:08+00:00",
+    "url": "https://github.com/mui/material-ui/commit/37b40afd9132394d4ea8be7ba9ca734f2cd65355"
+  },
+  {
+    "sha": "cb67d3f9dd02f683388888898d102d49dd6df2e3",
+    "message": "Bump MUI infra packages (#46823)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-25T13:51:14+00:00",
+    "url": "https://github.com/mui/material-ui/commit/cb67d3f9dd02f683388888898d102d49dd6df2e3"
+  },
+  {
+    "sha": "465abb7b7083279defac41d01cbccc4b5677ea74",
+    "message": "Bump nextjs monorepo to ^15.5.0 (#46817)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-25T07:32:07+00:00",
+    "url": "https://github.com/mui/material-ui/commit/465abb7b7083279defac41d01cbccc4b5677ea74"
+  },
+  {
+    "sha": "433d74166f3de38ba8e44ba89e7f08b9faf067c8",
+    "message": "Bump chalk to ^5.6.0 (#46814)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-25T07:30:04+00:00",
+    "url": "https://github.com/mui/material-ui/commit/433d74166f3de38ba8e44ba89e7f08b9faf067c8"
+  },
+  {
+    "sha": "5a9327905b0e65a7c41752649a9a7ded95179069",
+    "message": "Bump marked to ^16.2.0 (#46816)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-25T04:36:07+00:00",
+    "url": "https://github.com/mui/material-ui/commit/5a9327905b0e65a7c41752649a9a7ded95179069"
+  },
+  {
+    "sha": "1cf7dba2e3fb81d2d2e3d8a98e242b73ca855e2f",
+    "message": "Bump eslint to ^9.34.0 (#46815)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-25T04:35:31+00:00",
+    "url": "https://github.com/mui/material-ui/commit/1cf7dba2e3fb81d2d2e3d8a98e242b73ca855e2f"
+  },
+  {
+    "sha": "cdf1cd2ccc0e1178386912298d8a4fd910b6cb43",
+    "message": "[docs][autocomplete] Fix console in unstyled demo (#46804)\n\nSigned-off-by: Olivier Tassinari <oliviertassinari@users.noreply.github.com>\nCo-authored-by: Zeeshan Tamboli <zeeshan.tamboli@gmail.com>",
+    "author": "oliviertassinari",
+    "committer": "web-flow",
+    "date": "2025-08-25T04:34:24+00:00",
+    "url": "https://github.com/mui/material-ui/commit/cdf1cd2ccc0e1178386912298d8a4fd910b6cb43"
+  },
+  {
+    "sha": "6dc327e997813153a941da0532ac16d3aff8e63c",
+    "message": "Bump MUI X to 8.10.2 (#46813)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-25T04:30:46+00:00",
+    "url": "https://github.com/mui/material-ui/commit/6dc327e997813153a941da0532ac16d3aff8e63c"
+  },
+  {
+    "sha": "0a51ee67385b26a3ebe33bd4444ae6954364270f",
+    "message": "Bump github/codeql-action action to v3.29.11 (#46812)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-24T12:49:55+00:00",
+    "url": "https://github.com/mui/material-ui/commit/0a51ee67385b26a3ebe33bd4444ae6954364270f"
+  },
+  {
+    "sha": "700bfc89676973f733e4200380db791e1dfd4e8c",
+    "message": "[docs][autocomplete] Fix Google Maps brand attribution (#46803)\n\nSigned-off-by: Olivier Tassinari <oliviertassinari@users.noreply.github.com>",
+    "author": "oliviertassinari",
+    "committer": "web-flow",
+    "date": "2025-08-24T11:27:19+00:00",
+    "url": "https://github.com/mui/material-ui/commit/700bfc89676973f733e4200380db791e1dfd4e8c"
+  },
+  {
+    "sha": "b391e6ac73ec45f2fefce72b151736bc1aa57089",
+    "message": "Bump @netlify/functions to ^4.2.2 (#46809)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-24T10:28:33+00:00",
+    "url": "https://github.com/mui/material-ui/commit/b391e6ac73ec45f2fefce72b151736bc1aa57089"
+  },
+  {
+    "sha": "7218ff560634df0e5cd098d7a464afa7df3eaa48",
+    "message": "[docs][autocomplete] Fix header sentence case (#46805)\n\nSigned-off-by: Olivier Tassinari <oliviertassinari@users.noreply.github.com>\nCo-authored-by: Zeeshan Tamboli <zeeshan.tamboli@gmail.com>",
+    "author": "oliviertassinari",
+    "committer": "web-flow",
+    "date": "2025-08-24T10:14:41+00:00",
+    "url": "https://github.com/mui/material-ui/commit/7218ff560634df0e5cd098d7a464afa7df3eaa48"
+  },
+  {
+    "sha": "f2b73a0470695646ab231a21ea3fb112b31b16e1",
+    "message": "Bump @types/react to ^19.1.11 (#46810)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-24T10:08:47+00:00",
+    "url": "https://github.com/mui/material-ui/commit/f2b73a0470695646ab231a21ea3fb112b31b16e1"
+  },
+  {
+    "sha": "e029dffbb0e13ea50507b2a63ca9dc904dd5c929",
+    "message": "Bump @mui/internal-code-infra to ^0.0.2-canary.57 (#46806)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-24T10:07:42+00:00",
+    "url": "https://github.com/mui/material-ui/commit/e029dffbb0e13ea50507b2a63ca9dc904dd5c929"
+  },
+  {
+    "sha": "4f8b0ead474f2b6ad0bdd38283dda46601553c6e",
+    "message": "Bump @fortawesome/react-fontawesome to ^0.2.6 (#46808)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-24T10:05:26+00:00",
+    "url": "https://github.com/mui/material-ui/commit/4f8b0ead474f2b6ad0bdd38283dda46601553c6e"
+  },
+  {
+    "sha": "55a9d8f4afe37011fe153e52ae7280bb09267da0",
+    "message": "[internal] Sentence case",
+    "author": "oliviertassinari",
+    "committer": "oliviertassinari",
+    "date": "2025-08-23T16:58:10+00:00",
+    "url": "https://github.com/mui/material-ui/commit/55a9d8f4afe37011fe153e52ae7280bb09267da0"
+  },
+  {
+    "sha": "9870c9a6aff73bd9a1851782d273984522cce317",
+    "message": "[docs][autocomplete] Fix Google Maps demo (#46793)",
+    "author": "oliviertassinari",
+    "committer": "web-flow",
+    "date": "2025-08-23T09:50:19+00:00",
+    "url": "https://github.com/mui/material-ui/commit/9870c9a6aff73bd9a1851782d273984522cce317"
+  },
+  {
+    "sha": "a9da53a0560597d33f6eff46952a2ea4544993d1",
+    "message": "[code-infra] update build tool (#46801)",
+    "author": "Janpot",
+    "committer": "web-flow",
+    "date": "2025-08-22T17:39:58+00:00",
+    "url": "https://github.com/mui/material-ui/commit/a9da53a0560597d33f6eff46952a2ea4544993d1"
+  },
+  {
+    "sha": "9f7473e807bc621447c6e7f673c2d20ea03be9fa",
+    "message": "Bump MUI infra packages (#46802)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-22T15:47:15+00:00",
+    "url": "https://github.com/mui/material-ui/commit/9f7473e807bc621447c6e7f673c2d20ea03be9fa"
+  },
+  {
+    "sha": "fe785398872dcbc39aba63038984ea2e11fb3b65",
+    "message": "[infra] Migrate away from airbnb's eslint config (#46794)",
+    "author": "brijeshb42",
+    "committer": "web-flow",
+    "date": "2025-08-22T14:24:04+00:00",
+    "url": "https://github.com/mui/material-ui/commit/fe785398872dcbc39aba63038984ea2e11fb3b65"
+  },
+  {
+    "sha": "f6c0f1adcbc5e1a7e2e484e883c946f05ec96f01",
+    "message": "Update `cipher-base` transitive dependency (#46800)",
+    "author": "Janpot",
+    "committer": "web-flow",
+    "date": "2025-08-22T02:38:28+00:00",
+    "url": "https://github.com/mui/material-ui/commit/f6c0f1adcbc5e1a7e2e484e883c946f05ec96f01"
+  },
+  {
+    "sha": "f3a57729e3695e91ba63a48ea7e871d9be1327cd",
+    "message": "Bump @mui/internal-bundle-size-checker to ^1.0.9-canary.28 (#46796)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-21T13:23:38+00:00",
+    "url": "https://github.com/mui/material-ui/commit/f3a57729e3695e91ba63a48ea7e871d9be1327cd"
+  },
+  {
+    "sha": "9edd7fe68ac0a060b33b5df5b0b79e3e6082d8cf",
+    "message": "Bump Infra packages (#46746)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: Janpot <2109932+Janpot@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-21T11:26:38+00:00",
+    "url": "https://github.com/mui/material-ui/commit/9edd7fe68ac0a060b33b5df5b0b79e3e6082d8cf"
+  },
+  {
+    "sha": "42be1037131fd175f87bd037d30b5efd99d421b3",
+    "message": "[code-infra] Align pkg.pr.new with other projects (#46467)",
+    "author": "Janpot",
+    "committer": "web-flow",
+    "date": "2025-08-21T09:36:19+00:00",
+    "url": "https://github.com/mui/material-ui/commit/42be1037131fd175f87bd037d30b5efd99d421b3"
+  },
+  {
+    "sha": "332b9b8f8f6984d79df7feeea9ca603fac323f47",
+    "message": "[docs] Fix typos in Material UI API docs (#46787)\n\nCo-authored-by: ZeeshanTamboli <zeeshan.tamboli@gmail.com>",
+    "author": "noritaka1166",
+    "committer": "web-flow",
+    "date": "2025-08-21T09:12:26+00:00",
+    "url": "https://github.com/mui/material-ui/commit/332b9b8f8f6984d79df7feeea9ca603fac323f47"
+  },
+  {
+    "sha": "5159778619ff387d5f9ae23a38d810192cf2e551",
+    "message": "[internal] Fix typos in code comments (#46784)",
+    "author": "noritaka1166",
+    "committer": "web-flow",
+    "date": "2025-08-21T08:36:49+00:00",
+    "url": "https://github.com/mui/material-ui/commit/5159778619ff387d5f9ae23a38d810192cf2e551"
+  },
+  {
+    "sha": "de388ab739dbd127755f9acc42cebc16f501bd3c",
+    "message": "[docs] Fix typo extra \"to\" word (#46783)\n\nSigned-off-by: danpeleg4 <danpeleg04@gmail.com>",
+    "author": "danpeleg4",
+    "committer": "web-flow",
+    "date": "2025-08-21T08:34:59+00:00",
+    "url": "https://github.com/mui/material-ui/commit/de388ab739dbd127755f9acc42cebc16f501bd3c"
+  },
+  {
+    "sha": "909c59405d1d0da97839f915f08fd1a56c9e9871",
+    "message": "Bump react-virtuoso to ^4.14.0 (#46770)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-21T08:21:59+00:00",
+    "url": "https://github.com/mui/material-ui/commit/909c59405d1d0da97839f915f08fd1a56c9e9871"
+  },
+  {
+    "sha": "2d9f74a20ae26fb9d6f314ed1ed4f89baf2123a1",
+    "message": "[docs][table] Remove outdated unstyled section (#46786)\n\nCo-authored-by: Zeeshan Tamboli <zeeshan.tamboli@gmail.com>",
+    "author": "mj12albert",
+    "committer": "web-flow",
+    "date": "2025-08-21T08:17:07+00:00",
+    "url": "https://github.com/mui/material-ui/commit/2d9f74a20ae26fb9d6f314ed1ed4f89baf2123a1"
+  },
+  {
+    "sha": "bef7b18f8a8a242a80ad8c7e14011a2cb6663df5",
+    "message": "Bump cpy-cli to ^6.0.0 (#46771)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-21T07:25:11+00:00",
+    "url": "https://github.com/mui/material-ui/commit/bef7b18f8a8a242a80ad8c7e14011a2cb6663df5"
+  },
+  {
+    "sha": "925f02b4588a87e829e1b6c89196937a9f1c5dc7",
+    "message": "[internal] Fix console regression in dev mode",
+    "author": "oliviertassinari",
+    "committer": "oliviertassinari",
+    "date": "2025-08-19T16:39:19+00:00",
+    "url": "https://github.com/mui/material-ui/commit/925f02b4588a87e829e1b6c89196937a9f1c5dc7"
+  },
+  {
+    "sha": "f01648347f88c1d0617f65c2815e4d56a8eeb052",
+    "message": "Bump GitHub Actions (#46769)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-19T14:26:38+00:00",
+    "url": "https://github.com/mui/material-ui/commit/f01648347f88c1d0617f65c2815e4d56a8eeb052"
+  },
+  {
+    "sha": "6e28b20699de317868dc6d18fac0e569fa9c2729",
+    "message": "Bump webpack to ^5.101.3 (#46768)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-19T14:03:09+00:00",
+    "url": "https://github.com/mui/material-ui/commit/6e28b20699de317868dc6d18fac0e569fa9c2729"
+  },
+  {
+    "sha": "ee050d2a72d8a86b2133078ca4d374346ab47019",
+    "message": "Bump tsx to ^4.20.4 (#46767)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-19T13:09:41+00:00",
+    "url": "https://github.com/mui/material-ui/commit/ee050d2a72d8a86b2133078ca4d374346ab47019"
+  },
+  {
+    "sha": "63993156c18911bf96d89a6acc5d85c1e8720146",
+    "message": "Bump tailwindcss monorepo to ^4.1.12 (#46766)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-19T12:46:56+00:00",
+    "url": "https://github.com/mui/material-ui/commit/63993156c18911bf96d89a6acc5d85c1e8720146"
+  },
+  {
+    "sha": "0d996aaf1f8b0f299e71189ed9f262eaa4d06766",
+    "message": "Bump MUI X to 8.10.1 (#46765)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-19T10:43:37+00:00",
+    "url": "https://github.com/mui/material-ui/commit/0d996aaf1f8b0f299e71189ed9f262eaa4d06766"
+  },
+  {
+    "sha": "b3a8c4b5588f8ecfe475f226eeb6f07de109c67f",
+    "message": "Bump babel monorepo to ^7.28.3 (#46764)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-19T05:45:53+00:00",
+    "url": "https://github.com/mui/material-ui/commit/b3a8c4b5588f8ecfe475f226eeb6f07de109c67f"
+  },
+  {
+    "sha": "af55548d7ab75ec9c67d6ee3ee8c012bab4687c6",
+    "message": "Bump @types/react to ^19.1.10 (#46763)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-18T17:02:59+00:00",
+    "url": "https://github.com/mui/material-ui/commit/af55548d7ab75ec9c67d6ee3ee8c012bab4687c6"
+  },
+  {
+    "sha": "785f26a0eec5eff3e613eaf7254f707719457eef",
+    "message": "[code-infra] Prepare for incoming `execa` update (#46781)",
+    "author": "Janpot",
+    "committer": "web-flow",
+    "date": "2025-08-18T16:04:35+00:00",
+    "url": "https://github.com/mui/material-ui/commit/785f26a0eec5eff3e613eaf7254f707719457eef"
+  },
+  {
+    "sha": "1952bc9d346fa727692bd48896b2590b3017f448",
+    "message": "[docs] Remove past employees from about page (#46780)",
+    "author": "Janpot",
+    "committer": "web-flow",
+    "date": "2025-08-18T14:20:50+00:00",
+    "url": "https://github.com/mui/material-ui/commit/1952bc9d346fa727692bd48896b2590b3017f448"
+  },
+  {
+    "sha": "e2b0d6db7a5f6155d2165d76485d99ac376d0e9c",
+    "message": "Bump @types/node to ^20.19.11 (#46762)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-18T13:22:24+00:00",
+    "url": "https://github.com/mui/material-ui/commit/e2b0d6db7a5f6155d2165d76485d99ac376d0e9c"
+  },
+  {
+    "sha": "4d715837e03fa50e18f12004afa72268fb5aea19",
+    "message": "[docs] Fix typos in `docs/pages` folder (#46761)",
+    "author": "noritaka1166",
+    "committer": "web-flow",
+    "date": "2025-08-18T13:00:02+00:00",
+    "url": "https://github.com/mui/material-ui/commit/4d715837e03fa50e18f12004afa72268fb5aea19"
+  },
+  {
+    "sha": "90ede659b16c7015c120920d39b9e9f3be42cb03",
+    "message": "[core] Fix typo in `docs/mui-vale` folder (#46760)",
+    "author": "noritaka1166",
+    "committer": "web-flow",
+    "date": "2025-08-18T12:58:45+00:00",
+    "url": "https://github.com/mui/material-ui/commit/90ede659b16c7015c120920d39b9e9f3be42cb03"
+  },
+  {
+    "sha": "009a67a488c26f061fe0391bfdafb7f79c353433",
+    "message": "[material-ui][Drawer] Add dialog role and aria-modal for `temporary` variant (#46690)",
+    "author": "Yashkanekar",
+    "committer": "web-flow",
+    "date": "2025-08-18T02:39:34+00:00",
+    "url": "https://github.com/mui/material-ui/commit/009a67a488c26f061fe0391bfdafb7f79c353433"
+  },
+  {
+    "sha": "1f63b03c3afeb29093f287a4edf09d32c0d59317",
+    "message": "[internal] Prettier all if dependencies changes\n\nSame as https://github.com/mui/base-ui/pull/2437",
+    "author": "oliviertassinari",
+    "committer": "oliviertassinari",
+    "date": "2025-08-17T23:08:30+00:00",
+    "url": "https://github.com/mui/material-ui/commit/1f63b03c3afeb29093f287a4edf09d32c0d59317"
+  },
+  {
+    "sha": "84be632c8b0b595e1954120279d757ffb984a66a",
+    "message": "[internal] Fix renovate.json",
+    "author": "oliviertassinari",
+    "committer": "oliviertassinari",
+    "date": "2025-08-17T22:19:55+00:00",
+    "url": "https://github.com/mui/material-ui/commit/84be632c8b0b595e1954120279d757ffb984a66a"
+  },
+  {
+    "sha": "9c5220ebdbd03e35c81e7d4907581661981e5848",
+    "message": "[internal] Polish renovate schedule (#46727)",
+    "author": "oliviertassinari",
+    "committer": "web-flow",
+    "date": "2025-08-17T21:55:50+00:00",
+    "url": "https://github.com/mui/material-ui/commit/9c5220ebdbd03e35c81e7d4907581661981e5848"
+  },
+  {
+    "sha": "8ab4813f9746e050c5bcd47b4071d199031973bd",
+    "message": "[internal] Update link to GitHub labels\n\nThose links changed to implement https://www.notion.so/mui-org/Labeling-in-GitHub-1f1cbfe7b66081d8b18de652877d671e?source=copy_link#209cbfe7b6608054ad79ded07817c187.",
+    "author": "oliviertassinari",
+    "committer": "oliviertassinari",
+    "date": "2025-08-17T18:29:34+00:00",
+    "url": "https://github.com/mui/material-ui/commit/8ab4813f9746e050c5bcd47b4071d199031973bd"
+  },
+  {
+    "sha": "06de3386e5dbd68c7e7496219f702232dcd7ec9f",
+    "message": "[internal] Bump brace-expansion\n\nFix https://github.com/mui/material-ui/security/dependabot/350",
+    "author": "oliviertassinari",
+    "committer": "oliviertassinari",
+    "date": "2025-08-16T13:59:04+00:00",
+    "url": "https://github.com/mui/material-ui/commit/06de3386e5dbd68c7e7496219f702232dcd7ec9f"
+  },
+  {
+    "sha": "6f169fa45b349c8f15e50cae6d1844edfeffb562",
+    "message": "[core] Fix typos in `docs/data/material` folder (#46757)\n\nCo-authored-by: Zeeshan Tamboli <zeeshan.tamboli@gmail.com>",
+    "author": "noritaka1166",
+    "committer": "web-flow",
+    "date": "2025-08-16T07:28:55+00:00",
+    "url": "https://github.com/mui/material-ui/commit/6f169fa45b349c8f15e50cae6d1844edfeffb562"
+  },
+  {
+    "sha": "2e7f1ff37062767b33e77d7dc746583245075be6",
+    "message": "[core] Fix typos in `netlify` folder (#46756)",
+    "author": "noritaka1166",
+    "committer": "web-flow",
+    "date": "2025-08-16T07:19:10+00:00",
+    "url": "https://github.com/mui/material-ui/commit/2e7f1ff37062767b33e77d7dc746583245075be6"
+  },
+  {
+    "sha": "924950924cea30730cd9ec7c79fb95cda3902932",
+    "message": "[Chip] Remove unnecessary optional chaining from key event handlers (#46752)",
+    "author": "ZeeshanTamboli",
+    "committer": "web-flow",
+    "date": "2025-08-16T06:19:29+00:00",
+    "url": "https://github.com/mui/material-ui/commit/924950924cea30730cd9ec7c79fb95cda3902932"
+  },
+  {
+    "sha": "be619d5d238e36bee8422766bf49f144b5a5a469",
+    "message": "[website] Add Reputation Manage as sponsor (#46759)\n\nSigned-off-by: Olivier Tassinari <oliviertassinari@users.noreply.github.com>\nCo-authored-by: Olivier Tassinari <oliviertassinari@users.noreply.github.com>",
+    "author": "zannager",
+    "committer": "web-flow",
+    "date": "2025-08-15T19:27:36+00:00",
+    "url": "https://github.com/mui/material-ui/commit/be619d5d238e36bee8422766bf49f144b5a5a469"
+  },
+  {
+    "sha": "60312b193e604c104dab02f588948239015ffcaa",
+    "message": "[website] Add TikTokFame as a backlink sponsor (#46726)\n\nSigned-off-by: Greg Abaoag <114731327+zannager@users.noreply.github.com>\nCo-authored-by: Olivier Tassinari <olivier.tassinari@gmail.com>\nCo-authored-by: Olivier Tassinari <oliviertassinari@users.noreply.github.com>",
+    "author": "zannager",
+    "committer": "web-flow",
+    "date": "2025-08-15T14:05:53+00:00",
+    "url": "https://github.com/mui/material-ui/commit/60312b193e604c104dab02f588948239015ffcaa"
+  },
+  {
+    "sha": "a6127b9437c4d8194ef63ce521fa672450c2f5f3",
+    "message": "[infra] Remove `fs-extra` from docs scripts (#46749)",
+    "author": "bernardobelchior",
+    "committer": "web-flow",
+    "date": "2025-08-15T12:47:49+00:00",
+    "url": "https://github.com/mui/material-ui/commit/a6127b9437c4d8194ef63ce521fa672450c2f5f3"
+  },
+  {
+    "sha": "f7bcbf2f0590553c6ac905cb0320f8aafcf3d770",
+    "message": "[code-infra] Remove `@mui/internal-babel-plugin-resolve-imports` override config (#46754)",
+    "author": "ZeeshanTamboli",
+    "committer": "web-flow",
+    "date": "2025-08-15T11:19:53+00:00",
+    "url": "https://github.com/mui/material-ui/commit/f7bcbf2f0590553c6ac905cb0320f8aafcf3d770"
+  },
+  {
+    "sha": "afee49d1a4f512867d022c8cc1b18aa944856589",
+    "message": "[infra] Remove dependency on `react-spring` (but keep `@react-spring/web`) (#46748)",
+    "author": "bernardobelchior",
+    "committer": "web-flow",
+    "date": "2025-08-14T18:26:52+00:00",
+    "url": "https://github.com/mui/material-ui/commit/afee49d1a4f512867d022c8cc1b18aa944856589"
+  },
+  {
+    "sha": "cbecb44bc7810fd8d8c4cca74424f45e7044be1f",
+    "message": "[core] Upgrade brace-expansion (#46747)",
+    "author": "oliviertassinari",
+    "committer": "web-flow",
+    "date": "2025-08-14T12:52:05+00:00",
+    "url": "https://github.com/mui/material-ui/commit/cbecb44bc7810fd8d8c4cca74424f45e7044be1f"
+  },
+  {
+    "sha": "8d4a1a70f0ff1ebb8ee1b16f92b2acf2bd37cec3",
+    "message": "[docs][Select] Fix labelling issues in grouped select demo (#46722)",
+    "author": "mj12albert",
+    "committer": "web-flow",
+    "date": "2025-08-14T12:46:00+00:00",
+    "url": "https://github.com/mui/material-ui/commit/8d4a1a70f0ff1ebb8ee1b16f92b2acf2bd37cec3"
+  },
+  {
+    "sha": "4a2fbcb7dade4ec98c747c125c9261fc5231a89a",
+    "message": "[internal] Normalize Action description",
+    "author": "oliviertassinari",
+    "committer": "oliviertassinari",
+    "date": "2025-08-14T12:33:10+00:00",
+    "url": "https://github.com/mui/material-ui/commit/4a2fbcb7dade4ec98c747c125c9261fc5231a89a"
+  },
+  {
+    "sha": "5d6f52975e02085bc35ce9dc611817fb67e7cefd",
+    "message": "[docs-infra] Fix ESLint references (#46680)",
+    "author": "oliviertassinari",
+    "committer": "web-flow",
+    "date": "2025-08-14T11:57:50+00:00",
+    "url": "https://github.com/mui/material-ui/commit/5d6f52975e02085bc35ce9dc611817fb67e7cefd"
+  },
+  {
+    "sha": "6f79a84b73519f87a12ed9153b0ffde25bcebd7a",
+    "message": "[core] Fix typos in Joy UI docs and `test` folder (#46738)\n\nCo-authored-by: Zeeshan Tamboli <zeeshan.tamboli@gmail.com>",
+    "author": "noritaka1166",
+    "committer": "web-flow",
+    "date": "2025-08-14T11:13:19+00:00",
+    "url": "https://github.com/mui/material-ui/commit/6f79a84b73519f87a12ed9153b0ffde25bcebd7a"
+  },
+  {
+    "sha": "d0c18aa9d598d9fd8ef93fcfc1bda384793e90b4",
+    "message": "[infra] Remove `fs-extra` from `mui-icons-material` (#46745)",
+    "author": "bernardobelchior",
+    "committer": "web-flow",
+    "date": "2025-08-14T10:05:23+00:00",
+    "url": "https://github.com/mui/material-ui/commit/d0c18aa9d598d9fd8ef93fcfc1bda384793e90b4"
+  },
+  {
+    "sha": "2865b8bb14d78d4681290498715928b445025d97",
+    "message": "[infra] Remove `api-docs-builder` dependency on `fs-extra` (#46742)",
+    "author": "bernardobelchior",
+    "committer": "web-flow",
+    "date": "2025-08-14T09:17:39+00:00",
+    "url": "https://github.com/mui/material-ui/commit/2865b8bb14d78d4681290498715928b445025d97"
+  },
+  {
+    "sha": "d6abdec090ea72d0cbb9b77bd3710b955c14157d",
+    "message": "Bump @mui/internal-code-infra to ^0.0.2-canary.32 (#46737)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-14T09:11:57+00:00",
+    "url": "https://github.com/mui/material-ui/commit/d6abdec090ea72d0cbb9b77bd3710b955c14157d"
+  },
+  {
+    "sha": "d6323736feba6806e6952da44c94cef93b3a2051",
+    "message": "[infra] Migrate build command to code-infra (#46614)",
+    "author": "brijeshb42",
+    "committer": "web-flow",
+    "date": "2025-08-14T08:55:48+00:00",
+    "url": "https://github.com/mui/material-ui/commit/d6323736feba6806e6952da44c94cef93b3a2051"
+  },
+  {
+    "sha": "46e6588cf53a7abef986a6111e0ed49dace0bc98",
+    "message": "[infra] move testBuiltTypes step (#46735)",
+    "author": "Janpot",
+    "committer": "web-flow",
+    "date": "2025-08-13T17:59:58+00:00",
+    "url": "https://github.com/mui/material-ui/commit/46e6588cf53a7abef986a6111e0ed49dace0bc98"
+  },
+  {
+    "sha": "38a35bb1739caf6add62fbbdeb0cd77ee8acdb6a",
+    "message": "[infra] Remove `fs-extra` from `netlify-plugin-cache-docs` (#46740)",
+    "author": "bernardobelchior",
+    "committer": "web-flow",
+    "date": "2025-08-13T15:46:43+00:00",
+    "url": "https://github.com/mui/material-ui/commit/38a35bb1739caf6add62fbbdeb0cd77ee8acdb6a"
+  },
+  {
+    "sha": "882adb4c0fc63f8bfcb9adccaf49685778981ba5",
+    "message": "[utils] Remove duplicate isHostComponent function (#46721)",
+    "author": "frontman-git",
+    "committer": "web-flow",
+    "date": "2025-08-13T12:56:50+00:00",
+    "url": "https://github.com/mui/material-ui/commit/882adb4c0fc63f8bfcb9adccaf49685778981ba5"
+  },
+  {
+    "sha": "0d726a1ecc102c5efa7433265cf3a3b8550b6759",
+    "message": "Bump @mui/internal-bundle-size-checker to ^1.0.9-canary.18 (#46733)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-13T11:39:44+00:00",
+    "url": "https://github.com/mui/material-ui/commit/0d726a1ecc102c5efa7433265cf3a3b8550b6759"
+  },
+  {
+    "sha": "0f33984e155d2fdeddbbcba56daa77e6df18dcc6",
+    "message": "[core] Upgrade KaTeX (#46731)",
+    "author": "oliviertassinari",
+    "committer": "web-flow",
+    "date": "2025-08-13T09:31:16+00:00",
+    "url": "https://github.com/mui/material-ui/commit/0f33984e155d2fdeddbbcba56daa77e6df18dcc6"
+  },
+  {
+    "sha": "ceb61e5192297bf27d5e946de772d064889308f6",
+    "message": "[core] Avoid Polynomial regex backtracking (#46732)",
+    "author": "oliviertassinari",
+    "committer": "web-flow",
+    "date": "2025-08-13T09:25:37+00:00",
+    "url": "https://github.com/mui/material-ui/commit/ceb61e5192297bf27d5e946de772d064889308f6"
+  },
+  {
+    "sha": "1cd79a8e151199787da25af4233402026dfa0de9",
+    "message": "[docs] Add clarification on `react-is` resolution with Material UI v6 and v7 for React 18 and below (#46633)",
+    "author": "alisasanib",
+    "committer": "web-flow",
+    "date": "2025-08-13T08:41:19+00:00",
+    "url": "https://github.com/mui/material-ui/commit/1cd79a8e151199787da25af4233402026dfa0de9"
+  },
+  {
+    "sha": "3530eeba0d87af34107b38222d6d30f4453995d2",
+    "message": "[website] Add missing autoComplete='email' (#46710)",
+    "author": "oliviertassinari",
+    "committer": "web-flow",
+    "date": "2025-08-13T07:31:41+00:00",
+    "url": "https://github.com/mui/material-ui/commit/3530eeba0d87af34107b38222d6d30f4453995d2"
+  },
+  {
+    "sha": "ce5ac6ea334657516c18a751623d4635b1e06372",
+    "message": "[core] Remove dead @toolpad/core dependency (#46730)",
+    "author": "oliviertassinari",
+    "committer": "web-flow",
+    "date": "2025-08-13T07:25:34+00:00",
+    "url": "https://github.com/mui/material-ui/commit/ce5ac6ea334657516c18a751623d4635b1e06372"
+  },
+  {
+    "sha": "d73eedfec271ba77cae53c7e85212cfa6b98164f",
+    "message": "Bump Infra packages (#46711)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-12T08:17:06+00:00",
+    "url": "https://github.com/mui/material-ui/commit/d73eedfec271ba77cae53c7e85212cfa6b98164f"
+  },
+  {
+    "sha": "df5d0dce6245d08868fbccb28119c6233dafeb9c",
+    "message": "Bump vitest-fail-on-console to ^0.9.0 (#46706)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-12T08:16:38+00:00",
+    "url": "https://github.com/mui/material-ui/commit/df5d0dce6245d08868fbccb28119c6233dafeb9c"
+  },
+  {
+    "sha": "c0e1cd183e8f4dd128fad3ae7d3c017688f9cb25",
+    "message": "Bump MUI X to 8.10.0 (#46705)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-12T07:40:16+00:00",
+    "url": "https://github.com/mui/material-ui/commit/c0e1cd183e8f4dd128fad3ae7d3c017688f9cb25"
+  },
+  {
+    "sha": "71e0f5a0d8de41adbe8d90c33cf0402c5aa99f28",
+    "message": "Bump eslint to ^9.33.0 (#46704)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-12T07:35:18+00:00",
+    "url": "https://github.com/mui/material-ui/commit/71e0f5a0d8de41adbe8d90c33cf0402c5aa99f28"
+  },
+  {
+    "sha": "9ebba43ec21119eba4c450d825db43ea701d51c8",
+    "message": "Bump chalk to ^5.5.0 (#46703)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-12T07:08:32+00:00",
+    "url": "https://github.com/mui/material-ui/commit/9ebba43ec21119eba4c450d825db43ea701d51c8"
+  },
+  {
+    "sha": "245752e59e4085fdcc294026ceaac22e4cdfc02f",
+    "message": "Bump stylelint to ^16.23.1 (#46702)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-12T07:08:02+00:00",
+    "url": "https://github.com/mui/material-ui/commit/245752e59e4085fdcc294026ceaac22e4cdfc02f"
+  },
+  {
+    "sha": "814c1341d79a54731cc15ba78a73d9f2c294d147",
+    "message": "Bump markdown-to-jsx to ^7.7.13 (#46700)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-12T07:07:28+00:00",
+    "url": "https://github.com/mui/material-ui/commit/814c1341d79a54731cc15ba78a73d9f2c294d147"
+  },
+  {
+    "sha": "bd534ae4838b83bce0902f273ba5435690a4b759",
+    "message": "Bump @types/node to ^20.19.10 (#46696)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-12T06:25:23+00:00",
+    "url": "https://github.com/mui/material-ui/commit/bd534ae4838b83bce0902f273ba5435690a4b759"
+  },
+  {
+    "sha": "88ee5779ae1247c40c87f2f6fcfd77b67b08644d",
+    "message": "[core] Fix typos in `markdown` and `system` packages (#46720)",
+    "author": "noritaka1166",
+    "committer": "web-flow",
+    "date": "2025-08-12T06:23:52+00:00",
+    "url": "https://github.com/mui/material-ui/commit/88ee5779ae1247c40c87f2f6fcfd77b67b08644d"
+  },
+  {
+    "sha": "a9f19449c3c191c38ff489f68157742464e5e586",
+    "message": "[core] Fix typos in `api-docs-builder` package (#46719)",
+    "author": "noritaka1166",
+    "committer": "web-flow",
+    "date": "2025-08-12T06:22:26+00:00",
+    "url": "https://github.com/mui/material-ui/commit/a9f19449c3c191c38ff489f68157742464e5e586"
+  },
+  {
+    "sha": "80c38e5cda70cbc233a6a9c82063ea66dbd4679c",
+    "message": "[infra] Supply `document` to `userEvent.setup()` (#46714)",
+    "author": "Janpot",
+    "committer": "web-flow",
+    "date": "2025-08-11T16:57:35+00:00",
+    "url": "https://github.com/mui/material-ui/commit/80c38e5cda70cbc233a6a9c82063ea66dbd4679c"
+  },
+  {
+    "sha": "4009c18a9bbe111b8e4cb1fbd28bbada4ec225a4",
+    "message": "[core] Fix typos in `codemod` package (#46715)\n\nCo-authored-by: Zeeshan Tamboli <zeeshan.tamboli@gmail.com>",
+    "author": "noritaka1166",
+    "committer": "web-flow",
+    "date": "2025-08-11T14:44:32+00:00",
+    "url": "https://github.com/mui/material-ui/commit/4009c18a9bbe111b8e4cb1fbd28bbada4ec225a4"
+  },
+  {
+    "sha": "43e6c3c11eace8e61cad9bd0abd15350d1438a03",
+    "message": "Bump @next/eslint-plugin-next to ^15.4.6 (#46695)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-11T14:23:41+00:00",
+    "url": "https://github.com/mui/material-ui/commit/43e6c3c11eace8e61cad9bd0abd15350d1438a03"
+  },
+  {
+    "sha": "bd5b945c88bee941cc7991f658fee7438594746f",
+    "message": "Lock file maintenance (#46634)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-11T13:39:45+00:00",
+    "url": "https://github.com/mui/material-ui/commit/bd5b945c88bee941cc7991f658fee7438594746f"
+  },
+  {
+    "sha": "27b6dd3ff179bef77ef6222abb6672d146680452",
+    "message": "Bump next to ^15.4.6 (#46701)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-11T13:05:54+00:00",
+    "url": "https://github.com/mui/material-ui/commit/27b6dd3ff179bef77ef6222abb6672d146680452"
+  },
+  {
+    "sha": "4a07f187cebd929600aa26c9754ce8e7efb05f32",
+    "message": "Bump fs-extra to ^11.3.1 (#46698)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-11T12:47:42+00:00",
+    "url": "https://github.com/mui/material-ui/commit/4a07f187cebd929600aa26c9754ce8e7efb05f32"
+  },
+  {
+    "sha": "dd182cdf25cc3da1c02effd4e9b4de443e985d81",
+    "message": "Bump aws-s3 to 4.1.3 (#46697)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-11T12:25:01+00:00",
+    "url": "https://github.com/mui/material-ui/commit/dd182cdf25cc3da1c02effd4e9b4de443e985d81"
+  },
+  {
+    "sha": "12711c6a4c817b1bd12e7da27371ffc0226834bc",
+    "message": "[docs] Fix typos in `joy` and `utils` package (#46713)",
+    "author": "noritaka1166",
+    "committer": "web-flow",
+    "date": "2025-08-11T12:23:47+00:00",
+    "url": "https://github.com/mui/material-ui/commit/12711c6a4c817b1bd12e7da27371ffc0226834bc"
+  },
+  {
+    "sha": "56de59b4c00dda7f65ad8e26333e990e2097549e",
+    "message": "[toolpad] Remove it from website and docs (#46595)",
+    "author": "prakhargupta1",
+    "committer": "web-flow",
+    "date": "2025-08-11T10:27:15+00:00",
+    "url": "https://github.com/mui/material-ui/commit/56de59b4c00dda7f65ad8e26333e990e2097549e"
+  },
+  {
+    "sha": "8ec198c4c2e905e20e9b64dc1378467957c2bc9b",
+    "message": "[infra] Remove useless test step (#46679)",
+    "author": "Janpot",
+    "committer": "web-flow",
+    "date": "2025-08-11T09:49:36+00:00",
+    "url": "https://github.com/mui/material-ui/commit/8ec198c4c2e905e20e9b64dc1378467957c2bc9b"
+  },
+  {
+    "sha": "2af7674514e3648a15e30c95df7aeafed117c558",
+    "message": "[docs][TextField] Add note about removal of `sizeMedium` class from InputLabel in v7 upgrade guide (#46693)\n\nSigned-off-by: Francesco Cucchiaro <hello@checco.dev>\nCo-authored-by: ZeeshanTamboli <zeeshan.tamboli@gmail.com>",
+    "author": "checcoux",
+    "committer": "web-flow",
+    "date": "2025-08-11T08:48:13+00:00",
+    "url": "https://github.com/mui/material-ui/commit/2af7674514e3648a15e30c95df7aeafed117c558"
+  },
+  {
+    "sha": "b556c9bb4e83065f810af0552e6566cc8b65f282",
+    "message": "Bump github/codeql-action action to v3.29.8 (#46699)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-10T01:14:28+00:00",
+    "url": "https://github.com/mui/material-ui/commit/b556c9bb4e83065f810af0552e6566cc8b65f282"
+  },
+  {
+    "sha": "25984d5f9b4161f8feeeeb98a4e89903a163f5e0",
+    "message": "[charts] Marked Treemap chart as Pro (#46691)",
+    "author": "prakhargupta1",
+    "committer": "web-flow",
+    "date": "2025-08-08T14:09:57+00:00",
+    "url": "https://github.com/mui/material-ui/commit/25984d5f9b4161f8feeeeb98a4e89903a163f5e0"
+  },
+  {
+    "sha": "6103937503daf95d8fd01700cf2de5fe550e7055",
+    "message": "[material-ui][PaginationItem] Add slot descriptions and default components in API documentation (#46677)",
+    "author": "sai6855",
+    "committer": "web-flow",
+    "date": "2025-08-08T06:30:35+00:00",
+    "url": "https://github.com/mui/material-ui/commit/6103937503daf95d8fd01700cf2de5fe550e7055"
+  },
+  {
+    "sha": "bfb742c7cf2a53730c5f1876b6b87393f0d28eb0",
+    "message": "[codemod] Add codemod to convert top-level to path imports (#46657)\n\nCo-authored-by: ZeeshanTamboli <zeeshan.tamboli@gmail.com>",
+    "author": "neemski",
+    "committer": "web-flow",
+    "date": "2025-08-07T13:32:47+00:00",
+    "url": "https://github.com/mui/material-ui/commit/bfb742c7cf2a53730c5f1876b6b87393f0d28eb0"
+  },
+  {
+    "sha": "2cbb8e8e0f797a441a7e6d07bc9e29d1d3b60483",
+    "message": "Bump @mui/internal-bundle-size-checker to ^1.0.9-canary.12 (#46683)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-07T06:59:31+00:00",
+    "url": "https://github.com/mui/material-ui/commit/2cbb8e8e0f797a441a7e6d07bc9e29d1d3b60483"
+  },
+  {
+    "sha": "32b78384f02819dcba233575e0b1fc7f0c36abb4",
+    "message": "Bump @netlify/functions to ^4.2.1 (#46522)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-07T06:49:51+00:00",
+    "url": "https://github.com/mui/material-ui/commit/32b78384f02819dcba233575e0b1fc7f0c36abb4"
+  },
+  {
+    "sha": "c8e2bdde97d07cf2a128ef56d6e57b04aaf8580c",
+    "message": "[core] pnpm prettier:all (#46685)",
+    "author": "oliviertassinari",
+    "committer": "web-flow",
+    "date": "2025-08-06T22:06:07+00:00",
+    "url": "https://github.com/mui/material-ui/commit/c8e2bdde97d07cf2a128ef56d6e57b04aaf8580c"
+  },
+  {
+    "sha": "d92ea44ed02d7770182e3d14fb2507f61ee770df",
+    "message": "Bump Infra packages (#46668)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-06T11:52:47+00:00",
+    "url": "https://github.com/mui/material-ui/commit/d92ea44ed02d7770182e3d14fb2507f61ee770df"
+  },
+  {
+    "sha": "1609eca427960eea99b32134492aa51d5f8d6650",
+    "message": "[infra] Stagger daily cron jobs to avoid browserstack timeouts (#46676)",
+    "author": "Janpot",
+    "committer": "web-flow",
+    "date": "2025-08-06T10:18:06+00:00",
+    "url": "https://github.com/mui/material-ui/commit/1609eca427960eea99b32134492aa51d5f8d6650"
+  },
+  {
+    "sha": "3592ec32c4858c22bf99c535c037c13ee6db6b84",
+    "message": "7.3.1 (#46674)",
+    "author": "siriwatknp",
+    "committer": "web-flow",
+    "date": "2025-08-06T09:27:50+00:00",
+    "url": "https://github.com/mui/material-ui/commit/3592ec32c4858c22bf99c535c037c13ee6db6b84"
+  },
+  {
+    "sha": "dc5b996315666a51756a15deb8d93fe71ac3b9c9",
+    "message": "[Select] Revert - Implement pointer cancellation PR 45789 (#46672)",
+    "author": "ZeeshanTamboli",
+    "committer": "web-flow",
+    "date": "2025-08-06T08:11:46+00:00",
+    "url": "https://github.com/mui/material-ui/commit/dc5b996315666a51756a15deb8d93fe71ac3b9c9"
+  },
+  {
+    "sha": "bd36604d3b81d89f219487d4d2fc90185f87b34c",
+    "message": "[material-ui][PaginationItem] Fix inheritance of component (#46666)",
+    "author": "sai6855",
+    "committer": "web-flow",
+    "date": "2025-08-05T12:50:37+00:00",
+    "url": "https://github.com/mui/material-ui/commit/bd36604d3b81d89f219487d4d2fc90185f87b34c"
+  },
+  {
+    "sha": "e8247891ff3ad9a60a4786dc74636a6c838cf7ab",
+    "message": "Bump marked to ^16.1.2 (#46528)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: Janpot <2109932+Janpot@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-05T10:21:14+00:00",
+    "url": "https://github.com/mui/material-ui/commit/e8247891ff3ad9a60a4786dc74636a6c838cf7ab"
+  },
+  {
+    "sha": "52f29ab18d9ce0cb47ceef7b79749d6cdf068eca",
+    "message": "Bump typescript to ^5.9.2 (#46653)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-05T06:57:15+00:00",
+    "url": "https://github.com/mui/material-ui/commit/52f29ab18d9ce0cb47ceef7b79749d6cdf068eca"
+  },
+  {
+    "sha": "ad98e5ebf7f2f629f9a8b054d9ee3e7217d163bf",
+    "message": "7.3.0 (#46658)",
+    "author": "siriwatknp",
+    "committer": "web-flow",
+    "date": "2025-08-05T05:32:57+00:00",
+    "url": "https://github.com/mui/material-ui/commit/ad98e5ebf7f2f629f9a8b054d9ee3e7217d163bf"
+  },
+  {
+    "sha": "b9955803bf1e671618ab146998ea4ee58cc985e2",
+    "message": "[material-ui][Accordion] Add `region` slot (#46659)",
+    "author": "sai6855",
+    "committer": "web-flow",
+    "date": "2025-08-05T02:37:25+00:00",
+    "url": "https://github.com/mui/material-ui/commit/b9955803bf1e671618ab146998ea4ee58cc985e2"
+  },
+  {
+    "sha": "b572201b9e87251d2fccba3193e438c5abaa42a9",
+    "message": "Bump pnpm to 10.14.0 (#46651)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-04T14:26:27+00:00",
+    "url": "https://github.com/mui/material-ui/commit/b572201b9e87251d2fccba3193e438c5abaa42a9"
+  },
+  {
+    "sha": "58440c9b26ddfbadd19aa6b85bae57ede9143ba4",
+    "message": "Bump React (#46649)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-04T14:22:28+00:00",
+    "url": "https://github.com/mui/material-ui/commit/58440c9b26ddfbadd19aa6b85bae57ede9143ba4"
+  },
+  {
+    "sha": "2b93c0a3d333b0b5045d431c72142edbd77d2aa3",
+    "message": "Bump MUI X to 8.9.2 (#46646)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-04T13:16:38+00:00",
+    "url": "https://github.com/mui/material-ui/commit/2b93c0a3d333b0b5045d431c72142edbd77d2aa3"
+  },
+  {
+    "sha": "3a5b39b8c996582ad243469ff41ee35a62666e1f",
+    "message": "Bump webpack to ^5.101.0 (#46655)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-04T12:30:25+00:00",
+    "url": "https://github.com/mui/material-ui/commit/3a5b39b8c996582ad243469ff41ee35a62666e1f"
+  },
+  {
+    "sha": "e3abec21154f078366033d723f436acb5b0893f6",
+    "message": "Bump Playwright (#46648)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-04T12:24:15+00:00",
+    "url": "https://github.com/mui/material-ui/commit/e3abec21154f078366033d723f436acb5b0893f6"
+  },
+  {
+    "sha": "49bdb49f9eedc8ee69a912b81027d5793a639d3f",
+    "message": "Bump github/codeql-action action to v3.29.5 (#46645)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-04T12:21:12+00:00",
+    "url": "https://github.com/mui/material-ui/commit/49bdb49f9eedc8ee69a912b81027d5793a639d3f"
+  },
+  {
+    "sha": "634a83623165598c277adf6c89e1625b2c8f0822",
+    "message": "Bump vitest-fail-on-console to ^0.8.0 (#46654)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-04T11:30:34+00:00",
+    "url": "https://github.com/mui/material-ui/commit/634a83623165598c277adf6c89e1625b2c8f0822"
+  },
+  {
+    "sha": "05044f5876459299eaf81942ec067c068b5ba882",
+    "message": "Bump stylelint to ^16.23.0 (#46652)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-04T11:28:33+00:00",
+    "url": "https://github.com/mui/material-ui/commit/05044f5876459299eaf81942ec067c068b5ba882"
+  },
+  {
+    "sha": "b6802a0e125a02d4ef57eb00d13bbb1bc2d2fbbb",
+    "message": "Bump @types/babel__traverse to ^7.28.0 (#46650)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-04T11:27:37+00:00",
+    "url": "https://github.com/mui/material-ui/commit/b6802a0e125a02d4ef57eb00d13bbb1bc2d2fbbb"
+  },
+  {
+    "sha": "8b05096f6b569d7664e611d60c42406827e35260",
+    "message": "Bump next to ^15.4.5 (#46647)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-04T11:25:38+00:00",
+    "url": "https://github.com/mui/material-ui/commit/8b05096f6b569d7664e611d60c42406827e35260"
+  },
+  {
+    "sha": "d5906268cb821af074a3edd78d0dffd96adafdc3",
+    "message": "Bump @testing-library/dom to ^10.4.1 (#46644)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-04T11:23:02+00:00",
+    "url": "https://github.com/mui/material-ui/commit/d5906268cb821af074a3edd78d0dffd96adafdc3"
+  },
+  {
+    "sha": "d421f08deee69948b81d947a86466d7a90aa1008",
+    "message": "Bump @next/eslint-plugin-next to ^15.4.5 (#46643)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-04T11:22:00+00:00",
+    "url": "https://github.com/mui/material-ui/commit/d421f08deee69948b81d947a86466d7a90aa1008"
+  },
+  {
+    "sha": "c3da2e9e40e25a9f1e135817d2c27832bf8df7ea",
+    "message": "Bump @definitelytyped tools (#46642)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-04T11:20:42+00:00",
+    "url": "https://github.com/mui/material-ui/commit/c3da2e9e40e25a9f1e135817d2c27832bf8df7ea"
+  },
+  {
+    "sha": "142c97c3f98c5c0a262f52394351085994df81d9",
+    "message": "[website] Add Priority support toggle to the pricing page (#45632)\n\nSigned-off-by: Prakhar Gupta <92228082+prakhargupta1@users.noreply.github.com>\nCo-authored-by: Olivier Tassinari <olivier.tassinari@gmail.com>\nCo-authored-by: zanivan <victorzanivan@gmail.com>\nCo-authored-by: Connor Davis <mail@connordav.is>",
+    "author": "prakhargupta1",
+    "committer": "web-flow",
+    "date": "2025-08-04T10:45:59+00:00",
+    "url": "https://github.com/mui/material-ui/commit/142c97c3f98c5c0a262f52394351085994df81d9"
+  },
+  {
+    "sha": "73ac641f8968a477e87cd414bd521eba407dfb9f",
+    "message": "[docs][Menu] Replace `TransitionComponent` with `slots.transition` in demo (#46661)",
+    "author": "sai6855",
+    "committer": "web-flow",
+    "date": "2025-08-04T09:05:12+00:00",
+    "url": "https://github.com/mui/material-ui/commit/73ac641f8968a477e87cd414bd521eba407dfb9f"
+  },
+  {
+    "sha": "f629391b78839679b397e28a4d49342297037762",
+    "message": "Bump @mui/internal-code-infra to 0.0.2-canary.25 (#46660)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-04T08:55:33+00:00",
+    "url": "https://github.com/mui/material-ui/commit/f629391b78839679b397e28a4d49342297037762"
+  },
+  {
+    "sha": "4cb8dc21c9f2686707416627c1e1d13b996c9933",
+    "message": "[website] Add enterprise plan (#44267)\n\nSigned-off-by: Prakhar Gupta <92228082+prakhargupta1@users.noreply.github.com>\nCo-authored-by: Olivier Tassinari <olivier.tassinari@gmail.com>\nCo-authored-by: zanivan <victorzanivan@gmail.com>",
+    "author": "prakhargupta1",
+    "committer": "web-flow",
+    "date": "2025-08-04T05:53:22+00:00",
+    "url": "https://github.com/mui/material-ui/commit/4cb8dc21c9f2686707416627c1e1d13b996c9933"
+  },
+  {
+    "sha": "472cc721ccb96a79dbf362cea3f6cd269e11be2a",
+    "message": "[Autocomplete] Fix auto highlight when options change but not the length (#46489)",
+    "author": "yafeng-c",
+    "committer": "web-flow",
+    "date": "2025-08-04T02:37:37+00:00",
+    "url": "https://github.com/mui/material-ui/commit/472cc721ccb96a79dbf362cea3f6cd269e11be2a"
+  },
+  {
+    "sha": "83bfdd72e21b21aa42ba3682b98f2eedc5cd88c8",
+    "message": "[material-ui] Replace JS color manipulation with native color syntax (#43942)",
+    "author": "siriwatknp",
+    "committer": "web-flow",
+    "date": "2025-08-04T02:22:42+00:00",
+    "url": "https://github.com/mui/material-ui/commit/83bfdd72e21b21aa42ba3682b98f2eedc5cd88c8"
+  },
+  {
+    "sha": "80d32a27de575d8296aa0e94ecc91958e02c6609",
+    "message": "[core] Fix ESLint reference name",
+    "author": "oliviertassinari",
+    "committer": "oliviertassinari",
+    "date": "2025-08-02T18:12:16+00:00",
+    "url": "https://github.com/mui/material-ui/commit/80d32a27de575d8296aa0e94ecc91958e02c6609"
+  },
+  {
+    "sha": "5fc166ed4f2b5d377ce846a1cb0e4fbde5e82386",
+    "message": "[core] Fix ESLint reference name",
+    "author": "oliviertassinari",
+    "committer": "oliviertassinari",
+    "date": "2025-08-02T18:11:58+00:00",
+    "url": "https://github.com/mui/material-ui/commit/5fc166ed4f2b5d377ce846a1cb0e4fbde5e82386"
+  },
+  {
+    "sha": "970a4fcd9b7f63188026124a9c9debe81f69e70e",
+    "message": "[website] Update TA role job description (#46638)",
+    "author": "DanailH",
+    "committer": "web-flow",
+    "date": "2025-08-02T08:42:24+00:00",
+    "url": "https://github.com/mui/material-ui/commit/970a4fcd9b7f63188026124a9c9debe81f69e70e"
+  },
+  {
+    "sha": "4c180fdc3baf8d7f8fcd3262ba17314464ddf32b",
+    "message": "Bump @mui/internal-babel-plugin-resolve-imports to ^2.0.7-canary.12 (#46640)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-02T06:13:36+00:00",
+    "url": "https://github.com/mui/material-ui/commit/4c180fdc3baf8d7f8fcd3262ba17314464ddf32b"
+  },
+  {
+    "sha": "9dfc2b12f3fc5c41071da5e10b0088fb04045a26",
+    "message": "[docs] Add warning to array spacing section (#46542)",
+    "author": "cherniavskii",
+    "committer": "web-flow",
+    "date": "2025-08-01T19:30:16+00:00",
+    "url": "https://github.com/mui/material-ui/commit/9dfc2b12f3fc5c41071da5e10b0088fb04045a26"
+  },
+  {
+    "sha": "505244651853c93bc1d1f9c222dacf0e447225b6",
+    "message": "[infra] Fix `test_types_next`, `test_react_18`, `test_react_next` jobs (#46182)",
+    "author": "Janpot",
+    "committer": "web-flow",
+    "date": "2025-08-01T15:11:02+00:00",
+    "url": "https://github.com/mui/material-ui/commit/505244651853c93bc1d1f9c222dacf0e447225b6"
+  },
+  {
+    "sha": "25fcf0ecde2eed5c3a391a8d1ddf798122b190ac",
+    "message": "Bump @mui/internal-code-infra to 0.0.2-canary.23 (#46637)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-01T12:17:14+00:00",
+    "url": "https://github.com/mui/material-ui/commit/25fcf0ecde2eed5c3a391a8d1ddf798122b190ac"
+  },
+  {
+    "sha": "c3d1deca7e448e6be130275e81bafe276cffcf11",
+    "message": "[docs-infra] Remove comment saving in G-sheet option (#46617)",
+    "author": "alexfauquette",
+    "committer": "web-flow",
+    "date": "2025-08-01T07:15:29+00:00",
+    "url": "https://github.com/mui/material-ui/commit/c3d1deca7e448e6be130275e81bafe276cffcf11"
+  },
+  {
+    "sha": "36476e2ba19d9577667ab1d3a0e28abf9eb6fca8",
+    "message": "[docs] Add MCP server installation details for Claude Code (#46621)",
+    "author": "saschabratton",
+    "committer": "web-flow",
+    "date": "2025-08-01T07:05:52+00:00",
+    "url": "https://github.com/mui/material-ui/commit/36476e2ba19d9577667ab1d3a0e28abf9eb6fca8"
+  },
+  {
+    "sha": "348eb570a48100c0024b9d35f07be6a30efcded0",
+    "message": "[docs] Fix incorrect command for MCP Inspector in mcp.md (#46630)\n\nSigned-off-by: Endi Modric <endi.modric@outlook.com>",
+    "author": "EndiM",
+    "committer": "web-flow",
+    "date": "2025-08-01T06:48:44+00:00",
+    "url": "https://github.com/mui/material-ui/commit/348eb570a48100c0024b9d35f07be6a30efcded0"
+  },
+  {
+    "sha": "a9b7ae629f7230f3475e7a0147312a29ad7e42cb",
+    "message": "[docs] Fix incorrect Typography override example for responsive styles (#46558)",
+    "author": "aditi291soni",
+    "committer": "web-flow",
+    "date": "2025-07-31T10:11:23+00:00",
+    "url": "https://github.com/mui/material-ui/commit/a9b7ae629f7230f3475e7a0147312a29ad7e42cb"
+  },
+  {
+    "sha": "87dda6a55e91802f0e23354ebe14c158fdcf12c0",
+    "message": "[docs][Switch] Use `slotProps.input` instead of deprecated `inputProps` for accessible controlled switch (#46625)\n\nCo-authored-by: Aditya Gaikwad <adityagaikwad@Adiitxa.local>",
+    "author": "adiitxa",
+    "committer": "web-flow",
+    "date": "2025-07-31T06:59:30+00:00",
+    "url": "https://github.com/mui/material-ui/commit/87dda6a55e91802f0e23354ebe14c158fdcf12c0"
+  },
+  {
+    "sha": "422289f31474a7322aa97d7d291136b77c15b9b1",
+    "message": "[website] Open the Technical Recruiter role (#46619)",
+    "author": "DanailH",
+    "committer": "web-flow",
+    "date": "2025-07-30T11:35:13+00:00",
+    "url": "https://github.com/mui/material-ui/commit/422289f31474a7322aa97d7d291136b77c15b9b1"
+  },
+  {
+    "sha": "c129aca3c9192656183317fa174ec2dd22017dcc",
+    "message": "Bump eslint to ^9.32.0 (#46602)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-30T10:39:51+00:00",
+    "url": "https://github.com/mui/material-ui/commit/c129aca3c9192656183317fa174ec2dd22017dcc"
+  },
+  {
+    "sha": "318f6ffee1bb664f7171ca9293d3548dbafe5913",
+    "message": "[infra] Remove package.json `module` field (#46620)",
+    "author": "Janpot",
+    "committer": "web-flow",
+    "date": "2025-07-29T16:11:23+00:00",
+    "url": "https://github.com/mui/material-ui/commit/318f6ffee1bb664f7171ca9293d3548dbafe5913"
+  },
+  {
+    "sha": "145afdc79ba971bdac3174b5329f56724984a4c2",
+    "message": "[infra] Upgrade form-data to >4.0.4 (#46618)",
+    "author": "Janpot",
+    "committer": "web-flow",
+    "date": "2025-07-29T15:50:05+00:00",
+    "url": "https://github.com/mui/material-ui/commit/145afdc79ba971bdac3174b5329f56724984a4c2"
+  },
+  {
+    "sha": "03b126dd7b43796e9b73ec279eda06a4bfb12447",
+    "message": "[codemod] Fix `v5.0.0/top-level-imports` codemod changing color imports (#46405)\n\nCo-authored-by: Aidan Lowson <aidan.lowson@processvision.com>\nCo-authored-by: ZeeshanTamboli <zeeshan.tamboli@gmail.com>",
+    "author": "AidanLDev",
+    "committer": "web-flow",
+    "date": "2025-07-29T07:46:15+00:00",
+    "url": "https://github.com/mui/material-ui/commit/03b126dd7b43796e9b73ec279eda06a4bfb12447"
+  },
+  {
+    "sha": "365ee006c7c3142e78a857c33bac8a8cde32207d",
+    "message": "[material-ui][SpeedDial] Fix  navigation with arrow keys when slotProps.fab is defined (#46508)",
+    "author": "sai6855",
+    "committer": "web-flow",
+    "date": "2025-07-28T14:47:03+00:00",
+    "url": "https://github.com/mui/material-ui/commit/365ee006c7c3142e78a857c33bac8a8cde32207d"
+  },
+  {
+    "sha": "7bcc397ce28746501ae110fee03d4faa5dd0e118",
+    "message": "[Select] Improve `MenuProps.slotProps` implementation (#46612)",
+    "author": "ZeeshanTamboli",
+    "committer": "web-flow",
+    "date": "2025-07-28T14:40:06+00:00",
+    "url": "https://github.com/mui/material-ui/commit/7bcc397ce28746501ae110fee03d4faa5dd0e118"
+  },
+  {
+    "sha": "6c9df3c694eb89755d6687f555553916f3b4c189",
+    "message": "[Select] Implement pointer cancellation (#45789)\n\nSigned-off-by: Zeeshan Tamboli <zeeshan.tamboli@gmail.com>\nCo-authored-by: Zeeshan Tamboli <zeeshan.tamboli@gmail.com>\nCo-authored-by: Siriwat K <siriwatkunaporn@gmail.com>",
+    "author": "Kartik-Murthy",
+    "committer": "web-flow",
+    "date": "2025-07-28T06:58:09+00:00",
+    "url": "https://github.com/mui/material-ui/commit/6c9df3c694eb89755d6687f555553916f3b4c189"
+  },
+  {
+    "sha": "3d9d2904ccc53643b8292167e54b1f53331fa0af",
+    "message": "Bump @babel/runtime to ^7.28.2 (#46605)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-28T06:04:05+00:00",
+    "url": "https://github.com/mui/material-ui/commit/3d9d2904ccc53643b8292167e54b1f53331fa0af"
+  },
+  {
+    "sha": "07036b5bfc9f27bf9c4a022a07642163a9b47077",
+    "message": "Bump cross-env to ^10.0.0 (#46606)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-28T05:39:57+00:00",
+    "url": "https://github.com/mui/material-ui/commit/07036b5bfc9f27bf9c4a022a07642163a9b47077"
+  },
+  {
+    "sha": "cf8e5abe36992f92e8e36b1e30e8c1ae906d4e60",
+    "message": "Bump GitHub Actions (#46603)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-28T05:23:10+00:00",
+    "url": "https://github.com/mui/material-ui/commit/cf8e5abe36992f92e8e36b1e30e8c1ae906d4e60"
+  },
+  {
+    "sha": "499f34786eb110b5b32b1d26b203a1d71cd8f087",
+    "message": "Bump next to ^15.4.4 (#46604)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-27T08:53:33+00:00",
+    "url": "https://github.com/mui/material-ui/commit/499f34786eb110b5b32b1d26b203a1d71cd8f087"
+  },
+  {
+    "sha": "ca8c7e33e43a6c6c6ceafe1b45671968676b263b",
+    "message": "Bump @types/hoist-non-react-statics to ^3.3.7 (#46601)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-27T08:23:54+00:00",
+    "url": "https://github.com/mui/material-ui/commit/ca8c7e33e43a6c6c6ceafe1b45671968676b263b"
+  },
+  {
+    "sha": "f898f393f736896093ec437865a478dfbbcb02a3",
+    "message": "Bump @next/eslint-plugin-next to ^15.4.4 (#46600)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-27T08:16:14+00:00",
+    "url": "https://github.com/mui/material-ui/commit/f898f393f736896093ec437865a478dfbbcb02a3"
+  },
+  {
+    "sha": "cd57225cf004f7383e2da8b4aa3d408f463e62c1",
+    "message": "Bump @fortawesome/react-fontawesome to ^0.2.3 (#46599)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-27T08:14:58+00:00",
+    "url": "https://github.com/mui/material-ui/commit/cd57225cf004f7383e2da8b4aa3d408f463e62c1"
+  },
+  {
+    "sha": "c8c5b56d76b941a66d2bf00f56da45152f17b0d2",
+    "message": "Bump @babel/types to ^7.28.2 (#46598)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-27T06:51:40+00:00",
+    "url": "https://github.com/mui/material-ui/commit/c8c5b56d76b941a66d2bf00f56da45152f17b0d2"
+  },
+  {
+    "sha": "7e90b18d0e21ece648e5074970900b05fea03989",
+    "message": "Bump eslint to ^9.32.0 (#46573)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-26T05:38:57+00:00",
+    "url": "https://github.com/mui/material-ui/commit/7e90b18d0e21ece648e5074970900b05fea03989"
+  },
+  {
+    "sha": "12ae603848e8c829e37dae222aec8346df23c37b",
+    "message": "Bump Infra packages (#46584)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-24T10:50:24+00:00",
+    "url": "https://github.com/mui/material-ui/commit/12ae603848e8c829e37dae222aec8346df23c37b"
+  },
+  {
+    "sha": "878eff8f1c19417322c519b581b640a6ef72df74",
+    "message": "[infra] Use cpu option only in CI (#46588)",
+    "author": "Janpot",
+    "committer": "web-flow",
+    "date": "2025-07-23T14:38:10+00:00",
+    "url": "https://github.com/mui/material-ui/commit/878eff8f1c19417322c519b581b640a6ef72df74"
+  },
+  {
+    "sha": "58c70cd928667fbfa5711fcabf9ccfb545d5ed09",
+    "message": "[infra] Update scripts to delete publishConfig.directory (#46563)",
+    "author": "brijeshb42",
+    "committer": "web-flow",
+    "date": "2025-07-22T08:57:12+00:00",
+    "url": "https://github.com/mui/material-ui/commit/58c70cd928667fbfa5711fcabf9ccfb545d5ed09"
+  },
+  {
+    "sha": "4f589d185e6ee507218907ca582f5d8bd53c498c",
+    "message": "[docs] Improve MCP docs (#46557)",
+    "author": "siriwatknp",
+    "committer": "web-flow",
+    "date": "2025-07-22T04:22:13+00:00",
+    "url": "https://github.com/mui/material-ui/commit/4f589d185e6ee507218907ca582f5d8bd53c498c"
+  },
+  {
+    "sha": "082ce82e9e1732c1864053ea61f774753d7d0827",
+    "message": "[docs-infra] Move `Open in MUI Chat` to Demo toolbar and adjust styles (#46579)",
+    "author": "siriwatknp",
+    "committer": "web-flow",
+    "date": "2025-07-22T03:41:34+00:00",
+    "url": "https://github.com/mui/material-ui/commit/082ce82e9e1732c1864053ea61f774753d7d0827"
+  },
+  {
+    "sha": "c3bb44cab4c62438fde57226ffa8ae443e723735",
+    "message": "Bump sinon to ^21.0.0 (#46574)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-21T12:54:43+00:00",
+    "url": "https://github.com/mui/material-ui/commit/c3bb44cab4c62438fde57226ffa8ae443e723735"
+  },
+  {
+    "sha": "cf0940b0353d7edf05ba5b67af4441fc16216e7e",
+    "message": "Bump stylelint-config-standard to ^38.0.0 (#46575)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-21T08:07:15+00:00",
+    "url": "https://github.com/mui/material-ui/commit/cf0940b0353d7edf05ba5b67af4441fc16216e7e"
+  },
+  {
+    "sha": "ca6a9e50d819c14d42b3f0e8d77583dd4cb38809",
+    "message": "Bump svgo to ^4.0.0 (#46576)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: ZeeshanTamboli <zeeshan.tamboli@gmail.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-21T07:46:00+00:00",
+    "url": "https://github.com/mui/material-ui/commit/ca6a9e50d819c14d42b3f0e8d77583dd4cb38809"
+  },
+  {
+    "sha": "2130862105a343757f5e81d56d963c2ce790b57b",
+    "message": "[docs] Fix displaying of components in dark mode (#46544)",
+    "author": "sai6855",
+    "committer": "web-flow",
+    "date": "2025-07-21T06:54:55+00:00",
+    "url": "https://github.com/mui/material-ui/commit/2130862105a343757f5e81d56d963c2ce790b57b"
+  },
+  {
+    "sha": "5eaa1eca27ee586ea3e7d6f6bc8da6d63e03eb85",
+    "message": "Bump eslint to ^9.31.0 (#46570)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-21T06:54:24+00:00",
+    "url": "https://github.com/mui/material-ui/commit/5eaa1eca27ee586ea3e7d6f6bc8da6d63e03eb85"
+  },
+  {
+    "sha": "70fd6805ee5468a3331658f4a10d992e2f423e08",
+    "message": "Bump stylelint to ^16.22.0 (#46572)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-21T05:59:28+00:00",
+    "url": "https://github.com/mui/material-ui/commit/70fd6805ee5468a3331658f4a10d992e2f423e08"
+  },
+  {
+    "sha": "fad7c4f3d9fbe792dddadaa5baffc069efcccc95",
+    "message": "Bump MUI X (#46571)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-21T05:49:07+00:00",
+    "url": "https://github.com/mui/material-ui/commit/fad7c4f3d9fbe792dddadaa5baffc069efcccc95"
+  },
+  {
+    "sha": "df63b0e5f9f664d0b01eeae15b3992c020efbe92",
+    "message": "Bump @vitejs/plugin-react to ^4.7.0 (#46569)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-21T05:47:13+00:00",
+    "url": "https://github.com/mui/material-ui/commit/df63b0e5f9f664d0b01eeae15b3992c020efbe92"
+  },
+  {
+    "sha": "b5931c66483c1c6be30addc48ca451f92822ecf3",
+    "message": "Bump webpack to ^5.100.2 (#46567)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-21T05:42:31+00:00",
+    "url": "https://github.com/mui/material-ui/commit/b5931c66483c1c6be30addc48ca451f92822ecf3"
+  },
+  {
+    "sha": "30bff032d9a216d2614e103e7e6d8d08c3135f24",
+    "message": "Bump next to ^15.4.2 (#46566)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-21T05:41:56+00:00",
+    "url": "https://github.com/mui/material-ui/commit/30bff032d9a216d2614e103e7e6d8d08c3135f24"
+  },
+  {
+    "sha": "06f0e03527817eff2455b318b17ab1fe46af11fe",
+    "message": "Bump Infra packages (#46561)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-20T05:31:50+00:00",
+    "url": "https://github.com/mui/material-ui/commit/06f0e03527817eff2455b318b17ab1fe46af11fe"
+  },
+  {
+    "sha": "f1f71882518b8ee6177c488c6dbde86dd34cdcda",
+    "message": "Bump @next/eslint-plugin-next to ^15.4.2 (#46568)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-20T04:43:00+00:00",
+    "url": "https://github.com/mui/material-ui/commit/f1f71882518b8ee6177c488c6dbde86dd34cdcda"
+  },
+  {
+    "sha": "3db2ff04d114d48715d657fd0326bd7b4ec4a7ab",
+    "message": "Bump markdown-to-jsx to ^7.7.12 (#46565)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-20T04:38:07+00:00",
+    "url": "https://github.com/mui/material-ui/commit/3db2ff04d114d48715d657fd0326bd7b4ec4a7ab"
+  },
+  {
+    "sha": "3f05838b8449a96178a22c2455988073091b93aa",
+    "message": "Bump @types/node to ^20.19.9 (#46564)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-20T04:37:19+00:00",
+    "url": "https://github.com/mui/material-ui/commit/3f05838b8449a96178a22c2455988073091b93aa"
+  },
+  {
+    "sha": "c1f0eb6d2417e5b56ca80ea9271db44b20eab755",
+    "message": "[core] Add `@base-ui-components/*` to env info (#46539)",
+    "author": "Janpot",
+    "committer": "web-flow",
+    "date": "2025-07-18T13:56:29+00:00",
+    "url": "https://github.com/mui/material-ui/commit/c1f0eb6d2417e5b56ca80ea9271db44b20eab755"
+  },
+  {
+    "sha": "93c97482531a02b700c264844aeea809e5acf935",
+    "message": "[infra] Remove `transform-runtime` from `next/babel` (#46552)",
+    "author": "Janpot",
+    "committer": "web-flow",
+    "date": "2025-07-17T13:43:20+00:00",
+    "url": "https://github.com/mui/material-ui/commit/93c97482531a02b700c264844aeea809e5acf935"
+  },
+  {
+    "sha": "d7f6a94617c66d8b853fc6b1ba2e218169f5e091",
+    "message": "[code-infra] Accomodate build requirements from mui-x (#46551)",
+    "author": "brijeshb42",
+    "committer": "web-flow",
+    "date": "2025-07-17T12:37:21+00:00",
+    "url": "https://github.com/mui/material-ui/commit/d7f6a94617c66d8b853fc6b1ba2e218169f5e091"
+  },
+  {
+    "sha": "346b01f3c5fca6b31789cf2fba5ea161a998f230",
+    "message": "[docs] Generate `template` entries about documented generics (#46540)",
+    "author": "LukasTy",
+    "committer": "web-flow",
+    "date": "2025-07-17T08:07:21+00:00",
+    "url": "https://github.com/mui/material-ui/commit/346b01f3c5fca6b31789cf2fba5ea161a998f230"
+  },
+  {
+    "sha": "bdbea3cb299a2d1a03a20295e1ae3503c7bef2ba",
+    "message": "[docs] Use fixed dates for stable CRUD dashboard screenshots (#46546)",
+    "author": "apedroferreira",
+    "committer": "web-flow",
+    "date": "2025-07-16T15:49:23+00:00",
+    "url": "https://github.com/mui/material-ui/commit/bdbea3cb299a2d1a03a20295e1ae3503c7bef2ba"
+  },
+  {
+    "sha": "9ec27c5ab95ffdf93bc2326f26eba2b534273014",
+    "message": "[docs] Add \"Edit in Mui Chat\" button on demos (#46480)",
+    "author": "siriwatknp",
+    "committer": "web-flow",
+    "date": "2025-07-16T13:35:14+00:00",
+    "url": "https://github.com/mui/material-ui/commit/9ec27c5ab95ffdf93bc2326f26eba2b534273014"
+  },
+  {
+    "sha": "5a9c9a6a022bb6b69dc3349ffa99b07630f2deee",
+    "message": "Bump Infra packages (#46537)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-16T11:46:03+00:00",
+    "url": "https://github.com/mui/material-ui/commit/5a9c9a6a022bb6b69dc3349ffa99b07630f2deee"
+  },
+  {
+    "sha": "6cdafa767ea57029a6af6c1febf38d74940b1baf",
+    "message": "[docs] Fix Menu customization demo (#46535)",
+    "author": "siriwatknp",
+    "committer": "web-flow",
+    "date": "2025-07-16T11:08:17+00:00",
+    "url": "https://github.com/mui/material-ui/commit/6cdafa767ea57029a6af6c1febf38d74940b1baf"
+  },
+  {
+    "sha": "32acfb186b90d972c20af9f1c88dd36a356eda91",
+    "message": "[docs] Add dashboard with CRUD template based on Toolpad Core (#46376)\n\nSigned-off-by: Pedro Ferreira <10789765+apedroferreira@users.noreply.github.com>",
+    "author": "apedroferreira",
+    "committer": "web-flow",
+    "date": "2025-07-15T22:47:45+00:00",
+    "url": "https://github.com/mui/material-ui/commit/32acfb186b90d972c20af9f1c88dd36a356eda91"
+  },
+  {
+    "sha": "bdec8c2f2ca7fdba9b96a0cf6dec6cc25cdd9c4e",
+    "message": "[infra] Revert nx update (#46538)",
+    "author": "Janpot",
+    "committer": "web-flow",
+    "date": "2025-07-15T09:46:12+00:00",
+    "url": "https://github.com/mui/material-ui/commit/bdec8c2f2ca7fdba9b96a0cf6dec6cc25cdd9c4e"
+  },
+  {
+    "sha": "e5fa2ae61073edfabfa9e8312a9334518b3c2f45",
+    "message": "[core] Remove dead property from routes (#46534)\n\nCo-authored-by: ZeeshanTamboli <zeeshan.tamboli@gmail.com>",
+    "author": "oliviertassinari",
+    "committer": "web-flow",
+    "date": "2025-07-15T06:52:43+00:00",
+    "url": "https://github.com/mui/material-ui/commit/e5fa2ae61073edfabfa9e8312a9334518b3c2f45"
+  },
+  {
+    "sha": "6bdd6849ad233733b6bc546e55ad337c82d241d6",
+    "message": "[code-infra] Extend renovate preset from infra repo (#46483)\n\nCo-authored-by: Brijesh Bittu <brijesh42@gmail.com>",
+    "author": "brijeshb42",
+    "committer": "web-flow",
+    "date": "2025-07-15T06:30:25+00:00",
+    "url": "https://github.com/mui/material-ui/commit/6bdd6849ad233733b6bc546e55ad337c82d241d6"
+  },
+  {
+    "sha": "65fc794347443df0cdd2aeba58c1e4dcf496040f",
+    "message": "[infra] Replace Argos script with code-infra CLI and update deps (#46475)",
+    "author": "Janpot",
+    "committer": "web-flow",
+    "date": "2025-07-14T14:56:31+00:00",
+    "url": "https://github.com/mui/material-ui/commit/65fc794347443df0cdd2aeba58c1e4dcf496040f"
+  },
+  {
+    "sha": "da611790020933be877d7f4f29f18fd74b82522b",
+    "message": "Bump nx to ^21.2.3 (#46529)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-14T13:22:10+00:00",
+    "url": "https://github.com/mui/material-ui/commit/da611790020933be877d7f4f29f18fd74b82522b"
+  },
+  {
+    "sha": "f370a850b6232b64469de5ef05ef90fb9195243a",
+    "message": "Bump react-spring to ^10.0.1 (#46531)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-14T12:59:19+00:00",
+    "url": "https://github.com/mui/material-ui/commit/f370a850b6232b64469de5ef05ef90fb9195243a"
+  },
+  {
+    "sha": "52e9c88969d60b56b8612ad21355cf2af72d102b",
+    "message": "Bump react-final-form to ^7.0.0 (#46530)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: ZeeshanTamboli <zeeshan.tamboli@gmail.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-14T12:56:01+00:00",
+    "url": "https://github.com/mui/material-ui/commit/52e9c88969d60b56b8612ad21355cf2af72d102b"
+  },
+  {
+    "sha": "b34eae08a25073166b6d2993aa3a75e1e599a582",
+    "message": "Bump @react-spring/web to ^10.0.1 (#46524)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: ZeeshanTamboli <zeeshan.tamboli@gmail.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-14T12:37:54+00:00",
+    "url": "https://github.com/mui/material-ui/commit/b34eae08a25073166b6d2993aa3a75e1e599a582"
+  },
+  {
+    "sha": "2386b2d03284729ba2f3c5f055125b554e138f31",
+    "message": "Bump final-form to ^5.0.0 (#46526)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-14T12:23:11+00:00",
+    "url": "https://github.com/mui/material-ui/commit/2386b2d03284729ba2f3c5f055125b554e138f31"
+  },
+  {
+    "sha": "c8fba1738b539148641bca0cac56ec8380815092",
+    "message": "Bump feed to ^5.1.0 (#46525)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-14T12:19:14+00:00",
+    "url": "https://github.com/mui/material-ui/commit/c8fba1738b539148641bca0cac56ec8380815092"
+  },
+  {
+    "sha": "7a41fe2a50643614d4252cae6dcf47c113d0a8dc",
+    "message": "Bump @octokit/rest to ^22.0.0 (#46523)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-14T12:01:58+00:00",
+    "url": "https://github.com/mui/material-ui/commit/7a41fe2a50643614d4252cae6dcf47c113d0a8dc"
+  },
+  {
+    "sha": "6a27ea1c4d7b73d0840682b5462bca39036f18f3",
+    "message": "Bump webpack to ^5.100.1 (#46520)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-14T08:48:51+00:00",
+    "url": "https://github.com/mui/material-ui/commit/6a27ea1c4d7b73d0840682b5462bca39036f18f3"
+  },
+  {
+    "sha": "7ee1edf954c48a670bf7513736e0bfae037c75f7",
+    "message": "Bump vite-plugin-node-polyfills to 0.24.0 (#46519)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-14T08:21:54+00:00",
+    "url": "https://github.com/mui/material-ui/commit/7ee1edf954c48a670bf7513736e0bfae037c75f7"
+  },
+  {
+    "sha": "1c8111dfc26592559db18a770655d82079aebe1c",
+    "message": "Bump Playwright (#46517)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-14T08:21:10+00:00",
+    "url": "https://github.com/mui/material-ui/commit/1c8111dfc26592559db18a770655d82079aebe1c"
+  },
+  {
+    "sha": "cc5c79313975a003ff3a24b321aa24227e95591d",
+    "message": "[examples] Rename PopOverMenu.tsx file to match its usage (#46532)\n\nCo-authored-by: ZeeshanTamboli <zeeshan.tamboli@gmail.com>",
+    "author": "rjray",
+    "committer": "web-flow",
+    "date": "2025-07-14T08:07:55+00:00",
+    "url": "https://github.com/mui/material-ui/commit/cc5c79313975a003ff3a24b321aa24227e95591d"
+  },
+  {
+    "sha": "dffe12dd19fd50a4afe895b32e56839a36c9c3ef",
+    "message": "Bump MUI X to 8.8.0 (#46516)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-14T08:06:41+00:00",
+    "url": "https://github.com/mui/material-ui/commit/dffe12dd19fd50a4afe895b32e56839a36c9c3ef"
+  },
+  {
+    "sha": "3f41e870655cd07589083e607ae3ef7f9d8f5e8d",
+    "message": "Bump react-draggable to ^4.5.0 (#46518)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-14T08:05:56+00:00",
+    "url": "https://github.com/mui/material-ui/commit/3f41e870655cd07589083e607ae3ef7f9d8f5e8d"
+  },
+  {
+    "sha": "9f13832f90b6f163247ee6896d87e849b5f79faf",
+    "message": "Bump stylelint to ^16.21.1 (#46515)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-14T08:05:28+00:00",
+    "url": "https://github.com/mui/material-ui/commit/9f13832f90b6f163247ee6896d87e849b5f79faf"
+  },
+  {
+    "sha": "89f54e10fa59837ade0a5ffdbfdae266597c34cf",
+    "message": "Bump next to ^15.3.5 (#46514)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-14T07:25:11+00:00",
+    "url": "https://github.com/mui/material-ui/commit/89f54e10fa59837ade0a5ffdbfdae266597c34cf"
+  },
+  {
+    "sha": "185896e48ac5ffc2b127e509bc8558f60ee15d7d",
+    "message": "Bump aws-cli to 5.4.1 (#46513)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-14T07:24:28+00:00",
+    "url": "https://github.com/mui/material-ui/commit/185896e48ac5ffc2b127e509bc8558f60ee15d7d"
+  },
+  {
+    "sha": "d2b09ef5e9e0e525e6d8fdbe972e80e51897e2e9",
+    "message": "Bump @types/node to ^20.19.7 (#46512)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-14T07:10:57+00:00",
+    "url": "https://github.com/mui/material-ui/commit/d2b09ef5e9e0e525e6d8fdbe972e80e51897e2e9"
+  },
+  {
+    "sha": "8fe8297482d911508e49c7ab014007d6fb92fcf9",
+    "message": "Bump @babel/types to ^7.28.1 (#46511)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-14T07:09:39+00:00",
+    "url": "https://github.com/mui/material-ui/commit/8fe8297482d911508e49c7ab014007d6fb92fcf9"
+  },
+  {
+    "sha": "3fdcb916348633b8fa15e472391575c165ec2d40",
+    "message": "[docs] Clarify `createTheme` warning for future compatibility (#46476)\n\nSigned-off-by: Satendra Kumar Parteti <143379098+satendra03@users.noreply.github.com>\nCo-authored-by: satendra-configural <satendra.parteti@Configural.ai>\nCo-authored-by: mapache-salvaje <71297412+mapache-salvaje@users.noreply.github.com>\nCo-authored-by: ZeeshanTamboli <zeeshan.tamboli@gmail.com>",
+    "author": "satendra03",
+    "committer": "web-flow",
+    "date": "2025-07-12T12:45:22+00:00",
+    "url": "https://github.com/mui/material-ui/commit/3fdcb916348633b8fa15e472391575c165ec2d40"
+  },
+  {
+    "sha": "e01c4dfe1bbaf90c68443f5e0ac6dd867ba8c4e8",
+    "message": "[docs][Dialog] Fix Form dialog demo's actions button padding (#46506)\n\nCo-authored-by: ZeeshanTamboli <zeeshan.tamboli@gmail.com>",
+    "author": "frontman-git",
+    "committer": "web-flow",
+    "date": "2025-07-11T13:40:06+00:00",
+    "url": "https://github.com/mui/material-ui/commit/e01c4dfe1bbaf90c68443f5e0ac6dd867ba8c4e8"
+  },
+  {
+    "sha": "11217e3d8ebee241d56debd9d2ae9280955da41b",
+    "message": "[docs-infra] Fix codeblock issues (#46323)\n\nCo-authored-by: root <root@LAPTOP-FNK17AC2.localdomain>\nCo-authored-by: ZeeshanTamboli <zeeshan.tamboli@gmail.com>",
+    "author": "atharva3333",
+    "committer": "web-flow",
+    "date": "2025-07-11T12:55:26+00:00",
+    "url": "https://github.com/mui/material-ui/commit/11217e3d8ebee241d56debd9d2ae9280955da41b"
+  },
+  {
+    "sha": "da05570649dab19c13c3d66b2cb2e347b54716f4",
+    "message": "Bump Infra packages (#46505)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-11T06:19:38+00:00",
+    "url": "https://github.com/mui/material-ui/commit/da05570649dab19c13c3d66b2cb2e347b54716f4"
+  },
+  {
+    "sha": "1c0e229034f5c9b8a25ee1d22e0db76fb363f3de",
+    "message": "Bump lerna to ^8.2.3 (#46491)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-10T13:34:56+00:00",
+    "url": "https://github.com/mui/material-ui/commit/1c0e229034f5c9b8a25ee1d22e0db76fb363f3de"
+  },
+  {
+    "sha": "03ecf35c829cccdfaef6144aaf6bb611c1ea1d66",
+    "message": "Bump @next/eslint-plugin-next to ^15.3.5 (#46490)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-10T13:34:26+00:00",
+    "url": "https://github.com/mui/material-ui/commit/03ecf35c829cccdfaef6144aaf6bb611c1ea1d66"
+  },
+  {
+    "sha": "2ea5857642207d75b7603434ad8ef2d1f92a3493",
+    "message": "Bump @mui/internal-code-infra to 0.0.2-canary.13 (#46473)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-10T13:33:41+00:00",
+    "url": "https://github.com/mui/material-ui/commit/2ea5857642207d75b7603434ad8ef2d1f92a3493"
+  },
+  {
+    "sha": "f72f6eda5acd3a076e8691f43122a29dfeff2f11",
+    "message": "Bump prettier to ^3.6.2 (#46457)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-10T12:54:25+00:00",
+    "url": "https://github.com/mui/material-ui/commit/f72f6eda5acd3a076e8691f43122a29dfeff2f11"
+  },
+  {
+    "sha": "fd3d3f47b31206cec28539aa9def79b7c09597c1",
+    "message": "Bump MUI X to 8.7.0 (#46456)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-10T12:53:17+00:00",
+    "url": "https://github.com/mui/material-ui/commit/fd3d3f47b31206cec28539aa9def79b7c09597c1"
+  },
+  {
+    "sha": "f70f4f1ddaca82317fedb8a9ff50729eec1b956a",
+    "message": "Bump concurrently to ^9.2.0 (#46455)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-10T12:52:23+00:00",
+    "url": "https://github.com/mui/material-ui/commit/f70f4f1ddaca82317fedb8a9ff50729eec1b956a"
+  },
+  {
+    "sha": "a680c542bdd277bc07326bc6bb4ca034f0e8ec33",
+    "message": "Bump @vitejs/plugin-react to ^4.6.0 (#46454)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-10T12:51:27+00:00",
+    "url": "https://github.com/mui/material-ui/commit/a680c542bdd277bc07326bc6bb4ca034f0e8ec33"
+  },
+  {
+    "sha": "94c86ae17e6d245026054ea61c35c02405360f68",
+    "message": "Bump vite-plugin-pages to ^0.33.1 (#46453)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-10T12:23:32+00:00",
+    "url": "https://github.com/mui/material-ui/commit/94c86ae17e6d245026054ea61c35c02405360f68"
+  },
+  {
+    "sha": "f6530b12dcdb214146d98a8f8eea546396d6fdb8",
+    "message": "Bump tailwindcss to ^4.1.11 (#46452)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-10T12:21:56+00:00",
+    "url": "https://github.com/mui/material-ui/commit/f6530b12dcdb214146d98a8f8eea546396d6fdb8"
+  },
+  {
+    "sha": "c440668fb15c56633e962fb8294d176929265768",
+    "message": "Bump pnpm to 10.13.1 (#46451)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-10T12:21:24+00:00",
+    "url": "https://github.com/mui/material-ui/commit/c440668fb15c56633e962fb8294d176929265768"
+  },
+  {
+    "sha": "443523886e0769ef1486357205250b12c8509932",
+    "message": "Bump mocha to ^11.7.1 (#46449)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-10T12:17:57+00:00",
+    "url": "https://github.com/mui/material-ui/commit/443523886e0769ef1486357205250b12c8509932"
+  },
+  {
+    "sha": "0d8695cb182a22a686fc8ead225e8bb8f773d957",
+    "message": "Bump markdown-to-jsx to ^7.7.10 (#46448)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-10T12:17:32+00:00",
+    "url": "https://github.com/mui/material-ui/commit/0d8695cb182a22a686fc8ead225e8bb8f773d957"
+  },
+  {
+    "sha": "74e7a4c7fb7ed2777722243e4d7c3a67f3eeb931",
+    "message": "Bump piscina to ^5.1.3 (#46450)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-10T11:36:44+00:00",
+    "url": "https://github.com/mui/material-ui/commit/74e7a4c7fb7ed2777722243e4d7c3a67f3eeb931"
+  },
+  {
+    "sha": "4f39c44bfe9f868d4396924f27212c96dd7a74fa",
+    "message": "Bump github/codeql-action action to v3.29.2 (#46447)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-10T11:35:34+00:00",
+    "url": "https://github.com/mui/material-ui/commit/4f39c44bfe9f868d4396924f27212c96dd7a74fa"
+  },
+  {
+    "sha": "7abe72663186b968e294e4fb729c7165281d51c0",
+    "message": "Bump babel to ^7.28.0 (#46446)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-10T06:29:52+00:00",
+    "url": "https://github.com/mui/material-ui/commit/7abe72663186b968e294e4fb729c7165281d51c0"
+  },
+  {
+    "sha": "85f13ac7a25420773985de8cdab2b13757d9267a",
+    "message": "Bump @types/node to ^20.19.6 (#46444)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-09T14:55:56+00:00",
+    "url": "https://github.com/mui/material-ui/commit/85f13ac7a25420773985de8cdab2b13757d9267a"
+  },
+  {
+    "sha": "f278b307a7f5fc6c97772b25e378cab6b8c41ad1",
+    "message": "Bump aws-s3 to 4.1.2 (#46445)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-09T14:25:00+00:00",
+    "url": "https://github.com/mui/material-ui/commit/f278b307a7f5fc6c97772b25e378cab6b8c41ad1"
+  },
+  {
+    "sha": "f721d3769c32f6da9747dd877b0abd6694f05c0e",
+    "message": "Bump @types/lodash to ^4.17.20 (#46443)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-09T14:22:46+00:00",
+    "url": "https://github.com/mui/material-ui/commit/f721d3769c32f6da9747dd877b0abd6694f05c0e"
+  },
+  {
+    "sha": "ee8be61bb07e98f85071adf54d4dcc23bcab1285",
+    "message": "Bump @types/chance to ^1.1.7 (#46442)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-09T14:22:13+00:00",
+    "url": "https://github.com/mui/material-ui/commit/ee8be61bb07e98f85071adf54d4dcc23bcab1285"
+  },
+  {
+    "sha": "3c08c58b0301f49954f72eb841c6080c84bd4cd8",
+    "message": "Bump @tailwindcss/postcss to ^4.1.11 (#46441)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-09T14:21:42+00:00",
+    "url": "https://github.com/mui/material-ui/commit/3c08c58b0301f49954f72eb841c6080c84bd4cd8"
+  },
+  {
+    "sha": "a0e5c87e0964f2d95507116bf68a4f878f6f2ff9",
+    "message": "Bump @emotion/styled to ^11.14.1 (#46440)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-09T13:38:45+00:00",
+    "url": "https://github.com/mui/material-ui/commit/a0e5c87e0964f2d95507116bf68a4f878f6f2ff9"
+  },
+  {
+    "sha": "544079da3de33e24e5a0119816c959ae3acc725f",
+    "message": "[docs-infra] Handle white spaces and generate either TS or JS demo for llms files (#46494)",
+    "author": "siriwatknp",
+    "committer": "web-flow",
+    "date": "2025-07-08T12:56:03+00:00",
+    "url": "https://github.com/mui/material-ui/commit/544079da3de33e24e5a0119816c959ae3acc725f"
+  },
+  {
+    "sha": "90546216d1448ab3dc8b2d3538cf7cfcbeb53aa0",
+    "message": "[docs][SpeedDial] Remove deprecated props from demos (#46485)\n\nSigned-off-by: sai chand <60743144+sai6855@users.noreply.github.com>\nCo-authored-by: Zeeshan Tamboli <zeeshan.tamboli@gmail.com>",
+    "author": "sai6855",
+    "committer": "web-flow",
+    "date": "2025-07-07T07:09:14+00:00",
+    "url": "https://github.com/mui/material-ui/commit/90546216d1448ab3dc8b2d3538cf7cfcbeb53aa0"
+  },
+  {
+    "sha": "04b87f3c13a6568ce01c3a0339fc7e2ee69370d1",
+    "message": "[Switch] Add role=\"switch\" (#46482)",
+    "author": "ZeeshanTamboli",
+    "committer": "web-flow",
+    "date": "2025-07-04T13:43:05+00:00",
+    "url": "https://github.com/mui/material-ui/commit/04b87f3c13a6568ce01c3a0339fc7e2ee69370d1"
+  },
+  {
+    "sha": "79bb2dd47e48b5dc2bb735a5c6b8f77bc44ae815",
+    "message": "[infra] Update node group in renovate config (#46474)",
+    "author": "Janpot",
+    "committer": "web-flow",
+    "date": "2025-07-02T16:39:01+00:00",
+    "url": "https://github.com/mui/material-ui/commit/79bb2dd47e48b5dc2bb735a5c6b8f77bc44ae815"
+  },
+  {
+    "sha": "222807be51bf87570697862d0de8cd903f62ee9c",
+    "message": "[infra] Move @playwright/test to peer deps in @mui/internal-test-utils (#46459)",
+    "author": "Janpot",
+    "committer": "web-flow",
+    "date": "2025-07-02T14:05:55+00:00",
+    "url": "https://github.com/mui/material-ui/commit/222807be51bf87570697862d0de8cd903f62ee9c"
+  },
+  {
+    "sha": "0a4d9ab3aac990eb82af0914c01bbe79f840ee7c",
+    "message": "[website] Add Sai chand to About us page under Community contributors (#46466)",
+    "author": "sai6855",
+    "committer": "web-flow",
+    "date": "2025-07-02T13:08:03+00:00",
+    "url": "https://github.com/mui/material-ui/commit/0a4d9ab3aac990eb82af0914c01bbe79f840ee7c"
+  },
+  {
+    "sha": "fddd55f4b384ecbef128a947d756c0f30e40d3ff",
+    "message": "Add JetBrains IDEs MCP configuration (#46470)\n\nSigned-off-by: Bernardo Belchior <bernardo@mui.com>\nSigned-off-by: Bernardo Belchior <Bernardo.belchior1@gmail.com>",
+    "author": "bernardobelchior",
+    "committer": "web-flow",
+    "date": "2025-07-02T12:20:09+00:00",
+    "url": "https://github.com/mui/material-ui/commit/fddd55f4b384ecbef128a947d756c0f30e40d3ff"
+  },
+  {
+    "sha": "35a95be46899fb105ea2cfb87977e5f3b76d299e",
+    "message": "[code-infra] Use flat eslint config (#46258)\n\nCo-authored-by: Brijesh Bittu <brijesh42@gmail.com>",
+    "author": "brijeshb42",
+    "committer": "web-flow",
+    "date": "2025-07-02T09:21:14+00:00",
+    "url": "https://github.com/mui/material-ui/commit/35a95be46899fb105ea2cfb87977e5f3b76d299e"
+  },
+  {
+    "sha": "3964615c74b367dc219b3ab8eb2cbbc9a59174ae",
+    "message": "Bump Infra packages (#46421)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-02T05:58:38+00:00",
+    "url": "https://github.com/mui/material-ui/commit/3964615c74b367dc219b3ab8eb2cbbc9a59174ae"
+  },
+  {
+    "sha": "43a76b5d634f67fae1b76e44da859fd712ffe7b4",
+    "message": "[core] Fix unpinned version regression (#46438)",
+    "author": "oliviertassinari",
+    "committer": "web-flow",
+    "date": "2025-07-01T12:10:00+00:00",
+    "url": "https://github.com/mui/material-ui/commit/43a76b5d634f67fae1b76e44da859fd712ffe7b4"
+  },
+  {
+    "sha": "a06c557e1952130beaa5204451673b0a79364002",
+    "message": "[docs] Remove typo in `_redirects` (#46463)",
+    "author": "bharatkashyap",
+    "committer": "web-flow",
+    "date": "2025-07-01T09:30:55+00:00",
+    "url": "https://github.com/mui/material-ui/commit/a06c557e1952130beaa5204451673b0a79364002"
+  },
+  {
+    "sha": "73701487b0f1489a5c14641eb1ae5c269fd273c0",
+    "message": "[infra] Add instructions for patch release (#46382)",
+    "author": "mnajdova",
+    "committer": "web-flow",
+    "date": "2025-07-01T09:19:16+00:00",
+    "url": "https://github.com/mui/material-ui/commit/73701487b0f1489a5c14641eb1ae5c269fd273c0"
+  },
+  {
+    "sha": "94d421541d3b2174a30212bd8803505fac994043",
+    "message": "[docs] Change API docs to stay inside Material UI (#46414)",
+    "author": "bharatkashyap",
+    "committer": "web-flow",
+    "date": "2025-07-01T08:59:55+00:00",
+    "url": "https://github.com/mui/material-ui/commit/94d421541d3b2174a30212bd8803505fac994043"
+  },
+  {
+    "sha": "1496d735b2cf16501ce413daec40d627eee77e1d",
+    "message": "7.2.0 (#46422)",
+    "author": "siriwatknp",
+    "committer": "web-flow",
+    "date": "2025-06-30T08:53:56+00:00",
+    "url": "https://github.com/mui/material-ui/commit/1496d735b2cf16501ce413daec40d627eee77e1d"
+  },
+  {
+    "sha": "1b44e992983c1fab6d4de1df8c60d154bd17c081",
+    "message": "Merge `v7.1.2` (#46435)",
+    "author": "siriwatknp",
+    "committer": "web-flow",
+    "date": "2025-06-30T06:23:01+00:00",
+    "url": "https://github.com/mui/material-ui/commit/1b44e992983c1fab6d4de1df8c60d154bd17c081"
+  },
+  {
+    "sha": "2d5a0bc597fb9d954504221f21f521042be969fe",
+    "message": "[infra] Support project-specific changelog in build scripts (#46425)",
+    "author": "michaldudak",
+    "committer": "web-flow",
+    "date": "2025-06-27T13:25:53+00:00",
+    "url": "https://github.com/mui/material-ui/commit/2d5a0bc597fb9d954504221f21f521042be969fe"
+  },
+  {
+    "sha": "b8e48fc5f21f622439a50f1f68760241e8727ae8",
+    "message": "[website] Fix pricing page content (#46231)",
+    "author": "prakhargupta1",
+    "committer": "web-flow",
+    "date": "2025-06-27T10:21:07+00:00",
+    "url": "https://github.com/mui/material-ui/commit/b8e48fc5f21f622439a50f1f68760241e8727ae8"
+  },
+  {
+    "sha": "0d12e36cf9e9bfc685b03f83ea5538bd8eb43b56",
+    "message": "[material-ui][OutlinedInput][Input] Deprecate composed classes (#46316)",
+    "author": "sai6855",
+    "committer": "web-flow",
+    "date": "2025-06-25T16:21:52+00:00",
+    "url": "https://github.com/mui/material-ui/commit/0d12e36cf9e9bfc685b03f83ea5538bd8eb43b56"
+  },
+  {
+    "sha": "56b2648a1d4b6596914d1edb05cdbfe0938ed472",
+    "message": "Bump vite [SECURITY] (#46050)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-25T11:44:59+00:00",
+    "url": "https://github.com/mui/material-ui/commit/56b2648a1d4b6596914d1edb05cdbfe0938ed472"
+  },
+  {
+    "sha": "4b1181f22c2f3de244ac05048d23d935601bcda3",
+    "message": "[docs] Don't forward `hasAiSuggestion` (#46415)",
+    "author": "bharatkashyap",
+    "committer": "web-flow",
+    "date": "2025-06-25T09:32:45+00:00",
+    "url": "https://github.com/mui/material-ui/commit/4b1181f22c2f3de244ac05048d23d935601bcda3"
+  },
+  {
+    "sha": "770923feed6d840c80fee06e6264a59103f7f39b",
+    "message": "[examples] Add `material-ui-react-router-ts` example (#46406)",
+    "author": "siriwatknp",
+    "committer": "web-flow",
+    "date": "2025-06-24T09:39:02+00:00",
+    "url": "https://github.com/mui/material-ui/commit/770923feed6d840c80fee06e6264a59103f7f39b"
+  },
+  {
+    "sha": "d9b9b90a4b84ebbc32c655a485c310380d9bba17",
+    "message": "[docs] Add introduction to MCP  (#46224)\n\nSigned-off-by: Bharat Kashyap <bharatkashyap@outlook.com>\nCo-authored-by: Brijesh Bittu <brijeshb42@gmail.com>\nCo-authored-by: Danilo Leal <67129314+danilo-leal@users.noreply.github.com>",
+    "author": "bharatkashyap",
+    "committer": "web-flow",
+    "date": "2025-06-23T15:02:38+00:00",
+    "url": "https://github.com/mui/material-ui/commit/d9b9b90a4b84ebbc32c655a485c310380d9bba17"
+  },
+  {
+    "sha": "d496650ba85216cd6910362e076d6a480cbb27b5",
+    "message": "Bump stylelint to ^16.21.0 (#46403)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-23T12:51:37+00:00",
+    "url": "https://github.com/mui/material-ui/commit/d496650ba85216cd6910362e076d6a480cbb27b5"
+  },
+  {
+    "sha": "fbf5f4e3a3445d5bbb136dd6f05c74c14d711764",
+    "message": "Bump react-virtuoso to ^4.13.0 (#46402)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-23T12:45:15+00:00",
+    "url": "https://github.com/mui/material-ui/commit/fbf5f4e3a3445d5bbb136dd6f05c74c14d711764"
+  },
+  {
+    "sha": "35dc158cef1f67a80d4d6e1d4ad67020af1c64fa",
+    "message": "Bump eslint-plugin-import to ^2.32.0 (#46399)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-23T12:40:55+00:00",
+    "url": "https://github.com/mui/material-ui/commit/35dc158cef1f67a80d4d6e1d4ad67020af1c64fa"
+  },
+  {
+    "sha": "11997e3425e380462fa96784b85fc05159cdb03d",
+    "message": "Bump mocha to ^11.7.0 (#46400)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-23T12:29:37+00:00",
+    "url": "https://github.com/mui/material-ui/commit/11997e3425e380462fa96784b85fc05159cdb03d"
+  },
+  {
+    "sha": "20b6a778ba56d8f1b7fe5b39e177578b01ad8eee",
+    "message": "Bump piscina to ^5.1.1 (#46401)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-23T12:27:55+00:00",
+    "url": "https://github.com/mui/material-ui/commit/20b6a778ba56d8f1b7fe5b39e177578b01ad8eee"
+  },
+  {
+    "sha": "19376506d306bb14485125e25e1f4184facfc0a1",
+    "message": "Bump vitest to ^3.2.4 (#46398)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-23T12:23:02+00:00",
+    "url": "https://github.com/mui/material-ui/commit/19376506d306bb14485125e25e1f4184facfc0a1"
+  },
+  {
+    "sha": "35a3489f854b27d82f0260c75d5fc72e19dffb1e",
+    "message": "Bump typescript-eslint to ^8.34.1 (#46397)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-23T12:21:39+00:00",
+    "url": "https://github.com/mui/material-ui/commit/35a3489f854b27d82f0260c75d5fc72e19dffb1e"
+  },
+  {
+    "sha": "e9aac656dd69c7178b63fba0c605a4b39b315b5d",
+    "message": "Bump Playwright (#46395)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-23T11:52:38+00:00",
+    "url": "https://github.com/mui/material-ui/commit/e9aac656dd69c7178b63fba0c605a4b39b315b5d"
+  },
+  {
+    "sha": "154e91ba220d1dc9c25adfd7f665ddb4875a9468",
+    "message": "Bump MUI X to 8.5.3 (#46393)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-23T11:30:12+00:00",
+    "url": "https://github.com/mui/material-ui/commit/154e91ba220d1dc9c25adfd7f665ddb4875a9468"
+  },
+  {
+    "sha": "cfc80c922f454a32175652a4ce97c2bdba81b039",
+    "message": "Bump eslint-module-utils to ^2.12.1 (#46391)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-23T11:29:35+00:00",
+    "url": "https://github.com/mui/material-ui/commit/cfc80c922f454a32175652a4ce97c2bdba81b039"
+  },
+  {
+    "sha": "667085171f2944e4f5fb10241e4fcb4f331e2195",
+    "message": "Bump @vitest/coverage-v8 to ^3.2.4 (#46390)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-23T11:26:24+00:00",
+    "url": "https://github.com/mui/material-ui/commit/667085171f2944e4f5fb10241e4fcb4f331e2195"
+  },
+  {
+    "sha": "775d234483efec32413a19d315336785a1906fb5",
+    "message": "Bump @types/node to ^20.19.1 (#46388)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-23T11:25:18+00:00",
+    "url": "https://github.com/mui/material-ui/commit/775d234483efec32413a19d315336785a1906fb5"
+  },
+  {
+    "sha": "b35dc5513e6fa761b2946ce39a9955275d89f100",
+    "message": "Bump postcss-import to ^16.1.1 (#46396)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-23T09:17:54+00:00",
+    "url": "https://github.com/mui/material-ui/commit/b35dc5513e6fa761b2946ce39a9955275d89f100"
+  },
+  {
+    "sha": "db2453d80b3658b42cae79fd9813afcbc89c177b",
+    "message": "Bump @vitest/browser to ^3.2.4 (#46389)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-23T09:13:39+00:00",
+    "url": "https://github.com/mui/material-ui/commit/db2453d80b3658b42cae79fd9813afcbc89c177b"
+  },
+  {
+    "sha": "26e55ba55e9c960d849040ead0fbd6d9394079bf",
+    "message": "Bump next to ^15.3.4 (#46394)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-23T09:04:38+00:00",
+    "url": "https://github.com/mui/material-ui/commit/26e55ba55e9c960d849040ead0fbd6d9394079bf"
+  },
+  {
+    "sha": "8e43ea6c58d81b6339c54f3b3ed695143b13e7ba",
+    "message": "Bump @types/lodash to ^4.17.18 (#46387)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-23T09:00:34+00:00",
+    "url": "https://github.com/mui/material-ui/commit/8e43ea6c58d81b6339c54f3b3ed695143b13e7ba"
+  },
+  {
+    "sha": "ac8fe43954ceb8a15e6e0420aebb9e5ebc7966f5",
+    "message": "Bump @next/eslint-plugin-next to ^15.3.4 (#46386)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-23T09:00:06+00:00",
+    "url": "https://github.com/mui/material-ui/commit/ac8fe43954ceb8a15e6e0420aebb9e5ebc7966f5"
+  },
+  {
+    "sha": "c291bd3ecdee68a16a16afe61b0132b471f7596d",
+    "message": "Bump markdown-to-jsx to ^7.7.8 (#46392)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-23T08:35:11+00:00",
+    "url": "https://github.com/mui/material-ui/commit/c291bd3ecdee68a16a16afe61b0132b471f7596d"
+  },
+  {
+    "sha": "add619ab29593ffab19af9a73d4f2cc95a54f5f8",
+    "message": "[website] Update opened & future roles (#46359)",
+    "author": "mnajdova",
+    "committer": "web-flow",
+    "date": "2025-06-23T08:18:02+00:00",
+    "url": "https://github.com/mui/material-ui/commit/add619ab29593ffab19af9a73d4f2cc95a54f5f8"
+  },
+  {
+    "sha": "3641a0b7b5c4506b7d44f3241580087b56482c74",
+    "message": "[core] pnpm docs:sync-team",
+    "author": "oliviertassinari",
+    "committer": "oliviertassinari",
+    "date": "2025-06-22T20:26:06+00:00",
+    "url": "https://github.com/mui/material-ui/commit/3641a0b7b5c4506b7d44f3241580087b56482c74"
+  },
+  {
+    "sha": "95fcfbe9e25d5d93be5ba5e4f771893b2a5c8b50",
+    "message": "Bump Infra packages (#46384)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-20T16:24:59+00:00",
+    "url": "https://github.com/mui/material-ui/commit/95fcfbe9e25d5d93be5ba5e4f771893b2a5c8b50"
+  },
+  {
+    "sha": "00e03746b445608a2ddbfc7cc6db70c679ecb7a0",
+    "message": "[l10] Enable `labelDisplayedRows` translation for Romanian (#46377)\n\nSigned-off-by: dhu-redwoodtech <dhu@redwoodtech.com>",
+    "author": "dhu-redwoodtech",
+    "committer": "web-flow",
+    "date": "2025-06-19T13:11:49+00:00",
+    "url": "https://github.com/mui/material-ui/commit/00e03746b445608a2ddbfc7cc6db70c679ecb7a0"
+  },
+  {
+    "sha": "e2a51fcef4ef907b65e5c330d518b6ce8cd5d069",
+    "message": "Bump @mui/internal-bundle-size-checker to ^1.0.6-canary.4 (#46373)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-19T11:51:41+00:00",
+    "url": "https://github.com/mui/material-ui/commit/e2a51fcef4ef907b65e5c330d518b6ce8cd5d069"
+  },
+  {
+    "sha": "a867b01aaf6c469dd8e8d4c41cd3dca6784cd27d",
+    "message": "Bump Emotion to ^11.14.0 (#44765)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: MUI bot <2109932+Janpot@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-18T16:46:06+00:00",
+    "url": "https://github.com/mui/material-ui/commit/a867b01aaf6c469dd8e8d4c41cd3dca6784cd27d"
+  },
+  {
+    "sha": "ff1228e0ae3f66f67b0babd44c1b937734044113",
+    "message": "[infra] Add emotion as external for bundle monitor (#46372)",
+    "author": "Janpot",
+    "committer": "web-flow",
+    "date": "2025-06-18T15:14:01+00:00",
+    "url": "https://github.com/mui/material-ui/commit/ff1228e0ae3f66f67b0babd44c1b937734044113"
+  },
+  {
+    "sha": "4999705b68a09bd8335c49e491bdd8705c263d7b",
+    "message": "Bump @mui/internal-bundle-size-checker to ^1.0.6-canary.1 (#46369)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-18T13:28:33+00:00",
+    "url": "https://github.com/mui/material-ui/commit/4999705b68a09bd8335c49e491bdd8705c263d7b"
+  },
+  {
+    "sha": "4ec315ebc9fa6672b473c3c82b245d683ea71114",
+    "message": "[toolpad][docs][website] Remove references to Toolpad (#46311)",
+    "author": "prakhargupta1",
+    "committer": "web-flow",
+    "date": "2025-06-18T10:18:33+00:00",
+    "url": "https://github.com/mui/material-ui/commit/4ec315ebc9fa6672b473c3c82b245d683ea71114"
+  },
+  {
+    "sha": "0c2cd95daa5a7d1ab8b7c3245c035e78028453c1",
+    "message": "[docs] [ai] Add suggestions to edit with MUI Chat (#46309)",
+    "author": "bharatkashyap",
+    "committer": "web-flow",
+    "date": "2025-06-18T08:46:59+00:00",
+    "url": "https://github.com/mui/material-ui/commit/0c2cd95daa5a7d1ab8b7c3245c035e78028453c1"
+  },
+  {
+    "sha": "6c0f14b50dc7c86134b8bb549da47dc33bf8b06a",
+    "message": "[infra] Create update PR on every canary publish for internal packages (#46367)",
+    "author": "Janpot",
+    "committer": "web-flow",
+    "date": "2025-06-18T05:47:29+00:00",
+    "url": "https://github.com/mui/material-ui/commit/6c0f14b50dc7c86134b8bb549da47dc33bf8b06a"
+  },
+  {
+    "sha": "454e2f4e85f1904d8cd68dbd00814d5ddf7fa844",
+    "message": "[docs] Fallback for searchbar during SSR (#46364)\n\nCo-authored-by: Claude <noreply@anthropic.com>",
+    "author": "Janpot",
+    "committer": "web-flow",
+    "date": "2025-06-18T04:54:14+00:00",
+    "url": "https://github.com/mui/material-ui/commit/454e2f4e85f1904d8cd68dbd00814d5ddf7fa844"
+  },
+  {
+    "sha": "782f1d4c978f18d55e3249065e1a86d6c999b4c6",
+    "message": "[docs] Update InitColorSchemeScript options to match colorSchemeSelector (#46302)",
+    "author": "humble-barnacle001",
+    "committer": "web-flow",
+    "date": "2025-06-18T04:33:40+00:00",
+    "url": "https://github.com/mui/material-ui/commit/782f1d4c978f18d55e3249065e1a86d6c999b4c6"
+  },
+  {
+    "sha": "1119e2502ef960b575050591288ca7a5a448a3b7",
+    "message": "[docs-infra] Add a script to generate Material UI `llms.txt` and docs markdown. (#46308)",
+    "author": "siriwatknp",
+    "committer": "web-flow",
+    "date": "2025-06-18T03:53:02+00:00",
+    "url": "https://github.com/mui/material-ui/commit/1119e2502ef960b575050591288ca7a5a448a3b7"
+  },
+  {
+    "sha": "d90089a548eea5cfdcea140ebcc03218a27c18de",
+    "message": "[website] Add Connor Davis to the team members (#46362)",
+    "author": "dav-is",
+    "committer": "web-flow",
+    "date": "2025-06-17T14:01:05+00:00",
+    "url": "https://github.com/mui/material-ui/commit/d90089a548eea5cfdcea140ebcc03218a27c18de"
+  },
+  {
+    "sha": "ab19e759dcb37f584777bf82775565158ee58b07",
+    "message": "[infra] Remove deprecated esmExternals (#46365)",
+    "author": "Janpot",
+    "committer": "web-flow",
+    "date": "2025-06-17T09:30:08+00:00",
+    "url": "https://github.com/mui/material-ui/commit/ab19e759dcb37f584777bf82775565158ee58b07"
+  },
+  {
+    "sha": "ac3dbe07197852048262b83f03eb282dc415a4ea",
+    "message": "[docs][Menu] Fix dark mode styling of grouped header demo (#46317)",
+    "author": "sai6855",
+    "committer": "web-flow",
+    "date": "2025-06-17T09:25:37+00:00",
+    "url": "https://github.com/mui/material-ui/commit/ac3dbe07197852048262b83f03eb282dc415a4ea"
+  },
+  {
+    "sha": "729b790faf9f53c1bc07716f43b11f16b10d40f6",
+    "message": "Bump Playwright (#46349)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-17T08:58:49+00:00",
+    "url": "https://github.com/mui/material-ui/commit/729b790faf9f53c1bc07716f43b11f16b10d40f6"
+  },
+  {
+    "sha": "143f6e67b9ff553128dc32b6a6ca29db6a4e5201",
+    "message": "Bump mocha to ^11.6.0 (#46348)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-17T08:03:38+00:00",
+    "url": "https://github.com/mui/material-ui/commit/143f6e67b9ff553128dc32b6a6ca29db6a4e5201"
+  },
+  {
+    "sha": "54694967ebf3b1ecf4e6b9ad10b75eb1a2a0745c",
+    "message": "Bump tsx to ^4.20.3 (#46351)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-17T07:46:18+00:00",
+    "url": "https://github.com/mui/material-ui/commit/54694967ebf3b1ecf4e6b9ad10b75eb1a2a0745c"
+  },
+  {
+    "sha": "d95d4721696dec7a74f35c077a0b9abae44ccca3",
+    "message": "Bump @toolpad/core to ^0.16.0 (#46345)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-17T06:32:48+00:00",
+    "url": "https://github.com/mui/material-ui/commit/d95d4721696dec7a74f35c077a0b9abae44ccca3"
+  },
+  {
+    "sha": "d5f0424327cd1b96840fb0dbd17a67c65b8e1fdd",
+    "message": "Bump postcss to ^8.5.6 (#46342)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-17T06:08:40+00:00",
+    "url": "https://github.com/mui/material-ui/commit/d5f0424327cd1b96840fb0dbd17a67c65b8e1fdd"
+  },
+  {
+    "sha": "82c79465d93d2eeae1d7021f0cbbecf4bc7cef88",
+    "message": "Bump MUI X to 8.5.2 (#46341)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-17T06:04:08+00:00",
+    "url": "https://github.com/mui/material-ui/commit/82c79465d93d2eeae1d7021f0cbbecf4bc7cef88"
+  },
+  {
+    "sha": "9a4e8a825fedfeccefa38fc7d8697b47a41be7cf",
+    "message": "Bump @types/prop-types to ^15.7.15 (#46338)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-16T17:31:42+00:00",
+    "url": "https://github.com/mui/material-ui/commit/9a4e8a825fedfeccefa38fc7d8697b47a41be7cf"
+  },
+  {
+    "sha": "1d556e94fcea27ace33df99b049af0c814ecc2f7",
+    "message": "Bump @tailwindcss/postcss to ^4.1.10 (#46337)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-16T17:16:00+00:00",
+    "url": "https://github.com/mui/material-ui/commit/1d556e94fcea27ace33df99b049af0c814ecc2f7"
+  },
+  {
+    "sha": "e113d4e7ac52020d66adc07de0aff45ced660948",
+    "message": "Bump next to 14.2.30 [SECURITY] (#46353)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-16T17:06:49+00:00",
+    "url": "https://github.com/mui/material-ui/commit/e113d4e7ac52020d66adc07de0aff45ced660948"
+  },
+  {
+    "sha": "6c262c31afbf8f1e0bdd87514f56d2f4e34312c0",
+    "message": "Bump vitest to ^3.2.3 (#46352)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-16T17:04:48+00:00",
+    "url": "https://github.com/mui/material-ui/commit/6c262c31afbf8f1e0bdd87514f56d2f4e34312c0"
+  },
+  {
+    "sha": "bec5b9d75a5f9dd5c422b38b15769ac259511a93",
+    "message": "Bump pretty-quick to ^4.2.2 (#46350)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-16T17:02:58+00:00",
+    "url": "https://github.com/mui/material-ui/commit/bec5b9d75a5f9dd5c422b38b15769ac259511a93"
+  },
+  {
+    "sha": "c9efac1d155e27b01a69bcc1e7da164a8948da37",
+    "message": "Bump github/codeql-action action to v3.29.0 (#46347)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-16T17:01:23+00:00",
+    "url": "https://github.com/mui/material-ui/commit/c9efac1d155e27b01a69bcc1e7da164a8948da37"
+  },
+  {
+    "sha": "34bbe3ae9272bbb536b886f210cba5c25da7a165",
+    "message": "Bump @vvago/vale to ^3.12.0 (#46346)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-16T17:00:36+00:00",
+    "url": "https://github.com/mui/material-ui/commit/34bbe3ae9272bbb536b886f210cba5c25da7a165"
+  },
+  {
+    "sha": "923c39d3a948bd7167f762a21eb980f32ac939b5",
+    "message": "Bump tailwindcss to ^4.1.10 (#46344)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-16T16:58:58+00:00",
+    "url": "https://github.com/mui/material-ui/commit/923c39d3a948bd7167f762a21eb980f32ac939b5"
+  },
+  {
+    "sha": "17124e248e69f52d99c7ec2ef02588546a001dea",
+    "message": "Bump styled-components to ^6.1.19 (#46343)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-16T16:58:03+00:00",
+    "url": "https://github.com/mui/material-ui/commit/17124e248e69f52d99c7ec2ef02588546a001dea"
+  },
+  {
+    "sha": "11c87fa1fb2ff98df1fc9cfcc890b39e4781c89d",
+    "message": "Bump @vitejs/plugin-react to ^4.5.2 (#46340)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-16T16:56:35+00:00",
+    "url": "https://github.com/mui/material-ui/commit/11c87fa1fb2ff98df1fc9cfcc890b39e4781c89d"
+  },
+  {
+    "sha": "45ffa70929500ad16b07ace73f13d60d2fd0e257",
+    "message": "Bump @types/react to ^19.1.8 (#46339)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-16T16:56:01+00:00",
+    "url": "https://github.com/mui/material-ui/commit/45ffa70929500ad16b07ace73f13d60d2fd0e257"
+  },
+  {
+    "sha": "2e5cbc2f45a91ad534a3ddaa01b310d2fe9d1a28",
+    "message": "Bump @arethetypeswrong/cli to ^0.18.2 (#46336)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-16T16:55:01+00:00",
+    "url": "https://github.com/mui/material-ui/commit/2e5cbc2f45a91ad534a3ddaa01b310d2fe9d1a28"
+  },
+  {
+    "sha": "03ffd2acb5b53401bfc22b853214c47f4c6257a7",
+    "message": "[core] Add cross-env to eslint script (#46358)",
+    "author": "ZeeshanTamboli",
+    "committer": "web-flow",
+    "date": "2025-06-16T08:55:57+00:00",
+    "url": "https://github.com/mui/material-ui/commit/03ffd2acb5b53401bfc22b853214c47f4c6257a7"
+  },
+  {
+    "sha": "82452dce7bfd673d4a65155c44924d13f5848ae1",
+    "message": "[docs] Add `ListItemButton` to make the deprecation clear (#46356)",
+    "author": "siriwatknp",
+    "committer": "web-flow",
+    "date": "2025-06-16T06:41:12+00:00",
+    "url": "https://github.com/mui/material-ui/commit/82452dce7bfd673d4a65155c44924d13f5848ae1"
+  }
+]

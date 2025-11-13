@@ -1,0 +1,4002 @@
+[
+  {
+    "sha": "5f14845b27deb06ca1f2e55e291f2ba936acca2a",
+    "message": "fix(android): proper image view scaling for ScaleTypes.CENTER (#10899)",
+    "author": "mukaschultze",
+    "committer": "web-flow",
+    "date": "2025-10-13T21:43:32+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/5f14845b27deb06ca1f2e55e291f2ba936acca2a"
+  },
+  {
+    "sha": "09f0e7a3973be41b9588a094256aa7a9b005eec7",
+    "message": "docs: correct event type in accessibilityDecrement event documentation (#10897)",
+    "author": "ammarahm-ed",
+    "committer": "web-flow",
+    "date": "2025-10-09T06:29:28+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/09f0e7a3973be41b9588a094256aa7a9b005eec7"
+  },
+  {
+    "sha": "2bf4f84f73175550c5ac55f945ac95b670d28dc9",
+    "message": "chore(deps-dev): bump enhanced-resolve from 5.18.0 to 5.18.3 (#10883)\n\nBumps [enhanced-resolve](https://github.com/webpack/enhanced-resolve) from 5.18.0 to 5.18.3.\n- [Release notes](https://github.com/webpack/enhanced-resolve/releases)\n- [Commits](https://github.com/webpack/enhanced-resolve/compare/v5.18.0...v5.18.3)\n\n---\nupdated-dependencies:\n- dependency-name: enhanced-resolve\n  dependency-version: 5.18.3\n  dependency-type: direct:development\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-02T20:12:16+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/2bf4f84f73175550c5ac55f945ac95b670d28dc9"
+  },
+  {
+    "sha": "25ecfb4ab816d5e85f4240e513b130e4414c8cfc",
+    "message": "chore(deps-dev): bump ts-jest from 29.4.0 to 29.4.4 in /packages/webpack5 (#10876)\n\nchore(deps-dev): bump ts-jest in /packages/webpack5\n\nBumps [ts-jest](https://github.com/kulshekhar/ts-jest) from 29.4.0 to 29.4.4.\n- [Release notes](https://github.com/kulshekhar/ts-jest/releases)\n- [Changelog](https://github.com/kulshekhar/ts-jest/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/kulshekhar/ts-jest/compare/v29.4.0...v29.4.4)\n\n---\nupdated-dependencies:\n- dependency-name: ts-jest\n  dependency-version: 29.4.4\n  dependency-type: direct:development\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-02T20:02:41+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/25ecfb4ab816d5e85f4240e513b130e4414c8cfc"
+  },
+  {
+    "sha": "89d5ad33713434550259cac20ceffbc3c0a1080a",
+    "message": "chore(deps): bump react-refresh from 0.17.0 to 0.18.0 in /packages/webpack5 (#10874)\n\nchore(deps): bump react-refresh in /packages/webpack5\n\nBumps [react-refresh](https://github.com/facebook/react/tree/HEAD/packages/react) from 0.17.0 to 0.18.0.\n- [Release notes](https://github.com/facebook/react/releases)\n- [Changelog](https://github.com/facebook/react/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/facebook/react/commits/HEAD/packages/react)\n\n---\nupdated-dependencies:\n- dependency-name: react-refresh\n  dependency-version: 0.18.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-02T20:00:32+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/89d5ad33713434550259cac20ceffbc3c0a1080a"
+  },
+  {
+    "sha": "3a68ae2014719cb00c3cc9e04ac17812ec7b25be",
+    "message": "chore(deps): bump actions/upload-artifact from 4.6.1 to 4.6.2 (#10867)\n\nBumps [actions/upload-artifact](https://github.com/actions/upload-artifact) from 4.6.1 to 4.6.2.\n- [Release notes](https://github.com/actions/upload-artifact/releases)\n- [Commits](https://github.com/actions/upload-artifact/compare/4cec3d8aa04e39d1a68397de0c4cd6fb9dce8ec1...ea165f8d65b6e75b540449e92b4886f43607fa02)\n\n---\nupdated-dependencies:\n- dependency-name: actions/upload-artifact\n  dependency-version: 4.6.2\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-01T18:07:01+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/3a68ae2014719cb00c3cc9e04ac17812ec7b25be"
+  },
+  {
+    "sha": "1908aa4a11f8c94b82f730543c49d63b6487cec5",
+    "message": "chore(deps): bump ossf/scorecard-action from 2.4.1 to 2.4.3 (#10866)\n\nBumps [ossf/scorecard-action](https://github.com/ossf/scorecard-action) from 2.4.1 to 2.4.3.\n- [Release notes](https://github.com/ossf/scorecard-action/releases)\n- [Changelog](https://github.com/ossf/scorecard-action/blob/main/RELEASE.md)\n- [Commits](https://github.com/ossf/scorecard-action/compare/f49aabe0b5af0936a0987cfb85d86b75731b0186...4eaacf0543bb3f2c246792bd56e8cdeffafb205a)\n\n---\nupdated-dependencies:\n- dependency-name: ossf/scorecard-action\n  dependency-version: 2.4.3\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-01T18:06:48+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/1908aa4a11f8c94b82f730543c49d63b6487cec5"
+  },
+  {
+    "sha": "31386e309498a5582223cf1b342813dfeabea2f8",
+    "message": "chore(deps): bump actions/dependency-review-action from 4.7.3 to 4.8.0 (#10865)\n\nBumps [actions/dependency-review-action](https://github.com/actions/dependency-review-action) from 4.7.3 to 4.8.0.\n- [Release notes](https://github.com/actions/dependency-review-action/releases)\n- [Commits](https://github.com/actions/dependency-review-action/compare/595b5aeba73380359d98a5e087f648dbb0edce1b...56339e523c0409420f6c2c9a2f4292bbb3c07dd3)\n\n---\nupdated-dependencies:\n- dependency-name: actions/dependency-review-action\n  dependency-version: 4.8.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-01T18:06:28+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/31386e309498a5582223cf1b342813dfeabea2f8"
+  },
+  {
+    "sha": "4b778c2ab655ddff11610c2756fdbe9f7ebb7479",
+    "message": "chore(deps): bump actions/setup-java from 4.7.1 to 5.0.0 (#10864)\n\nBumps [actions/setup-java](https://github.com/actions/setup-java) from 4.7.1 to 5.0.0.\n- [Release notes](https://github.com/actions/setup-java/releases)\n- [Commits](https://github.com/actions/setup-java/compare/c5195efecf7bdfc987ee8bae7a71cb8b11521c00...dded0888837ed1f317902acf8a20df0ad188d165)\n\n---\nupdated-dependencies:\n- dependency-name: actions/setup-java\n  dependency-version: 5.0.0\n  dependency-type: direct:production\n  update-type: version-update:semver-major\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-01T18:06:05+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/4b778c2ab655ddff11610c2756fdbe9f7ebb7479"
+  },
+  {
+    "sha": "f0c6e95c6e72c89668446023c45fbf3063921898",
+    "message": "chore(deps): bump step-security/harden-runner from 2.13.0 to 2.13.1 (#10863)\n\nBumps [step-security/harden-runner](https://github.com/step-security/harden-runner) from 2.13.0 to 2.13.1.\n- [Release notes](https://github.com/step-security/harden-runner/releases)\n- [Commits](https://github.com/step-security/harden-runner/compare/ec9f2d5744a09debf3a187a3f4f675c53b671911...f4a75cfd619ee5ce8d5b864b0d183aff3c69b55a)\n\n---\nupdated-dependencies:\n- dependency-name: step-security/harden-runner\n  dependency-version: 2.13.1\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-01T18:05:38+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/f0c6e95c6e72c89668446023c45fbf3063921898"
+  },
+  {
+    "sha": "ce589a8fc90fd7d5680c491b5ea336f98e77a84b",
+    "message": "fix(webpack): es module source map resolution (#10860)\n\nIncluding source file remapping for newer runtimes.",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2025-09-27T18:43:46+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/ce589a8fc90fd7d5680c491b5ea336f98e77a84b"
+  },
+  {
+    "sha": "54c069f5196909edd300b8fae2ca9748baa60856",
+    "message": "fix: types export on ui/index",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2025-09-24T18:20:42+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/54c069f5196909edd300b8fae2ca9748baa60856"
+  },
+  {
+    "sha": "701bfea56161ed7df20533c6d49f2a6b8cfc3eeb",
+    "message": "perf: property optimizations (#10850)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2025-09-19T21:36:19+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/701bfea56161ed7df20533c6d49f2a6b8cfc3eeb"
+  },
+  {
+    "sha": "440ae0ee7c5dccc4a1121e575c862a6306f1edf8",
+    "message": "chore: build simplified for es modules",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2025-09-19T00:06:02+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/440ae0ee7c5dccc4a1121e575c862a6306f1edf8"
+  },
+  {
+    "sha": "c2ff8c1ae7aaf14413ca24424585dc48a759a0e7",
+    "message": "refactor(core): zero circulars + esm ready (#10770)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2025-09-19T00:03:23+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/c2ff8c1ae7aaf14413ca24424585dc48a759a0e7"
+  },
+  {
+    "sha": "1e54baf19806bc72a50576a2328ea071b15ec789",
+    "message": "feat(webpack): support es module bundling (#10788)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2025-09-18T20:03:17+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/1e54baf19806bc72a50576a2328ea071b15ec789"
+  },
+  {
+    "sha": "d6d38008840b90fac4d2098de124abab0c69416b",
+    "message": "fix(android): make button default text not all caps for improved consistency (#10854)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2025-09-16T15:41:17+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/d6d38008840b90fac4d2098de124abab0c69416b"
+  },
+  {
+    "sha": "eef15030271e5a3bab379b5de9c21cd68a4f8a95",
+    "message": "chore: readme quick start (#10852)",
+    "author": "Divayang-2006",
+    "committer": "web-flow",
+    "date": "2025-09-11T16:22:41+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/eef15030271e5a3bab379b5de9c21cd68a4f8a95"
+  },
+  {
+    "sha": "f3f0930cc23472af45c37b1149e42b56bf8b557d",
+    "message": "fix(types-ios): DarwinFoundation",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2025-09-10T04:02:14+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/f3f0930cc23472af45c37b1149e42b56bf8b557d"
+  },
+  {
+    "sha": "326672efb4648b07910e2b641b46171f9e49ad5b",
+    "message": "feat(dialogs): allow using keyboard enter/return to confirm on iOS (#10799)",
+    "author": "mukaschultze",
+    "committer": "web-flow",
+    "date": "2025-09-10T03:42:22+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/326672efb4648b07910e2b641b46171f9e49ad5b"
+  },
+  {
+    "sha": "70f05a4e4e0efc936832cdd2f2ea26b018ee8f94",
+    "message": "feat(types-ios): iOS 26 typings updates (#10794)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2025-09-10T03:40:18+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/70f05a4e4e0efc936832cdd2f2ea26b018ee8f94"
+  },
+  {
+    "sha": "27ca9829125c14b4e004f624919e455777150f04",
+    "message": "feat: add harden runner in audit mode to critical workflows (#10798)\n\nRef: https://github.com/NativeScript/nativescript-cli/pull/5856",
+    "author": "UlisesGascon",
+    "committer": "web-flow",
+    "date": "2025-09-09T21:23:03+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/27ca9829125c14b4e004f624919e455777150f04"
+  },
+  {
+    "sha": "194b2b13582201a0ecf1c1dd7ed2de675a5de48c",
+    "message": "feat: pin github action dependencies (#10797)\n\nRelated https://github.com/NativeScript/nativescript-cli/pull/5880",
+    "author": "UlisesGascon",
+    "committer": "web-flow",
+    "date": "2025-09-09T21:20:47+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/194b2b13582201a0ecf1c1dd7ed2de675a5de48c"
+  },
+  {
+    "sha": "c0440635024cda89af6140f710b554b576dd1e76",
+    "message": "feat: add dependabot (#10795)\n\nRelated: https://github.com/NativeScript/nativescript-cli/pull/5859",
+    "author": "UlisesGascon",
+    "committer": "web-flow",
+    "date": "2025-09-09T21:20:28+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/c0440635024cda89af6140f710b554b576dd1e76"
+  },
+  {
+    "sha": "2fb510a8e5b0b6db2ae7797c6e630c00161169ae",
+    "message": "feat: add Dependency Review Action workflow (#10796)",
+    "author": "UlisesGascon",
+    "committer": "web-flow",
+    "date": "2025-09-09T18:47:56+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/2fb510a8e5b0b6db2ae7797c6e630c00161169ae"
+  },
+  {
+    "sha": "78658466a48c0746d4bb6055bcfe2edc038a10e6",
+    "message": "chore: sync changelog with release/8.9.x branch",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2025-09-09T17:16:40+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/78658466a48c0746d4bb6055bcfe2edc038a10e6"
+  },
+  {
+    "sha": "e0e81268d6c5f30047eaed70062017b5a803882b",
+    "message": "fix(android): shared element with target name already added to transaction (#10793)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2025-09-08T15:18:27+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/e0e81268d6c5f30047eaed70062017b5a803882b"
+  },
+  {
+    "sha": "adb5933523fc8b84329f320966f755df4504dae0",
+    "message": "fix(android): typings fix for native GridLayout (#10791)\n\nI wrongly removed some method definitions in https://github.com/NativeScript/NativeScript/commit/6dd441d6ba7d6c4b07596976451ebd1615fcd745\r\nThis PR brings back those missing methods",
+    "author": "farfromrefug",
+    "committer": "web-flow",
+    "date": "2025-09-05T17:27:59+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/adb5933523fc8b84329f320966f755df4504dae0"
+  },
+  {
+    "sha": "55104ae36af05a84f4f88d288a9807187a5863d3",
+    "message": "feat(TextField): decimal keyboardType  (#10789)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2025-09-01T16:17:23+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/55104ae36af05a84f4f88d288a9807187a5863d3"
+  },
+  {
+    "sha": "991445461bbe548d276fa739a3259c3196a4be87",
+    "message": "feat: iOS 26 types with improvements (ActionBar, Switch) + .ns-{platform}-{sdkVersion} css root scoping (#10775)\n\nThis provides for better ability to target platform > sdk > majorVersion specific features.\nFor example, iOS 26 does not render titles when a background color is set on the actionbar. this allows that style to be overridden only on iOS 26 if desired.",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2025-08-07T19:06:10+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/991445461bbe548d276fa739a3259c3196a4be87"
+  },
+  {
+    "sha": "adc2ee431471b1f08cc95a965f4b282c8828e97c",
+    "message": "chore: ossf security",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2025-08-01T22:52:12+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/adc2ee431471b1f08cc95a965f4b282c8828e97c"
+  },
+  {
+    "sha": "c0051c65faadfdcf3c6a3c16af4ee3a574442e82",
+    "message": "chore: vitest 3.2.4",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2025-07-27T01:50:58+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/c0051c65faadfdcf3c6a3c16af4ee3a574442e82"
+  },
+  {
+    "sha": "4f61e1b61cda394cba3ecd4737610e18ae854956",
+    "message": "chore: security clearances (#10773)\n\n* chore: nx migrate + resolve form-data security alert\n\nhttps://github.com/NativeScript/NativeScript/security/dependabot/43\n\n* fix(security): babel/helpers\n\nhttps://github.com/NativeScript/NativeScript/security/dependabot/27",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2025-07-27T01:18:17+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/4f61e1b61cda394cba3ecd4737610e18ae854956"
+  },
+  {
+    "sha": "02c70543e5ad2ec7a5d831267a16f2e40a7745c3",
+    "message": "chore(deps): bump postcss and vue-loader in /packages/webpack5 (#10772)\n\nBumps [postcss](https://github.com/postcss/postcss) to 8.5.6 and updates ancestor dependency [vue-loader](https://github.com/vuejs/vue-loader). These dependencies need to be updated together.\n\n\nUpdates `postcss` from 7.0.39 to 8.5.6\n- [Release notes](https://github.com/postcss/postcss/releases)\n- [Changelog](https://github.com/postcss/postcss/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/postcss/postcss/compare/7.0.39...8.5.6)\n\nUpdates `vue-loader` from 15.9.8 to 17.4.2\n- [Release notes](https://github.com/vuejs/vue-loader/releases)\n- [Changelog](https://github.com/vuejs/vue-loader/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/vuejs/vue-loader/compare/v15.9.8...v17.4.2)\n\n---\nupdated-dependencies:\n- dependency-name: postcss\n  dependency-version: 8.5.6\n  dependency-type: indirect\n- dependency-name: vue-loader\n  dependency-version: 17.4.2\n  dependency-type: direct:production\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-27T01:17:02+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/02c70543e5ad2ec7a5d831267a16f2e40a7745c3"
+  },
+  {
+    "sha": "9e60bd212a62755e7607f5a07ee1df0d968cf8ee",
+    "message": "chore: sync changelog with release/8.9.x branch",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2025-07-26T21:59:19+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/9e60bd212a62755e7607f5a07ee1df0d968cf8ee"
+  },
+  {
+    "sha": "1cc3c737460135cd8baa84e5eae9b6457878d082",
+    "message": "fix(core): pin source-map due to minor bump using url",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2025-07-26T21:39:40+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/1cc3c737460135cd8baa84e5eae9b6457878d082"
+  },
+  {
+    "sha": "86524229bc2ff2d658dbc480b82c1cdbbfb07ab4",
+    "message": "fix(android): improved handling for nested frames (#10713)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2025-07-21T03:52:55+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/86524229bc2ff2d658dbc480b82c1cdbbfb07ab4"
+  },
+  {
+    "sha": "2377b6ae984aefa45a87e78d8d3d908f7bd6b282",
+    "message": "chore(core): setNative type handling (#10768)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2025-07-21T00:23:11+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/2377b6ae984aefa45a87e78d8d3d908f7bd6b282"
+  },
+  {
+    "sha": "cc189090a41f7fc1dad1b021504f56fa20e1b41b",
+    "message": "fix(core): FlexboxLayout nested views alignment corrections (#10766)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2025-07-20T22:45:10+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/cc189090a41f7fc1dad1b021504f56fa20e1b41b"
+  },
+  {
+    "sha": "f820dc144d5ac0c041815974c82a84bb1ec05e40",
+    "message": "revert: \"fix(ios): corrected rotate animation (#10676)\" (#10765)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2025-07-20T22:44:41+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/f820dc144d5ac0c041815974c82a84bb1ec05e40"
+  },
+  {
+    "sha": "46d9827960adb3046d1200af7b212e4b61fc4adc",
+    "message": "chore(ios): removed forced background update during safe area inset calculation (#10767)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2025-07-20T19:33:53+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/46d9827960adb3046d1200af7b212e4b61fc4adc"
+  },
+  {
+    "sha": "0dc8b2ba2afb439846ed602722f5db2883e21846",
+    "message": "chore: 9.0.0 next",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2025-07-14T15:59:14+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/0dc8b2ba2afb439846ed602722f5db2883e21846"
+  },
+  {
+    "sha": "ee7a4def4cdb23236834ce4adec0aa44978057b7",
+    "message": "release(core): 8.9.4",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2025-07-14T15:51:45+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/ee7a4def4cdb23236834ce4adec0aa44978057b7"
+  },
+  {
+    "sha": "bca3452722c57484ef16df9fd38d8b916fe8a848",
+    "message": "feat(ios): improved handling for navigation events (#10757)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2025-07-11T23:13:20+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/bca3452722c57484ef16df9fd38d8b916fe8a848"
+  },
+  {
+    "sha": "1ef47301bff903f75e5495c358873907a1832c86",
+    "message": "fix(webpack): build with dep updates (#10762)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2025-07-11T23:10:32+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/1ef47301bff903f75e5495c358873907a1832c86"
+  },
+  {
+    "sha": "eab726b5d69c9c9b2bf790498225aa2dcbc5521d",
+    "message": "chore: TypeScript 5.8, nx migrate, dep updates  (#10759)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2025-07-07T23:29:09+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/eab726b5d69c9c9b2bf790498225aa2dcbc5521d"
+  },
+  {
+    "sha": "32f2dd14e1b537f45e5cb66c4989b1e6c7db2684",
+    "message": "fix(core): Improved css clip-path parsing (#10753)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2025-06-30T03:08:00+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/32f2dd14e1b537f45e5cb66c4989b1e6c7db2684"
+  },
+  {
+    "sha": "6a183709ae31523e249a9a1d0e4e7c3e5a7e703c",
+    "message": "chore: ossf-scorecard (#10748)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2025-06-29T16:07:25+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/6a183709ae31523e249a9a1d0e4e7c3e5a7e703c"
+  },
+  {
+    "sha": "2da4170c5afc919b6ebab648bcfd80364d226c5d",
+    "message": "fix(android): RootLayout shade cover unexpected delay (#10752)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2025-06-28T19:03:48+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/2da4170c5afc919b6ebab648bcfd80364d226c5d"
+  },
+  {
+    "sha": "242c3ae03f569f4359d548ff6abd18af87ef6260",
+    "message": "fix(android): RootLayout shade cover blinking animation (#10750)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2025-06-26T19:33:37+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/242c3ae03f569f4359d548ff6abd18af87ef6260"
+  },
+  {
+    "sha": "a11ccd8753f38c454c51d9a7e4f3624378591a04",
+    "message": "chore: workflow permissions",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2025-06-25T17:58:05+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/a11ccd8753f38c454c51d9a7e4f3624378591a04"
+  },
+  {
+    "sha": "51c4b106f0e7f3d03b3e93a1426c98f3e0b5233b",
+    "message": "fix(android): allow CSS styling of neutral button in dialogs (#10745)",
+    "author": "edusperoni",
+    "committer": "web-flow",
+    "date": "2025-06-24T14:50:19+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/51c4b106f0e7f3d03b3e93a1426c98f3e0b5233b"
+  },
+  {
+    "sha": "ac2e6a09284f282158c37dee0a8863eae808ff65",
+    "message": "feat(TextField): support css white-space and text-overflow (#10737)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2025-06-24T02:54:41+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/ac2e6a09284f282158c37dee0a8863eae808ff65"
+  },
+  {
+    "sha": "8979ad8f6420ea002b592cd3fef9e8b50704c7cd",
+    "message": "fix: core packaging missing .d.ts files (#10742)",
+    "author": "edusperoni",
+    "committer": "web-flow",
+    "date": "2025-05-28T16:46:13+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/8979ad8f6420ea002b592cd3fef9e8b50704c7cd"
+  },
+  {
+    "sha": "a68d9c4871ad7e98516f9524c6ffd1c6da296c75",
+    "message": "ci: build",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2025-05-28T15:49:02+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/a68d9c4871ad7e98516f9524c6ffd1c6da296c75"
+  },
+  {
+    "sha": "8393df14551ab97070074c7f71ff2f489fc63e15",
+    "message": "fix(ios): listview measurement (#10740)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2025-05-21T05:11:10+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/8393df14551ab97070074c7f71ff2f489fc63e15"
+  },
+  {
+    "sha": "93e6eb9687372baf2d17d6069bc05325e4df6536",
+    "message": "chore: core npm prepare handling",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2025-05-07T20:31:16+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/93e6eb9687372baf2d17d6069bc05325e4df6536"
+  },
+  {
+    "sha": "bc887dfb1de7c89e4526c91b5e93871e9dc7a203",
+    "message": "ci: build",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2025-04-29T20:32:39+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/bc887dfb1de7c89e4526c91b5e93871e9dc7a203"
+  },
+  {
+    "sha": "61a83a60c9b48f3480fee8bd649f8c7742955b8d",
+    "message": "feat(nx-cloud): organize workspace caching with improved input/outputs (#10734)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2025-04-29T20:25:39+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/61a83a60c9b48f3480fee8bd649f8c7742955b8d"
+  },
+  {
+    "sha": "2ad5daf7f848131ac7de92747b5dfc9a09feb532",
+    "message": "chore: 8.9.3 next",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2025-04-18T21:13:33+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/2ad5daf7f848131ac7de92747b5dfc9a09feb532"
+  },
+  {
+    "sha": "1c20b4f48aaba7db97d9d0b337bb97a0c352e528",
+    "message": "chore(release): core 8.9.2",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2025-04-18T21:12:38+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/1c20b4f48aaba7db97d9d0b337bb97a0c352e528"
+  },
+  {
+    "sha": "30b6b54e6a02406f74d9ebca7180c45d8504467f",
+    "message": "fix(ios): 18.4 simulator networking case (#10732)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2025-04-18T19:37:48+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/30b6b54e6a02406f74d9ebca7180c45d8504467f"
+  },
+  {
+    "sha": "96af6fa83e586a1c443c8b179701450d803e12aa",
+    "message": "fix(http): xcode 16.3, ios 18.4 urlsession change (#10727)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2025-04-02T20:02:43+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/96af6fa83e586a1c443c8b179701450d803e12aa"
+  },
+  {
+    "sha": "454223cea1b8f19176c992becb30c493ae93a756",
+    "message": "fix(types-ios): view factory initShared (#10726)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2025-04-01T22:28:12+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/454223cea1b8f19176c992becb30c493ae93a756"
+  },
+  {
+    "sha": "2f734ccafe4a06fbebb0e3bfa6a4d60a54f69460",
+    "message": "chore: readme links",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2025-03-25T15:27:58+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/2f734ccafe4a06fbebb0e3bfa6a4d60a54f69460"
+  },
+  {
+    "sha": "fd7502db726d606a9ec69a34e319e5cb0cf1feb6",
+    "message": "chore(release): webpack 5.0.24",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2025-03-23T01:56:46+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/fd7502db726d606a9ec69a34e319e5cb0cf1feb6"
+  },
+  {
+    "sha": "41ac6d970662dad3cfc69a488f5a90ddf7548d8e",
+    "message": "feat(webpack): support @nativescript-community/svelte-native",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2025-03-23T01:53:19+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/41ac6d970662dad3cfc69a488f5a90ddf7548d8e"
+  },
+  {
+    "sha": "563118cb0ee56175a76382ddb7caa897c65cfd02",
+    "message": "chore: 8.9.2 next",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2025-03-16T23:16:46+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/563118cb0ee56175a76382ddb7caa897c65cfd02"
+  },
+  {
+    "sha": "e480470398a82cb0b29020fd946849a8c2e512e5",
+    "message": "chore(release): core 8.9.1",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2025-03-16T23:16:14+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/e480470398a82cb0b29020fd946849a8c2e512e5"
+  },
+  {
+    "sha": "922f6ce56aa52811729549a4df05082d0230a14f",
+    "message": "revert \"feat(observable): enhance event callback type specificity\" (#10721)\n\nRevert \"feat(observable): enhance event callback type specificity (#10720)\"\n\nThis reverts commit e2f9687e72f8cbb618a22ad5e9a81633a984a0d5.",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2025-03-16T22:53:53+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/922f6ce56aa52811729549a4df05082d0230a14f"
+  },
+  {
+    "sha": "cfc27ebb903eab84b9848d95823e65951d47318a",
+    "message": "feat(css): color-mix (#10719)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2025-03-16T22:48:40+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/cfc27ebb903eab84b9848d95823e65951d47318a"
+  },
+  {
+    "sha": "e2f9687e72f8cbb618a22ad5e9a81633a984a0d5",
+    "message": "feat(observable): enhance event callback type specificity (#10720)",
+    "author": "ArthurMJ96",
+    "committer": "web-flow",
+    "date": "2025-03-16T16:48:51+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/e2f9687e72f8cbb618a22ad5e9a81633a984a0d5"
+  },
+  {
+    "sha": "852011c4f90e8dc125aa5391d465ef5872e71b7d",
+    "message": "fix(core): missing parameter for once event listeners (#10715)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2025-03-03T14:54:52+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/852011c4f90e8dc125aa5391d465ef5872e71b7d"
+  },
+  {
+    "sha": "50019ecd309d3aefaea5c3d9d5c8bdb825b98e06",
+    "message": "chore: 8.9.1 next",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2025-02-27T17:44:30+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/50019ecd309d3aefaea5c3d9d5c8bdb825b98e06"
+  },
+  {
+    "sha": "f8f58468636bd832cc74097b7a751dea9afeb297",
+    "message": "ci: build",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2025-02-27T17:33:37+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/f8f58468636bd832cc74097b7a751dea9afeb297"
+  },
+  {
+    "sha": "93666f908ac06d58f5812b6afb30c65bd4b347c9",
+    "message": "chore(release): core 8.9.0",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2025-02-27T17:29:24+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/93666f908ac06d58f5812b6afb30c65bd4b347c9"
+  },
+  {
+    "sha": "6519d86becf2a4aff0dbd3172f0d34abef8f61da",
+    "message": "chore(release): webpack 5.0.23\n\n- project: webpack5 5.0.23",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2025-02-26T22:17:40+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/6519d86becf2a4aff0dbd3172f0d34abef8f61da"
+  },
+  {
+    "sha": "2d71ada46ddaa4ac9e8670a7136523fa0fc2cd4a",
+    "message": "feat(core): CSS wide keywords (#10709)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2025-02-26T03:15:47+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/2d71ada46ddaa4ac9e8670a7136523fa0fc2cd4a"
+  },
+  {
+    "sha": "5024156f0d95a462ed98c824520ab598dc744547",
+    "message": "chore(release): types 8.9.0\n\n- project: types-android 8.9.0\n\n- project: types-ios 8.9.0\n\n- project: types 8.9.0",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2025-02-26T01:15:15+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/5024156f0d95a462ed98c824520ab598dc744547"
+  },
+  {
+    "sha": "cb92903d1e82580c476dfb954fd15671f3902713",
+    "message": "ci: build",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2025-02-25T22:44:58+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/cb92903d1e82580c476dfb954fd15671f3902713"
+  },
+  {
+    "sha": "803c4722645b2896a8a70f8c8ac7fdbdf7b5c028",
+    "message": "feat(ios): 18.2 types (#10711)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2025-02-25T02:30:04+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/803c4722645b2896a8a70f8c8ac7fdbdf7b5c028"
+  },
+  {
+    "sha": "fb57cf32815de231c2257339abe8a878e06b395c",
+    "message": "feat: Node-API engine support (#10710)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2025-02-25T02:28:32+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/fb57cf32815de231c2257339abe8a878e06b395c"
+  },
+  {
+    "sha": "640db9529e677a661b3fc9f868f1ace537c955b5",
+    "message": "fix(ios): apply text color to HTMLView content (#10708)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2025-02-22T22:17:47+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/640db9529e677a661b3fc9f868f1ace537c955b5"
+  },
+  {
+    "sha": "8c4d7ca8be5a61441c545fc8f79d478359edd968",
+    "message": "feat(ios): added layoutChanged event support to Page (#10707)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2025-02-22T00:19:06+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/8c4d7ca8be5a61441c545fc8f79d478359edd968"
+  },
+  {
+    "sha": "e52d13bfcfde9d0d4f0401c56ad278ef2c455706",
+    "message": "feat(image): ios system icons styling by font-size and font-weight  (#10706)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2025-02-21T23:09:34+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/e52d13bfcfde9d0d4f0401c56ad278ef2c455706"
+  },
+  {
+    "sha": "24116c5ec35dddebd6472cebdd420aeb495a6d63",
+    "message": "feat(css): allow infinity values within css calc expressions (#10705)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2025-02-21T22:53:08+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/24116c5ec35dddebd6472cebdd420aeb495a6d63"
+  },
+  {
+    "sha": "358791795f3893ec4ac7f438189732ef7174ab15",
+    "message": "fix(android): formatted string NoSuchMethodError (#10704)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2025-02-21T22:36:12+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/358791795f3893ec4ac7f438189732ef7174ab15"
+  },
+  {
+    "sha": "04aa2bacbc86465342f0d4e8e2e0ce79091bb31b",
+    "message": "fix(core): corrected background color between Label and nested spans (#10701)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2025-02-20T19:37:50+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/04aa2bacbc86465342f0d4e8e2e0ce79091bb31b"
+  },
+  {
+    "sha": "70e7248c97a9138bd85d088eed40f6452ec4ff81",
+    "message": "fix(core): added missing inheritance support for text css properties (#10699)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2025-02-18T16:38:20+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/70e7248c97a9138bd85d088eed40f6452ec4ff81"
+  },
+  {
+    "sha": "c8bb0d7ccfe8fc8389bcc10d7628be6630f7064e",
+    "message": "feat(config): ability to include native source code from any path (#10698)\n\n[skip ci]",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2025-02-18T16:37:04+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/c8bb0d7ccfe8fc8389bcc10d7628be6630f7064e"
+  },
+  {
+    "sha": "11d5e542eb0a377a792e5de6298bb9ca86bb8de7",
+    "message": "feat(action-bar): iosLargeTitle and iosShadow attributes (#10694)\n\n[skip ci]",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2025-02-18T16:35:56+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/11d5e542eb0a377a792e5de6298bb9ca86bb8de7"
+  },
+  {
+    "sha": "adaa796bda5748224465c854f8467345e8083584",
+    "message": "feat(ios): added activity indicator iosIndicatorViewStyle property (#10650)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2025-02-18T06:36:25+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/adaa796bda5748224465c854f8467345e8083584"
+  },
+  {
+    "sha": "e853fca3c9df1ab04dbe40b8a651547ef9158552",
+    "message": "feat(ios): apple intelligence writing tools (#10643)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2025-02-18T04:56:29+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/e853fca3c9df1ab04dbe40b8a651547ef9158552"
+  },
+  {
+    "sha": "1b72912f81ef20b4e5c14896a5c986acc7ff979d",
+    "message": "fix(core): corrected Frame navigation event types (#10697)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2025-02-14T00:49:58+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/1b72912f81ef20b4e5c14896a5c986acc7ff979d"
+  },
+  {
+    "sha": "317b098321ff40b88d6ee050ada1a88b15837319",
+    "message": "fix(android): display soft input on search bar focus (#10696)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2025-02-13T14:50:04+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/317b098321ff40b88d6ee050ada1a88b15837319"
+  },
+  {
+    "sha": "b649c353fb355f6c15d9cc7cd9328d50790dd977",
+    "message": "feat(config): multi target support for swift packages (#10695)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2025-02-11T16:21:51+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/b649c353fb355f6c15d9cc7cd9328d50790dd977"
+  },
+  {
+    "sha": "c7039ddec48b7a607151fe5789dce124001d5d86",
+    "message": "feat(core): tailwind v4 support (#10692)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2025-02-07T02:20:42+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/c7039ddec48b7a607151fe5789dce124001d5d86"
+  },
+  {
+    "sha": "23055111872285c34ab79922a69116c8dc10d275",
+    "message": "fix(core): ignore inserting child if < 0 (#10690)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2025-02-05T17:59:30+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/23055111872285c34ab79922a69116c8dc10d275"
+  },
+  {
+    "sha": "3a7206fc3b1d0582312030736e63c6e128a57dda",
+    "message": "feat(core): style properties module improvements and organization (#10685)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2025-02-04T21:26:21+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/3a7206fc3b1d0582312030736e63c6e128a57dda"
+  },
+  {
+    "sha": "56af0b2f7e2421eb13502343b6e3f8c36df3a5c7",
+    "message": "fix(core): added missing length property equality comparers (#10689)\n\n[skip ci]",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2025-02-04T21:24:46+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/56af0b2f7e2421eb13502343b6e3f8c36df3a5c7"
+  },
+  {
+    "sha": "4b87a35e51ecd08efdda69086b8295131c564577",
+    "message": "feat(core): flexibility using multiple RootLayouts (#10684)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2025-02-02T17:42:31+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/4b87a35e51ecd08efdda69086b8295131c564577"
+  },
+  {
+    "sha": "79a0306f325f2e0cc5e2c0d7a898c0cffca1e4ec",
+    "message": "fix(ios): prevent animator from animating colors on shadow layer (#10686)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2025-02-02T15:20:02+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/79a0306f325f2e0cc5e2c0d7a898c0cffca1e4ec"
+  },
+  {
+    "sha": "966dccd0f93c2e79e66169eb60edd3ff0b7c0784",
+    "message": "feat(core): textbase span interaction and styling improvements (#10682)\n\n- Added `linkTap` event support for other iOS views that nest spans\r\n- Prevent android span from setting parent background color to itself since it doesn't react to changes of that property. Unless background color is specified to the span directly, it's going to be transparent\r\n- Added few missing `nativeTextViewProtected` references\r\n- Improved view disposal for classes that inherit from TextBase as they had leftovers after android activity recreation\r\n- Removed 2 assignments of `userInteractionEnabled` from TextBase as they were unneeded and had conflicts with `isUserInteractionEnabled` property. Core already sets that property to true for the views that need it in `createNativeView` call\r\n- `HTMLView` will remove extra padding using the documented `UIEdgeInsetsZero`",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2025-01-31T22:00:52+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/966dccd0f93c2e79e66169eb60edd3ff0b7c0784"
+  },
+  {
+    "sha": "03cca58712778cdf61243ad62a10a560a675023e",
+    "message": "fix(core): safety-checks to prevent potential navigation exceptions (#10683)\n\nPlus coding conventions and notes updates. [skip ci]",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2025-01-31T21:59:26+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/03cca58712778cdf61243ad62a10a560a675023e"
+  },
+  {
+    "sha": "9bd147c9d0ced984da46985eb508c1aa1540a128",
+    "message": "fix(core): avoid splicing arrays using a negative start index (#10679)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2025-01-30T00:57:32+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/9bd147c9d0ced984da46985eb508c1aa1540a128"
+  },
+  {
+    "sha": "20fc1cc1d45e4ec4b2be2daf493bdac1008bbdbf",
+    "message": "feat: apple view filtering (#10681)\n\n[skip ci]",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2025-01-30T00:56:54+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/20fc1cc1d45e4ec4b2be2daf493bdac1008bbdbf"
+  },
+  {
+    "sha": "f9e7088d07f5d0904ae3674d14bedf55af45ce7e",
+    "message": "chore: nx release flow (#10674)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2025-01-30T00:42:25+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/f9e7088d07f5d0904ae3674d14bedf55af45ce7e"
+  },
+  {
+    "sha": "e6beb1d8165f8c84b8a8f4632d10fed31c1ad68a",
+    "message": "fix(core): pseudo-class handlers failing to unsubscribe listeners (#10680)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2025-01-29T19:26:59+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/e6beb1d8165f8c84b8a8f4632d10fed31c1ad68a"
+  },
+  {
+    "sha": "4902e27818872ddbfa5cea006134268c5f0f44ac",
+    "message": "perf: Avoid creating new typeface instances for system fonts",
+    "author": "CatchABus",
+    "committer": "NathanWalker",
+    "date": "2025-01-26T13:29:38+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/4902e27818872ddbfa5cea006134268c5f0f44ac"
+  },
+  {
+    "sha": "30da2752ad2dfca249096723edac6bc58b290249",
+    "message": "chore: Added comment",
+    "author": "CatchABus",
+    "committer": "NathanWalker",
+    "date": "2025-01-26T13:02:04+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/30da2752ad2dfca249096723edac6bc58b290249"
+  },
+  {
+    "sha": "045986de8fe7ae75f5fdc7c58a8fff1747c0e450",
+    "message": "fix: Corrected font-weight support for span",
+    "author": "CatchABus",
+    "committer": "NathanWalker",
+    "date": "2025-01-26T12:58:08+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/045986de8fe7ae75f5fdc7c58a8fff1747c0e450"
+  },
+  {
+    "sha": "b12c41532af33e08ca5b81ddcfc32a5f3eb0a4bf",
+    "message": "chore: Minor variable naming changes",
+    "author": "CatchABus",
+    "committer": "NathanWalker",
+    "date": "2025-01-25T23:13:56+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/b12c41532af33e08ca5b81ddcfc32a5f3eb0a4bf"
+  },
+  {
+    "sha": "f776ab950f14425145d65e7a2fa73bc13209e225",
+    "message": "chore: Minor comment change",
+    "author": "CatchABus",
+    "committer": "NathanWalker",
+    "date": "2025-01-25T22:49:05+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/f776ab950f14425145d65e7a2fa73bc13209e225"
+  },
+  {
+    "sha": "6968997d9daee9c23e2cbccbe6e1ff1af01b680c",
+    "message": "chore: Proper variable naming for font variation",
+    "author": "CatchABus",
+    "committer": "NathanWalker",
+    "date": "2025-01-25T21:32:16+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/6968997d9daee9c23e2cbccbe6e1ff1af01b680c"
+  },
+  {
+    "sha": "8726d026fef9b93d12f34930f4dabaae6cfcb698",
+    "message": "fix: Added asset path fallback null value inside an else clause",
+    "author": "CatchABus",
+    "committer": "NathanWalker",
+    "date": "2025-01-25T18:49:59+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/8726d026fef9b93d12f34930f4dabaae6cfcb698"
+  },
+  {
+    "sha": "a21d4f94acd21fe87a76b4f58398fcee6655a903",
+    "message": "fix(android): Span should accept all font weight types",
+    "author": "CatchABus",
+    "committer": "NathanWalker",
+    "date": "2024-11-29T22:34:37+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/a21d4f94acd21fe87a76b4f58398fcee6655a903"
+  },
+  {
+    "sha": "e545f5869cd25e09bfd2ec167774e0fcb6665e4a",
+    "message": "fix(ios): corrected rotate animation (#10676)\n\n[skip ci]",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2025-01-25T19:38:07+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/e545f5869cd25e09bfd2ec167774e0fcb6665e4a"
+  },
+  {
+    "sha": "a531232fbb96042e4197ae4fc059955af32ae20d",
+    "message": "fix(ios): invalid transform if set before any layout (#10675)\n\n[skip ci]",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2025-01-25T19:36:42+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/a531232fbb96042e4197ae4fc059955af32ae20d"
+  },
+  {
+    "sha": "0eb274558906e03c8aaf250c459136611e301be7",
+    "message": "fix(ios): safe area memory leak on iOS 10 and older versions (#10673)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2025-01-22T23:59:31+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/0eb274558906e03c8aaf250c459136611e301be7"
+  },
+  {
+    "sha": "5f8fb2c36aaf59b64fc4abec175c7ed68f3ed5ca",
+    "message": "fix(ios): frame backstack disposal handling (#10672)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2025-01-22T22:22:36+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/5f8fb2c36aaf59b64fc4abec175c7ed68f3ed5ca"
+  },
+  {
+    "sha": "d3d4dfe3221434b410f742c28944b97c05543a8c",
+    "message": "chore: build file handling",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2025-01-18T00:45:45+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/d3d4dfe3221434b410f742c28944b97c05543a8c"
+  },
+  {
+    "sha": "845ceea4bcff998ca3e931c1e6688dc141149432",
+    "message": "feat: winter-tc (#10667)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2025-01-17T18:06:41+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/845ceea4bcff998ca3e931c1e6688dc141149432"
+  },
+  {
+    "sha": "f6eab0d62f00321470b4a6553089c51001d74142",
+    "message": "feat(core): openUrlAsync utility  (#10637)",
+    "author": "edusperoni",
+    "committer": "web-flow",
+    "date": "2025-01-14T04:43:52+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/f6eab0d62f00321470b4a6553089c51001d74142"
+  },
+  {
+    "sha": "603b2dc5476d17b8c80f5ce831e73d8c72359b15",
+    "message": "fix(crypto): getRandomValues return value (#10658)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2025-01-14T02:41:12+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/603b2dc5476d17b8c80f5ce831e73d8c72359b15"
+  },
+  {
+    "sha": "17a94a2b3234ff4e07cc4a08c73012405ad873d6",
+    "message": "fix(core): improved types for common utils (#10628)",
+    "author": "farfromrefug",
+    "committer": "web-flow",
+    "date": "2025-01-14T02:39:15+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/17a94a2b3234ff4e07cc4a08c73012405ad873d6"
+  },
+  {
+    "sha": "34c692fcf80be720abcca13695d39f16bdc89180",
+    "message": "feat(types-android): API Level 35 (#10659)",
+    "author": "triniwiz",
+    "committer": "web-flow",
+    "date": "2025-01-14T01:25:53+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/34c692fcf80be720abcca13695d39f16bdc89180"
+  },
+  {
+    "sha": "a92b1b1902daa4bebf2f7e629662cbe0a32f7be2",
+    "message": "ci: build",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2025-01-13T17:38:06+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/a92b1b1902daa4bebf2f7e629662cbe0a32f7be2"
+  },
+  {
+    "sha": "accf841f13ec8246b3c48303d5cf8a155d649b9d",
+    "message": "test: disabled safe area check for background change test (#10665)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2025-01-13T17:33:23+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/accf841f13ec8246b3c48303d5cf8a155d649b9d"
+  },
+  {
+    "sha": "5506e67fba3ae421921b92fc666d7ba76f3a8d7a",
+    "message": "chore: automated config [skip ci]",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2025-01-13T16:43:15+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/5506e67fba3ae421921b92fc666d7ba76f3a8d7a"
+  },
+  {
+    "sha": "1e86ed9da8b1a587a0376cc2fdab8ba4a9243f90",
+    "message": "fix(ios): background styles after frame changed by safe area (#10661)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2025-01-13T03:51:33+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/1e86ed9da8b1a587a0376cc2fdab8ba4a9243f90"
+  },
+  {
+    "sha": "87742638d1b669b4ff6a7a774de74068db17e00a",
+    "message": "chore: widget build [skip ci]",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2025-01-13T03:49:58+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/87742638d1b669b4ff6a7a774de74068db17e00a"
+  },
+  {
+    "sha": "2341883c0338b281f8c6fccc6dca67d3d84090ce",
+    "message": "feat(core): android cookie manager setup (#10657)",
+    "author": "herefishyfish",
+    "committer": "web-flow",
+    "date": "2025-01-13T03:23:51+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/2341883c0338b281f8c6fccc6dca67d3d84090ce"
+  },
+  {
+    "sha": "f970455007b7505ade15b69745e7328203ba6bfa",
+    "message": "feat(core): support for simultaneous pseudo states (#10656)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2025-01-13T03:18:08+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/f970455007b7505ade15b69745e7328203ba6bfa"
+  },
+  {
+    "sha": "a883a79e3bdf9db145ed432af2b341bab009ef12",
+    "message": "fix(core): provided image source can be unintentionally disposed (#10654)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2025-01-13T02:12:06+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/a883a79e3bdf9db145ed432af2b341bab009ef12"
+  },
+  {
+    "sha": "050fa3fea65b72af70889ca6c9d6e6c1aa2c55c0",
+    "message": "chore: 8.9.0 next",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2025-01-13T02:09:40+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/050fa3fea65b72af70889ca6c9d6e6c1aa2c55c0"
+  },
+  {
+    "sha": "eb21056a64bc1be46bc51ecf380e11cb1f15d0b7",
+    "message": "fix(android): background image aspect ratio (#10651)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2025-01-13T02:00:23+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/eb21056a64bc1be46bc51ecf380e11cb1f15d0b7"
+  },
+  {
+    "sha": "5e85d8873c45c90e13f67fe62702b674a2ba22c9",
+    "message": "feat(ios): background-image support for action bar (#10645)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2025-01-13T01:57:28+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/5e85d8873c45c90e13f67fe62702b674a2ba22c9"
+  },
+  {
+    "sha": "24ad6e45b169a5999cba353a56d3a437f9ed4ae6",
+    "message": "docs(core): fix types & improve jsdoc comments (#10620)",
+    "author": "ammarahm-ed",
+    "committer": "web-flow",
+    "date": "2025-01-12T20:38:28+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/24ad6e45b169a5999cba353a56d3a437f9ed4ae6"
+  },
+  {
+    "sha": "3dec0a5e99351a310846e6eaa8e9b441d71e7c51",
+    "message": "chore: use vitest for unit testing plus workspace updates (#10662)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2025-01-12T19:52:13+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/3dec0a5e99351a310846e6eaa8e9b441d71e7c51"
+  },
+  {
+    "sha": "baced677f855500042170a0581dd2157fe266bee",
+    "message": "ci: warpbuild macOS runners for iOS tests (#10664)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2025-01-12T19:36:01+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/baced677f855500042170a0581dd2157fe266bee"
+  },
+  {
+    "sha": "fd053df8ba1387e351d7252a9c53a85758a28491",
+    "message": "chore: build",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2024-11-29T15:24:35+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/fd053df8ba1387e351d7252a9c53a85758a28491"
+  },
+  {
+    "sha": "1c130f370b2011487f9156feedc84b5371f45431",
+    "message": "chore: 8.8.7 next",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2024-11-19T04:27:48+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/1c130f370b2011487f9156feedc84b5371f45431"
+  },
+  {
+    "sha": "54ed1fd6d09b9f74edda074825afe8b11c633d70",
+    "message": "release: @nativescript/core 8.8.6",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2024-11-19T04:26:54+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/54ed1fd6d09b9f74edda074825afe8b11c633d70"
+  },
+  {
+    "sha": "9e7df315447a8558dbda69dbb639cb3ef5ba34a4",
+    "message": "chore: nx migrate latest",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2024-11-19T04:18:34+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/9e7df315447a8558dbda69dbb639cb3ef5ba34a4"
+  },
+  {
+    "sha": "750d2ee455786bf06bde853039e5500a3b445568",
+    "message": "fix(core): frame ignored event listeners in xml markup (#10646)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2024-11-19T03:50:21+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/750d2ee455786bf06bde853039e5500a3b445568"
+  },
+  {
+    "sha": "712a9f4848ba1ed1215a529503a84ae3ecc6649b",
+    "message": "revert: \"perf: disable accessibility for layout views\" (#10649)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2024-11-19T03:49:44+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/712a9f4848ba1ed1215a529503a84ae3ecc6649b"
+  },
+  {
+    "sha": "4e54c676a368bc29497005f5559ad7333c8e08b3",
+    "message": "revert: \"fix(core): Proper line-height calculation\" (#10647)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2024-11-19T03:48:51+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/4e54c676a368bc29497005f5559ad7333c8e08b3"
+  },
+  {
+    "sha": "4f367483ef9f89e2d2a3b8f50f23a5cd8e56078f",
+    "message": "fix(android): background color is not applied to certain views (#10652)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2024-11-19T03:45:30+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/4f367483ef9f89e2d2a3b8f50f23a5cd8e56078f"
+  },
+  {
+    "sha": "d6922b9896ff60d819c5439d6828c7907618b0a9",
+    "message": "fix(visionos): multi-scene improvements (#10653)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2024-11-19T03:42:34+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/d6922b9896ff60d819c5439d6828c7907618b0a9"
+  },
+  {
+    "sha": "e5caa2cc539a5c78b6cb3c467d3204a8724fd5df",
+    "message": "fix(core): corrected references in file system access (#10644)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2024-11-03T02:53:55+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/e5caa2cc539a5c78b6cb3c467d3204a8724fd5df"
+  },
+  {
+    "sha": "a2aa2613c67d7547c5707e57833f4c6c9c3b5347",
+    "message": "feat(types-ios): 18.x sdk types (#10629)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2024-11-02T06:06:37+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/a2aa2613c67d7547c5707e57833f4c6c9c3b5347"
+  },
+  {
+    "sha": "ec7fa5d05e68f7ee2bc6025aa8f0af7309e5ff92",
+    "message": "fix(core): proper line-height calculation (#10642)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2024-10-31T21:40:23+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/ec7fa5d05e68f7ee2bc6025aa8f0af7309e5ff92"
+  },
+  {
+    "sha": "4f46815b27cc8a0840e81e802e54bcaec90cfe26",
+    "message": "fix(ios): anti-aliasing for accurate borders (#10619)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2024-10-31T16:16:44+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/4f46815b27cc8a0840e81e802e54bcaec90cfe26"
+  },
+  {
+    "sha": "8e5249ec4e51d967d6650fcd12ded5fcda655a93",
+    "message": "chore: 8.8.5 next",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2024-10-24T02:22:01+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/8e5249ec4e51d967d6650fcd12ded5fcda655a93"
+  },
+  {
+    "sha": "ad9ed1b631d52140df313a3edd16844432e15874",
+    "message": "release: @nativescript/core 8.8.4",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2024-10-24T02:21:29+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/ad9ed1b631d52140df313a3edd16844432e15874"
+  },
+  {
+    "sha": "a320ca1fb34c8ff61f5dec47d81d225c42abe41e",
+    "message": "revert: \"perf(core): avoid setting the same value to view properties\" (#10618)\n\nRevert \"perf(core): avoid setting the same value to view properties (#10602)\"\r\n\r\nThis reverts commit 499fe8dc82db623550a38d3f91eb9f9252304e31.",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2024-10-23T20:14:04+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/a320ca1fb34c8ff61f5dec47d81d225c42abe41e"
+  },
+  {
+    "sha": "e92ef338856402c79b3f3f2e5406f2171f7807c2",
+    "message": "chore: 8.8.4 next",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2024-10-23T17:02:31+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/e92ef338856402c79b3f3f2e5406f2171f7807c2"
+  },
+  {
+    "sha": "909e563612d3e64de422577812228f7f58411bdd",
+    "message": "release: @nativescript/core 8.8.3",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2024-10-23T17:01:50+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/909e563612d3e64de422577812228f7f58411bdd"
+  },
+  {
+    "sha": "148a54b60cf8a415868f45a37cbbb38fa930cb65",
+    "message": "chore: Nx 20 (#10636)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2024-10-23T16:25:25+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/148a54b60cf8a415868f45a37cbbb38fa930cb65"
+  },
+  {
+    "sha": "1cee35d4fb2b7eaaa7fbd6aa08b28e3e00dcc7dc",
+    "message": "fix(ios): replace deprecated UIApplication.shared.openUrl method call (#10627)",
+    "author": "jcassidyav",
+    "committer": "web-flow",
+    "date": "2024-10-23T14:57:52+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/1cee35d4fb2b7eaaa7fbd6aa08b28e3e00dcc7dc"
+  },
+  {
+    "sha": "050601232ac4f424e9d3ba6b711f3ada4afe253b",
+    "message": "fix(layout): prevent negative width/height values (#10616)",
+    "author": "rigor789",
+    "committer": "web-flow",
+    "date": "2024-09-03T15:59:03+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/050601232ac4f424e9d3ba6b711f3ada4afe253b"
+  },
+  {
+    "sha": "7b4cb8419c4929d20f598ed4964dc79e5f1b6f4b",
+    "message": "feat: allow the passing of a bundle suffix (#10614)",
+    "author": "jcassidyav",
+    "committer": "web-flow",
+    "date": "2024-08-29T16:53:31+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/7b4cb8419c4929d20f598ed4964dc79e5f1b6f4b"
+  },
+  {
+    "sha": "ba3316e7494730e2a2e069ef1822f02300aa62de",
+    "message": "fix(ios): popover delegate should ignore non-native views (#10609)",
+    "author": "edusperoni",
+    "committer": "web-flow",
+    "date": "2024-08-29T16:29:49+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/ba3316e7494730e2a2e069ef1822f02300aa62de"
+  },
+  {
+    "sha": "73f9827d31f3e7ebc4c3822537aa7a515a385d84",
+    "message": "devops: replace FlyCI runners with GitHub runners (#10607)",
+    "author": "tsonev7",
+    "committer": "web-flow",
+    "date": "2024-08-23T02:38:55+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/73f9827d31f3e7ebc4c3822537aa7a515a385d84"
+  },
+  {
+    "sha": "6104b5bfa30d915bd6e4092c9451f6d87043dd60",
+    "message": "feat(core): added css class for styling dialog nested elements (#10605)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2024-08-23T02:06:22+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/6104b5bfa30d915bd6e4092c9451f6d87043dd60"
+  },
+  {
+    "sha": "dca77183d1287309a564059402f3d12ca84e0a9a",
+    "message": "fix(ios): proper cleanup of reused listview cell content (#10603)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2024-08-08T05:50:48+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/dca77183d1287309a564059402f3d12ca84e0a9a"
+  },
+  {
+    "sha": "499fe8dc82db623550a38d3f91eb9f9252304e31",
+    "message": "perf(core): avoid setting the same value to view properties (#10602)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2024-08-08T00:28:15+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/499fe8dc82db623550a38d3f91eb9f9252304e31"
+  },
+  {
+    "sha": "75c8e941a021511381a0c57b7e3535551471218b",
+    "message": "fix(ios): proper drawing bounds for colored borders (#10600)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2024-08-05T22:42:13+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/75c8e941a021511381a0c57b7e3535551471218b"
+  },
+  {
+    "sha": "f7b9d06e9123f67377a29cf96d21f420fbabd520",
+    "message": "fix(android): RootLayout shade cover null color handling (#10599)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2024-08-05T22:40:46+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/f7b9d06e9123f67377a29cf96d21f420fbabd520"
+  },
+  {
+    "sha": "89fa6ec84db8c40546b2fcc2fd151c49f1cae8c0",
+    "message": "fix(android): layout change listeners are ignored when using addEventListener (#10597)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2024-08-05T22:07:37+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/89fa6ec84db8c40546b2fcc2fd151c49f1cae8c0"
+  },
+  {
+    "sha": "8877becdf9e18ad2edd2fb5888590f3f2645c53e",
+    "message": "fix(color): four-digit hex color parse failure (#10593)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2024-08-05T22:05:27+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/8877becdf9e18ad2edd2fb5888590f3f2645c53e"
+  },
+  {
+    "sha": "423a2d2dce16ce42d9489f04294d8a5c8d094ea7",
+    "message": "fix(core): include everything but core.aar in android platforms (#10592)",
+    "author": "edusperoni",
+    "committer": "web-flow",
+    "date": "2024-07-25T20:37:16+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/423a2d2dce16ce42d9489f04294d8a5c8d094ea7"
+  },
+  {
+    "sha": "a703d9a7a1e3cd54421d477b7d47bf2981a11889",
+    "message": "chore: cleanup log (#10586)",
+    "author": "rigor789",
+    "committer": "web-flow",
+    "date": "2024-07-14T16:34:08+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/a703d9a7a1e3cd54421d477b7d47bf2981a11889"
+  },
+  {
+    "sha": "174a1279c56038938c27dc265a42dbcab80642b7",
+    "message": "chore: 8.8.2 next",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2024-07-12T18:03:24+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/174a1279c56038938c27dc265a42dbcab80642b7"
+  },
+  {
+    "sha": "d8347d148157af11619535ecaf37e860353ff461",
+    "message": "release: @nativescript/core 8.8.1",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2024-07-12T18:03:01+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/d8347d148157af11619535ecaf37e860353ff461"
+  },
+  {
+    "sha": "4c705967d20817c55bac73c21701a96e60874da7",
+    "message": "fix(android): targetSdk 34 registerBroadcastReceiver (#10585)",
+    "author": "edusperoni",
+    "committer": "web-flow",
+    "date": "2024-07-12T17:56:29+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/4c705967d20817c55bac73c21701a96e60874da7"
+  },
+  {
+    "sha": "338fb264b9b3acddfb7e81eaf869085f135f2b02",
+    "message": "release: @nativescript/webpack 5.0.22",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2024-07-11T15:37:17+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/338fb264b9b3acddfb7e81eaf869085f135f2b02"
+  },
+  {
+    "sha": "1e2ad3dc6b7931c37b6cbe2d446fe7d55ba5bace",
+    "message": "chore: 8.8.1 next",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2024-07-11T15:25:06+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/1e2ad3dc6b7931c37b6cbe2d446fe7d55ba5bace"
+  },
+  {
+    "sha": "f1efcfd9ee2efc4eb2363f6f114d4db598c1743e",
+    "message": "release: @nativescript/core 8.8.0",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2024-07-11T15:23:43+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/f1efcfd9ee2efc4eb2363f6f114d4db598c1743e"
+  },
+  {
+    "sha": "6041b2d0831d6d2d461251939b28ef01f6a3a028",
+    "message": "fix(gestures): lowercase gesture handling and add deprecation notice when using non-string events (#10581)",
+    "author": "edusperoni",
+    "committer": "web-flow",
+    "date": "2024-07-11T02:05:10+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/6041b2d0831d6d2d461251939b28ef01f6a3a028"
+  },
+  {
+    "sha": "41f938c5eec70395bc87262257b3e22bb1f8a949",
+    "message": "fix(winter-cg): crypto (#10580)",
+    "author": "triniwiz",
+    "committer": "web-flow",
+    "date": "2024-07-11T01:20:51+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/41f938c5eec70395bc87262257b3e22bb1f8a949"
+  },
+  {
+    "sha": "f184d5b814331f7dee8dd7676439ba3158777aad",
+    "message": "chore: workspace updates",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2024-07-10T16:15:48+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/f184d5b814331f7dee8dd7676439ba3158777aad"
+  },
+  {
+    "sha": "2bfe8b38e3ae0fdb0f9f98a88829bde25bc73898",
+    "message": "fix(crypto): error expectation",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2024-07-10T15:36:49+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/2bfe8b38e3ae0fdb0f9f98a88829bde25bc73898"
+  },
+  {
+    "sha": "f7679d725a420a398ed0a4424cc2cdce6282fe36",
+    "message": "feat(winter-cg): crypto, atob, btoa (#10577)",
+    "author": "triniwiz",
+    "committer": "web-flow",
+    "date": "2024-07-10T14:46:06+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/f7679d725a420a398ed0a4424cc2cdce6282fe36"
+  },
+  {
+    "sha": "774d4e22373068a10c61f58e82cef125088e4c6b",
+    "message": "release: @nativescript/types 8.8",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2024-07-10T04:48:30+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/774d4e22373068a10c61f58e82cef125088e4c6b"
+  },
+  {
+    "sha": "492eef087eefbc3b77c9638d3d7193a9aa976e7b",
+    "message": "feat(types): iOS 18 beta 3",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2024-07-10T04:44:51+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/492eef087eefbc3b77c9638d3d7193a9aa976e7b"
+  },
+  {
+    "sha": "9541b1b68ce9d6efc08c2ef5e58484d6b372e059",
+    "message": "fix(embed): use factory only when it's available (#10579)\n\nWhen embedding via 'ns embed ios', the .swift symbols may not be available and are not needed. This can be revisited in the future with project settings for embedded projects.",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2024-07-09T21:40:40+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/9541b1b68ce9d6efc08c2ef5e58484d6b372e059"
+  },
+  {
+    "sha": "0e2db6e586c6d05d7996fc0bdad7b014c687dea4",
+    "message": "fix(webpack): union type (#10575)",
+    "author": "insytes",
+    "committer": "web-flow",
+    "date": "2024-07-06T15:15:01+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/0e2db6e586c6d05d7996fc0bdad7b014c687dea4"
+  },
+  {
+    "sha": "7f2d51e7d00884a1abd8a3995cef96f546661150",
+    "message": "revert: \"perf: improve attribute selectors by adding single listeners (#10384)\"",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2024-07-04T17:33:45+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/7f2d51e7d00884a1abd8a3995cef96f546661150"
+  },
+  {
+    "sha": "7e9be32e28ed96c2dd6f232c16f149222b7985d6",
+    "message": "fix(android): prevent error while opening modal from background (#10570)\n\nIt is a known android \"issue\" that you cant commit/show a fragment while in background. The reason is, as explained [here](https://medium.com/@113408/avoid-fragment-illegalstateexception-can-not-perform-this-action-after-onsaveinstancestate-ba76ae4f00fe) or [here](https://stackoverflow.com/questions/15729138/on-showing-dialog-i-get-can-not-perform-this-action-after-onsaveinstancestate), that `onSaveInstanceState` is already called so any operation before activity start would be with state loss.\r\nThere are 2 solutions in this case:\r\n* use `commitAllowingStateLoss`, `dismissAllowingStateLoss` ... but then you loose state ... This is what we are doing in N in many cases. We can do this with `show` too but we would need to override the `DialogFragment.show` method.\r\n* delay the action until the activity is resumed.\r\n\r\nThis PR uses the second solution. We could add an option to `showModal` to use the first solution. The user experience is different. Solution 1:  when the app is resumed the modal is already shown and layed out. Solution 2: you see the modal opening on app resume",
+    "author": "farfromrefug",
+    "committer": "web-flow",
+    "date": "2024-07-03T19:23:01+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/7e9be32e28ed96c2dd6f232c16f149222b7985d6"
+  },
+  {
+    "sha": "80f3ff2042adf4ab8ee77e0e210c2dd4309a4b87",
+    "message": "feat(ios): SF Symbol scale support via iosSymbolScale (#10569)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2024-07-02T23:26:40+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/80f3ff2042adf4ab8ee77e0e210c2dd4309a4b87"
+  },
+  {
+    "sha": "893b858b80e7ffe29a019b230cd67705236e28f2",
+    "message": "feat(types-ios): iOS 18 (#10558)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2024-07-02T18:54:49+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/893b858b80e7ffe29a019b230cd67705236e28f2"
+  },
+  {
+    "sha": "71dfa15606ea4015b816df041ea1a52adabfb4a1",
+    "message": "chore: 8.8.0 preview for next",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2024-07-02T18:16:11+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/71dfa15606ea4015b816df041ea1a52adabfb4a1"
+  },
+  {
+    "sha": "c736f72fce64d53dbdd717fb89e3b4b943b6e5f6",
+    "message": "feat(config): embed options for existing platform host projects (#10568)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2024-07-02T16:37:46+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/c736f72fce64d53dbdd717fb89e3b4b943b6e5f6"
+  },
+  {
+    "sha": "779d79285d37919ebbf6f064dfa852e20b33f195",
+    "message": "feat(core): ability to embed into platform host projects (#10465)",
+    "author": "vmutafov",
+    "committer": "web-flow",
+    "date": "2024-07-01T23:47:33+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/779d79285d37919ebbf6f064dfa852e20b33f195"
+  },
+  {
+    "sha": "9fd361c2e6a14d79e61c9565f7c1b532d5ba499b",
+    "message": "feat(core): css media query support (#10530)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2024-07-01T16:28:59+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/9fd361c2e6a14d79e61c9565f7c1b532d5ba499b"
+  },
+  {
+    "sha": "6dd441d6ba7d6c4b07596976451ebd1615fcd745",
+    "message": "perf(android): gridlayout with less JNI calls  (#10402)",
+    "author": "farfromrefug",
+    "committer": "web-flow",
+    "date": "2024-07-01T16:20:14+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/6dd441d6ba7d6c4b07596976451ebd1615fcd745"
+  },
+  {
+    "sha": "7036f12b5c149a383ed33748090d850cb8ead759",
+    "message": "fix(android): prevent error on navigation back after using page transition (#10439)",
+    "author": "farfromrefug",
+    "committer": "web-flow",
+    "date": "2024-06-28T23:15:40+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/7036f12b5c149a383ed33748090d850cb8ead759"
+  },
+  {
+    "sha": "4abcb216dab4dd305dc7f68b4c8755868a80ac18",
+    "message": "feat(android): background color/image handling improvements (#10451)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2024-06-28T22:07:10+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/4abcb216dab4dd305dc7f68b4c8755868a80ac18"
+  },
+  {
+    "sha": "bb83addb5ce77906799fabb9a225b4814b109657",
+    "message": "perf: improve attribute selectors by adding single listeners (#10384)",
+    "author": "edusperoni",
+    "committer": "web-flow",
+    "date": "2024-06-28T21:55:12+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/bb83addb5ce77906799fabb9a225b4814b109657"
+  },
+  {
+    "sha": "b8fff3833ee05854452997df898f6a51376c2674",
+    "message": "feat(webpack): allow custom 'projectName' on Xcode project name from config (#10550)",
+    "author": "apburgess",
+    "committer": "web-flow",
+    "date": "2024-06-28T21:43:16+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/b8fff3833ee05854452997df898f6a51376c2674"
+  },
+  {
+    "sha": "c2f5e614da5352eb40f209a058579de63af42476",
+    "message": "chore: 8.8.0 next",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2024-06-28T21:24:15+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/c2f5e614da5352eb40f209a058579de63af42476"
+  },
+  {
+    "sha": "2fb4f23670daf94be1dbc5f9f4711f9d22ced3af",
+    "message": "feat(core): css-what parser for CSS selectors + support for :not(), :is(), and :where() Level 4 and ~ (#10514)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2024-06-28T20:57:29+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/2fb4f23670daf94be1dbc5f9f4711f9d22ced3af"
+  },
+  {
+    "sha": "88a047254bb9542106f52a204930342a76dbdded",
+    "message": "fix(android): dont add to parent from `_setupAsRootView` (#10554)",
+    "author": "farfromrefug",
+    "committer": "web-flow",
+    "date": "2024-06-28T20:44:36+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/88a047254bb9542106f52a204930342a76dbdded"
+  },
+  {
+    "sha": "12dd329ed19adbd95d44fd29628e8423080f9dbe",
+    "message": "fix(action-bar): provide correct page during navigation when title change occurs (#10563)",
+    "author": "edusperoni",
+    "committer": "web-flow",
+    "date": "2024-06-28T02:21:29+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/12dd329ed19adbd95d44fd29628e8423080f9dbe"
+  },
+  {
+    "sha": "d67891523461e5a0543c040fd172e94bd1a65225",
+    "message": "feat(core): add `sys://` support for SF Symbol usage on images with effects (#10555)",
+    "author": "edusperoni",
+    "committer": "web-flow",
+    "date": "2024-06-26T22:34:24+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/d67891523461e5a0543c040fd172e94bd1a65225"
+  },
+  {
+    "sha": "84e1a67d6db89a0da6ce510356a30fa7a6e423c0",
+    "message": "fix(view): modal stack tracking (#10557)",
+    "author": "farfromrefug",
+    "committer": "web-flow",
+    "date": "2024-06-16T19:40:40+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/84e1a67d6db89a0da6ce510356a30fa7a6e423c0"
+  },
+  {
+    "sha": "9e472d787477524761499a7dfd064238f6f855f2",
+    "message": "docs(core): update comments for on, once, addEventListener and removeEventListener (#10545)",
+    "author": "shirakaba",
+    "committer": "web-flow",
+    "date": "2024-05-23T15:26:03+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/9e472d787477524761499a7dfd064238f6f855f2"
+  },
+  {
+    "sha": "9be392fbb0269b6468c5d710722af53653503609",
+    "message": "fix(core): drop support for plural event/gesture names (#10539)",
+    "author": "shirakaba",
+    "committer": "web-flow",
+    "date": "2024-05-07T01:20:28+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/9be392fbb0269b6468c5d710722af53653503609"
+  },
+  {
+    "sha": "d323672b292699aefb5fb692e841818366ff9dcc",
+    "message": "fix(core): handle GestureObservers same as event listeners (#10538)",
+    "author": "shirakaba",
+    "committer": "web-flow",
+    "date": "2024-05-07T00:50:01+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/d323672b292699aefb5fb692e841818366ff9dcc"
+  },
+  {
+    "sha": "3b77fffad58db801490232e787377e58f5cd34ac",
+    "message": "fix(core): stop accepting GestureTypes enum as an eventName (#10537)",
+    "author": "shirakaba",
+    "committer": "web-flow",
+    "date": "2024-05-06T18:04:53+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/3b77fffad58db801490232e787377e58f5cd34ac"
+  },
+  {
+    "sha": "415ff3466011de0cc164ae8cc93dad2845d15f25",
+    "message": "chore: nx migrate plus keep lock files (#10536)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2024-05-06T17:20:01+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/415ff3466011de0cc164ae8cc93dad2845d15f25"
+  },
+  {
+    "sha": "4a7e40d1291a575cf567783694536d17cf864653",
+    "message": "fix(core): clean up event handling in ViewCommon (#10534)",
+    "author": "shirakaba",
+    "committer": "web-flow",
+    "date": "2024-05-02T07:03:08+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/4a7e40d1291a575cf567783694536d17cf864653"
+  },
+  {
+    "sha": "53e958e6230d5a962bedbc7199f261c944e78521",
+    "message": "fix(core): clean up event handling in Observable (#10531)",
+    "author": "shirakaba",
+    "committer": "web-flow",
+    "date": "2024-05-02T07:02:01+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/53e958e6230d5a962bedbc7199f261c944e78521"
+  },
+  {
+    "sha": "a91bb7dc18428052a2cefc3fc23ab03164b40016",
+    "message": "chore: remove obsolte webpack(4) scripts and add webpack5 test script (#10526)",
+    "author": "apburgess",
+    "committer": "web-flow",
+    "date": "2024-05-01T12:27:27+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/a91bb7dc18428052a2cefc3fc23ab03164b40016"
+  },
+  {
+    "sha": "632a348e9ad8184468cf33a37aa17552d9092ca5",
+    "message": "fix(android): transition state handling (#10528)",
+    "author": "asharghi",
+    "committer": "web-flow",
+    "date": "2024-04-24T16:10:00+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/632a348e9ad8184468cf33a37aa17552d9092ca5"
+  },
+  {
+    "sha": "256b2ad801dd52642586b2bdc88f93895329aa0d",
+    "message": "docs: added SolidJS starter (#10523) [skip-ci]",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2024-04-23T16:48:08+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/256b2ad801dd52642586b2bdc88f93895329aa0d"
+  },
+  {
+    "sha": "eedd00842efc1898bec1cc9ab8046d5e68cdf989",
+    "message": "chore: 8.7.3 next",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2024-04-23T16:38:49+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/eedd00842efc1898bec1cc9ab8046d5e68cdf989"
+  },
+  {
+    "sha": "b47457d8600d5b9b139a0c5e26c46a2a2b8e51c5",
+    "message": "release: @nativescript/core 8.7.2",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2024-04-23T16:38:03+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/b47457d8600d5b9b139a0c5e26c46a2a2b8e51c5"
+  },
+  {
+    "sha": "03268cc60bbd0f0fc52711dd5187dd86044f0ba0",
+    "message": "fix(android): ListView tap handling after setting children as focusable (#10522)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2024-04-19T16:06:32+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/03268cc60bbd0f0fc52711dd5187dd86044f0ba0"
+  },
+  {
+    "sha": "fc55717825f7c298760d87b9138ff1924abb65ce",
+    "message": "release: @nativescript/webpack 5.0.21 [skip-ci]",
+    "author": "rigor789",
+    "committer": "rigor789",
+    "date": "2024-04-16T18:30:17+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/fc55717825f7c298760d87b9138ff1924abb65ce"
+  },
+  {
+    "sha": "825ba7a2809f51430580ae1320c65fa9eb496cdd",
+    "message": "release: @nativescript/webpack 5.0.20 [skip-ci]",
+    "author": "rigor789",
+    "committer": "rigor789",
+    "date": "2024-04-16T12:21:11+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/825ba7a2809f51430580ae1320c65fa9eb496cdd"
+  },
+  {
+    "sha": "ccee8e8166d88f8316396cfdf316680b32cad0b5",
+    "message": "fix: detect core version before including inspector_modules on android (#10520)",
+    "author": "rigor789",
+    "committer": "web-flow",
+    "date": "2024-04-16T12:20:14+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/ccee8e8166d88f8316396cfdf316680b32cad0b5"
+  },
+  {
+    "sha": "e234ca6052149f91a083782840e456934efe3604",
+    "message": "chore: 8.7.2 next",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2024-04-15T19:39:44+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/e234ca6052149f91a083782840e456934efe3604"
+  },
+  {
+    "sha": "264190353842cc172f7433104952152f2972ffe6",
+    "message": "release: @nativescript/core 8.7.1",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2024-04-15T19:39:10+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/264190353842cc172f7433104952152f2972ffe6"
+  },
+  {
+    "sha": "7e1cb190843216978bb37cf2f1d59f1abc8df0a3",
+    "message": "fix(android): image tintColor setter (#10516)\n\ncloses https://github.com/NativeScript/NativeScript/issues/10515",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2024-04-15T19:02:18+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/7e1cb190843216978bb37cf2f1d59f1abc8df0a3"
+  },
+  {
+    "sha": "92b2ff83a038ece4ab4411cf983ee9e252bba141",
+    "message": "fix: regression fix for #10482 (#10518)\n\nwhere `WebView` would have `setFocusable` set to false `isUserInteractionEnabled` was true.\r\nThis would prevent input with keyboard to work in `WebView`\r\n\r\nCo-authored-by: Nathan Walker <walkerrunpdx@gmail.com>",
+    "author": "farfromrefug",
+    "committer": "web-flow",
+    "date": "2024-04-15T17:29:12+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/92b2ff83a038ece4ab4411cf983ee9e252bba141"
+  },
+  {
+    "sha": "adb4e9d419d4f51f9a45fe5fbca06349a6881de8",
+    "message": "fix(webpack): set exitCode if the configuration failed (#10327)\n\nfixes #10314",
+    "author": "rigor789",
+    "committer": "web-flow",
+    "date": "2024-04-15T17:24:59+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/adb4e9d419d4f51f9a45fe5fbca06349a6881de8"
+  },
+  {
+    "sha": "7787ce9449be4b2fb7f6970e3acb14800f45a835",
+    "message": "feat: initial devtools package implementation (#10484)",
+    "author": "rigor789",
+    "committer": "web-flow",
+    "date": "2024-04-15T17:21:48+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/7787ce9449be4b2fb7f6970e3acb14800f45a835"
+  },
+  {
+    "sha": "873f711a6b2c7b3ca50142f434cde49a2f2ebf49",
+    "message": "revert: \"fix(android): proper change of input interaction mode programmatically (#10434) (#10512)\n\nThis reverts commit 07d2129f9c9b387c238c9a7c2da29b5690bac986.",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2024-04-15T00:07:25+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/873f711a6b2c7b3ca50142f434cde49a2f2ebf49"
+  },
+  {
+    "sha": "2b0f2678bad7b36172ac84bcb0b1dca074786562",
+    "message": "release: @nativescript/webpack 5.0.19 [skip-ci]",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2024-04-08T17:56:54+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/2b0f2678bad7b36172ac84bcb0b1dca074786562"
+  },
+  {
+    "sha": "0273c67abe5e068881cbca8eb933e54d51ec1209",
+    "message": "chore: use separate platform test verification badges in readme",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2024-04-08T17:41:48+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/0273c67abe5e068881cbca8eb933e54d51ec1209"
+  },
+  {
+    "sha": "0b725c887a9eb9b0076a2d30759d1f20332d85e5",
+    "message": "chore: 8.7.1 next",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2024-04-08T16:02:22+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/0b725c887a9eb9b0076a2d30759d1f20332d85e5"
+  },
+  {
+    "sha": "9bc9eb7e5726da22f52f052f1524ae35cb2c359e",
+    "message": "release: @nativescript/types 8.7.0",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2024-04-08T16:01:24+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/9bc9eb7e5726da22f52f052f1524ae35cb2c359e"
+  },
+  {
+    "sha": "28a948a51c297487960d23096251cc49659a02c2",
+    "message": "release: @nativescript/core 8.7.0",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2024-04-08T15:42:01+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/28a948a51c297487960d23096251cc49659a02c2"
+  },
+  {
+    "sha": "ae6272551099cf1a851b64b0f4b64145a70adb54",
+    "message": "fix: inspector_modules",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2024-04-08T02:35:01+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/ae6272551099cf1a851b64b0f4b64145a70adb54"
+  },
+  {
+    "sha": "5324e508ba8f7e24af99d959760f3b300bc1163a",
+    "message": "feat(android): devtools for elements & network requests (#10506)",
+    "author": "triniwiz",
+    "committer": "web-flow",
+    "date": "2024-04-07T17:27:42+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/5324e508ba8f7e24af99d959760f3b300bc1163a"
+  },
+  {
+    "sha": "7806cc46f4f37ccfe6fc2a613ce18a9bd80d23d8",
+    "message": "chore: 8.7.0 next",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2024-04-07T17:26:41+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/7806cc46f4f37ccfe6fc2a613ce18a9bd80d23d8"
+  },
+  {
+    "sha": "01d537bf155934d65e565afe0c5244ff4c9c50f5",
+    "message": "feat(visionos): ui-mobile-base supporting xros plus improvements to window handling (#10478)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2024-04-06T00:07:16+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/01d537bf155934d65e565afe0c5244ff4c9c50f5"
+  },
+  {
+    "sha": "9ca490250eec3d03e0ca8632adf81c504c85939d",
+    "message": "feat(ios): allow disabling text animations (#10505)",
+    "author": "edusperoni",
+    "committer": "web-flow",
+    "date": "2024-04-03T22:59:10+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/9ca490250eec3d03e0ca8632adf81c504c85939d"
+  },
+  {
+    "sha": "73709125c4a8c9107cafac6e6cc411c0f7beccc1",
+    "message": "fix(ios): live-sync handling for plain js/ts apps (#10500)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2024-04-02T19:35:39+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/73709125c4a8c9107cafac6e6cc411c0f7beccc1"
+  },
+  {
+    "sha": "3a486e540c3e1c74a80535e4bc480e375708c0f9",
+    "message": "fix(ios): unset cached frame before updating origin point (#10499)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2024-04-02T19:34:14+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/3a486e540c3e1c74a80535e4bc480e375708c0f9"
+  },
+  {
+    "sha": "0c8c945b3382064c8338795b14c0335990bbf903",
+    "message": "feat(types-ios): add interop type for stringFromCString (#10494)",
+    "author": "edusperoni",
+    "committer": "web-flow",
+    "date": "2024-04-02T19:30:22+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/0c8c945b3382064c8338795b14c0335990bbf903"
+  },
+  {
+    "sha": "d67d297e37beefdbb05acdec0c9bae07baa243ba",
+    "message": "feat(ios): allow custom navigationBar and toolbar on frame (#10495)",
+    "author": "edusperoni",
+    "committer": "web-flow",
+    "date": "2024-04-02T19:29:09+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/d67d297e37beefdbb05acdec0c9bae07baa243ba"
+  },
+  {
+    "sha": "db0a852f5bee60a306b4e3cb14664b6ac32601a2",
+    "message": "chore: copyright notice",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2024-02-23T19:31:41+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/db0a852f5bee60a306b4e3cb14664b6ac32601a2"
+  },
+  {
+    "sha": "41f65580501fea6a65274657c34be00bd891e634",
+    "message": "ci: move Android build to Ubuntu and use FlyCI for iOS (#10492)",
+    "author": "ligaz",
+    "committer": "web-flow",
+    "date": "2024-02-15T17:00:09+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/41f65580501fea6a65274657c34be00bd891e634"
+  },
+  {
+    "sha": "4b36334d0130c7578a9de39810749a8e37f6b193",
+    "message": "ci: tests",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2024-02-12T05:50:31+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/4b36334d0130c7578a9de39810749a8e37f6b193"
+  },
+  {
+    "sha": "3bd6d9b01e41dd0fa7379334dff925bf852cf8ef",
+    "message": "perf: disable accessibility for layout views (#10482)\n\na11y is enabled by default on controls still, this just disables on layouts alone as unnecessary.\r\nIt can be enabled on a per layout view basis if needed anytime.",
+    "author": "farfromrefug",
+    "committer": "web-flow",
+    "date": "2024-02-10T18:25:04+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/3bd6d9b01e41dd0fa7379334dff925bf852cf8ef"
+  },
+  {
+    "sha": "d34a4395ec1d4ed25a2db58001bae84dc67e2243",
+    "message": "chore: InitRootViewEventData description (#10479)",
+    "author": "vallemar",
+    "committer": "web-flow",
+    "date": "2024-01-21T18:32:36+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/d34a4395ec1d4ed25a2db58001bae84dc67e2243"
+  },
+  {
+    "sha": "4f12fee2ef2258926be4507f1cd63aa4872c6bba",
+    "message": "fix(color): setAlpha and other methods return proper Color class (#10441)",
+    "author": "farfromrefug",
+    "committer": "web-flow",
+    "date": "2024-01-19T19:39:06+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/4f12fee2ef2258926be4507f1cd63aa4872c6bba"
+  },
+  {
+    "sha": "02231f099729072ed3a2534f95d4f8fe34df7fcb",
+    "message": "chore: updated widgets build",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2024-01-19T19:26:08+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/02231f099729072ed3a2534f95d4f8fe34df7fcb"
+  },
+  {
+    "sha": "429328495caa0d354fff8c106c246c089fb66c97",
+    "message": "feat(wepback): custom `buildPath`support (#10477)\n\nCo-authored-by: farfromrefuge <dev@akylas.fr>",
+    "author": "rigor789",
+    "committer": "web-flow",
+    "date": "2024-01-19T19:23:25+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/429328495caa0d354fff8c106c246c089fb66c97"
+  },
+  {
+    "sha": "ca886b9a1fb91967322a2287b304bb44e9fdea3f",
+    "message": "feat(android): expanded layout constructors so they can be instantiated within android layouts(#10444)",
+    "author": "farfromrefug",
+    "committer": "web-flow",
+    "date": "2024-01-19T19:01:30+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/ca886b9a1fb91967322a2287b304bb44e9fdea3f"
+  },
+  {
+    "sha": "1d04493aa51c1be51db559c214dfde28c48743ba",
+    "message": "chore: README Links and Navigation (#10419)",
+    "author": "Smartmind12",
+    "committer": "web-flow",
+    "date": "2024-01-19T18:59:28+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/1d04493aa51c1be51db559c214dfde28c48743ba"
+  },
+  {
+    "sha": "c15820b59c32e2b68bc3419dd5b5d7839ed5c88e",
+    "message": "fix(android): prevent errors on filesystem operations while using \"content://\" uris (#10461)",
+    "author": "farfromrefug",
+    "committer": "web-flow",
+    "date": "2024-01-19T18:49:31+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/c15820b59c32e2b68bc3419dd5b5d7839ed5c88e"
+  },
+  {
+    "sha": "41759c189cccae62d49d800ca78d041a9451e24d",
+    "message": "fix(android): getInputStream around \"content://\" paths (#10469)",
+    "author": "farfromrefug",
+    "committer": "web-flow",
+    "date": "2024-01-19T18:47:59+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/41759c189cccae62d49d800ca78d041a9451e24d"
+  },
+  {
+    "sha": "3a0afdb9cc43c11e748511855d22d03156e45815",
+    "message": "feat(SegmentedBar): selectedTextColor added and selectedBackgroundColor improvements (#10474)",
+    "author": "kefahB",
+    "committer": "web-flow",
+    "date": "2024-01-19T18:39:59+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/3a0afdb9cc43c11e748511855d22d03156e45815"
+  },
+  {
+    "sha": "135d37b9ee2d53d9c276a39e3552e6f45574a032",
+    "message": "fix(core): profile decorator (#10476)",
+    "author": "farfromrefug",
+    "committer": "web-flow",
+    "date": "2024-01-19T16:38:29+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/135d37b9ee2d53d9c276a39e3552e6f45574a032"
+  },
+  {
+    "sha": "b22606681435010f36b6200b7664c63a0a268b6d",
+    "message": "fix(android): sustain native error stack (#10467)",
+    "author": "farfromrefug",
+    "committer": "web-flow",
+    "date": "2024-01-03T06:17:01+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/b22606681435010f36b6200b7664c63a0a268b6d"
+  },
+  {
+    "sha": "02e2801d996b994648e9776906a0cd17cba9f9cc",
+    "message": "fix(android): crash on writeText on Android > 29 (#10466)\n\nCo-authored-by: farfromrefuge <>",
+    "author": "farfromrefug",
+    "committer": "web-flow",
+    "date": "2024-01-03T06:15:26+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/02e2801d996b994648e9776906a0cd17cba9f9cc"
+  },
+  {
+    "sha": "e60176c2687c1ba9ad0f198ab0ab5a78ab490505",
+    "message": "chore: 8.6.3 next - Merry Christmas 🎄",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2023-12-22T22:38:51+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/e60176c2687c1ba9ad0f198ab0ab5a78ab490505"
+  },
+  {
+    "sha": "deaa6b14449ae49a12add6b31384b49055e23e01",
+    "message": "release: @nativescript/core 8.6.2",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2023-12-22T22:37:38+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/deaa6b14449ae49a12add6b31384b49055e23e01"
+  },
+  {
+    "sha": "31ed40c17ab6ff026dde65c786a3c8ad8e625b3b",
+    "message": "feat(core): new `defaultVisualState` property option to override 'normal' default visualState (#10440)",
+    "author": "farfromrefug",
+    "committer": "web-flow",
+    "date": "2023-12-20T20:58:28+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/31ed40c17ab6ff026dde65c786a3c8ad8e625b3b"
+  },
+  {
+    "sha": "c5561d60df0fb093c88a30e072ffdc10f31015b8",
+    "message": "fix(android): use nativeTextViewProtected in TextField (#10450)",
+    "author": "farfromrefug",
+    "committer": "web-flow",
+    "date": "2023-12-20T20:54:21+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/c5561d60df0fb093c88a30e072ffdc10f31015b8"
+  },
+  {
+    "sha": "172d3463a30cf1ee3727aaa42d6a33505332c6bf",
+    "message": "fix(core): safe important check (#10455)",
+    "author": "wSedlacek",
+    "committer": "web-flow",
+    "date": "2023-12-19T18:11:10+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/172d3463a30cf1ee3727aaa42d6a33505332c6bf"
+  },
+  {
+    "sha": "4b74b96940ce38103ddebf73017d12732a93a819",
+    "message": "chore: readme update\n\n[skip ci]",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2023-12-17T23:24:27+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/4b74b96940ce38103ddebf73017d12732a93a819"
+  },
+  {
+    "sha": "4762699fa19fb81a766310724ad2cf0741b105c3",
+    "message": "fix(time-picker): properly handle 0 on hour and minutes with valueChanged (#10460)\n\ncloses https://github.com/NativeScript/NativeScript/issues/10457",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2023-12-17T23:17:32+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/4762699fa19fb81a766310724ad2cf0741b105c3"
+  },
+  {
+    "sha": "82e9c67d3398c376be1641c5f23bf82a492a48c3",
+    "message": "feat(core): initRootView event (#10442)\n\nlaunchEvent is not triggered at the same moment on iOS and Android. \r\niOS is firing after setting the rootView while Android is firing before.\r\nConsequently if you need an event for when the rootView is set (to read/write root css variables) you need this event.\r\n\r\n[skip ci]",
+    "author": "farfromrefug",
+    "committer": "web-flow",
+    "date": "2023-11-25T19:04:01+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/82e9c67d3398c376be1641c5f23bf82a492a48c3"
+  },
+  {
+    "sha": "2237c9be4ffbc17fc73529e128935d21d47b4428",
+    "message": "chore: Nx 17+ (#10449)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2023-11-25T18:58:41+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/2237c9be4ffbc17fc73529e128935d21d47b4428"
+  },
+  {
+    "sha": "40b2a6a6dbad1aebc72393b94fb4d6de19279e51",
+    "message": "chore: use `__ANDROID__` and `__IOS__` throughout (#10446)\n\nStandardizes usage for more macro style removal during bundling for target platforms.\r\n[skip ci]",
+    "author": "farfromrefug",
+    "committer": "web-flow",
+    "date": "2023-11-25T16:34:25+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/40b2a6a6dbad1aebc72393b94fb4d6de19279e51"
+  },
+  {
+    "sha": "48b1856d6cb024ee2a42082e6cf0b8923b0cd8f4",
+    "message": "fix(core): inheritable property changes backstack propagation (#10438)\n\n[skip ci]",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2023-11-25T16:31:50+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/48b1856d6cb024ee2a42082e6cf0b8923b0cd8f4"
+  },
+  {
+    "sha": "23127254ecb1c8267c62e761eae1b0d0c8f4e113",
+    "message": "chore: 8.6.2 next",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2023-11-25T16:29:53+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/23127254ecb1c8267c62e761eae1b0d0c8f4e113"
+  },
+  {
+    "sha": "aba3093e69004e44aa4afa1f245e7cfa3f6e7b97",
+    "message": "fix(ios): non-uniform border angle (#10437)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2023-11-25T16:28:10+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/aba3093e69004e44aa4afa1f245e7cfa3f6e7b97"
+  },
+  {
+    "sha": "07d2129f9c9b387c238c9a7c2da29b5690bac986",
+    "message": "fix(android): proper change of input interaction mode programmatically (#10434)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2023-11-25T06:54:57+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/07d2129f9c9b387c238c9a7c2da29b5690bac986"
+  },
+  {
+    "sha": "5a4bb7c38cc694a312135e44022d5a4c8dc79d1c",
+    "message": "fix(ios): shadow does not consider z-index (#10433)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2023-11-24T18:04:06+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/5a4bb7c38cc694a312135e44022d5a4c8dc79d1c"
+  },
+  {
+    "sha": "9fae9c428185ed2f99b3710e3fe16cf060bc072b",
+    "message": "fix(ios): ScrollView with listeners removed scroll delegate (#10432)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2023-11-22T18:06:56+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/9fae9c428185ed2f99b3710e3fe16cf060bc072b"
+  },
+  {
+    "sha": "2cf166da5974083d1f1431624a4ff06ad648913b",
+    "message": "fix(ios): font variation settings not applied to labels (#10429)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2023-11-22T16:38:10+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/2cf166da5974083d1f1431624a4ff06ad648913b"
+  },
+  {
+    "sha": "67440095f4fafd68da528e9a88e6a42a86136d9c",
+    "message": "fix(css): box-shadow none handling (#10445)\n\ncloses https://github.com/NativeScript/NativeScript/issues/10403",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2023-11-19T23:30:07+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/67440095f4fafd68da528e9a88e6a42a86136d9c"
+  },
+  {
+    "sha": "5b9d861fa373391a559bfc6cd15c6c398828a73b",
+    "message": "chore: 8.6.2 next",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2023-11-02T20:50:25+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/5b9d861fa373391a559bfc6cd15c6c398828a73b"
+  },
+  {
+    "sha": "aeba78b23815b26c7a4ee63dc262711034e7d578",
+    "message": "release: @nativescript/core 8.6.1",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2023-11-02T20:49:39+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/aeba78b23815b26c7a4ee63dc262711034e7d578"
+  },
+  {
+    "sha": "d70b48bbe9c42044204e6887b18f95f628656d69",
+    "message": "fix(css): prevent shorthand parse error on 'unset' and 'inset' (#10424)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2023-11-02T20:40:57+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/d70b48bbe9c42044204e6887b18f95f628656d69"
+  },
+  {
+    "sha": "08478556a9e39af9b1524c12e9e330d0a8aae9c7",
+    "message": "fix(core): font variation settings parser invalid axis (#10427)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2023-11-02T20:39:52+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/08478556a9e39af9b1524c12e9e330d0a8aae9c7"
+  },
+  {
+    "sha": "f6fda986108f2169afc22f85939f05ddfd6922d8",
+    "message": "chore: 8.6.1 next (#10420)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2023-10-24T00:51:29+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/f6fda986108f2169afc22f85939f05ddfd6922d8"
+  },
+  {
+    "sha": "756354952c88c00794e586cbb316928b7f9dbbff",
+    "message": "fix(android): prevent rehydration on destroyed dialogs (#10414)",
+    "author": "jcassidyav",
+    "committer": "web-flow",
+    "date": "2023-10-24T00:48:57+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/756354952c88c00794e586cbb316928b7f9dbbff"
+  },
+  {
+    "sha": "e8c093d7a2ca94edd2f5d35ca3725c7a27e74b74",
+    "message": "feat(android): allow shared element transitions to work with ListView/CollectionView/Pager (#10411)",
+    "author": "farfromrefug",
+    "committer": "web-flow",
+    "date": "2023-10-24T00:47:23+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/e8c093d7a2ca94edd2f5d35ca3725c7a27e74b74"
+  },
+  {
+    "sha": "22c21b7e062b851a635d96aede9c936fb8e9749a",
+    "message": "fix(core): page frame reference not unset on native view disposal (#10417)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2023-10-23T02:50:48+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/22c21b7e062b851a635d96aede9c936fb8e9749a"
+  },
+  {
+    "sha": "c78ea79f0f63f49506120aeef3bc603426c155b2",
+    "message": "fix(ios): shadow position after translate transform (#10413)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2023-10-16T22:41:59+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/c78ea79f0f63f49506120aeef3bc603426c155b2"
+  },
+  {
+    "sha": "ee87b52ac323e220b7b154d27a55cbf4cdbd59c4",
+    "message": "fix(ios): add/remove shadow for reusable views (#10409)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2023-10-14T21:25:37+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/ee87b52ac323e220b7b154d27a55cbf4cdbd59c4"
+  },
+  {
+    "sha": "c23695c477dc1363e4f30fb45d3666c5b8101e4f",
+    "message": "fix(core): box-shadow 'none' handling  (#10405)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2023-10-14T21:22:15+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/c23695c477dc1363e4f30fb45d3666c5b8101e4f"
+  },
+  {
+    "sha": "212d086676a3246fd225f346af2ab920634a7643",
+    "message": "fix(ios): property mask on 'undefined' during view disposal (#10404)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2023-10-14T01:58:35+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/212d086676a3246fd225f346af2ab920634a7643"
+  },
+  {
+    "sha": "8129916f9873aed1b59e6f65db087d43fba7a1b0",
+    "message": "release: @nativescript/core 8.6.0",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2023-10-10T18:57:21+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/8129916f9873aed1b59e6f65db087d43fba7a1b0"
+  },
+  {
+    "sha": "a940a48fb6c8e9900a4ea1f6627dab1984ee5177",
+    "message": "release(types): 8.6.1",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2023-10-09T19:32:40+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/a940a48fb6c8e9900a4ea1f6627dab1984ee5177"
+  },
+  {
+    "sha": "1c94254047a87e31194859f7e3671220f1b79f5d",
+    "message": "release: @nativescript/webpack 5.0.18",
+    "author": "rigor789",
+    "committer": "rigor789",
+    "date": "2023-10-09T20:27:34+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/1c94254047a87e31194859f7e3671220f1b79f5d"
+  },
+  {
+    "sha": "e1e8a10e637c8d1021c99bc48ccaabba03b642d1",
+    "message": "style: fix format",
+    "author": "rigor789",
+    "committer": "rigor789",
+    "date": "2023-10-09T20:26:23+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/e1e8a10e637c8d1021c99bc48ccaabba03b642d1"
+  },
+  {
+    "sha": "0b5393d7bff625b57496210325b2f10472484cb7",
+    "message": "fix(webpack): handle single appComponents env flag (#10401)",
+    "author": "azriel46d",
+    "committer": "web-flow",
+    "date": "2023-10-09T20:24:57+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/0b5393d7bff625b57496210325b2f10472484cb7"
+  },
+  {
+    "sha": "d6478237ec4f4d8fa4b457f39bddcc463e90643c",
+    "message": "feat(css): text-stroke support (#10399)\n\ncloses https://github.com/NativeScript/NativeScript/issues/3597\r\ncloses https://github.com/NativeScript/NativeScript/issues/3972",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2023-10-09T19:00:21+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/d6478237ec4f4d8fa4b457f39bddcc463e90643c"
+  },
+  {
+    "sha": "93e24783a12d2f5e966181867930316eebee26d0",
+    "message": "feat(types-android): API Level 34 (#10400)",
+    "author": "triniwiz",
+    "committer": "web-flow",
+    "date": "2023-10-09T06:49:34+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/93e24783a12d2f5e966181867930316eebee26d0"
+  },
+  {
+    "sha": "0a2b2202f311b6f9e67ef5ccd12feb02c6f4311a",
+    "message": "fix(testing): e2e flag no longer needed, testID is now applicable in dev or prod builds (#10396)\n\n- you can now test on development or production with testID set\r\n- for android, this changes testID to use resource id instead of content description\r\n- you no longer need to pass `--env.e2e`. e2e is simply usable if testID is set\r\n- the `testID` property will also set `accessibilityIdentifier` and `accessibilityIdentifier` property will set `testID` only if there is a `testID` already set",
+    "author": "canmertc",
+    "committer": "web-flow",
+    "date": "2023-10-04T15:49:26+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/0a2b2202f311b6f9e67ef5ccd12feb02c6f4311a"
+  },
+  {
+    "sha": "757af1430e1a503f921fab17adacb56149225668",
+    "message": "release(webpack): 5.0.18-next.0",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2023-10-03T22:00:37+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/757af1430e1a503f921fab17adacb56149225668"
+  },
+  {
+    "sha": "9160b3fbbe29bf930ae065fa1cc6e24e58595327",
+    "message": "chore: readme",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2023-10-02T02:26:57+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/9160b3fbbe29bf930ae065fa1cc6e24e58595327"
+  },
+  {
+    "sha": "c1f52b989edf073b8642cb8f895dac539c030214",
+    "message": "chore: 8.6.0 next",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2023-09-29T01:26:39+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/c1f52b989edf073b8642cb8f895dac539c030214"
+  },
+  {
+    "sha": "bbede5d795ab642d29ed8798053b9c1fe76f5016",
+    "message": "feat(visionos): Vision Pro support (#10392)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2023-09-29T00:55:40+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/bbede5d795ab642d29ed8798053b9c1fe76f5016"
+  },
+  {
+    "sha": "ff66b1bb8e37b924e7aff0b960d432024cfa0d66",
+    "message": "fix(android): outline path is only supported on api >=33 (#10389)\n\nOutline path is only supported on api >=33 but we can still get it to work for uniform border radius.",
+    "author": "farfromrefug",
+    "committer": "web-flow",
+    "date": "2023-09-28T02:07:51+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/ff66b1bb8e37b924e7aff0b960d432024cfa0d66"
+  },
+  {
+    "sha": "b6a52505115a1a22ead62ae96c98d8a16b83cedd",
+    "message": "feat: leading support for debounce (#10388)",
+    "author": "farfromrefug",
+    "committer": "web-flow",
+    "date": "2023-09-28T02:06:36+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/b6a52505115a1a22ead62ae96c98d8a16b83cedd"
+  },
+  {
+    "sha": "6d44c2d6e04664076308e74716a0589373357409",
+    "message": "fix(android): `Utils.dismissKeyboard()` not working with modal (#10375)",
+    "author": "vallemar",
+    "committer": "web-flow",
+    "date": "2023-09-28T02:04:42+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/6d44c2d6e04664076308e74716a0589373357409"
+  },
+  {
+    "sha": "6f599fef1cae75103769993069f48c2a67a9095f",
+    "message": "perf(core): cache default view paddings on android (#10390)",
+    "author": "ammarahm-ed",
+    "committer": "web-flow",
+    "date": "2023-09-28T01:00:46+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/6f599fef1cae75103769993069f48c2a67a9095f"
+  },
+  {
+    "sha": "a4bfbdaaa9f0438fd92e7bebcac63e839180f1b6",
+    "message": "perf(android): batch setupAccessibleView calls to improve TTI (#10391)",
+    "author": "ammarahm-ed",
+    "committer": "web-flow",
+    "date": "2023-09-28T00:57:17+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/a4bfbdaaa9f0438fd92e7bebcac63e839180f1b6"
+  },
+  {
+    "sha": "2cb26c2231e8dfcce657b6f63359d24a8c7217ed",
+    "message": "fix(webpack): set keep_quoted_props: true in TerserOptions (#10382)",
+    "author": "rigor789",
+    "committer": "web-flow",
+    "date": "2023-09-14T14:40:11+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/2cb26c2231e8dfcce657b6f63359d24a8c7217ed"
+  },
+  {
+    "sha": "7c2938d2ac085834f7a475b31966977624b61638",
+    "message": "chore: TypeScript 5.2 with Nx 16.8.1 (#10380)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2023-09-09T15:55:39+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/7c2938d2ac085834f7a475b31966977624b61638"
+  },
+  {
+    "sha": "f54ebbb2bfc433afbf8479e9b044d18b4d6e1fbb",
+    "message": "fix(ios): Shadow layer origin point update (#10376)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2023-09-07T13:39:42+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/f54ebbb2bfc433afbf8479e9b044d18b4d6e1fbb"
+  },
+  {
+    "sha": "39eed526c1f63db75273f00811b9aae6d6c3912b",
+    "message": "feat(ios): improved shadow handling with background UI rework (#10374)\n\nBREAKING CHANGES: \r\n\r\n`CSSShadow` was renamed into `ShadowCSSValues`",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2023-09-06T15:17:29+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/39eed526c1f63db75273f00811b9aae6d6c3912b"
+  },
+  {
+    "sha": "a959a797df46d47ddf3bfa4514948a97f67758ef",
+    "message": "feat(ios): addDelegateHandler to add App Delegate handlers (#10371)",
+    "author": "rigor789",
+    "committer": "web-flow",
+    "date": "2023-09-02T03:37:31+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/a959a797df46d47ddf3bfa4514948a97f67758ef"
+  },
+  {
+    "sha": "8d25d251cd1c311d3f73e526bf2fd4ee0b2be0b8",
+    "message": "feat(css): support for text-overflow (#10369)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2023-08-27T22:32:09+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/8d25d251cd1c311d3f73e526bf2fd4ee0b2be0b8"
+  },
+  {
+    "sha": "e4fe276bed1561192091b6ce7415643a48d65e87",
+    "message": "fix(core): Scroll listener register failure after unregister (#10368)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2023-08-25T22:23:17+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/e4fe276bed1561192091b6ce7415643a48d65e87"
+  },
+  {
+    "sha": "f5f4666e0415c995c66c6615d10e82c56f7861ca",
+    "message": "fix: class name typo (#10364)",
+    "author": "0o001",
+    "committer": "web-flow",
+    "date": "2023-08-25T22:22:00+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/f5f4666e0415c995c66c6615d10e82c56f7861ca"
+  },
+  {
+    "sha": "fc172b3ea8cddc794eb0866e3e41ff0d1f0cc45e",
+    "message": "feat(types-ios): iOS 17 SDK (#10304)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2023-08-11T14:10:07+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/fc172b3ea8cddc794eb0866e3e41ff0d1f0cc45e"
+  },
+  {
+    "sha": "d3a0f2c9a6711cead60bc66e3e416a69f634bd92",
+    "message": "chore: TypeScript 5.1 with Nx 16.6 migrations (#10338)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2023-08-11T14:09:32+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/d3a0f2c9a6711cead60bc66e3e416a69f634bd92"
+  },
+  {
+    "sha": "7a353eca1481fc8ca3c23f36250aa2300011c89d",
+    "message": "release: @nativescript/webpack 5.0.17",
+    "author": "rigor789",
+    "committer": "rigor789",
+    "date": "2023-08-03T20:44:28+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/7a353eca1481fc8ca3c23f36250aa2300011c89d"
+  },
+  {
+    "sha": "3325b3ec0ba506f475d49ac585ab2c1f3f0177ce",
+    "message": "feat(webpack): place hidden sourceMaps in platforms folder (#10352)",
+    "author": "rigor789",
+    "committer": "web-flow",
+    "date": "2023-08-03T20:40:42+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/3325b3ec0ba506f475d49ac585ab2c1f3f0177ce"
+  },
+  {
+    "sha": "0efb84ff44e9575cb828a4ed0e1693e493d7b587",
+    "message": "fix(webpack): force experimentalDecorators on NativeClass (#10356)",
+    "author": "edusperoni",
+    "committer": "web-flow",
+    "date": "2023-08-03T20:08:12+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/0efb84ff44e9575cb828a4ed0e1693e493d7b587"
+  },
+  {
+    "sha": "74e68145a2b8fe74cc07ed1c2bd1dbe9219b50f6",
+    "message": "fix(css): prevent duplicate system classes (#10355)",
+    "author": "farfromrefug",
+    "committer": "web-flow",
+    "date": "2023-08-02T03:55:39+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/74e68145a2b8fe74cc07ed1c2bd1dbe9219b50f6"
+  },
+  {
+    "sha": "9f715c0c5f8f01dcb3cd2e18d0e18b42349abad2",
+    "message": "feat(shared-transition): pageOut option for more dynamic page animations (#10350)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2023-07-27T01:12:49+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/9f715c0c5f8f01dcb3cd2e18d0e18b42349abad2"
+  },
+  {
+    "sha": "b93cb99479683f03fa4d8267fde9681513b8f1e4",
+    "message": "chore: bump next",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2023-07-24T16:15:01+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/b93cb99479683f03fa4d8267fde9681513b8f1e4"
+  },
+  {
+    "sha": "af5b2f6225ac6a08d369311a4a300be77b3a3250",
+    "message": "release: @nativescript/core 8.5.7",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2023-07-24T16:14:30+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/af5b2f6225ac6a08d369311a4a300be77b3a3250"
+  },
+  {
+    "sha": "2e732ae79fb5194f8a2b217699a996c1bd5449b8",
+    "message": "fix(core): fix Page event overload resolution (#10347)",
+    "author": "jcassidyav",
+    "committer": "web-flow",
+    "date": "2023-07-24T02:48:13+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/2e732ae79fb5194f8a2b217699a996c1bd5449b8"
+  },
+  {
+    "sha": "bd8e1b8e79f95335d4e813a6ab283b43e1a8d6e0",
+    "message": "fix(application): explicitly pass rootView to initRootView  (#10345)\n\nfixes occasional crashes when resuming the app.",
+    "author": "jcassidyav",
+    "committer": "web-flow",
+    "date": "2023-07-18T15:47:50+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/bd8e1b8e79f95335d4e813a6ab283b43e1a8d6e0"
+  },
+  {
+    "sha": "6effd554f2295a557886a7cc2b9edaf2465043f9",
+    "message": "fix(datepicker): max, min and date value binding handling (#10343)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2023-07-17T19:19:20+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/6effd554f2295a557886a7cc2b9edaf2465043f9"
+  },
+  {
+    "sha": "08049340b5ed18bdc8b9c3432e24106eddd17fe3",
+    "message": "fix(application): restore AndroidApplication.on etc. (#10336)",
+    "author": "rigor789",
+    "committer": "web-flow",
+    "date": "2023-07-10T07:45:12+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/08049340b5ed18bdc8b9c3432e24106eddd17fe3"
+  },
+  {
+    "sha": "5359153a117e7efe93f433ac375b1495f7d29958",
+    "message": "fix(application): wrap native classes in initialisers (#10335)\n\nfixes: #10334",
+    "author": "rigor789",
+    "committer": "web-flow",
+    "date": "2023-07-10T07:44:45+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/5359153a117e7efe93f433ac375b1495f7d29958"
+  },
+  {
+    "sha": "a7d99be025199d96cc9c6dc2f0d00a9d7f0bc1b0",
+    "message": "chore: bump next",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2023-06-23T18:54:58+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/a7d99be025199d96cc9c6dc2f0d00a9d7f0bc1b0"
+  },
+  {
+    "sha": "6ff8506b167cc90e7b2b0a171839d6a1dcae2f79",
+    "message": "release: @nativescript/core 8.5.7",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2023-06-23T18:53:55+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/6ff8506b167cc90e7b2b0a171839d6a1dcae2f79"
+  },
+  {
+    "sha": "09037196d83ef610d8d8d4616a293545e2b4b24d",
+    "message": "fix: trigger css update when setting root classes (#10328)\n\nCo-authored-by: Nathan Walker <walkerrunpdx@gmail.com>",
+    "author": "rigor789",
+    "committer": "web-flow",
+    "date": "2023-06-23T16:20:10+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/09037196d83ef610d8d8d4616a293545e2b4b24d"
+  },
+  {
+    "sha": "fce2e88cbabd4b55b3c7e4c62b109bdfe46c165c",
+    "message": "fix(Connectivity): androidApp is not defined on SDK <28 (#10324)\n\nfixes #10323\r\n\r\nCo-authored-by: Nathan Walker <walkerrunpdx@gmail.com>",
+    "author": "rigor789",
+    "committer": "web-flow",
+    "date": "2023-06-23T16:18:51+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/fce2e88cbabd4b55b3c7e4c62b109bdfe46c165c"
+  },
+  {
+    "sha": "029ed4fe5d724e6a21dbb35d4683ad8290777c99",
+    "message": "fix(Application): getNativeApplication wrong ActivityThread (#10326)\n\nfixes #10325",
+    "author": "rigor789",
+    "committer": "web-flow",
+    "date": "2023-06-23T16:16:54+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/029ed4fe5d724e6a21dbb35d4683ad8290777c99"
+  },
+  {
+    "sha": "ed0989d96e20db3894e3444d8485be8467801f12",
+    "message": "chore: bump next",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2023-06-22T19:58:05+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/ed0989d96e20db3894e3444d8485be8467801f12"
+  },
+  {
+    "sha": "71f2bc017de4de73965649fa4282ccb93fbd60af",
+    "message": "release: @nativescript/core 8.5.6",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2023-06-22T19:57:40+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/71f2bc017de4de73965649fa4282ccb93fbd60af"
+  },
+  {
+    "sha": "c27843024050115c3ee058828ed6f404d513c07a",
+    "message": "fix(core): unhandled error typings (#10320)\n\nNativeScriptError type def used to come from packages/core/global-types.d.ts now comes from packages/core/application/application-interfaces.ts, so fixed there now.",
+    "author": "jcassidyav",
+    "committer": "web-flow",
+    "date": "2023-06-22T19:19:56+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/c27843024050115c3ee058828ed6f404d513c07a"
+  },
+  {
+    "sha": "0873894a27cc2785c9b1db189d63e2cd2e2c60f7",
+    "message": "fix: early access to context and packageName (#10321)",
+    "author": "rigor789",
+    "committer": "web-flow",
+    "date": "2023-06-22T18:46:08+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/0873894a27cc2785c9b1db189d63e2cd2e2c60f7"
+  },
+  {
+    "sha": "4917bffa030340ab70658de4d337c35c019d9a48",
+    "message": "release: @nativescript/webpack 5.0.16",
+    "author": "rigor789",
+    "committer": "rigor789",
+    "date": "2023-06-21T14:27:17+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/4917bffa030340ab70658de4d337c35c019d9a48"
+  },
+  {
+    "sha": "dd10bfccc2c41eb27b22dff6f7c63a92eae0f041",
+    "message": "feat(webpack): angular 16.1 support (#10317)",
+    "author": "edusperoni",
+    "committer": "web-flow",
+    "date": "2023-06-21T14:24:41+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/dd10bfccc2c41eb27b22dff6f7c63a92eae0f041"
+  },
+  {
+    "sha": "42d22a2aa54b29d1264a07d71526df9db9b98d75",
+    "message": "chore: bump next",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2023-06-19T21:33:14+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/42d22a2aa54b29d1264a07d71526df9db9b98d75"
+  },
+  {
+    "sha": "78e86528242587f47c1a6396043e18a9066df4a2",
+    "message": "release: @nativescript/core 8.5.5",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2023-06-19T21:30:36+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/78e86528242587f47c1a6396043e18a9066df4a2"
+  },
+  {
+    "sha": "61a4f72db783cf0c65aa5abd109d074f4c15d5f6",
+    "message": "chore: bump next",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2023-06-19T20:55:57+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/61a4f72db783cf0c65aa5abd109d074f4c15d5f6"
+  },
+  {
+    "sha": "685d61cf54c0fabb959edf5f5dcc01dec304005d",
+    "message": "fix(animation): css keyframes",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2023-06-19T20:55:40+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/685d61cf54c0fabb959edf5f5dcc01dec304005d"
+  },
+  {
+    "sha": "7f09b925bd093e7970e183f39dc73f3c32e9e466",
+    "message": "fix(Application): orientation & systemAppearance root classes",
+    "author": "rigor789",
+    "committer": "rigor789",
+    "date": "2023-06-19T19:43:08+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/7f09b925bd093e7970e183f39dc73f3c32e9e466"
+  },
+  {
+    "sha": "4424645abb9ec4ae8a9cf1b84553b755457cfc6a",
+    "message": "release: @nativescript/core 8.5.4",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2023-06-17T17:24:57+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/4424645abb9ec4ae8a9cf1b84553b755457cfc6a"
+  },
+  {
+    "sha": "77f252e5516f48460f019998292f55ed19dc438c",
+    "message": "fix(android): improve content uri handling (#10316)",
+    "author": "triniwiz",
+    "committer": "web-flow",
+    "date": "2023-06-17T17:14:28+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/77f252e5516f48460f019998292f55ed19dc438c"
+  },
+  {
+    "sha": "0401b09a43b3776e0a533e737b1aa49cafbe7961",
+    "message": "fix: ensure Application instance initialized early (#10315)",
+    "author": "rigor789",
+    "committer": "web-flow",
+    "date": "2023-06-15T17:30:13+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/0401b09a43b3776e0a533e737b1aa49cafbe7961"
+  },
+  {
+    "sha": "e430555cb24650ff1500867fefb86928d148d7f7",
+    "message": "fix(Application): inBackground handling & missing `once` (#10307)",
+    "author": "rigor789",
+    "committer": "web-flow",
+    "date": "2023-06-14T20:09:41+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/e430555cb24650ff1500867fefb86928d148d7f7"
+  },
+  {
+    "sha": "b50812f724bd41d1327aac1f2414d6ad53cf93ad",
+    "message": "chore: cleanup readme",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2023-06-14T20:08:36+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/b50812f724bd41d1327aac1f2414d6ad53cf93ad"
+  },
+  {
+    "sha": "6f87dbcd6cbd01d4c9a2e6252b128b9bfe0ab770",
+    "message": "chore: add license scan report and status (#10313)\n\nSigned off by: fossabot <badges@fossa.com>",
+    "author": "fossabot",
+    "committer": "web-flow",
+    "date": "2023-06-13T20:28:07+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/6f87dbcd6cbd01d4c9a2e6252b128b9bfe0ab770"
+  },
+  {
+    "sha": "6ebe7e867373edecd82afd3e93bb86190f4d3aa6",
+    "message": "chore: readme and bump next",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2023-06-13T18:57:48+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/6ebe7e867373edecd82afd3e93bb86190f4d3aa6"
+  },
+  {
+    "sha": "25cc49d4f491dabd4aede8c1ca8a6f0e0b4955e8",
+    "message": "fix(shared-transition): race condition with interactive updates (#10312)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2023-06-13T17:13:33+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/25cc49d4f491dabd4aede8c1ca8a6f0e0b4955e8"
+  },
+  {
+    "sha": "ab5fa941bc93d4ac5e917b5e4b8de29ba7f435fc",
+    "message": "refactor: Application barrel changes without breaking changes (#10311)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2023-06-13T16:29:39+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/ab5fa941bc93d4ac5e917b5e4b8de29ba7f435fc"
+  },
+  {
+    "sha": "0956cb0f919bc385664559c269c56892f3cd1b4e",
+    "message": "fix(shared-transitions): layer opacity set back to original on next tick (#10310)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2023-06-13T03:44:15+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/0956cb0f919bc385664559c269c56892f3cd1b4e"
+  },
+  {
+    "sha": "622f3659d8f531c35f790421a70cd927e4a52600",
+    "message": "fix(animation): avoid uncaught reject on cancel (#10309)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2023-06-13T02:54:00+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/622f3659d8f531c35f790421a70cd927e4a52600"
+  },
+  {
+    "sha": "109dad13ade355f1ccfe41364ca2c2ba29474af8",
+    "message": "release: @nativescript/webpack 5.0.15",
+    "author": "rigor789",
+    "committer": "rigor789",
+    "date": "2023-06-06T14:56:30+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/109dad13ade355f1ccfe41364ca2c2ba29474af8"
+  },
+  {
+    "sha": "9627a80f276521de5a86665e52077ff9aee02b09",
+    "message": "fix(webpack): angular 16 build with terser (#10302)",
+    "author": "edusperoni",
+    "committer": "web-flow",
+    "date": "2023-06-06T14:54:25+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/9627a80f276521de5a86665e52077ff9aee02b09"
+  },
+  {
+    "sha": "f64355ba7a53cddf7c0a147ea7678f0fe6de6fba",
+    "message": "refactor: improved core barrel exports and Application class (#10286)\n\nBREAKING CHANGES:\r\n\r\n`Application.orientation` is no longer a function.\r\n\r\nMigration: Remove `()` from the `Application.orientation()` call:\r\n```diff\r\nimport { Application } from \"@nativescript/core\";\r\n\r\n-console.log(Application.orientation());\r\n+console.log(Application.orientation);\r\n```\r\n\r\n\r\n`Application.systemAppearance` is no longer a function.\r\n\r\nMigration: Remove `()` from the `Application.systemAppearance()` call:\r\n```diff\r\nimport { Application } from \"@nativescript/core\";\r\n\r\n-console.log(Application.systemAppearance());\r\n+console.log(Application.systemAppearance);\r\n```",
+    "author": "rigor789",
+    "committer": "NathanWalker",
+    "date": "2023-05-17T19:02:06+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/f64355ba7a53cddf7c0a147ea7678f0fe6de6fba"
+  },
+  {
+    "sha": "963d0243de8b230a57da4ce0e0f7a742ac61901d",
+    "message": "fix(ios): prevent usage of viewControllers that are being dismissed (#10291)",
+    "author": "mukaschultze",
+    "committer": "web-flow",
+    "date": "2023-05-16T03:18:29+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/963d0243de8b230a57da4ce0e0f7a742ac61901d"
+  },
+  {
+    "sha": "874f6b6e65f79cd2723f5dcad405905381b122cb",
+    "message": "fix(root-layout): check type for translate and scale values (#10288)",
+    "author": "shiv19",
+    "committer": "web-flow",
+    "date": "2023-05-11T02:14:52+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/874f6b6e65f79cd2723f5dcad405905381b122cb"
+  },
+  {
+    "sha": "204e876866c5e8af8b9e24ca68e50ff80442b918",
+    "message": "feat(types-ios): iOS 16.4 types (#10287)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2023-05-10T15:28:42+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/204e876866c5e8af8b9e24ca68e50ff80442b918"
+  },
+  {
+    "sha": "ab32aeaaa3715e5178f349646f14a632c771ce61",
+    "message": "feat(file-system): append, appendText & createFile (#10285)",
+    "author": "triniwiz",
+    "committer": "web-flow",
+    "date": "2023-05-05T03:45:01+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/ab32aeaaa3715e5178f349646f14a632c771ce61"
+  },
+  {
+    "sha": "7bb0918e08e4925e9ed08f26a7b27666e41dfec9",
+    "message": "release: @nativescript/core 8.5.3",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2023-05-04T01:51:48+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/7bb0918e08e4925e9ed08f26a7b27666e41dfec9"
+  },
+  {
+    "sha": "b7d02c9c8616035674a0002754ce89408ba785a8",
+    "message": "perf: faster nativeView accessors (#10279)\n\n`this.nativeViewProtected` is faster than `this.ios`\r\n\r\nCo-authored-by: Nathan Walker <walkerrunpdx@gmail.com>",
+    "author": "farfromrefug",
+    "committer": "web-flow",
+    "date": "2023-05-01T21:56:13+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/b7d02c9c8616035674a0002754ce89408ba785a8"
+  },
+  {
+    "sha": "a14becdc6af723d6c1d30c35af3074f79ae2da0b",
+    "message": "fix(ios): FormattedString and Span a11y font scale (#10281)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2023-05-01T19:29:36+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/a14becdc6af723d6c1d30c35af3074f79ae2da0b"
+  },
+  {
+    "sha": "b8a548f009354248a49236b2f7635c38f10b6247",
+    "message": "fix(shared-transition): iOS snapshot opacity (#10278)",
+    "author": "rigor789",
+    "committer": "web-flow",
+    "date": "2023-04-26T18:17:39+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/b8a548f009354248a49236b2f7635c38f10b6247"
+  },
+  {
+    "sha": "f24ac1d7131b5a97433e33612985a65b0085c9d2",
+    "message": "release: @nativescript/core 8.5.2",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2023-04-25T18:34:08+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/f24ac1d7131b5a97433e33612985a65b0085c9d2"
+  },
+  {
+    "sha": "18bba2bc11743b8927109e6f01a9cc30e50e95a4",
+    "message": "feat(file-system): allow copy when opening a File (#10274)\n\n* feat: add copy file to file-system\r\n\r\n* feat(file-system): allow temp copy of files opened with File.fromPath\r\n\r\n* chore: remove log\r\n\r\n* chore: remove log\r\n\r\n* fix: only copy if true\r\n\r\n---------\r\n\r\nCo-authored-by: Nathan Walker <walkerrunpdx@gmail.com>",
+    "author": "triniwiz",
+    "committer": "web-flow",
+    "date": "2023-04-25T04:30:28+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/18bba2bc11743b8927109e6f01a9cc30e50e95a4"
+  },
+  {
+    "sha": "4551da075b074f4c67da52f5279e2823169731ec",
+    "message": "fix(ios): resilience to nativeView access under edge cases (#10276)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2023-04-24T20:45:31+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/4551da075b074f4c67da52f5279e2823169731ec"
+  },
+  {
+    "sha": "c63a50a19627159ca13c513fb8026f42f7c5918e",
+    "message": "feat(file): copy sync and async support (#10273)",
+    "author": "triniwiz",
+    "committer": "web-flow",
+    "date": "2023-04-22T03:36:01+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/c63a50a19627159ca13c513fb8026f42f7c5918e"
+  },
+  {
+    "sha": "1b17e23bb67c6563c862b944a18fe4ab109e2644",
+    "message": "release: @nativescript/core 8.5.1",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2023-04-17T17:00:53+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/1b17e23bb67c6563c862b944a18fe4ab109e2644"
+  },
+  {
+    "sha": "71c42f3a194ecda5130e74f19f9494afc66953d8",
+    "message": "revert: \"fix(core/platform): fixed types for sdkVersion and osVersion\" (#10270)\n\nRevert \"fix(core): sdkVersion and osVersion type adjustments (#10269)\"\r\n\r\nThis reverts commit f8edee43a0b28f523d510c6dd7d54015a0bc7e10.",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2023-04-17T16:42:15+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/71c42f3a194ecda5130e74f19f9494afc66953d8"
+  },
+  {
+    "sha": "f4b2722bf4259a6a7f0000b54c2d32712ab39117",
+    "message": "feat(transitions): support zIndex on ios shared elements + support page props on android (#10261)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2023-04-17T15:54:09+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/f4b2722bf4259a6a7f0000b54c2d32712ab39117"
+  },
+  {
+    "sha": "f8edee43a0b28f523d510c6dd7d54015a0bc7e10",
+    "message": "fix(core): sdkVersion and osVersion type adjustments (#10269)\n\n- These two return a number in Android (can't test iOS). Adding this fix would make expressions such as `Device.sdkVersion >= 23` possible without the need to add `@ts-ignore` before\r\n\r\n- Updated JSDoc to reflect Android behavior",
+    "author": "guillemc23",
+    "committer": "web-flow",
+    "date": "2023-04-17T15:51:24+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/f8edee43a0b28f523d510c6dd7d54015a0bc7e10"
+  },
+  {
+    "sha": "0a2f002b57a9d1c0950534e8a90d0dc628dc3d31",
+    "message": "fix(core): unhandled error typings (#10268)",
+    "author": "jcassidyav",
+    "committer": "web-flow",
+    "date": "2023-04-13T23:49:01+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/0a2f002b57a9d1c0950534e8a90d0dc628dc3d31"
+  },
+  {
+    "sha": "b3abc5f5ae91d718995a366c13499dc98369d0ee",
+    "message": "feat(text): valueFormatter for easy and flexible input auto-formatting (#10264)\n\nhttps://github.com/NativeScript/NativeScript/issues/10249",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2023-04-12T15:45:21+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/b3abc5f5ae91d718995a366c13499dc98369d0ee"
+  },
+  {
+    "sha": "f54966707d97191e9658ac49c5d8570f87c1c1c5",
+    "message": "fix(core): improve strong type src of Image (#10265)",
+    "author": "vallemar",
+    "committer": "web-flow",
+    "date": "2023-04-11T05:59:57+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/f54966707d97191e9658ac49c5d8570f87c1c1c5"
+  },
+  {
+    "sha": "2b64e179a5ed54fb7d41d7b000be7d386c850c6b",
+    "message": "fix(core): RootLayout view and shade cover should animate in parallel (#10256)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2023-04-06T18:30:52+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/2b64e179a5ed54fb7d41d7b000be7d386c850c6b"
+  },
+  {
+    "sha": "7aaa1d899dc786ccd6e9e73a4bd94674ddeba12e",
+    "message": "feat(ios): new a11y properties for managing font scale (#10260)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2023-04-05T23:20:15+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/7aaa1d899dc786ccd6e9e73a4bd94674ddeba12e"
+  },
+  {
+    "sha": "2f9e5c0b846366d960177f7edbb961843bc43b5a",
+    "message": "ci: use python3",
+    "author": "rigor789",
+    "committer": "web-flow",
+    "date": "2023-04-04T19:57:19+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/2f9e5c0b846366d960177f7edbb961843bc43b5a"
+  },
+  {
+    "sha": "2fe1bc3de737ef5eaccd0be63207226a7055646c",
+    "message": "release: @nativescript/core 8.5.0",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2023-03-28T18:29:31+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/2fe1bc3de737ef5eaccd0be63207226a7055646c"
+  },
+  {
+    "sha": "59369fbc196a175570c5b731855707261b158e5c",
+    "message": "feat(core): Shared Element Transitions (#10022)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2023-03-28T18:04:29+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/59369fbc196a175570c5b731855707261b158e5c"
+  },
+  {
+    "sha": "a11d577a14d9274e8a7f2eb9b917076e2b47541b",
+    "message": "revert: \"perf: reduce amount of layout calls and debounce layouts when needed (#10164)\"\n\nThis reverts commit 8b721c149689acb5eec4e033002b2869ded529cd.",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2023-03-28T17:44:21+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/a11d577a14d9274e8a7f2eb9b917076e2b47541b"
+  },
+  {
+    "sha": "8da1ca910a4d7ab39d0af4b52c58fcd82b8393f6",
+    "message": "revert: \"chore: ios relayout condition cleanup (#10241)\"\n\nThis reverts commit 7eaafa519e8fa3579a92fc3ca9f2310182e5eb34.",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2023-03-28T17:43:31+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/8da1ca910a4d7ab39d0af4b52c58fcd82b8393f6"
+  },
+  {
+    "sha": "318fb361754b500754c1840c2ee64c13227de6e5",
+    "message": "feat(ios): types for latest 16.2 sdk (#10253)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2023-03-28T17:16:55+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/318fb361754b500754c1840c2ee64c13227de6e5"
+  },
+  {
+    "sha": "02f106a617035ca0ccff4a9ea3a7278c67da2da1",
+    "message": "release: @nativescript/webpack 5.0.14",
+    "author": "rigor789",
+    "committer": "rigor789",
+    "date": "2023-03-28T16:36:37+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/02f106a617035ca0ccff4a9ea3a7278c67da2da1"
+  },
+  {
+    "sha": "ebb827fb8e4cf2ebc82ca66bea386ddc654711f7",
+    "message": "feat(webpack): support tsconfig.app.json when present (#10221)",
+    "author": "rigor789",
+    "committer": "web-flow",
+    "date": "2023-03-28T14:17:51+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/ebb827fb8e4cf2ebc82ca66bea386ddc654711f7"
+  },
+  {
+    "sha": "605998455595a2d35b7f0f73b2cde08c0516361c",
+    "message": "fix(webpack): notify CLI even if there are compilation errors (#10141)",
+    "author": "rigor789",
+    "committer": "web-flow",
+    "date": "2023-03-28T13:35:46+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/605998455595a2d35b7f0f73b2cde08c0516361c"
+  },
+  {
+    "sha": "671603ab4b88bd554a34590d3905b35c99e5d049",
+    "message": "test: a11y scale (#10251)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2023-03-27T22:12:38+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/671603ab4b88bd554a34590d3905b35c99e5d049"
+  },
+  {
+    "sha": "09832ad7ab12c95f3b32184f1bb8e60183fb2342",
+    "message": "feat(ios): Swift Package Manager support in config (#10252)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2023-03-27T22:07:48+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/09832ad7ab12c95f3b32184f1bb8e60183fb2342"
+  },
+  {
+    "sha": "2f4c3182767a3b33af413be78314bceb8c7cce93",
+    "message": "fix: global declarations fix (#10247)",
+    "author": "farfromrefug",
+    "committer": "web-flow",
+    "date": "2023-03-23T17:55:38+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/2f4c3182767a3b33af413be78314bceb8c7cce93"
+  },
+  {
+    "sha": "7edd21a688f574fb0b008577bc6287faa6a4d2c6",
+    "message": "fix(android): dialogs activity usage (#10246)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2023-03-23T01:20:01+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/7edd21a688f574fb0b008577bc6287faa6a4d2c6"
+  },
+  {
+    "sha": "95f3772e77bdfcc6c78ad7365a6c376bdbe01482",
+    "message": "fix(ios): support for a11y font scale (#10207)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2023-03-22T22:13:46+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/95f3772e77bdfcc6c78ad7365a6c376bdbe01482"
+  },
+  {
+    "sha": "ab436dbfe67f4750c77230527154858faaf9da6c",
+    "message": "fix(core): CSS animation parsing (#10245)",
+    "author": "rigor789",
+    "committer": "web-flow",
+    "date": "2023-03-22T21:16:15+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/ab436dbfe67f4750c77230527154858faaf9da6c"
+  },
+  {
+    "sha": "5f96ffe7d99016811e1dce575a37c83400b80fe1",
+    "message": "test: fix safe area tests on iOS (#10240)",
+    "author": "edusperoni",
+    "committer": "web-flow",
+    "date": "2023-03-22T15:14:21+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/5f96ffe7d99016811e1dce575a37c83400b80fe1"
+  },
+  {
+    "sha": "e560cb1374c0f3fa54a5b51b04b5073618603bcb",
+    "message": "fix(core): improved handling for unsupported '!important' css rule (#10243)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2023-03-22T15:13:35+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/e560cb1374c0f3fa54a5b51b04b5073618603bcb"
+  },
+  {
+    "sha": "ea457584639367763dd0227bb856976db8b99813",
+    "message": "fix(android): box shadow and border radius white border resolution (#10125)",
+    "author": "vallemar",
+    "committer": "web-flow",
+    "date": "2023-03-17T23:02:14+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/ea457584639367763dd0227bb856976db8b99813"
+  },
+  {
+    "sha": "7eaafa519e8fa3579a92fc3ca9f2310182e5eb34",
+    "message": "chore: ios relayout condition cleanup (#10241)",
+    "author": "edusperoni",
+    "committer": "web-flow",
+    "date": "2023-03-17T19:10:13+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/7eaafa519e8fa3579a92fc3ca9f2310182e5eb34"
+  },
+  {
+    "sha": "8b721c149689acb5eec4e033002b2869ded529cd",
+    "message": "perf: reduce amount of layout calls and debounce layouts when needed (#10164)",
+    "author": "edusperoni",
+    "committer": "web-flow",
+    "date": "2023-03-17T17:07:22+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/8b721c149689acb5eec4e033002b2869ded529cd"
+  },
+  {
+    "sha": "9ed3c9b256e054b6ad482a16db9d6974e3b1435f",
+    "message": "fix(ios): guard against no nativeView in createBackgroundUIColor (#10229)",
+    "author": "rigor789",
+    "committer": "web-flow",
+    "date": "2023-03-17T15:27:30+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/9ed3c9b256e054b6ad482a16db9d6974e3b1435f"
+  },
+  {
+    "sha": "0173769badf704a61c7d8b2fe9902496e6e73785",
+    "message": "feat(files): read & write using js buffers (#10093)",
+    "author": "triniwiz",
+    "committer": "web-flow",
+    "date": "2023-03-17T02:19:36+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/0173769badf704a61c7d8b2fe9902496e6e73785"
+  },
+  {
+    "sha": "89fc2498800ea26f3896094847e8e14dca1f6db1",
+    "message": "fix(android): path must be convex (#10238)\n\ncloses: #10235",
+    "author": "triniwiz",
+    "committer": "web-flow",
+    "date": "2023-03-16T19:33:00+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/89fc2498800ea26f3896094847e8e14dca1f6db1"
+  },
+  {
+    "sha": "a23c8bda31eeeaa73ee04874ccd73fcf3eb2b2dd",
+    "message": "fix(android): Label now defaults to vertical-align middle (#10233)\n\ncloses https://github.com/NativeScript/NativeScript/issues/3829\r\nhttps://github.com/NativeScript/NativeScript/issues/5977\r\nhttps://github.com/NativeScript/NativeScript/pull/8216",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2023-03-13T16:32:29+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/a23c8bda31eeeaa73ee04874ccd73fcf3eb2b2dd"
+  },
+  {
+    "sha": "a19568c0d08a142277f75cce2a3a30732d9bb032",
+    "message": "fix(core): RootLayout shade cover asynchronous execution (#10228)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2023-03-10T04:57:15+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/a19568c0d08a142277f75cce2a3a30732d9bb032"
+  },
+  {
+    "sha": "6779cdcb554f4374536a930563a7242d3364726a",
+    "message": "fix(android): native-helper utils types are now correct (#10231)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2023-03-08T03:22:37+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/6779cdcb554f4374536a930563a7242d3364726a"
+  },
+  {
+    "sha": "11cdf08ad7bda856e14824c52b2c884b7c579c72",
+    "message": "chore: update links & fix typos (#10224)",
+    "author": "ammarahm-ed",
+    "committer": "web-flow",
+    "date": "2023-03-03T05:11:37+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/11cdf08ad7bda856e14824c52b2c884b7c579c72"
+  },
+  {
+    "sha": "6fd69436c8af2faaceb95ecb615179bc5b15ebcb",
+    "message": "feat(core): export foregroundEvent and backgroundEvent (#10226)",
+    "author": "vallemar",
+    "committer": "web-flow",
+    "date": "2023-03-03T04:06:39+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/6fd69436c8af2faaceb95ecb615179bc5b15ebcb"
+  },
+  {
+    "sha": "7a37bd313dce3da7c5aae2d46a04b61d1f3c77c5",
+    "message": "chore: nx migrate latest",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2023-03-03T04:04:48+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/7a37bd313dce3da7c5aae2d46a04b61d1f3c77c5"
+  },
+  {
+    "sha": "4e62b00ddb84823654c864d32e298db286068733",
+    "message": "fix(core): Frame to Page property propagation (#10225)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2023-03-02T16:39:32+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/4e62b00ddb84823654c864d32e298db286068733"
+  },
+  {
+    "sha": "d8efb7a8265085231422bbb709facf9911975fbd",
+    "message": "test: use our own http-echo server (#10227)",
+    "author": "rigor789",
+    "committer": "web-flow",
+    "date": "2023-03-01T21:11:06+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/d8efb7a8265085231422bbb709facf9911975fbd"
+  },
+  {
+    "sha": "e613ecf819035a5e38140384570ea747bb3db0f6",
+    "message": "fix(types-android): min api types from 17 to 31 (#10209)",
+    "author": "KunaalMangal",
+    "committer": "web-flow",
+    "date": "2023-02-21T23:19:21+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/e613ecf819035a5e38140384570ea747bb3db0f6"
+  },
+  {
+    "sha": "2da0064f7c8de44d407c34d252070d793b50aaa8",
+    "message": "perf(android): reduce java object creation (#10129)",
+    "author": "triniwiz",
+    "committer": "web-flow",
+    "date": "2023-02-21T05:54:51+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/2da0064f7c8de44d407c34d252070d793b50aaa8"
+  },
+  {
+    "sha": "ee925127465c223e1f64779372a0b449b1000155",
+    "message": "fix(ios): embed systemAppearance handling (#10219)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2023-02-21T05:03:59+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/ee925127465c223e1f64779372a0b449b1000155"
+  },
+  {
+    "sha": "fd35d6c19cb853f2b2a0066f294b55950e9dc70f",
+    "message": "fix(core): autofillTypes correction (#10210)",
+    "author": "delaneyb",
+    "committer": "web-flow",
+    "date": "2023-02-20T00:35:48+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/fd35d6c19cb853f2b2a0066f294b55950e9dc70f"
+  },
+  {
+    "sha": "48ef2496849eb4e9b9d00057b35dc88e6dedfc64",
+    "message": "fix(core): classes .ns-light and .ns-dark apply to dialogs (#10201)",
+    "author": null,
+    "committer": "web-flow",
+    "date": "2023-02-19T04:12:02+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/48ef2496849eb4e9b9d00057b35dc88e6dedfc64"
+  },
+  {
+    "sha": "df7ecb95db9bf44f9eb4721b4489890d2c9c4e55",
+    "message": "ci: fix automated app CI workflow (#10218)",
+    "author": "rigor789",
+    "committer": "web-flow",
+    "date": "2023-02-18T20:47:54+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/df7ecb95db9bf44f9eb4721b4489890d2c9c4e55"
+  },
+  {
+    "sha": "a26a03eeb8883a85a0da44b5de2601547e987bcf",
+    "message": "fix(android): ScrollView BadParcelableException (#10213)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2023-02-17T14:03:43+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/a26a03eeb8883a85a0da44b5de2601547e987bcf"
+  },
+  {
+    "sha": "0183f7e643ab7ac58d22e98707e13bf5f85f57c0",
+    "message": "fix(ios): sdk embedding (#10216)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2023-02-16T05:33:26+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/0183f7e643ab7ac58d22e98707e13bf5f85f57c0"
+  },
+  {
+    "sha": "e0a4c887ef84f2a21bc0363f88718bee32d5985d",
+    "message": "ci: tests",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2023-02-15T04:34:30+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/e0a4c887ef84f2a21bc0363f88718bee32d5985d"
+  },
+  {
+    "sha": "64e91e93ae297a51ce78efcd7c18ddb3258f3b1e",
+    "message": "ci: tests",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2023-02-15T03:55:45+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/64e91e93ae297a51ce78efcd7c18ddb3258f3b1e"
+  },
+  {
+    "sha": "decbfa11f443760c5df45c7812df3b723912f67e",
+    "message": "chore: tests",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2023-02-15T03:40:56+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/decbfa11f443760c5df45c7812df3b723912f67e"
+  },
+  {
+    "sha": "25d780f41cb69b30d717b8b95e04a366e7e28383",
+    "message": "chore: cleanup",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2023-02-15T00:17:22+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/25d780f41cb69b30d717b8b95e04a366e7e28383"
+  },
+  {
+    "sha": "ba2d90e5e9fd226a8c2107a9ebecf0077d170616",
+    "message": "chore: nx migrate latest",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2023-02-15T00:15:09+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/ba2d90e5e9fd226a8c2107a9ebecf0077d170616"
+  },
+  {
+    "sha": "9179ff861dcd72224ed79205406b328119784aa5",
+    "message": "fix(ios): embedding sdk (#10211)\n\nDisable setting main window content \r\n\r\nWhen NS app is embedded main window should not be updated because it belongs to the parent app.",
+    "author": "tdermendjiev",
+    "committer": "web-flow",
+    "date": "2023-02-14T07:05:41+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/9179ff861dcd72224ed79205406b328119784aa5"
+  },
+  {
+    "sha": "dcf6a365cd574bd4dfa245ad6c38c22e551ef65c",
+    "message": "fix(core): unset css values of type Property (#10199)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2023-02-05T17:16:01+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/dcf6a365cd574bd4dfa245ad6c38c22e551ef65c"
+  },
+  {
+    "sha": "b993a83f2371df8cb276474360d95e89d62e5ad5",
+    "message": "fix(core): added item template handling for external renderers (#10196)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2023-02-03T05:58:01+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/b993a83f2371df8cb276474360d95e89d62e5ad5"
+  },
+  {
+    "sha": "485fb61947f6099756f3c1b51586f24ee95f0a43",
+    "message": "fix(core): Observable event types consistency (#10181)",
+    "author": "shirakaba",
+    "committer": "web-flow",
+    "date": "2023-01-31T15:42:09+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/485fb61947f6099756f3c1b51586f24ee95f0a43"
+  },
+  {
+    "sha": "a7f13057810ffd2181b3bc4575f98f6ae20be446",
+    "message": "fix(android): knownFolders.externalDocuments improvement (#10186)",
+    "author": "farfromrefug",
+    "committer": "web-flow",
+    "date": "2023-01-31T14:31:00+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/a7f13057810ffd2181b3bc4575f98f6ae20be446"
+  },
+  {
+    "sha": "571d5156ec9eb764afedde3944be3120d4d95208",
+    "message": "fix(core): add equalityComparer to border-radius properties (#10185)",
+    "author": "rigor789",
+    "committer": "web-flow",
+    "date": "2023-01-31T06:22:42+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/571d5156ec9eb764afedde3944be3120d4d95208"
+  },
+  {
+    "sha": "497b2d737ee6d71dd43d325d86402f4e98918619",
+    "message": "chore: Nx 15.6, jest latest and TypeScript 4.9 (#10191)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2023-01-31T03:17:49+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/497b2d737ee6d71dd43d325d86402f4e98918619"
+  },
+  {
+    "sha": "50dec8c151d56ea4dfb6b252760c81a0eaadf00e",
+    "message": "chore: 8.4.8 next",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2023-01-23T22:30:09+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/50dec8c151d56ea4dfb6b252760c81a0eaadf00e"
+  },
+  {
+    "sha": "2a2432f3368be9bbb064a700c7b1364492c311ec",
+    "message": "release: @nativescript/core 8.4.7",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2023-01-23T22:29:32+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/2a2432f3368be9bbb064a700c7b1364492c311ec"
+  },
+  {
+    "sha": "d2e4d53b4e12b02ab66e4cf08ce62c5805fee319",
+    "message": "chore: readme (#10176)\n\nRemoved extra space and added period for consistency.",
+    "author": "piyush280599",
+    "committer": "web-flow",
+    "date": "2023-01-23T22:25:46+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/d2e4d53b4e12b02ab66e4cf08ce62c5805fee319"
+  },
+  {
+    "sha": "c42c3c5f2609afaa96bf874c427f0702f8cd5daa",
+    "message": "fix(ios): race conditions with nativeView (#10182)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2023-01-23T20:08:00+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/c42c3c5f2609afaa96bf874c427f0702f8cd5daa"
+  },
+  {
+    "sha": "9f76fea06e02a3f4de4fa69cbc73eb9aa0c8db47",
+    "message": "fix(core): allow CoreTypes declarations to be auto generated (#10183)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2023-01-23T19:32:41+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/9f76fea06e02a3f4de4fa69cbc73eb9aa0c8db47"
+  },
+  {
+    "sha": "ed14e242831dc28398bce62a78c7ee8d71f50bed",
+    "message": "fix(ios): race condition when setting preferredContentSize on view controller (#10179)",
+    "author": "AdamAtri",
+    "committer": "web-flow",
+    "date": "2023-01-21T04:24:44+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/ed14e242831dc28398bce62a78c7ee8d71f50bed"
+  },
+  {
+    "sha": "30a9b8f5a4657157283f240fd81f2cd7597c0adb",
+    "message": "release: @nativescript/webpack 5.0.13",
+    "author": "rigor789",
+    "committer": "rigor789",
+    "date": "2023-01-20T12:14:17+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/30a9b8f5a4657157283f240fd81f2cd7597c0adb"
+  },
+  {
+    "sha": "6e792fe07d9ea7ef278f2e917631acb41b1f51f5",
+    "message": "fix(webpack): fix regex for PlatformSuffixPlugin (#10169)",
+    "author": "redek91",
+    "committer": "web-flow",
+    "date": "2023-01-20T12:09:45+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/6e792fe07d9ea7ef278f2e917631acb41b1f51f5"
+  },
+  {
+    "sha": "1f862a5e0c84b4867434ac92f8a43e96e6bfad0a",
+    "message": "chore: 8.4.7 next",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2023-01-19T22:16:59+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/1f862a5e0c84b4867434ac92f8a43e96e6bfad0a"
+  },
+  {
+    "sha": "daaf50c9eb1a56ec697e7057212c5c4edc4afd1f",
+    "message": "release: @nativescript/core 8.4.6",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2023-01-19T22:16:23+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/daaf50c9eb1a56ec697e7057212c5c4edc4afd1f"
+  },
+  {
+    "sha": "75821ead07dc69ffeb82c6bd6d6992095ee4fed1",
+    "message": "fix(core): ScrollView event wiring sequencing improvement (#10178)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2023-01-19T20:28:56+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/75821ead07dc69ffeb82c6bd6d6992095ee4fed1"
+  },
+  {
+    "sha": "7993de51b34ccc57958600fe13481865dd4bc6ca",
+    "message": "chore: 8.4.6 next",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2023-01-16T23:38:45+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/7993de51b34ccc57958600fe13481865dd4bc6ca"
+  },
+  {
+    "sha": "645540d010a4a03150bf38fffd802b3a872f8443",
+    "message": "release: @nativescript/core 8.4.5",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2023-01-16T23:38:03+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/645540d010a4a03150bf38fffd802b3a872f8443"
+  },
+  {
+    "sha": "18b911ed84173928d1d0cfc91be605e046a7e3d1",
+    "message": "fix(core): improve loaded/unloaded handling",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2023-01-16T19:41:04+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/18b911ed84173928d1d0cfc91be605e046a7e3d1"
+  },
+  {
+    "sha": "c9e29aa9af8b4b82cd259f8402fa11af4640f1b4",
+    "message": "fix(core): improve loaded/unloaded handling to be stable and consistent (#10170)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2023-01-16T03:49:28+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/c9e29aa9af8b4b82cd259f8402fa11af4640f1b4"
+  },
+  {
+    "sha": "a69a9d6921bd1df11b29c9b697bfb847a3885458",
+    "message": "fix(ios): embedder usage of window (#10167)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2023-01-14T02:02:44+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/a69a9d6921bd1df11b29c9b697bfb847a3885458"
+  },
+  {
+    "sha": "3c87a59c51e79edf1c34eb36b2d1327fc1e23df0",
+    "message": "chore: 8.4.5 next",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2023-01-09T18:09:49+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/3c87a59c51e79edf1c34eb36b2d1327fc1e23df0"
+  },
+  {
+    "sha": "32c44fda3b7486ca802783b3d8997b32174dd8c3",
+    "message": "release: @nativescript/core 8.4.4",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2023-01-09T18:08:50+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/32c44fda3b7486ca802783b3d8997b32174dd8c3"
+  },
+  {
+    "sha": "0632215793cad508b96a4e8bb0e39041a9160d2c",
+    "message": "chore: eslint cleanup (#10160)",
+    "author": "farfromrefug",
+    "committer": "web-flow",
+    "date": "2023-01-09T17:40:20+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/0632215793cad508b96a4e8bb0e39041a9160d2c"
+  },
+  {
+    "sha": "bff35e5163d126d44ae3b2828ed96dbdc6c2e6ef",
+    "message": "feat(core): new autoFillTypes for newUsername, newPassword and oneTimeCode (#10159)",
+    "author": "farfromrefug",
+    "committer": "web-flow",
+    "date": "2023-01-09T17:38:28+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/bff35e5163d126d44ae3b2828ed96dbdc6c2e6ef"
+  },
+  {
+    "sha": "451c3cfe43a90be705bb6cc7abb220e674d1d906",
+    "message": "fix(android): openUrl (#10161)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2023-01-07T04:48:59+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/451c3cfe43a90be705bb6cc7abb220e674d1d906"
+  },
+  {
+    "sha": "5b6e4d68986f22219c41f434f2bf51e714e485a5",
+    "message": "fix(mac): utils for mac catalyst (#10157)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2023-01-04T17:57:58+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/5b6e4d68986f22219c41f434f2bf51e714e485a5"
+  },
+  {
+    "sha": "68d19afa034602e99f56452783a2234c51cd5de4",
+    "message": "chore: 8.4.4 next",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2023-01-04T02:54:43+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/68d19afa034602e99f56452783a2234c51cd5de4"
+  },
+  {
+    "sha": "e4e05f4cf36c4545810ff370a3b0bdea17bfbe84",
+    "message": "release: @nativescript/core 8.4.3",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2023-01-04T02:52:07+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/e4e05f4cf36c4545810ff370a3b0bdea17bfbe84"
+  },
+  {
+    "sha": "191f83b8dc3b7568dad7fb9f5ba89ca9b0526840",
+    "message": "docs: typos (#10145)\n\nThere were small typos in:\r\n- apps/automated/src/ui/web-view/web-view.md\r\n- tools/notes/DevelopmentWorkflow.md\r\n\r\nFixes:\r\n- Should read `describe` rather than `decribe`.\r\n- Should read `control` rather than `controll`.\r\n\r\nSigned-off-by: Tim Gates <tim.gates@iress.com>",
+    "author": "timgates42",
+    "committer": "web-flow",
+    "date": "2023-01-04T02:40:39+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/191f83b8dc3b7568dad7fb9f5ba89ca9b0526840"
+  },
+  {
+    "sha": "84440876feb8a0b4bc5bc2309dc7a9315d1f91ef",
+    "message": "fix(android): WebView url and event handling (#10147) (#10148)\n\ncloses https://github.com/NativeScript/NativeScript/issues/10147",
+    "author": "prabudevarrajan",
+    "committer": "web-flow",
+    "date": "2023-01-04T02:38:33+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/84440876feb8a0b4bc5bc2309dc7a9315d1f91ef"
+  },
+  {
+    "sha": "00944bb1b5b6f4cc8084cf7cde3db6448e28e0bd",
+    "message": "fix(ios): TextField keyboard handling with emoji, autofill, and shortcuts (#10154)\n\ncloses https://github.com/NativeScript/NativeScript/issues/10108",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2023-01-04T01:36:56+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/00944bb1b5b6f4cc8084cf7cde3db6448e28e0bd"
+  },
+  {
+    "sha": "d138ac000df2e2dfc890db992c39a4429e6ed8dc",
+    "message": "fix(ios): prevent transitionCoordinator usage during modal presentation (#10153)\n\ncloses https://github.com/NativeScript/NativeScript/issues/10115",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2023-01-03T23:01:21+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/d138ac000df2e2dfc890db992c39a4429e6ed8dc"
+  },
+  {
+    "sha": "760bbd06faf3acb7e0694acaf1ad3e029f1cd278",
+    "message": "fix(ios): prevent layout in viewSafeAreaInsetsDidChange until first viewDidLayoutSubviews (#10151)",
+    "author": "edusperoni",
+    "committer": "web-flow",
+    "date": "2023-01-03T16:23:32+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/760bbd06faf3acb7e0694acaf1ad3e029f1cd278"
+  },
+  {
+    "sha": "ed3fe979e66018f127514059d0dd73f66b6be397",
+    "message": "chore: 8.4.3 next",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2022-12-29T06:00:15+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/ed3fe979e66018f127514059d0dd73f66b6be397"
+  },
+  {
+    "sha": "6e1e9c4ad55c506e555da3f43257ceb565073565",
+    "message": "release: @nativescript/core 8.4.2",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2022-12-29T05:58:52+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/6e1e9c4ad55c506e555da3f43257ceb565073565"
+  },
+  {
+    "sha": "a4f28b831785c8cf6ba76c170fcd7a5628b12c35",
+    "message": "fix(ios): navigatingTo event handling (#10120)",
+    "author": "farfromrefug",
+    "committer": "web-flow",
+    "date": "2022-12-28T17:23:10+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/a4f28b831785c8cf6ba76c170fcd7a5628b12c35"
+  },
+  {
+    "sha": "6948f7c03265ebf9b92a7d5f69bfbb4743ce449b",
+    "message": "fix(ios): box shadow border radius (#10142)",
+    "author": "vallemar",
+    "committer": "web-flow",
+    "date": "2022-12-28T03:41:34+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/6948f7c03265ebf9b92a7d5f69bfbb4743ce449b"
+  },
+  {
+    "sha": "8b7d5ab5fc34fa7785b7801ca5de60e69bbf7392",
+    "message": "fix(ios): reset additional insets if they're zero (#10134)",
+    "author": "mukaschultze",
+    "committer": "web-flow",
+    "date": "2022-12-22T04:27:25+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/8b7d5ab5fc34fa7785b7801ca5de60e69bbf7392"
+  },
+  {
+    "sha": "c461f1bb551a69e721548fa5ae6ca2c7601d0b87",
+    "message": "fix(core): update metadata filtering for IOS 16 (#10133)",
+    "author": "jcassidyav",
+    "committer": "web-flow",
+    "date": "2022-12-21T03:36:55+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/c461f1bb551a69e721548fa5ae6ca2c7601d0b87"
+  },
+  {
+    "sha": "7c1590abff0127fd1e5254648cdd1d8c7ab49869",
+    "message": "fix(android): backwards compat Java cast Float to Long for ApplicationSettings.getNumber (#10140)",
+    "author": "CatchABus",
+    "committer": "web-flow",
+    "date": "2022-12-21T03:33:05+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/7c1590abff0127fd1e5254648cdd1d8c7ab49869"
+  },
+  {
+    "sha": "04c3d9a9795898386f26656018bc05cf697d09e2",
+    "message": "fix(listview): delegate handling removed from unloaded (#10138)",
+    "author": "brianrclow",
+    "committer": "web-flow",
+    "date": "2022-12-18T18:07:11+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/04c3d9a9795898386f26656018bc05cf697d09e2"
+  },
+  {
+    "sha": "47231145acb851552d7990e5a75b66dd6d06fee8",
+    "message": "fix(utils): ios to filter out null values  (#10117)",
+    "author": "mukaschultze",
+    "committer": "web-flow",
+    "date": "2022-11-30T21:49:30+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/47231145acb851552d7990e5a75b66dd6d06fee8"
+  },
+  {
+    "sha": "5b1c9708b2ad60806880af6896e6d6075d0cdca4",
+    "message": "chore: 8.4.2 next",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2022-11-30T19:41:01+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/5b1c9708b2ad60806880af6896e6d6075d0cdca4"
+  },
+  {
+    "sha": "0fe1369f06a15fcaaf1b71d2adc974e9f47b5bd3",
+    "message": "chore(release): @nativescript/core 8.4.1",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2022-11-30T19:39:20+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/0fe1369f06a15fcaaf1b71d2adc974e9f47b5bd3"
+  },
+  {
+    "sha": "39f3d77e750b6b1660eabeae6f1eb2fcdee66d25",
+    "message": "chore(release): @nativescript/core 8.4.0",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2022-11-30T19:37:34+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/39f3d77e750b6b1660eabeae6f1eb2fcdee66d25"
+  },
+  {
+    "sha": "82d60ae057f0f14718c1065f51bf3edbf36ad96a",
+    "message": "fix(core): circular imports of SDK_VERSION",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2022-11-30T17:10:11+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/82d60ae057f0f14718c1065f51bf3edbf36ad96a"
+  },
+  {
+    "sha": "55d24d30ce2d0176c102e11cb1f3406794c31eb3",
+    "message": "chore(release): @nativescript/types 8.4.0",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2022-11-30T15:34:58+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/55d24d30ce2d0176c102e11cb1f3406794c31eb3"
+  },
+  {
+    "sha": "db9ba225e8eb0896c6b3a02978479a529d60255f",
+    "message": "chore(release): @nativescript/types-minimal 8.4.0",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2022-11-30T15:34:41+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/db9ba225e8eb0896c6b3a02978479a529d60255f"
+  },
+  {
+    "sha": "0b17f79fafd34c720836e77c5015125904c7bfc6",
+    "message": "chore(release): @nativescript/types-ios 8.4.0",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2022-11-30T15:31:31+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/0b17f79fafd34c720836e77c5015125904c7bfc6"
+  },
+  {
+    "sha": "afca7fe3729f79f1a413211d931d006886fbdf87",
+    "message": "chore(release): @nativescript/webpack 5.0.12",
+    "author": "rigor789",
+    "committer": "rigor789",
+    "date": "2022-11-30T13:57:23+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/afca7fe3729f79f1a413211d931d006886fbdf87"
+  },
+  {
+    "sha": "f100109e2d528aea9a389fdebe3d533878570e42",
+    "message": "fix(webpack): support angular 15.x (#10106)",
+    "author": "lekhmanrus",
+    "committer": "web-flow",
+    "date": "2022-11-30T13:51:05+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/f100109e2d528aea9a389fdebe3d533878570e42"
+  },
+  {
+    "sha": "da78e0be3f1144364829aceb8059e4af274bfd8b",
+    "message": "feat(types-ios): 16.1 (#10114)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2022-11-29T22:44:52+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/da78e0be3f1144364829aceb8059e4af274bfd8b"
+  },
+  {
+    "sha": "c1187fe5437f6f08ed189b2e8a72ed160d6c61c0",
+    "message": "feat(types-android): API Level 33 (#10113)",
+    "author": "triniwiz",
+    "committer": "web-flow",
+    "date": "2022-11-29T21:55:20+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/c1187fe5437f6f08ed189b2e8a72ed160d6c61c0"
+  },
+  {
+    "sha": "9a779dfa8a5f7b00959b87f2b0269c34e58e54e4",
+    "message": "chore: nx-cloud setup (#10110)",
+    "author": "NathanWalker",
+    "committer": "web-flow",
+    "date": "2022-11-29T21:26:51+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/9a779dfa8a5f7b00959b87f2b0269c34e58e54e4"
+  },
+  {
+    "sha": "b147612e06cc9e218d1977ff56f9f50b466123de",
+    "message": "test: standardized jest unit testing (#10047)",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2022-11-28T22:30:32+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/b147612e06cc9e218d1977ff56f9f50b466123de"
+  },
+  {
+    "sha": "66e8e39f1e09c39a19372512ab90bd28d59691d1",
+    "message": "fix(color): floating point color values",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2022-11-28T19:43:02+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/66e8e39f1e09c39a19372512ab90bd28d59691d1"
+  },
+  {
+    "sha": "b83ed3939b68c0e9ee06ee9135e970969d846616",
+    "message": "fix(core): WeakRef deprecation notes",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2022-11-28T19:45:15+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/b83ed3939b68c0e9ee06ee9135e970969d846616"
+  },
+  {
+    "sha": "30191816f2fe1c9ec54bdbcbe9aa4eaac9ba11de",
+    "message": "fix(core): deprecation notes for WeakRef clear and get",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2022-11-28T02:12:58+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/30191816f2fe1c9ec54bdbcbe9aa4eaac9ba11de"
+  },
+  {
+    "sha": "55f30334715afe15410dc73957c689f7209e7513",
+    "message": "chore(release): @nativescript/webpack 5.0.11",
+    "author": "rigor789",
+    "committer": "rigor789",
+    "date": "2022-11-24T11:59:08+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/55f30334715afe15410dc73957c689f7209e7513"
+  },
+  {
+    "sha": "42f5dc51c751eeb33f34cbd172533c2987df19e4",
+    "message": "fix(webpack): prevent hmr from patching __onLiveSync multiple times (#10103)",
+    "author": "edusperoni",
+    "committer": "web-flow",
+    "date": "2022-11-24T11:18:51+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/42f5dc51c751eeb33f34cbd172533c2987df19e4"
+  },
+  {
+    "sha": "cfaa8134b0a5e4163285b1253ac4094f1bdf5b3e",
+    "message": "feat(android): use NestedScrollView for vertical ScrollView (#9199)",
+    "author": "farfromrefug",
+    "committer": "web-flow",
+    "date": "2022-11-24T06:46:32+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/cfaa8134b0a5e4163285b1253ac4094f1bdf5b3e"
+  },
+  {
+    "sha": "046f9314a8231490d1c5c2411d1573b41ef5fad6",
+    "message": "chore: cleanup utils packaging",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2022-11-24T06:42:29+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/046f9314a8231490d1c5c2411d1573b41ef5fad6"
+  },
+  {
+    "sha": "6a9484aaa8e77cf97426e102b2784988847fb521",
+    "message": "fix(android): prevent flashing activity on app start (#9190)",
+    "author": "farfromrefug",
+    "committer": "web-flow",
+    "date": "2022-11-24T06:20:57+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/6a9484aaa8e77cf97426e102b2784988847fb521"
+  },
+  {
+    "sha": "5a86a60b61d35b2c95045bca64b29a46d8b38308",
+    "message": "test: additional coverage for backgroundColor and borderColor",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2022-11-24T05:24:14+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/5a86a60b61d35b2c95045bca64b29a46d8b38308"
+  },
+  {
+    "sha": "395bc022e3bafe9e930bb0310e387d011ec356df",
+    "message": "chore: cleanup font-variation-settings",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2022-11-24T05:16:40+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/395bc022e3bafe9e930bb0310e387d011ec356df"
+  },
+  {
+    "sha": "479df121adc0e903ae6326d66989a312491bd097",
+    "message": "chore: nx migrate latest",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2022-11-24T04:51:00+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/479df121adc0e903ae6326d66989a312491bd097"
+  },
+  {
+    "sha": "b8d537250f5fc7e0b2a1008d049b564e302b783a",
+    "message": "fix(ios): stability around canceling an animation",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2022-11-24T03:33:18+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/b8d537250f5fc7e0b2a1008d049b564e302b783a"
+  },
+  {
+    "sha": "a5e3e223dd037a4be8f2d5c9f2bdf3a1b5bc7d27",
+    "message": "feat(core): support css font-variation-settings (#9995)",
+    "author": "lekhmanrus",
+    "committer": "web-flow",
+    "date": "2022-11-24T04:57:22+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/a5e3e223dd037a4be8f2d5c9f2bdf3a1b5bc7d27"
+  },
+  {
+    "sha": "501d310431b19e28f75e27b16a404324a960a79a",
+    "message": "fix(android): memory leak with EditableTextBase (#10052)",
+    "author": "farfromrefug",
+    "committer": "web-flow",
+    "date": "2022-11-24T04:54:34+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/501d310431b19e28f75e27b16a404324a960a79a"
+  },
+  {
+    "sha": "75eefa669deaea09f79e4a15593f1af985a0fea1",
+    "message": "feat(android): support drawable in ImageSource (#10098)\n\nThis allows passing a drawable as another source option",
+    "author": "triniwiz",
+    "committer": "web-flow",
+    "date": "2022-11-20T07:13:33+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/75eefa669deaea09f79e4a15593f1af985a0fea1"
+  },
+  {
+    "sha": "6c60eab870026e970a5fee1e064e2ee8ccde476a",
+    "message": "fix(core): ellipsis at the end for Labels with maxLines (#10005)",
+    "author": "felixkrautschuk",
+    "committer": "web-flow",
+    "date": "2022-11-18T18:29:05+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/6c60eab870026e970a5fee1e064e2ee8ccde476a"
+  },
+  {
+    "sha": "b998d40a5468d97a668b590fda774d316bd6e8ba",
+    "message": "chore: import cleanup for build",
+    "author": "NathanWalker",
+    "committer": "NathanWalker",
+    "date": "2022-11-18T17:40:50+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/b998d40a5468d97a668b590fda774d316bd6e8ba"
+  },
+  {
+    "sha": "6148955335f164aa160e719a98ad811b4d006560",
+    "message": "fix(ios): frame navigatingTo event (#10096)",
+    "author": "farfromrefug",
+    "committer": "web-flow",
+    "date": "2022-11-18T17:21:03+00:00",
+    "url": "https://github.com/NativeScript/NativeScript/commit/6148955335f164aa160e719a98ad811b4d006560"
+  }
+]

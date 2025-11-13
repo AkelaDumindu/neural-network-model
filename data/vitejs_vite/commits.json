@@ -1,0 +1,4002 @@
+[
+  {
+    "sha": "29cdb390374689e4dec9017b21fefe88b6ce4203",
+    "message": "refactor: remove unused `invoke` parameter (#20991)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-10-23T07:15:12+00:00",
+    "url": "https://github.com/vitejs/vite/commit/29cdb390374689e4dec9017b21fefe88b6ce4203"
+  },
+  {
+    "sha": "856e683885ed53ec6044897451608bc6518baef6",
+    "message": "fix(deps): downgrade commonjs plugin to 28.0.6 to avoid rollup/plugins#1909 (#20988)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-10-23T06:35:09+00:00",
+    "url": "https://github.com/vitejs/vite/commit/856e683885ed53ec6044897451608bc6518baef6"
+  },
+  {
+    "sha": "ca18b233d43a8f31883726ca565940ad1dc85f38",
+    "message": "fix: disable optional peer dep handling for `nodeResolveWithVite` (#20989)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-10-23T06:17:35+00:00",
+    "url": "https://github.com/vitejs/vite/commit/ca18b233d43a8f31883726ca565940ad1dc85f38"
+  },
+  {
+    "sha": "77c25c16ba9f3568e55fd4135f57c70f984d3fdd",
+    "message": "fix: update build log to include environment name (#20987)",
+    "author": "hi-ogawa",
+    "committer": "web-flow",
+    "date": "2025-10-23T03:00:03+00:00",
+    "url": "https://github.com/vitejs/vite/commit/77c25c16ba9f3568e55fd4135f57c70f984d3fdd"
+  },
+  {
+    "sha": "88357d5774f8afa3da5eea5cb5de2a6deb3164b7",
+    "message": "docs(rolldown): fix module types url (#20982)",
+    "author": "situ2001",
+    "committer": "web-flow",
+    "date": "2025-10-23T01:06:01+00:00",
+    "url": "https://github.com/vitejs/vite/commit/88357d5774f8afa3da5eea5cb5de2a6deb3164b7"
+  },
+  {
+    "sha": "9c8a7801c5ad29da4c3822c414223593c526e855",
+    "message": "perf(module-runner): use `module.registerHooks` when available (#20980)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-10-22T11:17:52+00:00",
+    "url": "https://github.com/vitejs/vite/commit/9c8a7801c5ad29da4c3822c414223593c526e855"
+  },
+  {
+    "sha": "ccffead5f8340bf9e7d88fed4b3c0ac5a74f5926",
+    "message": "perf(module-runner): add client-side builtin module check (#20924)\n\nCo-authored-by: sapphi-red <49056869+sapphi-red@users.noreply.github.com>",
+    "author": "jiji-hoon96",
+    "committer": "web-flow",
+    "date": "2025-10-22T08:33:17+00:00",
+    "url": "https://github.com/vitejs/vite/commit/ccffead5f8340bf9e7d88fed4b3c0ac5a74f5926"
+  },
+  {
+    "sha": "b42c3fb2cb75bb4fdf7557cb35946564d6dc4384",
+    "message": "feat(build): emit license (#18546)",
+    "author": "bluwy",
+    "committer": "web-flow",
+    "date": "2025-10-22T08:25:12+00:00",
+    "url": "https://github.com/vitejs/vite/commit/b42c3fb2cb75bb4fdf7557cb35946564d6dc4384"
+  },
+  {
+    "sha": "4abf0566024a70c38a0eb5bf614f72189038247d",
+    "message": "fix(build): replace `names` in the manifest with unmangled `name` for CSS assets (#20585)\n\nCo-authored-by: Stanislav Lashmanov <slashmanov@gitlab.com>",
+    "author": "CyberAP",
+    "committer": "web-flow",
+    "date": "2025-10-22T08:22:55+00:00",
+    "url": "https://github.com/vitejs/vite/commit/4abf0566024a70c38a0eb5bf614f72189038247d"
+  },
+  {
+    "sha": "075caa065bab659f45411cfe9b3b02e23ebe5406",
+    "message": "chore: fix merge error",
+    "author": "sapphi-red",
+    "committer": "sapphi-red",
+    "date": "2025-10-22T08:16:44+00:00",
+    "url": "https://github.com/vitejs/vite/commit/075caa065bab659f45411cfe9b3b02e23ebe5406"
+  },
+  {
+    "sha": "14608241cc4c821e7a392f6d92ef291a926bd94d",
+    "message": "fix: use esm entrypoint for css preprocessors and terser (#20918)",
+    "author": "bluwy",
+    "committer": "web-flow",
+    "date": "2025-10-22T08:09:13+00:00",
+    "url": "https://github.com/vitejs/vite/commit/14608241cc4c821e7a392f6d92ef291a926bd94d"
+  },
+  {
+    "sha": "fc21af7a42dd559a95f54b6165d34f36883eaa7f",
+    "message": "feat(dev): support HTTP2 even if proxy feature is used (#20869)\n\nCo-authored-by: vhess <hess@sec-bremen.de>",
+    "author": "Corvince",
+    "committer": "web-flow",
+    "date": "2025-10-22T08:08:54+00:00",
+    "url": "https://github.com/vitejs/vite/commit/fc21af7a42dd559a95f54b6165d34f36883eaa7f"
+  },
+  {
+    "sha": "d6362207ba817a210cbcea1253a174542a6c8c68",
+    "message": "perf: run `dev.createEnvironment` and `build.createEnvironment` concurrently (#20699)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-10-22T08:07:59+00:00",
+    "url": "https://github.com/vitejs/vite/commit/d6362207ba817a210cbcea1253a174542a6c8c68"
+  },
+  {
+    "sha": "718ca2d708dbeb393839932437a6b161851ca24c",
+    "message": "feat(optimizer): add rush lockfile support (#20833)\n\nCo-authored-by: copilot-swe-agent[bot] <198982749+Copilot@users.noreply.github.com>\nCo-authored-by: sapphi-red <49056869+sapphi-red@users.noreply.github.com>",
+    "author": "Copilot",
+    "committer": "web-flow",
+    "date": "2025-10-22T08:07:47+00:00",
+    "url": "https://github.com/vitejs/vite/commit/718ca2d708dbeb393839932437a6b161851ca24c"
+  },
+  {
+    "sha": "24513e567c643d5f6fb61af6298aa3fc2b166b90",
+    "message": "feat(utils): support multiple certificates in resolveServerUrls (#20707)",
+    "author": "monam2",
+    "committer": "web-flow",
+    "date": "2025-10-22T08:06:41+00:00",
+    "url": "https://github.com/vitejs/vite/commit/24513e567c643d5f6fb61af6298aa3fc2b166b90"
+  },
+  {
+    "sha": "5cd38906afe1fab4ec967b18b21c05a80ac49c92",
+    "message": "perf(worker): rebuild only when affected (#20559)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-10-22T08:05:31+00:00",
+    "url": "https://github.com/vitejs/vite/commit/5cd38906afe1fab4ec967b18b21c05a80ac49c92"
+  },
+  {
+    "sha": "df997d0cfca8e1dad04ac1bf8119caa2d2e4c1fc",
+    "message": "feat(lib): enable minification but keep pure annotations for es output with terser (#20522)\n\nCo-authored-by: copilot-swe-agent[bot] <198982749+Copilot@users.noreply.github.com>\nCo-authored-by: sapphi-red <49056869+sapphi-red@users.noreply.github.com>",
+    "author": "Copilot",
+    "committer": "web-flow",
+    "date": "2025-10-22T08:02:24+00:00",
+    "url": "https://github.com/vitejs/vite/commit/df997d0cfca8e1dad04ac1bf8119caa2d2e4c1fc"
+  },
+  {
+    "sha": "4d01112415a9c3d06f2fe143a9987e50c4d47f36",
+    "message": "refactor: remove `listenersForEvents` variable (#20977)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-10-22T03:10:24+00:00",
+    "url": "https://github.com/vitejs/vite/commit/4d01112415a9c3d06f2fe143a9987e50c4d47f36"
+  },
+  {
+    "sha": "2443e056941d63ea5988293ca1a1351af017e59d",
+    "message": "test(resolve): add test case for #20972 (#20975)",
+    "author": "Copilot",
+    "committer": "web-flow",
+    "date": "2025-10-21T03:53:07+00:00",
+    "url": "https://github.com/vitejs/vite/commit/2443e056941d63ea5988293ca1a1351af017e59d"
+  },
+  {
+    "sha": "ff2d83e2e7a3f7eba72f41b40686912f1e4b6843",
+    "message": "fix(resolve): match resolved subpath import path's relative prefix with regex (fix #20972) (#20973)",
+    "author": "8ctavio",
+    "committer": "web-flow",
+    "date": "2025-10-21T03:45:51+00:00",
+    "url": "https://github.com/vitejs/vite/commit/ff2d83e2e7a3f7eba72f41b40686912f1e4b6843"
+  },
+  {
+    "sha": "4bcfc646cfbf05650d8e9bf2d4c580150d3aa129",
+    "message": "docs: add link to tinyglobby syntax docs (#20971)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-10-21T03:22:33+00:00",
+    "url": "https://github.com/vitejs/vite/commit/4bcfc646cfbf05650d8e9bf2d4c580150d3aa129"
+  },
+  {
+    "sha": "6ad5424f0bcabd8943c34d341cf9ed2e64b3d53c",
+    "message": "chore(deps): update rolldown-related dependencies (#20965)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: sapphi-red <49056869+sapphi-red@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-20T07:27:54+00:00",
+    "url": "https://github.com/vitejs/vite/commit/6ad5424f0bcabd8943c34d341cf9ed2e64b3d53c"
+  },
+  {
+    "sha": "dad76436e96e1bac2baa805a0a3c1861e88e050c",
+    "message": "build: use isolated declarations (#20928)\n\nCo-authored-by: 翠 <green@sapphi.red>",
+    "author": "bluwy",
+    "committer": "web-flow",
+    "date": "2025-10-20T06:33:54+00:00",
+    "url": "https://github.com/vitejs/vite/commit/dad76436e96e1bac2baa805a0a3c1861e88e050c"
+  },
+  {
+    "sha": "c4f6039436657db50c610aa17eaf821dbd4ad57d",
+    "message": "fix(module-runner): resolve `resolvedSources` correctly (#20959)",
+    "author": "sheremet-va",
+    "committer": "web-flow",
+    "date": "2025-10-20T05:56:22+00:00",
+    "url": "https://github.com/vitejs/vite/commit/c4f6039436657db50c610aa17eaf821dbd4ad57d"
+  },
+  {
+    "sha": "8b69c9e32c3606ae375a1333cd38e91848d27781",
+    "message": "release: v7.1.11",
+    "author": "sapphi-red",
+    "committer": "sapphi-red",
+    "date": "2025-10-20T05:07:57+00:00",
+    "url": "https://github.com/vitejs/vite/commit/8b69c9e32c3606ae375a1333cd38e91848d27781"
+  },
+  {
+    "sha": "f479cc57c425ed41ceb434fecebd63931b1ed4ed",
+    "message": "fix(dev): trim trailing slash before `server.fs.deny` check (#20968)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-10-20T05:05:53+00:00",
+    "url": "https://github.com/vitejs/vite/commit/f479cc57c425ed41ceb434fecebd63931b1ed4ed"
+  },
+  {
+    "sha": "5adbc530666531a3dd0ba7e9f64831e74eca78fa",
+    "message": "chore(deps): update actions/setup-node action to v6 (#20967)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-20T04:48:55+00:00",
+    "url": "https://github.com/vitejs/vite/commit/5adbc530666531a3dd0ba7e9f64831e74eca78fa"
+  },
+  {
+    "sha": "6fb41a260bda443685e719ea4765d3faca3db944",
+    "message": "chore(deps): update all non-major dependencies (#20966)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-20T04:46:45+00:00",
+    "url": "https://github.com/vitejs/vite/commit/6fb41a260bda443685e719ea4765d3faca3db944"
+  },
+  {
+    "sha": "02eee7ace80ef078d9768b7731330ecc8a4d4d85",
+    "message": "docs: replace legacy docker compose command (#20960)",
+    "author": "iiio2",
+    "committer": "web-flow",
+    "date": "2025-10-19T08:15:51+00:00",
+    "url": "https://github.com/vitejs/vite/commit/02eee7ace80ef078d9768b7731330ecc8a4d4d85"
+  },
+  {
+    "sha": "aec552b539e888b6050ee13e583fc27363b49c38",
+    "message": "ci: update default env variables url (#20957)",
+    "author": "iiio2",
+    "committer": "web-flow",
+    "date": "2025-10-17T16:48:13+00:00",
+    "url": "https://github.com/vitejs/vite/commit/aec552b539e888b6050ee13e583fc27363b49c38"
+  },
+  {
+    "sha": "a3d891877ec93b471059e8652270e799e533cee9",
+    "message": "docs: add note that bun's env loading behavior interferes with Vite's one (#20947)\n\nCo-authored-by: copilot-swe-agent[bot] <198982749+Copilot@users.noreply.github.com>\nCo-authored-by: sapphi-red <49056869+sapphi-red@users.noreply.github.com>",
+    "author": "Copilot",
+    "committer": "web-flow",
+    "date": "2025-10-16T01:41:00+00:00",
+    "url": "https://github.com/vitejs/vite/commit/a3d891877ec93b471059e8652270e799e533cee9"
+  },
+  {
+    "sha": "a81730754d655d1371ce0f4354af1c84e12f9f2d",
+    "message": "build: remove hash from built filenames (#20946)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-10-15T09:44:15+00:00",
+    "url": "https://github.com/vitejs/vite/commit/a81730754d655d1371ce0f4354af1c84e12f9f2d"
+  },
+  {
+    "sha": "ef411cee2696af3ba791879fdae9aad165f178b2",
+    "message": "build: remove cjs reference in files field (#20945)",
+    "author": "bluwy",
+    "committer": "web-flow",
+    "date": "2025-10-15T06:59:04+00:00",
+    "url": "https://github.com/vitejs/vite/commit/ef411cee2696af3ba791879fdae9aad165f178b2"
+  },
+  {
+    "sha": "b4a124b2c7950216eada6284138a00e1610f3923",
+    "message": "build(legacy): remove duplicated rolldown-vite file (#20943)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-10-15T03:16:00+00:00",
+    "url": "https://github.com/vitejs/vite/commit/b4a124b2c7950216eada6284138a00e1610f3923"
+  },
+  {
+    "sha": "d0094af639d9ebbb51d4e00910b74f23eb8fe131",
+    "message": "refactor: use subpath imports for types module reference (#20921)",
+    "author": "bluwy",
+    "committer": "web-flow",
+    "date": "2025-10-15T01:50:55+00:00",
+    "url": "https://github.com/vitejs/vite/commit/d0094af639d9ebbb51d4e00910b74f23eb8fe131"
+  },
+  {
+    "sha": "6ed93d677f39c1eb529ffbb8dd47b010a0a088a2",
+    "message": "docs(rolldown): update links to match new docs (#20941)",
+    "author": "bvoo",
+    "committer": "web-flow",
+    "date": "2025-10-14T18:12:08+00:00",
+    "url": "https://github.com/vitejs/vite/commit/6ed93d677f39c1eb529ffbb8dd47b010a0a088a2"
+  },
+  {
+    "sha": "ed4a0dc9132dc8436760dbd04825e29a57946369",
+    "message": "release: v7.1.10",
+    "author": "sapphi-red",
+    "committer": "sapphi-red",
+    "date": "2025-10-14T13:16:22+00:00",
+    "url": "https://github.com/vitejs/vite/commit/ed4a0dc9132dc8436760dbd04825e29a57946369"
+  },
+  {
+    "sha": "c714776aa1dcc24299a81c1495cbcbb1b1ef1dd3",
+    "message": "fix: preserve original sourcemap file field when combining sourcemaps (#20926)",
+    "author": "jiji-hoon96",
+    "committer": "web-flow",
+    "date": "2025-10-14T13:01:16+00:00",
+    "url": "https://github.com/vitejs/vite/commit/c714776aa1dcc24299a81c1495cbcbb1b1ef1dd3"
+  },
+  {
+    "sha": "3d319403ed0f656ff20daaef1b3888f7e7c50dac",
+    "message": "docs: add the vite documentary to resources (#20939)",
+    "author": "TheAlexLichter",
+    "committer": "web-flow",
+    "date": "2025-10-14T12:43:54+00:00",
+    "url": "https://github.com/vitejs/vite/commit/3d319403ed0f656ff20daaef1b3888f7e7c50dac"
+  },
+  {
+    "sha": "dff138188a9830be2f99b941e247748cde605b2e",
+    "message": "docs: add viteconf 2025 video playlist (#20938)",
+    "author": "TheAlexLichter",
+    "committer": "web-flow",
+    "date": "2025-10-14T12:17:51+00:00",
+    "url": "https://github.com/vitejs/vite/commit/dff138188a9830be2f99b941e247748cde605b2e"
+  },
+  {
+    "sha": "446eb386329ef682d614c77958a542f2dc222880",
+    "message": "fix(esbuild): inject esbuild helpers correctly for esbuild 0.25.9+ (#20906)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-10-14T10:26:11+00:00",
+    "url": "https://github.com/vitejs/vite/commit/446eb386329ef682d614c77958a542f2dc222880"
+  },
+  {
+    "sha": "3fd6e924b4407ff4a3e3b42080d96c18f3256c8f",
+    "message": "test: add timeout to `untilBrowserLog` (#20905)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-10-14T10:07:13+00:00",
+    "url": "https://github.com/vitejs/vite/commit/3fd6e924b4407ff4a3e3b42080d96c18f3256c8f"
+  },
+  {
+    "sha": "6ebefe1bcac910874bbd0cc5a0473e3dea2e655f",
+    "message": "docs: update banner to Vite+ (#20931)",
+    "author": "TheAlexLichter",
+    "committer": "web-flow",
+    "date": "2025-10-14T05:52:52+00:00",
+    "url": "https://github.com/vitejs/vite/commit/6ebefe1bcac910874bbd0cc5a0473e3dea2e655f"
+  },
+  {
+    "sha": "73843567cc06eec6f1ae398696dc1ff0007f4e38",
+    "message": "Merge pull request #20925 from vitejs/renovate/all-minor-patch",
+    "author": "bluwy",
+    "committer": "web-flow",
+    "date": "2025-10-14T05:36:45+00:00",
+    "url": "https://github.com/vitejs/vite/commit/73843567cc06eec6f1ae398696dc1ff0007f4e38"
+  },
+  {
+    "sha": "879de86935a31b4e47ab907ddd859366518ce268",
+    "message": "fix(deps): update all non-major dependencies",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-14T04:43:09+00:00",
+    "url": "https://github.com/vitejs/vite/commit/879de86935a31b4e47ab907ddd859366518ce268"
+  },
+  {
+    "sha": "a5e3b064fa7ca981cb6f15f8e88806b36a99b8bf",
+    "message": "chore(deps): update rolldown-related dependencies (#20923)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-14T04:40:47+00:00",
+    "url": "https://github.com/vitejs/vite/commit/a5e3b064fa7ca981cb6f15f8e88806b36a99b8bf"
+  },
+  {
+    "sha": "2aa5ae3b9697b518b2ce0b26a4497571423a3b03",
+    "message": "build: override rolldown for stable lockfile (#20919)",
+    "author": "bluwy",
+    "committer": "web-flow",
+    "date": "2025-10-14T04:32:31+00:00",
+    "url": "https://github.com/vitejs/vite/commit/2aa5ae3b9697b518b2ce0b26a4497571423a3b03"
+  },
+  {
+    "sha": "3a92bc79b306a01b8aaf37f80b2239eaf6e488e7",
+    "message": "fix(css): avoid duplicate style for server rendered stylesheet link and client inline style during dev (#20767)",
+    "author": "hi-ogawa",
+    "committer": "web-flow",
+    "date": "2025-10-08T03:24:11+00:00",
+    "url": "https://github.com/vitejs/vite/commit/3a92bc79b306a01b8aaf37f80b2239eaf6e488e7"
+  },
+  {
+    "sha": "8953715a6c177d396d6c01490f2dd9eaa4a28919",
+    "message": "test: use `expect.poll` in build-old playground (#20904)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-10-07T12:05:53+00:00",
+    "url": "https://github.com/vitejs/vite/commit/8953715a6c177d396d6c01490f2dd9eaa4a28919"
+  },
+  {
+    "sha": "73b6d243e0398ee5d8d44c7d24162f4a0f4b1cf1",
+    "message": "fix: normalize path before calling `fileToBuiltUrl` (#20898)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-10-06T08:51:42+00:00",
+    "url": "https://github.com/vitejs/vite/commit/73b6d243e0398ee5d8d44c7d24162f4a0f4b1cf1"
+  },
+  {
+    "sha": "b95fa2aa7564eda4c9f05ee7616a2dbada35e463",
+    "message": "fix(dev): allow aliases starting with `//` (#20760)",
+    "author": "HunterLarco",
+    "committer": "web-flow",
+    "date": "2025-10-06T08:51:21+00:00",
+    "url": "https://github.com/vitejs/vite/commit/b95fa2aa7564eda4c9f05ee7616a2dbada35e463"
+  },
+  {
+    "sha": "74dca990b1b26e37c7d1fc3d3ae87667faaf8fbe",
+    "message": "chore(deps): update dependency markdown-it-image-size to v15 (#20897)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-06T03:56:37+00:00",
+    "url": "https://github.com/vitejs/vite/commit/74dca990b1b26e37c7d1fc3d3ae87667faaf8fbe"
+  },
+  {
+    "sha": "8a6586a4756c9f68cf891d61dcc9d2ec77be1e95",
+    "message": "docs(cli): document `vite preview` with more information (#20888)",
+    "author": "Flimm",
+    "committer": "web-flow",
+    "date": "2025-10-06T03:52:53+00:00",
+    "url": "https://github.com/vitejs/vite/commit/8a6586a4756c9f68cf891d61dcc9d2ec77be1e95"
+  },
+  {
+    "sha": "3dfe8a1572ae8ad247814c3d041f0421906eaaf7",
+    "message": "chore(deps): update dependency tsdown to ^0.15.6 (#20893)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-06T02:58:33+00:00",
+    "url": "https://github.com/vitejs/vite/commit/3dfe8a1572ae8ad247814c3d041f0421906eaaf7"
+  },
+  {
+    "sha": "3213f90ff0d8f274bcec65f40aac6dfcff1ac244",
+    "message": "fix(deps): update all non-major dependencies (#20894)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-06T02:56:24+00:00",
+    "url": "https://github.com/vitejs/vite/commit/3213f90ff0d8f274bcec65f40aac6dfcff1ac244"
+  },
+  {
+    "sha": "0dc3d28f644b0e8f362ff2f1f162ce046ceab282",
+    "message": "ci: remove unnecessary commit hash ambiguity check\n\nfollow up to #20792",
+    "author": "sapphi-red",
+    "committer": "sapphi-red",
+    "date": "2025-10-06T01:57:51+00:00",
+    "url": "https://github.com/vitejs/vite/commit/0dc3d28f644b0e8f362ff2f1f162ce046ceab282"
+  },
+  {
+    "sha": "5d8711737a1109c8c86050d9120798ab921828e6",
+    "message": "ci: prevent running ecosystem-ci on commits after the trigger comments\n\npartially ported https://github.com/nuxt/nuxt/commit/399df6bab3b702ed84c38f2ae1c253fb0bd06ca1\n\nCo-authored-by: Daniel Roe <daniel@roe.dev>",
+    "author": "sapphi-red",
+    "committer": "sapphi-red",
+    "date": "2025-10-06T01:54:46+00:00",
+    "url": "https://github.com/vitejs/vite/commit/5d8711737a1109c8c86050d9120798ab921828e6"
+  },
+  {
+    "sha": "29e98dc3efe35efbd978523367c05db7d2e7a278",
+    "message": "docs: correct `WebSocket` spelling (#20890)",
+    "author": "iiio2",
+    "committer": "web-flow",
+    "date": "2025-10-05T01:55:41+00:00",
+    "url": "https://github.com/vitejs/vite/commit/29e98dc3efe35efbd978523367c05db7d2e7a278"
+  },
+  {
+    "sha": "d3e7eeefa91e1992f47694d16fe4dbe708c4d80e",
+    "message": "fix(css): respect emitAssets when cssCodeSplit=false (#20883)",
+    "author": "lucalooz",
+    "committer": "web-flow",
+    "date": "2025-10-03T09:53:29+00:00",
+    "url": "https://github.com/vitejs/vite/commit/d3e7eeefa91e1992f47694d16fe4dbe708c4d80e"
+  },
+  {
+    "sha": "6537d15591619d7e1cfc1e50599bec16cd88340f",
+    "message": "fix(dev): remove timestamp query consistently (#20887)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-10-03T09:52:40+00:00",
+    "url": "https://github.com/vitejs/vite/commit/6537d15591619d7e1cfc1e50599bec16cd88340f"
+  },
+  {
+    "sha": "1ef57bc7700375bf4bca0edbf0a9e4517c5dd35b",
+    "message": "test: add test that ensures syntaxes not supported are lowered (#20886)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-10-03T03:28:30+00:00",
+    "url": "https://github.com/vitejs/vite/commit/1ef57bc7700375bf4bca0edbf0a9e4517c5dd35b"
+  },
+  {
+    "sha": "17e2517028550283eb253299a784001da57901e5",
+    "message": "release: v7.1.9",
+    "author": "bluwy",
+    "committer": "bluwy",
+    "date": "2025-10-03T00:41:39+00:00",
+    "url": "https://github.com/vitejs/vite/commit/17e2517028550283eb253299a784001da57901e5"
+  },
+  {
+    "sha": "12d72b0538ef1540bfb0f1dd8a44b75deaa3464e",
+    "message": "revert(server): drain stdin when not interactive (#20885)",
+    "author": "bluwy",
+    "committer": "web-flow",
+    "date": "2025-10-03T00:39:26+00:00",
+    "url": "https://github.com/vitejs/vite/commit/12d72b0538ef1540bfb0f1dd8a44b75deaa3464e"
+  },
+  {
+    "sha": "d395e821d9927875cca9fb7d7354478b2701f8c7",
+    "message": "docs: add plugin hook filter info to Plugin Authors guide (#20756)\n\nCo-authored-by: bluwy <bjornlu.dev@gmail.com>",
+    "author": "abbasyed",
+    "committer": "web-flow",
+    "date": "2025-10-02T14:16:09+00:00",
+    "url": "https://github.com/vitejs/vite/commit/d395e821d9927875cca9fb7d7354478b2701f8c7"
+  },
+  {
+    "sha": "8d12c8bb14061713e0b7636dd2e188533c3b533a",
+    "message": "release: v7.1.8",
+    "author": "sapphi-red",
+    "committer": "sapphi-red",
+    "date": "2025-10-02T06:15:35+00:00",
+    "url": "https://github.com/vitejs/vite/commit/8d12c8bb14061713e0b7636dd2e188533c3b533a"
+  },
+  {
+    "sha": "0fa0653f15c1337bfdee8787d777e27373c3bb90",
+    "message": "release: create-vite@8.0.2",
+    "author": "sapphi-red",
+    "committer": "sapphi-red",
+    "date": "2025-10-02T05:49:17+00:00",
+    "url": "https://github.com/vitejs/vite/commit/0fa0653f15c1337bfdee8787d777e27373c3bb90"
+  },
+  {
+    "sha": "63e040f1ca6b635a007eb40aa7c8b891e8cc5799",
+    "message": "fix(glob): fix HMR for array patterns with exclusions (#20872)",
+    "author": "abbasyed",
+    "committer": "web-flow",
+    "date": "2025-10-02T05:43:27+00:00",
+    "url": "https://github.com/vitejs/vite/commit/63e040f1ca6b635a007eb40aa7c8b891e8cc5799"
+  },
+  {
+    "sha": "24a61a3f5404279e91f7ceebf7449a5e874f9d56",
+    "message": "fix(css): improve url escape characters handling (#20847)",
+    "author": "ia319",
+    "committer": "web-flow",
+    "date": "2025-10-02T04:43:22+00:00",
+    "url": "https://github.com/vitejs/vite/commit/24a61a3f5404279e91f7ceebf7449a5e874f9d56"
+  },
+  {
+    "sha": "4e35c9dfcf948e333f22add061b84b9e9603cafd",
+    "message": "feat(create-vite): bump TS to 5.9 (#20870)",
+    "author": "ArnaudBarre",
+    "committer": "web-flow",
+    "date": "2025-10-02T04:42:56+00:00",
+    "url": "https://github.com/vitejs/vite/commit/4e35c9dfcf948e333f22add061b84b9e9603cafd"
+  },
+  {
+    "sha": "6bc6c4dbc23501577d3919dc841454eb2eb14a54",
+    "message": "fix(dev): skip JS responses for document requests (#20866)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-10-02T03:39:54+00:00",
+    "url": "https://github.com/vitejs/vite/commit/6bc6c4dbc23501577d3919dc841454eb2eb14a54"
+  },
+  {
+    "sha": "c1caacdfae2917e91d26d3cb4d3a80d9fa11634f",
+    "message": "docs(create-vite): mention oxc in React templates (#20871)",
+    "author": "ArnaudBarre",
+    "committer": "web-flow",
+    "date": "2025-10-02T03:01:48+00:00",
+    "url": "https://github.com/vitejs/vite/commit/c1caacdfae2917e91d26d3cb4d3a80d9fa11634f"
+  },
+  {
+    "sha": "166a178f45b6e48db27b5626559f5ec3358c2fb4",
+    "message": "chore: update url of `create-react-app` license (#20865)",
+    "author": "iiio2",
+    "committer": "web-flow",
+    "date": "2025-10-02T02:10:57+00:00",
+    "url": "https://github.com/vitejs/vite/commit/166a178f45b6e48db27b5626559f5ec3358c2fb4"
+  },
+  {
+    "sha": "d4eca986d679c77bd449db20fd99d8255985b550",
+    "message": "fix: keep ids for virtual modules as-is (#20808)\n\nCo-authored-by: btea <2356281422@qq.com>",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-10-01T11:46:31+00:00",
+    "url": "https://github.com/vitejs/vite/commit/d4eca986d679c77bd449db20fd99d8255985b550"
+  },
+  {
+    "sha": "e670799e123dca78e1a63aeb06dbadade3d5ab51",
+    "message": "fix(deps): update artichokie to 0.4.2 (#20864)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-10-01T05:12:32+00:00",
+    "url": "https://github.com/vitejs/vite/commit/e670799e123dca78e1a63aeb06dbadade3d5ab51"
+  },
+  {
+    "sha": "bb950e92b372f9a52245e9542cf9d9700d23ef8c",
+    "message": "fix(server): drain stdin when not interactive (#20837)",
+    "author": "thatguystone",
+    "committer": "web-flow",
+    "date": "2025-09-30T23:52:08+00:00",
+    "url": "https://github.com/vitejs/vite/commit/bb950e92b372f9a52245e9542cf9d9700d23ef8c"
+  },
+  {
+    "sha": "788a183afce57de13f5656f0cf42cdf6fdc3ebaa",
+    "message": "fix(deps): update all non-major dependencies (#20855)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-30T07:45:32+00:00",
+    "url": "https://github.com/vitejs/vite/commit/788a183afce57de13f5656f0cf42cdf6fdc3ebaa"
+  },
+  {
+    "sha": "4dd06fdc8d643059c2abf88188eae7c4877aab6e",
+    "message": "chore(deps): update rolldown-related dependencies (#20854)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-30T07:36:54+00:00",
+    "url": "https://github.com/vitejs/vite/commit/4dd06fdc8d643059c2abf88188eae7c4877aab6e"
+  },
+  {
+    "sha": "4a0c13596f558e41b91bdec3b5d1bc56a6279a71",
+    "message": "chore: replace `tseslint.config` with `defineConfig` (#20856)",
+    "author": "9romise",
+    "committer": "web-flow",
+    "date": "2025-09-30T01:45:04+00:00",
+    "url": "https://github.com/vitejs/vite/commit/4a0c13596f558e41b91bdec3b5d1bc56a6279a71"
+  },
+  {
+    "sha": "302f8091b2a5e342f90d98c97331d2177bb48336",
+    "message": "feat(create-vite): add @types/node to typescript templates (#18642)",
+    "author": "smeng9",
+    "committer": "web-flow",
+    "date": "2025-09-25T08:00:32+00:00",
+    "url": "https://github.com/vitejs/vite/commit/302f8091b2a5e342f90d98c97331d2177bb48336"
+  },
+  {
+    "sha": "d65a9831c984e562c5bf2b5f427de16f6e1bd931",
+    "message": "fix(server): improve malformed URL handling in middlewares (#20830)\n\nCo-authored-by: copilot-swe-agent[bot] <198982749+Copilot@users.noreply.github.com>\nCo-authored-by: sapphi-red <49056869+sapphi-red@users.noreply.github.com>\nCo-authored-by: bluwy <bjornlu.dev@gmail.com>",
+    "author": "Copilot",
+    "committer": "web-flow",
+    "date": "2025-09-25T00:42:24+00:00",
+    "url": "https://github.com/vitejs/vite/commit/d65a9831c984e562c5bf2b5f427de16f6e1bd931"
+  },
+  {
+    "sha": "fdb758a51796b1ab605437b2eee778a84e87e169",
+    "message": "docs(create-vite): provide deno example (#20747)",
+    "author": "iiio2",
+    "committer": "web-flow",
+    "date": "2025-09-24T11:00:57+00:00",
+    "url": "https://github.com/vitejs/vite/commit/fdb758a51796b1ab605437b2eee778a84e87e169"
+  },
+  {
+    "sha": "4a40a8ec4d26eae152c9bf223644bf0afa0ac249",
+    "message": "chore: simplify sort-imports rule (#19774)",
+    "author": "OnlyWick",
+    "committer": "web-flow",
+    "date": "2025-09-24T02:02:16+00:00",
+    "url": "https://github.com/vitejs/vite/commit/4a40a8ec4d26eae152c9bf223644bf0afa0ac249"
+  },
+  {
+    "sha": "15e705aba45a9da6ab0360198eb3a9060bd8b9ca",
+    "message": "release: create-vite@8.0.1",
+    "author": "sapphi-red",
+    "committer": "sapphi-red",
+    "date": "2025-09-23T14:02:37+00:00",
+    "url": "https://github.com/vitejs/vite/commit/15e705aba45a9da6ab0360198eb3a9060bd8b9ca"
+  },
+  {
+    "sha": "01ae66387cf1f44e029c427251af7d09b9eb2567",
+    "message": "fix(create-vite): fix installing dependencies (#20826)",
+    "author": "nicolo-ribaudo",
+    "committer": "web-flow",
+    "date": "2025-09-23T14:00:05+00:00",
+    "url": "https://github.com/vitejs/vite/commit/01ae66387cf1f44e029c427251af7d09b9eb2567"
+  },
+  {
+    "sha": "0021527ccffcbf9baf447e6d111a8a7210750ebe",
+    "message": "release: create-vite@8.0.0",
+    "author": "sapphi-red",
+    "committer": "sapphi-red",
+    "date": "2025-09-23T08:18:18+00:00",
+    "url": "https://github.com/vitejs/vite/commit/0021527ccffcbf9baf447e6d111a8a7210750ebe"
+  },
+  {
+    "sha": "ea68a8868c7ee249213057f8a81c3f92a9839dde",
+    "message": "chore(deps): update rolldown-related dependencies (#20810)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: sapphi-red <49056869+sapphi-red@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-23T05:26:18+00:00",
+    "url": "https://github.com/vitejs/vite/commit/ea68a8868c7ee249213057f8a81c3f92a9839dde"
+  },
+  {
+    "sha": "0c1bc8af3422a4c4a3f39ba4a759d9f169e04833",
+    "message": "fix(create-vite): use shorter command name for `run dev` for each package manager (#20821)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-09-23T04:46:33+00:00",
+    "url": "https://github.com/vitejs/vite/commit/0c1bc8af3422a4c4a3f39ba4a759d9f169e04833"
+  },
+  {
+    "sha": "123f2396c8e84308928daf0d61488fa886fc7d50",
+    "message": "feat(create-vite): ask rolldown-vite before asking auto install (#20820)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-09-23T04:08:06+00:00",
+    "url": "https://github.com/vitejs/vite/commit/123f2396c8e84308928daf0d61488fa886fc7d50"
+  },
+  {
+    "sha": "d7d634c0415812dc1ca4f343368906e6f8253158",
+    "message": "release: create-vite@8.0.0-beta.0",
+    "author": "sapphi-red",
+    "committer": "sapphi-red",
+    "date": "2025-09-23T02:20:19+00:00",
+    "url": "https://github.com/vitejs/vite/commit/d7d634c0415812dc1ca4f343368906e6f8253158"
+  },
+  {
+    "sha": "052aa88d5618e48a47fe8e868157e768ce38af2e",
+    "message": "feat(create-vite): support React Compiler (#20704)",
+    "author": "ArnaudBarre",
+    "committer": "web-flow",
+    "date": "2025-09-23T02:12:18+00:00",
+    "url": "https://github.com/vitejs/vite/commit/052aa88d5618e48a47fe8e868157e768ce38af2e"
+  },
+  {
+    "sha": "c15847ea46907f34302d616a9d83e717cec6758b",
+    "message": "docs(rolldown): recommend pinning the version (#20814)\n\nCo-authored-by: graphite-app[bot] <96075541+graphite-app[bot]@users.noreply.github.com>",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-09-23T01:49:50+00:00",
+    "url": "https://github.com/vitejs/vite/commit/c15847ea46907f34302d616a9d83e717cec6758b"
+  },
+  {
+    "sha": "925cefe8ee5c88c9b5b6fa525f46addc4a8aef83",
+    "message": "feat(create-vite): support auto install dependencies and start dev (#20468)\n\nCo-authored-by: copilot-swe-agent[bot] <198982749+Copilot@users.noreply.github.com>\nCo-authored-by: sapphi-red <49056869+sapphi-red@users.noreply.github.com>\nCo-authored-by: ivan <sun_day500@163.com>\nCo-authored-by: Bjorn Lu <bjornlu.dev@gmail.com>",
+    "author": "Copilot",
+    "committer": "web-flow",
+    "date": "2025-09-22T12:35:09+00:00",
+    "url": "https://github.com/vitejs/vite/commit/925cefe8ee5c88c9b5b6fa525f46addc4a8aef83"
+  },
+  {
+    "sha": "b3227d5398a14c1a7aa9a1a997879bca4d80e719",
+    "message": "feat(create-vite): scaffold with rolldown-vite (#20739)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-09-22T12:11:18+00:00",
+    "url": "https://github.com/vitejs/vite/commit/b3227d5398a14c1a7aa9a1a997879bca4d80e719"
+  },
+  {
+    "sha": "52469c3dfe6f46a928a24805ef498993de5d491c",
+    "message": "feat(create-vite): set types compiler option in tsconfigs (#20132)\n\nCo-authored-by: 翠 <green@sapphi.red>",
+    "author": "ArnaudBarre",
+    "committer": "web-flow",
+    "date": "2025-09-22T12:09:43+00:00",
+    "url": "https://github.com/vitejs/vite/commit/52469c3dfe6f46a928a24805ef498993de5d491c"
+  },
+  {
+    "sha": "b178f90ad0b337fc2a2e5c5091e889a9912ce948",
+    "message": "feat(create-vite): set default title in index.html to project name (#20519)\n\nCo-authored-by: copilot-swe-agent[bot] <198982749+Copilot@users.noreply.github.com>\nCo-authored-by: sapphi-red <49056869+sapphi-red@users.noreply.github.com>",
+    "author": "Copilot",
+    "committer": "web-flow",
+    "date": "2025-09-22T11:42:28+00:00",
+    "url": "https://github.com/vitejs/vite/commit/b178f90ad0b337fc2a2e5c5091e889a9912ce948"
+  },
+  {
+    "sha": "03a56c50a1a6eac76c99b0ce00c17518ed3ccae6",
+    "message": "feat(create-vite): add `--interactive` / `--no-interactive` (#20797)\n\nCo-authored-by: Bjorn Lu <bjornlu.dev@gmail.com>",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-09-22T11:16:07+00:00",
+    "url": "https://github.com/vitejs/vite/commit/03a56c50a1a6eac76c99b0ce00c17518ed3ccae6"
+  },
+  {
+    "sha": "19e089fe2e2ae666905acc235f1a3783b3dfe386",
+    "message": "release: create-vite@7.1.3",
+    "author": "sapphi-red",
+    "committer": "sapphi-red",
+    "date": "2025-09-22T05:53:37+00:00",
+    "url": "https://github.com/vitejs/vite/commit/19e089fe2e2ae666905acc235f1a3783b3dfe386"
+  },
+  {
+    "sha": "693d25510aba3322e8e689764df8c3b18db04a98",
+    "message": "release: v7.1.7",
+    "author": "sapphi-red",
+    "committer": "sapphi-red",
+    "date": "2025-09-22T05:53:16+00:00",
+    "url": "https://github.com/vitejs/vite/commit/693d25510aba3322e8e689764df8c3b18db04a98"
+  },
+  {
+    "sha": "76ca3a4fba9f389ed3d7c8cd0e052287055dd47b",
+    "message": "docs: add `import.meta.env.DEV` example (#20352)\n\nCo-authored-by: graphite-app[bot] <96075541+graphite-app[bot]@users.noreply.github.com>\nCo-authored-by: sapphi-red <49056869+sapphi-red@users.noreply.github.com>",
+    "author": "adithyaa-s",
+    "committer": "web-flow",
+    "date": "2025-09-22T04:46:12+00:00",
+    "url": "https://github.com/vitejs/vite/commit/76ca3a4fba9f389ed3d7c8cd0e052287055dd47b"
+  },
+  {
+    "sha": "98a3484733443ee529870477a6ab6a03572e3cbc",
+    "message": "fix(hmr): wait for `import.meta.hot.prune` callbacks to complete before running other HMRs (#20698)\n\nCo-authored-by: Bjorn Lu <bjornlu.dev@gmail.com>",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-09-22T04:01:24+00:00",
+    "url": "https://github.com/vitejs/vite/commit/98a3484733443ee529870477a6ab6a03572e3cbc"
+  },
+  {
+    "sha": "9f32b1dc710991c53a9f665c8d0d6945f342bf92",
+    "message": "fix(hmr): trigger prune event when import is removed from non hmr module (#20768)",
+    "author": "hi-ogawa",
+    "committer": "web-flow",
+    "date": "2025-09-22T03:59:12+00:00",
+    "url": "https://github.com/vitejs/vite/commit/9f32b1dc710991c53a9f665c8d0d6945f342bf92"
+  },
+  {
+    "sha": "2a4fe412d5033a482392699f1f8919e63b875055",
+    "message": "chore(deps): update tj-actions/changed-files action to v47 (#20813)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-22T03:42:55+00:00",
+    "url": "https://github.com/vitejs/vite/commit/2a4fe412d5033a482392699f1f8919e63b875055"
+  },
+  {
+    "sha": "8ccf2b671f1fa8fea5c342158e90af56e5ae3980",
+    "message": "chore(deps): update actions/setup-node action to v5 (#20812)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-22T03:33:18+00:00",
+    "url": "https://github.com/vitejs/vite/commit/8ccf2b671f1fa8fea5c342158e90af56e5ae3980"
+  },
+  {
+    "sha": "a50a16274ab6a23cb14b2b65b8df4a36dc5f84d2",
+    "message": "fix(create-vite): support deno create command (#20806)",
+    "author": "PTPhongKMF",
+    "committer": "web-flow",
+    "date": "2025-09-22T03:25:14+00:00",
+    "url": "https://github.com/vitejs/vite/commit/a50a16274ab6a23cb14b2b65b8df4a36dc5f84d2"
+  },
+  {
+    "sha": "9f2247c066cac75746356c9391845235445a154b",
+    "message": "fix(deps): update all non-major dependencies (#20811)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-22T03:06:08+00:00",
+    "url": "https://github.com/vitejs/vite/commit/9f2247c066cac75746356c9391845235445a154b"
+  },
+  {
+    "sha": "bf3b1f6cfdc1ddccad21cd1ae8c3904a4eef712d",
+    "message": "chore: ensure `@vitejs/` scope for private packages names (#20801)",
+    "author": "hi-ogawa",
+    "committer": "web-flow",
+    "date": "2025-09-20T13:00:45+00:00",
+    "url": "https://github.com/vitejs/vite/commit/bf3b1f6cfdc1ddccad21cd1ae8c3904a4eef712d"
+  },
+  {
+    "sha": "105abe87c412cf0f83859ba41fed869221cbb3e0",
+    "message": "fix(glob): handle glob imports from folders starting with dot (#20800)\n\nCo-authored-by: copilot-swe-agent[bot] <198982749+Copilot@users.noreply.github.com>\nCo-authored-by: sapphi-red <49056869+sapphi-red@users.noreply.github.com>",
+    "author": "Copilot",
+    "committer": "web-flow",
+    "date": "2025-09-20T11:01:06+00:00",
+    "url": "https://github.com/vitejs/vite/commit/105abe87c412cf0f83859ba41fed869221cbb3e0"
+  },
+  {
+    "sha": "c095037129d44a4991f57172a2eadbd2e45c6543",
+    "message": "docs: fix `buildApp` type mismatch in code example (#20798)",
+    "author": "serhalp",
+    "committer": "web-flow",
+    "date": "2025-09-19T00:59:23+00:00",
+    "url": "https://github.com/vitejs/vite/commit/c095037129d44a4991f57172a2eadbd2e45c6543"
+  },
+  {
+    "sha": "f56d417c0e4a90c69cd5fd58b081ef74ffa8dfca",
+    "message": "ci: disallow installation scripts before publish (#20786)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-09-18T09:24:52+00:00",
+    "url": "https://github.com/vitejs/vite/commit/f56d417c0e4a90c69cd5fd58b081ef74ffa8dfca"
+  },
+  {
+    "sha": "4c4583ce7a13306e0853901570c5d95517fe81da",
+    "message": "fix(build): fix ssr environment `emitAssets: true` when `sharedConfigBuild: true` (#20787)",
+    "author": "hi-ogawa",
+    "committer": "web-flow",
+    "date": "2025-09-18T08:16:42+00:00",
+    "url": "https://github.com/vitejs/vite/commit/4c4583ce7a13306e0853901570c5d95517fe81da"
+  },
+  {
+    "sha": "fe68ab3f6135645f7ee424554ce367a23c125211",
+    "message": "ci: avoid interpolation (#20794)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-09-18T08:06:42+00:00",
+    "url": "https://github.com/vitejs/vite/commit/fe68ab3f6135645f7ee424554ce367a23c125211"
+  },
+  {
+    "sha": "6901fdb79a24077915681da143599561b349622b",
+    "message": "ci: disable pnpm cache when publishing (#20795)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-09-18T08:06:24+00:00",
+    "url": "https://github.com/vitejs/vite/commit/6901fdb79a24077915681da143599561b349622b"
+  },
+  {
+    "sha": "d8169f0dc4adfe7a8a239028c100669595bb22b9",
+    "message": "ci: pin yyx990803/release-tag (#20793)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-09-18T05:26:06+00:00",
+    "url": "https://github.com/vitejs/vite/commit/d8169f0dc4adfe7a8a239028c100669595bb22b9"
+  },
+  {
+    "sha": "6f8a5046ff461ede2254a1a138a069b90aeec766",
+    "message": "ci: remove unnecessary commit hash ambiguity check (#20792)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-09-18T05:18:56+00:00",
+    "url": "https://github.com/vitejs/vite/commit/6f8a5046ff461ede2254a1a138a069b90aeec766"
+  },
+  {
+    "sha": "9bc9d1258f550e9d8f5e530cd27aecb1bee32bdb",
+    "message": "fix(client): use CSP nonce when rendering error overlay (#20791)",
+    "author": "thatguystone",
+    "committer": "web-flow",
+    "date": "2025-09-18T04:24:25+00:00",
+    "url": "https://github.com/vitejs/vite/commit/9bc9d1258f550e9d8f5e530cd27aecb1bee32bdb"
+  },
+  {
+    "sha": "0c3bbe7b958234a1757223cc8953aa2529207547",
+    "message": "release: create-vite@7.1.2",
+    "author": "sapphi-red",
+    "committer": "sapphi-red",
+    "date": "2025-09-18T03:42:43+00:00",
+    "url": "https://github.com/vitejs/vite/commit/0c3bbe7b958234a1757223cc8953aa2529207547"
+  },
+  {
+    "sha": "54377f70ad72d56a2c5b4f36a812b5991573d5b1",
+    "message": "release: v7.1.6",
+    "author": "sapphi-red",
+    "committer": "sapphi-red",
+    "date": "2025-09-18T03:42:06+00:00",
+    "url": "https://github.com/vitejs/vite/commit/54377f70ad72d56a2c5b4f36a812b5991573d5b1"
+  },
+  {
+    "sha": "f92dc0a1966f4cb0ce4fd47e03f2d9292ccc4d96",
+    "message": "test: remove redundant `ssr: true` in playground/environment-react-ssr (#20785)",
+    "author": "hi-ogawa",
+    "committer": "web-flow",
+    "date": "2025-09-18T03:38:12+00:00",
+    "url": "https://github.com/vitejs/vite/commit/f92dc0a1966f4cb0ce4fd47e03f2d9292ccc4d96"
+  },
+  {
+    "sha": "91e68a3015bdf30667ba9365f8fc51d3571f10d0",
+    "message": "fix(create-vite): unique name for tanstack router options (#20783)",
+    "author": "TheAlexLichter",
+    "committer": "web-flow",
+    "date": "2025-09-17T02:15:04+00:00",
+    "url": "https://github.com/vitejs/vite/commit/91e68a3015bdf30667ba9365f8fc51d3571f10d0"
+  },
+  {
+    "sha": "6d3e37158bc2b9447621140f6329142317f19877",
+    "message": "docs: add zephyr cloud deployment docs (#20746)",
+    "author": "Nsttt",
+    "committer": "web-flow",
+    "date": "2025-09-16T13:05:52+00:00",
+    "url": "https://github.com/vitejs/vite/commit/6d3e37158bc2b9447621140f6329142317f19877"
+  },
+  {
+    "sha": "88af2ae7df77160e7d11a9fa147a4967c8499f13",
+    "message": "fix(deps): update all non-major dependencies (#20773)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: sapphi-red <49056869+sapphi-red@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-15T07:02:22+00:00",
+    "url": "https://github.com/vitejs/vite/commit/88af2ae7df77160e7d11a9fa147a4967c8499f13"
+  },
+  {
+    "sha": "d785e72f2ead705e8b2416c0a5097878fced3435",
+    "message": "chore(deps): update rolldown-related dependencies (#20772)",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-15T06:00:24+00:00",
+    "url": "https://github.com/vitejs/vite/commit/d785e72f2ead705e8b2416c0a5097878fced3435"
+  },
+  {
+    "sha": "138d71e2193ce3d30bd32313393ecb6071655018",
+    "message": "fix(deps): update dependency axios to v1.12.0 [security] (#20763)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-15T05:49:13+00:00",
+    "url": "https://github.com/vitejs/vite/commit/138d71e2193ce3d30bd32313393ecb6071655018"
+  },
+  {
+    "sha": "cc54e294746d3eac868de96f85d98dd0fa0cda11",
+    "message": "fix(types): strict env typings fail when `skipLibCheck` is `false` (#20755)",
+    "author": "NeoIsRecursive",
+    "committer": "web-flow",
+    "date": "2025-09-13T14:22:30+00:00",
+    "url": "https://github.com/vitejs/vite/commit/cc54e294746d3eac868de96f85d98dd0fa0cda11"
+  },
+  {
+    "sha": "7e8e0043d60379e11da481d9cc3c3556c9756ac0",
+    "message": "fix(esbuild): inject esbuild helper functions with minified `$` variables correctly (#20761)",
+    "author": "james-od",
+    "committer": "web-flow",
+    "date": "2025-09-13T13:53:48+00:00",
+    "url": "https://github.com/vitejs/vite/commit/7e8e0043d60379e11da481d9cc3c3556c9756ac0"
+  },
+  {
+    "sha": "a679a643404c95556dda2670643e14eca9c585bd",
+    "message": "fix: fallback terser to main thread when nameCache is provided (#20750)",
+    "author": "AntaresQAQ",
+    "committer": "web-flow",
+    "date": "2025-09-12T09:22:15+00:00",
+    "url": "https://github.com/vitejs/vite/commit/a679a643404c95556dda2670643e14eca9c585bd"
+  },
+  {
+    "sha": "a67bb5fbec5f3e42151dc7e3166858d0d33533de",
+    "message": "chore(deps): update rolldown-related dependencies (#20675)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: sapphi-red <49056869+sapphi-red@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-08T13:00:08+00:00",
+    "url": "https://github.com/vitejs/vite/commit/a67bb5fbec5f3e42151dc7e3166858d0d33533de"
+  },
+  {
+    "sha": "feeb8bccfb6981c21f3f8a09b26e36373a51dae0",
+    "message": "refactor(create-vite): migrate `tseslint.config` to ESLint core's `defineConfig` (#20734)",
+    "author": "bxacosta",
+    "committer": "web-flow",
+    "date": "2025-09-08T08:55:55+00:00",
+    "url": "https://github.com/vitejs/vite/commit/feeb8bccfb6981c21f3f8a09b26e36373a51dae0"
+  },
+  {
+    "sha": "564754061e9494f355370e31ee9d7ea5abef6037",
+    "message": "release: v7.1.5",
+    "author": "sapphi-red",
+    "committer": "sapphi-red",
+    "date": "2025-09-08T06:47:39+00:00",
+    "url": "https://github.com/vitejs/vite/commit/564754061e9494f355370e31ee9d7ea5abef6037"
+  },
+  {
+    "sha": "09f2b52e8d5907f26602653caf41b3a56692600d",
+    "message": "fix: upgrade sirv to 3.0.2 (#20735)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-09-08T06:17:23+00:00",
+    "url": "https://github.com/vitejs/vite/commit/09f2b52e8d5907f26602653caf41b3a56692600d"
+  },
+  {
+    "sha": "14015d794f69accba68798bd0e15135bc51c9c1e",
+    "message": "fix: apply `fs.strict` check to HTML files (#20736)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-09-08T06:10:40+00:00",
+    "url": "https://github.com/vitejs/vite/commit/14015d794f69accba68798bd0e15135bc51c9c1e"
+  },
+  {
+    "sha": "122bfbabeb1f095ce7cabd30893e5531e9a007c4",
+    "message": "fix(deps): update all non-major dependencies (#20732)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-08T04:34:56+00:00",
+    "url": "https://github.com/vitejs/vite/commit/122bfbabeb1f095ce7cabd30893e5531e9a007c4"
+  },
+  {
+    "sha": "0ee8e8795efddf8bdb94f9827c0b16244e7f3e5e",
+    "message": "chore(deps): update actions/github-script action to v8 (#20733)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-08T04:15:31+00:00",
+    "url": "https://github.com/vitejs/vite/commit/0ee8e8795efddf8bdb94f9827c0b16244e7f3e5e"
+  },
+  {
+    "sha": "bcc31449c0c4f852ccb1eedda1842bc7ded23d01",
+    "message": "release: v7.1.4",
+    "author": "sapphi-red",
+    "committer": "sapphi-red",
+    "date": "2025-09-01T10:39:39+00:00",
+    "url": "https://github.com/vitejs/vite/commit/bcc31449c0c4f852ccb1eedda1842bc7ded23d01"
+  },
+  {
+    "sha": "0401feba17e60bd7e976c5643128a0da49670a83",
+    "message": "fix(deps): update all non-major dependencies (#20709)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: sapphi-red <49056869+sapphi-red@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-01T10:11:39+00:00",
+    "url": "https://github.com/vitejs/vite/commit/0401feba17e60bd7e976c5643128a0da49670a83"
+  },
+  {
+    "sha": "537fcf91862a1bf51e70ce6fe9b414319dd3a675",
+    "message": "chore: remove unused constants entry from rolldown.config.ts (#20710)",
+    "author": "Jungzl",
+    "committer": "web-flow",
+    "date": "2025-09-01T09:13:40+00:00",
+    "url": "https://github.com/vitejs/vite/commit/537fcf91862a1bf51e70ce6fe9b414319dd3a675"
+  },
+  {
+    "sha": "79d10ed6341ba7a751d007b7ad113a9b8be9c853",
+    "message": "fix: add missing awaits (#20697)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-09-01T05:17:20+00:00",
+    "url": "https://github.com/vitejs/vite/commit/79d10ed6341ba7a751d007b7ad113a9b8be9c853"
+  },
+  {
+    "sha": "8099582e5364f907f2bc6cb8e2d52ae0c4d937e4",
+    "message": "refactor: remove unnecessary `minify` parameter from `finalizeCss` (#20701)",
+    "author": "shulaoda",
+    "committer": "web-flow",
+    "date": "2025-08-29T15:10:37+00:00",
+    "url": "https://github.com/vitejs/vite/commit/8099582e5364f907f2bc6cb8e2d52ae0c4d937e4"
+  },
+  {
+    "sha": "63244e89f299b81462f855a5fcc808c028158d43",
+    "message": "docs: clarify kind for `hotUpdate` / `handleHotUpdate` hooks (#20700)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-08-29T14:53:11+00:00",
+    "url": "https://github.com/vitejs/vite/commit/63244e89f299b81462f855a5fcc808c028158d43"
+  },
+  {
+    "sha": "7f6af9d8717f840404a43e1de65436e87216936f",
+    "message": "docs(server): add reference link for 'server.watcher' null behavior (#20687)",
+    "author": "wo-o29",
+    "committer": "web-flow",
+    "date": "2025-08-27T04:05:05+00:00",
+    "url": "https://github.com/vitejs/vite/commit/7f6af9d8717f840404a43e1de65436e87216936f"
+  },
+  {
+    "sha": "1889de21d98873d01aa68b53e7c2a665faf04d39",
+    "message": "chore(deps): update actions-cool/issues-helper digest to 45d75b6 (#20689)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-27T03:48:32+00:00",
+    "url": "https://github.com/vitejs/vite/commit/1889de21d98873d01aa68b53e7c2a665faf04d39"
+  },
+  {
+    "sha": "91b5dc18e7119d0df59abfdaa6126e9f58503c65",
+    "message": "docs(config): fix type of preview.allowedHosts to 'string[] | true' (#20688)",
+    "author": "wo-o29",
+    "committer": "web-flow",
+    "date": "2025-08-27T03:47:14+00:00",
+    "url": "https://github.com/vitejs/vite/commit/91b5dc18e7119d0df59abfdaa6126e9f58503c65"
+  },
+  {
+    "sha": "f367453ca2825bc8a390d41c5d13b161756f2b41",
+    "message": "fix: pass rollup watch options when building in watch mode (#20674)\n\nSigned-off-by: Ferdinand Thiessen <opensource@fthiessen.de>",
+    "author": "susnux",
+    "committer": "web-flow",
+    "date": "2025-08-26T11:54:05+00:00",
+    "url": "https://github.com/vitejs/vite/commit/f367453ca2825bc8a390d41c5d13b161756f2b41"
+  },
+  {
+    "sha": "9719497adec4ad5ead21cafa19a324bb1d480194",
+    "message": "docs(rolldown): update hook filter link (#20680)",
+    "author": "bluwy",
+    "committer": "web-flow",
+    "date": "2025-08-25T09:00:28+00:00",
+    "url": "https://github.com/vitejs/vite/commit/9719497adec4ad5ead21cafa19a324bb1d480194"
+  },
+  {
+    "sha": "d0ebe36b85cd4d83343e1c4aaf71bbf0dca3fd6f",
+    "message": "docs(config): clarify environment variable loading in Vite config (#20624)\n\nCo-authored-by: 翠 <green@sapphi.red>",
+    "author": "abdelrhman-arnos",
+    "committer": "web-flow",
+    "date": "2025-08-25T05:22:51+00:00",
+    "url": "https://github.com/vitejs/vite/commit/d0ebe36b85cd4d83343e1c4aaf71bbf0dca3fd6f"
+  },
+  {
+    "sha": "9ee86bfbdb1ace615c2b2d798f0958d14b5cbe7e",
+    "message": "chore(deps): update actions/upload-pages-artifact action to v4 (#20678)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-25T05:21:32+00:00",
+    "url": "https://github.com/vitejs/vite/commit/9ee86bfbdb1ace615c2b2d798f0958d14b5cbe7e"
+  },
+  {
+    "sha": "3d41e5695ece945454e8da975d445132bc4d4194",
+    "message": "chore(deps): update amannn/action-semantic-pull-request digest to 48f2562 (#20632)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-25T04:45:04+00:00",
+    "url": "https://github.com/vitejs/vite/commit/3d41e5695ece945454e8da975d445132bc4d4194"
+  },
+  {
+    "sha": "5a274b29df83744cf0ce4dafd94029d2a9e01135",
+    "message": "fix(deps): update all non-major dependencies (#20676)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: sapphi-red <49056869+sapphi-red@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-25T04:16:57+00:00",
+    "url": "https://github.com/vitejs/vite/commit/5a274b29df83744cf0ce4dafd94029d2a9e01135"
+  },
+  {
+    "sha": "816d800d6f2739fc39978aa13509b085ca3490a1",
+    "message": "docs: add RSC support (#20618)\n\nCo-authored-by: Claude <noreply@anthropic.com>\nCo-authored-by: Bjorn Lu <bjornlu.dev@gmail.com>",
+    "author": "hi-ogawa",
+    "committer": "web-flow",
+    "date": "2025-08-25T00:45:00+00:00",
+    "url": "https://github.com/vitejs/vite/commit/816d800d6f2739fc39978aa13509b085ca3490a1"
+  },
+  {
+    "sha": "e899bc7c73a27cdf327875e5d696c50d396a7fc2",
+    "message": "test: add sourcemap visualizer link to worker-iife tests (#20661)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-08-21T11:53:23+00:00",
+    "url": "https://github.com/vitejs/vite/commit/e899bc7c73a27cdf327875e5d696c50d396a7fc2"
+  },
+  {
+    "sha": "d52cf887fddcfe9e19b02d20de302fae4bbffd1f",
+    "message": "docs: use root relative paths for internal links (#20656)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-08-20T11:17:09+00:00",
+    "url": "https://github.com/vitejs/vite/commit/d52cf887fddcfe9e19b02d20de302fae4bbffd1f"
+  },
+  {
+    "sha": "84079a84ad94de4c1ef4f1bdb2ab448ff2c01196",
+    "message": "docs: update plugins page (#20649)\n\nCo-authored-by: Bjorn Lu <bjornlu.dev@gmail.com>",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-08-20T01:21:34+00:00",
+    "url": "https://github.com/vitejs/vite/commit/84079a84ad94de4c1ef4f1bdb2ab448ff2c01196"
+  },
+  {
+    "sha": "aa3323dc8c31913dedbe2093e8dcc95b161f614b",
+    "message": "docs: minor fixes for punctuation and grammar (#20653)",
+    "author": "DePasqualeOrg",
+    "committer": "web-flow",
+    "date": "2025-08-20T01:21:05+00:00",
+    "url": "https://github.com/vitejs/vite/commit/aa3323dc8c31913dedbe2093e8dcc95b161f614b"
+  },
+  {
+    "sha": "e090b7d1e55f59722f5a312067242e96bb8d8994",
+    "message": "release: v7.1.3",
+    "author": "sapphi-red",
+    "committer": "sapphi-red",
+    "date": "2025-08-19T06:08:31+00:00",
+    "url": "https://github.com/vitejs/vite/commit/e090b7d1e55f59722f5a312067242e96bb8d8994"
+  },
+  {
+    "sha": "5433a85fa439b39b2c6f3e5ffaf1cba0c96f435c",
+    "message": "ci: use trusted publisher\nrefs https://github.com/e18e/ecosystem-issues/issues/201",
+    "author": "sapphi-red",
+    "committer": "sapphi-red",
+    "date": "2025-08-19T06:04:40+00:00",
+    "url": "https://github.com/vitejs/vite/commit/5433a85fa439b39b2c6f3e5ffaf1cba0c96f435c"
+  },
+  {
+    "sha": "9ccf142764d48292aa33e5ca6f020a7d55b97f61",
+    "message": "fix: support multiline new URL(..., import.meta.url) expressions (#20644)\n\nCo-authored-by: copilot-swe-agent[bot] <198982749+Copilot@users.noreply.github.com>\nCo-authored-by: sapphi-red <49056869+sapphi-red@users.noreply.github.com>",
+    "author": "Copilot",
+    "committer": "web-flow",
+    "date": "2025-08-19T05:57:05+00:00",
+    "url": "https://github.com/vitejs/vite/commit/9ccf142764d48292aa33e5ca6f020a7d55b97f61"
+  },
+  {
+    "sha": "731d3e61f444f6c5e611f67b531416ed6450f90f",
+    "message": "test: remove `checkNodeVersion` test (#20647)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-08-19T05:56:17+00:00",
+    "url": "https://github.com/vitejs/vite/commit/731d3e61f444f6c5e611f67b531416ed6450f90f"
+  },
+  {
+    "sha": "a9ba0174a58b949373d6b4240bc69180dff0b780",
+    "message": "feat: generate code frame for parse errors thrown by terser (#20642)\n\nCo-authored-by: Bjorn Lu <bjornlu.dev@gmail.com>",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-08-19T04:17:17+00:00",
+    "url": "https://github.com/vitejs/vite/commit/a9ba0174a58b949373d6b4240bc69180dff0b780"
+  },
+  {
+    "sha": "530687a344c51daf3115d1c134586bbde58356e0",
+    "message": "refactor: use `import` in worker threads (#20641)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-08-19T03:55:24+00:00",
+    "url": "https://github.com/vitejs/vite/commit/530687a344c51daf3115d1c134586bbde58356e0"
+  },
+  {
+    "sha": "a1be1bf0905b9086e5f1370c63d76a7fa4a195ec",
+    "message": "feat(cli): add Node.js version warning for unsupported versions (#20638)\n\nCo-authored-by: copilot-swe-agent[bot] <198982749+Copilot@users.noreply.github.com>\nCo-authored-by: sapphi-red <49056869+sapphi-red@users.noreply.github.com>",
+    "author": "Copilot",
+    "committer": "web-flow",
+    "date": "2025-08-19T03:43:56+00:00",
+    "url": "https://github.com/vitejs/vite/commit/a1be1bf0905b9086e5f1370c63d76a7fa4a195ec"
+  },
+  {
+    "sha": "15595773170c2a07f2efdccee05964fb87c19ae6",
+    "message": "feat: support long lines in `generateCodeFrame` (#20640)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-08-19T03:35:50+00:00",
+    "url": "https://github.com/vitejs/vite/commit/15595773170c2a07f2efdccee05964fb87c19ae6"
+  },
+  {
+    "sha": "f691f57e46118328e00174160ceab2101b7256ca",
+    "message": "perf(cli): dynamically import `resolveConfig` (#20646)",
+    "author": "bluwy",
+    "committer": "web-flow",
+    "date": "2025-08-19T03:26:54+00:00",
+    "url": "https://github.com/vitejs/vite/commit/f691f57e46118328e00174160ceab2101b7256ca"
+  },
+  {
+    "sha": "40606c0ebd910611214f63f6dff98805f1e4ca6f",
+    "message": "test: add sourcemap visualizer link to sourcemap snapshots (#20645)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-08-19T03:25:18+00:00",
+    "url": "https://github.com/vitejs/vite/commit/40606c0ebd910611214f63f6dff98805f1e4ca6f"
+  },
+  {
+    "sha": "fa1f6faaec85727a9878661087089e4588d1c48e",
+    "message": "ci: use `actions-cool/issues-helper` for locking old closed issues (#20643)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-08-19T03:12:50+00:00",
+    "url": "https://github.com/vitejs/vite/commit/fa1f6faaec85727a9878661087089e4588d1c48e"
+  },
+  {
+    "sha": "446fe83033686dd38d13b786a217b8277b5c5f09",
+    "message": "fix(optimizer): incorrect incompatible error (#20439)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-08-18T13:35:54+00:00",
+    "url": "https://github.com/vitejs/vite/commit/446fe83033686dd38d13b786a217b8277b5c5f09"
+  },
+  {
+    "sha": "42993bb523de81120cd4450048b3e71ec2a37c2b",
+    "message": "docs(troubleshooting): add section for `Failed to fetch dynamically imported module` error (#20313)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-08-18T12:29:16+00:00",
+    "url": "https://github.com/vitejs/vite/commit/42993bb523de81120cd4450048b3e71ec2a37c2b"
+  },
+  {
+    "sha": "42816dee0e177dded1c9de4d9099089ec4acef96",
+    "message": "refactor: replace startsWith with strict equality (#20603)",
+    "author": "btea",
+    "committer": "web-flow",
+    "date": "2025-08-18T10:33:24+00:00",
+    "url": "https://github.com/vitejs/vite/commit/42816dee0e177dded1c9de4d9099089ec4acef96"
+  },
+  {
+    "sha": "4851cab3ba818b5f0f82eef3796b61d4b12768f1",
+    "message": "fix(deps): update all non-major dependencies (#20634)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-18T04:17:29+00:00",
+    "url": "https://github.com/vitejs/vite/commit/4851cab3ba818b5f0f82eef3796b61d4b12768f1"
+  },
+  {
+    "sha": "6c7cf17c68a66180a08491749c683469eafb11cc",
+    "message": "chore(deps): update actions/checkout action to v5 (#20635)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-18T04:10:23+00:00",
+    "url": "https://github.com/vitejs/vite/commit/6c7cf17c68a66180a08491749c683469eafb11cc"
+  },
+  {
+    "sha": "98b92e8c4b10ae87c48292a8ac09b01ca81a02cf",
+    "message": "chore(deps): update rolldown-related dependencies (#20633)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-18T04:10:12+00:00",
+    "url": "https://github.com/vitejs/vite/commit/98b92e8c4b10ae87c48292a8ac09b01ca81a02cf"
+  },
+  {
+    "sha": "f0ec74cbf60992e231d9ed3ce0cb8ac643046527",
+    "message": "chore(deps): update amannn/action-semantic-pull-request action to v6 (#20636)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-18T04:05:42+00:00",
+    "url": "https://github.com/vitejs/vite/commit/f0ec74cbf60992e231d9ed3ce0cb8ac643046527"
+  },
+  {
+    "sha": "0a96e7b837278d74a5372727eb560c7b1e88520b",
+    "message": "test(css): sass exports field deep (#20606)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-08-18T02:20:45+00:00",
+    "url": "https://github.com/vitejs/vite/commit/0a96e7b837278d74a5372727eb560c7b1e88520b"
+  },
+  {
+    "sha": "8b3a3cb4cf0c979ce711f7aa27b9a61397bada94",
+    "message": "docs: use comma instead of colon in backend integration page (#20628)",
+    "author": "iiio2",
+    "committer": "web-flow",
+    "date": "2025-08-18T02:20:17+00:00",
+    "url": "https://github.com/vitejs/vite/commit/8b3a3cb4cf0c979ce711f7aa27b9a61397bada94"
+  },
+  {
+    "sha": "86d2e8be50be535494734f9f5f5236c61626b308",
+    "message": "docs(rolldown): update description for enabling native plugins (#20601)",
+    "author": "shulaoda",
+    "committer": "web-flow",
+    "date": "2025-08-12T11:22:03+00:00",
+    "url": "https://github.com/vitejs/vite/commit/86d2e8be50be535494734f9f5f5236c61626b308"
+  },
+  {
+    "sha": "4e3448a7f100cd37f582850fc18b0f88d9b7f821",
+    "message": "release: create-vite@7.1.1",
+    "author": "sapphi-red",
+    "committer": "sapphi-red",
+    "date": "2025-08-12T01:58:53+00:00",
+    "url": "https://github.com/vitejs/vite/commit/4e3448a7f100cd37f582850fc18b0f88d9b7f821"
+  },
+  {
+    "sha": "42de3e67638251a26a64abf5fbce4b2c226b288e",
+    "message": "release: v7.1.2",
+    "author": "sapphi-red",
+    "committer": "sapphi-red",
+    "date": "2025-08-12T01:57:44+00:00",
+    "url": "https://github.com/vitejs/vite/commit/42de3e67638251a26a64abf5fbce4b2c226b288e"
+  },
+  {
+    "sha": "552e6c7333b9a6cd61eb4b56c749f2d82cee4501",
+    "message": "chore: pnpm dedupe (#20596)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-08-12T01:32:27+00:00",
+    "url": "https://github.com/vitejs/vite/commit/552e6c7333b9a6cd61eb4b56c749f2d82cee4501"
+  },
+  {
+    "sha": "b7d494bf60af3ef7316d87266bb3ebf56617d5fd",
+    "message": "fix(hmr): watch non-inlined assets referenced by CSS (#20581)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-08-12T01:08:41+00:00",
+    "url": "https://github.com/vitejs/vite/commit/b7d494bf60af3ef7316d87266bb3ebf56617d5fd"
+  },
+  {
+    "sha": "c583927bee657f15f63fdf80468fbe6a74eacdec",
+    "message": "fix(config): make debugger work with bundle loader (#20573)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-08-12T01:06:07+00:00",
+    "url": "https://github.com/vitejs/vite/commit/c583927bee657f15f63fdf80468fbe6a74eacdec"
+  },
+  {
+    "sha": "20d48172a0352d32f766b3c878d52a8944fdbf6e",
+    "message": "fix(deps): update all non-major dependencies (#20587)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-12T01:05:07+00:00",
+    "url": "https://github.com/vitejs/vite/commit/20d48172a0352d32f766b3c878d52a8944fdbf6e"
+  },
+  {
+    "sha": "7cdef612a65da5363905723f77516b6745ac9a94",
+    "message": "fix(client): add `[vite]` prefixes to debug logs (#20595)",
+    "author": "KTibow",
+    "committer": "web-flow",
+    "date": "2025-08-12T00:59:25+00:00",
+    "url": "https://github.com/vitejs/vite/commit/7cdef612a65da5363905723f77516b6745ac9a94"
+  },
+  {
+    "sha": "77632c55db51cd6d03bcf24a1cef8d21058100a3",
+    "message": "chore(deps): update rolldown-related dependencies (#20586)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-11T03:22:38+00:00",
+    "url": "https://github.com/vitejs/vite/commit/77632c55db51cd6d03bcf24a1cef8d21058100a3"
+  },
+  {
+    "sha": "a627a0ba91fc5a9174ca7356dcab0e86b9703e0f",
+    "message": "chore(deps): update dependency @vitejs/plugin-react to v5 (#20588)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-11T03:22:07+00:00",
+    "url": "https://github.com/vitejs/vite/commit/a627a0ba91fc5a9174ca7356dcab0e86b9703e0f"
+  },
+  {
+    "sha": "1c372dde7ff4d228f0eb620733ef1c5b66ef49f0",
+    "message": "chore(deps): update dependency @vitejs/plugin-react-swc to v4 (#20589)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-11T03:21:37+00:00",
+    "url": "https://github.com/vitejs/vite/commit/1c372dde7ff4d228f0eb620733ef1c5b66ef49f0"
+  },
+  {
+    "sha": "24c94051826d42295808daa80dea6f569e6a10de",
+    "message": "chore: bump TS to 5.9 and typecheck docs (#20582)",
+    "author": "ArnaudBarre",
+    "committer": "web-flow",
+    "date": "2025-08-11T03:05:08+00:00",
+    "url": "https://github.com/vitejs/vite/commit/24c94051826d42295808daa80dea6f569e6a10de"
+  },
+  {
+    "sha": "0a6048aba4523f451edf29ae4037d252cc963815",
+    "message": "chore(deps): migrate to `@jridgewell/remapping` from `@ampproject/remapping` (#20577)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-08-09T08:28:00+00:00",
+    "url": "https://github.com/vitejs/vite/commit/0a6048aba4523f451edf29ae4037d252cc963815"
+  },
+  {
+    "sha": "91396071ba118e7e3db7d24842b8eb560302c2fd",
+    "message": "docs: improve image assets (#20578)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-08-09T08:26:52+00:00",
+    "url": "https://github.com/vitejs/vite/commit/91396071ba118e7e3db7d24842b8eb560302c2fd"
+  },
+  {
+    "sha": "2770478d1c190d3e3de34ef9a3d2c493c06e9933",
+    "message": "fix(module-runner): prevent crash when sourceMappingURL pattern appears in string literals (#20554)\n\nCo-authored-by: copilot-swe-agent[bot] <198982749+Copilot@users.noreply.github.com>\nCo-authored-by: sapphi-red <49056869+sapphi-red@users.noreply.github.com>",
+    "author": "Copilot",
+    "committer": "web-flow",
+    "date": "2025-08-08T02:49:29+00:00",
+    "url": "https://github.com/vitejs/vite/commit/2770478d1c190d3e3de34ef9a3d2c493c06e9933"
+  },
+  {
+    "sha": "ab33803f2c831a82ddee637ad62e0c4ceeb663f1",
+    "message": "fix: don't consider ids with `npm:` prefix as a built-in module (#20558)",
+    "author": "marvinhagemeister",
+    "committer": "web-flow",
+    "date": "2025-08-08T02:49:21+00:00",
+    "url": "https://github.com/vitejs/vite/commit/ab33803f2c831a82ddee637ad62e0c4ceeb663f1"
+  },
+  {
+    "sha": "f4438a17eb703a6e6bd9486fae56c8e7b35adbdd",
+    "message": "release: v7.1.1",
+    "author": "sapphi-red",
+    "committer": "sapphi-red",
+    "date": "2025-08-08T01:14:26+00:00",
+    "url": "https://github.com/vitejs/vite/commit/f4438a17eb703a6e6bd9486fae56c8e7b35adbdd"
+  },
+  {
+    "sha": "826b394e0efd033d2fe88126fe9a28da9573bd8f",
+    "message": "fix(deps): update `launch-editor-middleware` (#20569)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-08-08T01:10:58+00:00",
+    "url": "https://github.com/vitejs/vite/commit/826b394e0efd033d2fe88126fe9a28da9573bd8f"
+  },
+  {
+    "sha": "aa938149337f5232011f203bfe55c741fbaddd6c",
+    "message": "refactor(create-vite): add jsdoc for svelte.config.js in svelte-ts template (#20543)\n\nCo-authored-by: 翠 <green@sapphi.red>",
+    "author": "babakfp",
+    "committer": "web-flow",
+    "date": "2025-08-07T16:42:21+00:00",
+    "url": "https://github.com/vitejs/vite/commit/aa938149337f5232011f203bfe55c741fbaddd6c"
+  },
+  {
+    "sha": "2e0c21a07ec5ca7ed5eaa1b6a7d44682fa467a06",
+    "message": "chore: fix changelog beta links (#20561)",
+    "author": "patak-dev",
+    "committer": "web-flow",
+    "date": "2025-08-07T14:11:56+00:00",
+    "url": "https://github.com/vitejs/vite/commit/2e0c21a07ec5ca7ed5eaa1b6a7d44682fa467a06"
+  },
+  {
+    "sha": "d8869b84208879c7aa6a0268ec073a34760c0d80",
+    "message": "chore: update 7.1 changelog (#20560)",
+    "author": "patak-dev",
+    "committer": "web-flow",
+    "date": "2025-08-07T11:25:38+00:00",
+    "url": "https://github.com/vitejs/vite/commit/d8869b84208879c7aa6a0268ec073a34760c0d80"
+  },
+  {
+    "sha": "9ecc5f9eee1145f2f8b6216f3830ac29150caf28",
+    "message": "docs(rolldown): update `plugin-react-oxc` mention (#20498)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-08-07T08:35:41+00:00",
+    "url": "https://github.com/vitejs/vite/commit/9ecc5f9eee1145f2f8b6216f3830ac29150caf28"
+  },
+  {
+    "sha": "48139b4828cbb8b6325aec229fa2a9be923d88a2",
+    "message": "release: plugin-legacy@7.2.1",
+    "author": "sapphi-red",
+    "committer": "sapphi-red",
+    "date": "2025-08-07T08:21:30+00:00",
+    "url": "https://github.com/vitejs/vite/commit/48139b4828cbb8b6325aec229fa2a9be923d88a2"
+  },
+  {
+    "sha": "6401a49d53fbff8a4a519bb2ad107b8a223250d6",
+    "message": "feat(legacy): update plugin-legacy code for rolldown-vite",
+    "author": "sapphi-red",
+    "committer": "sapphi-red",
+    "date": "2025-08-07T08:17:22+00:00",
+    "url": "https://github.com/vitejs/vite/commit/6401a49d53fbff8a4a519bb2ad107b8a223250d6"
+  },
+  {
+    "sha": "a6e1edf854b4f5dfdbe4e91466945bc2ecea139b",
+    "message": "release: create-vite@7.1.0",
+    "author": "sapphi-red",
+    "committer": "sapphi-red",
+    "date": "2025-08-07T08:08:37+00:00",
+    "url": "https://github.com/vitejs/vite/commit/a6e1edf854b4f5dfdbe4e91466945bc2ecea139b"
+  },
+  {
+    "sha": "56d9b0ce69fe62c5225a47d3a5e3814b93f9bb0e",
+    "message": "release: plugin-legacy@7.2.0",
+    "author": "sapphi-red",
+    "committer": "sapphi-red",
+    "date": "2025-08-07T08:06:44+00:00",
+    "url": "https://github.com/vitejs/vite/commit/56d9b0ce69fe62c5225a47d3a5e3814b93f9bb0e"
+  },
+  {
+    "sha": "931684ef1ea8b120fcc2f1f2b001b8d24d85daa7",
+    "message": "release: v7.1.0",
+    "author": "sapphi-red",
+    "committer": "sapphi-red",
+    "date": "2025-08-07T08:05:55+00:00",
+    "url": "https://github.com/vitejs/vite/commit/931684ef1ea8b120fcc2f1f2b001b8d24d85daa7"
+  },
+  {
+    "sha": "76c5e40864f42bb33ee7ea9184e32d5156fa1a4a",
+    "message": "fix(legacy): `modernTargets` should set `build.target` (#20393)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-08-07T08:01:34+00:00",
+    "url": "https://github.com/vitejs/vite/commit/76c5e40864f42bb33ee7ea9184e32d5156fa1a4a"
+  },
+  {
+    "sha": "3f7598c14fae6824a308ab74b68ff6086770990f",
+    "message": "test: run assets variant tests in dedicated directory (#20546)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-08-07T06:26:37+00:00",
+    "url": "https://github.com/vitejs/vite/commit/3f7598c14fae6824a308ab74b68ff6086770990f"
+  },
+  {
+    "sha": "97d5111645a395dae48b16b110bc76c1ee8956c8",
+    "message": "fix: skip prepareOutDirPlugin in workers (#20556)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-08-07T06:26:26+00:00",
+    "url": "https://github.com/vitejs/vite/commit/97d5111645a395dae48b16b110bc76c1ee8956c8"
+  },
+  {
+    "sha": "3c961ecaaa2b42d6bbc8e8db381ddc1d6ccdc489",
+    "message": "docs: fix redundant \"yet\" and add missing punctuation (#20547)",
+    "author": "letianpailove",
+    "committer": "web-flow",
+    "date": "2025-08-06T08:21:47+00:00",
+    "url": "https://github.com/vitejs/vite/commit/3c961ecaaa2b42d6bbc8e8db381ddc1d6ccdc489"
+  },
+  {
+    "sha": "1f235545b14a51d41b19a49da4a7e3a8e8eb5d10",
+    "message": "test: fix unimportant errors in test-unit (#20545)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-08-06T03:59:12+00:00",
+    "url": "https://github.com/vitejs/vite/commit/1f235545b14a51d41b19a49da4a7e3a8e8eb5d10"
+  },
+  {
+    "sha": "856d3f06e6889979f630c8453fa385f01d8adaba",
+    "message": "test: detect ts support via `process.features` (#20544)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-08-06T03:44:40+00:00",
+    "url": "https://github.com/vitejs/vite/commit/856d3f06e6889979f630c8453fa385f01d8adaba"
+  },
+  {
+    "sha": "8d31eea8cd5052d975c16012d9b1a7a5e62720d7",
+    "message": "test(css): add test for #20520 (#20541)\n\nCo-authored-by: copilot-swe-agent[bot] <198982749+Copilot@users.noreply.github.com>\nCo-authored-by: sapphi-red <49056869+sapphi-red@users.noreply.github.com>",
+    "author": "Copilot",
+    "committer": "web-flow",
+    "date": "2025-08-06T02:08:13+00:00",
+    "url": "https://github.com/vitejs/vite/commit/8d31eea8cd5052d975c16012d9b1a7a5e62720d7"
+  },
+  {
+    "sha": "f1a2635e6977a3eda681bec036f64f07686dad0d",
+    "message": "fix(css): avoid warnings for `image-set` containing `__VITE_ASSET__` (#20520)\n\nCo-authored-by: copilot-swe-agent[bot] <198982749+Copilot@users.noreply.github.com>\nCo-authored-by: sapphi-red <49056869+sapphi-red@users.noreply.github.com>",
+    "author": "Copilot",
+    "committer": "web-flow",
+    "date": "2025-08-06T02:01:58+00:00",
+    "url": "https://github.com/vitejs/vite/commit/f1a2635e6977a3eda681bec036f64f07686dad0d"
+  },
+  {
+    "sha": "6a46cdac5dece70296d1179640958deeeb2e6c19",
+    "message": "fix(manifest): initialize `entryCssAssetFileNames` as an empty Set (#20542)",
+    "author": "shulaoda",
+    "committer": "web-flow",
+    "date": "2025-08-06T01:30:29+00:00",
+    "url": "https://github.com/vitejs/vite/commit/6a46cdac5dece70296d1179640958deeeb2e6c19"
+  },
+  {
+    "sha": "bd1e01997d938e03461125679deccf3ecc60b60f",
+    "message": "docs: improve manifest.json documentation clarity and completeness (#20524)\n\nCo-authored-by: copilot-swe-agent[bot] <198982749+Copilot@users.noreply.github.com>\nCo-authored-by: sapphi-red <49056869+sapphi-red@users.noreply.github.com>",
+    "author": "Copilot",
+    "committer": "web-flow",
+    "date": "2025-08-05T08:44:10+00:00",
+    "url": "https://github.com/vitejs/vite/commit/bd1e01997d938e03461125679deccf3ecc60b60f"
+  },
+  {
+    "sha": "64a52e70d9250b16aa81ce2df27c23fe56907257",
+    "message": "fix(dev): denied request stalled when requested concurrently (#20503)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-08-05T08:38:31+00:00",
+    "url": "https://github.com/vitejs/vite/commit/64a52e70d9250b16aa81ce2df27c23fe56907257"
+  },
+  {
+    "sha": "e7d0b2afa56840dabbbad10015dc04083caaf248",
+    "message": "feat: support files with more than 1000 lines by `generateCodeFrame` (#20508)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-08-05T08:32:14+00:00",
+    "url": "https://github.com/vitejs/vite/commit/e7d0b2afa56840dabbbad10015dc04083caaf248"
+  },
+  {
+    "sha": "bac9f3ecf84ae5c5add6ef224ae057508247f89e",
+    "message": "fix(css): empty CSS entry points should generate CSS files, not JS files (#20518)\n\nCo-authored-by: copilot-swe-agent[bot] <198982749+Copilot@users.noreply.github.com>\nCo-authored-by: sapphi-red <49056869+sapphi-red@users.noreply.github.com>\nCo-authored-by: bluwy <34116392+bluwy@users.noreply.github.com>",
+    "author": "Copilot",
+    "committer": "web-flow",
+    "date": "2025-08-05T08:32:05+00:00",
+    "url": "https://github.com/vitejs/vite/commit/bac9f3ecf84ae5c5add6ef224ae057508247f89e"
+  },
+  {
+    "sha": "ddd76e0d84d61cc85f73831aafe6fc55de9f3c33",
+    "message": "release: v7.1.0-beta.1",
+    "author": "sapphi-red",
+    "committer": "sapphi-red",
+    "date": "2025-08-05T07:03:53+00:00",
+    "url": "https://github.com/vitejs/vite/commit/ddd76e0d84d61cc85f73831aafe6fc55de9f3c33"
+  },
+  {
+    "sha": "9ebe4a514a2e48e3fe194f16b0556a45ff38077a",
+    "message": "fix: merge old and new `noExternal: true` correctly (#20502)",
+    "author": "hi-ogawa",
+    "committer": "web-flow",
+    "date": "2025-08-05T05:19:39+00:00",
+    "url": "https://github.com/vitejs/vite/commit/9ebe4a514a2e48e3fe194f16b0556a45ff38077a"
+  },
+  {
+    "sha": "fc9a9d3f1493caa3d614f64e0a61fd5684f0928b",
+    "message": "fix(deps): update all non-major dependencies (#20537)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-05T05:17:20+00:00",
+    "url": "https://github.com/vitejs/vite/commit/fc9a9d3f1493caa3d614f64e0a61fd5684f0928b"
+  },
+  {
+    "sha": "958cdf24f882be6953ca20912dd30c84213b069b",
+    "message": "refactor: use hook filters in the worker plugin (#20527)",
+    "author": "btea",
+    "committer": "web-flow",
+    "date": "2025-08-05T05:16:39+00:00",
+    "url": "https://github.com/vitejs/vite/commit/958cdf24f882be6953ca20912dd30c84213b069b"
+  },
+  {
+    "sha": "8be278748a92b128c49a24619d8d537dd2b08ceb",
+    "message": "chore(deps): update rolldown-related dependencies (#20536)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-05T05:12:46+00:00",
+    "url": "https://github.com/vitejs/vite/commit/8be278748a92b128c49a24619d8d537dd2b08ceb"
+  },
+  {
+    "sha": "794a8f230218a3b1e148defc5a2d7a67409177ff",
+    "message": "feat(ssr): add `import.meta.main` support for Node.js module runner (#20517)\n\nCo-authored-by: copilot-swe-agent[bot] <198982749+Copilot@users.noreply.github.com>\nCo-authored-by: sapphi-red <49056869+sapphi-red@users.noreply.github.com>",
+    "author": "Copilot",
+    "committer": "web-flow",
+    "date": "2025-08-05T04:55:16+00:00",
+    "url": "https://github.com/vitejs/vite/commit/794a8f230218a3b1e148defc5a2d7a67409177ff"
+  },
+  {
+    "sha": "5d3e3c2ae5a2174941fd09fd7842794a287c3ab7",
+    "message": "feat: add `import.meta.main` support in config (bundle config loader) (#20516)\n\nCo-authored-by: copilot-swe-agent[bot] <198982749+Copilot@users.noreply.github.com>\nCo-authored-by: sapphi-red <49056869+sapphi-red@users.noreply.github.com>",
+    "author": "Copilot",
+    "committer": "web-flow",
+    "date": "2025-08-05T04:50:10+00:00",
+    "url": "https://github.com/vitejs/vite/commit/5d3e3c2ae5a2174941fd09fd7842794a287c3ab7"
+  },
+  {
+    "sha": "d17cfeda0741e4476570700a00b7b37917c97700",
+    "message": "feat(optimizer): improve dependency optimization error messages with esbuild formatMessages (#20525)\n\nCo-authored-by: copilot-swe-agent[bot] <198982749+Copilot@users.noreply.github.com>\nCo-authored-by: sapphi-red <49056869+sapphi-red@users.noreply.github.com>\nCo-authored-by: bluwy <34116392+bluwy@users.noreply.github.com>",
+    "author": "Copilot",
+    "committer": "web-flow",
+    "date": "2025-08-05T04:47:49+00:00",
+    "url": "https://github.com/vitejs/vite/commit/d17cfeda0741e4476570700a00b7b37917c97700"
+  },
+  {
+    "sha": "c5a10ec004130bec17cf42760b76d1d404008fa3",
+    "message": "fix: don't resolve as relative for specifiers starting with a dot (#20528)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-08-05T04:18:59+00:00",
+    "url": "https://github.com/vitejs/vite/commit/c5a10ec004130bec17cf42760b76d1d404008fa3"
+  },
+  {
+    "sha": "d209a1bd97177764ae9551c12383f28506a7c411",
+    "message": "docs: add troubleshooting entry for case sensitivity ENOENT errors (#20523)\n\nCo-authored-by: copilot-swe-agent[bot] <198982749+Copilot@users.noreply.github.com>\nCo-authored-by: sapphi-red <49056869+sapphi-red@users.noreply.github.com>\nCo-authored-by: 翠 <green@sapphi.red>\nCo-authored-by: Bjorn Lu <bjornlu.dev@gmail.com>",
+    "author": "Copilot",
+    "committer": "web-flow",
+    "date": "2025-08-05T02:33:36+00:00",
+    "url": "https://github.com/vitejs/vite/commit/d209a1bd97177764ae9551c12383f28506a7c411"
+  },
+  {
+    "sha": "1b211fd1beccd0fc13bec700815abaa9f54147e8",
+    "message": "fix(asset): only watch existing files for `new URL(, import.meta.url)` (#20507)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-08-05T02:01:30+00:00",
+    "url": "https://github.com/vitejs/vite/commit/1b211fd1beccd0fc13bec700815abaa9f54147e8"
+  },
+  {
+    "sha": "3676da5bc5b2b69b28619b8521fca94d30468fe5",
+    "message": "fix(client): keep ping on WS constructor error (#20512)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-08-04T08:15:58+00:00",
+    "url": "https://github.com/vitejs/vite/commit/3676da5bc5b2b69b28619b8521fca94d30468fe5"
+  },
+  {
+    "sha": "c12a4a76a299237a0a13b885c72fdda6e4a3c9b7",
+    "message": "fix(html): allow control character in input stream (#20483)",
+    "author": "btea",
+    "committer": "web-flow",
+    "date": "2025-08-01T06:13:27+00:00",
+    "url": "https://github.com/vitejs/vite/commit/c12a4a76a299237a0a13b885c72fdda6e4a3c9b7"
+  },
+  {
+    "sha": "946831f986cb797009b8178659d2b31f570c44ff",
+    "message": "release: v7.1.0-beta.0",
+    "author": "sapphi-red",
+    "committer": "sapphi-red",
+    "date": "2025-07-30T04:54:34+00:00",
+    "url": "https://github.com/vitejs/vite/commit/946831f986cb797009b8178659d2b31f570c44ff"
+  },
+  {
+    "sha": "62b3e0d95c143e2f8b4e88d99c381d23663025ee",
+    "message": "fix(preview): set correct host for `resolvedUrls` (#20496)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-07-29T10:30:15+00:00",
+    "url": "https://github.com/vitejs/vite/commit/62b3e0d95c143e2f8b4e88d99c381d23663025ee"
+  },
+  {
+    "sha": "7eac8ddb65033b8c001d6c6bc46aaeeefb79680a",
+    "message": "fix(hmr): register css deps as `type: asset` (#20391)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-07-29T10:26:34+00:00",
+    "url": "https://github.com/vitejs/vite/commit/7eac8ddb65033b8c001d6c6bc46aaeeefb79680a"
+  },
+  {
+    "sha": "e6aaf17ca21544572941957ce71bd8dbdc94e402",
+    "message": "feat: add `future: 'warn'` (#20473)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-07-29T10:08:38+00:00",
+    "url": "https://github.com/vitejs/vite/commit/e6aaf17ca21544572941957ce71bd8dbdc94e402"
+  },
+  {
+    "sha": "10d48bb2e30824d217e415a58cea9e69c2820c2a",
+    "message": "fix(optimizer): discover correct jsx runtime during scan (#20495)",
+    "author": "hi-ogawa",
+    "committer": "web-flow",
+    "date": "2025-07-29T10:05:06+00:00",
+    "url": "https://github.com/vitejs/vite/commit/10d48bb2e30824d217e415a58cea9e69c2820c2a"
+  },
+  {
+    "sha": "73b052ec0f6e6ba1f00659828dfbab3a59d7d1d0",
+    "message": "docs: rework scaffolding your first vite project (#20477)",
+    "author": "patak-dev",
+    "committer": "web-flow",
+    "date": "2025-07-29T10:02:51+00:00",
+    "url": "https://github.com/vitejs/vite/commit/73b052ec0f6e6ba1f00659828dfbab3a59d7d1d0"
+  },
+  {
+    "sha": "c669c524e6008a4902169f4b2f865e892297acf3",
+    "message": "feat(ssr): resolve externalized packages with `resolve.externalConditions` and add `module-sync` to default external condition (#20409)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-07-29T09:56:47+00:00",
+    "url": "https://github.com/vitejs/vite/commit/c669c524e6008a4902169f4b2f865e892297acf3"
+  },
+  {
+    "sha": "557f797d29422027e8c451ca50dd84bf8c41b5f0",
+    "message": "docs: dark mode not applied properly in landing page (#20492)",
+    "author": "brc-dd",
+    "committer": "web-flow",
+    "date": "2025-07-28T09:03:05+00:00",
+    "url": "https://github.com/vitejs/vite/commit/557f797d29422027e8c451ca50dd84bf8c41b5f0"
+  },
+  {
+    "sha": "68c5a82b633b28f1aad43e06ac369d8660bf23b0",
+    "message": "test(cli): use `stripVTControlCharacters` before matching strings (#20493)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-07-28T08:51:11+00:00",
+    "url": "https://github.com/vitejs/vite/commit/68c5a82b633b28f1aad43e06ac369d8660bf23b0"
+  },
+  {
+    "sha": "acd2a13c2d80e8c5c721bcf9738dfc03346cbfe1",
+    "message": "refactor: use hook filters in internal resolve plugin (#20480)\n\nCo-authored-by: sapphi-red <49056869+sapphi-red@users.noreply.github.com>",
+    "author": "btea",
+    "committer": "web-flow",
+    "date": "2025-07-28T08:30:50+00:00",
+    "url": "https://github.com/vitejs/vite/commit/acd2a13c2d80e8c5c721bcf9738dfc03346cbfe1"
+  },
+  {
+    "sha": "95927d9c0ba1cb0b3bd8c900f039c099f8e29f90",
+    "message": "feat: implement `removePluginHookSsrArgument` future deprecation (#20433)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-07-28T04:03:51+00:00",
+    "url": "https://github.com/vitejs/vite/commit/95927d9c0ba1cb0b3bd8c900f039c099f8e29f90"
+  },
+  {
+    "sha": "f20addc5363058f5fd797e5bc71fab3877ed0a76",
+    "message": "chore: format",
+    "author": "sapphi-red",
+    "committer": "sapphi-red",
+    "date": "2025-07-28T03:21:20+00:00",
+    "url": "https://github.com/vitejs/vite/commit/f20addc5363058f5fd797e5bc71fab3877ed0a76"
+  },
+  {
+    "sha": "62835f7c06d37802f0bc2abbf58bbaeaa8c73ce5",
+    "message": "feat(ssr): support `import.meta.resolve` in module runner (#20260)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-07-28T03:14:33+00:00",
+    "url": "https://github.com/vitejs/vite/commit/62835f7c06d37802f0bc2abbf58bbaeaa8c73ce5"
+  },
+  {
+    "sha": "4be5270b27f7e6323f1771974b4b3520d86600e4",
+    "message": "fix(dev): denied requests overly (#20410)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-07-28T03:06:59+00:00",
+    "url": "https://github.com/vitejs/vite/commit/4be5270b27f7e6323f1771974b4b3520d86600e4"
+  },
+  {
+    "sha": "f6aa04a52d486c8881f666c450caa3dab3c6bba1",
+    "message": "fix(deps): update all non-major dependencies (#20489)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-28T03:01:00+00:00",
+    "url": "https://github.com/vitejs/vite/commit/f6aa04a52d486c8881f666c450caa3dab3c6bba1"
+  },
+  {
+    "sha": "5c97c22548476e5f80856ece1d80b9234a7e6ecb",
+    "message": "feat(client): ping from SharedWorker (#19057)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-07-28T02:44:06+00:00",
+    "url": "https://github.com/vitejs/vite/commit/5c97c22548476e5f80856ece1d80b9234a7e6ecb"
+  },
+  {
+    "sha": "744582d0187c50045fb6cf229e3fab13093af08e",
+    "message": "chore(deps): update dependency parse5 to v8 (#20490)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-28T02:42:46+00:00",
+    "url": "https://github.com/vitejs/vite/commit/744582d0187c50045fb6cf229e3fab13093af08e"
+  },
+  {
+    "sha": "51f512f12aae4b2905863d25b803c1f5d634ba03",
+    "message": "chore(deps): update dependency vue-tsc to v3 (#20491)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-28T02:41:10+00:00",
+    "url": "https://github.com/vitejs/vite/commit/51f512f12aae4b2905863d25b803c1f5d634ba03"
+  },
+  {
+    "sha": "df7333fccb99801ba059fee8c55e1bb25be6895f",
+    "message": "chore(deps): update actions-cool/issues-helper digest to 50068f4 (#20488)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-28T02:28:03+00:00",
+    "url": "https://github.com/vitejs/vite/commit/df7333fccb99801ba059fee8c55e1bb25be6895f"
+  },
+  {
+    "sha": "7979f9da555aa16bd221b32ea78ce8cb5292fac4",
+    "message": "refactor: rewrite openchrome.applescript to JXA (#20424)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-07-28T01:46:55+00:00",
+    "url": "https://github.com/vitejs/vite/commit/7979f9da555aa16bd221b32ea78ce8cb5292fac4"
+  },
+  {
+    "sha": "8033e5bf8d3ff43995d0620490ed8739c59171dd",
+    "message": "fix(worker): resolve WebKit compat with inline workers by deferring blob URL revocation (#20460)\n\nCo-authored-by: copilot-swe-agent[bot] <198982749+Copilot@users.noreply.github.com>\nCo-authored-by: sapphi-red <49056869+sapphi-red@users.noreply.github.com>\nCo-authored-by: 翠 <green@sapphi.red>",
+    "author": "Copilot",
+    "committer": "web-flow",
+    "date": "2025-07-25T12:56:04+00:00",
+    "url": "https://github.com/vitejs/vite/commit/8033e5bf8d3ff43995d0620490ed8739c59171dd"
+  },
+  {
+    "sha": "22ad43b4bf2435efe78a65b84e8469b23521900a",
+    "message": "perf(client): reduce reload debounce (#20429)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-07-25T12:33:35+00:00",
+    "url": "https://github.com/vitejs/vite/commit/22ad43b4bf2435efe78a65b84e8469b23521900a"
+  },
+  {
+    "sha": "8979b143bb31eacc21bc77605506c2151649bb1e",
+    "message": "docs: add `markdown-it-image-size` to reduce layout shift (#20474)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-07-25T12:27:00+00:00",
+    "url": "https://github.com/vitejs/vite/commit/8979b143bb31eacc21bc77605506c2151649bb1e"
+  },
+  {
+    "sha": "546588ab5ef77393b21eb2a6da363e4d2b32235d",
+    "message": "docs: minor fixes (#20475)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-07-25T07:42:14+00:00",
+    "url": "https://github.com/vitejs/vite/commit/546588ab5ef77393b21eb2a6da363e4d2b32235d"
+  },
+  {
+    "sha": "e9cdfb99e3de2ce8b86d0eff08435d760b7b08b5",
+    "message": "docs: add NonInheritBadge to options that are not inherited to other environments (#20471)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-07-25T06:48:31+00:00",
+    "url": "https://github.com/vitejs/vite/commit/e9cdfb99e3de2ce8b86d0eff08435d760b7b08b5"
+  },
+  {
+    "sha": "61a97780e6c54adb87345cb8c1f5f0d8e9ca5c05",
+    "message": "refactor: extract resolve rollup options (#20375)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-07-25T03:45:01+00:00",
+    "url": "https://github.com/vitejs/vite/commit/61a97780e6c54adb87345cb8c1f5f0d8e9ca5c05"
+  },
+  {
+    "sha": "2c4af1f90b3ac98df6f4585a329528e6bd850462",
+    "message": "refactor: extract prepareOutDir as a plugin (#20373)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-07-25T03:36:03+00:00",
+    "url": "https://github.com/vitejs/vite/commit/2c4af1f90b3ac98df6f4585a329528e6bd850462"
+  },
+  {
+    "sha": "6970d1740cebd56af696abf60f30adb0c060f578",
+    "message": "feat: add `removeServerReloadModule` future deprecation (#20436)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-07-25T03:33:38+00:00",
+    "url": "https://github.com/vitejs/vite/commit/6970d1740cebd56af696abf60f30adb0c060f578"
+  },
+  {
+    "sha": "259f45d0698a184d6ecc352b610001fa1acdcee1",
+    "message": "feat: implement `removeServerHot` future deprecation (#20434)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-07-25T03:24:46+00:00",
+    "url": "https://github.com/vitejs/vite/commit/259f45d0698a184d6ecc352b610001fa1acdcee1"
+  },
+  {
+    "sha": "26d987232aad389733a7635b92122bb1d78dfcad",
+    "message": "refactor: use `http-proxy-3` (#20402)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-07-25T03:05:26+00:00",
+    "url": "https://github.com/vitejs/vite/commit/26d987232aad389733a7635b92122bb1d78dfcad"
+  },
+  {
+    "sha": "f19c4d72de142814994e30120aa4ad57552cb874",
+    "message": "refactor: use hook filters in internal plugins (#20358)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-07-25T03:04:15+00:00",
+    "url": "https://github.com/vitejs/vite/commit/f19c4d72de142814994e30120aa4ad57552cb874"
+  },
+  {
+    "sha": "0fe3f2f7c325c5990f1059c28b66b24e1b8fd5d3",
+    "message": "feat(dev): add `this.fs` support (#20301)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-07-25T03:03:40+00:00",
+    "url": "https://github.com/vitejs/vite/commit/0fe3f2f7c325c5990f1059c28b66b24e1b8fd5d3"
+  },
+  {
+    "sha": "45f6443a935258d8eee62874f0695b8c1c60a481",
+    "message": "feat: resolve server URLs before calling other listeners (#19981)",
+    "author": "sirdiego",
+    "committer": "web-flow",
+    "date": "2025-07-25T02:59:56+00:00",
+    "url": "https://github.com/vitejs/vite/commit/45f6443a935258d8eee62874f0695b8c1c60a481"
+  },
+  {
+    "sha": "c1279e75401ac6ea1d0678da88414a76ff36b6fe",
+    "message": "feat: add `removeServerPluginContainer` future deprecation (#20437)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-07-25T02:59:16+00:00",
+    "url": "https://github.com/vitejs/vite/commit/c1279e75401ac6ea1d0678da88414a76ff36b6fe"
+  },
+  {
+    "sha": "8c8f5879ead251705c2c363f5b8b94f618fbf374",
+    "message": "feat: add `ssrFixStacktrace` / `ssrRewriteStacktrace` to `removeSsrLoadModule` future deprecation (#20435)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-07-25T02:58:17+00:00",
+    "url": "https://github.com/vitejs/vite/commit/8c8f5879ead251705c2c363f5b8b94f618fbf374"
+  },
+  {
+    "sha": "8ad388aeab0dc79e4bc14859b91174427805a46b",
+    "message": "feat: add `server.warmupRequest` to future deprecation (#20431)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-07-25T02:56:44+00:00",
+    "url": "https://github.com/vitejs/vite/commit/8ad388aeab0dc79e4bc14859b91174427805a46b"
+  },
+  {
+    "sha": "344d30243b107852b133175e947a0410ea703f00",
+    "message": "feat: export `defaultExternalConditions` (#20279)",
+    "author": "Andarist",
+    "committer": "web-flow",
+    "date": "2025-07-25T02:54:56+00:00",
+    "url": "https://github.com/vitejs/vite/commit/344d30243b107852b133175e947a0410ea703f00"
+  },
+  {
+    "sha": "ced13433fb71e2101850a4da1b0ef70cbc38b804",
+    "message": "chore: stablize `cssScopeTo` (#19592)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-07-25T02:50:26+00:00",
+    "url": "https://github.com/vitejs/vite/commit/ced13433fb71e2101850a4da1b0ef70cbc38b804"
+  },
+  {
+    "sha": "040136f666113dafcb8a55a93b1e418fa33a7c90",
+    "message": "docs: provide correct URL for `pnpm.overrides` (#20469)",
+    "author": "iiio2",
+    "committer": "web-flow",
+    "date": "2025-07-25T01:19:27+00:00",
+    "url": "https://github.com/vitejs/vite/commit/040136f666113dafcb8a55a93b1e418fa33a7c90"
+  },
+  {
+    "sha": "bdde0f9e5077ca1a21a04eefc30abad055047226",
+    "message": "release: v7.0.6",
+    "author": "sapphi-red",
+    "committer": "sapphi-red",
+    "date": "2025-07-24T05:33:11+00:00",
+    "url": "https://github.com/vitejs/vite/commit/bdde0f9e5077ca1a21a04eefc30abad055047226"
+  },
+  {
+    "sha": "dc43eeb5a43e94369e1996fca060ff15352c1f59",
+    "message": "fix(deps): update dependency axios to v1.11.0 [security] (#20464)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-24T01:51:41+00:00",
+    "url": "https://github.com/vitejs/vite/commit/dc43eeb5a43e94369e1996fca060ff15352c1f59"
+  },
+  {
+    "sha": "23d04fc2d8a4fcf7c2011418693d6000748aa655",
+    "message": "fix: respond with correct headers and status code for HEAD requests (#20421)\n\nCo-authored-by: copilot-swe-agent[bot] <198982749+Copilot@users.noreply.github.com>",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-07-23T04:28:57+00:00",
+    "url": "https://github.com/vitejs/vite/commit/23d04fc2d8a4fcf7c2011418693d6000748aa655"
+  },
+  {
+    "sha": "ead2dec74170ad26db8a18bbd68f075efaceb0e3",
+    "message": "fix(dev): incorrect sourcemap when optimized CJS is imported (#20458)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-07-23T04:28:38+00:00",
+    "url": "https://github.com/vitejs/vite/commit/ead2dec74170ad26db8a18bbd68f075efaceb0e3"
+  },
+  {
+    "sha": "e49f50599d852eec644e79b074b4648e2dff1e5d",
+    "message": "fix(deps): update all non-major dependencies (#20442)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-22T14:44:28+00:00",
+    "url": "https://github.com/vitejs/vite/commit/e49f50599d852eec644e79b074b4648e2dff1e5d"
+  },
+  {
+    "sha": "f689d613429ae9452c74f8bc482d8cc2584ea6b8",
+    "message": "chore(deps): update rolldown-related dependencies (#20441)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-22T13:40:21+00:00",
+    "url": "https://github.com/vitejs/vite/commit/f689d613429ae9452c74f8bc482d8cc2584ea6b8"
+  },
+  {
+    "sha": "8403f69551131b5c39bfaf242ffac2e5efcd1dd6",
+    "message": "chore: remove some files from prettier ignore (#20459)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-07-22T12:54:01+00:00",
+    "url": "https://github.com/vitejs/vite/commit/8403f69551131b5c39bfaf242ffac2e5efcd1dd6"
+  },
+  {
+    "sha": "1c9cb493f0467c463113d301b00ce07cbe4b6f58",
+    "message": "fix(module-runner): normalize file:// on windows (#20449)",
+    "author": "sheremet-va",
+    "committer": "web-flow",
+    "date": "2025-07-22T12:24:08+00:00",
+    "url": "https://github.com/vitejs/vite/commit/1c9cb493f0467c463113d301b00ce07cbe4b6f58"
+  },
+  {
+    "sha": "82b0228417c62b6f50927368ac27be0421cabf1f",
+    "message": "test(optimizer): add test for cjs interop with namespace imports (#20457)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-07-22T11:15:56+00:00",
+    "url": "https://github.com/vitejs/vite/commit/82b0228417c62b6f50927368ac27be0421cabf1f"
+  },
+  {
+    "sha": "a1aff2279398c48064e261941cf90cc60a031dee",
+    "message": "release: plugin-legacy@7.1.0",
+    "author": "sapphi-red",
+    "committer": "sapphi-red",
+    "date": "2025-07-22T07:41:28+00:00",
+    "url": "https://github.com/vitejs/vite/commit/a1aff2279398c48064e261941cf90cc60a031dee"
+  },
+  {
+    "sha": "ab62ca4897aa969fb72508656da2eae7fb3906be",
+    "message": "feat(legacy): add rolldown-vite support (#20417)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-07-22T07:35:47+00:00",
+    "url": "https://github.com/vitejs/vite/commit/ab62ca4897aa969fb72508656da2eae7fb3906be"
+  },
+  {
+    "sha": "c4d5940e1519a2d9d68505a911123398a136e60b",
+    "message": "chore: add copilot agent configs (#20422)\n\nCo-authored-by: graphite-app[bot] <96075541+graphite-app[bot]@users.noreply.github.com>",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-07-20T10:04:02+00:00",
+    "url": "https://github.com/vitejs/vite/commit/c4d5940e1519a2d9d68505a911123398a136e60b"
+  },
+  {
+    "sha": "554847be21593349ef0a69a9a0737359beac5085",
+    "message": "test: fix `resolve.mainFields.custom-first` test flaky fail (#20438)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-07-20T07:47:15+00:00",
+    "url": "https://github.com/vitejs/vite/commit/554847be21593349ef0a69a9a0737359beac5085"
+  },
+  {
+    "sha": "24e6a0c3165557396db6ab59d3001e037c76ce32",
+    "message": "refactor: use environment transform request (#20430)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-07-20T05:35:01+00:00",
+    "url": "https://github.com/vitejs/vite/commit/24e6a0c3165557396db6ab59d3001e037c76ce32"
+  },
+  {
+    "sha": "d240f2738e873d754f3eafa9c35db99e0878f661",
+    "message": "chore: update contributing.md vite version (#20426)",
+    "author": "btea",
+    "committer": "web-flow",
+    "date": "2025-07-20T05:34:34+00:00",
+    "url": "https://github.com/vitejs/vite/commit/d240f2738e873d754f3eafa9c35db99e0878f661"
+  },
+  {
+    "sha": "27a192fc95036dbdb6e615a4201b858eb64aa075",
+    "message": "docs: add viteconf2025 banner (#20419)",
+    "author": "TheAlexLichter",
+    "committer": "web-flow",
+    "date": "2025-07-17T13:07:11+00:00",
+    "url": "https://github.com/vitejs/vite/commit/27a192fc95036dbdb6e615a4201b858eb64aa075"
+  },
+  {
+    "sha": "587bdf700c8943ab330b1a41d914598adb51ac95",
+    "message": "release: plugin-legacy@7.0.1",
+    "author": "sapphi-red",
+    "committer": "sapphi-red",
+    "date": "2025-07-17T02:46:11+00:00",
+    "url": "https://github.com/vitejs/vite/commit/587bdf700c8943ab330b1a41d914598adb51ac95"
+  },
+  {
+    "sha": "832f687c2c1c2805c164c70e91e220fdfc6c1bc8",
+    "message": "release: v7.0.5",
+    "author": "sapphi-red",
+    "committer": "sapphi-red",
+    "date": "2025-07-17T02:45:13+00:00",
+    "url": "https://github.com/vitejs/vite/commit/832f687c2c1c2805c164c70e91e220fdfc6c1bc8"
+  },
+  {
+    "sha": "7cc0338de3a67597956af58e931e46e7913c063b",
+    "message": "perf(legacy): skip lowering when detecting polyfills (#20387)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-07-17T01:53:53+00:00",
+    "url": "https://github.com/vitejs/vite/commit/7cc0338de3a67597956af58e931e46e7913c063b"
+  },
+  {
+    "sha": "c9614b9c378be4a32e84f37be71a8becce52af7b",
+    "message": "fix: remove special handling for `Accept: text/html` (#20376)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-07-16T10:15:07+00:00",
+    "url": "https://github.com/vitejs/vite/commit/c9614b9c378be4a32e84f37be71a8becce52af7b"
+  },
+  {
+    "sha": "862e192d21f66039635a998724bdc6b94fd293a0",
+    "message": "refactor: use `foo.endsWith(\"bar\")` instead of `/bar$/.test(foo)` (#20413)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-07-16T09:29:41+00:00",
+    "url": "https://github.com/vitejs/vite/commit/862e192d21f66039635a998724bdc6b94fd293a0"
+  },
+  {
+    "sha": "6bc8bf634d4a2c9915da9813963dd80a4186daeb",
+    "message": "fix: watch assets referenced by `new URL(, import.meta.url)` (#20382)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-07-15T05:09:17+00:00",
+    "url": "https://github.com/vitejs/vite/commit/6bc8bf634d4a2c9915da9813963dd80a4186daeb"
+  },
+  {
+    "sha": "1a1cc8a435a21996255b3e5cc75ed4680de2a7f3",
+    "message": "fix(deps): update all non-major dependencies (#20406)",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-15T01:09:07+00:00",
+    "url": "https://github.com/vitejs/vite/commit/1a1cc8a435a21996255b3e5cc75ed4680de2a7f3"
+  },
+  {
+    "sha": "3123eb7071b7f89c7d0043030edc8eb5b3731680",
+    "message": "docs: tiny typo (#20404)",
+    "author": "iiio2",
+    "committer": "web-flow",
+    "date": "2025-07-14T08:53:56+00:00",
+    "url": "https://github.com/vitejs/vite/commit/3123eb7071b7f89c7d0043030edc8eb5b3731680"
+  },
+  {
+    "sha": "1165667b271fb1fb76584278e72a85d564c9bb09",
+    "message": "chore(deps): update dependency rolldown to ^1.0.0-beta.27 (#20405)",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-14T07:08:25+00:00",
+    "url": "https://github.com/vitejs/vite/commit/1165667b271fb1fb76584278e72a85d564c9bb09"
+  },
+  {
+    "sha": "e75d31f0c7c59606281c4bb9596ba594ea2862e2",
+    "message": "docs: suggest `import.meta.hot.accept` in server entry (#20401)",
+    "author": "hi-ogawa",
+    "committer": "web-flow",
+    "date": "2025-07-14T07:05:50+00:00",
+    "url": "https://github.com/vitejs/vite/commit/e75d31f0c7c59606281c4bb9596ba594ea2862e2"
+  },
+  {
+    "sha": "d2c81f7c13030c08becd8a768182074eedb87333",
+    "message": "fix(legacy): don't lower CSS if legacy chunks are not generated (#20392)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-07-11T12:13:40+00:00",
+    "url": "https://github.com/vitejs/vite/commit/d2c81f7c13030c08becd8a768182074eedb87333"
+  },
+  {
+    "sha": "ecf5ec141caccb20f764f1d947342ceefe439fb7",
+    "message": "docs: organize \"Environment API for Frameworks\" page based on communication levels (#20388)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-07-11T11:59:22+00:00",
+    "url": "https://github.com/vitejs/vite/commit/ecf5ec141caccb20f764f1d947342ceefe439fb7"
+  },
+  {
+    "sha": "588b3b5a44eef35bcca0e3079df579d50a528421",
+    "message": "ci: run lint and publish with Node 22 (#20396)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-07-11T02:08:50+00:00",
+    "url": "https://github.com/vitejs/vite/commit/588b3b5a44eef35bcca0e3079df579d50a528421"
+  },
+  {
+    "sha": "8474c57045ec96a29a9fd831f5bb1e433c46693b",
+    "message": "release: create-vite@7.0.3",
+    "author": "sapphi-red",
+    "committer": "sapphi-red",
+    "date": "2025-07-11T01:44:04+00:00",
+    "url": "https://github.com/vitejs/vite/commit/8474c57045ec96a29a9fd831f5bb1e433c46693b"
+  },
+  {
+    "sha": "a829a2963cd201ef0422afdc4cfca3d3e7c92770",
+    "message": "feat(create-vite): bump vite-plugin-svelte to new major for vite7 (#20394)",
+    "author": "dominikg",
+    "committer": "web-flow",
+    "date": "2025-07-11T01:39:50+00:00",
+    "url": "https://github.com/vitejs/vite/commit/a829a2963cd201ef0422afdc4cfca3d3e7c92770"
+  },
+  {
+    "sha": "045b39333783b5da555c0ea3ec71f68ed3c428ff",
+    "message": "release: create-vite@7.0.2",
+    "author": "sapphi-red",
+    "committer": "sapphi-red",
+    "date": "2025-07-10T09:46:43+00:00",
+    "url": "https://github.com/vitejs/vite/commit/045b39333783b5da555c0ea3ec71f68ed3c428ff"
+  },
+  {
+    "sha": "8a654337767296497d4fda6b8a03f76a817beb6d",
+    "message": "release: v7.0.4",
+    "author": "sapphi-red",
+    "committer": "sapphi-red",
+    "date": "2025-07-10T09:45:57+00:00",
+    "url": "https://github.com/vitejs/vite/commit/8a654337767296497d4fda6b8a03f76a817beb6d"
+  },
+  {
+    "sha": "324669c2d84966a822b1b2c134c9830a90bed271",
+    "message": "fix: allow resolving bare specifiers to relative paths for entries (#20379)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-07-10T09:04:48+00:00",
+    "url": "https://github.com/vitejs/vite/commit/324669c2d84966a822b1b2c134c9830a90bed271"
+  },
+  {
+    "sha": "5e29602f6fe4bf28f6e7c869a214dee6957f855c",
+    "message": "build: remove `@oxc-project/runtime` devDep (#20389)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-07-10T06:16:12+00:00",
+    "url": "https://github.com/vitejs/vite/commit/5e29602f6fe4bf28f6e7c869a214dee6957f855c"
+  },
+  {
+    "sha": "81a406672b64dcdaf3b9d3def21c82e50a4fc0d0",
+    "message": "docs: fix regular expression on the Rolldown page (#20383)",
+    "author": "gynekolog",
+    "committer": "web-flow",
+    "date": "2025-07-10T03:52:27+00:00",
+    "url": "https://github.com/vitejs/vite/commit/81a406672b64dcdaf3b9d3def21c82e50a4fc0d0"
+  },
+  {
+    "sha": "f2a584e67bd7eb4b3478418adc63a8ebf2fcb671",
+    "message": "chore(deps): update transitive deps with vuln (#20386)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-07-10T02:10:22+00:00",
+    "url": "https://github.com/vitejs/vite/commit/f2a584e67bd7eb4b3478418adc63a8ebf2fcb671"
+  },
+  {
+    "sha": "03624844ebc2950cfb1a48379726d60e6d31bd6e",
+    "message": "fix(create-vite): fix command for react rsc template (#20378)",
+    "author": "nihgwu",
+    "committer": "web-flow",
+    "date": "2025-07-08T23:09:37+00:00",
+    "url": "https://github.com/vitejs/vite/commit/03624844ebc2950cfb1a48379726d60e6d31bd6e"
+  },
+  {
+    "sha": "3716ea8448465e7f9f48a1381e9563aaa4db7f0d",
+    "message": "release: create-vite@7.0.1",
+    "author": "sapphi-red",
+    "committer": "sapphi-red",
+    "date": "2025-07-08T07:46:19+00:00",
+    "url": "https://github.com/vitejs/vite/commit/3716ea8448465e7f9f48a1381e9563aaa4db7f0d"
+  },
+  {
+    "sha": "f562df85a3a20ed52b84581945f1809b22cec068",
+    "message": "release: v7.0.3",
+    "author": "sapphi-red",
+    "committer": "sapphi-red",
+    "date": "2025-07-08T07:45:32+00:00",
+    "url": "https://github.com/vitejs/vite/commit/f562df85a3a20ed52b84581945f1809b22cec068"
+  },
+  {
+    "sha": "38bb268cde15541321f36016e77d61eecb707298",
+    "message": "chore: use `n/prefer-node-protocol` rule (#20368)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-07-07T09:59:53+00:00",
+    "url": "https://github.com/vitejs/vite/commit/38bb268cde15541321f36016e77d61eecb707298"
+  },
+  {
+    "sha": "45040d48076302eeb101f8d07bbcd04758fde8a4",
+    "message": "chore(deps): update dependency dotenv to v17 (#20325)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-07T08:58:09+00:00",
+    "url": "https://github.com/vitejs/vite/commit/45040d48076302eeb101f8d07bbcd04758fde8a4"
+  },
+  {
+    "sha": "9465ae1378b456e08659a22286bee6bce8edeedc",
+    "message": "fix(define): replace optional values (#20338)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-07-07T08:25:35+00:00",
+    "url": "https://github.com/vitejs/vite/commit/9465ae1378b456e08659a22286bee6bce8edeedc"
+  },
+  {
+    "sha": "64121c22bb011add600aa8ff325c1dcbdec9c349",
+    "message": "test: require(json) should return the content (#20234)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-07-07T08:25:01+00:00",
+    "url": "https://github.com/vitejs/vite/commit/64121c22bb011add600aa8ff325c1dcbdec9c349"
+  },
+  {
+    "sha": "43ac73da27b3907c701e95e6a7d28fde659729ec",
+    "message": "fix(deps): update all non-major dependencies (#20366)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-07T04:58:42+00:00",
+    "url": "https://github.com/vitejs/vite/commit/43ac73da27b3907c701e95e6a7d28fde659729ec"
+  },
+  {
+    "sha": "b9ebc967bb9e8137dedb7d1304e4f693a52f1c03",
+    "message": "feat(create-vite): update rsc template to use `@vitejs/plugin-rsc` (#20351)",
+    "author": "hi-ogawa",
+    "committer": "web-flow",
+    "date": "2025-07-07T04:23:07+00:00",
+    "url": "https://github.com/vitejs/vite/commit/b9ebc967bb9e8137dedb7d1304e4f693a52f1c03"
+  },
+  {
+    "sha": "31d1467cf0da1e1dca623e6df0d345b30fae0c3d",
+    "message": "fix(client): protect against window being defined but addEv undefined (#20359)",
+    "author": "mustafa0x",
+    "committer": "web-flow",
+    "date": "2025-07-07T04:21:59+00:00",
+    "url": "https://github.com/vitejs/vite/commit/31d1467cf0da1e1dca623e6df0d345b30fae0c3d"
+  },
+  {
+    "sha": "5ab25e73a2ea2a2e2c0469350288a183dfb57030",
+    "message": "chore(deps): update dependency rolldown to ^1.0.0-beta.24 (#20365)",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-07T04:13:28+00:00",
+    "url": "https://github.com/vitejs/vite/commit/5ab25e73a2ea2a2e2c0469350288a183dfb57030"
+  },
+  {
+    "sha": "217c6be0be1d61782ec8a77ed0b2a691ea2e6de0",
+    "message": "docs: mention `bun.lock` for lockfile (#20364)",
+    "author": "iiio2",
+    "committer": "web-flow",
+    "date": "2025-07-07T03:58:25+00:00",
+    "url": "https://github.com/vitejs/vite/commit/217c6be0be1d61782ec8a77ed0b2a691ea2e6de0"
+  },
+  {
+    "sha": "2e8050e4cd8835673baf07375b7db35128144222",
+    "message": "refactor: minor changes to reduce diff between normal Vite and rolldown-vite (#20354)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-07-04T12:01:04+00:00",
+    "url": "https://github.com/vitejs/vite/commit/2e8050e4cd8835673baf07375b7db35128144222"
+  },
+  {
+    "sha": "2f17d2f65fd706aa35324d2a1babcfdd841c0b14",
+    "message": "docs: update environment api as release candidate (#20353)",
+    "author": "bluwy",
+    "committer": "web-flow",
+    "date": "2025-07-04T09:01:43+00:00",
+    "url": "https://github.com/vitejs/vite/commit/2f17d2f65fd706aa35324d2a1babcfdd841c0b14"
+  },
+  {
+    "sha": "bab4fbc42bc0f5f98071588e8411c802b630feb3",
+    "message": "docs(rolldown): update manualChunks status (#20347)",
+    "author": "TheAlexLichter",
+    "committer": "web-flow",
+    "date": "2025-07-04T06:56:41+00:00",
+    "url": "https://github.com/vitejs/vite/commit/bab4fbc42bc0f5f98071588e8411c802b630feb3"
+  },
+  {
+    "sha": "d6464bcea558341d88c392bd22e21860956cc86d",
+    "message": "release: v7.0.2",
+    "author": "sapphi-red",
+    "committer": "sapphi-red",
+    "date": "2025-07-04T04:11:28+00:00",
+    "url": "https://github.com/vitejs/vite/commit/d6464bcea558341d88c392bd22e21860956cc86d"
+  },
+  {
+    "sha": "db8bd412a8b783fe8e9f82d1a822b0534abbf5a3",
+    "message": "fix(css): resolve relative paths in sass, revert #20300 (#20349)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-07-04T04:09:22+00:00",
+    "url": "https://github.com/vitejs/vite/commit/db8bd412a8b783fe8e9f82d1a822b0534abbf5a3"
+  },
+  {
+    "sha": "89961a9410fafee87ad0dd651a5909c05cc8d9db",
+    "message": "docs: update to vite 7 (#20345)",
+    "author": "suqi776",
+    "committer": "web-flow",
+    "date": "2025-07-03T12:43:27+00:00",
+    "url": "https://github.com/vitejs/vite/commit/89961a9410fafee87ad0dd651a5909c05cc8d9db"
+  },
+  {
+    "sha": "0badf642a633d0cda7a55babf461dbd9b8543a29",
+    "message": "release: v7.0.1",
+    "author": "sapphi-red",
+    "committer": "sapphi-red",
+    "date": "2025-07-03T10:13:38+00:00",
+    "url": "https://github.com/vitejs/vite/commit/0badf642a633d0cda7a55babf461dbd9b8543a29"
+  },
+  {
+    "sha": "b7bd67f0777143e1a9f067b04a0a58a5f2614169",
+    "message": "chore(legacy): fix type error in remove polyfill import babel plugin (#20336)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-07-03T08:43:17+00:00",
+    "url": "https://github.com/vitejs/vite/commit/b7bd67f0777143e1a9f067b04a0a58a5f2614169"
+  },
+  {
+    "sha": "41e83f62b1adb65f5af4c1ec006de1c845437edc",
+    "message": "chore: group commits by category in changelog (#20310)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-07-03T07:24:19+00:00",
+    "url": "https://github.com/vitejs/vite/commit/41e83f62b1adb65f5af4c1ec006de1c845437edc"
+  },
+  {
+    "sha": "d62dc3321db05d91e74facff51799496ce8601f3",
+    "message": "refactor(legacy): use Rollup type export from Vite (#20335)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-07-02T09:36:34+00:00",
+    "url": "https://github.com/vitejs/vite/commit/d62dc3321db05d91e74facff51799496ce8601f3"
+  },
+  {
+    "sha": "c1c951dcc32ec9f133b03ebbceddd749fc14f1e9",
+    "message": "chore: fix typos and grammatical errors across documentation and comments (#20337)",
+    "author": "lyw405",
+    "committer": "web-flow",
+    "date": "2025-07-02T09:35:46+00:00",
+    "url": "https://github.com/vitejs/vite/commit/c1c951dcc32ec9f133b03ebbceddd749fc14f1e9"
+  },
+  {
+    "sha": "3e81af38a80c7617aba6bf3300d8b4267570f9cf",
+    "message": "fix(deps): update all non-major dependencies (#20324)",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-30T03:25:03+00:00",
+    "url": "https://github.com/vitejs/vite/commit/3e81af38a80c7617aba6bf3300d8b4267570f9cf"
+  },
+  {
+    "sha": "30d2f1b38c72387ffdca3ee4746730959a020b59",
+    "message": "chore(deps): update rolldown-related dependencies (#20323)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-30T02:33:30+00:00",
+    "url": "https://github.com/vitejs/vite/commit/30d2f1b38c72387ffdca3ee4746730959a020b59"
+  },
+  {
+    "sha": "ac528a44c384fefb6f10c3f531df93b5ac39324c",
+    "message": "fix(css): skip resolving resolved paths in sass (#20300)\n\nCo-authored-by: graphite-app[bot] <96075541+graphite-app[bot]@users.noreply.github.com>",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-06-27T03:55:10+00:00",
+    "url": "https://github.com/vitejs/vite/commit/ac528a44c384fefb6f10c3f531df93b5ac39324c"
+  },
+  {
+    "sha": "08ef74ccb72326678ff7506cedd31066f0205cf0",
+    "message": "docs: update watch option desc (#20309)",
+    "author": "btea",
+    "committer": "web-flow",
+    "date": "2025-06-27T03:44:50+00:00",
+    "url": "https://github.com/vitejs/vite/commit/08ef74ccb72326678ff7506cedd31066f0205cf0"
+  },
+  {
+    "sha": "232cfa4660da07b3017ed76ea3a45a29261158be",
+    "message": "test(resolve): add glob pattern sideEffects field test (#20302)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-06-26T13:17:50+00:00",
+    "url": "https://github.com/vitejs/vite/commit/232cfa4660da07b3017ed76ea3a45a29261158be"
+  },
+  {
+    "sha": "083ff36ddb34cd0143589e5ebdb7ef4939ad61ab",
+    "message": "docs: add vite 6 docs to version dropdown (#20291)",
+    "author": "LovelessCodes",
+    "committer": "web-flow",
+    "date": "2025-06-26T04:42:07+00:00",
+    "url": "https://github.com/vitejs/vite/commit/083ff36ddb34cd0143589e5ebdb7ef4939ad61ab"
+  },
+  {
+    "sha": "37bdfc18f4c5bed053a38c5d717df33036acdd62",
+    "message": "fix(types): add a global interface for Worker (#20243)\n\nCo-authored-by: sapphi-red <49056869+sapphi-red@users.noreply.github.com>",
+    "author": "samchungy",
+    "committer": "web-flow",
+    "date": "2025-06-26T02:09:48+00:00",
+    "url": "https://github.com/vitejs/vite/commit/37bdfc18f4c5bed053a38c5d717df33036acdd62"
+  },
+  {
+    "sha": "6f51997bb9285ea8c7de1c3f8e36acc72bb9151a",
+    "message": "docs(deps): update to vitepress v2 alpha (#20275)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-06-25T10:20:41+00:00",
+    "url": "https://github.com/vitejs/vite/commit/6f51997bb9285ea8c7de1c3f8e36acc72bb9151a"
+  },
+  {
+    "sha": "8c9840fd0c0a0174028ac31f72096865d50cab38",
+    "message": "chore: move all pnpm settings to `pnpm-workspace.yaml` (#19895)",
+    "author": "btea",
+    "committer": "web-flow",
+    "date": "2025-06-25T02:03:00+00:00",
+    "url": "https://github.com/vitejs/vite/commit/8c9840fd0c0a0174028ac31f72096865d50cab38"
+  },
+  {
+    "sha": "78cddd83e5b74caf62a28555f077ed733c248f07",
+    "message": "release: create-vite@7.0.0",
+    "author": "sapphi-red",
+    "committer": "sapphi-red",
+    "date": "2025-06-24T10:38:32+00:00",
+    "url": "https://github.com/vitejs/vite/commit/78cddd83e5b74caf62a28555f077ed733c248f07"
+  },
+  {
+    "sha": "ec067671d019023109f974310a9cd974a4091251",
+    "message": "feat(deps): update plugin-vue to 6.0.0 in create-vite templates for Vite 7 (#20281)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-06-24T10:19:06+00:00",
+    "url": "https://github.com/vitejs/vite/commit/ec067671d019023109f974310a9cd974a4091251"
+  },
+  {
+    "sha": "eafd28ac88d5908cbc3e0a047ed7a12094386436",
+    "message": "chore: rearrange 7.0 changelog (#20280)\n\nCo-authored-by: 翠 <green@sapphi.red>\nCo-authored-by: graphite-app[bot] <96075541+graphite-app[bot]@users.noreply.github.com>",
+    "author": "patak-dev",
+    "committer": "web-flow",
+    "date": "2025-06-24T10:01:00+00:00",
+    "url": "https://github.com/vitejs/vite/commit/eafd28ac88d5908cbc3e0a047ed7a12094386436"
+  },
+  {
+    "sha": "13e339175bbe2a2a6c22b395faad4db606f59f9f",
+    "message": "release: plugin-legacy@7.0.0",
+    "author": "sapphi-red",
+    "committer": "sapphi-red",
+    "date": "2025-06-24T09:21:30+00:00",
+    "url": "https://github.com/vitejs/vite/commit/13e339175bbe2a2a6c22b395faad4db606f59f9f"
+  },
+  {
+    "sha": "8ff13cdba1c57284eb8f4586b52f814fcf5afcdf",
+    "message": "chore(legacy): update peer dep Vite to 7",
+    "author": "sapphi-red",
+    "committer": "sapphi-red",
+    "date": "2025-06-24T09:18:50+00:00",
+    "url": "https://github.com/vitejs/vite/commit/8ff13cdba1c57284eb8f4586b52f814fcf5afcdf"
+  },
+  {
+    "sha": "b85f32275b443bf6b647572a9209f1e078b5b4dd",
+    "message": "release: v7.0.0",
+    "author": "sapphi-red",
+    "committer": "sapphi-red",
+    "date": "2025-06-24T09:16:45+00:00",
+    "url": "https://github.com/vitejs/vite/commit/b85f32275b443bf6b647572a9209f1e078b5b4dd"
+  },
+  {
+    "sha": "bdc6d443cd8dcc3e6cc1c86421ae833f419e8b67",
+    "message": "docs: vite 7.0 blog post (#20119)\n\nCo-authored-by: Alexander Lichter <github@lichter.io>\nCo-authored-by: 翠 <green@sapphi.red>\nCo-authored-by: Antoine Lethimonnier <43064022+WarningImHack3r@users.noreply.github.com>\nCo-authored-by: graphite-app[bot] <96075541+graphite-app[bot]@users.noreply.github.com>",
+    "author": "patak-dev",
+    "committer": "web-flow",
+    "date": "2025-06-24T09:14:34+00:00",
+    "url": "https://github.com/vitejs/vite/commit/bdc6d443cd8dcc3e6cc1c86421ae833f419e8b67"
+  },
+  {
+    "sha": "9b98dcbf75546240e1609185828e18a77bac8c8d",
+    "message": "fix(module-runner): expose `normalizeModuleId` (#20277)",
+    "author": "sheremet-va",
+    "committer": "web-flow",
+    "date": "2025-06-24T01:33:10+00:00",
+    "url": "https://github.com/vitejs/vite/commit/9b98dcbf75546240e1609185828e18a77bac8c8d"
+  },
+  {
+    "sha": "a5799fa74c6190ecbb2da3d280136ff32463afc6",
+    "message": "feat(types): use terser types from terser package (#20274)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-06-24T01:31:39+00:00",
+    "url": "https://github.com/vitejs/vite/commit/a5799fa74c6190ecbb2da3d280136ff32463afc6"
+  },
+  {
+    "sha": "535d4fee45bd7d93d587f8779e6238de141064e7",
+    "message": "docs: per-environment state in plugins (#20239)",
+    "author": "patak-dev",
+    "committer": "web-flow",
+    "date": "2025-06-23T12:03:31+00:00",
+    "url": "https://github.com/vitejs/vite/commit/535d4fee45bd7d93d587f8779e6238de141064e7"
+  },
+  {
+    "sha": "e9c856390a96db23727c16fba7f01a4033380294",
+    "message": "chore: remove rolldown from onlyBuiltDependencies (#20276)",
+    "author": "btea",
+    "committer": "web-flow",
+    "date": "2025-06-23T08:18:47+00:00",
+    "url": "https://github.com/vitejs/vite/commit/e9c856390a96db23727c16fba7f01a4033380294"
+  },
+  {
+    "sha": "0c3c6732893a439c6897d70a5482dbcf1147dca0",
+    "message": "chore(deps): update dependency prettier to v3.6.0 (#20273)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-23T03:18:03+00:00",
+    "url": "https://github.com/vitejs/vite/commit/0c3c6732893a439c6897d70a5482dbcf1147dca0"
+  },
+  {
+    "sha": "f7377c3eae6323bd3237ff5de5ae55c879fe7325",
+    "message": "chore(deps): update rolldown-related dependencies (#20270)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: sapphi-red <49056869+sapphi-red@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-23T02:39:42+00:00",
+    "url": "https://github.com/vitejs/vite/commit/f7377c3eae6323bd3237ff5de5ae55c879fe7325"
+  },
+  {
+    "sha": "6b64d63d700154de2c00270300b671cef8863708",
+    "message": "fix(deps): update all non-major dependencies (#20271)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-23T02:37:50+00:00",
+    "url": "https://github.com/vitejs/vite/commit/6b64d63d700154de2c00270300b671cef8863708"
+  },
+  {
+    "sha": "524ce9fcdb30b346e242ffdb61b57f4a8617450f",
+    "message": "chore: update onlyBuiltDependencies (#20256)",
+    "author": "btea",
+    "committer": "web-flow",
+    "date": "2025-06-23T01:53:44+00:00",
+    "url": "https://github.com/vitejs/vite/commit/524ce9fcdb30b346e242ffdb61b57f4a8617450f"
+  },
+  {
+    "sha": "17700b76a6535b90e27ebfa67e2f2f78bd4ea844",
+    "message": "feat(create-vite): validate project name (#20257)",
+    "author": "btea",
+    "committer": "web-flow",
+    "date": "2025-06-23T01:24:26+00:00",
+    "url": "https://github.com/vitejs/vite/commit/17700b76a6535b90e27ebfa67e2f2f78bd4ea844"
+  },
+  {
+    "sha": "ac302a729062dbfc67f762b3c4af46b7893c214f",
+    "message": "fix(module-runner): export `ssrExportNameKey` (#20266)",
+    "author": "sheremet-va",
+    "committer": "web-flow",
+    "date": "2025-06-23T01:15:41+00:00",
+    "url": "https://github.com/vitejs/vite/commit/ac302a729062dbfc67f762b3c4af46b7893c214f"
+  },
+  {
+    "sha": "b135918b91e8381c50bd2d076d40e9a65fe68bfe",
+    "message": "chore: typos in comments (#20259)",
+    "author": "kilavvy",
+    "committer": "web-flow",
+    "date": "2025-06-21T05:55:09+00:00",
+    "url": "https://github.com/vitejs/vite/commit/b135918b91e8381c50bd2d076d40e9a65fe68bfe"
+  },
+  {
+    "sha": "3f469012ad38e3cb330adc74a8b3ec88561c822e",
+    "message": "perf(utils): improve performance of `numberToPos` (#20244)",
+    "author": "yuzheng14",
+    "committer": "web-flow",
+    "date": "2025-06-20T04:50:57+00:00",
+    "url": "https://github.com/vitejs/vite/commit/3f469012ad38e3cb330adc74a8b3ec88561c822e"
+  },
+  {
+    "sha": "657c2fa1af8f63553c5a3622f6d4cda846415b5e",
+    "message": "test: use `expect.poll` in fs-serve playground (#20240)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-06-19T09:40:44+00:00",
+    "url": "https://github.com/vitejs/vite/commit/657c2fa1af8f63553c5a3622f6d4cda846415b5e"
+  },
+  {
+    "sha": "b8a6abcf71549a223834f09a1a2d606988389d21",
+    "message": "docs: migration guide for v7 (#20051)\n\nCo-authored-by: patak-dev <matias.capeletto@gmail.com>",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-06-19T07:43:54+00:00",
+    "url": "https://github.com/vitejs/vite/commit/b8a6abcf71549a223834f09a1a2d606988389d21"
+  },
+  {
+    "sha": "3bf3a8ab00e5a0dfab0bb5741cb871ea30b72651",
+    "message": "fix: keep `import.meta.url` in bundled Vite (#20235)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-06-18T09:07:20+00:00",
+    "url": "https://github.com/vitejs/vite/commit/3bf3a8ab00e5a0dfab0bb5741cb871ea30b72651"
+  },
+  {
+    "sha": "ea9aed7ebcb7f4be542bd2a384cbcb5a1e7b31bd",
+    "message": "chore: \"indentity\" → \"identity\" in test description (#20225)",
+    "author": "leopardracer",
+    "committer": "web-flow",
+    "date": "2025-06-17T11:11:50+00:00",
+    "url": "https://github.com/vitejs/vite/commit/ea9aed7ebcb7f4be542bd2a384cbcb5a1e7b31bd"
+  },
+  {
+    "sha": "787570c85b3262063c1a827487b09fa92f8e95f1",
+    "message": "release: plugin-legacy@7.0.0-beta.1",
+    "author": "sapphi-red",
+    "committer": "sapphi-red",
+    "date": "2025-06-17T03:26:13+00:00",
+    "url": "https://github.com/vitejs/vite/commit/787570c85b3262063c1a827487b09fa92f8e95f1"
+  },
+  {
+    "sha": "1d5b9be5c60359fb01daf23aa0cbfc1fb5c3d113",
+    "message": "release: v7.0.0-beta.2",
+    "author": "sapphi-red",
+    "committer": "sapphi-red",
+    "date": "2025-06-17T03:25:55+00:00",
+    "url": "https://github.com/vitejs/vite/commit/1d5b9be5c60359fb01daf23aa0cbfc1fb5c3d113"
+  },
+  {
+    "sha": "b989c42cf84378e6cb93970de739941f0d56d6f6",
+    "message": "feat: apply some middlewares before `configurePreviewServer` hook (#20224)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-06-17T03:12:10+00:00",
+    "url": "https://github.com/vitejs/vite/commit/b989c42cf84378e6cb93970de739941f0d56d6f6"
+  },
+  {
+    "sha": "f5cc4c0ded337670b439e51bc95f173e2b5cf9ad",
+    "message": "feat: apply some middlewares before `configureServer` hook (#20222)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-06-17T02:22:46+00:00",
+    "url": "https://github.com/vitejs/vite/commit/f5cc4c0ded337670b439e51bc95f173e2b5cf9ad"
+  },
+  {
+    "sha": "a6d599718ee109798e8f552e317f175513d157e7",
+    "message": "fix(legacy)!: remove `location.protocol!=\"file:\"` condition for modern android webview (#20179)",
+    "author": "maliut",
+    "committer": "web-flow",
+    "date": "2025-06-16T08:49:11+00:00",
+    "url": "https://github.com/vitejs/vite/commit/a6d599718ee109798e8f552e317f175513d157e7"
+  },
+  {
+    "sha": "7cf0aff0370ca106b0ec88a3741f505f3351a3f4",
+    "message": "feat(create-vite): add `@hiogawa/vite-rsc` (#20209)",
+    "author": "hi-ogawa",
+    "committer": "web-flow",
+    "date": "2025-06-16T08:44:03+00:00",
+    "url": "https://github.com/vitejs/vite/commit/7cf0aff0370ca106b0ec88a3741f505f3351a3f4"
+  },
+  {
+    "sha": "ed066f98de2c9bc929adbaf8e88f1814d6d261a0",
+    "message": "test: fix flaky \"deleted file should trigger dispose ...\" test in hmr-ssr playground (#20213)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-06-16T07:39:30+00:00",
+    "url": "https://github.com/vitejs/vite/commit/ed066f98de2c9bc929adbaf8e88f1814d6d261a0"
+  },
+  {
+    "sha": "6994d17fbc6225ad29ab09a4176a9ab950391a1b",
+    "message": "test: use `expect.poll` instead of `withRetry`/`expectWithRetry`/`untilUpdated` (#20206)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-06-16T04:53:17+00:00",
+    "url": "https://github.com/vitejs/vite/commit/6994d17fbc6225ad29ab09a4176a9ab950391a1b"
+  },
+  {
+    "sha": "b13b7f5e21fe05c3214766b3de584a026fbfe144",
+    "message": "chore(deps): update rolldown-related dependencies (#20211)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-16T02:34:17+00:00",
+    "url": "https://github.com/vitejs/vite/commit/b13b7f5e21fe05c3214766b3de584a026fbfe144"
+  },
+  {
+    "sha": "a80339b1798607dd7389f42964272181cf9eb453",
+    "message": "fix(deps): update all non-major dependencies (#20212)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-16T02:23:07+00:00",
+    "url": "https://github.com/vitejs/vite/commit/a80339b1798607dd7389f42964272181cf9eb453"
+  },
+  {
+    "sha": "bc1f17d78cf864eeded97e1f56b5660e591a1872",
+    "message": "docs: correct heading level in `ssr-options.md` (#20208)",
+    "author": "lumirlumir",
+    "committer": "web-flow",
+    "date": "2025-06-16T01:18:26+00:00",
+    "url": "https://github.com/vitejs/vite/commit/bc1f17d78cf864eeded97e1f56b5660e591a1872"
+  },
+  {
+    "sha": "04e156e9f6a004ab67f1731a3cf63f7b17530fd4",
+    "message": "test: use `getBg` and `getColor` (#20205)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-06-14T16:26:06+00:00",
+    "url": "https://github.com/vitejs/vite/commit/04e156e9f6a004ab67f1731a3cf63f7b17530fd4"
+  },
+  {
+    "sha": "1aae59594dfc2138144874322e0f26f8fd2188bd",
+    "message": "fix(create-vite): targetDir is empty fallback defaultTargetDir (#20199)",
+    "author": "btea",
+    "committer": "web-flow",
+    "date": "2025-06-12T15:53:25+00:00",
+    "url": "https://github.com/vitejs/vite/commit/1aae59594dfc2138144874322e0f26f8fd2188bd"
+  },
+  {
+    "sha": "4b77d008aca457944f583ba8a1ff530d5df87cc1",
+    "message": "docs(rolldown): update to reflect the latest changes (#20196)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-06-12T09:01:03+00:00",
+    "url": "https://github.com/vitejs/vite/commit/4b77d008aca457944f583ba8a1ff530d5df87cc1"
+  },
+  {
+    "sha": "feb3a11454d27706f39912a934cee8666f92a884",
+    "message": "docs: fix minor grammar issue in `config/build-options` (#20193)",
+    "author": "sadan4",
+    "committer": "web-flow",
+    "date": "2025-06-12T01:24:29+00:00",
+    "url": "https://github.com/vitejs/vite/commit/feb3a11454d27706f39912a934cee8666f92a884"
+  },
+  {
+    "sha": "d91d4f7ad55edbcb4a51fc23376cbff89f776d30",
+    "message": "fix(deps): update all non-major dependencies (#20181)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-11T09:07:09+00:00",
+    "url": "https://github.com/vitejs/vite/commit/d91d4f7ad55edbcb4a51fc23376cbff89f776d30"
+  },
+  {
+    "sha": "6172f410b44cbae8d052997bb1819a6197a4d397",
+    "message": "chore(deps): update rolldown-related dependencies (#20182)",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-11T08:49:05+00:00",
+    "url": "https://github.com/vitejs/vite/commit/6172f410b44cbae8d052997bb1819a6197a4d397"
+  },
+  {
+    "sha": "dad3962257fdf916caafefc45743898a56cbac0b",
+    "message": "fix: error starting solid project with Tanstack Router template (#20189)",
+    "author": "fatkharrofiqi",
+    "committer": "web-flow",
+    "date": "2025-06-11T06:40:29+00:00",
+    "url": "https://github.com/vitejs/vite/commit/dad3962257fdf916caafefc45743898a56cbac0b"
+  },
+  {
+    "sha": "44bd3ebe51a861739ec1656d188246654149eab5",
+    "message": "fix: error starting project with TanStack Router template (#20184)",
+    "author": "standingdreams",
+    "committer": "web-flow",
+    "date": "2025-06-10T09:20:19+00:00",
+    "url": "https://github.com/vitejs/vite/commit/44bd3ebe51a861739ec1656d188246654149eab5"
+  },
+  {
+    "sha": "9c6cbe602187644887b0a4342de6b486c8f60f4d",
+    "message": "release: v7.0.0-beta.1",
+    "author": "sapphi-red",
+    "committer": "sapphi-red",
+    "date": "2025-06-10T01:54:17+00:00",
+    "url": "https://github.com/vitejs/vite/commit/9c6cbe602187644887b0a4342de6b486c8f60f4d"
+  },
+  {
+    "sha": "e2695b8f3f2870c48af9771a232dbf01bd6ab7ce",
+    "message": "docs: reference for `server.moduleGraph` in `per-environments-apis migrations` (#20185)",
+    "author": "mrcego",
+    "committer": "web-flow",
+    "date": "2025-06-10T01:41:59+00:00",
+    "url": "https://github.com/vitejs/vite/commit/e2695b8f3f2870c48af9771a232dbf01bd6ab7ce"
+  },
+  {
+    "sha": "f84a5c2298780ad229b82f9feda36d038486dd25",
+    "message": "docs: url reference for multiples environments in `this-environment-in-hooks` (#20186)",
+    "author": "mrcego",
+    "committer": "web-flow",
+    "date": "2025-06-10T01:41:51+00:00",
+    "url": "https://github.com/vitejs/vite/commit/f84a5c2298780ad229b82f9feda36d038486dd25"
+  },
+  {
+    "sha": "bdb6de5f0aab581245cb0bd10b3e6f5af72cb861",
+    "message": "docs: update @vitejs/plugin-react-swc link in features.md (#20188)",
+    "author": "Musanna-al-akil",
+    "committer": "web-flow",
+    "date": "2025-06-10T01:38:59+00:00",
+    "url": "https://github.com/vitejs/vite/commit/bdb6de5f0aab581245cb0bd10b3e6f5af72cb861"
+  },
+  {
+    "sha": "253d6c6df2ebe3c4a88dabb6cec000128681561f",
+    "message": "feat: add base option to import.meta.glob (#20163)\n\nCo-authored-by: hakshu25 <hakshu25@gmail.com>\nCo-authored-by: 翠 / green <green@sapphi.red>\nCo-authored-by: Ben McCann <322311+benmccann@users.noreply.github.com>",
+    "author": "patak-dev",
+    "committer": "web-flow",
+    "date": "2025-06-10T01:37:14+00:00",
+    "url": "https://github.com/vitejs/vite/commit/253d6c6df2ebe3c4a88dabb6cec000128681561f"
+  },
+  {
+    "sha": "fceff60dc81730f7768b57f14e7a112facff387d",
+    "message": "fix(ssr)!: don't access `Object` variable in ssr transformed code (#19996)",
+    "author": "hi-ogawa",
+    "committer": "web-flow",
+    "date": "2025-06-09T05:25:34+00:00",
+    "url": "https://github.com/vitejs/vite/commit/fceff60dc81730f7768b57f14e7a112facff387d"
+  },
+  {
+    "sha": "494f8544a90dfb54dfc41ebd4b6971f6c1eeb8df",
+    "message": "docs(rolldown): add manualChunks to advancedChunks migration guide (#20161)",
+    "author": "cexbrayat",
+    "committer": "web-flow",
+    "date": "2025-06-07T13:48:18+00:00",
+    "url": "https://github.com/vitejs/vite/commit/494f8544a90dfb54dfc41ebd4b6971f6c1eeb8df"
+  },
+  {
+    "sha": "71c4d5338cd7b375e96690afb90f5ecc85f84345",
+    "message": "docs(rolldown): add @vitejs/plugin-react-oxc recommendation (#20152)",
+    "author": "TheAlexLichter",
+    "committer": "web-flow",
+    "date": "2025-06-07T13:47:56+00:00",
+    "url": "https://github.com/vitejs/vite/commit/71c4d5338cd7b375e96690afb90f5ecc85f84345"
+  },
+  {
+    "sha": "7b7410abab7c95880d943e46bd1a16dcb1a893fc",
+    "message": "fix: handle dynamic import with `.then(m => m.a)` (#20117)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-06-06T08:49:16+00:00",
+    "url": "https://github.com/vitejs/vite/commit/7b7410abab7c95880d943e46bd1a16dcb1a893fc"
+  },
+  {
+    "sha": "9759c29a8985da1a51de452d741850f0bf2ef7ef",
+    "message": "fix(optimizer): align relative `build.rollupOptions.input` resolution with rollup (#20080)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-06-06T08:43:31+00:00",
+    "url": "https://github.com/vitejs/vite/commit/9759c29a8985da1a51de452d741850f0bf2ef7ef"
+  },
+  {
+    "sha": "1ea2222302f128c4000289683480d8311ea34223",
+    "message": "fix: align dynamic import detection (#20115)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-06-06T08:41:54+00:00",
+    "url": "https://github.com/vitejs/vite/commit/1ea2222302f128c4000289683480d8311ea34223"
+  },
+  {
+    "sha": "a330b805b0733fadd1f7d586218c2aafcbb41a7f",
+    "message": "fix: applyToEnvironment after configResolved (#20170)",
+    "author": "patak-dev",
+    "committer": "web-flow",
+    "date": "2025-06-06T08:41:29+00:00",
+    "url": "https://github.com/vitejs/vite/commit/a330b805b0733fadd1f7d586218c2aafcbb41a7f"
+  },
+  {
+    "sha": "3a30c0a084a1b92a6265f8900df89e5102418e5e",
+    "message": "chore: add a way to disable source maps when developing Vite (#20168)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-06-06T07:40:16+00:00",
+    "url": "https://github.com/vitejs/vite/commit/3a30c0a084a1b92a6265f8900df89e5102418e5e"
+  },
+  {
+    "sha": "89ca65ba1d849046dccdea52e9eca980f331be26",
+    "message": "fix(deps): update all non-major dependencies (#20141)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-06T06:14:02+00:00",
+    "url": "https://github.com/vitejs/vite/commit/89ca65ba1d849046dccdea52e9eca980f331be26"
+  },
+  {
+    "sha": "843a90198549480419a7b5c4ab20025400de0a76",
+    "message": "chore(renovate): migrate renovate config (#20169)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-06T05:30:37+00:00",
+    "url": "https://github.com/vitejs/vite/commit/843a90198549480419a7b5c4ab20025400de0a76"
+  },
+  {
+    "sha": "7db56be237dd1e1e875518475421d5c90cf950da",
+    "message": "fix(types): prefer sass-embedded types over sass types for `preprocessorOptions.sass` (fix #20150) (#20166)",
+    "author": "morganney",
+    "committer": "web-flow",
+    "date": "2025-06-06T03:40:16+00:00",
+    "url": "https://github.com/vitejs/vite/commit/7db56be237dd1e1e875518475421d5c90cf950da"
+  },
+  {
+    "sha": "279ab0dc954c5e986810b78efa7fe898945f8f21",
+    "message": "chore: fix source map support when developing Vite (#20167)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-06-06T03:32:46+00:00",
+    "url": "https://github.com/vitejs/vite/commit/279ab0dc954c5e986810b78efa7fe898945f8f21"
+  },
+  {
+    "sha": "0d60667e03d91cc0d48dd2cdbd8154d94e0aba74",
+    "message": "refactor(worker): set virtual file content in load hook (#20160)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-06-05T08:48:08+00:00",
+    "url": "https://github.com/vitejs/vite/commit/0d60667e03d91cc0d48dd2cdbd8154d94e0aba74"
+  },
+  {
+    "sha": "8d26785b8c3f5295ca0c1519dda1ddae9096fc73",
+    "message": "fix(hmr): use monotonicDateNow for timestamp (#20158)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-06-05T08:46:40+00:00",
+    "url": "https://github.com/vitejs/vite/commit/8d26785b8c3f5295ca0c1519dda1ddae9096fc73"
+  },
+  {
+    "sha": "66309e87057be45ffb2b4a53c9406304c2b57b0f",
+    "message": "docs: correct environment api stabilization note in /docs/changes (#20153)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-06-04T08:58:45+00:00",
+    "url": "https://github.com/vitejs/vite/commit/66309e87057be45ffb2b4a53c9406304c2b57b0f"
+  },
+  {
+    "sha": "c05c159b84c5e358c1a03991e50179952235910c",
+    "message": "chore: update deps in create-vite for 7.0-beta (#20148)",
+    "author": "patak-dev",
+    "committer": "web-flow",
+    "date": "2025-06-04T08:55:54+00:00",
+    "url": "https://github.com/vitejs/vite/commit/c05c159b84c5e358c1a03991e50179952235910c"
+  },
+  {
+    "sha": "7dfcb316ee64aca0a98a1d2905deb1dfd113ae6d",
+    "message": "fix: virtual svg module (#20144)",
+    "author": "patak-dev",
+    "committer": "web-flow",
+    "date": "2025-06-03T11:06:04+00:00",
+    "url": "https://github.com/vitejs/vite/commit/7dfcb316ee64aca0a98a1d2905deb1dfd113ae6d"
+  },
+  {
+    "sha": "d90796ece7d30d1879d74c422628be30d1c90a7f",
+    "message": "test: correct esbuild `useDefineForClassFields` test (#20143)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-06-02T13:04:36+00:00",
+    "url": "https://github.com/vitejs/vite/commit/d90796ece7d30d1879d74c422628be30d1c90a7f"
+  },
+  {
+    "sha": "e0586de502aa82a372039ec6cac50cf69414e6fc",
+    "message": "docs: correct environment api stabilization note (#20116)",
+    "author": "patak-dev",
+    "committer": "web-flow",
+    "date": "2025-06-02T11:30:15+00:00",
+    "url": "https://github.com/vitejs/vite/commit/e0586de502aa82a372039ec6cac50cf69414e6fc"
+  },
+  {
+    "sha": "501572a9a3e1e22ab7e19afb5b13d3f54da67c37",
+    "message": "chore: use destructuring alias in buildEnvironment function (#19472)",
+    "author": "OnlyWick",
+    "committer": "web-flow",
+    "date": "2025-06-02T11:28:41+00:00",
+    "url": "https://github.com/vitejs/vite/commit/501572a9a3e1e22ab7e19afb5b13d3f54da67c37"
+  },
+  {
+    "sha": "976103ea7ccd831ee4ae334e5ee1e0f5edb5d5b1",
+    "message": "feat(create-vite): use more extends in eslint config (#20008)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-06-02T08:05:45+00:00",
+    "url": "https://github.com/vitejs/vite/commit/976103ea7ccd831ee4ae334e5ee1e0f5edb5d5b1"
+  },
+  {
+    "sha": "03874471e3de14e7d2f474ecb354499e7f5eb418",
+    "message": "chore(deps): update rolldown-related dependencies (#20140)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: sapphi-red <49056869+sapphi-red@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-02T07:38:33+00:00",
+    "url": "https://github.com/vitejs/vite/commit/03874471e3de14e7d2f474ecb354499e7f5eb418"
+  },
+  {
+    "sha": "7440ed20b9fc25e42313405f2b8bbe2c9127956a",
+    "message": "release: plugin-legacy@7.0.0-beta.0",
+    "author": "sapphi-red",
+    "committer": "sapphi-red",
+    "date": "2025-06-02T06:55:53+00:00",
+    "url": "https://github.com/vitejs/vite/commit/7440ed20b9fc25e42313405f2b8bbe2c9127956a"
+  },
+  {
+    "sha": "24692dbeccd148a60f563bc96e12e3609e5ba642",
+    "message": "release: v7.0.0-beta.0",
+    "author": "sapphi-red",
+    "committer": "sapphi-red",
+    "date": "2025-06-02T06:53:44+00:00",
+    "url": "https://github.com/vitejs/vite/commit/24692dbeccd148a60f563bc96e12e3609e5ba642"
+  },
+  {
+    "sha": "9b2964df79d31b17e6b387e7fc082753f8ee5774",
+    "message": "chore: remove redundant word in comment (#20139)\n\nSigned-off-by: clonemycode <clonecode@aliyun.com>",
+    "author": "clonemycode",
+    "committer": "web-flow",
+    "date": "2025-06-02T01:11:29+00:00",
+    "url": "https://github.com/vitejs/vite/commit/9b2964df79d31b17e6b387e7fc082753f8ee5774"
+  },
+  {
+    "sha": "54e0a18773be6f6c35d92db5be7f3e6159c23589",
+    "message": "docs: fix some mistakes in Environment API guides (#20000)",
+    "author": "silvenon",
+    "committer": "web-flow",
+    "date": "2025-05-30T11:54:25+00:00",
+    "url": "https://github.com/vitejs/vite/commit/54e0a18773be6f6c35d92db5be7f3e6159c23589"
+  },
+  {
+    "sha": "2ade756c9549a52d804797d45da37c8429a51fd3",
+    "message": "fix: merge `server.allowedHosts: true` correctly (#20138)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-05-30T11:48:32+00:00",
+    "url": "https://github.com/vitejs/vite/commit/2ade756c9549a52d804797d45da37c8429a51fd3"
+  },
+  {
+    "sha": "aec0770eb35960e1946e7e397e98827453551a2f",
+    "message": "docs: clarify dev browser support version (#20127)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-05-30T09:48:24+00:00",
+    "url": "https://github.com/vitejs/vite/commit/aec0770eb35960e1946e7e397e98827453551a2f"
+  },
+  {
+    "sha": "a357c1987f332519d7bacafebc5620c7ab534d8f",
+    "message": "chore: speed up typechecking (#20131)",
+    "author": "ArnaudBarre",
+    "committer": "web-flow",
+    "date": "2025-05-30T09:47:07+00:00",
+    "url": "https://github.com/vitejs/vite/commit/a357c1987f332519d7bacafebc5620c7ab534d8f"
+  },
+  {
+    "sha": "b128b63c2a5eefa546478e33b04e0b7942ccd554",
+    "message": "chore: update stackblitz/bolt sponsor logo (#20130)",
+    "author": "patak-dev",
+    "committer": "web-flow",
+    "date": "2025-05-30T09:45:27+00:00",
+    "url": "https://github.com/vitejs/vite/commit/b128b63c2a5eefa546478e33b04e0b7942ccd554"
+  },
+  {
+    "sha": "3093bd1e5654bd77814fe1286a144cdf8522d23d",
+    "message": "docs: remove `env.d.ts` mentions (#20133)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-05-30T09:45:01+00:00",
+    "url": "https://github.com/vitejs/vite/commit/3093bd1e5654bd77814fe1286a144cdf8522d23d"
+  },
+  {
+    "sha": "d7d8cd794042203a199f819e179a6a5ada24917d",
+    "message": "chore: remove unused `scripts/patchCJS.ts` (#20134)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-05-30T09:09:40+00:00",
+    "url": "https://github.com/vitejs/vite/commit/d7d8cd794042203a199f819e179a6a5ada24917d"
+  },
+  {
+    "sha": "a72b3d9c4d1746ce786b37a48f93750c9c0b59bd",
+    "message": "docs(rolldown): fix regex pattern in withFilter example for SVG imports (#20136)",
+    "author": "saseungmin",
+    "committer": "web-flow",
+    "date": "2025-05-30T08:21:11+00:00",
+    "url": "https://github.com/vitejs/vite/commit/a72b3d9c4d1746ce786b37a48f93750c9c0b59bd"
+  },
+  {
+    "sha": "f6a28d5f792ba5cc4dc236e3e6edd05199cabcc8",
+    "message": "feat: resolve environments plugins at config time (#20120)",
+    "author": "patak-dev",
+    "committer": "web-flow",
+    "date": "2025-05-29T14:33:13+00:00",
+    "url": "https://github.com/vitejs/vite/commit/f6a28d5f792ba5cc4dc236e3e6edd05199cabcc8"
+  },
+  {
+    "sha": "b6df9aac3320cd953f6d45ad9245a7b564f67cc1",
+    "message": "fix(types): expose additional PluginContext types (#20129)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-05-29T11:51:21+00:00",
+    "url": "https://github.com/vitejs/vite/commit/b6df9aac3320cd953f6d45ad9245a7b564f67cc1"
+  },
+  {
+    "sha": "142239588d6752c5b91d435aee9b4a6c00b7f924",
+    "message": "fix: treat all `optimizeDeps.entries` values as globs (#20045)",
+    "author": "jamesopstad",
+    "committer": "web-flow",
+    "date": "2025-05-29T08:39:59+00:00",
+    "url": "https://github.com/vitejs/vite/commit/142239588d6752c5b91d435aee9b4a6c00b7f924"
+  },
+  {
+    "sha": "6c3dd8e46fa77060603679cda91a4c8d01d095ab",
+    "message": "refactor!: remove `experimental.skipSsrTransform` option (#20038)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-05-29T04:57:46+00:00",
+    "url": "https://github.com/vitejs/vite/commit/6c3dd8e46fa77060603679cda91a4c8d01d095ab"
+  },
+  {
+    "sha": "cda8c947934466da27e874b6c064451cf73f03e5",
+    "message": "refactor!: remove `HotBroadcaster` (#19988)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-05-29T04:57:12+00:00",
+    "url": "https://github.com/vitejs/vite/commit/cda8c947934466da27e874b6c064451cf73f03e5"
+  },
+  {
+    "sha": "6d2dcb494db9f40565f11b50bdbb8c1b7245697d",
+    "message": "feat: stabilize `optimizeDeps.noDiscovery` (#19984)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-05-29T04:56:30+00:00",
+    "url": "https://github.com/vitejs/vite/commit/6d2dcb494db9f40565f11b50bdbb8c1b7245697d"
+  },
+  {
+    "sha": "70aee139ea802478bad56e5e441f187140bcf0cc",
+    "message": "feat: stabilize `css.preprocessorMaxWorkers` and default to `true` (#19992)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-05-28T12:56:37+00:00",
+    "url": "https://github.com/vitejs/vite/commit/70aee139ea802478bad56e5e441f187140bcf0cc"
+  },
+  {
+    "sha": "261fad9b8e6380c84b8692b3fbe18d6f37d367bd",
+    "message": "fix(css): sass rebase url in relative imported modules (#20067)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-05-28T06:37:42+00:00",
+    "url": "https://github.com/vitejs/vite/commit/261fad9b8e6380c84b8692b3fbe18d6f37d367bd"
+  },
+  {
+    "sha": "3bfe5c5ff96af0a0624c8f14503ef87a0c0850ed",
+    "message": "refactor(css)!: always use sass compiler API (#19978)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-05-27T15:31:53+00:00",
+    "url": "https://github.com/vitejs/vite/commit/3bfe5c5ff96af0a0624c8f14503ef87a0c0850ed"
+  },
+  {
+    "sha": "d0221cd7383c18d67a5ef594da52e6aa5fc4d87b",
+    "message": "fix: importing an optional peer dep should throw an runtime error (#20029)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-05-27T12:45:44+00:00",
+    "url": "https://github.com/vitejs/vite/commit/d0221cd7383c18d67a5ef594da52e6aa5fc4d87b"
+  },
+  {
+    "sha": "00ac6e410eeb15719fe020fd497f0336e7fd1aa8",
+    "message": "fix(optimizer): non object module.exports for Node builtin modules in CJS external facade (#20048)",
+    "author": "jamesopstad",
+    "committer": "web-flow",
+    "date": "2025-05-27T12:16:51+00:00",
+    "url": "https://github.com/vitejs/vite/commit/00ac6e410eeb15719fe020fd497f0336e7fd1aa8"
+  },
+  {
+    "sha": "98c57419426201596a962746436e5ad1aeef4eac",
+    "message": "refactor: use `mergeWithDefaults` for experimental option (#20012)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-05-27T05:53:21+00:00",
+    "url": "https://github.com/vitejs/vite/commit/98c57419426201596a962746436e5ad1aeef4eac"
+  },
+  {
+    "sha": "f55bf41e91f8dfe829a46e58f0035b19c8ab6a25",
+    "message": "feat: add `this.meta.viteVersion` (#20088)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-05-27T03:03:49+00:00",
+    "url": "https://github.com/vitejs/vite/commit/f55bf41e91f8dfe829a46e58f0035b19c8ab6a25"
+  },
+  {
+    "sha": "7063839d47dfd4ac6be1247ba68e414ffe287b00",
+    "message": "feat: make PluginContext available for Vite-specific hooks (#19936)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-05-27T02:50:36+00:00",
+    "url": "https://github.com/vitejs/vite/commit/7063839d47dfd4ac6be1247ba68e414ffe287b00"
+  },
+  {
+    "sha": "44c6d0111f95c8aa44d6a09a768e8cf02232ed29",
+    "message": "fix(css): remove alias exclude logic from rebaseUrl (#20100)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-05-26T14:21:52+00:00",
+    "url": "https://github.com/vitejs/vite/commit/44c6d0111f95c8aa44d6a09a768e8cf02232ed29"
+  },
+  {
+    "sha": "be78e35644ace01d81a7f7d33ce820a779e7d889",
+    "message": "docs: clarify that rebasing `url()` references starting with a variable is not supported (#20101)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-05-26T14:07:40+00:00",
+    "url": "https://github.com/vitejs/vite/commit/be78e35644ace01d81a7f7d33ce820a779e7d889"
+  },
+  {
+    "sha": "e7d6f8111a6c32eab74778c73552023660e0c75a",
+    "message": "docs(features): mention inlining in static assets section (#20109)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-05-26T13:48:43+00:00",
+    "url": "https://github.com/vitejs/vite/commit/e7d6f8111a6c32eab74778c73552023660e0c75a"
+  },
+  {
+    "sha": "d20fc2cdc9700513425b18b625e01224f61e4eab",
+    "message": "docs: tiny typo (#20110)",
+    "author": "iiio2",
+    "committer": "web-flow",
+    "date": "2025-05-26T13:47:42+00:00",
+    "url": "https://github.com/vitejs/vite/commit/d20fc2cdc9700513425b18b625e01224f61e4eab"
+  },
+  {
+    "sha": "7b588563636a6f735a6e25832f33fc08572b25d9",
+    "message": "fix(deps): update all non-major dependencies (#20061)",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-05-26T06:17:35+00:00",
+    "url": "https://github.com/vitejs/vite/commit/7b588563636a6f735a6e25832f33fc08572b25d9"
+  },
+  {
+    "sha": "0b5b4f0d709a9be46dd1aecd04d3dfc9bb6a9054",
+    "message": "chore: group rolldown related deps for renovate (#20099)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-05-26T05:11:46+00:00",
+    "url": "https://github.com/vitejs/vite/commit/0b5b4f0d709a9be46dd1aecd04d3dfc9bb6a9054"
+  },
+  {
+    "sha": "83bf90edd5856ed6e27051e3e9a6032e02242b18",
+    "message": "refactor: use `hostValidationMiddleware` (#20019)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-05-26T02:37:28+00:00",
+    "url": "https://github.com/vitejs/vite/commit/83bf90edd5856ed6e27051e3e9a6032e02242b18"
+  },
+  {
+    "sha": "a33d0c7d65d9fff9acd5de0cf3c4d371297b3990",
+    "message": "fix(css): should not wrap with double quote when the url rebase feature bailed out (#20068)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-05-23T09:30:14+00:00",
+    "url": "https://github.com/vitejs/vite/commit/a33d0c7d65d9fff9acd5de0cf3c4d371297b3990"
+  },
+  {
+    "sha": "d11ae6bca808407a9f0fb4f9c1cb8496a705c2d7",
+    "message": "chore: remove unused deps (#20097)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-05-23T09:10:04+00:00",
+    "url": "https://github.com/vitejs/vite/commit/d11ae6bca808407a9f0fb4f9c1cb8496a705c2d7"
+  },
+  {
+    "sha": "306e250a94e12584b4182db8ec531750b3d9e3ba",
+    "message": "chore: rename rollup to rolldown where appropriate (#20096)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-05-23T09:07:46+00:00",
+    "url": "https://github.com/vitejs/vite/commit/306e250a94e12584b4182db8ec531750b3d9e3ba"
+  },
+  {
+    "sha": "a66afa33bd92e2be6ee1d52b8fffa49da266adab",
+    "message": "chore: generate dts internally by rolldown-plugin-dts (#20093)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-05-23T06:44:25+00:00",
+    "url": "https://github.com/vitejs/vite/commit/a66afa33bd92e2be6ee1d52b8fffa49da266adab"
+  },
+  {
+    "sha": "c12795522fd95d3535100293f4cf53c53c3f301f",
+    "message": "chore: use plugin hooks filter for `patch-types` plugin for bundling vite (#20089)",
+    "author": "btea",
+    "committer": "web-flow",
+    "date": "2025-05-23T01:01:02+00:00",
+    "url": "https://github.com/vitejs/vite/commit/c12795522fd95d3535100293f4cf53c53c3f301f"
+  },
+  {
+    "sha": "b742b46f8308a71c1d2aa426eade0c50cbf1480f",
+    "message": "fix(optimizer): show error when `computeEntries` failed (#20079)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-05-22T12:44:05+00:00",
+    "url": "https://github.com/vitejs/vite/commit/b742b46f8308a71c1d2aa426eade0c50cbf1480f"
+  },
+  {
+    "sha": "449d7f30a85ae70eb0037fdab0b1ebf2e4927a24",
+    "message": "chore: use rolldown-plugin-dts for dts bundling (#19990)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-05-22T10:01:37+00:00",
+    "url": "https://github.com/vitejs/vite/commit/449d7f30a85ae70eb0037fdab0b1ebf2e4927a24"
+  },
+  {
+    "sha": "4a8aa82556eb2b9e54673a6aac77873e0eb27fa9",
+    "message": "feat!: bump `build.target` and name it `baseline-widely-available` (#20007)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-05-22T10:00:47+00:00",
+    "url": "https://github.com/vitejs/vite/commit/4a8aa82556eb2b9e54673a6aac77873e0eb27fa9"
+  },
+  {
+    "sha": "999a1ed8dff5117b2fd205c4e5384b6ac2ede80e",
+    "message": "refactor: merge `src/node/publicUtils.ts` to `src/node/index.ts` (#20086)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-05-22T08:32:37+00:00",
+    "url": "https://github.com/vitejs/vite/commit/999a1ed8dff5117b2fd205c4e5384b6ac2ede80e"
+  },
+  {
+    "sha": "1a660a9f48ec7a0a3561d3254d62c3d7d8bca775",
+    "message": "docs: refactor components to TypeScript (#20075)",
+    "author": "wChenonly",
+    "committer": "web-flow",
+    "date": "2025-05-22T02:06:28+00:00",
+    "url": "https://github.com/vitejs/vite/commit/1a660a9f48ec7a0a3561d3254d62c3d7d8bca775"
+  },
+  {
+    "sha": "daf4a25a1c0a37c992606e6ae159e13190c2e101",
+    "message": "fix: merge `environments.*.resolve.noExternal` properly (#20077)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-05-21T15:06:56+00:00",
+    "url": "https://github.com/vitejs/vite/commit/daf4a25a1c0a37c992606e6ae159e13190c2e101"
+  },
+  {
+    "sha": "b77402c81fec891107ff50fccf08edfc692c0f42",
+    "message": "docs: remove semicolons (#20083)",
+    "author": "iiio2",
+    "committer": "web-flow",
+    "date": "2025-05-21T14:22:52+00:00",
+    "url": "https://github.com/vitejs/vite/commit/b77402c81fec891107ff50fccf08edfc692c0f42"
+  },
+  {
+    "sha": "7332e9e1fdc7d9f5b3b3201d70ad40cc520c9c78",
+    "message": "docs: image svg element use href attribute (#20082)",
+    "author": "yukulele",
+    "committer": "web-flow",
+    "date": "2025-05-21T14:15:18+00:00",
+    "url": "https://github.com/vitejs/vite/commit/7332e9e1fdc7d9f5b3b3201d70ad40cc520c9c78"
+  },
+  {
+    "sha": "8424af398159e58cf662f7175fca2bed90dbd671",
+    "message": "feat(create-vite): update target to es2023 in `tsconfig.node.json` (#20078)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-05-21T12:48:17+00:00",
+    "url": "https://github.com/vitejs/vite/commit/8424af398159e58cf662f7175fca2bed90dbd671"
+  },
+  {
+    "sha": "2b80243fada75378e80475028fdcc78f4432bd6f",
+    "message": "refactor!: bump required node version to 20.19+, 22.12+ and remove cjs build (#20032)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-05-21T12:26:59+00:00",
+    "url": "https://github.com/vitejs/vite/commit/2b80243fada75378e80475028fdcc78f4432bd6f"
+  },
+  {
+    "sha": "61b6b96b191c6071b9c574ad4c795f97f2646f18",
+    "message": "refactor(ssr): remove ssrTransform line offset preservation (#19829)",
+    "author": "hi-ogawa",
+    "committer": "web-flow",
+    "date": "2025-05-21T10:07:47+00:00",
+    "url": "https://github.com/vitejs/vite/commit/61b6b96b191c6071b9c574ad4c795f97f2646f18"
+  },
+  {
+    "sha": "bf8b07da3e64dc4de446a9b24a33d5822a7736b9",
+    "message": "test: skip writing files in build hook filter test (#20076)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-05-21T08:19:16+00:00",
+    "url": "https://github.com/vitejs/vite/commit/bf8b07da3e64dc4de446a9b24a33d5822a7736b9"
+  },
+  {
+    "sha": "d488efda95ff40f63684194d51858f84c3d05379",
+    "message": "chore: use tsdown (#20065)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-05-20T11:19:24+00:00",
+    "url": "https://github.com/vitejs/vite/commit/d488efda95ff40f63684194d51858f84c3d05379"
+  },
+  {
+    "sha": "1bde4d25243cd9beaadb01413e896fef562626ef",
+    "message": "feat(client): support opening fileURL in editor (#20040)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-05-20T10:18:30+00:00",
+    "url": "https://github.com/vitejs/vite/commit/1bde4d25243cd9beaadb01413e896fef562626ef"
+  },
+  {
+    "sha": "7753b028848d9e23bcea5f00565207f2d1de8291",
+    "message": "chore: use rolldown to bundle Vite itself (#19925)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-05-20T10:12:30+00:00",
+    "url": "https://github.com/vitejs/vite/commit/7753b028848d9e23bcea5f00565207f2d1de8291"
+  },
+  {
+    "sha": "1fe07d3716012992dd7b2e78d8380add0b606a97",
+    "message": "ci: run tests on Node 24 as well (#20049)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-05-19T08:34:36+00:00",
+    "url": "https://github.com/vitejs/vite/commit/1fe07d3716012992dd7b2e78d8380add0b606a97"
+  },
+  {
+    "sha": "94cd0f9583c550db0672aeca346a34a4677e3446",
+    "message": "docs: remove single quote from buildApp hook (#20057)",
+    "author": "jay-es",
+    "committer": "web-flow",
+    "date": "2025-05-19T05:36:25+00:00",
+    "url": "https://github.com/vitejs/vite/commit/94cd0f9583c550db0672aeca346a34a4677e3446"
+  },
+  {
+    "sha": "d50e8f719af32320527d6b319db302b20c7b4911",
+    "message": "docs: add backticks (#20059)",
+    "author": "iiio2",
+    "committer": "web-flow",
+    "date": "2025-05-19T05:36:06+00:00",
+    "url": "https://github.com/vitejs/vite/commit/d50e8f719af32320527d6b319db302b20c7b4911"
+  },
+  {
+    "sha": "0d18fc1dc65f5c8d855808f23754c0c4902f07d9",
+    "message": "refactor: use hook filters from rollup (#19755)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-05-16T02:52:23+00:00",
+    "url": "https://github.com/vitejs/vite/commit/0d18fc1dc65f5c8d855808f23754c0c4902f07d9"
+  },
+  {
+    "sha": "a37ac836ac4da8e854d98c65450f12acb921aa98",
+    "message": "refactor: remove no-op `legacy.proxySsrExternalModules` (#20013)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-05-16T02:51:06+00:00",
+    "url": "https://github.com/vitejs/vite/commit/a37ac836ac4da8e854d98c65450f12acb921aa98"
+  },
+  {
+    "sha": "c1ae9bd4a0542b4703ae7766ad61d072e8b833bd",
+    "message": "feat: allow passing down resolved config to vite's `createServer` (#19894)",
+    "author": "sheremet-va",
+    "committer": "web-flow",
+    "date": "2025-05-16T02:40:37+00:00",
+    "url": "https://github.com/vitejs/vite/commit/c1ae9bd4a0542b4703ae7766ad61d072e8b833bd"
+  },
+  {
+    "sha": "5da659de902f0a2d6d8beefbf269128383b63887",
+    "message": "feat: buildApp hook (#19971)",
+    "author": "patak-dev",
+    "committer": "web-flow",
+    "date": "2025-05-16T02:38:54+00:00",
+    "url": "https://github.com/vitejs/vite/commit/5da659de902f0a2d6d8beefbf269128383b63887"
+  },
+  {
+    "sha": "c4e01dc5ab0f1708383c39d28ce62e12b8f374fc",
+    "message": "feat(build): provide names for asset entrypoints (#19912)\n\nCo-authored-by: Stanislav Lashmanov <slashmanov@gitlab.com>",
+    "author": "CyberAP",
+    "committer": "web-flow",
+    "date": "2025-05-16T02:36:58+00:00",
+    "url": "https://github.com/vitejs/vite/commit/c4e01dc5ab0f1708383c39d28ce62e12b8f374fc"
+  },
+  {
+    "sha": "6eaccc9009d718a1afcff2af587e81eb959f5b60",
+    "message": "refactor(css)!: remove sass legacy API support (#19977)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-05-16T02:35:42+00:00",
+    "url": "https://github.com/vitejs/vite/commit/6eaccc9009d718a1afcff2af587e81eb959f5b60"
+  },
+  {
+    "sha": "c9bfd578f4c56314c6c6d6f34e49fe494ae11072",
+    "message": "chore: declare version range for peer dependencies (#19979)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-05-16T01:57:15+00:00",
+    "url": "https://github.com/vitejs/vite/commit/c9bfd578f4c56314c6c6d6f34e49fe494ae11072"
+  },
+  {
+    "sha": "9072a726731eccee32d38f04747fda8793ccc82a",
+    "message": "refactor: remove backward compat for calling internal plugins directly (#20001)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-05-16T01:54:57+00:00",
+    "url": "https://github.com/vitejs/vite/commit/9072a726731eccee32d38f04747fda8793ccc82a"
+  },
+  {
+    "sha": "86b5e0030bf204f8f2db0cf8ee895ab3ecf154b8",
+    "message": "refactor!: remove deprecated `HotBroadcaster` related types (#19987)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-05-16T01:54:11+00:00",
+    "url": "https://github.com/vitejs/vite/commit/86b5e0030bf204f8f2db0cf8ee895ab3ecf154b8"
+  },
+  {
+    "sha": "9151c2400f6ab494f73d78aea4435b7c1ef5fc30",
+    "message": "refactor!: remove deprecated no-op type only properties (#19985)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-05-16T01:53:30+00:00",
+    "url": "https://github.com/vitejs/vite/commit/9151c2400f6ab494f73d78aea4435b7c1ef5fc30"
+  },
+  {
+    "sha": "52e5a1b32d0ce7604b633f001a352124e3ec623a",
+    "message": "refactor: remove deprecated env api properties (#19986)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-05-16T01:50:13+00:00",
+    "url": "https://github.com/vitejs/vite/commit/52e5a1b32d0ce7604b633f001a352124e3ec623a"
+  },
+  {
+    "sha": "00b8a98f36376804437e1342265453915ae613de",
+    "message": "chore!: remove node 18 support (#19972)\n\nCo-authored-by: sapphi-red <49056869+sapphi-red@users.noreply.github.com>",
+    "author": "patak-dev",
+    "committer": "web-flow",
+    "date": "2025-05-16T01:48:18+00:00",
+    "url": "https://github.com/vitejs/vite/commit/00b8a98f36376804437e1342265453915ae613de"
+  },
+  {
+    "sha": "88e00765dbd3de4cb073c722dce3e8ef60c3a50e",
+    "message": "refactor: remove `options?.ssr` support in clientInjectionsPlugin (#19589)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-05-16T01:44:44+00:00",
+    "url": "https://github.com/vitejs/vite/commit/88e00765dbd3de4cb073c722dce3e8ef60c3a50e"
+  },
+  {
+    "sha": "6198b9d2a32f7bd17b3332525a98c06d9a425fb1",
+    "message": "refactor!: remove deprecated hook-level `enforce`/`transform` from `transformIndexHtml` hook (#19349)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-05-16T01:43:24+00:00",
+    "url": "https://github.com/vitejs/vite/commit/6198b9d2a32f7bd17b3332525a98c06d9a425fb1"
+  },
+  {
+    "sha": "91a92c7e1eaf55cd5d5cfa49c546e130045e7dee",
+    "message": "chore!: remove deprecated splitVendorChunkPlugin (#19255)",
+    "author": "patak-dev",
+    "committer": "web-flow",
+    "date": "2025-05-16T01:42:24+00:00",
+    "url": "https://github.com/vitejs/vite/commit/91a92c7e1eaf55cd5d5cfa49c546e130045e7dee"
+  },
+  {
+    "sha": "c7c17434968848f1471179c10a5fc9d2804add8b",
+    "message": "fix(client): render the last part of the stacktrace (#20039)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-05-14T15:46:00+00:00",
+    "url": "https://github.com/vitejs/vite/commit/c7c17434968848f1471179c10a5fc9d2804add8b"
+  },
+  {
+    "sha": "d101d64722f82ed681b833bfd3fb394eeb496e21",
+    "message": "chore: deprecate `ResolvedConfig.createResolver` and recommend `createIdResolver` (#20031)\n\nCo-authored-by: Bjorn Lu <bjornlu.dev@gmail.com>",
+    "author": "hi-ogawa",
+    "committer": "web-flow",
+    "date": "2025-05-14T09:39:15+00:00",
+    "url": "https://github.com/vitejs/vite/commit/d101d64722f82ed681b833bfd3fb394eeb496e21"
+  },
+  {
+    "sha": "338081df9649f68484416d199113fc67abbb6cd5",
+    "message": "chore: fix comment for `devEnvironmentOptions.moduleRunnerTransform` (#20035)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-05-14T09:10:18+00:00",
+    "url": "https://github.com/vitejs/vite/commit/338081df9649f68484416d199113fc67abbb6cd5"
+  },
+  {
+    "sha": "d4d8ade2b367860940ddc6816a24e9c6e62ad333",
+    "message": "docs: update `options.ssr` migration guide (#20034)",
+    "author": "hi-ogawa",
+    "committer": "web-flow",
+    "date": "2025-05-13T16:36:31+00:00",
+    "url": "https://github.com/vitejs/vite/commit/d4d8ade2b367860940ddc6816a24e9c6e62ad333"
+  },
+  {
+    "sha": "f32d1746c5c467791ccc7929f9782df764c5c26f",
+    "message": "docs(i18n): add Persian language docs link (#20024)",
+    "author": "mostafa-nematpour",
+    "committer": "web-flow",
+    "date": "2025-05-13T10:12:58+00:00",
+    "url": "https://github.com/vitejs/vite/commit/f32d1746c5c467791ccc7929f9782df764c5c26f"
+  },
+  {
+    "sha": "ac8e1fb289a06fc0671dab1f4ef68e508e34360e",
+    "message": "fix(deps): update all non-major dependencies (#19953)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: sapphi-red <49056869+sapphi-red@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-05-13T03:01:43+00:00",
+    "url": "https://github.com/vitejs/vite/commit/ac8e1fb289a06fc0671dab1f4ef68e508e34360e"
+  },
+  {
+    "sha": "084f165725a943ed3fa192cdc0ad344c5f3797c6",
+    "message": "chore(deps): update dependency feed to v5 (#20026)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-05-13T02:33:08+00:00",
+    "url": "https://github.com/vitejs/vite/commit/084f165725a943ed3fa192cdc0ad344c5f3797c6"
+  },
+  {
+    "sha": "0c043992a9af59f189a3ba0af56eaa7d1e87cf6d",
+    "message": "chore(deps): update dependency lint-staged to v16 (#20027)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-05-13T02:28:49+00:00",
+    "url": "https://github.com/vitejs/vite/commit/0c043992a9af59f189a3ba0af56eaa7d1e87cf6d"
+  },
+  {
+    "sha": "4bcf45863b5f46aa2b41f261283d08f12d3e8675",
+    "message": "docs: tweak wordings in vite doc (#20018)",
+    "author": "iiio2",
+    "committer": "web-flow",
+    "date": "2025-05-10T11:14:09+00:00",
+    "url": "https://github.com/vitejs/vite/commit/4bcf45863b5f46aa2b41f261283d08f12d3e8675"
+  },
+  {
+    "sha": "42233d39674be808a6a1a79f1a6e44ed23ba0d61",
+    "message": "test(optimizer): add test for cjs dep static import (#20011)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-05-09T10:19:52+00:00",
+    "url": "https://github.com/vitejs/vite/commit/42233d39674be808a6a1a79f1a6e44ed23ba0d61"
+  },
+  {
+    "sha": "3298e04832ed84a65c4efe752875b17bac728c21",
+    "message": "test(ssr-html): deconflict filenames for typescript resolution (#20016)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-05-09T10:14:58+00:00",
+    "url": "https://github.com/vitejs/vite/commit/3298e04832ed84a65c4efe752875b17bac728c21"
+  },
+  {
+    "sha": "8679a43de710052c5c84bb6c253829ab999b040a",
+    "message": "feat(create-vite): update \"react\" and \"react-ts\" templates to use extends in eslint config (#19732)",
+    "author": "Rel1cx",
+    "committer": "web-flow",
+    "date": "2025-05-07T12:22:59+00:00",
+    "url": "https://github.com/vitejs/vite/commit/8679a43de710052c5c84bb6c253829ab999b040a"
+  },
+  {
+    "sha": "d4a171afd387000789172a94c94a1c33c0856f85",
+    "message": "fix(cli): make `cleanGlobalCLIOptions()` clean `--force` (#19999)",
+    "author": "MoperMop",
+    "committer": "web-flow",
+    "date": "2025-05-07T06:12:37+00:00",
+    "url": "https://github.com/vitejs/vite/commit/d4a171afd387000789172a94c94a1c33c0856f85"
+  },
+  {
+    "sha": "aacdb712c71bd44444946406ed42f5a2f620885e",
+    "message": "release: create-vite@6.5.0",
+    "author": "sapphi-red",
+    "committer": "sapphi-red",
+    "date": "2025-05-05T09:36:28+00:00",
+    "url": "https://github.com/vitejs/vite/commit/aacdb712c71bd44444946406ed42f5a2f620885e"
+  },
+  {
+    "sha": "84e4647efac01efafcef95fb1c7ec9336fe0a94c",
+    "message": "release: v6.3.5",
+    "author": "sapphi-red",
+    "committer": "sapphi-red",
+    "date": "2025-05-05T09:35:21+00:00",
+    "url": "https://github.com/vitejs/vite/commit/84e4647efac01efafcef95fb1c7ec9336fe0a94c"
+  },
+  {
+    "sha": "fd38d076fe2455aac1e00a7b15cd51159bf12bb5",
+    "message": "fix(ssr): handle uninitialized export access as undefined (#19959)",
+    "author": "hi-ogawa",
+    "committer": "web-flow",
+    "date": "2025-05-02T07:36:20+00:00",
+    "url": "https://github.com/vitejs/vite/commit/fd38d076fe2455aac1e00a7b15cd51159bf12bb5"
+  },
+  {
+    "sha": "b040d547a17c4bfe8aba44534228667a50612318",
+    "message": "release: v6.3.4",
+    "author": "sapphi-red",
+    "committer": "sapphi-red",
+    "date": "2025-04-30T05:53:06+00:00",
+    "url": "https://github.com/vitejs/vite/commit/b040d547a17c4bfe8aba44534228667a50612318"
+  },
+  {
+    "sha": "c22c43de612eebb6c182dd67850c24e4fab8cacb",
+    "message": "fix: check static serve file inside sirv (#19965)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-04-30T05:47:59+00:00",
+    "url": "https://github.com/vitejs/vite/commit/c22c43de612eebb6c182dd67850c24e4fab8cacb"
+  },
+  {
+    "sha": "171e856e011512098591234d0557804c6175b625",
+    "message": "feat(create-vite): add Marko (#19257)\n\nCo-authored-by: patak-dev <matias.capeletto@gmail.com>",
+    "author": "LuLaValva",
+    "committer": "web-flow",
+    "date": "2025-04-28T09:29:53+00:00",
+    "url": "https://github.com/vitejs/vite/commit/171e856e011512098591234d0557804c6175b625"
+  },
+  {
+    "sha": "7f5e0e61a809412b279338772e205ea458011aa4",
+    "message": "feat(create-vite): add RedwoodSDK to create-vite app. (#19927)\n\nCo-authored-by: 翠 / green <green@sapphi.red>",
+    "author": "peterp",
+    "committer": "web-flow",
+    "date": "2025-04-28T09:29:29+00:00",
+    "url": "https://github.com/vitejs/vite/commit/7f5e0e61a809412b279338772e205ea458011aa4"
+  },
+  {
+    "sha": "efc5eab253419fde0a6a48b8d2f233063d6a9643",
+    "message": "fix(optimizer): return plain object when using `require` to import externals in optimized dependencies (#19940)",
+    "author": "jamesopstad",
+    "committer": "web-flow",
+    "date": "2025-04-28T09:26:37+00:00",
+    "url": "https://github.com/vitejs/vite/commit/efc5eab253419fde0a6a48b8d2f233063d6a9643"
+  },
+  {
+    "sha": "6d0f01ea448444190a0d759ccf36383758ae254b",
+    "message": "docs: add Deno commands (#19943)",
+    "author": "alexgleason",
+    "committer": "web-flow",
+    "date": "2025-04-28T09:22:55+00:00",
+    "url": "https://github.com/vitejs/vite/commit/6d0f01ea448444190a0d759ccf36383758ae254b"
+  },
+  {
+    "sha": "1f902551207dd4e995eea4263fda28aed59150a6",
+    "message": "feat(create-vite): bump TS to 5.8 (#19892)",
+    "author": "ArnaudBarre",
+    "committer": "web-flow",
+    "date": "2025-04-28T08:21:59+00:00",
+    "url": "https://github.com/vitejs/vite/commit/1f902551207dd4e995eea4263fda28aed59150a6"
+  },
+  {
+    "sha": "aa1cd81a0f9b82c42f230116357ae9649c7c6b65",
+    "message": "release: plugin-legacy@6.1.1",
+    "author": "sapphi-red",
+    "committer": "sapphi-red",
+    "date": "2025-04-28T07:57:23+00:00",
+    "url": "https://github.com/vitejs/vite/commit/aa1cd81a0f9b82c42f230116357ae9649c7c6b65"
+  },
+  {
+    "sha": "06370dce729c9c2e4a1102d50e40fb7546cfe0e5",
+    "message": "chore: remove unused deps (#19954)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-04-28T03:36:37+00:00",
+    "url": "https://github.com/vitejs/vite/commit/06370dce729c9c2e4a1102d50e40fb7546cfe0e5"
+  },
+  {
+    "sha": "123fbae4d63dcfbb87e0f4b6d42727b234a947b2",
+    "message": "docs: update to express 5 (#19771)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-04-28T02:28:08+00:00",
+    "url": "https://github.com/vitejs/vite/commit/123fbae4d63dcfbb87e0f4b6d42727b234a947b2"
+  },
+  {
+    "sha": "a4fe5ddce7604b22e06a3477bb19f70195ea6225",
+    "message": "docs: capitalize title (#19947)",
+    "author": "iiio2",
+    "committer": "web-flow",
+    "date": "2025-04-28T01:15:35+00:00",
+    "url": "https://github.com/vitejs/vite/commit/a4fe5ddce7604b22e06a3477bb19f70195ea6225"
+  }
+]

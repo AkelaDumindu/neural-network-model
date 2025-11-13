@@ -1,0 +1,11 @@
+{
+  "full_name": "pandas-dev/pandas",
+  "description": "Flexible and powerful data analysis / manipulation library for Python, providing labeled data structures similar to R data.frame objects, statistical functions, and much more",
+  "language": "Python",
+  "created_at": "2010-08-24T01:37:33+00:00",
+  "updated_at": "2025-10-22T17:56:23+00:00",
+  "stargazers": 46899,
+  "forks": 19171,
+  "url": "https://github.com/pandas-dev/pandas",
+  "organization": "pandas-dev"
+}

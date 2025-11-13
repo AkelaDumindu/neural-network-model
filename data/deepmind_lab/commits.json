@@ -1,0 +1,4002 @@
+[
+  {
+    "sha": "b1db91af5b4d2f3a24466f4632a3e5e1b0829cca",
+    "message": "[python/tests/utils]game_controller.py] Propagate exceptions (#244)",
+    "author": "cool-RR",
+    "committer": "web-flow",
+    "date": "2023-01-04T15:19:06+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/b1db91af5b4d2f3a24466f4632a3e5e1b0829cca"
+  },
+  {
+    "sha": "ea4219e14e25524d245d0c992b30f91081521453",
+    "message": "[level_generation] Remove \"u8\" prefix from string literals.\n\nThese literals would otherwise change type in C++20 (to \"array of\nchar8_t\"), which would be problematic. UTF-8 encoding is already\nassumed by the code elsewhere, so this is not a significant loss.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2023-01-03T21:27:34+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/ea4219e14e25524d245d0c992b30f91081521453"
+  },
+  {
+    "sha": "6f8a23561a64161b57a59d537a1181ae52ced610",
+    "message": "[level_generation] Replace custom loop with absl::StrJoin.\n\nThis sidesteps complications with semantic changes of std::accumulate\nin C++20, where the initial value is moved-from.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2023-01-03T21:25:43+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/6f8a23561a64161b57a59d537a1181ae52ced610"
+  },
+  {
+    "sha": "603916e929edf6cf8556d88eee93cfc7b4ddb15d",
+    "message": "[maze_generation] Remove unused using-declaration",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2023-01-03T21:20:35+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/603916e929edf6cf8556d88eee93cfc7b4ddb15d"
+  },
+  {
+    "sha": "ba0f44a584e3cd152d98de5c328df9319676d548",
+    "message": "Replace deepmind/support/logging.h with Abseil, inclusion cleanup.\n\nAbseil now offers CHECK and LOG facilities, so we no longer need to\nroll our own.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2022-05-19T15:35:04+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/ba0f44a584e3cd152d98de5c328df9319676d548"
+  },
+  {
+    "sha": "65d67f35878db851894ed9ee6bbe1ea251e13f35",
+    "message": "[q3map2/BUILD] Say \"include\" explicitly when \"exclude\" is present",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2023-01-03T15:27:48+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/65d67f35878db851894ed9ee6bbe1ea251e13f35"
+  },
+  {
+    "sha": "258ad98d90fe54e1b7adc75fce27ff881c6e6eb8",
+    "message": "[third_party/GL] Update EGL header",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2023-01-03T15:19:39+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/258ad98d90fe54e1b7adc75fce27ff881c6e6eb8"
+  },
+  {
+    "sha": "49b18a6065ac8cbcbfa0eefc14728d020ee390e0",
+    "message": "[third_party/GL] Support static linking of OpenGL libs on Windows\n\nThis is merely an external change we import in order to stay in sync.",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2019-05-02T08:14:28+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/49b18a6065ac8cbcbfa0eefc14728d020ee390e0"
+  },
+  {
+    "sha": "662ab9409badb8d31dda80ccb4ef09c66cebb1e7",
+    "message": "[BUILD files] Remove license comments",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2022-08-23T15:31:04+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/662ab9409badb8d31dda80ccb4ef09c66cebb1e7"
+  },
+  {
+    "sha": "599d4ca0dc339d85470bf8e948be9030ad9e964b",
+    "message": "[third_party/GL] Clarify documentation.\n\nDocument that calling `eglReleaseThread` is sometimes needed after\n`TerminateInitializedEGLDisplay`.",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2022-05-19T15:36:05+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/599d4ca0dc339d85470bf8e948be9030ad9e964b"
+  },
+  {
+    "sha": "63e4fc5f39ff36f6bdc328399e2427a8e3dea40b",
+    "message": "[util/file_reader_test.cc] Initialize `handle` out-parameter.\n\nThis behavior matches the expectations and non-fake implementations.",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2022-10-15T00:29:02+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/63e4fc5f39ff36f6bdc328399e2427a8e3dea40b"
+  },
+  {
+    "sha": "6ffa418559ace2a0f9e96b2df04043f3de4ea6bc",
+    "message": "[engine] Initialize various PlayerInfo vectors (with zeros).\n\nThese values are never meant to be read by code that is within-contract,\nbut the data is trafficked across the Lua call boundary, and so the values\ndo end up getting read and written by the Lua binding code. MSAN detects\nthe uninitialized reads. No user code should be able to observe a difference.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2022-02-28T23:46:34+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/6ffa418559ace2a0f9e96b2df04043f3de4ea6bc"
+  },
+  {
+    "sha": "e287bf5a5a41861eb6823690e39961ec9c6ef42d",
+    "message": "Change the C++ version requirement from C++11 to C++17\n\nAbseil (and possibly other dependencies, too) already require C++14,\nand will soon require C++17.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2022-12-13T21:12:12+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/e287bf5a5a41861eb6823690e39961ec9c6ef42d"
+  },
+  {
+    "sha": "c9a1e9ee4879a9062ef8bcb5cd352e4ef1c65c24",
+    "message": "[actions, BUILD] Only test for Python 3 in precommit action.\n\nThe latest GitHub action runner Linux environment (ubuntu-22.02)\ndoes not include sufficient Python 2 support any more.\n\nAlso make the @//:python_game_py{2,3} targets \"manual\" and only\nbuild the PY3 version in the precommit action.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2023-01-03T10:37:34+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/c9a1e9ee4879a9062ef8bcb5cd352e4ef1c65c24"
+  },
+  {
+    "sha": "ed6a0603e54b0528fbcaf8488e63b524d0229ab4",
+    "message": "[actions] Update action runner env to ubuntu-22.04 (up from 20.04)",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2023-01-01T01:05:13+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/ed6a0603e54b0528fbcaf8488e63b524d0229ab4"
+  },
+  {
+    "sha": "2e17923bb2fd727cc179dd4a23f9781ec7a6f363",
+    "message": "[docs] Correct link target location.\n\nSee also 1cc3dc77702d52a443e75cff48ad63f76894dcda.",
+    "author": "Pablo-Davila",
+    "committer": "web-flow",
+    "date": "2022-06-09T15:33:29+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/2e17923bb2fd727cc179dd4a23f9781ec7a6f363"
+  },
+  {
+    "sha": "47cd06cd9fb9fe7ce19030ba2a97878356420088",
+    "message": "[context] Use absl::StrContains instead of find != npos",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2022-01-04T23:03:55+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/47cd06cd9fb9fe7ce19030ba2a97878356420088"
+  },
+  {
+    "sha": "6dd241d1b17a1f4e67819b922ecc05bedc4efcbb",
+    "message": "[WORKSPACE] Update jpeg from v9c to v9d.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2022-01-05T11:38:38+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/6dd241d1b17a1f4e67819b922ecc05bedc4efcbb"
+  },
+  {
+    "sha": "c208d45d313c117af1ce02c3b690095f0ac03e7c",
+    "message": "[WORKSPACE] Update branch names to 'main' and update jpeg checksum.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2022-01-05T10:44:31+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/c208d45d313c117af1ce02c3b690095f0ac03e7c"
+  },
+  {
+    "sha": "38ce3318929e562be1c9bb7db9ddf622666192f9",
+    "message": "[python/tests] Drop PY2 tests and py2and3_test.\n\nSince abseil-py no longer supports PY2, and the tests use absltest,\nthe tests too no longer support PY2.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2022-01-05T12:08:56+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/38ce3318929e562be1c9bb7db9ddf622666192f9"
+  },
+  {
+    "sha": "fd7e014fce6088c675d07aa77c9852d935f4b0d2",
+    "message": "[python/tests] Switch from unittest to absltest",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2021-08-02T14:31:54+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/fd7e014fce6088c675d07aa77c9852d935f4b0d2"
+  },
+  {
+    "sha": "cf2f5250e1a00ecce37b3480df28c3a5dcd08b57",
+    "message": "[WORKSPACE, etc.] New repository rule to compute local Python repo.\n\nThis replaces the hard-coded `python.BUILD` BUILD file with an active\nstep that runs the system's active Python interpreter in order to\ndetermine the system's Python installation's include paths.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2021-07-14T15:23:28+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/cf2f5250e1a00ecce37b3480df28c3a5dcd08b57"
+  },
+  {
+    "sha": "30dc04c130e2130db3701d3262d65642019615c1",
+    "message": "[WORKSPACE, tree.BUILD] Use \"tree\" from head again, custom BUILD\n\nIn 5d41ac334cc939c9e1a90158039fce3315f59146 we pinned the dependency\non the \"tree\" repository to its version 0.1.6, which was the last\nversion to support Bazel. With this change, we port the last official\nBazel BUILD file to our own, private copy in `bazel/tree.BUILD`.\n\nOur version of the BUILD file had to be adapted slightly, since the\nstandard http_archive repository rule we use to bring in the\ndependency can only place a single BUILD file into the root of the\nexternal repository.\n\nThis change is taken directly from\nhttps://github.com/deepmind/lab2d/commit/86637bc89665f0af5f04a1ca8d4b3f522918a71c,\nbut we also imported pybind11.BUILD from that repository (which is\nneeded by tree).",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2021-07-14T15:08:08+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/30dc04c130e2130db3701d3262d65642019615c1"
+  },
+  {
+    "sha": "6e3572574da312c77c1272d0beceb4292ded6fc0",
+    "message": "[WORKSPACE] Remove unused rules_cc external dependency.\n\nIt may have been used transitively by another external dependency in\nthe past, but this seem to be the case no more.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2021-07-01T16:12:16+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/6e3572574da312c77c1272d0beceb4292ded6fc0"
+  },
+  {
+    "sha": "5d41ac334cc939c9e1a90158039fce3315f59146",
+    "message": "[WORKSPACE] Pin deepmind/tree dependency to version 0.1.6.\n\nFuture versions of deepmind/tree will no longer support Bazel, so we\nwill need to provide our own BUILD file.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2021-07-01T16:20:37+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/5d41ac334cc939c9e1a90158039fce3315f59146"
+  },
+  {
+    "sha": "7f382750ca611bae03bd0927609fba905d3935a4",
+    "message": "[deepmind/tensor] Use more appropriate integral types",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2021-03-05T10:19:50+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/7f382750ca611bae03bd0927609fba905d3935a4"
+  },
+  {
+    "sha": "d984c222ab96c8de7cffb99d3469fb8edb8bcedf",
+    "message": "[WORKSPACE] Update branch name of bazel-skylib to 'main'.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2021-05-27T11:51:03+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/d984c222ab96c8de7cffb99d3469fb8edb8bcedf"
+  },
+  {
+    "sha": "6af14669f1e41124dc7ad7e47437acb7d0472e86",
+    "message": "[public] An EnvCApi conformance test for our EnvCApi bindings",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2021-03-04T16:15:11+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/6af14669f1e41124dc7ad7e47437acb7d0472e86"
+  },
+  {
+    "sha": "2f21c07371e0f2a2c8e6a039b330c44b97d418ff",
+    "message": "[env_c_api] A conformance test suite for EnvCApi",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-10-31T19:58:07+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/2f21c07371e0f2a2c8e6a039b330c44b97d418ff"
+  },
+  {
+    "sha": "e51f240710c7a89fc91da58c360969d372e0ee35",
+    "message": "[env_c_api] Remove \"fps\" and \"act\"\n\nThese functions were deprecated in v1.4 and are now removed.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-10-30T20:50:06+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/e51f240710c7a89fc91da58c360969d372e0ee35"
+  },
+  {
+    "sha": "26e78de02909f4ace054740288108ccc745809f8",
+    "message": "[python/tests] Drop PY2 support for dm_env module test.\n\nThe dm_env library itself has dropped PY2 support:\n\nhttps://github.com/deepmind/dm_env/commit/09686ebd967d8ca5fdb3edf8115f0de3e0912569",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2021-03-04T17:06:45+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/26e78de02909f4ace054740288108ccc745809f8"
+  },
+  {
+    "sha": "8abbb0676e1724a843f05d76c43ad93941811252",
+    "message": "[bazel/png.BUILD] Make libpng build work on aarch64/ARM64",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2021-01-26T12:20:07+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/8abbb0676e1724a843f05d76c43ad93941811252"
+  },
+  {
+    "sha": "a35cd794963fb35f2f1be67faaf2594868e0512d",
+    "message": "[WORKSPACE] Update libpng from 1.6.34 to 1.6.37",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2021-01-24T11:42:21+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/a35cd794963fb35f2f1be67faaf2594868e0512d"
+  },
+  {
+    "sha": "81aa068e0cb55cd8d0424e2b86c3739920f3991d",
+    "message": "[BUILD, bazel/python.BUILD] Move platform settings to main BUILD",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2021-01-11T22:21:07+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/81aa068e0cb55cd8d0424e2b86c3739920f3991d"
+  },
+  {
+    "sha": "c5084438636ce348fc475764fe2fec24e1668c37",
+    "message": "[actions] Run both GCC and Clang on precommit action\n\nGCC uses libstdc++, and for Clang we run both with the libstdc++ the\nand libc++ standard library implementation. Clang always uses the LLD\nlinker.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2021-01-11T16:18:49+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/c5084438636ce348fc475764fe2fec24e1668c37"
+  },
+  {
+    "sha": "8ec3c9bcbe107c5f1c779d9227936175f8ee2c6d",
+    "message": "[bazelrc] Add build options to use LLVM toolchain and libc++\n\nThis change adds the configuration --config=libc++. This configuration\nrequires the Clang compiler (which must be selected separately), and\nswitches the standard library implementation to be libc++ and the\nlinker to be LLD.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2021-01-11T15:23:59+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/8ec3c9bcbe107c5f1c779d9227936175f8ee2c6d"
+  },
+  {
+    "sha": "052fb801fda0193e3214c8ebeba7b03f0205aed2",
+    "message": "[WORKSPACE, python.BUILD] Allow switching based on OS (Linux, MacOS)",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2021-01-08T17:46:32+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/052fb801fda0193e3214c8ebeba7b03f0205aed2"
+  },
+  {
+    "sha": "be0f797a7ac1f47bbdfe65b7f973e8956384c278",
+    "message": "[WORKSPACE] Update SHA256 hash for jpegsrc.v9c.tar.gz again.\n\nThe difference between the previous and the current version only\nappears to be in the Unicode headers of some build files (which we\ndon't use).",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2021-01-11T12:07:29+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/be0f797a7ac1f47bbdfe65b7f973e8956384c278"
+  },
+  {
+    "sha": "635717ef78527bdb33b00ffd0cb0f095ff36033e",
+    "message": "[actions] Update Ubuntu package installations",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2021-01-11T14:51:36+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/635717ef78527bdb33b00ffd0cb0f095ff36033e"
+  },
+  {
+    "sha": "2e4c62938a00bce6331a078558a8385438c17b51",
+    "message": "December 2020 release",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2020-12-07T11:05:16+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/2e4c62938a00bce6331a078558a8385438c17b51"
+  },
+  {
+    "sha": "b9a884349f000fc4899f2dc62d48005e4715b411",
+    "message": "[game_scripts] Cosmetic whitespace harmonisation",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2020-12-05T12:57:56+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/b9a884349f000fc4899f2dc62d48005e4715b411"
+  },
+  {
+    "sha": "f115c0138b4f71de9f8c51b633d01a8268b63672",
+    "message": "[levels] New levels: fast-binding tasks.\n\nThese tasks are described in the paper Grounded Language Learning Fast\nand Slow: https://arxiv.org/abs/2009.01719\n\nThe slow mapping tasks were not described in the paper, but were added\nafter reviewer comments.",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2020-12-02T11:12:21+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/f115c0138b4f71de9f8c51b633d01a8268b63672"
+  },
+  {
+    "sha": "4a4e2a3764802d53beacf5281aefc6d31e743188",
+    "message": "[engine] Fix misspelled range check in lua_image.cc\n\nOriginally found by Martin Strunz in deepmind/lab2d#1.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2020-11-18T15:20:54+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/4a4e2a3764802d53beacf5281aefc6d31e743188"
+  },
+  {
+    "sha": "ba5b5c59f5fd9e55c97e9210b675b9e4e05c34a5",
+    "message": "[docs] Add missing code fragment.",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2020-09-14T10:41:42+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/ba5b5c59f5fd9e55c97e9210b675b9e4e05c34a5"
+  },
+  {
+    "sha": "9e3d41e718892539918eb57d78e6f44655ab6ada",
+    "message": "[bscp] Fix duplicate definitions by renaming variables.\n\nSome of the variables in l_bsc_{hl,sin,q1,q2}.c had not been made\nunique with the game-specific prefix, which led to ODR\nviolations. Previously, some permissive compilers allowed this and\nconsidered the tentative definitions to declare the _same_ entity, but\nnewer compilers rightfully reject this. The solution is to ensure that\ndistinct variables really are distinct.\n\nWe could have gone a step further and added initializers to turn the\ntentative definitions into guaranteed definitions, but that didn't\nseem useful at this point.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2020-11-17T23:10:44+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/9e3d41e718892539918eb57d78e6f44655ab6ada"
+  },
+  {
+    "sha": "b67f1c4f3c05b5d5f691222ab75a9904b3056552",
+    "message": "[q3map] Remove duplicate definitions.\n\nThe duplicate definitions constitute an ODR violation. They were\npreviously permitted by some compilers (as an extension to C's\n\"tentative definitions\"), but newer compilers have started diagnosing\nthese violations.\n\nOne of the initializers has been moved to the remaining, single\ndefinition.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2020-11-17T17:36:13+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/b67f1c4f3c05b5d5f691222ab75a9904b3056552"
+  },
+  {
+    "sha": "dd75be1544caaf76914d174a78726b0e26959e57",
+    "message": "[engine] Make tentative definitions of function pointers explicit.\n\nA few OpenGL-related function pointers were accidentally defined\ntwice, once in sdl_glimp.c and once in (our version of)\ntr_extensions.c. This was permitted by common compilers but is an ODR\nviolation (which is now detected by some other compilers).\n\nThe fix is two-fold: first, we replace the superfluous tentative\ndefinitions by declarations. Second, we turn the tentative definitions\nthat are meant to be canonical into actual definitions by providing\ninitializers. This will retroactively make the problem detectable even\non the permissive compilers.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2020-11-17T16:40:16+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/dd75be1544caaf76914d174a78726b0e26959e57"
+  },
+  {
+    "sha": "ef6d5377b4223a58eb3403d463152897e5bb8698",
+    "message": "[actions] Create GitHub action for precommit",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2020-09-21T15:21:41+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/ef6d5377b4223a58eb3403d463152897e5bb8698"
+  },
+  {
+    "sha": "4c7e5d68846952c6d08d0f68bf38f4ee19570eec",
+    "message": "[third_party/GL] Remove license comment.",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2020-08-10T20:51:38+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/4c7e5d68846952c6d08d0f68bf38f4ee19570eec"
+  },
+  {
+    "sha": "5ef272b433bd8fc44bc435b6f38448624d95b5c2",
+    "message": "[python/tests] Add bzl_library rule for build_defs.bzl.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2020-08-10T16:26:18+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/5ef272b433bd8fc44bc435b6f38448624d95b5c2"
+  },
+  {
+    "sha": "0e1be14391ed8dfeaaf5e4aaefa0366cbe523f94",
+    "message": "[examples] Enable :python_game_{py2,py3} example.\n\nThe code has been available for some time, but we didn't have a build\nrule for it.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2020-07-24T17:27:06+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/0e1be14391ed8dfeaaf5e4aaefa0366cbe523f94"
+  },
+  {
+    "sha": "463520e31e8333cd1d5614c405845c1ec0c9f0b0",
+    "message": "[WORKSPACE] Update imported version of \"six\" from 1.10.0 to 1.15.0.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2020-07-24T17:42:35+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/463520e31e8333cd1d5614c405845c1ec0c9f0b0"
+  },
+  {
+    "sha": "c1645873fc2d28b174cbc9059d302528eb453d62",
+    "message": "[level_generation] Add \"translate_text_level_test\".",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2020-02-24T09:58:19+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/c1645873fc2d28b174cbc9059d302528eb453d62"
+  },
+  {
+    "sha": "7a001d1112e4a5480d554ac10051e882ae727e86",
+    "message": "[docs] Add list of packages required for PIP building.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2020-01-27T10:24:52+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/7a001d1112e4a5480d554ac10051e882ae727e86"
+  },
+  {
+    "sha": "d105b7e00cdd253bdf36f235fa98b0a366672a8b",
+    "message": "[ioq3/lcc] Remove custom memmove implementation.\n\nThe custom implementation seems to be archaic and no longer justified.",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2020-03-01T21:51:02+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/d105b7e00cdd253bdf36f235fa98b0a366672a8b"
+  },
+  {
+    "sha": "9dfa21a3a5a5e139e37869e3f84e6f1f5dceeafb",
+    "message": "[deepmind/lua] Remove BUILD variable, inline it instead.",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2020-03-17T09:10:36+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/9dfa21a3a5a5e139e37869e3f84e6f1f5dceeafb"
+  },
+  {
+    "sha": "db4899177aea103438e84053f15b6fcfd1d241f4",
+    "message": "[WORKSPACE] Use @com_google_absl instead of @abseil-cpp for \"tree\".\n\nThis matches the new name for the archive in the WORKSPACE definition\nhttps://github.com/abseil/abseil-cpp/blob/master/WORKSPACE.",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2020-01-17T18:00:46+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/db4899177aea103438e84053f15b6fcfd1d241f4"
+  },
+  {
+    "sha": "9c1e1b9eb0ee241d07066a81edf3de8d33e4a621",
+    "message": "[pip] Update instructions to refer to a map that allows for rewards.\n\nThe original instructions that promised a reward of \"11.0\" were left\nover from an early, unreleased state that used a different map that\nwas never released. The map that we used for the released version,\ntests/empty_room_test, does not actually contain any rewards.\n\nThis change switches the map in the example over to\ndemos/extra_entities, which contains four apples in front of the spawn\npoint. Walking forward for a bit will collect those apples, and thus\nproduce a reward of 4.0.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2020-01-07T14:28:52+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/9c1e1b9eb0ee241d07066a81edf3de8d33e4a621"
+  },
+  {
+    "sha": "f9d7ce7bd786f7e30e4c61af06dc258dba379d52",
+    "message": "[engine] Add missing inclusion of own-header",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-12-19T10:57:21+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/f9d7ce7bd786f7e30e4c61af06dc258dba379d52"
+  },
+  {
+    "sha": "b30c98bfdaf21cb3ae10afdde1e2b1013f020e91",
+    "message": "[engine] Fix a bug that caused loss of angular velocity information.\n\nThe player state update (SetPlayerState) is potentially called\nrepeatedly for a single frame (e.g. when combined with pixel\nobservation 'RGB_INTERLEAVED'), and those repeat calls were causing\nthe angular velocity to be reset (due to the lack of passage of time).\nThe new behaviour is to ignore repeat calls entirely.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2019-12-05T11:39:20+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/b30c98bfdaf21cb3ae10afdde1e2b1013f020e91"
+  },
+  {
+    "sha": "effe4d3eeb0c8b34d50a98ca95eb33be03b74b04",
+    "message": "[BUILD, travis] Exclude expensive tests from Travis.\n\nWe add a \"notravis\" tag to the expensive load_level and seed_level\ntests, and add a test filter to the bazelrc used by Travis.\n\nThese tests can still be run manually with Bazel. We just don't make\nTravis run them any longer, since they take too long.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-12-05T12:53:04+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/effe4d3eeb0c8b34d50a98ca95eb33be03b74b04"
+  },
+  {
+    "sha": "ddc8154dad482f8ade55a872952ffe804c782732",
+    "message": "[psychlab] Additional Psychlab levels: explore_goal_locations",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2019-12-03T16:32:42+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/ddc8154dad482f8ade55a872952ffe804c782732"
+  },
+  {
+    "sha": "760ab54c166667413e476cf991a06167523339dc",
+    "message": "[support] Use a more portable implementation of realpath.\n\nThis removes the use of a Posix-2008 extension to allow passing NULL\nto the output parameter and get a malloc'ed result. According to user\nreports, this is not supported on macos 10.15. The alternative is to\nrely on PATH_MAX being defined by <limits.h>, which seems to come with\nits own share of portability problems, but should at least work on the\nplatforms we currently support.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-12-05T01:37:25+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/760ab54c166667413e476cf991a06167523339dc"
+  },
+  {
+    "sha": "ed39136b6fc49f6d1759ff61066056bfab1ecb2f",
+    "message": "[travis] Make bazel use two worker jobs, one for each Travis core",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-12-02T14:59:25+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/ed39136b6fc49f6d1759ff61066056bfab1ecb2f"
+  },
+  {
+    "sha": "a5459d6ddb843767e87603d5b91a1e5e8e4821c9",
+    "message": "[travis] Add a step to build all targets",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-12-02T13:59:09+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/a5459d6ddb843767e87603d5b91a1e5e8e4821c9"
+  },
+  {
+    "sha": "f8fd53fa7232a2de9521c8bb054437e0ebc73485",
+    "message": "[travis] Factor common bazel settings out in to custom bazelrc file",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-12-02T13:48:42+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/f8fd53fa7232a2de9521c8bb054437e0ebc73485"
+  },
+  {
+    "sha": "5f184677d4431e78fdb3a4c459f192ed011b437d",
+    "message": "[travis, python.BUILD] Switch Travis distro to \"bionic\"",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-12-02T13:02:30+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/5f184677d4431e78fdb3a4c459f192ed011b437d"
+  },
+  {
+    "sha": "86557ab0706fae479c34150da4de38a2639d44ce",
+    "message": "[pip, README] Include the dm_env bindings module in the PIP package.\n\nUsing the bindings module requires a new dependency (on \"dm-env\"),\nwhich is made available as an \"extra\" in PIP called \"dmenv_module\".\n\nAlso update the main README to mention both the existence of the PIP\nmodule and the dm_env bindings, and remove \"experimental\" from the\nstatement of Python 3 support.\n\nAlso fixes the name of the wheel file following the rename in\nthe previous commit (84f4522070dac7bd00e806220e408a735df59e23).",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-11-21T23:22:34+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/86557ab0706fae479c34150da4de38a2639d44ce"
+  },
+  {
+    "sha": "84f4522070dac7bd00e806220e408a735df59e23",
+    "message": "[pip] Make the module name in the PIP metadata more conventional.\n\nThe new name is \"deepmind-lab\". The package description is also extended.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-11-21T20:21:32+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/84f4522070dac7bd00e806220e408a735df59e23"
+  },
+  {
+    "sha": "44f8cdc8f326ddd0727d7c710f45204e1ea165f6",
+    "message": "[docs] Update hyperlink in build.md\n\nThe link was broken when python.BUILD was moved by\n225ed7e4a606f4cf0c5ff0e50985ffa14e1d19c0.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-11-21T12:29:37+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/44f8cdc8f326ddd0727d7c710f45204e1ea165f6"
+  },
+  {
+    "sha": "6c96c8add5c27a712a04db5c184c0e4600ddf51f",
+    "message": "[dmlab.lds] Remove exposition of unneeded symbol 'google_find_phdr'.\n\nThe symbol was once used for obscure internal reasons, but is now obsolete.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-11-20T14:48:16+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/6c96c8add5c27a712a04db5c184c0e4600ddf51f"
+  },
+  {
+    "sha": "225ed7e4a606f4cf0c5ff0e50985ffa14e1d19c0",
+    "message": "[WORKSPACE, bazel] Move external BUILD files into \"bazel\" directory",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-11-20T10:14:13+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/225ed7e4a606f4cf0c5ff0e50985ffa14e1d19c0"
+  },
+  {
+    "sha": "1310194b34234533234c7261f5e30a58d52d9e8e",
+    "message": "[docs] Clarify the meaning of DEBUG.POS.* observations\n\nMention that `DEBUG.POS.TRANS` is a 3-tuple of (x, y, z), and `DEBUG.POS.ROT` is a 3-tuple of (pitch, yaw, roll).",
+    "author": "wookayin",
+    "committer": "tkoeppe",
+    "date": "2019-11-20T11:02:46+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/1310194b34234533234c7261f5e30a58d52d9e8e"
+  },
+  {
+    "sha": "af116f1851e112c384012f0f4a556875a1d19ae1",
+    "message": "[tensor] New operations: sum, product, lengthSquared, dot.\n\nNew tensor member functions for numeric operations:\n\n* sum: The sum of all elements.\n* product: The product of all elements.\n* lengthSquared: The sum of all the squares of each element.\n* dot: The \"dot product\" of two tensors, i.e. the sum of the element-wise products.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-06-18T14:24:39+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/af116f1851e112c384012f0f4a556875a1d19ae1"
+  },
+  {
+    "sha": "e2a50faca766fa1c43e6510da85b7b3fb3f0f64f",
+    "message": "[python] A \"dm_env\" Python module for DeepMind Lab\n\nThis module exposes the \"dm_env\"\ninterface (https://github.com/deepmind/dm_env/) for DeepMind Lab. It\ndoes so by using our existing, main Python module (deepmind_lab.so)\nand forwarding calls.\n\nBy contrast to our main module, the functionality exposed through\ndm_env is restricted by that interface. For example, properties are\nnot accessible, and only those observations can be requested that have\na fixed shape.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-11-12T17:17:41+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/e2a50faca766fa1c43e6510da85b7b3fb3f0f64f"
+  },
+  {
+    "sha": "b6e00ff2dfced8371e7a507d56cffe6ea28c182c",
+    "message": "[WORKSPACE, *.BUILD] Add \"dm_env\" external repository and deps.\n\nThis adds a number of repositories, which are transitively needed by\n\"dm_env\" and \"tree\". Where possible, we reuse external BUILD files for\nnon-Bazel repositories. Two repositories (dm_env itself, and funcsigs)\nrequire new BUILD files. Another one requires the \"native Python\"\npseudo-repository under a different name, so we provide an alias.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-11-13T10:50:32+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/b6e00ff2dfced8371e7a507d56cffe6ea28c182c"
+  },
+  {
+    "sha": "20d2cb3755874169304210457c603e0982c564c1",
+    "message": "[level_generation, support] Remove obsolete StringPrintf logistics.\n\nThe old StringPrintf has been replaced by a type-safe, new facility\nfrom Abseil, see  1a55444172bf9c95d1caed5ef58987bb2dd36338.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-10-31T19:09:28+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/20d2cb3755874169304210457c603e0982c564c1"
+  },
+  {
+    "sha": "f045e3ea4fe2b7c18403aa54b6713b164f4eb7b0",
+    "message": "[rl_api] Remove license comment that is redundant with the canonical LICENSE file",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-10-31T17:15:49+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/f045e3ea4fe2b7c18403aa54b6713b164f4eb7b0"
+  },
+  {
+    "sha": "29fb4bd74cc4f3af8740f963c9b5b1802c5844fe",
+    "message": "[game_scripts] Fix missing return in FRAMES_REMAINING_AT_60 observation.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2019-10-31T16:11:10+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/29fb4bd74cc4f3af8740f963c9b5b1802c5844fe"
+  },
+  {
+    "sha": "353e2c048b7f63165ac4e8a8e4767ed6dbd329e5",
+    "message": "[explore] Add properties to switch the level map.\n\nThe properties overrideEntityLayer and overrideVariationsLayer change\nthe active map contents.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-10-30T20:26:46+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/353e2c048b7f63165ac4e8a8e4767ed6dbd329e5"
+  },
+  {
+    "sha": "d2cb5a630b8a852523a1ac3aee36bfcf67e69faa",
+    "message": "[game_scripts] Improve documentation of the property decorator",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2019-10-30T17:33:56+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/d2cb5a630b8a852523a1ac3aee36bfcf67e69faa"
+  },
+  {
+    "sha": "ba3d421677c8606a5bbd722b3d3fe1d56e872c59",
+    "message": "[game_scripts] Add a write-only property that issues Quake console commands",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-10-30T19:13:55+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/ba3d421677c8606a5bbd722b3d3fe1d56e872c59"
+  },
+  {
+    "sha": "1c4334656e4cd80f1dce6013c24cbd88635fe192",
+    "message": "[game_scripts] Decorate level scripts to expose their params as 'params' property",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-10-30T18:07:15+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/1c4334656e4cd80f1dce6013c24cbd88635fe192"
+  },
+  {
+    "sha": "f596bab61ce56b778bf4834dd7bd736274b0e53f",
+    "message": "[game_scripts] A decorator for defining properties",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-05-04T16:26:26+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/f596bab61ce56b778bf4834dd7bd736274b0e53f"
+  },
+  {
+    "sha": "ee8b676b404619e938f3856109aa1cfd082eb1ef",
+    "message": "[engine, lua, dmlab_module, env_c_api] A \"property\" system for environments\n\nProperties are bits of environment state that can be queried and modified at runtime.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-05-04T16:26:26+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/ee8b676b404619e938f3856109aa1cfd082eb1ef"
+  },
+  {
+    "sha": "1a55444172bf9c95d1caed5ef58987bb2dd36338",
+    "message": "[level_generation] Replaces StringPrintf with absl::StrFormat",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2019-10-28T16:33:09+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/1a55444172bf9c95d1caed5ef58987bb2dd36338"
+  },
+  {
+    "sha": "dcdfbd064ed330181a094102857c680b020b7d86",
+    "message": "[dmlab_so_loader] Refactor loading of unique DSOs; using mkstemp(s)\n\nPreviously, we used tmpnam to get a unique name; mkstemp creates the\ntemporary file atomically together with its name (and we need the open\nfile descriptor anyway).",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-10-22T11:40:05+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/dcdfbd064ed330181a094102857c680b020b7d86"
+  },
+  {
+    "sha": "eb401fca88dc617f7b0e1bd0aea6eaa7112988f8",
+    "message": "[BUILD, travis] Add \"alwayslink = 1\" to DSO loader library, too; run random agent with --dynamic_mode=off,",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-10-22T11:26:12+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/eb401fca88dc617f7b0e1bd0aea6eaa7112988f8"
+  },
+  {
+    "sha": "e4ddcb9decc4c4b211d74ccac5622a57509aff90",
+    "message": "[third_party/md] Fuzzers for MD4 and MD5 implementations",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-10-16T22:33:14+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/e4ddcb9decc4c4b211d74ccac5622a57509aff90"
+  },
+  {
+    "sha": "24bc3b718ea465a422b2ce79bf14f49d92d0305c",
+    "message": "[third_party/md] Fix const correctness in MD4 and MD5 libraries",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-10-16T18:02:16+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/24bc3b718ea465a422b2ce79bf14f49d92d0305c"
+  },
+  {
+    "sha": "29d157a4a14b44c470749f548379ae1b7e4b4ab6",
+    "message": "[deepmind] Minor cleanup",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-10-16T13:45:30+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/29d157a4a14b44c470749f548379ae1b7e4b4ab6"
+  },
+  {
+    "sha": "36b740c624329746f974f9df13beb11ef5b53960",
+    "message": "[deepmind] Remove shadowing declarations.\n\nEither by removing variables entirely or by renaming one of them.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-10-16T13:33:19+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/36b740c624329746f974f9df13beb11ef5b53960"
+  },
+  {
+    "sha": "6b3dba017e26e7124cd86e030d0bd045ab6bdb57",
+    "message": "[travis] Run the random agent example as part of the tests",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-10-16T10:18:59+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/6b3dba017e26e7124cd86e030d0bd045ab6bdb57"
+  },
+  {
+    "sha": "3aacfe6f2d083d6208fd75d56eef825a3e9eaf76",
+    "message": "[travis] Build tests with --dynamic_mode=off.\n\nThis would have prevented breakages such as the one fixed by 61d81da2833c73389c58704a955f1945851c49e0. More generally, dynamic_mode=off is less forgiving that the more dynamic modes.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-10-16T00:04:57+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/3aacfe6f2d083d6208fd75d56eef825a3e9eaf76"
+  },
+  {
+    "sha": "61d81da2833c73389c58704a955f1945851c49e0",
+    "message": "[BUILD] Set game_lib_* libraries to alwayslink = 1.\n\nWithout alwayslink, dynamic symbols are not exported and subsequently won't be available in the DSOs.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-10-15T23:35:35+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/61d81da2833c73389c58704a955f1945851c49e0"
+  },
+  {
+    "sha": "ea17d84cce6e1008c4e3981e34b7d073d8bb8f10",
+    "message": "October 2019 release",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-10-07T17:19:16+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/ea17d84cce6e1008c4e3981e34b7d073d8bb8f10"
+  },
+  {
+    "sha": "36757f647500b579ceed9649c7bf3204c0eccd0a",
+    "message": "[psychlab] Additional Psychlab levels.",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2019-09-27T01:56:18+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/36757f647500b579ceed9649c7bf3204c0eccd0a"
+  },
+  {
+    "sha": "33c082f7bbff5c7cf8077b5802edfd568a24572d",
+    "message": "[lua] Fix typo in error message",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-10-07T15:56:47+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/33c082f7bbff5c7cf8077b5802edfd568a24572d"
+  },
+  {
+    "sha": "6e15581eed2e693836db311dcdec2b5cd8422b13",
+    "message": "[dmlab_module] Allow specifying the temporary directory",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2019-09-11T11:16:34+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/6e15581eed2e693836db311dcdec2b5cd8422b13"
+  },
+  {
+    "sha": "91bd95ccfdd4beb02af2905fa82df04795ac26d7",
+    "message": "[env_c_api] Add support for \"text\" actions.",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2019-09-26T15:42:43+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/91bd95ccfdd4beb02af2905fa82df04795ac26d7"
+  },
+  {
+    "sha": "6a7f52a71e4fc09b6ce81a3a9e667138cb4c2a49",
+    "message": "[env_c_api, dmlab_module] Split the EnvCApi `act` function into `act_discrete` and `act_continuous`.",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2019-09-13T10:26:23+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/6a7f52a71e4fc09b6ce81a3a9e667138cb4c2a49"
+  },
+  {
+    "sha": "98c9b46098fc02ff2ec5ec6b5b66f7fc9bfa0e9d",
+    "message": "[env_c_api] Document the meaning of versions and stability",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-09-18T16:40:37+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/98c9b46098fc02ff2ec5ec6b5b66f7fc9bfa0e9d"
+  },
+  {
+    "sha": "5e497a9216dcb6bde5ed806f0f2f35e9a3c02bcf",
+    "message": "[docs] Minor fixes in tensor.md",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2019-10-03T10:03:04+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/5e497a9216dcb6bde5ed806f0f2f35e9a3c02bcf"
+  },
+  {
+    "sha": "5ce67c159c83a434940c48db460ac0c19f5035ee",
+    "message": "[python/tests] Update benchmark code for Python 3",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-09-16T17:31:56+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/5ce67c159c83a434940c48db460ac0c19f5035ee"
+  },
+  {
+    "sha": "679059a0f96f22a5836df619a6897e34fcb89e56",
+    "message": "[engine, lua, util] Add missing header inclusions and fix ordering",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2019-09-12T17:59:36+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/679059a0f96f22a5836df619a6897e34fcb89e56"
+  },
+  {
+    "sha": "1fa1df6c38c3c97dcdffdc8cc5b5382090b847ea",
+    "message": "[lua, lua_tests] Add missing copyright notices, mostly to Lua code",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2019-09-12T17:10:06+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/1fa1df6c38c3c97dcdffdc8cc5b5382090b847ea"
+  },
+  {
+    "sha": "fc2f2ac7fdfd46258ba389d1c7d49606702e9321",
+    "message": "[engine] Use absl::SimpleAtoi for string parsing.\n\nThis replaces the \"manual\" implementation that uses std::strtoull.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2019-09-13T13:43:26+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/fc2f2ac7fdfd46258ba389d1c7d49606702e9321"
+  },
+  {
+    "sha": "ec0bb5fdd1ca3656513f6b0645a4ae6172f31e08",
+    "message": "[tensor] Make tensor scalar operations for arrays and single values similar.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2019-09-13T13:01:00+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/ec0bb5fdd1ca3656513f6b0645a4ae6172f31e08"
+  },
+  {
+    "sha": "12fd0a0f435c84afe84e8dfa479d799c65fcb51f",
+    "message": "[lua] Factor common reading code out into `RawStringRead`",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2019-09-12T16:04:53+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/12fd0a0f435c84afe84e8dfa479d799c65fcb51f"
+  },
+  {
+    "sha": "8ad10e95e3c0da34a5d12146e92accb43fc8f464",
+    "message": "[lua] Improved ToString method for userdata:\n\nIf a `__tostring` function is present, then the contents of the\nuserdata are printed too.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2019-09-12T15:25:36+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/8ad10e95e3c0da34a5d12146e92accb43fc8f464"
+  },
+  {
+    "sha": "6098c3fd1a5488d2a16bc9ab6e94cb2ddbe8ac68",
+    "message": "[tensor] Improve debug printing and error messages.\n\nThe lua::Class base now decorates error messages with class and\nmember, so there is need to do so when returning an error from member\nfuncitons.\n\nTensor debug printing now matches NumPy's defaults.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2019-09-13T11:15:11+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/6098c3fd1a5488d2a16bc9ab6e94cb2ddbe8ac68"
+  },
+  {
+    "sha": "65519087b3aa3a4f876aa89e2414ee22be72eaed",
+    "message": "[lua] Improve lua::Class diagnostics.\n\nError messages from Lua member functions are now decorated with class and method name.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2019-09-12T14:30:35+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/65519087b3aa3a4f876aa89e2414ee22be72eaed"
+  },
+  {
+    "sha": "055e5b5077ddc2d6967fd1ce632a41fd522e8177",
+    "message": "[lua] Make function inline that's defined in a header; use str.empty().",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2019-09-12T14:25:05+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/055e5b5077ddc2d6967fd1ce632a41fd522e8177"
+  },
+  {
+    "sha": "24273a90fe9183c16986dc6987615913bf8fc009",
+    "message": "[bots] Correct typo in bot `Leonis`, skill level 1.\n\nChange value of CHARACTERISTIC_VIEW_MAXCHANGE constant, which should\nbe an int, not a floating-point value.",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2019-05-09T15:12:32+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/24273a90fe9183c16986dc6987615913bf8fc009"
+  },
+  {
+    "sha": "19926b61977b6de0acadaacda94846c61651e0f6",
+    "message": "[language] Fix top-down camera for language levels.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2019-05-17T09:52:42+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/19926b61977b6de0acadaacda94846c61651e0f6"
+  },
+  {
+    "sha": "671d8744ccba2e8cc0e39e760934b8bc5678db4f",
+    "message": "[docs] Fix invalid syntax highlighting languages.",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2019-08-28T14:09:02+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/671d8744ccba2e8cc0e39e760934b8bc5678db4f"
+  },
+  {
+    "sha": "937d53eecf7b46fbfc56c62e8fc2257862b907f2",
+    "message": "[engine] Replace basic_string::compare with operator==",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-08-23T19:56:49+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/937d53eecf7b46fbfc56c62e8fc2257862b907f2"
+  },
+  {
+    "sha": "ef3acc1d60533cd5291685711b003197589e21eb",
+    "message": "[dmlab_so_loader] Check status from per-DSO dmlab_connect\n\nIf there is an error in the downstream dmlab_connect, log it and also\nreturn an error from the DSO loader.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-08-20T15:40:03+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/ef3acc1d60533cd5291685711b003197589e21eb"
+  },
+  {
+    "sha": "870364e68c6c92c3163a54d5c1e83e42cbb6ee4a",
+    "message": "[docs] Update Python documentation\n\n* Remove obsolete note about experimental Py3 support.\n* Add documentation of module functions.\n* Call out the need for setting the runfiles path.\n* Fix some GitHub markdown.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-08-20T17:32:19+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/870364e68c6c92c3163a54d5c1e83e42cbb6ee4a"
+  },
+  {
+    "sha": "05e503903df9c4766a76263ebf8610e5767aa972",
+    "message": "[third_party/GL] Change MESA_EGL_NO_X11_HEADERS to USE_OZONE.\n\nUSE_OZONE is more general than the custom MESA_EGL_NO_X11_HEADERS\nmacro we had installed, and this change stops EGL from depending on\nX11.\n\nThis change also removes the corresponding local modification from\neglplatform.h.",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2019-08-08T12:43:13+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/05e503903df9c4766a76263ebf8610e5767aa972"
+  },
+  {
+    "sha": "ae2d292f3ee08205058c0c604fd996b204450e20",
+    "message": "[WORKSPACE] Add import of rules_cc, required transitively by absl",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-08-20T16:00:04+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/ae2d292f3ee08205058c0c604fd996b204450e20"
+  },
+  {
+    "sha": "34a9c50bb57220490ed4db0867c7a3870ce7cdd2",
+    "message": "[BUILD] Remove license comment that is redundant with the canonical LICENSE file",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2019-07-24T22:15:05+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/34a9c50bb57220490ed4db0867c7a3870ce7cdd2"
+  },
+  {
+    "sha": "ebc43be53c42f2e19e8805cfa83d378c6f3220c8",
+    "message": "[level_generation] Improve robustness of compile_map_test, simplifications",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-07-24T12:45:28+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/ebc43be53c42f2e19e8805cfa83d378c6f3220c8"
+  },
+  {
+    "sha": "b879e15de63b1fc2936e7c6bf184264e443f2e0d",
+    "message": "[dmlab_module] Add missing const qualifications",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-07-21T21:51:49+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/b879e15de63b1fc2936e7c6bf184264e443f2e0d"
+  },
+  {
+    "sha": "d30d593c6060d2e28b33116b1d1426f2a2651b61",
+    "message": "[travis] Use built-in mechanism to install the JDK",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-07-15T00:56:22+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/d30d593c6060d2e28b33116b1d1426f2a2651b61"
+  },
+  {
+    "sha": "7ba6a5a95e2be20ebfad3d23040fd08d64d60c60",
+    "message": "[python] Add package dependencies to PIP setup.\n\nAlso fix the Python example in the PIP readme to be valid Py3.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-07-12T23:41:57+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/7ba6a5a95e2be20ebfad3d23040fd08d64d60c60"
+  },
+  {
+    "sha": "d6fd71330696f2ff71079a71e72676617dc5bdbc",
+    "message": "[engine, model_generation] Minor BUILD cleanup",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-07-12T22:56:23+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/d6fd71330696f2ff71079a71e72676617dc5bdbc"
+  },
+  {
+    "sha": "4eed4cac5f78e31948479e09e2756652b069fbec",
+    "message": "[python] Remove redundant rule alias and redunant export_files.\n\nThe rule alias was only a transitional tool. The export_files\nstatement is unnecessary for extension files, which are always\nvisible (see\nhttps://docs.bazel.build/versions/master/build-ref.html#load).\n\nAlso improve the documentation of the py2and3_test macro slightly.",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2019-04-24T12:28:05+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/4eed4cac5f78e31948479e09e2756652b069fbec"
+  },
+  {
+    "sha": "562450ebe0a5ebf3fb62db98b5bf59417c907cfd",
+    "message": "[python] Change all py_tests to py2and3_tests\n\nThe tests are now running under both Python 2 and Python 3: For each\n\"py2and3_test(name = \"foo_test\", ...)\", two py_tests \"foo_test.py2\"\nand \"foo_test.py3\" are generated, setting python_version to \"PY2\" and\n\"PY3\", respectively.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-07-10T17:29:56+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/562450ebe0a5ebf3fb62db98b5bf59417c907cfd"
+  },
+  {
+    "sha": "1f530302b29907a540fa2dfcdeb4ef6345e409a6",
+    "message": "[python.BUILD, pip, docs] Extend the Python BUILD rules to allow both Py2 and Py3.\n\nAlso update the documentation to match the new Bazel defaults and to\nexplain the use of Py2 vs Py3 better. This includes an update on how\nto build the PIP packaging script.\n\nFinally, the \"tested Linux distributions\" have been updated to more\nrecent versions, in order to support Python 3 (and NumPy for Py3). The\nprevious test results remain valid for Py2 setups, but Py3 is\ngenerally only available on more recent distributions.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-07-12T12:39:17+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/1f530302b29907a540fa2dfcdeb4ef6345e409a6"
+  },
+  {
+    "sha": "f319865f77179a896bfdc02a7ecd556f2313aaf4",
+    "message": "[python] A Starlark macro to run Python tests as both Python 2 and Python 3",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-07-10T17:29:56+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/f319865f77179a896bfdc02a7ecd556f2313aaf4"
+  },
+  {
+    "sha": "db698c6d2dcf2ff0a12cf2a639fd20eb7f07797a",
+    "message": "[travis] Add Python 3 packages, and output test results on error",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-07-12T12:39:56+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/db698c6d2dcf2ff0a12cf2a639fd20eb7f07797a"
+  },
+  {
+    "sha": "282881a4aa85600e57ec4707775bed4dbb14eb85",
+    "message": "[travis] Switch to xenial distribution; use more idiomatic apt source configuration",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-07-10T17:58:22+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/282881a4aa85600e57ec4707775bed4dbb14eb85"
+  },
+  {
+    "sha": "effb24967d6916c7652b5caf7d9c9e717cc8ce5f",
+    "message": "[lua_tests, level_generation] Add further acceptable golden outputs.\n\nThis change adds alternative acceptable outputs for test runs of\nrandom algorithms. These tests are inherently poor, because the exact\noutcome of the random algorithms was never specified; they are merely\na pragmatic convenience. The actual outputs depend on details of the\nstandard library implementation, and thus testing with golden outputs\nis brittle and prone to break.\n\nHowever, given that we can't reasonably do much better to test these\nalgorithms, our pragmatic solution for the time being is to record\noutputs from all the implementations we meet and accept any one of\nthem as a passing test.\n\nFeel free to propose further variants as you encounter them.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2019-06-10T14:05:36+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/effb24967d6916c7652b5caf7d9c9e717cc8ce5f"
+  },
+  {
+    "sha": "db132e88ce1617996f2d024413a54f220b35550e",
+    "message": "[python] Add 'python_version = \"PY2\"' to all tests.\n\nThe checked-in Python build rules in python.BUILD are configured for\nPython 2, and Bazel is moving towards Python 3, so we need an explicit\nversion selection.\n\nWe make the selection configurable for easy switching.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-07-09T17:54:47+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/db132e88ce1617996f2d024413a54f220b35550e"
+  },
+  {
+    "sha": "42c9c9cbb36ec28fa9efb4837635faddaaacf47b",
+    "message": "[maze_generation] Add size constraints to maze generation.\n\nWith this change, it is an error to ask for maze generation of a maze size that is too small to contain the largest possible, generated room.\n\nThis fixes the observation 'DEBUG.CAMERA_INTERLEAVED.TOP_DOWN', which is now correct for levels `dmlab30/explore_object_rewards_{few,many}`. The observation was previously buggy because the maze width and height (default settings) were too small to contain every possible, generated room. The generated room would be placed regardless of whether it fit, but the resulting entity-layer contained a different formatting. This put the top-down camera in the wrong place.\n\nThe affected levels have been updated and will generate layouts similar to before, but the whole maze is offset by 100 units, and object placements will change.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2019-05-02T17:25:53+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/42c9c9cbb36ec28fa9efb4837635faddaaacf47b"
+  },
+  {
+    "sha": "da0b67843260d5a48112893514ba98f0264d3fda",
+    "message": "[tensor, engine] Fix typos",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2019-05-08T16:43:10+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/da0b67843260d5a48112893514ba98f0264d3fda"
+  },
+  {
+    "sha": "ef541f11132bbabca209f2bf397793ad86a26d54",
+    "message": "[level_generation, support] Update the use of Abseil features",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2018-09-24T12:04:15+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/ef541f11132bbabca209f2bf397793ad86a26d54"
+  },
+  {
+    "sha": "bc2e3eb3ca0c8df6dd75824b4479b1c26d13d5f4",
+    "message": "[deepmind] Remove redundant string variables",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-02-16T20:59:26+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/bc2e3eb3ca0c8df6dd75824b4479b1c26d13d5f4"
+  },
+  {
+    "sha": "648fef7a9919d80cd60ff0e0f9e47501fd0336e7",
+    "message": "[engine] Fix error handling logic and message in image.setMaskedPattern (lua_image.cc).",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-02-16T20:31:16+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/648fef7a9919d80cd60ff0e0f9e47501fd0336e7"
+  },
+  {
+    "sha": "df8a039579e9b0c0f41ebcd83b3c612f0e55c18a",
+    "message": "[level_generation] Remove obsolete indirection around \"std::string\".\n\nThis was only needed to support an obsolete internal quirk in our\nstring library.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-02-14T21:27:23+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/df8a039579e9b0c0f41ebcd83b3c612f0e55c18a"
+  },
+  {
+    "sha": "895ec8729a16e1013c9b73a0f96466ca9ab02d89",
+    "message": "[engine, model_generation] Remove unused visibility specs",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2019-03-08T10:15:35+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/895ec8729a16e1013c9b73a0f96466ca9ab02d89"
+  },
+  {
+    "sha": "e44c98b3385106621e0443733931dcbde8b81d1b",
+    "message": "[BUILD] Fix output path for asset compilation rule //:map_assets.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-02-16T19:51:22+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/e44c98b3385106621e0443733931dcbde8b81d1b"
+  },
+  {
+    "sha": "f9f33c41c57e022517d0a13e6c71193e4277e7c1",
+    "message": "[game] Add --observation flag to the :game executable.\n\nObservations passed to this flag will be printed at every step.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-02-12T14:43:58+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/f9f33c41c57e022517d0a13e6c71193e4277e7c1"
+  },
+  {
+    "sha": "17df5489b7824175ca985935fcf8b366d8e88573",
+    "message": "[game] Refactor observation printing code",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2019-02-12T13:21:29+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/17df5489b7824175ca985935fcf8b366d8e88573"
+  },
+  {
+    "sha": "638276c0c4ba8745281e9ba9cdb983948cbf37e9",
+    "message": "February 2019 release",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-02-04T16:00:22+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/638276c0c4ba8745281e9ba9cdb983948cbf37e9"
+  },
+  {
+    "sha": "42a1d8aee689fe8dd950c262055c9ef38b3aa618",
+    "message": "[psychlab] Additional level: Harlow task",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2019-01-24T16:47:37+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/42a1d8aee689fe8dd950c262055c9ef38b3aa618"
+  },
+  {
+    "sha": "6ab68c383433ac35584dc44da99ae5a5524eb420",
+    "message": "[dmlab_connect] Fix memory deallocation order.\n\nIn 467f2de3a5c495e0c879023b73fe9ed2a86bc69c we added GL shutdown\nlogic, but we failed to appreciate that the GL shutdown is still\nusing cvars, so it needs to happen _before_ we free any allocated\nresources (added by 69ecf28344d616ba3bdd0bcc82ac2c8db7225c1d).",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-02-04T15:53:18+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/6ab68c383433ac35584dc44da99ae5a5524eb420"
+  },
+  {
+    "sha": "5d65443d235c59cbe10c79a393cb152a3100b08e",
+    "message": "[BUILD, python/tests] Split py_binary into py_binary and py_library.\n\nThis avoids having a py_binary in the deps of any rule.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-02-04T13:09:03+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/5d65443d235c59cbe10c79a393cb152a3100b08e"
+  },
+  {
+    "sha": "3b1b9a56071851def41b76bf0ae102f8bff502b9",
+    "message": "[levels] New goal row override settings for goal_locations_factory.\n\nAdds settings `overrideGoalStartRow` and `overrideGoalEndRow` to\ngoal_locations_factory.\n\nThese settings specify the inclusive row region of the map in which\ngoals are allowed to be. It is up to the user to make sure that there\nactually are any goals in this region.",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2019-01-11T13:58:17+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/3b1b9a56071851def41b76bf0ae102f8bff502b9"
+  },
+  {
+    "sha": "7b851dcbf6171fa184bf8a25bf2c87fe6d3f5380",
+    "message": "[docs] Add \"zip\" as a platform tool dependency for Debian/Ubuntu",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-01-16T18:11:11+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/7b851dcbf6171fa184bf8a25bf2c87fe6d3f5380"
+  },
+  {
+    "sha": "4dbec8daa619afab12751c35fa9b157715d98420",
+    "message": "[deepmind, public] Unify all \"file reader override\" function type definitions.\n\nApart from the conceptual cleanup, this also avoids mismatched language linkage.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-01-22T14:47:19+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/4dbec8daa619afab12751c35fa9b157715d98420"
+  },
+  {
+    "sha": "cb1289b210ff62915085a454ebee1ce47c5f78a9",
+    "message": "[dmlab_so_loader] MacOSX support for file copying",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-10-17T20:18:28+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/cb1289b210ff62915085a454ebee1ce47c5f78a9"
+  },
+  {
+    "sha": "d5ec7f56b1f52568e9c2540e79106e743432c5aa",
+    "message": "[game_scripts] Fix inconsistent order of parameters in setMazeShape\n\nThe function is only called with arguments 'unpack(maze:size())',\nwhich returns height, width. (This caused problems when setting up\na top-down camera view on non-square mazes.)",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2019-01-03T16:23:04+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/d5ec7f56b1f52568e9c2540e79106e743432c5aa"
+  },
+  {
+    "sha": "b8574ad12d926c783fe413f8372eb05c68dd7d0d",
+    "message": "[assets, deepmind] Minor style fixes",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2019-01-11T13:14:17+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/b8574ad12d926c783fe413f8372eb05c68dd7d0d"
+  },
+  {
+    "sha": "72e9a28901eca15ab7871817a4c8b088d808a65f",
+    "message": "[lua] Delete a test file that was not being used.\n\nThe test runs internally at DeepMind, but not all of its dependencies\nare available in the open-source release.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-12-14T10:01:39+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/72e9a28901eca15ab7871817a4c8b088d808a65f"
+  },
+  {
+    "sha": "640fdf6d74fc50d569bd8dd5aeed9f47de0ed5b2",
+    "message": "[context] Reinstate node stability by changing absl::flat_hash_map to absl::node_hash_map.\n\nStability was accidentally broken by commit 16f099ed6b223f16743e91009a5de1868c9f9289 when moving from std::unordered_map to Abseil maps.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-12-21T12:23:34+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/640fdf6d74fc50d569bd8dd5aeed9f47de0ed5b2"
+  },
+  {
+    "sha": "20ca47861dac818e7ce2769568d003418f08ff7a",
+    "message": "[engine, python, examples] Treat unsupported observation types as fatal errors, rather than silently doing nothing.",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2018-12-06T11:04:03+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/20ca47861dac818e7ce2769568d003418f08ff7a"
+  },
+  {
+    "sha": "99d127f820cc28fe9258a1b60eefa68b70126901",
+    "message": "[dmlab_connect] Connect to IPv6/4-agnostic loopback [::1], not any target [::].",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2018-12-11T09:56:53+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/99d127f820cc28fe9258a1b60eefa68b70126901"
+  },
+  {
+    "sha": "4588e6037fb21f060f9cd859a0f13f98b7a0c221",
+    "message": "[lua] Remove unusued overloads of lua::{Push,Read} for absl::InlinedVector and std::unordered_map.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-11-29T10:38:59+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/4588e6037fb21f060f9cd859a0f13f98b7a0c221"
+  },
+  {
+    "sha": "3b976e59104f5b3e765bc7a84d84a5eefc238991",
+    "message": "[WORKSPACE] Replace obsolete, native {new_,}http_archive with StarLark custom rule",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-12-09T15:28:49+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/3b976e59104f5b3e765bc7a84d84a5eefc238991"
+  },
+  {
+    "sha": "85e10be960ff39c1a0c40fbf633d21b6440d8f62",
+    "message": "[observations] Add 'DEBUG.MAZE.VARIATION' observation which returns the maze variation as text.",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2018-11-05T17:55:59+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/85e10be960ff39c1a0c40fbf633d21b6440d8f62"
+  },
+  {
+    "sha": "4293f0338ede63691abac778de1b2801bd9092ff",
+    "message": "[python/random_agent] Expose \"demofiles\" path, which is mandatory for recording and playing back demos",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-11-14T12:27:08+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/4293f0338ede63691abac778de1b2801bd9092ff"
+  },
+  {
+    "sha": "9ad9e85946481ebd7e6eb317f261e4699bb064b5",
+    "message": "[gamescripts] Fix bug where levels 'keys_doors_medium', 'keys_doors_random' and 'rooms_keys_doors_puzzle' would not except common 'logLevel' settings.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-11-07T15:58:07+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/9ad9e85946481ebd7e6eb317f261e4699bb064b5"
+  },
+  {
+    "sha": "29c31ad6f4f1a13edb56ea75e1cf68bb9467b25b",
+    "message": "[text_level] Fix a bug in the logic for placing random floor objects.\n\nThis had prevented themes with floor models (such as MINESWEEPER, GO,\nand PACMAN) from working in text levels.\n\nThanks to Eliza Kosoy for reporting this bug.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-10-31T17:19:29+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/29c31ad6f4f1a13edb56ea75e1cf68bb9467b25b"
+  },
+  {
+    "sha": "a8d7dc97470ea85e9f81d7a70f58f55f95cd72a9",
+    "message": "[python/tests] Relax exception-text matching to work with Python 2 and 3.\n\nDepending on the exact exception message is still brittle, but this\nshould do for now.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-10-24T15:34:27+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/a8d7dc97470ea85e9f81d7a70f58f55f95cd72a9"
+  },
+  {
+    "sha": "f272b99b131b1f4a5e8ea97941aff4674292d382",
+    "message": "[dmlab_module] Add missing checks for pending errors in the Python runtime.\n\nAny API function that can cause arbitrary callbacks to be called (which\nare \"step\" and \"reset\") can potentially call back into the Python API\nand leave a pending error state.\n\nTherefore, we have to check for this eventuality and propagate the\npending error. Concretely, errors can be set when the level cache\ncallbacks are themselves calling into the Python runtime.\n\nSimilarly, the level cache callbacks themselves need to check for\npending errors, since they may be called arbitrarily from within the\nengine.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-10-24T14:53:08+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/f272b99b131b1f4a5e8ea97941aff4674292d382"
+  },
+  {
+    "sha": "49def207bbadcde3d06d1b17489408fad7084a6e",
+    "message": "Build rule cleanups; one more change \"xrange\" => \"six.moves.range\".",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-10-24T09:47:06+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/49def207bbadcde3d06d1b17489408fad7084a6e"
+  },
+  {
+    "sha": "bdb60f38ec0f98bd96fab6267f2f8822e648ae3e",
+    "message": "[python] Make remaining Python code compatible with Python 3.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-10-24T09:47:06+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/bdb60f38ec0f98bd96fab6267f2f8822e648ae3e"
+  },
+  {
+    "sha": "2ba42239022dcceb59040c7557eaa9525214d6f3",
+    "message": "[python/tests] Use np.allclose() instead of np.isclose(...).all().\n\nAlso remove np.isclose() for comparisons of single integers.",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2018-10-23T14:36:00+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/2ba42239022dcceb59040c7557eaa9525214d6f3"
+  },
+  {
+    "sha": "16f099ed6b223f16743e91009a5de1868c9f9289",
+    "message": "[deepmind, public, testing] Use Abseil hash maps",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-10-22T17:07:46+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/16f099ed6b223f16743e91009a5de1868c9f9289"
+  },
+  {
+    "sha": "f27ad11b7c4e2ac53415eed5de206c6c213f0115",
+    "message": "[docs] Call out setup changes when using Py3 rather than Py2.\n\nAlso require at least version 3.5 for Py3 -- previous versions have an\nincompatible C API.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-10-22T12:20:44+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/f27ad11b7c4e2ac53415eed5de206c6c213f0115"
+  },
+  {
+    "sha": "c410296c1c5a5b47f98f9ade3b8c1e15d75b9513",
+    "message": "[dmlab_so_loader] Simplify whole-file copying.\n\nThis change removes the custom offset and length parameters and the\nvariable return values, which were never used. This simplifies error\nhandling at the call site.\n\nWe also fix error handling: the errno value should only be inspected\nif there actually was an error in sendfile (not 0).",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-10-19T13:47:31+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/c410296c1c5a5b47f98f9ade3b8c1e15d75b9513"
+  },
+  {
+    "sha": "12f54c9c88d2d8f3bd27cb64c9d2776f4443e591",
+    "message": "[testing] Add missing tests for whether dmlab_connect succeeds.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-10-19T10:20:02+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/12f54c9c88d2d8f3bd27cb64c9d2776f4443e591"
+  },
+  {
+    "sha": "f40df577c409d0760c039967e9c7eb862dbc0ec4",
+    "message": "[dmlab_so_loader, support] Make sendfile loop more regular, update deprecated feature macro.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-10-18T12:18:21+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/f40df577c409d0760c039967e9c7eb862dbc0ec4"
+  },
+  {
+    "sha": "3fdbb7305678618ac0277eec1d77ebb897351299",
+    "message": "[sys] Replace UI-based Sys_Dialog with console logging for __APPLE__.\n\nWe have previously replaced all widget-based dialogs from Sys_Dialog,\nbut this conditionally compiled code had been omitted purely as an\noversight.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-10-17T21:41:53+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/3fdbb7305678618ac0277eec1d77ebb897351299"
+  },
+  {
+    "sha": "10028a2b1e5fcabdc4f91438916d85c747e26dbb",
+    "message": "[game] Add missing headers for Posix \"mkdtemp\".",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-10-16T15:50:48+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/10028a2b1e5fcabdc4f91438916d85c747e26dbb"
+  },
+  {
+    "sha": "bed70eb672403618216c7857ef39d692d62ee106",
+    "message": "[support, docs] A minimal implementation of the \"realpath\" CLI.\n\nThis frees us from needing a system prerequisite, and enables\nplatforms that don't even provide such a binary.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-10-16T10:52:38+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/bed70eb672403618216c7857ef39d692d62ee106"
+  },
+  {
+    "sha": "0c9dac619e81a2a6304c7e7599887c99f038234c",
+    "message": "[WORKSPACE, docs] Add hermetic dependency on Lua 5.1.\n\nWith this change, Lua is no longer a system prerequisite, but instead\nit will be downloaded and built from source.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-10-16T10:36:16+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/0c9dac619e81a2a6304c7e7599887c99f038234c"
+  },
+  {
+    "sha": "6e1c055a4fbe97aa67bad821cd158598faccb0e7",
+    "message": "[gadgets] Expose \"rank()\" and \"tagged()\" from inventory view.",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2018-09-26T15:39:47+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/6e1c055a4fbe97aa67bad821cd158598faccb0e7"
+  },
+  {
+    "sha": "7860a1386494c52717b0fbd8237f94af280c3f5f",
+    "message": "[text_level] Remove disallowed taking of a standard library function's address.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-10-15T11:46:50+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/7860a1386494c52717b0fbd8237f94af280c3f5f"
+  },
+  {
+    "sha": "103fdfacd486b458f6a7558740bac4946d62cb0a",
+    "message": "[tensor] Remove unused lambda captures.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-10-12T15:42:51+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/103fdfacd486b458f6a7558740bac4946d62cb0a"
+  },
+  {
+    "sha": "22975b1a73a5d28cf1acf65103b1b2f3975fe01c",
+    "message": "[model_generation] Fix name of test script used in unit test.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-10-12T16:12:29+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/22975b1a73a5d28cf1acf65103b1b2f3975fe01c"
+  },
+  {
+    "sha": "643d9eeeee660534deb6e7f462e39e157cd5a0e6",
+    "message": "[glib.BUILD, libxml.BUILD] Make ./configure invocations less verbose",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-10-11T08:47:28+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/643d9eeeee660534deb6e7f462e39e157cd5a0e6"
+  },
+  {
+    "sha": "ea94e809d96f54cc16ab6f3e49db5e16b1c10292",
+    "message": "[third_party/GL] Update GL headers to latest Khronos versions",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2018-10-02T21:10:42+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/ea94e809d96f54cc16ab6f3e49db5e16b1c10292"
+  },
+  {
+    "sha": "23c9fecdb1b6226f8979ebf4ee8defc37105f6bd",
+    "message": "[glib.BUILD] Disable compiler warnings for external library.\n\nThe warnings are unactionable noise for us.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-09-21T13:55:13+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/23c9fecdb1b6226f8979ebf4ee8defc37105f6bd"
+  },
+  {
+    "sha": "c7d6c83496b26c2be9501a978a4477aff6312be3",
+    "message": "[travis] Disable \"maybe-uninitialized\" and \"sign-compare\" warnings for Travis build.\n\nThe former produces only false positives because of limitations of the\ntool. Uninitialized memory is better found with MSAN.\n\nThe latter clashes with the unfortunate reality that we often compare\nvalues of types of mixed signedness.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-09-21T13:52:48+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/c7d6c83496b26c2be9501a978a4477aff6312be3"
+  },
+  {
+    "sha": "ef55d4c27eb4e67cf7c6445da5949907d2f2a250",
+    "message": "[lua] Use consistent brace style.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-09-21T11:39:34+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/ef55d4c27eb4e67cf7c6445da5949907d2f2a250"
+  },
+  {
+    "sha": "135c4d53e1851b95ae8fe440c11fde931d1d7432",
+    "message": "[engine] Delete unused code.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-09-21T11:52:01+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/135c4d53e1851b95ae8fe440c11fde931d1d7432"
+  },
+  {
+    "sha": "3cfc18124014e01d7b86e326b599712b444bc37b",
+    "message": "[sys] Delete unused code.\n\nThe code is used by ioq3, but not by DeepMind Lab.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-09-20T16:38:36+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/3cfc18124014e01d7b86e326b599712b444bc37b"
+  },
+  {
+    "sha": "2f7fe59c67ec5c46d276aa30effa8a28386252a1",
+    "message": "[qcommon] Replace fixed array with flexible array and user proper offset computation",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-09-20T15:52:52+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/2f7fe59c67ec5c46d276aa30effa8a28386252a1"
+  },
+  {
+    "sha": "27a2614ec30257dd72bc7037624467af70a9675a",
+    "message": "[ioq3] Update ioq3 from upstream",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-09-19T14:56:58+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/27a2614ec30257dd72bc7037624467af70a9675a"
+  },
+  {
+    "sha": "d137cc95e81394c92ae85c826b07f125ea06c859",
+    "message": "[tensor] Move positiveness checks to the parsing logic and use unsigned types",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-09-20T15:58:36+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/d137cc95e81394c92ae85c826b07f125ea06c859"
+  },
+  {
+    "sha": "b368e0486ce415d52587357795ff57191e262d34",
+    "message": "[engine] Fix types of loop counters to match the type of the loop bound.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-09-20T12:43:49+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/b368e0486ce415d52587357795ff57191e262d34"
+  },
+  {
+    "sha": "8ca0776954d7a3ba57ae1c494cebb12807fde423",
+    "message": "[BUILD] Clean up direct labels in bazel rules\n\nInstead of assuming which linker options are a label we use $(location label).\nFiguring out what is a label is no longer supported.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-09-20T11:38:42+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/8ca0776954d7a3ba57ae1c494cebb12807fde423"
+  },
+  {
+    "sha": "5aa2b9404bc43e37d71e7831daf31b29d9ec5523",
+    "message": "[snd_dma.c] Do not attempt to play a looping fallback sound.\n\nThe \"dma\" sound drivers currently disconnect the client if they are\nasked to play a looping sound with zero length, which happens when\nboth the looping and the fallback sounds are missing. With this\nchange, we don't attempt to play a looping sound if it has a fallback\nhandle.",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2018-08-15T09:27:19+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/5aa2b9404bc43e37d71e7831daf31b29d9ec5523"
+  },
+  {
+    "sha": "9d81fb132b4adb4b8128e50d80c80f6b524ed65b",
+    "message": "[game_scripts] Change custom_observations.addSpec to not overwrite existing entries.",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2018-09-03T16:20:07+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/9d81fb132b4adb4b8128e50d80c80f6b524ed65b"
+  },
+  {
+    "sha": "5be36bb286887027f1557917af19cbbaf8c17db5",
+    "message": "[docs] Update link to level script",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-08-10T10:55:48+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/5be36bb286887027f1557917af19cbbaf8c17db5"
+  },
+  {
+    "sha": "05db8e285eaa97912bb6a71232e262c7cc530f99",
+    "message": "[log] Make logging functions stringize their arguments.\n\nThis allows `log.info`, `log.error` etc. to work with non-string\nobjects, similar to how `print` works. For example:\n\n  log.info(\"Count\", 10)\n\nThis would previously have raised an error.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-07-02T17:23:20+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/05db8e285eaa97912bb6a71232e262c7cc530f99"
+  },
+  {
+    "sha": "e009d41c6f1d97419e99f906196dff589904c666",
+    "message": "[lua_tests] Add a few tests.\n\nThe tests have always existed internally, but they had accidentally\nbeen excluded from the release.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-06-28T14:45:56+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/e009d41c6f1d97419e99f906196dff589904c666"
+  },
+  {
+    "sha": "01ca0cc42bb4df43d2378ffb95fb951493a68f16",
+    "message": "[maze_generation] Improve argument validation and error checking",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-06-27T12:39:19+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/01ca0cc42bb4df43d2378ffb95fb951493a68f16"
+  },
+  {
+    "sha": "210a796f6101231d78c764328dbfe5ccad1306a0",
+    "message": "[game_scripts] A logging library with configurable verbosity",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-06-22T11:44:25+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/210a796f6101231d78c764328dbfe5ccad1306a0"
+  },
+  {
+    "sha": "121e43a02634c13796a8a32d993f87bd080290b6",
+    "message": "[docs] Document the Bazel flag for optimized building",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-06-28T12:17:05+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/121e43a02634c13796a8a32d993f87bd080290b6"
+  },
+  {
+    "sha": "716f1700911c6f7b08507bbc92f871cbcb7cf28f",
+    "message": "[egl_glimp] Make EGL errors in the shutdown path non-fatal.\n\nSuch errors should just be logged, but they should not otherwise\nprevent the environment shutdown. The environment may need to be\nshut down in an erroneous state while an existing error is being\nhandled.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-06-26T20:21:34+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/716f1700911c6f7b08507bbc92f871cbcb7cf28f"
+  },
+  {
+    "sha": "2d7d826519cd24e41e9faa5175f2c706a9f35e07",
+    "message": "[allowHoldOutLevels] Add setting allowHoldOutLevels and improve error message when testing against hold-out levels.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-06-20T15:20:07+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/2d7d826519cd24e41e9faa5175f2c706a9f35e07"
+  },
+  {
+    "sha": "42d88d01665944605997b685b58d75171bd82c1f",
+    "message": "[python] Improve PIP packaging documentation.\n\n* List required dependencies setuptools and wheel.\n\n* Explain the --system-site-packages option for virtualenv that\n  allows the reuse of the system's NumPy installation.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-06-20T16:33:20+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/42d88d01665944605997b685b58d75171bd82c1f"
+  },
+  {
+    "sha": "47555ef0c15bde2cd1beaca2881b675b9f1b0e64",
+    "message": "[docs] Update build documentation to describe the configuration of the non-hermetic dependencies on Lua and Python more clearly.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-06-20T15:19:36+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/47555ef0c15bde2cd1beaca2881b675b9f1b0e64"
+  },
+  {
+    "sha": "4b5ba673a0703a04fdcb6b94242db508d0e2f5ab",
+    "message": "June 2018 release",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-06-20T12:33:21+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/4b5ba673a0703a04fdcb6b94242db508d0e2f5ab"
+  },
+  {
+    "sha": "d2f9aa4108c5e6a4afe1bcbac8a13c64d9582050",
+    "message": "[shaders] Add a shader \"decal_alpha\" for rendering with transparency.",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2018-06-14T15:54:27+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/d2f9aa4108c5e6a4afe1bcbac8a13c64d9582050"
+  },
+  {
+    "sha": "25b26a19c0dbe63fb040eabbfc1b524d151d4a48",
+    "message": "[callbacks] Add playerId to callbacks canPickup, pickup, canTrigger, trigger and lookat.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-06-06T10:02:34+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/25b26a19c0dbe63fb040eabbfc1b524d151d4a48"
+  },
+  {
+    "sha": "664cf416530f51ad08911629c105b9a2b83d4675",
+    "message": "[README, docs] Document where the levels live",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-06-18T14:59:58+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/664cf416530f51ad08911629c105b9a2b83d4675"
+  },
+  {
+    "sha": "c0a42f33c4d119568bb7e4993246d3b54bfdce2d",
+    "message": "[python] Make most Python tests work with Python 3.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-05-25T22:56:30+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/c0a42f33c4d119568bb7e4993246d3b54bfdce2d"
+  },
+  {
+    "sha": "6388e64643a7543da25f05d9d7a554a19e3a4013",
+    "message": "[dmlab_module Simplify Python 3 Unicode conversions.\n\nThe PyUnicodeAsUTF8{,AndSize} functions cache the byte string in the\noriginal PyUnicode object directly, so there is no need for an\nintermediate PyBytes object.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-05-27T19:26:16+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/6388e64643a7543da25f05d9d7a554a19e3a4013"
+  },
+  {
+    "sha": "371e4b31d5293ffb1d436cd1b926e427d7a4857e",
+    "message": "[dmlab_so_loader] Fix typo in error message.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-05-25T14:47:52+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/371e4b31d5293ffb1d436cd1b926e427d7a4857e"
+  },
+  {
+    "sha": "c61c9c8dd8972d21e200149f8809c2d7e7835f34",
+    "message": "[dmlab_module] Memory error fixes for the Py3 code:\n\n* Fix memory leaks coming from unicode operations. (In Py3, unicode\n  conversions require temporary PyBytes objects that need to be\n  deallocated properly.)\n\n* Fix memory access error by moving the \"Lab\" PyTypeObject to its own\n  dynamic allocation, rather that putting it into the per-module\n  allocation. The latter is freed before the object is destroyed.\n\n* Fix typos.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-05-25T10:48:17+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/c61c9c8dd8972d21e200149f8809c2d7e7835f34"
+  },
+  {
+    "sha": "1dba2c7fbf0b84c1d8c025690186110ffba98f3b",
+    "message": "[python] Make random agent code compatible with Python 3.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-05-22T14:36:27+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/1dba2c7fbf0b84c1d8c025690186110ffba98f3b"
+  },
+  {
+    "sha": "e1bb912ace683f76b33b209b40bb6caadbb06497",
+    "message": "[WORKSPACE] Add hermetic dependency on the Python \"six\" package.\n\nPiperOrigin-RevId: 197558539",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-05-22T14:22:34+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/e1bb912ace683f76b33b209b40bb6caadbb06497"
+  },
+  {
+    "sha": "228de34c3ec6fc581b86a87cb09e960e2a58678e",
+    "message": "[game:console] A console command 'dm_pickup' to pick up an item by 'id'.\n\nExample use from Lua:\n  local game = 'require dmlab.system.game'\n  game:console('dm_pickup ' .. id)",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-05-15T16:17:32+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/228de34c3ec6fc581b86a87cb09e960e2a58678e"
+  },
+  {
+    "sha": "4ef7980d08104bf830e386da806e820c5c43e5d5",
+    "message": "[game] Add 'start_index' flag to set initial episode index.\n\nThis allows starting at epsiode indexes other than zero.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-05-21T13:35:52+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/4ef7980d08104bf830e386da806e820c5c43e5d5"
+  },
+  {
+    "sha": "6f2cbedded2c8d9de27aecbf9115c9c933575e39",
+    "message": "[python] Change Py3 module initialization to multi-phase.\n\nThis allows us to get the module's filename. This is needed when the\nmodule is packaged via PIP, since it is how we find the other DMLab\nfiles. The change also moves global state from into per-module state.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-05-21T17:06:41+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/6f2cbedded2c8d9de27aecbf9115c9c933575e39"
+  },
+  {
+    "sha": "3d2615fe21fa3abed3dee61544b17518fdd903a4",
+    "message": "[psychlab] Additional Psychlab levels.\n\nThese levels were mentioned on the blog post https://deepmind.com/blog/open-sourcing-psychlab/.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-05-10T14:13:32+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/3d2615fe21fa3abed3dee61544b17518fdd903a4"
+  },
+  {
+    "sha": "b79fead8e185e80a6cdafa1846f71120422512a0",
+    "message": "[rendering/osmesa] Change bit-depth of CPU rendering to be 24-bits.\n\nThis mitigates z-fighting on some levels when rendering on CPU.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-05-10T09:23:19+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/b79fead8e185e80a6cdafa1846f71120422512a0"
+  },
+  {
+    "sha": "e4fa287e59c2be9634587a128524ce697a0e252b",
+    "message": "[game_scripts] In HRP gallery demo, show names of pickup shapes in the language channel.",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2018-05-17T10:55:37+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/e4fa287e59c2be9634587a128524ce697a0e252b"
+  },
+  {
+    "sha": "7e35504b3bb37397888f4c0c9a0516ed99f8ada1",
+    "message": "[python] Allow level cache to be set to `None`.",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2018-05-16T08:32:10+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/7e35504b3bb37397888f4c0c9a0516ed99f8ada1"
+  },
+  {
+    "sha": "1631a2e47f352619b0a8ddf50a7833ff5294c9d2",
+    "message": "[lua] Add support for Push and Read of absl::variant.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-05-03T15:29:53+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/1631a2e47f352619b0a8ddf50a7833ff5294c9d2"
+  },
+  {
+    "sha": "ede712919d1b1d2d71894045ab255b35737c7b6e",
+    "message": "May 2018 release",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-05-15T00:33:01+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/ede712919d1b1d2d71894045ab255b35737c7b6e"
+  },
+  {
+    "sha": "427712f537061d11afe440ef359ffd6858bbcb18",
+    "message": "[DMLab-30] Release remaining two levels.\n\nPsychlab:\n\n * arbitrary_visuomotor_mapping\n * continuous_recognition",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-04-26T15:59:30+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/427712f537061d11afe440ef359ffd6858bbcb18"
+  },
+  {
+    "sha": "d964720e75a8cac36004d31ed65a05adf408d93c",
+    "message": "[python] Fix typo in pip_package/README.md",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2018-05-09T09:13:38+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/d964720e75a8cac36004d31ed65a05adf408d93c"
+  },
+  {
+    "sha": "49f69e2a36ab3b18f3b837efc70101c3167f2a59",
+    "message": "[psychlab] Update visual_search to match version used for published results.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-05-04T14:20:40+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/49f69e2a36ab3b18f3b837efc70101c3167f2a59"
+  },
+  {
+    "sha": "579e6468255215979ea42cd20790d79d038b813a",
+    "message": "[cleanup] Minor fixups.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-05-04T14:02:30+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/579e6468255215979ea42cd20790d79d038b813a"
+  },
+  {
+    "sha": "ee2dc40e8f0709abd049a71d3d3ca6d273b61a29",
+    "message": "[skybox] Allow skybox to be disabled for some levels via setting 'useSkybox=false'.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-05-04T13:58:52+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/ee2dc40e8f0709abd049a71d3d3ca6d273b61a29"
+  },
+  {
+    "sha": "1bd5ae302190a91a0255f263da0d3a4710397148",
+    "message": "[explore] Allow wall decoration customisation.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-05-04T13:57:08+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/1bd5ae302190a91a0255f263da0d3a4710397148"
+  },
+  {
+    "sha": "3b952612754278537d74c7604f69d8262903e523",
+    "message": "[datasets] Add MNIST dataset.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-05-04T13:53:41+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/3b952612754278537d74c7604f69d8262903e523"
+  },
+  {
+    "sha": "b25dbb5c26d1fba0720e4f4769061e0e5b0002d8",
+    "message": "[datasets] Allow testing of levels with missing datasets with setting 'datasetPath=dummy'.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-05-03T16:57:41+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/b25dbb5c26d1fba0720e4f4769061e0e5b0002d8"
+  },
+  {
+    "sha": "ba4300c3e346d05fcabe9204b09af99ae84fef2e",
+    "message": "[python] Relax test expectations for game_controller_test.\n\nThe original expectations were unrealistic and the test was\nunreliable.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-05-04T21:02:03+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/ba4300c3e346d05fcabe9204b09af99ae84fef2e"
+  },
+  {
+    "sha": "407c9f8693f72c3c514b70734617ad4f69f4679b",
+    "message": "[readonly-filesystem] Allow overriding of some file-system reads in Lua.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-05-03T15:29:53+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/407c9f8693f72c3c514b70734617ad4f69f4679b"
+  },
+  {
+    "sha": "3b908c95adaa19d9bce7eb63807dda1636940e4f",
+    "message": "[cleanup] Add missing copyright and license notices.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-05-04T20:49:56+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/3b908c95adaa19d9bce7eb63807dda1636940e4f"
+  },
+  {
+    "sha": "2c870df1bcb9cbc5f972d20daaad88a827b32e93",
+    "message": "[gadgets] Make more gadgets available.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-03-20T14:34:07+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/2c870df1bcb9cbc5f972d20daaad88a827b32e93"
+  },
+  {
+    "sha": "b56a31b30bd636c108aa2edb32181f3a7010cacd",
+    "message": "[dmlab_so_loader] Call LSAN's end-of-process leak checking routine before dlclose.\n\nThis has the effect of running LSAN at that point and then disabling\nafterwards. Since we expect the dlclose to happen near the end of the\nprogram life, we still retain many useful leak checks but we avoid\nconsidering unactionable \"still-reachable\" allocations from within the\nDSO to show up as leaks of the main process.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-04-23T15:36:29+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/b56a31b30bd636c108aa2edb32181f3a7010cacd"
+  },
+  {
+    "sha": "4d23a35c00f27ad3926856ccb369667f668b9f90",
+    "message": "[BUILD] Make glob patterns more precise",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-05-04T14:38:27+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/4d23a35c00f27ad3926856ccb369667f668b9f90"
+  },
+  {
+    "sha": "7698787a0bcf56be283674b97bb92a446427c23a",
+    "message": "[datasets] Add Cifar and Stimuli datasets and download instructions.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-04-26T15:57:24+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/7698787a0bcf56be283674b97bb92a446427c23a"
+  },
+  {
+    "sha": "dc8f4d5a4fcb7f5ff2c2b5879db15a5749f76b15",
+    "message": "[pickups] Allow all pickup types to choose movement type separately.\n\nPreviously, we overloaded the item's 'tag' member to describe the\nmovement type for both \"reward\" and \"goal\" objects.\n\nTo separate movement from type, pickup items need a new member: When\ncreating a new pickup, use 'moveType' to describe movement types, and\n'typeTag' for the other pickup details.\n\nThe member 'tag' aliases to 'moveType' to allow migration. Use of the\nold name is deprecated.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-04-13T11:37:12+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/dc8f4d5a4fcb7f5ff2c2b5879db15a5749f76b15"
+  },
+  {
+    "sha": "baf2adc9e4131525064ead702991c05bdc653a77",
+    "message": "[python] Support level caching from the Python API.",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2018-04-19T14:19:32+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/baf2adc9e4131525064ead702991c05bdc653a77"
+  },
+  {
+    "sha": "e4d0337c3b24f117c51d5b3c9a197de0509ac9a0",
+    "message": "[inventory] Add more detail to each player inventory.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-04-13T08:36:31+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/e4d0337c3b24f117c51d5b3c9a197de0509ac9a0"
+  },
+  {
+    "sha": "36ca2c88a76ef2db9a04417b13673d682fd37815",
+    "message": "[UI] Add cvars 'cg_drawScriptRectanglesAlways' and 'cg_drawScriptTextAlways' to enable script rendering when reducedUI or minimalUI is enabled.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-04-12T10:38:35+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/36ca2c88a76ef2db9a04417b13673d682fd37815"
+  },
+  {
+    "sha": "c35877e12f9a5c28ed3bb08fb7d1bab112f30101",
+    "message": "[pickups] Allow dynamic pickups in multiplayer games.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-04-11T17:09:17+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/c35877e12f9a5c28ed3bb08fb7d1bab112f30101"
+  },
+  {
+    "sha": "330182267eecb5af0a7bd8869fb0f55001b59ff4",
+    "message": "[docs] Change kReward to REWARD.",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2018-04-11T10:56:11+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/330182267eecb5af0a7bd8869fb0f55001b59ff4"
+  },
+  {
+    "sha": "88eb9f712ba56befd98aa1f3069643460fdfc50f",
+    "message": "[rl_api] Replace direct label in linkopt with $(location label).",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2018-04-10T14:55:09+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/88eb9f712ba56befd98aa1f3069643460fdfc50f"
+  },
+  {
+    "sha": "d091e57e2265e6ef96d090309821d3fd4be669a2",
+    "message": "[settings] Disallow 'width' or 'height' values that are not positive multiples of 4.\n\nValues that are not positive multiples of 4 cause GL errors.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-03-28T10:52:23+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/d091e57e2265e6ef96d090309821d3fd4be669a2"
+  },
+  {
+    "sha": "9775ea0faadd34135e8a2be4c98534eed0afe55e",
+    "message": "[logging] Add newline to logging messages.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-03-26T17:11:06+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/9775ea0faadd34135e8a2be4c98534eed0afe55e"
+  },
+  {
+    "sha": "51b167c26fd81056af4b3e268a5acab82f335afa",
+    "message": "[skymaze] Restricting Skymaze level generation to 100,000 distinct levels.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-03-23T11:54:18+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/51b167c26fd81056af4b3e268a5acab82f335afa"
+  },
+  {
+    "sha": "71eeb4f33db76ddad327ce292b6e9d215b09dedd",
+    "message": "[qcommon] Make bit computation well-defined by computing everything as unsigned ints.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-03-22T16:42:08+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/71eeb4f33db76ddad327ce292b6e9d215b09dedd"
+  },
+  {
+    "sha": "4805c156847dd64f50e769bb7cda4f7e64908277",
+    "message": "[image] Replace Lua code with C++ implemented 'setPattern' function.\n\nAPI changes:\n\nhrp.applyPatternAndColors(objTexture, patternTexture, color1, color2)\n\npatternTexture must now be a ByteTensor.\nobjTexture will have the alpha channel saturated to 255.\n\nhrp.getPatternTexture(patternName, width, height)\nNow returns a ByteTensor compatible with applyPatternAndColors.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-03-22T14:23:16+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/4805c156847dd64f50e769bb7cda4f7e64908277"
+  },
+  {
+    "sha": "9f882c3e7df3353a3693bcb1a69c5302c74d0025",
+    "message": "[bots] Custom bots colours.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-03-22T10:10:00+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/9f882c3e7df3353a3693bcb1a69c5302c74d0025"
+  },
+  {
+    "sha": "de9a8b27442d5a444a0562dad165cdc773cc153c",
+    "message": "[error] Better error message when calling 'start' before 'init'.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-03-20T15:59:46+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/de9a8b27442d5a444a0562dad165cdc773cc153c"
+  },
+  {
+    "sha": "52faf7444ccac5ef28c14e9d1c931c82b23365c7",
+    "message": "[bug fix] Tick environment for one extra frame to process final rewards.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-03-20T14:34:07+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/52faf7444ccac5ef28c14e9d1c931c82b23365c7"
+  },
+  {
+    "sha": "6b1613ab5e4a6e2e516fff55bd73cd9551cf9e60",
+    "message": "[observation_spec] Switch player ids to be ByteTensors.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-03-20T12:10:04+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/6b1613ab5e4a6e2e516fff55bd73cd9551cf9e60"
+  },
+  {
+    "sha": "760f61ce1a5b6908215fbde1e28854cbe5da6872",
+    "message": "[cleanup] Fix minor white-space and clang-tidy issues.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-03-19T16:00:53+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/760f61ce1a5b6908215fbde1e28854cbe5da6872"
+  },
+  {
+    "sha": "d2f34b5818d35c0b96a4c64169016561e467ddf8",
+    "message": "[api:newClientInfo] New Lua API callback allowing multiplayer clients to intercept when players are loading.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-03-19T15:43:16+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/d2f34b5818d35c0b96a4c64169016561e467ddf8"
+  },
+  {
+    "sha": "f0080be13ae657fe00bd295474892390162125bc",
+    "message": "[lua::Class] Add ability to read an array of classes.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-03-19T09:01:57+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/f0080be13ae657fe00bd295474892390162125bc"
+  },
+  {
+    "sha": "ec16e8073a3566324948d9041bf5568e8017454d",
+    "message": "[color] Add 'rgbToHsl' function.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-03-16T14:58:00+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/ec16e8073a3566324948d9041bf5568e8017454d"
+  },
+  {
+    "sha": "075377c3142ec35a265c90f1d7e18b3173e24fc9",
+    "message": "[image] Add 'setHue' function.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-03-16T12:10:07+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/075377c3142ec35a265c90f1d7e18b3173e24fc9"
+  },
+  {
+    "sha": "593e8823437f95d2d3d0974fbb3068b80a54af64",
+    "message": "[gadget] Enable gadget switching for all levels.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-03-15T14:09:49+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/593e8823437f95d2d3d0974fbb3068b80a54af64"
+  },
+  {
+    "sha": "af914c8fce9a9c5315a0c91c1f33ac3405ec4d29",
+    "message": "[modifyControls] Increase flexibility on return types. Allow returning nil and partial table.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-03-15T12:54:28+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/af914c8fce9a9c5315a0c91c1f33ac3405ec4d29"
+  },
+  {
+    "sha": "87b3668cc037eff22fc167f247fd081ee8706b5f",
+    "message": "[tutorial] Extend sections information within minimal_level_tutorial.md.",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2018-03-15T11:33:36+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/87b3668cc037eff22fc167f247fd081ee8706b5f"
+  },
+  {
+    "sha": "1f283523a881006ea8a3e7df8cb8b5972cdaf30d",
+    "message": "[networking] Switch networking code to IPv6.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-03-14T15:35:40+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/1f283523a881006ea8a3e7df8cb8b5972cdaf30d"
+  },
+  {
+    "sha": "99f66173f27a52037ad721d77a154ad964376356",
+    "message": "[lua] A sorted-key iterator.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-03-14T14:22:07+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/99f66173f27a52037ad721d77a154ad964376356"
+  },
+  {
+    "sha": "7aea98c6309408928a9407ec4b14c89b85a118ce",
+    "message": "[model_generation] Fix erroneous dependency on dictionary order.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-03-14T10:42:41+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/7aea98c6309408928a9407ec4b14c89b85a118ce"
+  },
+  {
+    "sha": "d266a4cd26af94b0a64533dd201422fcceb44cc8",
+    "message": "[bug fix, psychlab] Fix typo in require statement.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-03-14T09:37:28+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/d266a4cd26af94b0a64533dd201422fcceb44cc8"
+  },
+  {
+    "sha": "b3fabce38dcc96e19bcc98d8e13cf38cdf9d8721",
+    "message": "[lua] Fix erroneous dependency on key iteration order,",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-03-14T09:30:55+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/b3fabce38dcc96e19bcc98d8e13cf38cdf9d8721"
+  },
+  {
+    "sha": "9fb860a1626b24e3777e7c35f9fd1804a0111ac7",
+    "message": "[game] Allow team colors to be customisable.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-03-13T16:40:40+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/9fb860a1626b24e3777e7c35f9fd1804a0111ac7"
+  },
+  {
+    "sha": "05916a717d8c098ea25763b109e903ca9e805ed1",
+    "message": "[lua] Use StackResetter instead of explicitly popping Lua stack.\n\nThis will prevent future bugs where the stack is not popped correctly during an early exit.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-03-13T10:50:58+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/05916a717d8c098ea25763b109e903ca9e805ed1"
+  },
+  {
+    "sha": "44d2b12fd0fb4b81ad75ce0d48e0f23357dbb840",
+    "message": "[obervation_spec] Add interleaved variants of debug cameras.",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2018-03-12T14:53:31+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/44d2b12fd0fb4b81ad75ce0d48e0f23357dbb840"
+  },
+  {
+    "sha": "6cf761969c953ee0c27603d835fbe9cafa65a72d",
+    "message": "[tensor] Add 'clamp' to tensor operations.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-03-09T15:23:52+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/6cf761969c953ee0c27603d835fbe9cafa65a72d"
+  },
+  {
+    "sha": "f2274786b6dd6b6dd3013008fe46a8656f337b92",
+    "message": "[bug fix, image.scale] Honour tensor offset for reading pixels.\n\nThe offset was previously ignored erroneously.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-03-09T15:18:08+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/f2274786b6dd6b6dd3013008fe46a8656f337b92"
+  },
+  {
+    "sha": "7efa590c9383e16d4f906f244a5de1d671eab7c4",
+    "message": "[skins] Switch default skin to 'crash'.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-03-08T19:06:55+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/7efa590c9383e16d4f906f244a5de1d671eab7c4"
+  },
+  {
+    "sha": "ce1bbcc1c6cef4f1901a250c2b8e5f9e0c3b3cd0",
+    "message": "[common/colors] Allow hsvToRgb default saturation and value.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-03-08T16:56:38+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/ce1bbcc1c6cef4f1901a250c2b8e5f9e0c3b3cd0"
+  },
+  {
+    "sha": "06205bffefa84918e44edaac490d10e6f3f4da44",
+    "message": "[game:console] Allow arbitrary Quake 3 console commands to be issued from Lua.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-03-08T11:25:47+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/06205bffefa84918e44edaac490d10e6f3f4da44"
+  },
+  {
+    "sha": "0d8e67862314fcdc773e4fd80677e874c63c0fad",
+    "message": "[game:renderCustomView] Render with top-left as the origin.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-03-07T16:41:24+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/0d8e67862314fcdc773e4fd80677e874c63c0fad"
+  },
+  {
+    "sha": "2f20d26d236df3256e1791302d50d90344b5bc3a",
+    "message": "[game:renderCustomView] Set rendering time. (Don't rely on CG_DrawActiveFrame setting cg.refdef.time.)",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-04-25T14:34:56+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/2f20d26d236df3256e1791302d50d90344b5bc3a"
+  },
+  {
+    "sha": "6e6b5b500550e4443bad74cb410f41474cb28364",
+    "message": "[custom actions] Add ability to specify custom actions.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-03-07T15:38:50+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/6e6b5b500550e4443bad74cb410f41474cb28364"
+  },
+  {
+    "sha": "ed55115042350f8a873dfe3034f8e8d992f900ba",
+    "message": "[lua] Add facility to reset the Lua stack to the original position automatically.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-03-06T18:23:20+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/ed55115042350f8a873dfe3034f8e8d992f900ba"
+  },
+  {
+    "sha": "013fae5b86432bccb2b7e944968b2ed87627bc01",
+    "message": "[tests] Update game controller so it throws, when a path is blocked or an episode has finished.",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2018-03-06T14:21:41+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/013fae5b86432bccb2b7e944968b2ed87627bc01"
+  },
+  {
+    "sha": "48673c1479ca39672c7bc1b8513b636329bdd699",
+    "message": "[error] Add error message for supplying mutually exclusive record/demo flag.",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2018-03-05T17:47:18+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/48673c1479ca39672c7bc1b8513b636329bdd699"
+  },
+  {
+    "sha": "42d8756ce58fbaa3b726bc9b6ecb531ed7c4dbcb",
+    "message": "[context] Allow player model to be overridden via 'playerModel' callback.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-03-02T14:46:39+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/42d8756ce58fbaa3b726bc9b6ecb531ed7c4dbcb"
+  },
+  {
+    "sha": "50e10d66e7e2de84e35063cf5778882eb6e0bbf6",
+    "message": "[game:addScore] Make playerId optional and 1 indexed. (This now matches other uses of playerId.) Warn when playerId of 0 is used.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-02-27T14:55:32+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/50e10d66e7e2de84e35063cf5778882eb6e0bbf6"
+  },
+  {
+    "sha": "84c0d2dc7ae72e882ed489a584834555e9034320",
+    "message": "Make reward and reward2 more consistent\n\nCounting, MultiCount, and Ordered reward controllers all used these fields differently.\n\nOrdered had reversed semantics: treating desc.reward as a penalty and desc.reward2 as a reward. This quasi-standardizes them such that desc.reward is always a reward, while desc.reward2 is an auxiliary value - sometimes penalty, sometimes bonus.",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2018-03-02T12:03:22+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/84c0d2dc7ae72e882ed489a584834555e9034320"
+  },
+  {
+    "sha": "f4c6c91e1650a658fe561fe4996c04e03ac9a5cd",
+    "message": "[shaders] Add shaders for each player skin.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-03-02T11:00:16+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/f4c6c91e1650a658fe561fe4996c04e03ac9a5cd"
+  },
+  {
+    "sha": "176cfbf362995c84a6252b4e433d8be1661c60b4",
+    "message": "[record] Change 'move_file' to return true on success and false on failure.",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2018-03-01T14:24:17+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/176cfbf362995c84a6252b4e433d8be1661c60b4"
+  },
+  {
+    "sha": "7bd76076a6bbb9a41ce85102f3e20b2862849f1a",
+    "message": "[lua] Add support for absl::string_view to lua::Push and lua::Read.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-03-01T10:00:51+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/7bd76076a6bbb9a41ce85102f3e20b2862849f1a"
+  },
+  {
+    "sha": "1cc3dc77702d52a443e75cff48ad63f76894dcda",
+    "message": "[docs] Correct link target location.",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2018-02-27T16:25:31+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/1cc3dc77702d52a443e75cff48ad63f76894dcda"
+  },
+  {
+    "sha": "4cc407d0652e60bc6c3f33b44fc7ac9428b55d6b",
+    "message": "[bug fix] Fix playerId and otherPlayerId out by one errors in 'game_rewards.lua'.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-02-27T12:14:08+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/4cc407d0652e60bc6c3f33b44fc7ac9428b55d6b"
+  },
+  {
+    "sha": "e7f1aab8fa6af25362e56e4584262ebeb41bd100",
+    "message": "[tests] Speed up narrow AI tests by not requesting RGB observations.",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2018-02-26T14:31:19+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/e7f1aab8fa6af25362e56e4584262ebeb41bd100"
+  },
+  {
+    "sha": "8adb42a7a3c2a93352f7e05b35fa6c12f3204f79",
+    "message": "[lua] Update Lua libraries to use the ReadResult return values from lua::Read.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-02-23T16:41:14+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/8adb42a7a3c2a93352f7e05b35fa6c12f3204f79"
+  },
+  {
+    "sha": "3396fbd3502ccbff68bf2bf30945326add348d0b",
+    "message": "[Context] Better type checking when using lua::Read.\n\nWe will now detect some cases where a value was passed from Lua but has the wrong type, as opposed to conflating that with the case where no value was passed.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-02-23T16:22:04+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/3396fbd3502ccbff68bf2bf30945326add348d0b"
+  },
+  {
+    "sha": "766b18dad57d5bae97a094d414006cb597a8bd7f",
+    "message": "[lua] Change the return type of \"Read*\".\n\nChanged return type from \"bool\" (where \"false\" meant either \"not found\" or \"wrong type\") to a new status type \"ReadResult\" that distinguishes the failure cases.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-02-23T15:30:16+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/766b18dad57d5bae97a094d414006cb597a8bd7f"
+  },
+  {
+    "sha": "d1b2d7fa8fca68efdec0de5c4f53572c69ce0aa3",
+    "message": "[load_level_test] Better error messages when levels fail to run.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-02-23T13:25:31+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/d1b2d7fa8fca68efdec0de5c4f53572c69ce0aa3"
+  },
+  {
+    "sha": "ee5ef802501cfd8b6bacfc35ae96b273e0c140b3",
+    "message": "[themes] Keyword arg 'theme' must be a table when passed to makeMap.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-02-22T14:33:14+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/ee5ef802501cfd8b6bacfc35ae96b273e0c140b3"
+  },
+  {
+    "sha": "7b02ec7ea3ae5cc3c699c7253c49a5439a3fea0f",
+    "message": "[point_and_click] Allow widgets to clip edge of screen.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-02-22T11:01:46+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/7b02ec7ea3ae5cc3c699c7253c49a5439a3fea0f"
+  },
+  {
+    "sha": "eeaa835a9e2803544975c10e760b30fd10420d10",
+    "message": "[error] Better error messages when creating mazes from strings.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-02-22T08:36:32+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/eeaa835a9e2803544975c10e760b30fd10420d10"
+  },
+  {
+    "sha": "7b998c2e928793c3fb771febda527fb871736eba",
+    "message": "[point_and_click] Allow widget placement to be a combination of absolute and relative coordinates. (Storage is now in absolute.)",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-02-21T16:42:48+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/7b998c2e928793c3fb771febda527fb871736eba"
+  },
+  {
+    "sha": "cefbf88ec517e7d9454ad33a5033d197c43f8cf1",
+    "message": "[tests] Simplify/optimize narrow agent scripting tools.",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2018-02-21T12:01:13+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/cefbf88ec517e7d9454ad33a5033d197c43f8cf1"
+  },
+  {
+    "sha": "ddc7064ddd1915f5a478c044e02d2b3e08c39bf8",
+    "message": "[context] Don't add level_directory if level_directory is an empty string.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-02-21T10:58:29+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/ddc7064ddd1915f5a478c044e02d2b3e08c39bf8"
+  },
+  {
+    "sha": "e2b1f4ba4abeabfdef562b492e9fd68cbb3c447b",
+    "message": "[game] Add smoothed player info.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-02-19T14:26:00+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/e2b1f4ba4abeabfdef562b492e9fd68cbb3c447b"
+  },
+  {
+    "sha": "c547d196d753ec7218e334cf0407199d61937670",
+    "message": "[util] Add mathematical smoothing functions.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-02-19T12:25:24+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/c547d196d753ec7218e334cf0407199d61937670"
+  },
+  {
+    "sha": "bc52d39c287993904838d2b4f80a03f55804f282",
+    "message": "[game] Add 'eyePos': a more accurate eye position of the player.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-02-16T16:06:43+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/bc52d39c287993904838d2b4f80a03f55804f282"
+  },
+  {
+    "sha": "0e418f2d09c2ba18d25693a5e31fc40fe974959b",
+    "message": "[psychlab] Add schema field to psychlab events so that levels can be distinguished.",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2018-02-16T15:04:16+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/0e418f2d09c2ba18d25693a5e31fc40fe974959b"
+  },
+  {
+    "sha": "1946c461876be6bfd2ba93194ec48e5e85e5805f",
+    "message": "[image] Add a Lua API to load PNGs from file contents.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-02-16T14:34:03+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/1946c461876be6bfd2ba93194ec48e5e85e5805f"
+  },
+  {
+    "sha": "4ddfda6c8c3f8bc442488de0c56adeddec6baf9a",
+    "message": "[game] Allow setting FPS from command-line.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-02-15T15:26:08+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/4ddfda6c8c3f8bc442488de0c56adeddec6baf9a"
+  },
+  {
+    "sha": "b6baec64263cf2b3829dd42b3209bd43d93c6af1",
+    "message": "[observation_spec] Add support for BGR_INTERLEAVED and BGRD_INTERLEAVED observation formats.",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2018-02-15T09:57:53+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/b6baec64263cf2b3829dd42b3209bd43d93c6af1"
+  },
+  {
+    "sha": "eb218e972149f8034ec9457d43591b4a3deb57dc",
+    "message": "[rename] INTERLACED -> INTERLEAVED\n\nRenamed RGB_INTERLACED and RGBD_INTERLACED, to RGB_INTERLEAVED and RGBD_INTERLEAVED.\nThe old observation formats will still be supported but with a deprecation notice.",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2018-02-13T11:03:51+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/eb218e972149f8034ec9457d43591b4a3deb57dc"
+  },
+  {
+    "sha": "24e4e6831e6083a70580fd6d64b19b8f9c0ecbb4",
+    "message": "[ctf] Modify ctf theme.\n\n* Yellow corridors.\n* Base walls colors not too similar to agents.\n* Empty rooms gray.",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2018-02-13T11:07:04+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/24e4e6831e6083a70580fd6d64b19b8f9c0ecbb4"
+  },
+  {
+    "sha": "027bbe16bdd1de7251ed8650dc9c70444437a345",
+    "message": "[timeout] Allow timeout decorator to be disabled by passing episodeLengthSeconds=false.",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2018-02-14T15:05:23+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/027bbe16bdd1de7251ed8650dc9c70444437a345"
+  },
+  {
+    "sha": "5f3f097d11bd9e352a86f6df7aa580491d4b45e5",
+    "message": "[observation_spec] TEAM.SCORE obs shape is always 2 (not dynamic)",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2018-02-13T11:30:59+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/5f3f097d11bd9e352a86f6df7aa580491d4b45e5"
+  },
+  {
+    "sha": "41ca916d37bd4c9c86aa9f847f76ee212d21e070",
+    "message": "[example] Add Python environment interaction examples.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-04-24T10:22:02+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/41ca916d37bd4c9c86aa9f847f76ee212d21e070"
+  },
+  {
+    "sha": "30408016e6ff5034ecbaae27a9bf21bbfd0bcebc",
+    "message": "[maze_generation] Make maxRooms an optional argument.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-04-24T10:18:19+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/30408016e6ff5034ecbaae27a9bf21bbfd0bcebc"
+  },
+  {
+    "sha": "fd1597430d3adec5bdaae58359b33e0672789de1",
+    "message": "[tests] Testing the diversty of generated mazes.\n\nTesting the distribution of random mazes for two different mixer seeds, in the process validating the amount of overlaps remains below a 1% threshold.",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2018-02-12T10:49:13+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/fd1597430d3adec5bdaae58359b33e0672789de1"
+  },
+  {
+    "sha": "d817a04478488cb304e63c3c14b1e949ac805a1c",
+    "message": "[setting] Add 'mixerSeed' setting to enable spliting seed space between training and test runs.\n\nAdded a new setting for DMLab so that seeds for training and test runs are separate. This happens internally (using full 64 bit seeds instead of the 32 bit ones exposed by the environment API). This prevents any unnecessary folding due to training.",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2018-02-11T21:51:28+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/d817a04478488cb304e63c3c14b1e949ac805a1c"
+  },
+  {
+    "sha": "91549426c93487ed9ddac141ddc203f53c53457e",
+    "message": "[rendering] Render game upside-down to optimise pixel reading order.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-04-23T16:58:29+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/91549426c93487ed9ddac141ddc203f53c53457e"
+  },
+  {
+    "sha": "9d8a490fe64e7831d509633f14a89a9e9d3000e8",
+    "message": "[human_recognisable_pickups] Refactor human recognisable pickups to allow dynamic spawning.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-04-23T16:37:37+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/9d8a490fe64e7831d509633f14a89a9e9d3000e8"
+  },
+  {
+    "sha": "53fbc44f2ea51127d6adadc746650e4ec0832182",
+    "message": "[tests] Add testing to demo levels.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-02-09T14:51:09+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/53fbc44f2ea51127d6adadc746650e4ec0832182"
+  },
+  {
+    "sha": "3cbe684a2b1581b1b6bfc02fe6a404fc2ce898df",
+    "message": "[language] Add hasEpisodeFinished callback.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-04-23T16:22:41+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/3cbe684a2b1581b1b6bfc02fe6a404fc2ce898df"
+  },
+  {
+    "sha": "a185a71644018e85d940e9b7763e22f3e98f567e",
+    "message": "[docs] Minimal level creation tutorial\n\nWalks through boilerplate, fixed map, timeouts, and spawning goal/reward objects.",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2018-02-09T12:37:18+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/a185a71644018e85d940e9b7763e22f3e98f567e"
+  },
+  {
+    "sha": "1a2821930213c6c21ea8cc56af092ca3b6e1f2eb",
+    "message": "[settings] Allow user to specify 'levelDirectory' via settings.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-02-08T15:21:44+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/1a2821930213c6c21ea8cc56af092ca3b6e1f2eb"
+  },
+  {
+    "sha": "dd867af2beabeec8083d96615bcd83a0289e14c6",
+    "message": "[pickups] Add the ability to spawn pickups dynamically at arbitrary locations.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-04-23T13:47:10+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/dd867af2beabeec8083d96615bcd83a0289e14c6"
+  },
+  {
+    "sha": "82e86060dceb221d561cba9dd07d9a714771cc91",
+    "message": "[assets] Move .map files into assets/maps/src and .bsp filess into\nassets/maps/built.\n\nThis change adds further pre-built maps, removing the need for the :map_assets build step.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-04-23T11:35:33+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/82e86060dceb221d561cba9dd07d9a714771cc91"
+  },
+  {
+    "sha": "560a0b7ecf58ffe53e262588bc6c3bcc51db4613",
+    "message": "[WORKSPACE] Update upstream sources and add mirror download locations",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-05-01T13:29:06+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/560a0b7ecf58ffe53e262588bc6c3bcc51db4613"
+  },
+  {
+    "sha": "467f2de3a5c495e0c879023b73fe9ed2a86bc69c",
+    "message": "[dmlab_connect, egl_glimp] Unload graphics-related modules when the environment is destroyed.\n\nIn simply-linked applications, the graphics modules merely leave \"still reachable\" allocations behind. But when we load and unload the engine via the DSO loader, those allocations become actual leaks, so there is some value in minimizing them.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-04-18T13:28:37+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/467f2de3a5c495e0c879023b73fe9ed2a86bc69c"
+  },
+  {
+    "sha": "4ab113d7610af8e77094c3cfa7d6935e3745a5c3",
+    "message": "[third_party/GL] Add an API to unload all dynamic EGL resources",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-02-19T15:50:04+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/4ab113d7610af8e77094c3cfa7d6935e3745a5c3"
+  },
+  {
+    "sha": "d46c949344a2cccdbc2ecb49c65b5a55e3ac8b56",
+    "message": "[third_party/GL] Rename EGL_headers_sys to EGL_headers",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2018-04-17T18:26:08+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/d46c949344a2cccdbc2ecb49c65b5a55e3ac8b56"
+  },
+  {
+    "sha": "3fd858265813bc3475df27a60b2705649b131e2d",
+    "message": "[dmlab_module_test, docs] Modify Python test to work in both Python 2.7 and Python 3.\n\nAlso add an optional new dependency on the \"six\" package that is now\nused by this test. The remainder of DMLab is still usable without this\npackage.\n\nUpdate documentation to point out the experimental Py3 support.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-04-06T15:42:18+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/3fd858265813bc3475df27a60b2705649b131e2d"
+  },
+  {
+    "sha": "8caccaf2f032c9d5c34aaa39852f4642f314b027",
+    "message": "[dmlab_module] Change all strings to be exposed as native \"str\" types in both Py2 and Py3.\n\nA consequence of this change is that under Python 3, string\nobservations are now treated as UTF-8, which imposes restrictions on\nuser level scripts and may incur a (small?) runtime performance hit\nwhen large amounts of string data are exchanged with the environment.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-04-06T11:41:07+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/8caccaf2f032c9d5c34aaa39852f4642f314b027"
+  },
+  {
+    "sha": "b01c3d62b92fdfe6d3bdb26a4c2ec25d803504bd",
+    "message": "[dmlab_module] Rudimentary Python 3 support.\n\nWith this change, dmlab_module.c should compile with both Python 2.7 and Python 3.\nFor now, strings in Python 3 are treated as bytes (not unicode strings).",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-04-04T21:46:15+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/b01c3d62b92fdfe6d3bdb26a4c2ec25d803504bd"
+  },
+  {
+    "sha": "ed1b8918c1561ff552f6ec42a5c1ef5141de183e",
+    "message": "[WORKSPACE] Update SHA256 hash for jpegsrc.v9c.tar.gz again.\n\nI don't know why the upstream archive appears to have been\nrepublished. I would welcome any information, e.g. a copy of\nthe old version for diffing.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-04-04T13:09:44+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/ed1b8918c1561ff552f6ec42a5c1ef5141de183e"
+  },
+  {
+    "sha": "c5cd6feb218c3f1e22c9bf8d561e64301c5779ad",
+    "message": "[qcommon, botlib] Use standard offsetof macro",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-02-23T14:32:11+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/c5cd6feb218c3f1e22c9bf8d561e64301c5779ad"
+  },
+  {
+    "sha": "e64373d312faba1be6b61afc5bb8b8b2ea305ca6",
+    "message": "[q3map2] Avoid division by zero",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-02-23T14:18:00+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/e64373d312faba1be6b61afc5bb8b8b2ea305ca6"
+  },
+  {
+    "sha": "2f71cb9e33e1e646124662296aefa8df17be8241",
+    "message": "[recording/playback] Add error messages for demo recording and playback.",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2018-02-19T19:50:14+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/2f71cb9e33e1e646124662296aefa8df17be8241"
+  },
+  {
+    "sha": "b0aec589973cb507fdc373dfd41f1e9b09a2fbd5",
+    "message": "[dmlab.system.game] Better error messages when calling Lua API function 'game:loadFileToString'.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-02-16T15:34:12+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/b0aec589973cb507fdc373dfd41f1e9b09a2fbd5"
+  },
+  {
+    "sha": "be3ec962e3d4900792110933b1266bc21a5df90b",
+    "message": "Minor cosmetic improvements",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-02-20T18:07:59+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/be3ec962e3d4900792110933b1266bc21a5df90b"
+  },
+  {
+    "sha": "1fa7fd4ea2ba33e28bb082b44fd10397b9b8df98",
+    "message": "[game] Print each \"double\" value from event (not just the first one repeatedly)",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-02-15T15:42:16+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/1fa7fd4ea2ba33e28bb082b44fd10397b9b8df98"
+  },
+  {
+    "sha": "68c3dd350cb867045ba6df707386907f7e3441dc",
+    "message": "[tensor] Fixed bug in assignment of one non-contiguous tensor to another.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-02-20T16:55:45+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/68c3dd350cb867045ba6df707386907f7e3441dc"
+  },
+  {
+    "sha": "69ecf28344d616ba3bdd0bcc82ac2c8db7225c1d",
+    "message": "[ioq3] Add a mechanism to free global dynamic allocations.\n\nThis allows us to reduce the memory leaked by loading DMLab environments through the DSO loader.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-02-08T00:21:44+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/69ecf28344d616ba3bdd0bcc82ac2c8db7225c1d"
+  },
+  {
+    "sha": "0c9abf4bd12ad170cbbf5b739ba41af29b71072d",
+    "message": "[lua] Fix various misspelled identifiers",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-02-08T14:22:30+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/0c9abf4bd12ad170cbbf5b739ba41af29b71072d"
+  },
+  {
+    "sha": "dc37de95b00f2e9bb30fc2e0b38df0734427506f",
+    "message": "[ioq3] Backport proper \"dummy cluster 0 access\" bugfix from upstream.\n\nThis reverts the earlier bug fix from bc3a4dcf9e4b460537b61220b5a2f88dbe786d49.\n\nThe upstream fix was committed in https://github.com/ioquake/ioq3/commit/fc16ac6bd2d05cba8a2d057994b097e95bae28a0.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-02-07T21:14:48+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/dc37de95b00f2e9bb30fc2e0b38df0734427506f"
+  },
+  {
+    "sha": "fead53ce1610b290e90a09d51371a2a7768572c9",
+    "message": "[docs] Update release notes for post-release moving head",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-02-08T12:45:15+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/fead53ce1610b290e90a09d51371a2a7768572c9"
+  },
+  {
+    "sha": "02cb8127c45cdcde87ea3009382ff92c5ab0059f",
+    "message": "February 2018 release",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-02-07T16:17:16+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/02cb8127c45cdcde87ea3009382ff92c5ab0059f"
+  },
+  {
+    "sha": "4aefea187829b2743f1fb253b42aa22f15a10a9e",
+    "message": "[levels] Release DMLab-30 levels.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-02-07T13:04:25+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/4aefea187829b2743f1fb253b42aa22f15a10a9e"
+  },
+  {
+    "sha": "d24f8672d3f79dd77e797f887359116498d9389b",
+    "message": "[docs] Add missing image for main README",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-02-07T15:24:35+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/d24f8672d3f79dd77e797f887359116498d9389b"
+  },
+  {
+    "sha": "3b6a5350c94e4eb2d77bc63d443482e756038cc7",
+    "message": "[testing] Add missing context release",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-02-07T01:18:53+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/3b6a5350c94e4eb2d77bc63d443482e756038cc7"
+  },
+  {
+    "sha": "23717c76186a7dbc3dc3d178869f66dd5d078220",
+    "message": "[ioq3] Remove unused serialization code (from upstream).",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-02-05T23:51:03+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/23717c76186a7dbc3dc3d178869f66dd5d078220"
+  },
+  {
+    "sha": "44f0c93003df3739e611baad0cf9990ff2a1f6a3",
+    "message": "[recording] A facilty to record and play back demos.\n\nDemo playback may or may not be useful, as many functions are not\ncalled during playback.\n\nThe random agent is amended to allow recording and playback.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-02-05T23:17:45+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/44f0c93003df3739e611baad0cf9990ff2a1f6a3"
+  },
+  {
+    "sha": "cb19ed8974f622848003f6a46bda8de18acce32a",
+    "message": "[tests] Add tools for testing level machanics.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-02-05T23:26:18+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/cb19ed8974f622848003f6a46bda8de18acce32a"
+  },
+  {
+    "sha": "979ab78fccc512f645a154abccfcd3894592fa50",
+    "message": "[levels] Increase internal buffer sizes to support higher entity and item counts.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-02-05T21:40:09+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/979ab78fccc512f645a154abccfcd3894592fa50"
+  },
+  {
+    "sha": "ad147a131e0e31f5b9d479da15229bdec354934c",
+    "message": "[maze_generation] Add Lua functions to count entity or variation characters.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-02-05T21:23:11+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/ad147a131e0e31f5b9d479da15229bdec354934c"
+  },
+  {
+    "sha": "90edf2d691524af2cb0fae534e22b63b56b5db7d",
+    "message": "[playerInfo] Add whether the player has teleported to player info.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-02-01T15:47:17+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/90edf2d691524af2cb0fae534e22b63b56b5db7d"
+  },
+  {
+    "sha": "54604d44dac9b16ce280ec3e0a960b8e3c9ac5ef",
+    "message": "[Rendering] Add settings to disable parts of the UI.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-02-05T21:30:06+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/54604d44dac9b16ce280ec3e0a960b8e3c9ac5ef"
+  },
+  {
+    "sha": "0d289419b8b499474c8c01daf616e4ab8bbac9d1",
+    "message": "[docs] Update RELEASE_NOTES to describe recent changes",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-02-05T22:06:17+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/0d289419b8b499474c8c01daf616e4ab8bbac9d1"
+  },
+  {
+    "sha": "454ffb34a928ffbe730abfafe62b5ff4d7e40a71",
+    "message": "[game_scripts] Enable testing of all game_script levels.\n\nAlso move lt_factory.lua to lasertag/factory.lua and update references.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-02-05T20:54:33+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/454ffb34a928ffbe730abfafe62b5ff4d7e40a71"
+  },
+  {
+    "sha": "0a0638c24b0340516725a21da7d40bb4f31d1def",
+    "message": "[Python] Add 'pip' install module.",
+    "author": "charlesbeattie",
+    "committer": "charlesbeattie",
+    "date": "2018-01-29T15:46:37+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/0a0638c24b0340516725a21da7d40bb4f31d1def"
+  },
+  {
+    "sha": "3814814131b62b16cdda4a66d6f0c662a0de6d79",
+    "message": "[python/random_agent] Switch default level_script from demo_map to empty_room_test",
+    "author": "charlesbeattie",
+    "committer": "charlesbeattie",
+    "date": "2018-02-05T17:48:43+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/3814814131b62b16cdda4a66d6f0c662a0de6d79"
+  },
+  {
+    "sha": "90caa7f2c5c098ce7544db248737959197fb959d",
+    "message": "[testing] Report error details for failures in load_level_test.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-02-05T14:49:14+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/90caa7f2c5c098ce7544db248737959197fb959d"
+  },
+  {
+    "sha": "cdace33a537556d1ef7cbffbd1c51522f0dab887",
+    "message": "[build.md] Update Python test location",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-02-05T14:52:18+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/cdace33a537556d1ef7cbffbd1c51522f0dab887"
+  },
+  {
+    "sha": "832c50ee2a80b8b1e4a15fd60d1f8c1b7774c8ea",
+    "message": "[bug fix] Fix off-by-one error in R_MovePatchSurfacesToHunk.\n\nThis error was introduced in c908050003bf74ba9ac8e4611ba2c97f01f33386\nwhen srfGridMesh_s was changed to have a flexible array member, and\nthis dependent size computation wasn't updated.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-31T17:15:45+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/832c50ee2a80b8b1e4a15fd60d1f8c1b7774c8ea"
+  },
+  {
+    "sha": "9bcae7086bfe72ee74030703f5c89eb9155cc7ea",
+    "message": "[bug fix] Fix out-of-bounds access of source array.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-31T10:36:14+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/9bcae7086bfe72ee74030703f5c89eb9155cc7ea"
+  },
+  {
+    "sha": "62fa50ad4302e941829a9c359e3b87ba22f25084",
+    "message": "Simplify pointer casts.\n\nFunction pointers of all types can be converted to one another, and roundtripping results in the original value. So we can write the cast directly, rather than type-punning the containing variable.\n\n(This situation is different from Posix's dlopen, which returns an *object* pointer and requires some amount of type punning.)",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-01-29T11:28:28+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/62fa50ad4302e941829a9c359e3b87ba22f25084"
+  },
+  {
+    "sha": "f2990c3d8ce7730e13f69d284286daba65975637",
+    "message": "[ioq3] Update ioq3 from upstream",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-01-29T14:56:05+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/f2990c3d8ce7730e13f69d284286daba65975637"
+  },
+  {
+    "sha": "f2467d3eca5b0002dee138e3659e7fb32b548f2b",
+    "message": "[ioq3] Some trivial upstream changes, e.g. identifier renames, more spelling corrections",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-01-27T23:46:43+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/f2467d3eca5b0002dee138e3659e7fb32b548f2b"
+  },
+  {
+    "sha": "6d0e009abe6d46d2c18473267c492c8b87a94098",
+    "message": "[ioq3] Fix memory errors in LCC (from upstream)",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-01-26T17:59:13+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/6d0e009abe6d46d2c18473267c492c8b87a94098"
+  },
+  {
+    "sha": "d7cda2397989ac9f11807142fb10b067f4f9344f",
+    "message": "[game_scripts] Add basic documentation for human_recognisable_pickups.create.",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2018-01-26T17:06:41+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/d7cda2397989ac9f11807142fb10b067f4f9344f"
+  },
+  {
+    "sha": "fed1fab1b7a0a22e3bf9c360108e89ff2aa13911",
+    "message": "[travis] Remove obsolete config setting",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-01-26T17:33:31+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/fed1fab1b7a0a22e3bf9c360108e89ff2aa13911"
+  },
+  {
+    "sha": "f81875c056cebb966d53e2b5b8065dbd38063ce8",
+    "message": "[ioq3] Synchronise local changes that were upstreamed slightly differently",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-01-26T17:14:04+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/f81875c056cebb966d53e2b5b8065dbd38063ce8"
+  },
+  {
+    "sha": "da23549e4f28be76fab961ca080547454711e323",
+    "message": "[ioq3] Update ioq3 from upstream: spelling and whitespace changes only",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-01-26T16:51:36+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/da23549e4f28be76fab961ca080547454711e323"
+  },
+  {
+    "sha": "a7a58bf01f587ffe158564fcdf37c9d7e6f27120",
+    "message": "January 2018 release",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-01-26T13:51:45+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/a7a58bf01f587ffe158564fcdf37c9d7e6f27120"
+  },
+  {
+    "sha": "88d45a237e2d8e84ff64ebf46a15df338d2738d9",
+    "message": "[WORKSPACE] Update SHA256 hash for jpegsrc.v9c.tar.gz. The upstream\narchive appears to have been republished to fix a typo.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-01-26T14:15:45+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/88d45a237e2d8e84ff64ebf46a15df338d2738d9"
+  },
+  {
+    "sha": "bf0d6a658368ddda296afb453a1f9e3830534770",
+    "message": "[levels] New platform: Psychlab",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-26T10:09:12+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/bf0d6a658368ddda296afb453a1f9e3830534770"
+  },
+  {
+    "sha": "58644235c9b1a5e0f81a5a83e2c8875362659e93",
+    "message": "[docs] Update RELEASE_NOTES to describe new features and recent changes",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-26T11:42:06+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/58644235c9b1a5e0f81a5a83e2c8875362659e93"
+  },
+  {
+    "sha": "a0f1402027525825492600f78bc5708c1458d0e4",
+    "message": "[docs] Rearrange files, and add documentation of new features.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-25T18:31:38+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/a0f1402027525825492600f78bc5708c1458d0e4"
+  },
+  {
+    "sha": "831e2576b941bb20ba5a19be44a2d10edea1a277",
+    "message": "[bug fix] 'api:rewardOverride' should give Lua-indexed player IDs.\n\nPreviously it was returning zero-indexed IDs.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-26T10:04:19+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/831e2576b941bb20ba5a19be44a2d10edea1a277"
+  },
+  {
+    "sha": "ff232ebff0adc73d6f90e520447fe42b8d83b2c7",
+    "message": "[README.md] Note that some tests require at least NumPy 1.8",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-01-25T17:55:36+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/ff232ebff0adc73d6f90e520447fe42b8d83b2c7"
+  },
+  {
+    "sha": "77e63b241aaf1e6736abf47ffd79afecdb5dc20f",
+    "message": "[tests] Add per level tests for all root levels.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-25T12:35:09+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/77e63b241aaf1e6736abf47ffd79afecdb5dc20f"
+  },
+  {
+    "sha": "36c312c628dae782b4f3c669e5e09e85f59774df",
+    "message": "[README.md] Update build links and run examples following refactor",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-01-25T17:01:20+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/36c312c628dae782b4f3c669e5e09e85f59774df"
+  },
+  {
+    "sha": "24ddd9690923a707322915c2bb8eb6ec0242f303",
+    "message": "[tests] Add tests for Lua API.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-25T12:29:13+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/24ddd9690923a707322915c2bb8eb6ec0242f303"
+  },
+  {
+    "sha": "6e21edc4d64c43a07cb5c856307c71cb4786e84e",
+    "message": "[build.md] Update installation instructions to include new PIL requirement",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-01-25T16:32:09+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/6e21edc4d64c43a07cb5c856307c71cb4786e84e"
+  },
+  {
+    "sha": "7be536b6279c014949bfe147b7678f1c1bd31756",
+    "message": "[tests] Add unit tests for many scripting features.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-25T12:21:01+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/7be536b6279c014949bfe147b7678f1c1bd31756"
+  },
+  {
+    "sha": "038ec1560b99cec70116bc646c610d0eb10bc13f",
+    "message": "[glib.BUILD] Use internal \"pcre\" so as to not require an external dependency.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-01-25T16:06:32+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/038ec1560b99cec70116bc646c610d0eb10bc13f"
+  },
+  {
+    "sha": "6001aab77874ee7a4d3b8ee671840123a630bb3f",
+    "message": "Require Python PIL as a new, external dependency",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-01-25T15:39:43+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/6001aab77874ee7a4d3b8ee671840123a630bb3f"
+  },
+  {
+    "sha": "1ad21f4fbe2a31d27cc0585ef0e2cbd2d90bcdb6",
+    "message": "[Libraries] Add many support scripts and update syntax conventions. (Constants ar now ALL_CAPS.)",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-25T12:16:59+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/1ad21f4fbe2a31d27cc0585ef0e2cbd2d90bcdb6"
+  },
+  {
+    "sha": "3e62201bef121bb53c532c3f5e886ec833f28abd",
+    "message": "[seek_avoid_factory] Faster restarts for seek-avoid levels.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-25T11:49:21+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/3e62201bef121bb53c532c3f5e886ec833f28abd"
+  },
+  {
+    "sha": "e214d79cd269de307ae3e71e9268fb5349944464",
+    "message": "[lt_factory] Faster restarts for laser tag levels.\n\nAlso add some debug observations.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-25T10:51:47+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/e214d79cd269de307ae3e71e9268fb5349944464"
+  },
+  {
+    "sha": "5d9013ba8017cb5d1a86346c2b982d7782e50023",
+    "message": "[Renderer] Allow renderer selection at runtime.\n\nThis commit changes the Bazel build setting --headless={true,false} to\n--graphics={sdl,osmesa_or_glx,osmesa_or_egl}. The 'sdl' mode provides an actual\noutput window using SDL; the other two modes are headless renderers which either\nuse software (osmesa) or hardware rendering (GLX or EGL, respectively).",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-24T21:54:04+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/5d9013ba8017cb5d1a86346c2b982d7782e50023"
+  },
+  {
+    "sha": "05b5865356768683dc17df2ce6f0a025114cc770",
+    "message": "Add license to Lua files.",
+    "author": "charlesbeattie",
+    "committer": "charlesbeattie",
+    "date": "2018-01-24T17:30:43+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/05b5865356768683dc17df2ce6f0a025114cc770"
+  },
+  {
+    "sha": "73bbd5d97d210fd3c2f8cc8b0786f8e7ee4d5782",
+    "message": "[context] Minor cleanup",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-01-24T15:52:18+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/73bbd5d97d210fd3c2f8cc8b0786f8e7ee4d5782"
+  },
+  {
+    "sha": "7c2a75ed40de84dda2db681c2919f87546c795ec",
+    "message": "Move the directory 'assets/game_scripts' up to just 'game_scripts', and move level scripts into a dedicated subdirectory 'levels'.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-24T13:40:51+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/7c2a75ed40de84dda2db681c2919f87546c795ec"
+  },
+  {
+    "sha": "0b533238a4d625e90da2b3eaa67b9d9a850a4f8f",
+    "message": "[q3map2] Update q3map2 from upstream\n\nPiperOrigin-RevId: 181163733",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-01-08T15:36:13+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/0b533238a4d625e90da2b3eaa67b9d9a850a4f8f"
+  },
+  {
+    "sha": "cd04dcda2dc0963846c1418ee66149be9173e462",
+    "message": "[Pickups] Rename class_name to classname and model_name to model to match internal naming.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-24T13:06:22+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/cd04dcda2dc0963846c1418ee66149be9173e462"
+  },
+  {
+    "sha": "c2f9976015b19056c3114a27bd46f5e3ee29e311",
+    "message": "[level maker] Extend level customisation.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-22T16:41:10+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/c2f9976015b19056c3114a27bd46f5e3ee29e311"
+  },
+  {
+    "sha": "b8fa6458114e706205f44dce38f7a1067375ce86",
+    "message": "[random] Make random a 'metaclass' and add useful operations.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-22T19:22:38+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/b8fa6458114e706205f44dce38f7a1067375ce86"
+  },
+  {
+    "sha": "c12f0fd1698a06a6c061b5ce04e55afecc068867",
+    "message": "[qcommon, sys] Always display error messages on the console before a fatal error,\neven when logging to the console is otherwise disabled.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-22T16:19:02+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/c12f0fd1698a06a6c061b5ce04e55afecc068867"
+  },
+  {
+    "sha": "167f0565e3448d5e447294bcaeb553151b0ba692",
+    "message": "[engine] General cleanup and improved determinism.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-22T16:11:19+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/167f0565e3448d5e447294bcaeb553151b0ba692"
+  },
+  {
+    "sha": "4cf2dbdb1912f5376c7fbb9dfad24cf113c2b170",
+    "message": "[game] Make team spawning behaviour match non-team spawning behaviour.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-22T15:58:44+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/4cf2dbdb1912f5376c7fbb9dfad24cf113c2b170"
+  },
+  {
+    "sha": "fae687088e65958ab19bb613c1650aae631ff80c",
+    "message": "[Demo] Enable demo recording and playing.\n\nAdds new built in observation MAP_FRAME_NUMBER.\n\nNote: Not garanteed to work for arbitary level scripts,\n      as many functions are not called during playback.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-22T15:11:05+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/fae687088e65958ab19bb613c1650aae631ff80c"
+  },
+  {
+    "sha": "d2a6847fa86647edac288790362a1ba7b0005a8d",
+    "message": "[game] Add hook for calling the script from VMs with arbitrary data.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-22T14:54:23+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/d2a6847fa86647edac288790362a1ba7b0005a8d"
+  },
+  {
+    "sha": "ed818fc9ccda81bd0b5821e1d854cb96f2e750e3",
+    "message": "[game] Add function 'updateTexture' to enable modifying textures from scripts during the game.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-22T14:43:30+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/ed818fc9ccda81bd0b5821e1d854cb96f2e750e3"
+  },
+  {
+    "sha": "c90a41844d8b68dea0f2382a5ca89860c1eb9c83",
+    "message": "[server] Allow scripts to perform raycasts and FOV tests.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-21T20:52:58+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/c90a41844d8b68dea0f2382a5ca89860c1eb9c83"
+  },
+  {
+    "sha": "191b66949d1008cb3262b057405852bc80986c72",
+    "message": "[tensor] Add reverse and size operations to tensors.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-21T20:41:19+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/191b66949d1008cb3262b057405852bc80986c72"
+  },
+  {
+    "sha": "418ba156a524ce8a5f3a35e895710564e1da944a",
+    "message": "[game] Allow new entities to be created from scripts.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-21T20:36:16+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/418ba156a524ce8a5f3a35e895710564e1da944a"
+  },
+  {
+    "sha": "226c656ad282b5784213d39908091cd2ec9b82b3",
+    "message": "[Player Inventory] Allow scripts to adjust player's inventory on spawn and update.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-21T20:26:24+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/226c656ad282b5784213d39908091cd2ec9b82b3"
+  },
+  {
+    "sha": "ae83866bc80a8538f52cf198ad1acda5341bfed0",
+    "message": "[game; team selection] Allow server to select the player's team.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-21T20:12:31+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/ae83866bc80a8538f52cf198ad1acda5341bfed0"
+  },
+  {
+    "sha": "13adcd3a361c754a5a450f9d4d945e7a843e4fe0",
+    "message": "[client] Make sure the client calls 'set_map_finished'.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-21T20:09:05+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/13adcd3a361c754a5a450f9d4d945e7a843e4fe0"
+  },
+  {
+    "sha": "e329941e48d5f866eb1b5b042a7c7cf569494b3a",
+    "message": "[game] 'func_lua_mover' calls 'playerMover' Lua callback in game script, allowing the player to be moved.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-21T19:52:57+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/e329941e48d5f866eb1b5b042a7c7cf569494b3a"
+  },
+  {
+    "sha": "d85a813dada5a107e8dbde8be28d89680c46447e",
+    "message": "[custom views] Add the ability to render the scene from an arbitrary location to a tensor.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-21T18:27:26+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/d85a813dada5a107e8dbde8be28d89680c46447e"
+  },
+  {
+    "sha": "ed3dbd928991b8644bd51627d6414dc22baecf8a",
+    "message": "[triggers] Add new look at trigger with ability to intercept all triggers.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-21T17:11:35+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/ed3dbd928991b8644bd51627d6414dc22baecf8a"
+  },
+  {
+    "sha": "c908050003bf74ba9ac8e4611ba2c97f01f33386",
+    "message": "[Level] Add callbacks during loading to replace/update textures and models.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-21T16:58:29+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/c908050003bf74ba9ac8e4611ba2c97f01f33386"
+  },
+  {
+    "sha": "0c1129810a0f4df1417f81d042a7ec232aa12e72",
+    "message": "[Rendering] Only render when pixels are requested.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-21T16:26:26+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/0c1129810a0f4df1417f81d042a7ec232aa12e72"
+  },
+  {
+    "sha": "7ccc1c93b3b77fef2936ace0f92e38bdf9963935",
+    "message": "[Rendering] Improve score display for team games.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-21T16:08:43+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/7ccc1c93b3b77fef2936ace0f92e38bdf9963935"
+  },
+  {
+    "sha": "974e6304237fad59418e1a3ad90655ca29bac657",
+    "message": "[Context] Add ability to render rectangles on heads up display from Lua.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-21T16:02:41+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/974e6304237fad59418e1a3ad90655ca29bac657"
+  },
+  {
+    "sha": "c3994d82a680bc73bea02a5577f6114ced9630d6",
+    "message": "[q3config] Update settings for improved networking experience.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-21T15:37:54+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/c3994d82a680bc73bea02a5577f6114ced9630d6"
+  },
+  {
+    "sha": "6b4a3843bde2a8060ed2b710d9750b2e4983d665",
+    "message": "[Pickups] Add ability to build models from Lua.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-21T14:53:55+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/6b4a3843bde2a8060ed2b710d9750b2e4983d665"
+  },
+  {
+    "sha": "d177e933e08677a6a63e7efe31c5f1095f47d83e",
+    "message": "[Context] Add Lua module 'dmlab.system.game_entities' to retrieve active game entities.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-21T14:21:59+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/d177e933e08677a6a63e7efe31c5f1095f47d83e"
+  },
+  {
+    "sha": "dcc7c66c831838ba06367c78d1a7b27d36f8a658",
+    "message": "[Events] Add Lua module 'dmlab.system.events' to create events from running scripts.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-21T11:55:00+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/dcc7c66c831838ba06367c78d1a7b27d36f8a658"
+  },
+  {
+    "sha": "9d2236c38e4b4ade77076d8701a0f21dc8fefc45",
+    "message": "[Lua API] Add engine to Lua callback 'rewardOverride'.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-18T22:30:50+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/9d2236c38e4b4ade77076d8701a0f21dc8fefc45"
+  },
+  {
+    "sha": "af4310a0d12f52956331a5c973a6b7faa9da4c73",
+    "message": "[context] Split context.cc\n\nSplit context.cc into context_game.cc, context_pickups.cc and context_observations.cc.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-18T21:53:20+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/af4310a0d12f52956331a5c973a6b7faa9da4c73"
+  },
+  {
+    "sha": "e940dd8e430dc6bac4dc19ac19ff3bc4a7685778",
+    "message": "[Lua Api] Allow users to override player controls.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-18T17:23:08+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/e940dd8e430dc6bac4dc19ac19ff3bc4a7685778"
+  },
+  {
+    "sha": "396fb89388d0647606bd5e5c328c4122b6d699ff",
+    "message": "[Networking] Add basic network game support.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-18T16:53:31+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/396fb89388d0647606bd5e5c328c4122b6d699ff"
+  },
+  {
+    "sha": "5f7e72fbcc9af5f9fa762a7b347bf02a105edb19",
+    "message": "[q3map2] Update q3map2 from upstream",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-01-22T13:43:21+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/5f7e72fbcc9af5f9fa762a7b347bf02a105edb19"
+  },
+  {
+    "sha": "f91051d3a120a36ea5c70fa067f5365d73845a87",
+    "message": "[bspc] Update BSPC from upstream",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-01-22T13:43:21+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/f91051d3a120a36ea5c70fa067f5365d73845a87"
+  },
+  {
+    "sha": "4589ba6d7940b9bb9b5a7403a537370e6f2aa545",
+    "message": "[BUILD] Suppress verbose output from \"zip\" in genrules",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-01-19T14:39:27+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/4589ba6d7940b9bb9b5a7403a537370e6f2aa545"
+  },
+  {
+    "sha": "63ec36fb4f0217bec0c86d8e00eb6ae6aa37ffe4",
+    "message": "[WORKSPACE] Update external dependency versions of eigen, jpeg, libxml and libpng",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-01-19T13:50:17+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/63ec36fb4f0217bec0c86d8e00eb6ae6aa37ffe4"
+  },
+  {
+    "sha": "02eb7f2162b640706542632b4b1c52bfe7c09bf7",
+    "message": "[WORKSPACE] Add missing input files for glib.\n\nIn d6174262791f2781810e0a31e47a2280c9eb7bcb I only tested optimized\nbuilds, and the missing files only contain dead code, so they were\nnot needed for the optmimized link. An unoptimized build will however\nfail to link without these files.\n\nFixes #82.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-01-18T21:35:56+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/02eb7f2162b640706542632b4b1c52bfe7c09bf7"
+  },
+  {
+    "sha": "4cb4177b3fa791abc6f65d3fdcdff731c85cf456",
+    "message": "[lua] Add shadow and colour to text rendering.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-18T15:11:56+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/4cb4177b3fa791abc6f65d3fdcdff731c85cf456"
+  },
+  {
+    "sha": "0dd586310c4c491d53ddc58bf9b45d127d598b21",
+    "message": "Rename setting \"controls={internal|external}\" to \"nativeApp={true|false}\".",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-18T14:46:00+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/0dd586310c4c491d53ddc58bf9b45d127d598b21"
+  },
+  {
+    "sha": "771d89429c25935f361315fe1dc7650b7f9492c1",
+    "message": "[client: Pickups] Add `updatecustomitems` command.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-17T17:54:49+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/771d89429c25935f361315fe1dc7650b7f9492c1"
+  },
+  {
+    "sha": "d6174262791f2781810e0a31e47a2280c9eb7bcb",
+    "message": "[WORKSPACE] Update glib from 2.38.2 to 2.55.1",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-01-17T18:07:14+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/d6174262791f2781810e0a31e47a2280c9eb7bcb"
+  },
+  {
+    "sha": "31b1cb9e3eaefb958877786ef7a29e1dca2cde44",
+    "message": "[util/files_test.cc] Add error checking for Posix filesystem operations, fix the test and set permissions restrictively.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-01-17T17:08:05+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/31b1cb9e3eaefb958877786ef7a29e1dca2cde44"
+  },
+  {
+    "sha": "5804b13c42925b27548ebde4f2131d657cb6b470",
+    "message": "[game] Increase internal buffer size so we can handle more entities.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-17T10:22:53+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/5804b13c42925b27548ebde4f2131d657cb6b470"
+  },
+  {
+    "sha": "049e1a9ee7f9268e41130a9c8fdcf87cb1af1d3c",
+    "message": "[game] Remove unused variable `best_spot_count`.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-01-17T13:44:24+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/049e1a9ee7f9268e41130a9c8fdcf87cb1af1d3c"
+  },
+  {
+    "sha": "eed71a14d24049df6f354380b2d82533e5adb954",
+    "message": "[headless_native] Convert function argument for glxGetProcAddress explicitly.\n\nIt is valid to access chars as unsigned chars and vice versa, so the explicit cast is fine.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-01-17T11:52:16+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/eed71a14d24049df6f354380b2d82533e5adb954"
+  },
+  {
+    "sha": "ee8fcf411e68c68b934ac01d04f91f031b103439",
+    "message": "[BUILD] Remove need for textual_hdrs.",
+    "author": "charlesbeattie",
+    "committer": "charlesbeattie",
+    "date": "2018-01-17T10:11:23+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/ee8fcf411e68c68b934ac01d04f91f031b103439"
+  },
+  {
+    "sha": "4c926a43c08317243be3e4993e4d8a6bf32f746d",
+    "message": "[Map loading] Update map building and loading logic.",
+    "author": "charlesbeattie",
+    "committer": "charlesbeattie",
+    "date": "2018-01-16T17:28:34+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/4c926a43c08317243be3e4993e4d8a6bf32f746d"
+  },
+  {
+    "sha": "bee44d7a3ed30562a67e3379458d6ca7c68de01d",
+    "message": "[env_c_api] Added features to support error handling.",
+    "author": "charlesbeattie",
+    "committer": "charlesbeattie",
+    "date": "2018-01-12T14:03:24+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/bee44d7a3ed30562a67e3379458d6ca7c68de01d"
+  },
+  {
+    "sha": "bb94f2610fca5eb1bd941a7fa65411baf96eabd4",
+    "message": "[Bug fix] Bots now rendering with random colors on each episode for lt_horseshoe_color.",
+    "author": "charlesbeattie",
+    "committer": "charlesbeattie",
+    "date": "2018-01-16T12:01:41+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/bb94f2610fca5eb1bd941a7fa65411baf96eabd4"
+  },
+  {
+    "sha": "b186de1db71465b4cdd841f74c2f3c0ea009d310",
+    "message": "Fix shift expressions and offset computations to have well-defined behaviour",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-01-08T21:49:55+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/b186de1db71465b4cdd841f74c2f3c0ea009d310"
+  },
+  {
+    "sha": "52f7102ee8691a93d1288800426f1d9d3cc4dc19",
+    "message": "[q3map] Replace fixed arrays with flexible arrays and use proper offset computations",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-01-08T15:36:30+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/52f7102ee8691a93d1288800426f1d9d3cc4dc19"
+  },
+  {
+    "sha": "80da53f38348177939d25cb77f6887aa90c55300",
+    "message": "[bspc] Replace fixed arrays with flexible arrays",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-01-08T16:26:37+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/80da53f38348177939d25cb77f6887aa90c55300"
+  },
+  {
+    "sha": "4292e72587541ebf73872edb08dddd75382854c9",
+    "message": "[qcommon] Bug fix: Increase current score storage from short to long.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-03T17:27:59+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/4292e72587541ebf73872edb08dddd75382854c9"
+  },
+  {
+    "sha": "5a7ab7953e4d3941f20115f8b62d63bc0c92a7e2",
+    "message": "[qcommon] Networking: prevent sending of uninitialized data.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-03T17:24:00+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/5a7ab7953e4d3941f20115f8b62d63bc0c92a7e2"
+  },
+  {
+    "sha": "27742e151b39484d9bcf1fb57dc355a37a3d9dc5",
+    "message": "[q3map2] Performance: Remove calculation of unused CRC32 hashes.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-03T16:58:35+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/27742e151b39484d9bcf1fb57dc355a37a3d9dc5"
+  },
+  {
+    "sha": "9aac1d6e1575d155e7c2f4914c9e632cd51ae56f",
+    "message": "[q3map2] Remove timestamp from output for better reproducibility",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-01-03T23:02:58+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/9aac1d6e1575d155e7c2f4914c9e632cd51ae56f"
+  },
+  {
+    "sha": "766500354fbd656322d4e772a2ce9279bf0b1c54",
+    "message": "[q3map2] Fix missing initializations.\n\nThe variables in question were being read without having been\ninitialized, which resulted in undefined behaviour and\nnon-determimistic output.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2018-01-03T23:01:53+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/766500354fbd656322d4e772a2ce9279bf0b1c54"
+  },
+  {
+    "sha": "dc190c26aefd2e2574331efe364f95bd37916b72",
+    "message": "[q3map2] Fix undefined behaviour (subtraction of unrelated pointers) and integer overflow in FreeStackWinding.\n\nIn rare cases i would non-deterministically be between 0 and 2 even though the\npointers were in unrelated addresses, which caused a spurious free of one of\nthe three windings - eventually the real free would happen, be detected as a\ndouble free and an exit(1) would ensue.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-03T15:32:15+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/dc190c26aefd2e2574331efe364f95bd37916b72"
+  },
+  {
+    "sha": "35666f9b8a531dc18f4db89c56be5a2a5a87310e",
+    "message": "[q3map] Optimise FinishShader to read pixels directly, instead of using RadSampleImage.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-03T15:19:48+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/35666f9b8a531dc18f4db89c56be5a2a5a87310e"
+  },
+  {
+    "sha": "8e3035e2053443402bed4cc402ffa2cec2e7781d",
+    "message": "Add ability to disable bobbing for reward and goal pickups.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-03T10:42:11+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/8e3035e2053443402bed4cc402ffa2cec2e7781d"
+  },
+  {
+    "sha": "cbf35dd168067c892907afdc1fff33fcc50b3eea",
+    "message": "Update copyright notices",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-02T17:02:17+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/cbf35dd168067c892907afdc1fff33fcc50b3eea"
+  },
+  {
+    "sha": "3c165dd7d5a5c80809e4431e3e48b060f53752f6",
+    "message": "Update gtkradiant/q3map2 from upstream\n\nThis change results in different rendering output. We expect the changes to be very small and negligible for purposes of RL.",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2017-10-26T20:38:08+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/3c165dd7d5a5c80809e4431e3e48b060f53752f6"
+  },
+  {
+    "sha": "dc47052bb656e30fa57e13f9e2564437c1b4f344",
+    "message": "[bspc] Specifiy log file via command-line",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-02T17:08:25+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/dc47052bb656e30fa57e13f9e2564437c1b4f344"
+  },
+  {
+    "sha": "97b8d5a985a04b7621bb7083c6fd907705d6ffa4",
+    "message": "[bspc] Use AAS_FindPlane over AAS_FindHashedPlane. We found that the hashed search is broken in some circumstances and AAS_FindPlane was faster on average for our use cases.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2018-01-02T17:06:05+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/97b8d5a985a04b7621bb7083c6fd907705d6ffa4"
+  },
+  {
+    "sha": "a63aeafee84537936b6a511d5534511f7c6b26da",
+    "message": "Update ioq3 from upstream",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2017-10-17T14:29:32+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/a63aeafee84537936b6a511d5534511f7c6b26da"
+  },
+  {
+    "sha": "91d29b87dde270cc073cbe696e7bbe7cfee2bff9",
+    "message": "[BUILD] Suppress output of map compilation unless there is an error",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2017-12-15T22:27:39+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/91d29b87dde270cc073cbe696e7bbe7cfee2bff9"
+  },
+  {
+    "sha": "d6c400c492d001de9bd0e9dcd18e9e943721b88b",
+    "message": "[travis] Travis CI configuration",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2017-12-15T17:35:22+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/d6c400c492d001de9bd0e9dcd18e9e943721b88b"
+  },
+  {
+    "sha": "7db042dd79e18fd558d31ffaba2fe9294c96ed93",
+    "message": "Remove unnecessary dependency of map assets on Lua scripts, preventing time-consuming rebuilding of maps when scripts are modified.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2017-12-13T14:56:18+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/7db042dd79e18fd558d31ffaba2fe9294c96ed93"
+  },
+  {
+    "sha": "a85794a6b1cd33d73b99f83fb4e33f3522e26f43",
+    "message": "Replace custom library stubs with Abseil library",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2017-12-06T21:54:30+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/a85794a6b1cd33d73b99f83fb4e33f3522e26f43"
+  },
+  {
+    "sha": "7a683f544633b26779aa7559d82c6dab77df1194",
+    "message": "[logging] Add LOG_IF macro",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2017-12-15T16:58:34+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/7a683f544633b26779aa7559d82c6dab77df1194"
+  },
+  {
+    "sha": "9e5f28b617497cb1162259b70523bd84974f0723",
+    "message": "Add normal and discrete distributions to Lua random library.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2017-12-06T21:54:30+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/9e5f28b617497cb1162259b70523bd84974f0723"
+  },
+  {
+    "sha": "c6f830131cddd6c32f5148b495fda0bc7caffa44",
+    "message": "Add a README entry about the Khronos EGL headers and update description of GL dependencies",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2017-12-14T22:13:04+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/c6f830131cddd6c32f5148b495fda0bc7caffa44"
+  },
+  {
+    "sha": "d3029a8e44d3eaff45b3744626ec009fededb53a",
+    "message": "Add graphics mode EGL.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2017-12-13T12:46:22+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/d3029a8e44d3eaff45b3744626ec009fededb53a"
+  },
+  {
+    "sha": "852185275d3ebec9fe211f6c15dd985c80c8e5f2",
+    "message": "Add EGL support library.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2017-12-13T09:44:19+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/852185275d3ebec9fe211f6c15dd985c80c8e5f2"
+  },
+  {
+    "sha": "b418531bd934a73849acd30f4c2ebc9733915136",
+    "message": "Add Image Lua library for loading and scaling PNGs.\nInclude routines for reading/writing files.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2017-12-06T22:16:02+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/b418531bd934a73849acd30f4c2ebc9733915136"
+  },
+  {
+    "sha": "c77a68124118a297f4a6db5b9be41d99a766a3c3",
+    "message": "Extended functionality of the built-in Tensor Lua library.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2017-12-06T21:30:22+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/c77a68124118a297f4a6db5b9be41d99a766a3c3"
+  },
+  {
+    "sha": "797615d9a93877074a4136825372ad523fe87e47",
+    "message": "Move LuaRandom module construction from context.cc to static function in LuaRandom.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2017-12-06T21:12:43+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/797615d9a93877074a4136825372ad523fe87e47"
+  },
+  {
+    "sha": "6f232697edb865daa28ee6ef7b71934b4a49de33",
+    "message": "Add new operations to TensorView, including MMul, Floor, Ceil, Round and Shuffle.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2017-12-06T20:41:06+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/6f232697edb865daa28ee6ef7b71934b4a49de33"
+  },
+  {
+    "sha": "ec6d9b17cc076139f453cec407f59d4d602eab20",
+    "message": "Add \"InsertFromStackTop\" for TableRef in Lua utility library.",
+    "author": "charlesbeattie",
+    "committer": "tkoeppe",
+    "date": "2017-12-06T20:32:36+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/ec6d9b17cc076139f453cec407f59d4d602eab20"
+  },
+  {
+    "sha": "4e230f136a9302927865e21e02c4b87328f7fa27",
+    "message": "[lua] Add support for absl::InlinedVector and absl::Span",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2017-12-07T13:12:00+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/4e230f136a9302927865e21e02c4b87328f7fa27"
+  },
+  {
+    "sha": "c8487ed7809b8efeb2285fc3e673a2b1af6bcfd0",
+    "message": "[lua] Add a GMock matcher 'StatusIs' for NResultsOr values",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2017-12-07T13:10:57+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/c8487ed7809b8efeb2285fc3e673a2b1af6bcfd0"
+  },
+  {
+    "sha": "119e70298d93eb42be777e15b0f20a4b5d7193ab",
+    "message": "Update Bazel WORKSPACE and gtest location",
+    "author": "charlesbeattie",
+    "committer": "charlesbeattie",
+    "date": "2017-12-05T22:39:33+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/119e70298d93eb42be777e15b0f20a4b5d7193ab"
+  },
+  {
+    "sha": "b1cb40e12b30711a8924db156daac2cd1085c391",
+    "message": "Update in-game assets",
+    "author": "charlesbeattie",
+    "committer": "charlesbeattie",
+    "date": "2017-12-05T19:36:38+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/b1cb40e12b30711a8924db156daac2cd1085c391"
+  },
+  {
+    "sha": "0b31ba5442e9e0ebfe6ab6fd610569990c71ed1e",
+    "message": "Update ioq3 from upstream",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2016-12-09T16:59:15+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/0b31ba5442e9e0ebfe6ab6fd610569990c71ed1e"
+  },
+  {
+    "sha": "87f8993d7e586fca8a68c3e1b5c042555b4653f5",
+    "message": "[python_api.md] Fix variable name in Python doc (#31)",
+    "author": "SimsGautam",
+    "committer": "tkoeppe",
+    "date": "2017-10-06T15:29:35+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/87f8993d7e586fca8a68c3e1b5c042555b4653f5"
+  },
+  {
+    "sha": "7a3be156b7e522ee103b39f175ead1804815f996",
+    "message": "Disable 'dtrace' to fix 'glib_probes.h not found' build error in some environments (#34)",
+    "author": "decster",
+    "committer": "tkoeppe",
+    "date": "2017-10-06T15:28:49+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/7a3be156b7e522ee103b39f175ead1804815f996"
+  },
+  {
+    "sha": "9af8f87376c3418dd40ade46465d677c0b96f39e",
+    "message": "[WORKSPACE] Update download link for zlib\n\nPiperOrigin-RevId: 143652435",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2017-01-05T12:12:02+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/9af8f87376c3418dd40ade46465d677c0b96f39e"
+  },
+  {
+    "sha": "d6b1afc7f645c29cd0a27e8b97eb18d2595ce805",
+    "message": "[BUILD] Add \"-lm\" linker flags, which are needed on certain platforms.\n\nThis change was suggested in #12; this commit formats the change slightly differently.\n\nPiperOrigin-RevId: 142557801",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2016-12-20T16:07:01+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/d6b1afc7f645c29cd0a27e8b97eb18d2595ce805"
+  },
+  {
+    "sha": "432e063c746c52f53ae859414205eea59ef1c780",
+    "message": "[README.md] Update paper link\n\nPiperOrigin-RevId: 141897032",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2016-12-13T16:52:58+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/432e063c746c52f53ae859414205eea59ef1c780"
+  },
+  {
+    "sha": "92aa85f406c788e1a8c17f2add4d9031e7230637",
+    "message": "[python_api.md] Fix misspelled parameter name in the documentation of deepmind_lab.Lab\n\nPiperOrigin-RevId: 141622190",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2016-12-10T02:08:15+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/92aa85f406c788e1a8c17f2add4d9031e7230637"
+  },
+  {
+    "sha": "da552a4db1648c13c8f8fff67bb8120bff95453b",
+    "message": "Add missing dependency on zlib\n\nPiperOrigin-RevId: 141452529",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2016-12-08T18:08:22+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/da552a4db1648c13c8f8fff67bb8120bff95453b"
+  },
+  {
+    "sha": "f6c65e8a8df791abf166032986ab18c6dfffbada",
+    "message": "Remove signal handlers. Standard \"signal\" must not be used in multithreaded code, and in any event the signal handler function wasn't async-signal-safe.\n\nThe signal hander doesn't do anything useful for us anyway. It *might* be useful in single-threaded interactive mode to shut down SDL, but that is not important for our usecase. (And if desired, such a feature should be implemented correctly.)\n\nPiperOrigin-RevId: 141410600",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2016-12-08T09:19:54+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/f6c65e8a8df791abf166032986ab18c6dfffbada"
+  },
+  {
+    "sha": "bc3a4dcf9e4b460537b61220b5a2f88dbe786d49",
+    "message": "Avoid accessing the dummy cluster.\n\nCluster 0 is special, see be_aas_cluster.c:AAS_InitClustering. The cluster has no areas, and so it must not be used in the cluster algorithms which assume that clusters have areas (e.g. algorithms that call AAS_ClusterAreaNum).\n\nPiperOrigin-RevId: 141160290",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2016-12-06T11:36:09+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/bc3a4dcf9e4b460537b61220b5a2f88dbe786d49"
+  },
+  {
+    "sha": "86b5201c9430ab38363d9ae37c26df054cd1b27e",
+    "message": "Add Debian/Ubuntu dependency on \"realpath\" to build instructions (#4)",
+    "author": null,
+    "committer": "tkoeppe",
+    "date": "2016-12-08T12:44:00+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/86b5201c9430ab38363d9ae37c26df054cd1b27e"
+  },
+  {
+    "sha": "63eef3b001dcbb99efc791d19910e1ac06f8155d",
+    "message": "Documentation update",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2016-11-29T14:29:15+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/63eef3b001dcbb99efc791d19910e1ac06f8155d"
+  },
+  {
+    "sha": "26576c71e10e56c8c5df3cf68c3877cf42b02396",
+    "message": "Python bindings for DeepMind Lab",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2016-11-29T14:28:51+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/26576c71e10e56c8c5df3cf68c3877cf42b02396"
+  },
+  {
+    "sha": "da52624b9914287ae004e76682d6f955866d7e0a",
+    "message": "[examples] A a human-playable, freestanding example executable",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2016-12-01T18:21:42+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/da52624b9914287ae004e76682d6f955866d7e0a"
+  },
+  {
+    "sha": "e5efa1854fb1397c285ff2d58c7c1982d070bd45",
+    "message": "Public C API for DeepMind Lab",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2016-11-29T14:26:28+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/e5efa1854fb1397c285ff2d58c7c1982d070bd45"
+  },
+  {
+    "sha": "de9afd2edce2951715395a59ad9c2cc09d92c0d7",
+    "message": "Assets taken from OpenArena",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2016-11-29T14:24:39+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/de9afd2edce2951715395a59ad9c2cc09d92c0d7"
+  },
+  {
+    "sha": "60c61c5300c43c7ac163f431bf4aaa5032fdbf6a",
+    "message": "Assets created by DeepMind",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2016-11-29T14:24:29+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/60c61c5300c43c7ac163f431bf4aaa5032fdbf6a"
+  },
+  {
+    "sha": "3bd03fbc51185da8b66aedf321a29e8ecb088e95",
+    "message": "DeepMind hooks integration into the ioq3 engine",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2016-11-29T14:20:14+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/3bd03fbc51185da8b66aedf321a29e8ecb088e95"
+  },
+  {
+    "sha": "a8dcf8ed4e4e0076ff8c36af20c79bc8390ec391",
+    "message": "DeepMind hook system backend",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2016-11-29T14:24:01+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/a8dcf8ed4e4e0076ff8c36af20c79bc8390ec391"
+  },
+  {
+    "sha": "63e6a9336187af0f2f4fbfc73223f1498f8d7dc6",
+    "message": "A library for programmatic level generation",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2016-11-29T14:23:31+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/63e6a9336187af0f2f4fbfc73223f1498f8d7dc6"
+  },
+  {
+    "sha": "a7d2b2b1d1d97ab67071f745304aa31c39757fc9",
+    "message": "Miscellaneous C++ support libraries",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2016-11-29T14:22:52+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/a7d2b2b1d1d97ab67071f745304aa31c39757fc9"
+  },
+  {
+    "sha": "c5461e542e6cf8e16a234319b19ec6c6d47f3ff3",
+    "message": "A small tensor library, with an interface similar to that of Torch",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2016-11-29T14:22:07+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/c5461e542e6cf8e16a234319b19ec6c6d47f3ff3"
+  },
+  {
+    "sha": "da6b93c2d0cf2042349e8355ab87c331b9b8fc10",
+    "message": "A library for Lua bindings to C++",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2016-11-29T14:20:54+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/da6b93c2d0cf2042349e8355ab87c331b9b8fc10"
+  },
+  {
+    "sha": "b91a80895d6e2b0b18459addd818846a9d8e6a62",
+    "message": ".gitignore rules for Bazel output",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2016-11-30T15:57:48+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/b91a80895d6e2b0b18459addd818846a9d8e6a62"
+  },
+  {
+    "sha": "63de7aec5a62927c8a8557ba7295a7163977cd2e",
+    "message": "Main Bazel build rules",
+    "author": "tkoeppe",
+    "committer": "tkoeppe",
+    "date": "2016-11-29T14:21:16+00:00",
+    "url": "https://github.com/google-deepmind/lab/commit/63de7aec5a62927c8a8557ba7295a7163977cd2e"
+  }
+]

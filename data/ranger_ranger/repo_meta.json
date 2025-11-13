@@ -1,0 +1,11 @@
+{
+  "full_name": "ranger/ranger",
+  "description": "A VIM-inspired filemanager for the console",
+  "language": "Python",
+  "created_at": "2009-06-04T06:41:11+00:00",
+  "updated_at": "2025-10-23T17:33:33+00:00",
+  "stargazers": 16585,
+  "forks": 905,
+  "url": "https://github.com/ranger/ranger",
+  "organization": "ranger"
+}

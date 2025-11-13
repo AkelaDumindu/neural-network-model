@@ -1,0 +1,4002 @@
+[
+  {
+    "sha": "34c8d79e3b2d00347cda8585d1b4eb38437b49bf",
+    "message": "Merge pull request #10521 from lassepe/fix/staleBotIgnoreSecurityIssues\n\nStale Bot: never close issues with a 'security' label",
+    "author": "BanzaiMan",
+    "committer": "web-flow",
+    "date": "2020-06-17T13:51:21+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/34c8d79e3b2d00347cda8585d1b4eb38437b49bf"
+  },
+  {
+    "sha": "76024c1018fc2f7d46c79c4b70b49a2c1e9f410e",
+    "message": "Stale Bot: never close issues with a 'security' label",
+    "author": "lassepe",
+    "committer": "lassepe",
+    "date": "2020-06-17T13:25:46+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/76024c1018fc2f7d46c79c4b70b49a2c1e9f410e"
+  },
+  {
+    "sha": "3322234826d79914741b18a8b5431b2df0651697",
+    "message": "Merge pull request #10499 from timholy/patch-1\n\nAdd link to language-specific scripts",
+    "author": "BanzaiMan",
+    "committer": "web-flow",
+    "date": "2020-03-18T15:17:39+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/3322234826d79914741b18a8b5431b2df0651697"
+  },
+  {
+    "sha": "39388031841779e3534d474fb7889a09251e95d4",
+    "message": "Add link to language-specific scripts\n\nIt always takes me a while to find where these are hosted, so I thought a link might be useful.",
+    "author": "timholy",
+    "committer": "web-flow",
+    "date": "2019-12-30T12:06:59+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/39388031841779e3534d474fb7889a09251e95d4"
+  },
+  {
+    "sha": "d6ca1d5c8458572f718e2284fc3f2d9fcc19a08c",
+    "message": "Fix status page link",
+    "author": "BanzaiMan",
+    "committer": "web-flow",
+    "date": "2019-08-02T13:44:15+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/d6ca1d5c8458572f718e2284fc3f2d9fcc19a08c"
+  },
+  {
+    "sha": "c9f33f66f9f4c306d96bba4dd1e0688608515dc3",
+    "message": "directing to forum now for reopening issues",
+    "author": "DrTorte",
+    "committer": "web-flow",
+    "date": "2019-03-03T06:49:11+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/c9f33f66f9f4c306d96bba4dd1e0688608515dc3"
+  },
+  {
+    "sha": "ed917fd8cabc7fb3e5230a98ec39218c134f851d",
+    "message": "Update issue-close-app.yml",
+    "author": "DrTorte",
+    "committer": "web-flow",
+    "date": "2019-02-28T14:08:44+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/ed917fd8cabc7fb3e5230a98ec39218c134f851d"
+  },
+  {
+    "sha": "e5253f8f0e404f1d7bd1b92441e17f647350a4fa",
+    "message": "Merge pull request #10358 from travis-ci/DrTorte-patch-1\n\nClarification to readme",
+    "author": "BanzaiMan",
+    "committer": "web-flow",
+    "date": "2018-11-27T21:53:33+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/e5253f8f0e404f1d7bd1b92441e17f647350a4fa"
+  },
+  {
+    "sha": "a5ab07143b67e2efb1c203ebf17c12bdd43c853e",
+    "message": "Clarification to readme\n\nUpdating readme.",
+    "author": "DrTorte",
+    "committer": "web-flow",
+    "date": "2018-11-27T21:41:42+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/a5ab07143b67e2efb1c203ebf17c12bdd43c853e"
+  },
+  {
+    "sha": "ea7bf5c3f3ce711b11e0386e03a1da6682a39e21",
+    "message": "Merge pull request #10355 from travis-ci/more-visuals\n\nMake clearer one should not open a new issue here",
+    "author": "DrTorte",
+    "committer": "web-flow",
+    "date": "2018-11-27T21:40:02+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/ea7bf5c3f3ce711b11e0386e03a1da6682a39e21"
+  },
+  {
+    "sha": "11fc397644b3c03eead69e33b466022c9c3ec87f",
+    "message": "Update issue_template.md",
+    "author": "BanzaiMan",
+    "committer": "web-flow",
+    "date": "2018-11-27T21:28:32+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/11fc397644b3c03eead69e33b466022c9c3ec87f"
+  },
+  {
+    "sha": "70ae0408ccb771465cc11d912bf5911f4f61651f",
+    "message": "Update issue_template.md",
+    "author": "BanzaiMan",
+    "committer": "web-flow",
+    "date": "2018-11-27T19:45:41+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/70ae0408ccb771465cc11d912bf5911f4f61651f"
+  },
+  {
+    "sha": "21166b50716ebf826340ca004f810a16f33694e7",
+    "message": "Make clearer one should not open a new issue here",
+    "author": "BanzaiMan",
+    "committer": "web-flow",
+    "date": "2018-11-27T13:22:01+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/21166b50716ebf826340ca004f810a16f33694e7"
+  },
+  {
+    "sha": "df34d24d1640815f04f9fd1ccc3e4fa61da290f3",
+    "message": "Update issue-close-app.yml",
+    "author": "DrTorte",
+    "committer": "web-flow",
+    "date": "2018-11-26T14:40:07+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/df34d24d1640815f04f9fd1ccc3e4fa61da290f3"
+  },
+  {
+    "sha": "488fe7f32baa18393bd93e796eac33577eb2986c",
+    "message": "Merge pull request #10337 from ppeble/update_status_link_in_readme\n\nUpdate link to status page in README",
+    "author": "BanzaiMan",
+    "committer": "web-flow",
+    "date": "2018-11-16T14:36:26+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/488fe7f32baa18393bd93e796eac33577eb2986c"
+  },
+  {
+    "sha": "75e9520f8eab64fb23eb1da3bb2d6e4d424b7169",
+    "message": "Update link to status page in README",
+    "author": null,
+    "committer": null,
+    "date": "2018-11-14T03:26:11+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/75e9520f8eab64fb23eb1da3bb2d6e4d424b7169"
+  },
+  {
+    "sha": "e2bd2cff0d9981e221b7a1123b311dc775c3ceca",
+    "message": "adding automatic closure",
+    "author": "DrTorte",
+    "committer": "web-flow",
+    "date": "2018-11-02T20:14:02+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/e2bd2cff0d9981e221b7a1123b311dc775c3ceca"
+  },
+  {
+    "sha": "6fb8d9f876652778d9ef24b8e4b28a28010da21f",
+    "message": "Update README.md",
+    "author": "DrTorte",
+    "committer": "web-flow",
+    "date": "2018-10-22T21:35:49+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/6fb8d9f876652778d9ef24b8e4b28a28010da21f"
+  },
+  {
+    "sha": "3c350e1ed9944dc5a1419de9e80ccbcc8dea165a",
+    "message": "Create issue_template.md\n\nRedirecting to Forum",
+    "author": "DrTorte",
+    "committer": "web-flow",
+    "date": "2018-10-22T21:34:59+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/3c350e1ed9944dc5a1419de9e80ccbcc8dea165a"
+  },
+  {
+    "sha": "03ea4d51cf2cfa8c432777445c7fe8225afd3b00",
+    "message": "Drop mention of travis-core\n\nRIP travis-core\r\n\r\nResolves https://github.com/travis-ci/travis-ci/issues/10197.",
+    "author": "BanzaiMan",
+    "committer": "web-flow",
+    "date": "2018-10-07T17:22:37+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/03ea4d51cf2cfa8c432777445c7fe8225afd3b00"
+  },
+  {
+    "sha": "39c6901429d8730922b21b2aa61ac9bd0d1d1151",
+    "message": "Update stale.yml\n\nMaking stale a little more relaxed on its time, and changing the message slightly to indicate to respond to keep it from closing, or to open a new issue if it does close.",
+    "author": "DrTorte",
+    "committer": "web-flow",
+    "date": "2018-09-19T14:29:20+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/39c6901429d8730922b21b2aa61ac9bd0d1d1151"
+  },
+  {
+    "sha": "8e22d59803f7c7c578ea22f83dc1437768d10bac",
+    "message": "Adding pinned to exempt labels",
+    "author": "DrTorte",
+    "committer": "web-flow",
+    "date": "2018-09-19T13:53:58+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/8e22d59803f7c7c578ea22f83dc1437768d10bac"
+  },
+  {
+    "sha": "23ffaba16e708a27b8850f42c6f2f0a12d5535f3",
+    "message": "Update README.md",
+    "author": "DrTorte",
+    "committer": "web-flow",
+    "date": "2018-08-28T23:58:41+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/23ffaba16e708a27b8850f42c6f2f0a12d5535f3"
+  },
+  {
+    "sha": "f9da16d635cdf636a4d1ace9fb73b210ade42b5a",
+    "message": "Update stale.yml\n\nadded clarification on 24 hours from tag to close.",
+    "author": "DrTorte",
+    "committer": "web-flow",
+    "date": "2018-05-14T15:16:36+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/f9da16d635cdf636a4d1ace9fb73b210ade42b5a"
+  },
+  {
+    "sha": "03148a8e47a734923bf9e9da2c14167b3592e854",
+    "message": "Update README.md\n\nWoops.",
+    "author": "DrTorte",
+    "committer": "web-flow",
+    "date": "2018-05-02T14:07:25+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/03148a8e47a734923bf9e9da2c14167b3592e854"
+  },
+  {
+    "sha": "356cef1e8a46d709ad8560b3cef394b85d7a90ee",
+    "message": "Merge pull request #9562 from travis-ci/DrTorte-patch-1\n\nUpdate README.md",
+    "author": "DrTorte",
+    "committer": "web-flow",
+    "date": "2018-05-02T14:06:20+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/356cef1e8a46d709ad8560b3cef394b85d7a90ee"
+  },
+  {
+    "sha": "9b99e14823fcf28d013b78bd8c69c850977eb8ae",
+    "message": "Update README.md",
+    "author": "DrTorte",
+    "committer": "web-flow",
+    "date": "2018-05-02T14:03:04+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/9b99e14823fcf28d013b78bd8c69c850977eb8ae"
+  },
+  {
+    "sha": "ce6231e1942f17e44474669487033da6706219d8",
+    "message": "Update stale.yml",
+    "author": "DrTorte",
+    "committer": "web-flow",
+    "date": "2018-04-17T17:46:21+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/ce6231e1942f17e44474669487033da6706219d8"
+  },
+  {
+    "sha": "2fdf247e0efead44cc02871b0b01a60550a7284b",
+    "message": "Updating to enable closing",
+    "author": "DrTorte",
+    "committer": "web-flow",
+    "date": "2018-04-12T19:47:49+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/2fdf247e0efead44cc02871b0b01a60550a7284b"
+  },
+  {
+    "sha": "f94260b35966e84906b7b400917f281e53d3255d",
+    "message": "Fix stale.yml YAML formatting",
+    "author": "BanzaiMan",
+    "committer": "web-flow",
+    "date": "2018-04-05T18:27:41+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/f94260b35966e84906b7b400917f281e53d3255d"
+  },
+  {
+    "sha": "ab97db5f84eef0d8e65106509630e215f244a6ea",
+    "message": "Update stale.yml",
+    "author": "DrTorte",
+    "committer": "web-flow",
+    "date": "2018-04-04T16:40:28+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/ab97db5f84eef0d8e65106509630e215f244a6ea"
+  },
+  {
+    "sha": "664dd2451f87904a95dc1847ce58a954b5b6e5a8",
+    "message": "Merge pull request #9443 from travis-ci/DrTorte-adding-stale\n\nCreate stale.yml",
+    "author": "DrTorte",
+    "committer": "web-flow",
+    "date": "2018-04-04T14:44:14+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/664dd2451f87904a95dc1847ce58a954b5b6e5a8"
+  },
+  {
+    "sha": "732606f425cf60bf063c7fc172d8d3da2983e7f8",
+    "message": "Update CONTRIBUTING.md",
+    "author": "DrTorte",
+    "committer": "web-flow",
+    "date": "2018-04-04T14:26:56+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/732606f425cf60bf063c7fc172d8d3da2983e7f8"
+  },
+  {
+    "sha": "c2104858f1ffd0114e649ea6880458aff8cb2a9a",
+    "message": "Create stale.yml",
+    "author": "DrTorte",
+    "committer": "web-flow",
+    "date": "2018-04-04T14:14:21+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/c2104858f1ffd0114e649ea6880458aff8cb2a9a"
+  },
+  {
+    "sha": "0f890d191deff273ecd9fa60a4d12da91a4f4b96",
+    "message": "Merge pull request #9432 from travis-ci/DrTorte-adding-CoC\n\nCreate CODE_OF_CONDUCT.md",
+    "author": "DrTorte",
+    "committer": "web-flow",
+    "date": "2018-04-02T19:30:19+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/0f890d191deff273ecd9fa60a4d12da91a4f4b96"
+  },
+  {
+    "sha": "db7fec8693ad24c55412455254a4198f53903d96",
+    "message": "Create CODE_OF_CONDUCT.md\n\nAdding a CoC, adapted from Contributor Covenant, as per https://github.com/travis-pro/how-we-work/issues/66",
+    "author": "DrTorte",
+    "committer": "web-flow",
+    "date": "2018-04-02T19:16:05+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/db7fec8693ad24c55412455254a4198f53903d96"
+  },
+  {
+    "sha": "d82b9b0dffdedd61a7d6bbd40e08d768660db322",
+    "message": "Merge pull request #8256 from SUPERCILEX/patch-1\n\nRename README.markdown to README.md",
+    "author": "BanzaiMan",
+    "committer": "web-flow",
+    "date": "2017-08-16T01:17:36+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/d82b9b0dffdedd61a7d6bbd40e08d768660db322"
+  },
+  {
+    "sha": "d2c986fcf969dfa011140762520831b27b4e30b0",
+    "message": "Rename README.markdown to README.md",
+    "author": "SUPERCILEX",
+    "committer": "web-flow",
+    "date": "2017-08-16T01:13:35+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/d2c986fcf969dfa011140762520831b27b4e30b0"
+  },
+  {
+    "sha": "2cdc270f52ef28a682819c3a7cbe84caf81a9a46",
+    "message": "Merge pull request #6938 from markelog/patch-1\n\nUse new link for travis worker",
+    "author": "Lyoness",
+    "committer": "web-flow",
+    "date": "2017-08-11T11:32:52+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/2cdc270f52ef28a682819c3a7cbe84caf81a9a46"
+  },
+  {
+    "sha": "bdbc2363861fcad036aff092b427ffcf58c8bf33",
+    "message": "Use new link for travis worker\n\nSince previous was deprecated",
+    "author": "markelog",
+    "committer": "web-flow",
+    "date": "2016-11-27T03:55:28+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/bdbc2363861fcad036aff092b427ffcf58c8bf33"
+  },
+  {
+    "sha": "237d1471939f52b9a8419a794f4ea81c68ce20ff",
+    "message": "Merge pull request #6413 from nextPrime/patch-1\n\n[README.md] Use HTTPS link + fix dead link",
+    "author": "BanzaiMan",
+    "committer": "web-flow",
+    "date": "2016-08-05T04:07:42+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/237d1471939f52b9a8419a794f4ea81c68ce20ff"
+  },
+  {
+    "sha": "7f8403b4abf36dfac3265381338d81c62abcea9f",
+    "message": "[README.md] Use HTTPS link + fix dead link\n\nhttp://docs.opscode.com/ returns 404 now. Way Back machine shows the link redirected to https://docs.chef.io/index.html in early 2016. So I updated this link in this change.",
+    "author": "nextprime",
+    "committer": "web-flow",
+    "date": "2016-08-05T03:40:23+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/7f8403b4abf36dfac3265381338d81c62abcea9f"
+  },
+  {
+    "sha": "826d39c70bacf83a36cb5ab882fa8902765879cb",
+    "message": "Update CONTRIBUTING.md",
+    "author": "carlad",
+    "committer": "carlad",
+    "date": "2015-10-19T16:08:41+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/826d39c70bacf83a36cb5ab882fa8902765879cb"
+  },
+  {
+    "sha": "8f523279035d28b031284a8a12100dc3a7cbebfa",
+    "message": "Add link to travis-ci/travis-ci issue tracker",
+    "author": "carlad",
+    "committer": "carlad",
+    "date": "2015-10-19T16:07:49+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/8f523279035d28b031284a8a12100dc3a7cbebfa"
+  },
+  {
+    "sha": "7d4f83aa69f130d7b7ba687c95ce75911df71c2f",
+    "message": "Some updates for the issue tracker",
+    "author": "sarahhodne",
+    "committer": "sarahhodne",
+    "date": "2014-09-12T16:14:47+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/7d4f83aa69f130d7b7ba687c95ce75911df71c2f"
+  },
+  {
+    "sha": "59b3dd090353936b72fc247c0f0689aa2e0ec88d",
+    "message": "Update README.markdown\n\nMinor stylistic changes",
+    "author": "BanzaiMan",
+    "committer": "BanzaiMan",
+    "date": "2014-02-09T15:38:27+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/59b3dd090353936b72fc247c0f0689aa2e0ec88d"
+  },
+  {
+    "sha": "8675d46d0ec7f6040758d3c88472469ab6d112da",
+    "message": "Remove everything again\n\ntravis-migrations is working now, so none of the code in this repository\nis needed. This effectively reverts\n2b96e352722d2f3e94b39b6770f08f225470cd9f and\nc75b3c95de5c01b91ee74311d852955b775af046.",
+    "author": "sarahhodne",
+    "committer": "sarahhodne",
+    "date": "2014-02-08T18:14:19+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/8675d46d0ec7f6040758d3c88472469ab6d112da"
+  },
+  {
+    "sha": "b3e99de960d6ab98b516669b0963096143d47179",
+    "message": "bump travis-core for annotations support",
+    "author": "BanzaiMan",
+    "committer": "BanzaiMan",
+    "date": "2014-01-29T15:50:07+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/b3e99de960d6ab98b516669b0963096143d47179"
+  },
+  {
+    "sha": "c75b3c95de5c01b91ee74311d852955b775af046",
+    "message": "Revert \"REMOVE ALL THE THINGS\"\n\nThis reverts commit b09e9af1304c8f6debd8ef702713193163caa8de.\n\nIt turns out that travis-migrations app still needs some work, and we\nneed to perform migration soon.",
+    "author": "BanzaiMan",
+    "committer": "BanzaiMan",
+    "date": "2014-01-29T15:43:03+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/c75b3c95de5c01b91ee74311d852955b775af046"
+  },
+  {
+    "sha": "2b96e352722d2f3e94b39b6770f08f225470cd9f",
+    "message": "Revert \"Remove dotfiles, too.\"\n\nThis reverts commit aea0ef1db3fb8fe27e50fe298b622066d0cccefc.",
+    "author": "BanzaiMan",
+    "committer": "BanzaiMan",
+    "date": "2014-01-29T15:42:49+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/2b96e352722d2f3e94b39b6770f08f225470cd9f"
+  },
+  {
+    "sha": "aea0ef1db3fb8fe27e50fe298b622066d0cccefc",
+    "message": "Remove dotfiles, too.",
+    "author": "BanzaiMan",
+    "committer": "BanzaiMan",
+    "date": "2014-01-24T13:01:09+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/aea0ef1db3fb8fe27e50fe298b622066d0cccefc"
+  },
+  {
+    "sha": "11b6d01d5464953da809cf3c42dada1485e04427",
+    "message": "Merge pull request #1882 from travis-ci/hh-remove-all-the-things\n\nREMOVE ALL THE THINGS",
+    "author": "BanzaiMan",
+    "committer": "BanzaiMan",
+    "date": "2014-01-24T12:58:13+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/11b6d01d5464953da809cf3c42dada1485e04427"
+  },
+  {
+    "sha": "ac1b38d901ff3c2545cde041ccb6ba4c2edcd292",
+    "message": "docs(README): fix docs page link",
+    "author": "sarahhodne",
+    "committer": "sarahhodne",
+    "date": "2014-01-23T21:27:24+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/ac1b38d901ff3c2545cde041ccb6ba4c2edcd292"
+  },
+  {
+    "sha": "6f2c78ebc3e426ff7a34114a18eaf148ce2b5e5d",
+    "message": "docs(README): updated README to explain this and other travis-ci repositories",
+    "author": "sarahhodne",
+    "committer": "sarahhodne",
+    "date": "2014-01-23T21:22:38+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/6f2c78ebc3e426ff7a34114a18eaf148ce2b5e5d"
+  },
+  {
+    "sha": "b09e9af1304c8f6debd8ef702713193163caa8de",
+    "message": "REMOVE ALL THE THINGS\n\nClose #1841.",
+    "author": "sarahhodne",
+    "committer": "sarahhodne",
+    "date": "2014-01-23T20:47:38+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/b09e9af1304c8f6debd8ef702713193163caa8de"
+  },
+  {
+    "sha": "997053d4d9def89950e177ddfd48f5e4318e298e",
+    "message": "Merge pull request #1846 from jack-pappas/master\n\nAdd F# and FAKE to list of .NET/Mono projects.",
+    "author": "BanzaiMan",
+    "committer": "BanzaiMan",
+    "date": "2014-01-11T20:09:08+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/997053d4d9def89950e177ddfd48f5e4318e298e"
+  },
+  {
+    "sha": "446390a1c97da81223e77170ff0a65d2a504e7bf",
+    "message": "[skip ci] Add F# and FAKE to list of .NET/Mono projects.",
+    "author": "jack-pappas",
+    "committer": "jack-pappas",
+    "date": "2014-01-11T18:19:22+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/446390a1c97da81223e77170ff0a65d2a504e7bf"
+  },
+  {
+    "sha": "5c99aa9cd1cea2526a5847ff2a02154469da768c",
+    "message": "Remove .travis.yml\n\nThere is no need to run tests here.\nThe service has also been disabled.",
+    "author": "BanzaiMan",
+    "committer": "BanzaiMan",
+    "date": "2013-12-17T12:02:52+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/5c99aa9cd1cea2526a5847ff2a02154469da768c"
+  },
+  {
+    "sha": "193a04755afe162f36ea422714e8a7f4b9b4d598",
+    "message": "Merge pull request #1759 from javigomez/master\n\nAdd Joomla as PHP Project using Travis in readme.markdown",
+    "author": "BanzaiMan",
+    "committer": "BanzaiMan",
+    "date": "2013-12-17T12:01:47+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/193a04755afe162f36ea422714e8a7f4b9b4d598"
+  },
+  {
+    "sha": "c0596e00b74dc24134d99cbe64d9c8c78da54606",
+    "message": "Add Joomla as PHP Project using Travis",
+    "author": "javigomez",
+    "committer": "javigomez",
+    "date": "2013-12-17T11:53:34+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/c0596e00b74dc24134d99cbe64d9c8c78da54606"
+  },
+  {
+    "sha": "25a0c93bf13f50dd81b89cf1b85379624a8423c7",
+    "message": "Bump travis-core",
+    "author": "drogus",
+    "committer": "drogus",
+    "date": "2013-12-04T11:32:20+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/25a0c93bf13f50dd81b89cf1b85379624a8423c7"
+  },
+  {
+    "sha": "e9f1dcd3057fa14819a4d5dc7172f2654f9fe41b",
+    "message": "Use travis-core from master",
+    "author": "drogus",
+    "committer": "drogus",
+    "date": "2013-12-04T08:16:13+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/e9f1dcd3057fa14819a4d5dc7172f2654f9fe41b"
+  },
+  {
+    "sha": "4acc9de15ca7feda8c2e9fe9d51de4c76f8e6ba1",
+    "message": "Update rails",
+    "author": "drogus",
+    "committer": "drogus",
+    "date": "2013-12-03T11:28:33+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/4acc9de15ca7feda8c2e9fe9d51de4c76f8e6ba1"
+  },
+  {
+    "sha": "7dffea32910a528674d4ed98f29acc7941aa976c",
+    "message": "use travis-core with repos-settings branch",
+    "author": "drogus",
+    "committer": "drogus",
+    "date": "2013-12-03T10:34:55+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/7dffea32910a528674d4ed98f29acc7941aa976c"
+  },
+  {
+    "sha": "f7d772a2c2a5b60fc8e4168b11d121f4ac277a08",
+    "message": "Bump travis-core",
+    "author": "drogus",
+    "committer": "drogus",
+    "date": "2013-12-03T10:28:34+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/f7d772a2c2a5b60fc8e4168b11d121f4ac277a08"
+  },
+  {
+    "sha": "9ea738c5010aaa61ee374eb1b71b6e1b2b1da6c9",
+    "message": "Bump travis-core",
+    "author": "drogus",
+    "committer": "drogus",
+    "date": "2013-12-03T08:38:07+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/9ea738c5010aaa61ee374eb1b71b6e1b2b1da6c9"
+  },
+  {
+    "sha": "d3d59e2f8df2f05bf6d169d5a8daba0a7536bda4",
+    "message": "Merge pull request #1706 from nschonni/patch-3\n\nUpdate NodeJS project list",
+    "author": "sarahhodne",
+    "committer": "sarahhodne",
+    "date": "2013-11-30T19:57:38+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/d3d59e2f8df2f05bf6d169d5a8daba0a7536bda4"
+  },
+  {
+    "sha": "b0e4131a46192d20d5afa934a31e4c2bbc6c1d7e",
+    "message": "Update NodeJS project list\n\n- NodeJS and NPM are using in-house stuff now I think\r\n- Batman moved to its own organization",
+    "author": "nschonni",
+    "committer": "nschonni",
+    "date": "2013-11-30T19:21:02+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/b0e4131a46192d20d5afa934a31e4c2bbc6c1d7e"
+  },
+  {
+    "sha": "94f4d91724225a4ed79acc1dc99b563fd23839fa",
+    "message": "update the travis-core dep",
+    "author": "joshk",
+    "committer": "joshk",
+    "date": "2013-11-11T10:29:08+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/94f4d91724225a4ed79acc1dc99b563fd23839fa"
+  },
+  {
+    "sha": "67b5e91962e0874fa3f6f105e5531114f5a71308",
+    "message": "Merge pull request #1520 from romainberger/fix-link\n\nFix emberjs link in Readme",
+    "author": "joshk",
+    "committer": "joshk",
+    "date": "2013-10-20T01:29:16+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/67b5e91962e0874fa3f6f105e5531114f5a71308"
+  },
+  {
+    "sha": "6ac847d807762da474c64d39c542993958bfa8f4",
+    "message": "Fix emberjs link in Readme",
+    "author": "romainberger",
+    "committer": "romainberger",
+    "date": "2013-10-16T22:59:07+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/6ac847d807762da474c64d39c542993958bfa8f4"
+  },
+  {
+    "sha": "4d463b16b5a85d7e51a6149c14a3c10dca3eb896",
+    "message": "Merge branch 'master' of github.com:travis-ci/travis-ci",
+    "author": "rkh",
+    "committer": "rkh",
+    "date": "2013-10-03T11:45:08+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/4d463b16b5a85d7e51a6149c14a3c10dca3eb896"
+  },
+  {
+    "sha": "c5f7e217928d47e13294e8af1157bcf874e4eaeb",
+    "message": "update core and support",
+    "author": "rkh",
+    "committer": "rkh",
+    "date": "2013-10-03T11:43:32+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/c5f7e217928d47e13294e8af1157bcf874e4eaeb"
+  },
+  {
+    "sha": "96070b0843fa57d78ce0681fcef6178fd2ef886d",
+    "message": "Merge pull request #1462 from francisgo/patch-1\n\nAdd images of first and second design iteration to repository",
+    "author": "joshk",
+    "committer": "joshk",
+    "date": "2013-09-26T17:40:31+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/96070b0843fa57d78ce0681fcef6178fd2ef886d"
+  },
+  {
+    "sha": "91347a2c68e61224e6582408bc9fb1281e9608bf",
+    "message": "Add images of first and second design iteration to repository",
+    "author": "fgo",
+    "committer": "fgo",
+    "date": "2013-09-26T11:35:16+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/91347a2c68e61224e6582408bc9fb1281e9608bf"
+  },
+  {
+    "sha": "528e5abed070751fdbc9a3609ac73cc6421df945",
+    "message": "Merge pull request #1439 from nschonni/patch-3\n\nRemove references to the deleted Technical Overview docs",
+    "author": "joshk",
+    "committer": "joshk",
+    "date": "2013-09-19T00:28:08+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/528e5abed070751fdbc9a3609ac73cc6421df945"
+  },
+  {
+    "sha": "331ae4155992ef3e41f2709ac3f0b73a8bd6b699",
+    "message": "Remove references to the deleted Technical Overview docs\n\nFixes gh-1438",
+    "author": "nschonni",
+    "committer": "nschonni",
+    "date": "2013-09-18T21:01:34+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/331ae4155992ef3e41f2709ac3f0b73a8bd6b699"
+  },
+  {
+    "sha": "e71ced182b72b7471aee118d76e6ec139fcfb4c8",
+    "message": "update core and support [ci skip]",
+    "author": "rkh",
+    "committer": "rkh",
+    "date": "2013-09-13T13:58:22+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/e71ced182b72b7471aee118d76e6ec139fcfb4c8"
+  },
+  {
+    "sha": "41a5c99d464cb0bbe6266330d0e8b1bd5655de14",
+    "message": "Bump travis-core",
+    "author": "drogus",
+    "committer": "drogus",
+    "date": "2013-09-09T22:21:20+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/41a5c99d464cb0bbe6266330d0e8b1bd5655de14"
+  },
+  {
+    "sha": "0a5b6cc76af99ec0af994d6a0d025500edeb1e37",
+    "message": "Merge pull request #1413 from lloydde/patch-1\n\nreadme: point travis-worker to github repo",
+    "author": "rkh",
+    "committer": "rkh",
+    "date": "2013-09-09T15:24:22+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/0a5b6cc76af99ec0af994d6a0d025500edeb1e37"
+  },
+  {
+    "sha": "57a64970bfe0c6b485a2c75f7c529439f549eede",
+    "message": "readme: point travis-worker to github repo\n\n$ curl -i about.travis-ci.org/docs/dev/worker/\r\nHTTP/1.1 404 Not Found\r\nServer: GitHub.com\r\nContent-Type: text/html\r\nContent-Length: 9371\r\nAccept-Ranges: bytes\r\nDate: Mon, 09 Sep 2013 15:18:12 GMT\r\nVia: 1.1 varnish\r\nAge: 0\r\nConnection: keep-alive\r\nX-Served-By: cache-sv63-SJC3\r\nX-Cache: MISS\r\nX-Cache-Hits: 0\r\nX-Timer: S1378739892.310816526,VS0,VE74\r\nVary: Accept-Encoding\r\n[snip]",
+    "author": "dwlf",
+    "committer": "dwlf",
+    "date": "2013-09-09T15:19:30+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/57a64970bfe0c6b485a2c75f7c529439f549eede"
+  },
+  {
+    "sha": "b6ed77088f1d75e6d501558a9db63426bd3d0451",
+    "message": "Bump travis-core",
+    "author": "drogus",
+    "committer": "drogus",
+    "date": "2013-09-01T18:37:04+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/b6ed77088f1d75e6d501558a9db63426bd3d0451"
+  },
+  {
+    "sha": "a49747d2c383f432554ecaef37b2e0130a35ad76",
+    "message": "Starting Travis::Features is no longer needed",
+    "author": "drogus",
+    "committer": "drogus",
+    "date": "2013-08-14T09:21:31+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/a49747d2c383f432554ecaef37b2e0130a35ad76"
+  },
+  {
+    "sha": "452572f302bb8f290eaf00116f3b46306a1c9c26",
+    "message": "Bump travis-core (cancel changes)",
+    "author": "drogus",
+    "committer": "drogus",
+    "date": "2013-08-09T16:39:19+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/452572f302bb8f290eaf00116f3b46306a1c9c26"
+  },
+  {
+    "sha": "aeb8cabd3b43ba44e73e86771a0eca9e343ba182",
+    "message": "Add hack for ddl_transactions",
+    "author": "drogus",
+    "committer": "drogus",
+    "date": "2013-07-10T11:23:26+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/aeb8cabd3b43ba44e73e86771a0eca9e343ba182"
+  },
+  {
+    "sha": "84cdfd6801684807419d7545906effbf7986466f",
+    "message": "Use hh-update-user-when-renamed branch for travis-core",
+    "author": "drogus",
+    "committer": "drogus",
+    "date": "2013-07-08T13:51:49+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/84cdfd6801684807419d7545906effbf7986466f"
+  },
+  {
+    "sha": "c40720c4af15fc1a5abf628b77d0bc37546a6a12",
+    "message": "Merge pull request #1271 from dmyers/master\n\nFixed twitter link in readme",
+    "author": "roidrage",
+    "committer": "roidrage",
+    "date": "2013-07-21T19:18:42+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/c40720c4af15fc1a5abf628b77d0bc37546a6a12"
+  },
+  {
+    "sha": "7d269f3c684cca491ed25b885b1ca554e51fcf76",
+    "message": "Fixed twitter link in readme",
+    "author": "dmyers",
+    "committer": "dmyers",
+    "date": "2013-07-21T18:54:19+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/7d269f3c684cca491ed25b885b1ca554e51fcf76"
+  },
+  {
+    "sha": "77d65e7833fa43e5a606e57c0caa53befdef3110",
+    "message": "Finish a sentence in CONTRIBUTING.md",
+    "author": "sarahhodne",
+    "committer": "sarahhodne",
+    "date": "2013-07-16T08:52:26+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/77d65e7833fa43e5a606e57c0caa53befdef3110"
+  },
+  {
+    "sha": "c2d9102c12e9abe707d612ba63e4382f3adc0b8f",
+    "message": "Update contributor guidelines",
+    "author": "sarahhodne",
+    "committer": "sarahhodne",
+    "date": "2013-07-16T08:47:20+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/c2d9102c12e9abe707d612ba63e4382f3adc0b8f"
+  },
+  {
+    "sha": "8407ae6574981971fdfb605db14dfd3f2d880f09",
+    "message": "update core",
+    "author": "joshk",
+    "committer": "joshk",
+    "date": "2013-07-08T11:51:23+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/8407ae6574981971fdfb605db14dfd3f2d880f09"
+  },
+  {
+    "sha": "4e471188bd00eda634af4db95ed0bb7b8a877d64",
+    "message": "bump core for migration changes",
+    "author": "joshk",
+    "committer": "joshk",
+    "date": "2013-07-06T19:38:46+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/4e471188bd00eda634af4db95ed0bb7b8a877d64"
+  },
+  {
+    "sha": "d4e586da873428e42373e4ed3e7b722bed564550",
+    "message": "some migration changes",
+    "author": "joshk",
+    "committer": "joshk",
+    "date": "2013-07-05T17:10:40+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/d4e586da873428e42373e4ed3e7b722bed564550"
+  },
+  {
+    "sha": "cb270478516504db9ca6a46f082d8cdaaa9a2e35",
+    "message": "update travis-core for some new migrations",
+    "author": "joshk",
+    "committer": "joshk",
+    "date": "2013-07-05T11:47:46+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/cb270478516504db9ca6a46f082d8cdaaa9a2e35"
+  },
+  {
+    "sha": "59f5cad5cddcfac4a3be67bba83e6eada0eaa8a1",
+    "message": "bump travis-core for updated migrations",
+    "author": "joshk",
+    "committer": "joshk",
+    "date": "2013-07-02T16:25:33+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/59f5cad5cddcfac4a3be67bba83e6eada0eaa8a1"
+  },
+  {
+    "sha": "bd0eb5456726245a3b8c55d99b6d3d37ee02302f",
+    "message": "Bump travis-core",
+    "author": "drogus",
+    "committer": "drogus",
+    "date": "2013-06-29T17:58:56+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/bd0eb5456726245a3b8c55d99b6d3d37ee02302f"
+  },
+  {
+    "sha": "42f522c27c32449a5a555c72270954632905b298",
+    "message": "Bump travis-core",
+    "author": "drogus",
+    "committer": "drogus",
+    "date": "2013-06-29T13:44:51+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/42f522c27c32449a5a555c72270954632905b298"
+  },
+  {
+    "sha": "30e0fc2c0a2edf230e7748155495a7790969fa74",
+    "message": "Bump travis-core",
+    "author": "drogus",
+    "committer": "drogus",
+    "date": "2013-06-29T12:58:33+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/30e0fc2c0a2edf230e7748155495a7790969fa74"
+  },
+  {
+    "sha": "7f387bca7226ee3daa53b76b2a232c48e52dda50",
+    "message": "Bump travis-core",
+    "author": "drogus",
+    "committer": "drogus",
+    "date": "2013-06-29T12:54:02+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/7f387bca7226ee3daa53b76b2a232c48e52dda50"
+  },
+  {
+    "sha": "3fcb181121037c032046efcc48a0a5f8331d4c66",
+    "message": "Bump travis-core",
+    "author": "drogus",
+    "committer": "drogus",
+    "date": "2013-06-29T12:38:43+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/3fcb181121037c032046efcc48a0a5f8331d4c66"
+  },
+  {
+    "sha": "8710533d18093b8f03ca5a31ec4775e85c9b4c57",
+    "message": "Merge pull request #1180 from matteofigus/master\n\nNancy link is broken on Readme file",
+    "author": "sarahhodne",
+    "committer": "sarahhodne",
+    "date": "2013-06-20T10:47:01+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/8710533d18093b8f03ca5a31ec4775e85c9b4c57"
+  },
+  {
+    "sha": "fbef55a4c3f6ac976e75cac27326cbd9b7daeb04",
+    "message": "Nancy link fixed on Readme",
+    "author": null,
+    "committer": null,
+    "date": "2013-06-20T10:41:47+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/fbef55a4c3f6ac976e75cac27326cbd9b7daeb04"
+  },
+  {
+    "sha": "abdf23c30cc55390c67201df533f68740d5531ec",
+    "message": "Merge pull request #1154 from dmromanov/master\n\nFix \"Travis workers\" repository URL",
+    "author": "joshk",
+    "committer": "joshk",
+    "date": "2013-06-10T10:46:13+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/abdf23c30cc55390c67201df533f68740d5531ec"
+  },
+  {
+    "sha": "764a0f66633e25c0d73a7c75c2d70b4cc2ddf1c3",
+    "message": "Fix Travis workers repository URL",
+    "author": null,
+    "committer": null,
+    "date": "2013-06-10T10:43:32+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/764a0f66633e25c0d73a7c75c2d70b4cc2ddf1c3"
+  },
+  {
+    "sha": "e304d4fdc432ce04658a030c3f39883a235f8236",
+    "message": "Merge pull request #1138 from halorgium/faq-fix\n\nFix contact details for Josh",
+    "author": "joshk",
+    "committer": "joshk",
+    "date": "2013-06-01T16:28:40+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/e304d4fdc432ce04658a030c3f39883a235f8236"
+  },
+  {
+    "sha": "430b6cbdc6fd7d38d785452103e1fc6e5b7b21d5",
+    "message": "Remove the FAQ",
+    "author": "halorgium",
+    "committer": "halorgium",
+    "date": "2013-06-01T16:13:14+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/430b6cbdc6fd7d38d785452103e1fc6e5b7b21d5"
+  },
+  {
+    "sha": "03e9284cf38a205c04591ec39fe60f4b72b4682d",
+    "message": "Update travis-core",
+    "author": "sarahhodne",
+    "committer": "sarahhodne",
+    "date": "2013-05-24T07:56:55+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/03e9284cf38a205c04591ec39fe60f4b72b4682d"
+  },
+  {
+    "sha": "735517753e92bb79a22f01313fa3cfaec2a3717c",
+    "message": "Update travis-core",
+    "author": "sarahhodne",
+    "committer": "sarahhodne",
+    "date": "2013-05-21T12:31:10+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/735517753e92bb79a22f01313fa3cfaec2a3717c"
+  },
+  {
+    "sha": "ae89032c5d8fed2cdb11a3f54071d0b62a7dcb09",
+    "message": "Add Nancy to projects in README\n\nCloses #1031.",
+    "author": "sarahhodne",
+    "committer": "sarahhodne",
+    "date": "2013-05-16T14:36:02+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/ae89032c5d8fed2cdb11a3f54071d0b62a7dcb09"
+  },
+  {
+    "sha": "5be1d21a5eedfd5d81ee8b5dbb0355e4ee9c88bb",
+    "message": "update dependencies",
+    "author": "rkh",
+    "committer": "rkh",
+    "date": "2013-05-08T14:57:21+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/5be1d21a5eedfd5d81ee8b5dbb0355e4ee9c88bb"
+  },
+  {
+    "sha": "eb8f678f93d5111ed451ff091c0424a45818fbeb",
+    "message": "Bump travis-core",
+    "author": "drogus",
+    "committer": "drogus",
+    "date": "2013-05-05T02:44:21+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/eb8f678f93d5111ed451ff091c0424a45818fbeb"
+  },
+  {
+    "sha": "87f811a2b1eb4defcc547851bf78d0a6c2c17de7",
+    "message": "Bump travis-core",
+    "author": "drogus",
+    "committer": "drogus",
+    "date": "2013-05-04T23:30:05+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/87f811a2b1eb4defcc547851bf78d0a6c2c17de7"
+  },
+  {
+    "sha": "686fd9fc1ba56a5c73008b00be958c669de81eb5",
+    "message": "Merge pull request #1079 from travis-ci/mm-green-tests\n\nCleaner, greener tests.",
+    "author": "roidrage",
+    "committer": "roidrage",
+    "date": "2013-04-29T18:41:01+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/686fd9fc1ba56a5c73008b00be958c669de81eb5"
+  },
+  {
+    "sha": "1fd59aaf70db004d2b58e55fc3bcab4b0b43a902",
+    "message": "Create database.",
+    "author": "roidrage",
+    "committer": "roidrage",
+    "date": "2013-04-29T18:33:36+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/1fd59aaf70db004d2b58e55fc3bcab4b0b43a902"
+  },
+  {
+    "sha": "0c64206721d773bbe464b768704923b95bbf6155",
+    "message": "rake bundle doesn't work.",
+    "author": "roidrage",
+    "committer": "roidrage",
+    "date": "2013-04-29T18:15:48+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/0c64206721d773bbe464b768704923b95bbf6155"
+  },
+  {
+    "sha": "3f9518540b9ab76c8e06aad9438b04d7d5bac55c",
+    "message": "Cleaner, greener tests.",
+    "author": "roidrage",
+    "committer": "roidrage",
+    "date": "2013-04-29T18:02:54+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/3f9518540b9ab76c8e06aad9438b04d7d5bac55c"
+  },
+  {
+    "sha": "e277e137eef81e38b7c5d22b749081cdb6811227",
+    "message": "Update CONTRIBUTING file",
+    "author": "sarahhodne",
+    "committer": "sarahhodne",
+    "date": "2013-04-27T03:15:27+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/e277e137eef81e38b7c5d22b749081cdb6811227"
+  },
+  {
+    "sha": "8d3dd6fdb6f6f256fb0706c0e6baa7066d24a2ed",
+    "message": "Update README\n\n- Fix formatting.\n- Remove information about the travis-ci Rails app as it is not in use\n  anymore.\n- Add information on what this repository is now.\n- Add some contributor docs\n- Wrap to 80 characters",
+    "author": "sarahhodne",
+    "committer": "sarahhodne",
+    "date": "2013-04-27T02:06:53+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/8d3dd6fdb6f6f256fb0706c0e6baa7066d24a2ed"
+  },
+  {
+    "sha": "2a477b4f40ef00187c9d0edc86a0242f1c4c18f0",
+    "message": "Change README format to Markdown\n\nWe use Markdown on all our other projects (that have READMEs), and since\nMarkdown has become the de facto README format it should be easier for\nnew people to contribute to it.",
+    "author": "sarahhodne",
+    "committer": "sarahhodne",
+    "date": "2013-04-27T02:04:14+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/2a477b4f40ef00187c9d0edc86a0242f1c4c18f0"
+  },
+  {
+    "sha": "1c418d35036e69233293162e6c06b600da6927c5",
+    "message": "Merge pull request #1068 from fionatay/master\n\nInclude IRC channel name in README and link to webchat",
+    "author": "sarahhodne",
+    "committer": "sarahhodne",
+    "date": "2013-04-25T08:20:03+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/1c418d35036e69233293162e6c06b600da6927c5"
+  },
+  {
+    "sha": "45fcc212148ac7f3f003da551807e9e2247c8b52",
+    "message": "Update README.textile\n\nExplicitly include the IRC channel name so users without an IRC client aren't SOL",
+    "author": "tay",
+    "committer": "tay",
+    "date": "2013-04-25T07:56:31+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/45fcc212148ac7f3f003da551807e9e2247c8b52"
+  },
+  {
+    "sha": "a5160cf26e7a0ff904f01c51bf742a2068c1c83f",
+    "message": "bundle update",
+    "author": "rkh",
+    "committer": "rkh",
+    "date": "2013-04-22T13:35:07+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/a5160cf26e7a0ff904f01c51bf742a2068c1c83f"
+  },
+  {
+    "sha": "dc97d69c4efa111ff6b491363c37a080922eb450",
+    "message": "Merge pull request #1055 from gilesbowkett/readme\n\nClean up README",
+    "author": "sarahhodne",
+    "committer": "sarahhodne",
+    "date": "2013-04-19T22:27:49+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/dc97d69c4efa111ff6b491363c37a080922eb450"
+  },
+  {
+    "sha": "c9ebae6982a89490faeb75c4069a116e3180afed",
+    "message": "tweaks",
+    "author": "gilesbowkett",
+    "committer": "gilesbowkett",
+    "date": "2013-04-19T18:40:49+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/c9ebae6982a89490faeb75c4069a116e3180afed"
+  },
+  {
+    "sha": "324f7e6547e15a048de576d4a8e5f044cb2aa837",
+    "message": "restored long lines",
+    "author": "gilesbowkett",
+    "committer": "gilesbowkett",
+    "date": "2013-04-19T18:39:14+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/324f7e6547e15a048de576d4a8e5f044cb2aa837"
+  },
+  {
+    "sha": "e3915cbe4ddc17b45217ceb5202b7fa370cc3d30",
+    "message": "tweaked, rewrote, tidied up",
+    "author": "gilesbowkett",
+    "committer": "gilesbowkett",
+    "date": "2013-04-19T18:35:20+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/e3915cbe4ddc17b45217ceb5202b7fa370cc3d30"
+  },
+  {
+    "sha": "1565a6f678bbcbd72db0b92f5d09f259ad501f64",
+    "message": "Bump travis-core",
+    "author": "drogus",
+    "committer": "drogus",
+    "date": "2013-04-18T10:55:40+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/1565a6f678bbcbd72db0b92f5d09f259ad501f64"
+  },
+  {
+    "sha": "3cc74a80e4df1b070e9290ae633d44efee3d255f",
+    "message": "Merge pull request #993 from nschonni/patch-2\n\nFirst cut generic Contributing.md file for Travis",
+    "author": "joshk",
+    "committer": "joshk",
+    "date": "2013-03-19T01:36:35+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/3cc74a80e4df1b070e9290ae633d44efee3d255f"
+  },
+  {
+    "sha": "e649ade42206a4cedafd4ba5a953a4a61d5ca6a9",
+    "message": "First cut generic Contributing.md file for Travis\n\nFor https://github.com/travis-ci/travis-ci/issues/940",
+    "author": "nschonni",
+    "committer": "nschonni",
+    "date": "2013-03-19T01:29:39+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/e649ade42206a4cedafd4ba5a953a4a61d5ca6a9"
+  },
+  {
+    "sha": "60b4e5b92dcee6abf10d227420e3e8443874e386",
+    "message": "update things",
+    "author": "rkh",
+    "committer": "rkh",
+    "date": "2013-03-18T15:24:42+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/60b4e5b92dcee6abf10d227420e3e8443874e386"
+  },
+  {
+    "sha": "ab2acd688e5353114fcd470c82d01dbbe89da8bc",
+    "message": "Bump travis-core",
+    "author": "drogus",
+    "committer": "drogus",
+    "date": "2013-03-16T13:58:21+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/ab2acd688e5353114fcd470c82d01dbbe89da8bc"
+  },
+  {
+    "sha": "3bfd2c44df861563955f1829aea2bae7de3d60b2",
+    "message": "Bump travis-core",
+    "author": "drogus",
+    "committer": "drogus",
+    "date": "2013-03-16T13:42:40+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/3bfd2c44df861563955f1829aea2bae7de3d60b2"
+  },
+  {
+    "sha": "92331cd117cae9b227ace61e9ad35ba9621a0724",
+    "message": "Bump travis-core",
+    "author": "drogus",
+    "committer": "drogus",
+    "date": "2013-02-08T22:05:29+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/92331cd117cae9b227ace61e9ad35ba9621a0724"
+  },
+  {
+    "sha": "3b51dceb04e9a13a33cf374f274cbe29e5efe15b",
+    "message": "Bump travis-core",
+    "author": "drogus",
+    "committer": "drogus",
+    "date": "2013-02-08T21:29:28+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/3b51dceb04e9a13a33cf374f274cbe29e5efe15b"
+  },
+  {
+    "sha": "9356033ae80e7fda710cadf3cf9ab1cbd0d5b71f",
+    "message": "Use travis-core from master",
+    "author": "drogus",
+    "committer": "drogus",
+    "date": "2013-02-07T02:39:15+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/9356033ae80e7fda710cadf3cf9ab1cbd0d5b71f"
+  },
+  {
+    "sha": "b8b25a5becf01e87afe7e9dd4d0d06af86739b2f",
+    "message": "Use travis-core from ps-db-encryption",
+    "author": "drogus",
+    "committer": "drogus",
+    "date": "2013-02-03T17:16:05+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/b8b25a5becf01e87afe7e9dd4d0d06af86739b2f"
+  },
+  {
+    "sha": "7bbb0ee6911a04c92159736c1481394563364f7d",
+    "message": "update core and support",
+    "author": "rkh",
+    "committer": "rkh",
+    "date": "2013-01-29T13:57:43+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/7bbb0ee6911a04c92159736c1481394563364f7d"
+  },
+  {
+    "sha": "2be7687240a994ffe5ae26de7f43f10dc476b6af",
+    "message": "bump things",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2013-01-26T20:26:20+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/2be7687240a994ffe5ae26de7f43f10dc476b6af"
+  },
+  {
+    "sha": "7cedece97b5bee2255de803ebb1ee0fb4aa246c6",
+    "message": "bump travis-core",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2013-01-25T21:56:41+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/7cedece97b5bee2255de803ebb1ee0fb4aa246c6"
+  },
+  {
+    "sha": "251a14c896e1f9ead15cbfdf999dcd1ef1848806",
+    "message": "bump deps",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2013-01-24T23:53:33+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/251a14c896e1f9ead15cbfdf999dcd1ef1848806"
+  },
+  {
+    "sha": "2199ac8e6a0cbfcb30f9225542d77d61a104af44",
+    "message": "Bump travis-core",
+    "author": "drogus",
+    "committer": "drogus",
+    "date": "2013-01-15T14:02:20+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/2199ac8e6a0cbfcb30f9225542d77d61a104af44"
+  },
+  {
+    "sha": "17a31a477bfca34853f4932875677e37bd444c8f",
+    "message": "Bump Rails.\n\nThis app is not being served anymore, but better safe than sorry.",
+    "author": "roidrage",
+    "committer": "roidrage",
+    "date": "2013-01-11T09:27:54+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/17a31a477bfca34853f4932875677e37bd444c8f"
+  },
+  {
+    "sha": "da84e341de5ecf10d3f6edfbb1b69c73a55bff48",
+    "message": "switch back to core master",
+    "author": "rkh",
+    "committer": "rkh",
+    "date": "2013-01-08T12:43:05+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/da84e341de5ecf10d3f6edfbb1b69c73a55bff48"
+  },
+  {
+    "sha": "018d089b323b401e564cf0bf06fc2c163ec0f946",
+    "message": "update core",
+    "author": "rkh",
+    "committer": "rkh",
+    "date": "2013-01-07T19:45:37+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/018d089b323b401e564cf0bf06fc2c163ec0f946"
+  },
+  {
+    "sha": "f5c0d27fe2d899066d0f0ae9a5afa5c749d412cc",
+    "message": "dummy branch",
+    "author": "rkh",
+    "committer": "rkh",
+    "date": "2013-01-07T19:33:02+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/f5c0d27fe2d899066d0f0ae9a5afa5c749d412cc"
+  },
+  {
+    "sha": "88bcef87992e2487246e93707da0ee765ac2bd97",
+    "message": "update dependencies",
+    "author": "rkh",
+    "committer": "rkh",
+    "date": "2013-01-07T17:04:09+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/88bcef87992e2487246e93707da0ee765ac2bd97"
+  },
+  {
+    "sha": "1c9e563b2478d896ded0c9d61b6d593509ebaf68",
+    "message": "do not try to set hosts in dev mode",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-12-11T17:04:02+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/1c9e563b2478d896ded0c9d61b6d593509ebaf68"
+  },
+  {
+    "sha": "59d839edddf76a79256e9e4105771c87874fad9e",
+    "message": "try fixing the result image responder",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-12-11T14:34:56+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/59d839edddf76a79256e9e4105771c87874fad9e"
+  },
+  {
+    "sha": "880e5d2cd160fe585171b67acdb96b409db652c2",
+    "message": "try forcing the asset host to assets* apps",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-12-11T13:41:32+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/880e5d2cd160fe585171b67acdb96b409db652c2"
+  },
+  {
+    "sha": "b41036e2d3ee42d3d9241bf442d1b781ae160c69",
+    "message": "try to disable refraction",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-12-11T13:26:28+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/b41036e2d3ee42d3d9241bf442d1b781ae160c69"
+  },
+  {
+    "sha": "1eb84d53d91987967780fc839278a745dbf4faa7",
+    "message": "update travis-core and fix v1 servicehooks controller",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-12-11T12:57:28+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/1eb84d53d91987967780fc839278a745dbf4faa7"
+  },
+  {
+    "sha": "9f70a5c64847a0a9f954d0d328635fb4b36d2f77",
+    "message": "downgrade rails, since log_rage is incompatible",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-12-10T00:25:18+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/9f70a5c64847a0a9f954d0d328635fb4b36d2f77"
+  },
+  {
+    "sha": "bcb6ebc00f0af066ba1ae8adbefcec5262404ffa",
+    "message": "remove branch",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-12-10T00:15:55+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/bcb6ebc00f0af066ba1ae8adbefcec5262404ffa"
+  },
+  {
+    "sha": "cd04dc73793f927e2f6be6a34834e3ed2569efd7",
+    "message": "do not require sidekiqs",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-12-05T14:00:44+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/cd04dc73793f927e2f6be6a34834e3ed2569efd7"
+  },
+  {
+    "sha": "9e8ad01ae27b34e2c55bd66ccd5fcdffa90e123f",
+    "message": "use sf-rich-states",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-12-05T13:57:09+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/9e8ad01ae27b34e2c55bd66ccd5fcdffa90e123f"
+  },
+  {
+    "sha": "a0e4dada7eb30b41817d9d3c5222b519502ef87a",
+    "message": "no need to set up services",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-11-27T01:01:06+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/a0e4dada7eb30b41817d9d3c5222b519502ef87a"
+  },
+  {
+    "sha": "18b6874865f2d26cf81804738be85977a8400d2a",
+    "message": "use registered services",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-11-24T00:14:39+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/18b6874865f2d26cf81804738be85977a8400d2a"
+  },
+  {
+    "sha": "f4072fd23ee593e2779263c48755abd67e246764",
+    "message": "bump travis-core and sidekiqs",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-11-23T23:46:11+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/f4072fd23ee593e2779263c48755abd67e246764"
+  },
+  {
+    "sha": "407cf6abfdee5cbdd597d256880702ca83178b60",
+    "message": "bump stuff",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-11-23T22:31:50+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/407cf6abfdee5cbdd597d256880702ca83178b60"
+  },
+  {
+    "sha": "ff9f0c2085b729014aa5d1d3a3af85c0f636df60",
+    "message": "use registered services",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-11-19T04:03:17+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/ff9f0c2085b729014aa5d1d3a3af85c0f636df60"
+  },
+  {
+    "sha": "43af342fa11fabaca3b890b05c6aea86da749f25",
+    "message": "bump deps",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-11-11T01:08:21+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/43af342fa11fabaca3b890b05c6aea86da749f25"
+  },
+  {
+    "sha": "f67ea371a968f1771913c567891e17acced1543a",
+    "message": "Merge branch 'master' of github.com:travis-ci/travis-ci",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-11-11T00:26:12+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/f67ea371a968f1771913c567891e17acced1543a"
+  },
+  {
+    "sha": "42baaa4e361ee6db4f7857c7e8ac85355c2ebb27",
+    "message": "Update .travis.yml",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-11-10T23:08:13+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/42baaa4e361ee6db4f7857c7e8ac85355c2ebb27"
+  },
+  {
+    "sha": "3a5ec565d802c22beb5f64d4b6b56131108701a9",
+    "message": "bump travis-core",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-11-07T07:29:29+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/3a5ec565d802c22beb5f64d4b6b56131108701a9"
+  },
+  {
+    "sha": "6bafdb7a9894e199558def457f0d5217ba9e641f",
+    "message": "bump deps",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-11-07T06:30:33+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/6bafdb7a9894e199558def457f0d5217ba9e641f"
+  },
+  {
+    "sha": "83746af178fb8afd108703f0af07a20af56a5f9d",
+    "message": "Merge branch 'master' into mm-sidekiq-user-sync",
+    "author": "roidrage",
+    "committer": "roidrage",
+    "date": "2012-11-05T14:36:40+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/83746af178fb8afd108703f0af07a20af56a5f9d"
+  },
+  {
+    "sha": "b58947e8f7f0cbff5d51f0849233fb21928a3dfb",
+    "message": "bump travis-core",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-11-05T14:15:18+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/b58947e8f7f0cbff5d51f0849233fb21928a3dfb"
+  },
+  {
+    "sha": "5dd379e60b87140ef5453b3bcb84f39e76812f08",
+    "message": "Merge branch 'master' into mm-sidekiq-user-sync",
+    "author": "roidrage",
+    "committer": "roidrage",
+    "date": "2012-11-05T09:27:23+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/5dd379e60b87140ef5453b3bcb84f39e76812f08"
+  },
+  {
+    "sha": "098062c2919595c079db5a56774124661484a56b",
+    "message": "Allow flipping Sidekiq sync for single users.",
+    "author": "roidrage",
+    "committer": "roidrage",
+    "date": "2012-11-05T09:27:07+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/098062c2919595c079db5a56774124661484a56b"
+  },
+  {
+    "sha": "cb343ce7546ce85886e48bcd6bf0e9074902b39b",
+    "message": "Add logging.",
+    "author": "roidrage",
+    "committer": "roidrage",
+    "date": "2012-11-05T09:19:21+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/cb343ce7546ce85886e48bcd6bf0e9074902b39b"
+  },
+  {
+    "sha": "209f194f683f195242507cf1070dcfe8a9916850",
+    "message": "bump travis-core",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-11-05T01:44:38+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/209f194f683f195242507cf1070dcfe8a9916850"
+  },
+  {
+    "sha": "3ef425bd499910d06152784c57f7024478729c48",
+    "message": "bump travis-core",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-11-03T08:11:15+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/3ef425bd499910d06152784c57f7024478729c48"
+  },
+  {
+    "sha": "fae6319869a5cb98b4a25d188909856dce692d62",
+    "message": "Reraise error when sync failed.",
+    "author": "roidrage",
+    "committer": "roidrage",
+    "date": "2012-11-02T11:04:41+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/fae6319869a5cb98b4a25d188909856dce692d62"
+  },
+  {
+    "sha": "3caf2063a72872a6640deb9fb1674e8845ec1275",
+    "message": "Use user_id only when triggering Sidekiq.",
+    "author": "roidrage",
+    "committer": "roidrage",
+    "date": "2012-11-02T10:24:32+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/3caf2063a72872a6640deb9fb1674e8845ec1275"
+  },
+  {
+    "sha": "697e9c5b77ff261a153afa467835e238adc0f315",
+    "message": "Configure sidekiq.",
+    "author": "roidrage",
+    "committer": "roidrage",
+    "date": "2012-11-02T10:12:20+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/697e9c5b77ff261a153afa467835e238adc0f315"
+  },
+  {
+    "sha": "c764d4d28d513347b3c6b6deea573497b90de05c",
+    "message": "Support user sync via Sidekiq.",
+    "author": "roidrage",
+    "committer": "roidrage",
+    "date": "2012-11-01T17:40:40+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/c764d4d28d513347b3c6b6deea573497b90de05c"
+  },
+  {
+    "sha": "3924c9fbc5c4799bcd97b4954309f2743dcd4378",
+    "message": "bump travis-core",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-11-01T14:39:53+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/3924c9fbc5c4799bcd97b4954309f2743dcd4378"
+  },
+  {
+    "sha": "05e755141666881041247b876eb077fc4add0c5a",
+    "message": "fix specs, remove outdated spec helpers",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-10-31T02:35:13+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/05e755141666881041247b876eb077fc4add0c5a"
+  },
+  {
+    "sha": "c7bbac5409da97180a972c3d146033c19e87e466",
+    "message": "Merge branch 'sf-addons'\n\nConflicts:\n\tGemfile.lock",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-10-31T02:21:13+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/c7bbac5409da97180a972c3d146033c19e87e466"
+  },
+  {
+    "sha": "cdcf8bfdf9dafc7654f64de9939d115a4d5c088c",
+    "message": "use travis-core/sf-addons",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-10-28T02:32:55+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/cdcf8bfdf9dafc7654f64de9939d115a4d5c088c"
+  },
+  {
+    "sha": "cc8fcf0b6c63bb9a959cbb063882dfd72762d709",
+    "message": "Bump travis-core",
+    "author": "drogus",
+    "committer": "drogus",
+    "date": "2012-10-30T22:19:08+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/cc8fcf0b6c63bb9a959cbb063882dfd72762d709"
+  },
+  {
+    "sha": "c72fb995d43f9ea424cf17712c6b7c6ff161871f",
+    "message": "Github::Sync was moved to Github::Services::SyncUser",
+    "author": "drogus",
+    "committer": "drogus",
+    "date": "2012-10-29T18:18:46+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/c72fb995d43f9ea424cf17712c6b7c6ff161871f"
+  },
+  {
+    "sha": "d40dca265a2ee3a06f6f6bdff2f875c6ee827475",
+    "message": "Bump travis-core",
+    "author": "drogus",
+    "committer": "drogus",
+    "date": "2012-10-28T22:03:37+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/d40dca265a2ee3a06f6f6bdff2f875c6ee827475"
+  },
+  {
+    "sha": "94639d69b915981493fa3257ae9967ace414753d",
+    "message": "bump deps",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-10-27T01:33:29+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/94639d69b915981493fa3257ae9967ace414753d"
+  },
+  {
+    "sha": "9f0b4295e49f5bac348acf62340b92f804c78a42",
+    "message": "move active_record log_subscriber to travis-support",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-10-27T01:26:01+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/9f0b4295e49f5bac348acf62340b92f804c78a42"
+  },
+  {
+    "sha": "dd81a77e9433163e9efba7c0ac907dad8454a901",
+    "message": "Bump travis-core",
+    "author": "drogus",
+    "committer": "drogus",
+    "date": "2012-10-24T19:03:39+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/dd81a77e9433163e9efba7c0ac907dad8454a901"
+  },
+  {
+    "sha": "002fa380a3ca5d646cf295cdf2ed20d879ee5044",
+    "message": "fix top partial",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-10-23T13:05:36+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/002fa380a3ca5d646cf295cdf2ed20d879ee5044"
+  },
+  {
+    "sha": "ce91ac6ae557dc8b9c19c637e828842f2a1fc6b5",
+    "message": "add a broadcast helper",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-10-21T14:39:16+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/ce91ac6ae557dc8b9c19c637e828842f2a1fc6b5"
+  },
+  {
+    "sha": "8ba5c353ef112038a0c7ab494cbc442f7498caa4",
+    "message": "add broadcasts",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-10-21T14:24:04+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/8ba5c353ef112038a0c7ab494cbc442f7498caa4"
+  },
+  {
+    "sha": "e785e278aaa120ae6bb2a92af445f8b2b90f2f4e",
+    "message": "Merge branch 'master' of github.com:travis-ci/travis-ci",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-10-19T13:09:58+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/e785e278aaa120ae6bb2a92af445f8b2b90f2f4e"
+  },
+  {
+    "sha": "2386d911d20534ff9dc84459a5cf48b4f4aa8ebb",
+    "message": "broadcasts",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-10-19T13:06:39+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/2386d911d20534ff9dc84459a5cf48b4f4aa8ebb"
+  },
+  {
+    "sha": "ac0437c26e155bce77ef77d69e36f23997a18147",
+    "message": "Bump travis-core",
+    "author": "drogus",
+    "committer": "drogus",
+    "date": "2012-10-18T22:23:44+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/ac0437c26e155bce77ef77d69e36f23997a18147"
+  },
+  {
+    "sha": "895c2518ec847ae3c786b9a842ada828cf75db58",
+    "message": "bump travis-core",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-10-18T19:53:09+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/895c2518ec847ae3c786b9a842ada828cf75db58"
+  },
+  {
+    "sha": "79d60885b29b9392926e60b07929cb44e80e41e5",
+    "message": "bump travis-core",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-10-18T19:38:55+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/79d60885b29b9392926e60b07929cb44e80e41e5"
+  },
+  {
+    "sha": "01357a01b70aadc44bf6db015700fd2db8d39909",
+    "message": "404 if job cant be found",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-10-18T16:50:56+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/01357a01b70aadc44bf6db015700fd2db8d39909"
+  },
+  {
+    "sha": "351828e5ccb14ac2ab21ccda690e532bc02e97f0",
+    "message": "bump travis-core",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-10-18T16:31:56+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/351828e5ccb14ac2ab21ccda690e532bc02e97f0"
+  },
+  {
+    "sha": "8ff745352004ed7a5b05ae01811825d9ae1ecd78",
+    "message": "Merge branch 'sf-travis-api'\n\nConflicts:\n\tGemfile.lock",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-10-18T16:29:25+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/8ff745352004ed7a5b05ae01811825d9ae1ecd78"
+  },
+  {
+    "sha": "42b47c587da36d1179b367631fe630c5a5cd18da",
+    "message": "bump travis-core",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-10-18T16:25:11+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/42b47c587da36d1179b367631fe630c5a5cd18da"
+  },
+  {
+    "sha": "3ce3473fb5b5767a4ad4fa8a54cd798632a7ecc5",
+    "message": "adapt to changes to services api",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-10-18T14:20:13+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/3ce3473fb5b5767a4ad4fa8a54cd798632a7ecc5"
+  },
+  {
+    "sha": "a898a266cc15e99876af43c4046d2dae366dab95",
+    "message": "bump deps",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-10-18T13:52:04+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/a898a266cc15e99876af43c4046d2dae366dab95"
+  },
+  {
+    "sha": "770279ed4b6b26ef6dd2d43a7ade4e0feb2ac071",
+    "message": "bump travis-core",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-10-15T23:29:39+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/770279ed4b6b26ef6dd2d43a7ade4e0feb2ac071"
+  },
+  {
+    "sha": "f25c63af3c29bc3d942d583b66fc270932655f2a",
+    "message": "add pivotallabs as a silver sponsor",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-10-10T13:39:32+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/f25c63af3c29bc3d942d583b66fc270932655f2a"
+  },
+  {
+    "sha": "9fe3a135c1d1520025e3c2aa2b198004f6852bc1",
+    "message": "bump travis-core",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-10-05T00:31:49+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/9fe3a135c1d1520025e3c2aa2b198004f6852bc1"
+  },
+  {
+    "sha": "8dff20227511dc833478a825cdf1f683f8a48cd3",
+    "message": "set asset version in dev mode",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-10-04T23:10:18+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/8dff20227511dc833478a825cdf1f683f8a48cd3"
+  },
+  {
+    "sha": "390fe0ea3a3d291e0024b27e2b44300dc3b09e8d",
+    "message": "remove the branch",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-10-04T14:20:09+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/390fe0ea3a3d291e0024b27e2b44300dc3b09e8d"
+  },
+  {
+    "sha": "e04bd84ba9587ff0dac5588480427957b45a9765",
+    "message": "bump travis-core",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-10-04T13:48:23+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/e04bd84ba9587ff0dac5588480427957b45a9765"
+  },
+  {
+    "sha": "c01975fff017bdb1546ae0bbe940ab784631cb17",
+    "message": "fix the services initializer",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-10-04T13:40:02+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/c01975fff017bdb1546ae0bbe940ab784631cb17"
+  },
+  {
+    "sha": "a0d95eca55f707b73b46fd097b5e003308cc9760",
+    "message": "remove v2 controllers and fix v1",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-10-04T13:21:21+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/a0d95eca55f707b73b46fd097b5e003308cc9760"
+  },
+  {
+    "sha": "1f31056f7a749623de29cc011c028e78a3c03493",
+    "message": "use travis-core/sf-travis-api",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-10-04T12:47:55+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/1f31056f7a749623de29cc011c028e78a3c03493"
+  },
+  {
+    "sha": "b1b48f75331d5673d5543b99f333d3fc049b198d",
+    "message": "Merge branch 'master' of github.com:travis-ci/travis-ci\n\nConflicts:\n\tGemfile.lock",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-10-03T23:26:39+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/b1b48f75331d5673d5543b99f333d3fc049b198d"
+  },
+  {
+    "sha": "79b956e6c5a5d0f998bd87aa74d6a98127eff6de",
+    "message": "re-add missing nested build api routes",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-10-03T23:12:22+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/79b956e6c5a5d0f998bd87aa74d6a98127eff6de"
+  },
+  {
+    "sha": "0645c5da289abf82b0e5c37dd7d2a68b2d48aca3",
+    "message": "bump deps",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-10-03T23:12:08+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/0645c5da289abf82b0e5c37dd7d2a68b2d48aca3"
+  },
+  {
+    "sha": "15a3e0efa6246b5b0f2160b3db89dce6da0ecea0",
+    "message": "use rack-ssl",
+    "author": "rkh",
+    "committer": "rkh",
+    "date": "2012-09-27T20:37:37+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/15a3e0efa6246b5b0f2160b3db89dce6da0ecea0"
+  },
+  {
+    "sha": "104ae094e5708ac05d70cbe06fe0c2c149adf698",
+    "message": "Merge branch 'oauth-proxy'",
+    "author": "rkh",
+    "committer": "rkh",
+    "date": "2012-09-27T14:11:49+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/104ae094e5708ac05d70cbe06fe0c2c149adf698"
+  },
+  {
+    "sha": "ecf467f32ed8664c65ae082b9008cd033cb3b8f1",
+    "message": "fix load error",
+    "author": "rkh",
+    "committer": "rkh",
+    "date": "2012-09-27T14:08:14+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/ecf467f32ed8664c65ae082b9008cd033cb3b8f1"
+  },
+  {
+    "sha": "ff218d425c06aa159ff71f4546a4ca0b2b093c9f",
+    "message": "add oauth proxy",
+    "author": "rkh",
+    "committer": "rkh",
+    "date": "2012-09-27T13:55:07+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/ff218d425c06aa159ff71f4546a4ca0b2b093c9f"
+  },
+  {
+    "sha": "3eff4b680102e7e350bf4dd7e4cdb818e99eb23d",
+    "message": "Merge pull request #688 from bfrohs/patch-1\n\nRemove stray line break from README.",
+    "author": "joshk",
+    "committer": "joshk",
+    "date": "2012-09-25T12:21:05+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/3eff4b680102e7e350bf4dd7e4cdb818e99eb23d"
+  },
+  {
+    "sha": "52ea58b762be728ecae33d25804e786e2be54f3e",
+    "message": "Merge branch 'master' of github.com:travis-ci/travis-ci",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-09-18T11:39:54+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/52ea58b762be728ecae33d25804e786e2be54f3e"
+  },
+  {
+    "sha": "b1a7a8bacb67823ad8ce31412bce6b61d263131b",
+    "message": "keep session around after browser session (fixes log out issue on Safari)",
+    "author": "rkh",
+    "committer": "rkh",
+    "date": "2012-09-18T11:10:17+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/b1a7a8bacb67823ad8ce31412bce6b61d263131b"
+  },
+  {
+    "sha": "85a98681695a15df25888bdd90b823fe89a7e660",
+    "message": "Merge pull request #698 from TrevorBramble/translation_correction\n\nminor singular/plural translation error",
+    "author": "joshk",
+    "committer": "joshk",
+    "date": "2012-09-17T09:54:11+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/85a98681695a15df25888bdd90b823fe89a7e660"
+  },
+  {
+    "sha": "a8861394aad32312cbbcbf998f32374612ad97b6",
+    "message": "minor singular/plural translation error",
+    "author": "TrevorBramble",
+    "committer": "TrevorBramble",
+    "date": "2012-09-17T01:08:56+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/a8861394aad32312cbbcbf998f32374612ad97b6"
+  },
+  {
+    "sha": "7b0adacd480d1bf146fe69eb822e25b6cd485379",
+    "message": "use travis-core/master",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-09-15T13:35:06+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/7b0adacd480d1bf146fe69eb822e25b6cd485379"
+  },
+  {
+    "sha": "f1ae0f1403f57e117d1d4bff6a512df1308c84f6",
+    "message": "remove branch from travis-core",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-09-13T16:34:00+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/f1ae0f1403f57e117d1d4bff6a512df1308c84f6"
+  },
+  {
+    "sha": "30cc525e7bd7229000b6ec09626e8c6047191396",
+    "message": "Merge pull request #696 from travis-ci/sf-extract-services\n\nextract services",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-09-13T16:30:47+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/30cc525e7bd7229000b6ec09626e8c6047191396"
+  },
+  {
+    "sha": "fceb778b3433fae784cc5e4332748c268201a81e",
+    "message": "apparently slice does not work on params",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-09-13T15:25:00+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/fceb778b3433fae784cc5e4332748c268201a81e"
+  },
+  {
+    "sha": "f6abe7bfef1b98b82a667c8abfa6462d036d5e20",
+    "message": "do not instantiate services",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-09-13T11:44:04+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/f6abe7bfef1b98b82a667c8abfa6462d036d5e20"
+  },
+  {
+    "sha": "1236cf6f0bfbc2c91417ca6186de3cb3457b260d",
+    "message": "bump deps",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-09-13T11:43:53+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/1236cf6f0bfbc2c91417ca6186de3cb3457b260d"
+  },
+  {
+    "sha": "4d5fcd76a72263bd212234e15915708f0f5eb438",
+    "message": "extract services to travis-core",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-09-12T17:30:46+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/4d5fcd76a72263bd212234e15915708f0f5eb438"
+  },
+  {
+    "sha": "da064e5e8b786ddd0a9fda75f1e03dde45be316c",
+    "message": "bump travis-core",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-09-11T15:13:25+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/da064e5e8b786ddd0a9fda75f1e03dde45be316c"
+  },
+  {
+    "sha": "d300b033b8a5726ecc0955d2096b2c9bd0b4eb5b",
+    "message": "bump travis-core",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-09-11T14:48:51+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/d300b033b8a5726ecc0955d2096b2c9bd0b4eb5b"
+  },
+  {
+    "sha": "317a2c0f85e1a50c6dfba52eb382ae860f81d5d7",
+    "message": "bump travis-core",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-09-11T14:41:04+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/317a2c0f85e1a50c6dfba52eb382ae860f81d5d7"
+  },
+  {
+    "sha": "583d21b0d76c82495710fa15ee04dd12697d6bb0",
+    "message": "disable statistics fro now",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-09-11T09:06:57+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/583d21b0d76c82495710fa15ee04dd12697d6bb0"
+  },
+  {
+    "sha": "ef32d68e66d8fc74c3b476f97e089266c46e4b35",
+    "message": "add an extra note about the synced repos type, manually remove broken parts of translations from locale files",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-09-10T15:14:05+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/ef32d68e66d8fc74c3b476f97e089266c46e4b35"
+  },
+  {
+    "sha": "aa8c11458c48e831d2e46c70c50ce38f37698031",
+    "message": "bump everything",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-09-10T12:29:44+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/aa8c11458c48e831d2e46c70c50ce38f37698031"
+  },
+  {
+    "sha": "be173d46c98bcd8b5839f307a31babcafe14f3d0",
+    "message": "default repositories count to 0 on the profile page owners list",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-09-10T12:20:55+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/be173d46c98bcd8b5839f307a31babcafe14f3d0"
+  },
+  {
+    "sha": "dab9b9b6890444cc272f91389c030f05cc311e85",
+    "message": "switch travis-core back to master",
+    "author": "rkh",
+    "committer": "rkh",
+    "date": "2012-09-04T14:37:44+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/dab9b9b6890444cc272f91389c030f05cc311e85"
+  },
+  {
+    "sha": "f35925061d1eb0b6e57d84abec2728e854847711",
+    "message": "use new Api API",
+    "author": "rkh",
+    "committer": "rkh",
+    "date": "2012-09-04T14:30:57+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/f35925061d1eb0b6e57d84abec2728e854847711"
+  },
+  {
+    "sha": "afdb4095c910ba2d91674fa90f50ffbafcc7b3fe",
+    "message": "pull in conditional get helpers",
+    "author": "rkh",
+    "committer": "rkh",
+    "date": "2012-09-04T14:20:51+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/afdb4095c910ba2d91674fa90f50ffbafcc7b3fe"
+  },
+  {
+    "sha": "51b2d17f71eb73b975ecd1ccc72be55aeadd4f8a",
+    "message": "make branch requests conditional",
+    "author": "rkh",
+    "committer": "rkh",
+    "date": "2012-09-04T14:14:03+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/51b2d17f71eb73b975ecd1ccc72be55aeadd4f8a"
+  },
+  {
+    "sha": "03c157e135f19c054b6d67e7c04d219f53a77ed2",
+    "message": "switch to http-caching branch on travis-core",
+    "author": "rkh",
+    "committer": "rkh",
+    "date": "2012-09-04T14:13:47+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/03c157e135f19c054b6d67e7c04d219f53a77ed2"
+  },
+  {
+    "sha": "6776eec8efc454aa546ab23badd0a2833e077dc6",
+    "message": "prefix metrics",
+    "author": "rkh",
+    "committer": "rkh",
+    "date": "2012-09-04T10:38:06+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/6776eec8efc454aa546ab23badd0a2833e077dc6"
+  },
+  {
+    "sha": "09f57d3f799293eaffff118f6d371cf324b08fe1",
+    "message": "Merge pull request #691 from travis-ci/sf-api-controller-instrumentation\n\nApiController instrumentation",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-09-04T10:17:12+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/09f57d3f799293eaffff118f6d371cf324b08fe1"
+  },
+  {
+    "sha": "cd8de81f50ddc6ddf03b6a7e26a19461ae69e500",
+    "message": "add metrics per controller",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-08-30T22:05:00+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/cd8de81f50ddc6ddf03b6a7e26a19461ae69e500"
+  },
+  {
+    "sha": "fddde7e17a19099613606b46fa9bef2ef492015b",
+    "message": "add instrumentation to ApiController",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-08-30T21:43:28+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/fddde7e17a19099613606b46fa9bef2ef492015b"
+  },
+  {
+    "sha": "913e4149ed6e8adf272f52635c164faecdad2663",
+    "message": "Merge branch 'master' of github.com:travis-ci/travis-ci",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-08-30T21:47:05+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/913e4149ed6e8adf272f52635c164faecdad2663"
+  },
+  {
+    "sha": "2e518068e3708b9c734a72bf4fb9790051478952",
+    "message": "Merge pull request #680 from travis-ci/mm-fix-locale-setting\n\nFix broken locale setting",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-08-30T09:19:54+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/2e518068e3708b9c734a72bf4fb9790051478952"
+  },
+  {
+    "sha": "2ea7620f4be51a345632e355260b22511198ea64",
+    "message": "Remove stray line break from README.",
+    "author": "0b10011",
+    "committer": "0b10011",
+    "date": "2012-08-28T17:05:32+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/2ea7620f4be51a345632e355260b22511198ea64"
+  },
+  {
+    "sha": "9b7c9aaa8faa4463fcb27880276670c805ffc7de",
+    "message": "bump travis-core",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-08-28T14:39:16+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/9b7c9aaa8faa4463fcb27880276670c805ffc7de"
+  },
+  {
+    "sha": "430d7e4a9ee02414a73bcd07d002a06a854cb1e8",
+    "message": "bump travis-core",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-08-28T13:13:53+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/430d7e4a9ee02414a73bcd07d002a06a854cb1e8"
+  },
+  {
+    "sha": "d77ff8c0a51070305887a4b568a07772c4c496af",
+    "message": "Merge pull request #685 from travis-ci/sf-fix-profile-missing-owner\n\nfix the profile page when the url contains an owner that is not availabl...",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-08-28T12:56:15+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/d77ff8c0a51070305887a4b568a07772c4c496af"
+  },
+  {
+    "sha": "789b81ffdcaf12eae2d350d7e14c758349179cbd",
+    "message": "Merge pull request #683 from travis-ci/sf-signin-page\n\nsignin page",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-08-28T12:54:16+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/789b81ffdcaf12eae2d350d7e14c758349179cbd"
+  },
+  {
+    "sha": "af55b1714bf4c5edd4b4e5027190147b9b69c130",
+    "message": "fix the profile page when the url contains an owner that is not available for this user",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-08-27T13:48:42+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/af55b1714bf4c5edd4b4e5027190147b9b69c130"
+  },
+  {
+    "sha": "5818e9fd37ff196c476b1b10223a92539f584707",
+    "message": "use a regular controller for redirects",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-08-25T16:14:56+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/5818e9fd37ff196c476b1b10223a92539f584707"
+  },
+  {
+    "sha": "35a71d97f16aa77f11b9bc3929b12c84cd24ea68",
+    "message": "Add proper redirect handling for sign in\n\nOn pages that require authentication (like the profile page) we currently\nstill simply redirect to the root url without any notice.\n\nThis change makes it so that when the user tries to access an authenticated\npage they will be redirected to /sessions/new where a simple sign in page\nis displayed.\n\nAfter signing in via GitHub they will be then redirected to whatever url\nthey originally wanted to access.\n\n![](https://img.skitch.com/20120825-pn3b49xisb3m3g8a7dbq9kydgm.jpg)",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-08-25T14:20:00+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/35a71d97f16aa77f11b9bc3929b12c84cd24ea68"
+  },
+  {
+    "sha": "15b8100c872f2c6723f08e77b616bf15bc90805d",
+    "message": "Merge pull request #681 from travis-ci/mm-seo-friendlier-page-title\n\nChange to a SEO-friendlier title for Travis",
+    "author": "joshk",
+    "committer": "joshk",
+    "date": "2012-08-24T09:11:42+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/15b8100c872f2c6723f08e77b616bf15bc90805d"
+  },
+  {
+    "sha": "bce1a6895dcbbcbe5d3275512872e72c3e6e20e1",
+    "message": "SEO-Friendlier title for Travis.\n\nProudly hosting continuous integration for the open source community since 2011!",
+    "author": "roidrage",
+    "committer": "roidrage",
+    "date": "2012-08-24T09:07:26+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/bce1a6895dcbbcbe5d3275512872e72c3e6e20e1"
+  },
+  {
+    "sha": "f168794d5c99b2db5ae7755d34d5c39cb36730b7",
+    "message": "Remove a spec's default rendering for the home page.\n\nThis breaks subsequent tests that rely on proper rendering.",
+    "author": "roidrage",
+    "committer": "roidrage",
+    "date": "2012-08-24T08:52:20+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/f168794d5c99b2db5ae7755d34d5c39cb36730b7"
+  },
+  {
+    "sha": "8f3ab9db2ba0f691789e3eeae35163fe12b0a770",
+    "message": "Fix broken locale setting.",
+    "author": "roidrage",
+    "committer": "roidrage",
+    "date": "2012-08-24T07:41:28+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/8f3ab9db2ba0f691789e3eeae35163fe12b0a770"
+  },
+  {
+    "sha": "f854dfef192ba7a1ad9e2e7cec9ffff67def4ca3",
+    "message": "bump travis-core",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-08-23T16:32:30+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/f854dfef192ba7a1ad9e2e7cec9ffff67def4ca3"
+  },
+  {
+    "sha": "643d430abe4c80c68c623ad917b0920340e959f4",
+    "message": "Don't show empty name on page title too.",
+    "author": "roidrage",
+    "committer": "roidrage",
+    "date": "2012-08-22T13:25:59+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/643d430abe4c80c68c623ad917b0920340e959f4"
+  },
+  {
+    "sha": "d6f05b54cff6f45525aa766e8084a49fe35df3b8",
+    "message": "Don't display empty account name strings.",
+    "author": "roidrage",
+    "committer": "roidrage",
+    "date": "2012-08-22T13:21:50+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/d6f05b54cff6f45525aa766e8084a49fe35df3b8"
+  },
+  {
+    "sha": "47fa2627922c606d427cedbd99c0e5ac6f151568",
+    "message": "Merge branch 'master' of github.com:travis-ci/travis-ci",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-08-21T16:25:27+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/47fa2627922c606d427cedbd99c0e5ac6f151568"
+  },
+  {
+    "sha": "5486d34d86a5167cd5af6104fd2f8a085f3aaa9f",
+    "message": "do not setup hubble if env vars are missing (cuz it would crash)",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-08-21T16:25:13+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/5486d34d86a5167cd5af6104fd2f8a085f3aaa9f"
+  },
+  {
+    "sha": "77d5ad3ff0fad63c22336433672ba8d145b4a529",
+    "message": "fix service hook tests, part 2",
+    "author": "rkh",
+    "committer": "rkh",
+    "date": "2012-08-21T15:47:51+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/77d5ad3ff0fad63c22336433672ba8d145b4a529"
+  },
+  {
+    "sha": "b9f92e11f7e212678928f2112571f106d7d11f7c",
+    "message": "fix service hook tests",
+    "author": "rkh",
+    "committer": "rkh",
+    "date": "2012-08-21T15:29:55+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/b9f92e11f7e212678928f2112571f106d7d11f7c"
+  },
+  {
+    "sha": "34709ccd575bda7b09834e870af46d2c7eacf110",
+    "message": "update travis-core",
+    "author": "rkh",
+    "committer": "rkh",
+    "date": "2012-08-21T15:02:19+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/34709ccd575bda7b09834e870af46d2c7eacf110"
+  },
+  {
+    "sha": "1ffbfb7956fce743a38957d2ac292c7176838357",
+    "message": "update travis-core",
+    "author": "rkh",
+    "committer": "rkh",
+    "date": "2012-08-21T14:53:58+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/1ffbfb7956fce743a38957d2ac292c7176838357"
+  },
+  {
+    "sha": "1f6670c45f35c2f7a8d2652d75a3a7a25b47a07b",
+    "message": "Merge pull request #677 from travis-ci/sf-allow-heroku-domains\n\nMake it so that if no heroku domain is set then refraction won't redirec...",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-08-21T14:24:21+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/1f6670c45f35c2f7a8d2652d75a3a7a25b47a07b"
+  },
+  {
+    "sha": "51dd09b7bc5a250207fe0e2d2a2c0df86a31e3fa",
+    "message": "make it so that if no heroku domain is set then refraction won't redirect at all (useful for one-off deployments on heroku)",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-08-21T13:52:28+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/51dd09b7bc5a250207fe0e2d2a2c0df86a31e3fa"
+  },
+  {
+    "sha": "ac334022e61dd2688bd958e184e9ab50a6801c20",
+    "message": "Bump travis-core",
+    "author": "drogus",
+    "committer": "drogus",
+    "date": "2012-08-20T13:07:14+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/ac334022e61dd2688bd958e184e9ab50a6801c20"
+  },
+  {
+    "sha": "0cca8e6a1b3cee9d9eed1b964ebfebf25160661b",
+    "message": "Bump version",
+    "author": "drogus",
+    "committer": "drogus",
+    "date": "2012-08-20T11:52:04+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/0cca8e6a1b3cee9d9eed1b964ebfebf25160661b"
+  },
+  {
+    "sha": "61ab452b58ec40d35907f837e50d182470bb7943",
+    "message": "do not crash on mixed up before_filter order on profile_controller",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-08-19T18:31:21+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/61ab452b58ec40d35907f837e50d182470bb7943"
+  },
+  {
+    "sha": "298fb46ec6a92fe39839f2439969f2c9fd92f346",
+    "message": "bump travis-assets",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-08-16T13:11:26+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/298fb46ec6a92fe39839f2439969f2c9fd92f346"
+  },
+  {
+    "sha": "be132315cef4f9e5bfce98bdc78ff722080158d5",
+    "message": "extract a partial for tabs",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-08-16T11:19:44+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/be132315cef4f9e5bfce98bdc78ff722080158d5"
+  },
+  {
+    "sha": "d50f7678823aaed857d3670515a309b9e1e6094a",
+    "message": "Merge pull request #656 from travis-ci/sf-smarter-profile\n\nSomewhat smarter profile page tabs",
+    "author": "joshk",
+    "committer": "joshk",
+    "date": "2012-08-14T14:21:30+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/d50f7678823aaed857d3670515a309b9e1e6094a"
+  },
+  {
+    "sha": "cd5c641d167f6cbb9d235343885dde48785b8c16",
+    "message": "fix specs for service hooks api change",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-08-14T14:05:43+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/cd5c641d167f6cbb9d235343885dde48785b8c16"
+  },
+  {
+    "sha": "b156b39a2401469b026b28066347ebb4120fdd50",
+    "message": "doh.",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-08-14T12:18:39+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/b156b39a2401469b026b28066347ebb4120fdd50"
+  },
+  {
+    "sha": "ac6724d498eeaeb306beeb08adeeb3598020928b",
+    "message": "add the current user login name as a meta tag",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-08-14T12:07:29+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/ac6724d498eeaeb306beeb08adeeb3598020928b"
+  },
+  {
+    "sha": "b0a50a8b9cd981d61fab5a71cfd4949e4e3f5828",
+    "message": "bump travis-core",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-08-13T16:05:44+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/b0a50a8b9cd981d61fab5a71cfd4949e4e3f5828"
+  },
+  {
+    "sha": "e769a641a623dfc33087e8a8483086e83f179671",
+    "message": "need to use request.format.html?",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-08-13T15:40:06+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/e769a641a623dfc33087e8a8483086e83f179671"
+  },
+  {
+    "sha": "c684cb1852e2a73b602e83810fd6a058e1721250",
+    "message": "redirect to profile/syncing for a first sync",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-08-13T14:41:25+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/c684cb1852e2a73b602e83810fd6a058e1721250"
+  },
+  {
+    "sha": "264f63985f49198e26e845087414435b7a0df0ce",
+    "message": "fix routes",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-08-10T15:31:44+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/264f63985f49198e26e845087414435b7a0df0ce"
+  },
+  {
+    "sha": "49e93f10f4d8a0f1bacc78aed87d89fd251751f8",
+    "message": "somewhat smarter profile page tabs",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-08-09T23:01:17+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/49e93f10f4d8a0f1bacc78aed87d89fd251751f8"
+  },
+  {
+    "sha": "6e43b643838de9151f1c99125a891533b680e708",
+    "message": "body_id_name_stored_in_a_local_variable_with_a_stupid_name should be just id",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-08-09T13:00:23+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/6e43b643838de9151f1c99125a891533b680e708"
+  },
+  {
+    "sha": "4e218941c60883df7b18274f836acb5f0c2dc9e4",
+    "message": "bump gh and travis-assets",
+    "author": "svenfuchs",
+    "committer": "svenfuchs",
+    "date": "2012-08-09T10:49:29+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/4e218941c60883df7b18274f836acb5f0c2dc9e4"
+  },
+  {
+    "sha": "4a1af766b6723ea324d36e1217cb6652271cd308",
+    "message": "Merge pull request #653 from travis-ci/sf-split-profile\n\nsplit profile page",
+    "author": "joshk",
+    "committer": "joshk",
+    "date": "2012-08-09T10:33:46+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/4a1af766b6723ea324d36e1217cb6652271cd308"
+  },
+  {
+    "sha": "acd34ea5bed9e8b7364d54b855bcf968f8cc382c",
+    "message": "re-add messages",
+    "author": null,
+    "committer": null,
+    "date": "2012-08-08T23:18:27+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/acd34ea5bed9e8b7364d54b855bcf968f8cc382c"
+  },
+  {
+    "sha": "8bfd24ca65941caa86b1ebf111eec09daa6113cd",
+    "message": "extract account from travis-ci",
+    "author": null,
+    "committer": null,
+    "date": "2012-08-08T23:07:19+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/8bfd24ca65941caa86b1ebf111eec09daa6113cd"
+  },
+  {
+    "sha": "90cd7a382d0ea8828d5959b47a5fa9d53fdd57cc",
+    "message": "bump travis-core",
+    "author": null,
+    "committer": null,
+    "date": "2012-08-08T14:11:27+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/90cd7a382d0ea8828d5959b47a5fa9d53fdd57cc"
+  },
+  {
+    "sha": "379c66746a58112e974106a0fa139cbf0851062d",
+    "message": "add missing partials, dude",
+    "author": null,
+    "committer": null,
+    "date": "2012-08-08T13:44:57+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/379c66746a58112e974106a0fa139cbf0851062d"
+  },
+  {
+    "sha": "9c9e597a548ee47b2b2d63b35503bdc8df06a03c",
+    "message": "add tabs to split profile pages",
+    "author": null,
+    "committer": null,
+    "date": "2012-08-08T10:51:06+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/9c9e597a548ee47b2b2d63b35503bdc8df06a03c"
+  },
+  {
+    "sha": "2afe6baee4a2e21a88e4d3f673515f7246c74757",
+    "message": "pass through owner_name for service_hooks",
+    "author": null,
+    "committer": null,
+    "date": "2012-08-07T15:35:47+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/2afe6baee4a2e21a88e4d3f673515f7246c74757"
+  },
+  {
+    "sha": "86cb8eb42d7cf029e2e710ad6a4504f4a0cfe3ac",
+    "message": "add statements for setting primary key id seqs to seeds sql",
+    "author": null,
+    "committer": null,
+    "date": "2012-08-07T14:54:30+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/86cb8eb42d7cf029e2e710ad6a4504f4a0cfe3ac"
+  },
+  {
+    "sha": "f74f67a2ef31c0b9107822fdb3e701df19d723cd",
+    "message": "minimal split profile page",
+    "author": null,
+    "committer": null,
+    "date": "2012-08-06T11:52:27+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/f74f67a2ef31c0b9107822fdb3e701df19d723cd"
+  },
+  {
+    "sha": "92c237de4cc8acea08a3e37f4034abe3f163fea1",
+    "message": "WIP start splitting up the profile page",
+    "author": null,
+    "committer": null,
+    "date": "2012-08-03T00:30:55+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/92c237de4cc8acea08a3e37f4034abe3f163fea1"
+  },
+  {
+    "sha": "3758da8d8c5b325103bf8ce89abac13cc8b8c838",
+    "message": "Merge pull request #651 from sethvargo/fix_owner_name\n\nResurrected previous behavior of :owner_name and added :member",
+    "author": "joshk",
+    "committer": "joshk",
+    "date": "2012-08-05T14:55:53+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/3758da8d8c5b325103bf8ce89abac13cc8b8c838"
+  },
+  {
+    "sha": "b61f580205c537d615cbafc8ec67c19d90dbf54a",
+    "message": "add :member option to return what :owner_name used to",
+    "author": "sethvargo",
+    "committer": "sethvargo",
+    "date": "2012-08-05T14:40:41+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/b61f580205c537d615cbafc8ec67c19d90dbf54a"
+  },
+  {
+    "sha": "088541def11ded610d2ef18d68780f7349c4e597",
+    "message": "fix :owner_name to call the correct method",
+    "author": "sethvargo",
+    "committer": "sethvargo",
+    "date": "2012-08-05T00:55:19+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/088541def11ded610d2ef18d68780f7349c4e597"
+  },
+  {
+    "sha": "ba99ee6378d35db6859eb62249c5cde048e8dbfa",
+    "message": "fix a failing test due to the changes in member_of",
+    "author": "joshk",
+    "committer": "joshk",
+    "date": "2012-08-03T12:02:50+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/ba99ee6378d35db6859eb62249c5cde048e8dbfa"
+  },
+  {
+    "sha": "dd03ae9d3ab79d10ed8bbc0d9310208296fed67e",
+    "message": "Sgt. Travis's Lonely Bumps Club Band",
+    "author": "joshk",
+    "committer": "joshk",
+    "date": "2012-08-03T11:50:55+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/dd03ae9d3ab79d10ed8bbc0d9310208296fed67e"
+  },
+  {
+    "sha": "acf549f47eeab73ad96ef6579a063ebe954979a1",
+    "message": "bump me baby one more time",
+    "author": "joshk",
+    "committer": "joshk",
+    "date": "2012-08-03T11:22:09+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/acf549f47eeab73ad96ef6579a063ebe954979a1"
+  },
+  {
+    "sha": "e75e68c84f9ed409ac0e44c7427e95a5b5700fd7",
+    "message": "Fix failing test.",
+    "author": "roidrage",
+    "committer": "roidrage",
+    "date": "2012-08-02T09:29:09+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/e75e68c84f9ed409ac0e44c7427e95a5b5700fd7"
+  },
+  {
+    "sha": "73c12da6cd292283494e952365493ccd5ab1bcd9",
+    "message": "Bump travis-core for travis-core#87.",
+    "author": "roidrage",
+    "committer": "roidrage",
+    "date": "2012-08-02T09:07:43+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/73c12da6cd292283494e952365493ccd5ab1bcd9"
+  },
+  {
+    "sha": "9dfe55f63b14d14ec85a6a93fdf27bc0ad6408bf",
+    "message": "bump travis-core",
+    "author": null,
+    "committer": null,
+    "date": "2012-08-01T17:24:45+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/9dfe55f63b14d14ec85a6a93fdf27bc0ad6408bf"
+  },
+  {
+    "sha": "d65712c836fa98116e9bafe3d20a4b81f82fc85f",
+    "message": "extract title to a controller method so we can overwrite it",
+    "author": null,
+    "committer": null,
+    "date": "2012-08-01T16:25:47+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/d65712c836fa98116e9bafe3d20a4b81f82fc85f"
+  },
+  {
+    "sha": "a818268e77e6409b72bcbcc803f8d8ac050ccea3",
+    "message": "Merge branch 'master' of github.com:travis-ci/travis-ci\n\nConflicts:\n\tGemfile.lock",
+    "author": null,
+    "committer": null,
+    "date": "2012-08-01T13:58:18+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/a818268e77e6409b72bcbcc803f8d8ac050ccea3"
+  },
+  {
+    "sha": "df5331194b164462e05d2ff3ac12c7fe02ce36e3",
+    "message": "fix specs for recent changes in travis-core",
+    "author": null,
+    "committer": null,
+    "date": "2012-08-01T13:56:35+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/df5331194b164462e05d2ff3ac12c7fe02ce36e3"
+  },
+  {
+    "sha": "a58506beb1b0bbe64b7999f7078d630b0d8fda23",
+    "message": "Merge pull request #650 from travis-ci/mm-remove-alpha\n\nRemove the alpha warning.",
+    "author": "joshk",
+    "committer": "joshk",
+    "date": "2012-08-01T09:51:10+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/a58506beb1b0bbe64b7999f7078d630b0d8fda23"
+  },
+  {
+    "sha": "0a0845c0d01b934e8eeb763a1344dd40b14d9306",
+    "message": "Remove the alpha warning.",
+    "author": "roidrage",
+    "committer": "roidrage",
+    "date": "2012-08-01T08:56:02+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/0a0845c0d01b934e8eeb763a1344dd40b14d9306"
+  },
+  {
+    "sha": "5538b71d3cd4476f6faf2cb47b6e2d634a06fdfb",
+    "message": "more bundling goodness",
+    "author": "joshk",
+    "committer": "joshk",
+    "date": "2012-07-31T23:44:58+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/5538b71d3cd4476f6faf2cb47b6e2d634a06fdfb"
+  },
+  {
+    "sha": "c0dd3dbed05e1769020f7253879ed52ca826f186",
+    "message": "bumping time",
+    "author": "joshk",
+    "committer": "joshk",
+    "date": "2012-07-31T22:22:37+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/c0dd3dbed05e1769020f7253879ed52ca826f186"
+  },
+  {
+    "sha": "22b2d9522e99c0e00c3515ba590e4cbbebc387dd",
+    "message": "UPDATE_COLUMN ALL THE THINGS",
+    "author": "joshk",
+    "committer": "joshk",
+    "date": "2012-07-31T15:58:42+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/22b2d9522e99c0e00c3515ba590e4cbbebc387dd"
+  },
+  {
+    "sha": "21c674b54c7dbe14e21e9c8adf6f46bd5ca10a6e",
+    "message": "update v2 of the api repositories controller as well",
+    "author": "joshk",
+    "committer": "joshk",
+    "date": "2012-07-31T15:58:09+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/21c674b54c7dbe14e21e9c8adf6f46bd5ca10a6e"
+  },
+  {
+    "sha": "0da625c1199ea32d2bc4b1f91e68e9d73ff3ca09",
+    "message": "it's bundle, it's bundle time, that's why I'm wearing my bundling sock baby",
+    "author": "joshk",
+    "committer": "joshk",
+    "date": "2012-07-31T15:44:51+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/0da625c1199ea32d2bc4b1f91e68e9d73ff3ca09"
+  },
+  {
+    "sha": "194ad77be67fd9232db9c6fc97a6dd63b37786a5",
+    "message": "BUNDLING IS THE NEW BLACK",
+    "author": "joshk",
+    "committer": "joshk",
+    "date": "2012-07-31T15:24:27+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/194ad77be67fd9232db9c6fc97a6dd63b37786a5"
+  },
+  {
+    "sha": "170aa857ad1dfeaa685afcef31b0ef3b0db33aa0",
+    "message": "MOAR BUNDLING",
+    "author": "joshk",
+    "committer": "joshk",
+    "date": "2012-07-31T15:16:41+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/170aa857ad1dfeaa685afcef31b0ef3b0db33aa0"
+  },
+  {
+    "sha": "6227969b5506448003ed1b6923311e50a997ed04",
+    "message": "bump core and change repos api controller to support member_of",
+    "author": "joshk",
+    "committer": "joshk",
+    "date": "2012-07-31T15:08:36+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/6227969b5506448003ed1b6923311e50a997ed04"
+  },
+  {
+    "sha": "58a95e528ffc5cee2e62bd268c4be7241474004f",
+    "message": "bump travis-core",
+    "author": null,
+    "committer": null,
+    "date": "2012-07-27T13:28:41+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/58a95e528ffc5cee2e62bd268c4be7241474004f"
+  },
+  {
+    "sha": "66eb332ea5c8889bbc73738c8191fb302ff03f4e",
+    "message": "bump rails to 3.2.7",
+    "author": null,
+    "committer": null,
+    "date": "2012-07-26T22:41:38+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/66eb332ea5c8889bbc73738c8191fb302ff03f4e"
+  },
+  {
+    "sha": "abc67903425eb0f8fb98c2a508866fd04e131405",
+    "message": "remove the branch",
+    "author": null,
+    "committer": null,
+    "date": "2012-07-26T22:11:04+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/abc67903425eb0f8fb98c2a508866fd04e131405"
+  },
+  {
+    "sha": "3009dbd6c87ae4ad0bd23258075d8e26253219c7",
+    "message": "bump travis-core, remove debugger for now",
+    "author": null,
+    "committer": null,
+    "date": "2012-07-26T22:01:36+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/3009dbd6c87ae4ad0bd23258075d8e26253219c7"
+  },
+  {
+    "sha": "9d3f1c3b81e90a1ea34ba2c9400905a08d01c5a6",
+    "message": "I don't know why i didn't see this error locally",
+    "author": "joshk",
+    "committer": "joshk",
+    "date": "2012-07-26T16:03:32+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/9d3f1c3b81e90a1ea34ba2c9400905a08d01c5a6"
+  },
+  {
+    "sha": "8a13d90ab4d24d44268e97941f3ef7cfd0b22645",
+    "message": "another spec fix for the service hook routing api specs",
+    "author": "joshk",
+    "committer": "joshk",
+    "date": "2012-07-26T15:56:59+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/8a13d90ab4d24d44268e97941f3ef7cfd0b22645"
+  },
+  {
+    "sha": "2c28bfa4d79329c4ccb2fa5ce484e1a2fc42a7fc",
+    "message": "another small correction to the service hooks specs",
+    "author": "joshk",
+    "committer": "joshk",
+    "date": "2012-07-26T15:19:27+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/2c28bfa4d79329c4ccb2fa5ce484e1a2fc42a7fc"
+  },
+  {
+    "sha": "75b52e30e18c790256dc70f699b1954d04fcac0d",
+    "message": "fix some breaking specs, but really, correct and fix some breaking specs",
+    "author": "joshk",
+    "committer": "joshk",
+    "date": "2012-07-26T15:10:57+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/75b52e30e18c790256dc70f699b1954d04fcac0d"
+  },
+  {
+    "sha": "838c07e2820cb036d5435227b26750f7e35069bc",
+    "message": "add an id constraint to the service hook put call so repos with dots in their names don't break it",
+    "author": "joshk",
+    "committer": "joshk",
+    "date": "2012-07-26T14:12:07+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/838c07e2820cb036d5435227b26750f7e35069bc"
+  },
+  {
+    "sha": "a080536b6e52e662fb8a01f0ceaab5213e2ba17d",
+    "message": "Merge pull request #645 from travis-ci/mm-actioncontroller-instrumentation\n\nInstrument ActionController requests to track request times.",
+    "author": null,
+    "committer": null,
+    "date": "2012-07-25T09:37:23+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/a080536b6e52e662fb8a01f0ceaab5213e2ba17d"
+  },
+  {
+    "sha": "0c156f3d14a59e29e4f07299f8e26c45d4260783",
+    "message": "ignore db/seeds/data.sql for now",
+    "author": "rkh",
+    "committer": "rkh",
+    "date": "2012-07-23T11:19:24+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/0c156f3d14a59e29e4f07299f8e26c45d4260783"
+  },
+  {
+    "sha": "26c14fb6afd9b1fef05928b2ae399a29be69234f",
+    "message": "Switch back to travis-core master.",
+    "author": "roidrage",
+    "committer": "roidrage",
+    "date": "2012-07-23T07:52:09+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/26c14fb6afd9b1fef05928b2ae399a29be69234f"
+  },
+  {
+    "sha": "a8904e6252c86e632f17635d49910e6d7390efad",
+    "message": "Instrument ActionController requests to track request times.",
+    "author": "roidrage",
+    "committer": "roidrage",
+    "date": "2012-07-13T18:51:24+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/a8904e6252c86e632f17635d49910e6d7390efad"
+  },
+  {
+    "sha": "1306ed98a76b88df31f65e77e1e2101b74102c91",
+    "message": "Merge branch 'master' of github.com:travis-ci/travis-ci",
+    "author": null,
+    "committer": null,
+    "date": "2012-07-22T15:51:30+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/1306ed98a76b88df31f65e77e1e2101b74102c91"
+  },
+  {
+    "sha": "fb3afa9313c6225d467e8f9002096a910a1118f4",
+    "message": "add seeds and update readme",
+    "author": null,
+    "committer": null,
+    "date": "2012-07-22T15:51:10+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/fb3afa9313c6225d467e8f9002096a910a1118f4"
+  },
+  {
+    "sha": "5e2f5265e54a0cf78b0f190c6d07a69d4bd9a76a",
+    "message": "Merge pull request #641 from nfedyashev/patch-1\n\nDo not require rspec/rails twice",
+    "author": "KL-7",
+    "committer": "KL-7",
+    "date": "2012-07-21T22:20:17+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/5e2f5265e54a0cf78b0f190c6d07a69d4bd9a76a"
+  },
+  {
+    "sha": "51a262d5705e5b6b0fd6333ad4202291966fb6b3",
+    "message": "Do not require rspec/rails twice",
+    "author": "fb3",
+    "committer": "fb3",
+    "date": "2012-07-21T21:48:28+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/51a262d5705e5b6b0fd6333ad4202291966fb6b3"
+  },
+  {
+    "sha": "4c63b86501cbcbc54744fd5fb043922fc115e0f3",
+    "message": "use table_name",
+    "author": null,
+    "committer": null,
+    "date": "2012-07-19T17:24:13+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/4c63b86501cbcbc54744fd5fb043922fc115e0f3"
+  },
+  {
+    "sha": "2d73416ea0450d846e4d380bd9b1d2fc541aee41",
+    "message": "gotta exclude finished_at nulls",
+    "author": null,
+    "committer": null,
+    "date": "2012-07-19T16:53:41+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/2d73416ea0450d846e4d380bd9b1d2fc541aee41"
+  },
+  {
+    "sha": "350ac5761e19f9689a1000429de48fae216f3878",
+    "message": "add seed data, fix a few things (seeds still generate errors when loading, even though functional)",
+    "author": null,
+    "committer": null,
+    "date": "2012-07-19T10:52:48+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/350ac5761e19f9689a1000429de48fae216f3878"
+  },
+  {
+    "sha": "d5d1639d0d5cbd735e39fbc2563d448284bb549e",
+    "message": "add a seed export thingy",
+    "author": null,
+    "committer": null,
+    "date": "2012-07-19T00:33:31+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/d5d1639d0d5cbd735e39fbc2563d448284bb549e"
+  },
+  {
+    "sha": "536799cb75b819ec43c8ee8114db4bd4a877c4f7",
+    "message": "downgrade oauth related gems because one of them caused new github accounts to not be able to sign in/create an account on travis",
+    "author": null,
+    "committer": null,
+    "date": "2012-07-17T16:11:23+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/536799cb75b819ec43c8ee8114db4bd4a877c4f7"
+  },
+  {
+    "sha": "405376c4eb34902a6e3c6bf1ae6b4730634d32f0",
+    "message": "bump travis-core",
+    "author": null,
+    "committer": null,
+    "date": "2012-07-16T14:26:42+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/405376c4eb34902a6e3c6bf1ae6b4730634d32f0"
+  },
+  {
+    "sha": "1b361c13d776391d71b66aed7cbd63e40b0063cb",
+    "message": "move user json to travis-core/api",
+    "author": null,
+    "committer": null,
+    "date": "2012-07-16T14:08:23+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/1b361c13d776391d71b66aed7cbd63e40b0063cb"
+  },
+  {
+    "sha": "c9763ac980a21472ddd0071d6f99d4c80c3fb4b6",
+    "message": "work around broken rails json rendering, need to extract this to travis-core/api",
+    "author": null,
+    "committer": null,
+    "date": "2012-07-16T13:29:52+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/c9763ac980a21472ddd0071d6f99d4c80c3fb4b6"
+  },
+  {
+    "sha": "dc0dcec721efd9fc2a3794a0cff3d8706b6b9c06",
+    "message": "sync on sign in (as there now is a \"sync now\" button on the profile page",
+    "author": null,
+    "committer": null,
+    "date": "2012-07-16T12:14:14+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/dc0dcec721efd9fc2a3794a0cff3d8706b6b9c06"
+  },
+  {
+    "sha": "8a478b3cf119993e91d4428dcdeb97625172fc4a",
+    "message": "render text \"ok\" on /profiles/sync",
+    "author": null,
+    "committer": null,
+    "date": "2012-07-15T16:49:24+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/8a478b3cf119993e91d4428dcdeb97625172fc4a"
+  },
+  {
+    "sha": "4a0f3a1ff231661f83c6650103d4f816af11642c",
+    "message": "stop syncing users on signin, instead have a sync action that we can POST to",
+    "author": null,
+    "committer": null,
+    "date": "2012-07-15T16:09:22+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/4a0f3a1ff231661f83c6650103d4f816af11642c"
+  },
+  {
+    "sha": "6f6f0562cada917c22edd12324a2ef902abc4b4e",
+    "message": "force using syck until locale files are fixed",
+    "author": null,
+    "committer": null,
+    "date": "2012-07-15T16:08:19+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/6f6f0562cada917c22edd12324a2ef902abc4b4e"
+  },
+  {
+    "sha": "ae9c427222d2e06306cf3e23e43fc0cf074caca3",
+    "message": "Merge branch 'master' of github.com:travis-ci/travis-ci\n\nConflicts:\n\tGemfile.lock",
+    "author": null,
+    "committer": null,
+    "date": "2012-07-15T13:08:43+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/ae9c427222d2e06306cf3e23e43fc0cf074caca3"
+  },
+  {
+    "sha": "4c14a5aa124c19949bce7e69e491b5916965b381",
+    "message": "update travis-core",
+    "author": "rkh",
+    "committer": "rkh",
+    "date": "2012-07-13T15:45:33+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/4c14a5aa124c19949bce7e69e491b5916965b381"
+  },
+  {
+    "sha": "9258ac3c39cc9b2f40c3a968a7d193ce487de7bd",
+    "message": "update things",
+    "author": "rkh",
+    "committer": "rkh",
+    "date": "2012-07-13T15:24:08+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/9258ac3c39cc9b2f40c3a968a7d193ce487de7bd"
+  },
+  {
+    "sha": "22b44064dd097fe3c8d8d4f6c9e624264c1673d6",
+    "message": "Bump travis-core",
+    "author": "drogus",
+    "committer": "drogus",
+    "date": "2012-07-12T11:17:43+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/22b44064dd097fe3c8d8d4f6c9e624264c1673d6"
+  },
+  {
+    "sha": "89641f48b2905c2a36513779670528bc6a8f0286",
+    "message": "Bump travis-core",
+    "author": "drogus",
+    "committer": "drogus",
+    "date": "2012-07-11T14:24:30+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/89641f48b2905c2a36513779670528bc6a8f0286"
+  },
+  {
+    "sha": "3bf7a1ca141b5c0d77a357202ef9bbe23e93b976",
+    "message": "Bump travis-assets",
+    "author": "michaelklishin",
+    "committer": "michaelklishin",
+    "date": "2012-07-10T16:29:34+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/3bf7a1ca141b5c0d77a357202ef9bbe23e93b976"
+  },
+  {
+    "sha": "18b5ca5c246fe5837d1dcbbe65e0590114d24a43",
+    "message": "Bump travis-core",
+    "author": "michaelklishin",
+    "committer": "michaelklishin",
+    "date": "2012-07-10T16:29:26+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/18b5ca5c246fe5837d1dcbbe65e0590114d24a43"
+  },
+  {
+    "sha": "af388661d7b9a2af9753f38c8a64c7f399087d6a",
+    "message": "Update travis-supprt",
+    "author": "drogus",
+    "committer": "drogus",
+    "date": "2012-07-09T15:48:08+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/af388661d7b9a2af9753f38c8a64c7f399087d6a"
+  },
+  {
+    "sha": "0e1fce134f7552c8309595b0f6954374b005f814",
+    "message": "Update travis-core",
+    "author": "drogus",
+    "committer": "drogus",
+    "date": "2012-07-09T15:38:53+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/0e1fce134f7552c8309595b0f6954374b005f814"
+  },
+  {
+    "sha": "f74e82943f102fb436d864884186e7673379cba0",
+    "message": "remove bunny and bump deps",
+    "author": null,
+    "committer": null,
+    "date": "2012-07-02T13:54:25+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/f74e82943f102fb436d864884186e7673379cba0"
+  },
+  {
+    "sha": "2c00f51d568abc2654d498d18b0a3c6e93bec8dd",
+    "message": "add new silver sponsors",
+    "author": null,
+    "committer": null,
+    "date": "2012-06-25T15:18:52+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/2c00f51d568abc2654d498d18b0a3c6e93bec8dd"
+  },
+  {
+    "sha": "6e0a8de1fe3779d916e5e4bde617c362bc23b8c6",
+    "message": "Merge pull request #591 from ugisozols/master\n\nUpdate 'notice' entry in nl locale so that it properly shows text.",
+    "author": "KL-7",
+    "committer": "KL-7",
+    "date": "2012-06-23T13:32:16+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/6e0a8de1fe3779d916e5e4bde617c362bc23b8c6"
+  },
+  {
+    "sha": "c36fa4779915ae23c3d4d522ac8aa7164796d075",
+    "message": "update travis-core and other bits",
+    "author": "joshk",
+    "committer": "joshk",
+    "date": "2012-06-20T11:48:18+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/c36fa4779915ae23c3d4d522ac8aa7164796d075"
+  },
+  {
+    "sha": "027a6e59acce95579caadb7a788fc81bc11b4785",
+    "message": "Merge pull request #607 from sethvargo/fix_api_routes\n\nfix broken API routes",
+    "author": null,
+    "committer": null,
+    "date": "2012-06-18T12:46:45+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/027a6e59acce95579caadb7a788fc81bc11b4785"
+  },
+  {
+    "sha": "b97ac25e5b7faf5586b0a331d47e57fe9096f2c5",
+    "message": "Merge branch 'master' of https://github.com/travis-ci/travis-ci",
+    "author": "joshk",
+    "committer": "joshk",
+    "date": "2012-06-18T12:18:50+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/b97ac25e5b7faf5586b0a331d47e57fe9096f2c5"
+  },
+  {
+    "sha": "617bc919ffec6dfc7104ed49a30159db7b1aabbc",
+    "message": "Merge pull request #603 from travis-ci/user_sync\n\nUser sync, more to come",
+    "author": "joshk",
+    "committer": "joshk",
+    "date": "2012-06-18T12:18:16+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/617bc919ffec6dfc7104ed49a30159db7b1aabbc"
+  },
+  {
+    "sha": "6461a87967a446d7faa32cf1ae520580f6960ab8",
+    "message": "Merge branch 'master' of https://github.com/travis-ci/travis-ci",
+    "author": "joshk",
+    "committer": "joshk",
+    "date": "2012-06-16T19:28:14+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/6461a87967a446d7faa32cf1ae520580f6960ab8"
+  },
+  {
+    "sha": "02495a5ab6e5702b56c4ee1644df1508ef80f43b",
+    "message": "added new routes to routing specs",
+    "author": "sethvargo",
+    "committer": "sethvargo",
+    "date": "2012-06-16T17:32:29+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/02495a5ab6e5702b56c4ee1644df1508ef80f43b"
+  },
+  {
+    "sha": "079579fd9d87af82c568843a91e8264b562ffa85",
+    "message": "fix broken API routes",
+    "author": "sethvargo",
+    "committer": "sethvargo",
+    "date": "2012-06-16T16:58:12+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/079579fd9d87af82c568843a91e8264b562ffa85"
+  },
+  {
+    "sha": "930bcc01ef87b358ae79c7ff108800bdd74a2850",
+    "message": "Merge pull request #604 from waseem/readme_rabbitmq_install\n\nAdd RabbitMQ installation instructions to README.",
+    "author": "michaelklishin",
+    "committer": "michaelklishin",
+    "date": "2012-06-16T14:05:43+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/930bcc01ef87b358ae79c7ff108800bdd74a2850"
+  },
+  {
+    "sha": "a85e57d0cd074c89e2c32353bfc6a0c88411057c",
+    "message": "Add RabbitMQ installation instructions to README.\n\nOne can not start server with `bundle exec foreman start` unless\nRabbitMQ server is running on localmachine.",
+    "author": "waseem",
+    "committer": "waseem",
+    "date": "2012-06-16T12:40:27+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/a85e57d0cd074c89e2c32353bfc6a0c88411057c"
+  },
+  {
+    "sha": "9f92b99067ac59bbc379a08df92607ed1ca2a2ac",
+    "message": "revise esm sponsors image",
+    "author": null,
+    "committer": null,
+    "date": "2012-06-14T13:53:35+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/9f92b99067ac59bbc379a08df92607ed1ca2a2ac"
+  },
+  {
+    "sha": "008bcce4cb1bad94c2968336e263eca3c40f235d",
+    "message": "fix image naming",
+    "author": null,
+    "committer": null,
+    "date": "2012-06-14T13:14:23+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/008bcce4cb1bad94c2968336e263eca3c40f235d"
+  },
+  {
+    "sha": "52e5ace61adfbf8abe6f86957b44e95883e8cc24",
+    "message": "add new silver sponsor images",
+    "author": null,
+    "committer": null,
+    "date": "2012-06-14T13:13:02+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/52e5ace61adfbf8abe6f86957b44e95883e8cc24"
+  },
+  {
+    "sha": "c1ee94b70ea43cb1ad320b8e2abb2baee3e5cd75",
+    "message": "bump deps",
+    "author": null,
+    "committer": null,
+    "date": "2012-06-14T12:58:28+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/c1ee94b70ea43cb1ad320b8e2abb2baee3e5cd75"
+  },
+  {
+    "sha": "55e6bd0e1da02fef395e4c7e7cfbc5443733b682",
+    "message": "add new silver sponsors",
+    "author": null,
+    "committer": null,
+    "date": "2012-06-14T12:57:23+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/55e6bd0e1da02fef395e4c7e7cfbc5443733b682"
+  },
+  {
+    "sha": "88c45562fa2780dfc44e0f76ff475f892465958a",
+    "message": "this stops the double encoding",
+    "author": "joshk",
+    "committer": "joshk",
+    "date": "2012-06-14T10:34:24+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/88c45562fa2780dfc44e0f76ff475f892465958a"
+  },
+  {
+    "sha": "f06b22a3b516e0dfd2404c1313716ce78ab355e8",
+    "message": "oops, forgot to send some data",
+    "author": "joshk",
+    "committer": "joshk",
+    "date": "2012-06-14T10:13:06+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/f06b22a3b516e0dfd2404c1313716ce78ab355e8"
+  },
+  {
+    "sha": "fed9f279f5f53a993137b162f25dd567dea35a2f",
+    "message": "move user sync on login to an amqp queue",
+    "author": "joshk",
+    "committer": "joshk",
+    "date": "2012-06-14T10:07:37+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/fed9f279f5f53a993137b162f25dd567dea35a2f"
+  },
+  {
+    "sha": "95c77e7a8fea09bcdda56c24b531b3ef9b566479",
+    "message": "Merge branch 'master' of https://github.com/travis-ci/travis-ci",
+    "author": "joshk",
+    "committer": "joshk",
+    "date": "2012-06-11T10:48:29+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/95c77e7a8fea09bcdda56c24b531b3ef9b566479"
+  },
+  {
+    "sha": "3da545fbb451fe266250ba215649c8d199febbf6",
+    "message": "rescue from missing ruby directive in Gemfile",
+    "author": null,
+    "committer": null,
+    "date": "2012-06-11T10:32:50+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/3da545fbb451fe266250ba215649c8d199febbf6"
+  },
+  {
+    "sha": "a2f5ef673efa9b31c041755acc6f9b01d4f3d6f5",
+    "message": "rename github_service_hooks to service_hooks",
+    "author": null,
+    "committer": null,
+    "date": "2012-06-11T10:32:38+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/a2f5ef673efa9b31c041755acc6f9b01d4f3d6f5"
+  },
+  {
+    "sha": "06ed528b953648b0efb67118aa05e3c1b1513a17",
+    "message": "minor readme update",
+    "author": "joshk",
+    "committer": "joshk",
+    "date": "2012-06-10T18:58:59+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/06ed528b953648b0efb67118aa05e3c1b1513a17"
+  },
+  {
+    "sha": "f4b82a98871c03277efdf7844590d6cb405eb825",
+    "message": "use debugger instead of ruby-debug (thanks @drogus)",
+    "author": "joshk",
+    "committer": "joshk",
+    "date": "2012-06-10T16:01:06+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/f4b82a98871c03277efdf7844590d6cb405eb825"
+  },
+  {
+    "sha": "c08ed55a6ae385de6663f91ecc66e0b5727541bb",
+    "message": "travis-core update",
+    "author": "joshk",
+    "committer": "joshk",
+    "date": "2012-06-10T15:57:28+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/c08ed55a6ae385de6663f91ecc66e0b5727541bb"
+  },
+  {
+    "sha": "93cb425a1ef3943e2d840b5f1b45cfcfb361ce9c",
+    "message": "no longer test against 1.9.2 as the ruby deploy target is now 1.9.3",
+    "author": "joshk",
+    "committer": "joshk",
+    "date": "2012-06-10T15:50:07+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/93cb425a1ef3943e2d840b5f1b45cfcfb361ce9c"
+  },
+  {
+    "sha": "63792a3b54d358f91a9abf5de3556433e058c8ca",
+    "message": "make sure travis is using bundler --pre",
+    "author": "joshk",
+    "committer": "joshk",
+    "date": "2012-06-10T15:46:49+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/63792a3b54d358f91a9abf5de3556433e058c8ca"
+  },
+  {
+    "sha": "5aae9cac62d6cb39a4d3fc2d039aca6271ab8888",
+    "message": "use a bundler --pre feature where we can tell heroku which version of ruby to use",
+    "author": "joshk",
+    "committer": "joshk",
+    "date": "2012-06-10T15:45:37+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/5aae9cac62d6cb39a4d3fc2d039aca6271ab8888"
+  },
+  {
+    "sha": "4f256b59de8821313f59dfd1eb24a283244733c1",
+    "message": "Merge branch 'master' of https://github.com/travis-ci/travis-ci",
+    "author": "joshk",
+    "committer": "joshk",
+    "date": "2012-06-10T15:28:36+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/4f256b59de8821313f59dfd1eb24a283244733c1"
+  },
+  {
+    "sha": "b00a6a3095c7535057450da9e9c45abc470dfbf4",
+    "message": "Travis::Notifications namespace is now Travis::Event",
+    "author": "joshk",
+    "committer": "joshk",
+    "date": "2012-06-10T15:28:16+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/b00a6a3095c7535057450da9e9c45abc470dfbf4"
+  },
+  {
+    "sha": "d688680e6598646ff10bd4760e08558a18334f38",
+    "message": "update gh",
+    "author": "rkh",
+    "committer": "rkh",
+    "date": "2012-06-10T14:52:42+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/d688680e6598646ff10bd4760e08558a18334f38"
+  },
+  {
+    "sha": "4c22276146fe8dca86f24370e81f93e449a481bd",
+    "message": "update gh",
+    "author": "rkh",
+    "committer": "rkh",
+    "date": "2012-06-10T11:56:45+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/4c22276146fe8dca86f24370e81f93e449a481bd"
+  },
+  {
+    "sha": "e1c887c242dc065d34ce8f467c6153211204494a",
+    "message": "testing against 1.9.3 is a good thing :)",
+    "author": "joshk",
+    "committer": "joshk",
+    "date": "2012-06-10T11:13:18+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/e1c887c242dc065d34ce8f467c6153211204494a"
+  },
+  {
+    "sha": "9443be1fe465140a217222e10b91e0a62cfc19d1",
+    "message": "update gh",
+    "author": "rkh",
+    "committer": "rkh",
+    "date": "2012-06-10T10:56:51+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/9443be1fe465140a217222e10b91e0a62cfc19d1"
+  },
+  {
+    "sha": "551dcc01c1bcf04e78acafdca8d982ea7bdb30b0",
+    "message": "Update 'notice' entry in nl locale so that it properly shows text.",
+    "author": "ugisozols",
+    "committer": "ugisozols",
+    "date": "2012-06-09T18:12:53+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/551dcc01c1bcf04e78acafdca8d982ea7bdb30b0"
+  },
+  {
+    "sha": "bf1213c137689f5edb3f8f0072964808080c28eb",
+    "message": "update gh and friends",
+    "author": "rkh",
+    "committer": "rkh",
+    "date": "2012-06-08T14:24:43+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/bf1213c137689f5edb3f8f0072964808080c28eb"
+  },
+  {
+    "sha": "3807c9f6dbad9e9cd113273bf8c3917cff76cd63",
+    "message": "Merge pull request #587 from EvanDotPro/readme-update\n\nAdd Zend Framework 2 under 'See Travis CI in action' section",
+    "author": "michaelklishin",
+    "committer": "michaelklishin",
+    "date": "2012-06-07T18:54:15+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/3807c9f6dbad9e9cd113273bf8c3917cff76cd63"
+  },
+  {
+    "sha": "725700858f034159d62a45b9c6b537673e286c5e",
+    "message": "Add Zend Framework 2 under 'See Travis CI in action' section\n\nZend Framework 2, as well as many of the ZF-Commons and community ZF2 modules\nare now actively using Travis CI.",
+    "author": "EvanDotPro",
+    "committer": "EvanDotPro",
+    "date": "2012-06-07T18:40:45+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/725700858f034159d62a45b9c6b537673e286c5e"
+  },
+  {
+    "sha": "46b4cd1cf26c714b5c56ae725a1de0f6ffee6275",
+    "message": "Merge branch 'master' of github.com:travis-ci/travis-ci",
+    "author": null,
+    "committer": null,
+    "date": "2012-06-06T14:07:48+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/46b4cd1cf26c714b5c56ae725a1de0f6ffee6275"
+  },
+  {
+    "sha": "d84040bc3035d0009404f3888c9585ec1b32751e",
+    "message": "bump dependencies",
+    "author": null,
+    "committer": null,
+    "date": "2012-06-05T22:39:06+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/d84040bc3035d0009404f3888c9585ec1b32751e"
+  },
+  {
+    "sha": "ff4fd5bf96f47402d369e56b6657f8a925778dd4",
+    "message": "Merge pull request #581 from robinbortlik/cs_translate\n\nAdd translation to Czech language",
+    "author": "simi",
+    "committer": "simi",
+    "date": "2012-06-06T01:59:40+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/ff4fd5bf96f47402d369e56b6657f8a925778dd4"
+  },
+  {
+    "sha": "6c093bb09ec64162f55caded47e5c3a2ad7a6253",
+    "message": "Add translation to Czech language",
+    "author": "robinbortlik",
+    "committer": "robinbortlik",
+    "date": "2012-06-05T21:43:02+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/6c093bb09ec64162f55caded47e5c3a2ad7a6253"
+  },
+  {
+    "sha": "cff6615b738eaf0d43f3449ecb709664eb728162",
+    "message": "add malwarebytes and readmill as silver sponsors",
+    "author": null,
+    "committer": null,
+    "date": "2012-06-04T12:14:35+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/cff6615b738eaf0d43f3449ecb709664eb728162"
+  },
+  {
+    "sha": "65710bfe2a9d35cc6c203d50e847ef3010c9a7e4",
+    "message": "bump travis-core",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-28T21:40:45+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/65710bfe2a9d35cc6c203d50e847ef3010c9a7e4"
+  },
+  {
+    "sha": "315086f8e5c9e8c244156224e1b74b309ceb6b14",
+    "message": "bump deps",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-27T18:14:31+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/315086f8e5c9e8c244156224e1b74b309ceb6b14"
+  },
+  {
+    "sha": "b36b06424c8fbddf7b7a64eee2b399d17d1b1b09",
+    "message": "bump travis-core",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-27T16:08:50+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/b36b06424c8fbddf7b7a64eee2b399d17d1b1b09"
+  },
+  {
+    "sha": "0a47259252993fc679be0ddf3257be3c56b9b189",
+    "message": "bump travis-core",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-27T16:03:07+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/0a47259252993fc679be0ddf3257be3c56b9b189"
+  },
+  {
+    "sha": "7bd955b737c2db64b07c23480004f92fbc19de47",
+    "message": "gotta require responders",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-27T15:30:13+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/7bd955b737c2db64b07c23480004f92fbc19de47"
+  },
+  {
+    "sha": "b33700f29ce6e4b23b01c37747281a8fe29fada5",
+    "message": "make RepositoriesController an ApplicationController for now",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-27T15:24:26+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/b33700f29ce6e4b23b01c37747281a8fe29fada5"
+  },
+  {
+    "sha": "89a0a3fc31bc327c62f8512335fb10b7efe1ee17",
+    "message": "bump travis-core",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-27T14:26:38+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/89a0a3fc31bc327c62f8512335fb10b7efe1ee17"
+  },
+  {
+    "sha": "1d48f6de90efaefc7550e27607f2d0b2def3346d",
+    "message": "extract artifacts api",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-27T14:00:56+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/1d48f6de90efaefc7550e27607f2d0b2def3346d"
+  },
+  {
+    "sha": "84612f8052afc90299a5df2d3ab7f05e93394ae0",
+    "message": "remove stale routes and add routing specs",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-27T01:18:43+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/84612f8052afc90299a5df2d3ab7f05e93394ae0"
+  },
+  {
+    "sha": "cd5131056883f742a4e5f32601c50c8cfcc4b823",
+    "message": "upgrade rspec-rails and rename cctray xml builder template because rspec-rails apparently can not cope with dots in filenames any more",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-26T23:24:56+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/cd5131056883f742a4e5f32601c50c8cfcc4b823"
+  },
+  {
+    "sha": "fbb8e91751383182e11351d8fe921e4b4d7c1776",
+    "message": "request.headers.key? doesn't seem to work as expected",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-26T22:58:44+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/fbb8e91751383182e11351d8fe921e4b4d7c1776"
+  },
+  {
+    "sha": "5ef5c4f8e03295345502e1a16c7c7dd40fbb9c83",
+    "message": "strip down api controllers to actioncontroller metal",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-26T21:44:13+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/5ef5c4f8e03295345502e1a16c7c7dd40fbb9c83"
+  },
+  {
+    "sha": "01ed2b18f5005469320a928f1b58518139364d9c",
+    "message": "change routes so we actually can switch the api version using accept headers or query param",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-26T20:11:26+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/01ed2b18f5005469320a928f1b58518139364d9c"
+  },
+  {
+    "sha": "7b740a253e399f169323ee9afe533c3566730d86",
+    "message": "re-add repository routing specs",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-26T18:23:05+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/7b740a253e399f169323ee9afe533c3566730d86"
+  },
+  {
+    "sha": "b96d7ddf590abf6cd89aae6e7297c19285ac53d7",
+    "message": "unlock travis-ci from branch",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-26T14:01:21+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/b96d7ddf590abf6cd89aae6e7297c19285ac53d7"
+  },
+  {
+    "sha": "cda947e6f6dee87c8ec5b728f9045847bcfb2f46",
+    "message": "use new Api api from travis-core",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-26T13:16:53+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/cda947e6f6dee87c8ec5b728f9045847bcfb2f46"
+  },
+  {
+    "sha": "1e7d7025ba0442acafa01ea49804473636b06cf1",
+    "message": "lock travis-core to api-versioning branch",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-26T10:34:44+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/1e7d7025ba0442acafa01ea49804473636b06cf1"
+  },
+  {
+    "sha": "b935aa2d1d8d9c9ebc875147434e29c023863ce4",
+    "message": "fix layout",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-26T10:22:28+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/b935aa2d1d8d9c9ebc875147434e29c023863ce4"
+  },
+  {
+    "sha": "7bfd9a1ffa2995ba8bac20e5f9505c95824a9189",
+    "message": "bump travis-core",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-26T09:45:53+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/7bfd9a1ffa2995ba8bac20e5f9505c95824a9189"
+  },
+  {
+    "sha": "b11ddcf8172786507115c861716b3281638a360e",
+    "message": "fix specs",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-26T02:11:25+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/b11ddcf8172786507115c861716b3281638a360e"
+  },
+  {
+    "sha": "561e6d5a49c7b1b932086a6e6339272bf7111916",
+    "message": "Merge branch 'api-versioning' into api_versioning-merge\n\nConflicts:\n\tGemfile.lock\n\tapp/controllers/branches_controller.rb\n\tapp/controllers/builds_controller.rb\n\tapp/controllers/jobs_controller.rb\n\tapp/controllers/service_hooks_controller.rb\n\tconfig/routes.rb\n\tlib/responders/json.rb\n\tspec/controllers/v1/service_hooks_controller_spec.rb\n\tspec/support/formats.rb",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-26T01:20:37+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/561e6d5a49c7b1b932086a6e6339272bf7111916"
+  },
+  {
+    "sha": "d404fcd71d1f2c38cec3a417042197af131a4506",
+    "message": "move v1 controllers and specs to v1 modules",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-26T00:33:24+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/d404fcd71d1f2c38cec3a417042197af131a4506"
+  },
+  {
+    "sha": "bbb350da7d933c8f1714890ccf1eb5694cde6bea",
+    "message": "add versionist",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-26T00:09:46+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/bbb350da7d933c8f1714890ccf1eb5694cde6bea"
+  },
+  {
+    "sha": "e3ff209b833f07b295970514550fc639f8e8b849",
+    "message": "fix service hooks controller spec",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-25T15:40:57+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/e3ff209b833f07b295970514550fc639f8e8b849"
+  },
+  {
+    "sha": "a7fd814bede8dfc8e77b27d8f39ec298801dc75a",
+    "message": "add the env to hubble metadata, too",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-25T15:26:05+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/a7fd814bede8dfc8e77b27d8f39ec298801dc75a"
+  },
+  {
+    "sha": "13e5bc91ea94081b8befce7f0416f46004a041f0",
+    "message": "add codename to hubble metadata if present in the env",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-25T14:48:13+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/13e5bc91ea94081b8befce7f0416f46004a041f0"
+  },
+  {
+    "sha": "def30f9a6356cb8dda14e72af67342960adb175c",
+    "message": "bump travis-core",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-24T15:33:10+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/def30f9a6356cb8dda14e72af67342960adb175c"
+  },
+  {
+    "sha": "c1330e67ef8b7a36662ea858cb16d2c311fd4759",
+    "message": "fix merge",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-23T15:44:06+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/c1330e67ef8b7a36662ea858cb16d2c311fd4759"
+  },
+  {
+    "sha": "f4e9ea5cb039dbdcd59f68cc5160b7d1002ed8bb",
+    "message": "Merge branch 'master' of github.com:travis-ci/travis-ci\n\nConflicts:\n\tGemfile.lock",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-23T15:43:50+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/f4e9ea5cb039dbdcd59f68cc5160b7d1002ed8bb"
+  },
+  {
+    "sha": "a484e598766ce530c5917c7f248694c98323ddcf",
+    "message": "bump travis-core",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-23T12:22:10+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/a484e598766ce530c5917c7f248694c98323ddcf"
+  },
+  {
+    "sha": "ec1db904a2606a5fa2c15bc01bd152f06bfb1fef",
+    "message": "increase unicorn timeout",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-23T12:47:52+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/ec1db904a2606a5fa2c15bc01bd152f06bfb1fef"
+  },
+  {
+    "sha": "0ac9eeec13b15bba325942868b68ba458039d906",
+    "message": "bump travis-core",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-23T12:22:10+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/0ac9eeec13b15bba325942868b68ba458039d906"
+  },
+  {
+    "sha": "fad62367cdd8af7224a4ebb7a8e94606aaccf8e4",
+    "message": "bump travis-core",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-23T10:33:14+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/fad62367cdd8af7224a4ebb7a8e94606aaccf8e4"
+  },
+  {
+    "sha": "2fb8138d13146e8c57d19aa2e811fe5edcf4b6d1",
+    "message": "hide user sync behind a facade method",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-23T10:32:47+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/2fb8138d13146e8c57d19aa2e811fe5edcf4b6d1"
+  },
+  {
+    "sha": "922d362d936ac67f203f125e7a32c43abad7d899",
+    "message": "bump travis-core",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-21T16:27:51+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/922d362d936ac67f203f125e7a32c43abad7d899"
+  },
+  {
+    "sha": "bc1c7dcd52bace150eeb05b5ffdac61c7212e1a6",
+    "message": "Merge branch 'master' of github.com:travis-ci/travis-ci\n\nConflicts:\n\tGemfile.lock",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-21T16:26:17+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/bc1c7dcd52bace150eeb05b5ffdac61c7212e1a6"
+  },
+  {
+    "sha": "e7b22375b67f2f071e7dbd8c5a166f052589b1ff",
+    "message": "Merge pull request #551 from dvyjones/update-core\n\nUpdate travis-core and make specs pass",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-21T16:24:22+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/e7b22375b67f2f071e7dbd8c5a166f052589b1ff"
+  },
+  {
+    "sha": "a07367ff1b7a90980289df26fba249934f7e6d70",
+    "message": "Merge branch 'master' of github.com:travis-ci/travis-ci",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-21T16:22:38+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/a07367ff1b7a90980289df26fba249934f7e6d70"
+  },
+  {
+    "sha": "bf4dad0d22258419038f0d9dadf5b9ec392b1d47",
+    "message": "sync repos, not orgs on user sign in",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-21T16:22:32+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/bf4dad0d22258419038f0d9dadf5b9ec392b1d47"
+  },
+  {
+    "sha": "566aa5f4205a797481b24322690a20625df4c2b3",
+    "message": "add engine yard to the sponsors",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-21T11:46:36+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/566aa5f4205a797481b24322690a20625df4c2b3"
+  },
+  {
+    "sha": "465774e2548e868c420d56517364c0ad0e792e71",
+    "message": "Merge branch 'master' of github.com:travis-ci/travis-ci",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-21T10:49:48+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/465774e2548e868c420d56517364c0ad0e792e71"
+  },
+  {
+    "sha": "d459670e20835272238b5a8169cfba6f9227abd6",
+    "message": "add 5apps, fingertips and meltmedia",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-21T10:49:41+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/d459670e20835272238b5a8169cfba6f9227abd6"
+  },
+  {
+    "sha": "c0fc426364e28421b814ceb0c74bb159122ef652",
+    "message": "rename for_event_type to by_event_type and add :push as a default",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-20T21:33:42+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/c0fc426364e28421b814ceb0c74bb159122ef652"
+  },
+  {
+    "sha": "829542993da7a441f590821c36e1b7a3de061088",
+    "message": "Merge branch 'master' into api-versioning\n\nConflicts:\n\tGemfile.lock",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-20T18:59:01+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/829542993da7a441f590821c36e1b7a3de061088"
+  },
+  {
+    "sha": "af110bad84ed5b7e919e1fe6020a95e1cac7737a",
+    "message": "allow fetching all queued jobs at once",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-20T18:58:38+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/af110bad84ed5b7e919e1fe6020a95e1cac7737a"
+  },
+  {
+    "sha": "aba9b54960983915db9b5f22d17a2a5262c0cf34",
+    "message": "bump travis-core",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-18T14:55:22+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/aba9b54960983915db9b5f22d17a2a5262c0cf34"
+  },
+  {
+    "sha": "2a7d7e0403248807d79ec3c2037522596573d84a",
+    "message": "Make ServiceHooksController specs pass",
+    "author": "sarahhodne",
+    "committer": "sarahhodne",
+    "date": "2012-05-19T14:19:28+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/2a7d7e0403248807d79ec3c2037522596573d84a"
+  },
+  {
+    "sha": "3b6c5de472993c303cf65e75d77c7804aadcf1cf",
+    "message": "Bump travis-core",
+    "author": "sarahhodne",
+    "committer": "sarahhodne",
+    "date": "2012-05-19T14:19:08+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/3b6c5de472993c303cf65e75d77c7804aadcf1cf"
+  },
+  {
+    "sha": "ca8dde4ff191738a82a02ab35672210d874c4acc",
+    "message": "Remove empty spec",
+    "author": "sarahhodne",
+    "committer": "sarahhodne",
+    "date": "2012-05-19T12:50:22+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/ca8dde4ff191738a82a02ab35672210d874c4acc"
+  },
+  {
+    "sha": "c6b9c967448a0a5e5a8a3d6727ec2f2817dcfd23",
+    "message": "Remove deprecation warnings from test output",
+    "author": "sarahhodne",
+    "committer": "sarahhodne",
+    "date": "2012-05-18T23:27:26+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/c6b9c967448a0a5e5a8a3d6727ec2f2817dcfd23"
+  },
+  {
+    "sha": "b5d80239f71cf22cad5a1e61c1a1b05a7db82284",
+    "message": "Merge pull request #550 from dvyjones/remove-jasmine\n\nRemove javascript (jasmine) tests",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-18T23:29:19+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/b5d80239f71cf22cad5a1e61c1a1b05a7db82284"
+  },
+  {
+    "sha": "b741d5ae204cdced04f1a342dd571330fb0904ed",
+    "message": "Remove more Jasmine leftovers\n\n[ci skip]",
+    "author": "sarahhodne",
+    "committer": "sarahhodne",
+    "date": "2012-05-18T22:58:55+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/b741d5ae204cdced04f1a342dd571330fb0904ed"
+  },
+  {
+    "sha": "48a705e29aac47d8ae36e83f1e263607298ab9f0",
+    "message": "Remove javascript (jasmine) tests\n\nMoving them to travis-assets, which has the actual javascript files to be\ntested.",
+    "author": "sarahhodne",
+    "committer": "sarahhodne",
+    "date": "2012-05-18T22:55:00+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/48a705e29aac47d8ae36e83f1e263607298ab9f0"
+  },
+  {
+    "sha": "e1182154ffd03be8fed683ced3012d9c6c82530a",
+    "message": "Merge pull request #549 from dvyjones/fix-shortener-spec\n\nFix the shortener spec",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-18T22:24:11+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/e1182154ffd03be8fed683ced3012d9c6c82530a"
+  },
+  {
+    "sha": "8f00e3b03b1feada6b850c3e48a415c62679496b",
+    "message": "Fix the shortener spec\n\nThis wasn't actually failing on Travis, but it was failing for me locally. Go\nfigure.",
+    "author": "sarahhodne",
+    "committer": "sarahhodne",
+    "date": "2012-05-18T22:02:04+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/8f00e3b03b1feada6b850c3e48a415c62679496b"
+  },
+  {
+    "sha": "40219e26b8d313628b1968ffd7db4e78d80fbc7c",
+    "message": "Merge pull request #548 from dvyjones/fix-jasmine\n\nRemove assets:precompile from jasmine tests",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-18T21:18:42+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/40219e26b8d313628b1968ffd7db4e78d80fbc7c"
+  },
+  {
+    "sha": "885f8b9cede76ec97e1b06b4f9f57d85da563458",
+    "message": "Remove assets:precompile from jasmine tests\n\nThis is probably a leftover from when travis-assets was part of travis-ci?",
+    "author": "sarahhodne",
+    "committer": "sarahhodne",
+    "date": "2012-05-18T21:12:53+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/885f8b9cede76ec97e1b06b4f9f57d85da563458"
+  },
+  {
+    "sha": "ce85ca5ae569e762bb48434dca2647b8b81800b5",
+    "message": "Merge pull request #545 from ryalnd/fix_linecache19\n\nSet ruby-debug19 to version with available deps",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-18T21:04:41+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/ce85ca5ae569e762bb48434dca2647b8b81800b5"
+  },
+  {
+    "sha": "e93f3a8af1aef926f6b614db1d718739a5f54128",
+    "message": "Update ruby-debug19 with happy dependencies\n\n- Prevent bundler complaining about linecache19-0.5.13",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-18T20:08:23+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/e93f3a8af1aef926f6b614db1d718739a5f54128"
+  },
+  {
+    "sha": "dd8c599e73392ad9a8ed05c507b375a1c26e10ac",
+    "message": "remove Travis::Github::ServiceHookError from service hooks controller",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-18T14:37:55+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/dd8c599e73392ad9a8ed05c507b375a1c26e10ac"
+  },
+  {
+    "sha": "a5038cc612fac2dab3c9b330547768b10800c9e3",
+    "message": "bump deps",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-18T13:52:40+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/a5038cc612fac2dab3c9b330547768b10800c9e3"
+  },
+  {
+    "sha": "4ac3e4ef61e625e21af7750a32aad7add91b9e2d",
+    "message": "bump travis-core",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-18T13:43:13+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/4ac3e4ef61e625e21af7750a32aad7add91b9e2d"
+  },
+  {
+    "sha": "debf09a0323edb7f8acc495b16a9b45045fa56cb",
+    "message": "bump travis-core",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-17T18:14:55+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/debf09a0323edb7f8acc495b16a9b45045fa56cb"
+  },
+  {
+    "sha": "d8ae48efddf8e229a215d2fa00a6ce22ab484b89",
+    "message": "bump deps",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-17T17:59:55+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/d8ae48efddf8e229a215d2fa00a6ce22ab484b89"
+  },
+  {
+    "sha": "0d69a573443e1251e25b96b6b4b8c694a95bcc83",
+    "message": "api versioning",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-14T15:01:57+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/0d69a573443e1251e25b96b6b4b8c694a95bcc83"
+  },
+  {
+    "sha": "f374855214e740397bd4aabdaf521b30ae8cafd2",
+    "message": "bump travis-core",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-14T22:35:31+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/f374855214e740397bd4aabdaf521b30ae8cafd2"
+  },
+  {
+    "sha": "f39d6fc38d0f21c289930d862b46c2d682f9b811",
+    "message": "bump dependencies and remove left over json namespace",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-14T22:29:28+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/f39d6fc38d0f21c289930d862b46c2d682f9b811"
+  },
+  {
+    "sha": "cb233fef4c31b557c2856fc2227853388a19315b",
+    "message": "bump travis-core",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-14T15:04:35+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/cb233fef4c31b557c2856fc2227853388a19315b"
+  },
+  {
+    "sha": "fb628b7249142c2beaeb66bb63eb9e867eaa4863",
+    "message": "add basic api versioning",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-12T16:11:27+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/fb628b7249142c2beaeb66bb63eb9e867eaa4863"
+  },
+  {
+    "sha": "c37ae0afa3b85a1e255e396883446588fc61084b",
+    "message": "bump travis-core",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-11T15:30:20+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/c37ae0afa3b85a1e255e396883446588fc61084b"
+  },
+  {
+    "sha": "9eed3585657c66cfff6f54d43ff494803a6cf0e3",
+    "message": "update gidsy sponsors message",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-11T15:29:14+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/9eed3585657c66cfff6f54d43ff494803a6cf0e3"
+  },
+  {
+    "sha": "35ad279b13a668eaafea8ab5a90eabf90d9d54f1",
+    "message": "add gisdy sponsor entry",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-09T10:22:25+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/35ad279b13a668eaafea8ab5a90eabf90d9d54f1"
+  },
+  {
+    "sha": "a22c51210cd4cba3aefb20c2b3028cb41da3a386",
+    "message": "use an absolute path here",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-07T22:38:17+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/a22c51210cd4cba3aefb20c2b3028cb41da3a386"
+  },
+  {
+    "sha": "c30c72bffcadd90b6dec431b092462bcdbccfbde",
+    "message": "remove rabl initializer",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-07T15:09:07+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/c30c72bffcadd90b6dec431b092462bcdbccfbde"
+  },
+  {
+    "sha": "2e632bba9704ad92f3f8d98ac5ab47cc786cfd3a",
+    "message": "bump travis-core",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-07T13:51:59+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/2e632bba9704ad92f3f8d98ac5ab47cc786cfd3a"
+  },
+  {
+    "sha": "f2884e073317f3bc322e746dde70d3b8c2c85dbf",
+    "message": "add cloudant as a silver sponsor",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-06T16:07:28+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/f2884e073317f3bc322e746dde70d3b8c2c85dbf"
+  },
+  {
+    "sha": "6ea8ac62123b7be004ab102f5227778347b88775",
+    "message": "update atomicobject sponsor url",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-06T15:49:14+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/6ea8ac62123b7be004ab102f5227778347b88775"
+  },
+  {
+    "sha": "c2d8b72832481632e04ff6583a7cf3667017e31f",
+    "message": "bump travis-core",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-06T15:17:55+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/c2d8b72832481632e04ff6583a7cf3667017e31f"
+  },
+  {
+    "sha": "78f0cd837ea0eb784079be36951e97073ac9186a",
+    "message": "use last_build_result_on(params) in cctray.xml.builder as well",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-06T15:14:59+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/78f0cd837ea0eb784079be36951e97073ac9186a"
+  },
+  {
+    "sha": "2536dfc7ef38543d0c170a229a09dcd145c3aa23",
+    "message": "use last_build_result_on(params) instead of last_build_result(params)",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-06T15:09:56+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/2536dfc7ef38543d0c170a229a09dcd145c3aa23"
+  },
+  {
+    "sha": "bf93587e21b4abeb1a3387e3f4e17c217ad63602",
+    "message": "use Travis.env instead of Travis.config.env",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-06T15:09:32+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/bf93587e21b4abeb1a3387e3f4e17c217ad63602"
+  },
+  {
+    "sha": "f7719f1db7c7a7393b9c519ebe0ee5f8bcd5df13",
+    "message": "bump travis-core",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-06T15:03:34+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/f7719f1db7c7a7393b9c519ebe0ee5f8bcd5df13"
+  },
+  {
+    "sha": "c7b5a55cb7a3b153e77ca2c59c7c80372d34184c",
+    "message": "bump travis-core",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-06T12:21:52+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/c7b5a55cb7a3b153e77ca2c59c7c80372d34184c"
+  },
+  {
+    "sha": "dfb46324f34c223105654b59cc4f5c12fd64f670",
+    "message": "bump travis-core",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-05T19:29:48+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/dfb46324f34c223105654b59cc4f5c12fd64f670"
+  },
+  {
+    "sha": "cb3361829a9871476bcc86ac1c57206874f3dc8d",
+    "message": "Merge branch 'rename-status'",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-05T19:08:02+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/cb3361829a9871476bcc86ac1c57206874f3dc8d"
+  },
+  {
+    "sha": "258f76c7cee9ba103c3ec486d05708ab65e5c6d5",
+    "message": "add data migration script for copying status to result columns",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-05T18:39:07+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/258f76c7cee9ba103c3ec486d05708ab65e5c6d5"
+  },
+  {
+    "sha": "6dd874e0018107bfad046e7958cc01efca3a2308",
+    "message": "bump travis-core",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-05T15:32:49+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/6dd874e0018107bfad046e7958cc01efca3a2308"
+  },
+  {
+    "sha": "8d74e00f5ac3ac3e0f569b5b174e5a2b275c23c5",
+    "message": "rename :status to :result",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-05T17:02:20+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/8d74e00f5ac3ac3e0f569b5b174e5a2b275c23c5"
+  },
+  {
+    "sha": "ffd187bb9073611b2e428abc1ac49df30bc6dfde",
+    "message": "bump travis-core",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-05T15:32:49+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/ffd187bb9073611b2e428abc1ac49df30bc6dfde"
+  },
+  {
+    "sha": "34aa243838f37ca82c1ff9f6e271857694295562",
+    "message": "add branches_controller and fix specs after routes patch",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-05T13:18:31+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/34aa243838f37ca82c1ff9f6e271857694295562"
+  },
+  {
+    "sha": "ea467b531374d43d04d54100c0eee5376603f313",
+    "message": "bump travis-core",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-05T10:20:14+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/ea467b531374d43d04d54100c0eee5376603f313"
+  },
+  {
+    "sha": "8efa95beaea5a7c1bdcb76bbc20412c168916c5a",
+    "message": "bump travis-core",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-05T09:54:49+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/8efa95beaea5a7c1bdcb76bbc20412c168916c5a"
+  },
+  {
+    "sha": "251a0603390b3157648b16d3ac52db3c0a4c8dd5",
+    "message": "Merge branch 'master' of github.com:travis-ci/travis-ci",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-05T09:14:09+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/251a0603390b3157648b16d3ac52db3c0a4c8dd5"
+  },
+  {
+    "sha": "0f0b23fe956d0fc5d2bd0e6d74d450ab1e499530",
+    "message": "Merge pull request #529 from travis-ci/repo_list_fix\n\nmove the env and assets stuff to the assets partial so it can be used by...",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-05T09:07:14+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/0f0b23fe956d0fc5d2bd0e6d74d450ab1e499530"
+  },
+  {
+    "sha": "3594b6c0d5810ff93453eb5623c42241817e3aeb",
+    "message": "move the env and assets stuff to the assets partial so it can be used by all layouts",
+    "author": "joshk",
+    "committer": "joshk",
+    "date": "2012-05-04T19:36:44+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/3594b6c0d5810ff93453eb5623c42241817e3aeb"
+  },
+  {
+    "sha": "f858d8cbec7b36422560c0097bf28b170210d134",
+    "message": "Merge pull request #527 from travis-ci/whitelist-routes\n\nWhitelisting routes.",
+    "author": "joshk",
+    "committer": "joshk",
+    "date": "2012-05-04T08:35:50+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/f858d8cbec7b36422560c0097bf28b170210d134"
+  },
+  {
+    "sha": "8a358d4b3fe9d5bf6b63752197ad4cc6f8f18b0b",
+    "message": "Whitelisting routes.\n\nhttp://homakov.blogspot.com/2012/04/whitelist-your-routes-match-is-evil.html\n\nIn addition, match was removed in Rails master, so this will be an issue with\nupgrading in the future",
+    "author": "steveklabnik",
+    "committer": "steveklabnik",
+    "date": "2012-05-04T03:20:42+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/8a358d4b3fe9d5bf6b63752197ad4cc6f8f18b0b"
+  },
+  {
+    "sha": "e5a9e850a6f1c980a703b18ef471185781810315",
+    "message": "bump travis-core",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-03T14:42:02+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/e5a9e850a6f1c980a703b18ef471185781810315"
+  },
+  {
+    "sha": "3bb9eac619930b78fee99c4662911e0e2a210387",
+    "message": "re-add sponsor and mailer images for now",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-03T13:50:27+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/3bb9eac619930b78fee99c4662911e0e2a210387"
+  },
+  {
+    "sha": "d499f67869994430064ebcfe9052634cfeb3aa35",
+    "message": "try fixing the status images",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-03T11:37:48+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/d499f67869994430064ebcfe9052634cfeb3aa35"
+  },
+  {
+    "sha": "1936372ef97a509bb02facf233c53c44312f56ac",
+    "message": "restore locales and remove hardcoded asset host",
+    "author": null,
+    "committer": null,
+    "date": "2012-05-03T11:17:58+00:00",
+    "url": "https://github.com/travis-ci/travis-ci/commit/1936372ef97a509bb02facf233c53c44312f56ac"
+  }
+]

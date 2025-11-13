@@ -1,0 +1,2057 @@
+{
+  "repository": {
+    "full_name": "google/agera",
+    "description": "Reactive Programming for Android",
+    "language": "Java",
+    "created_at": "2015-12-17T13:22:58+00:00",
+    "updated_at": "2025-10-16T01:21:02+00:00",
+    "stargazers": 7166,
+    "forks": 633,
+    "url": "https://github.com/google/agera",
+    "organization": "google"
+  },
+  "issues": [
+    {
+      "number": 176,
+      "title": "Security Policy violation Binary Artifacts",
+      "body": "_This issue was automatically created by [Allstar](https://github.com/ossf/allstar/)._\n\n**Security Policy Violation**\nProject is out of compliance with Binary Artifacts policy: binaries present in source code\n\n**Rule Description**\nBinary Artifacts are an increased security risk in your repository. Binary artifacts cannot be reviewed, allowing the introduction of possibly obsolete or maliciously subverted executables. For more information see the [Security Scorecards Documentation](https://github.com/ossf/scorecard/blob/main/docs/checks.md#binary-artifacts) for Binary Artifacts.\n\n**Remediation Steps**\nTo remediate, remove the generated executable artifacts from the repository.\n\n**Artifacts Found**\n\n- gradle/wrapper/gradle-wrapper.jar\n- samples/BasicSample/gradle/wrapper/gradle-wrapper.jar\n- samples/BasicSampleWithoutCallbacks/gradle/wrapper/gradle-wrapper.jar\n\n**Additional Information**\nThis policy is drawn from [Security Scorecards](https://github.com/ossf/scorecard/), which is a tool that scores a project's adherence to security best practices. You may wish to run a Scorecards scan directly on this repository for more details.\n\n---\n\nAllstar has been installed on all Google managed GitHub orgs. Policies are gradually being rolled out and enforced by the GOSST and OSPO teams. Learn more at http://go/allstar\n\nThis issue will auto resolve when the policy is in compliance.\n\nIssue created by Allstar. See https://github.com/ossf/allstar/ for more information. For questions specific to the repository, please contact the owner or maintainer.",
+      "text": "Security Policy violation Binary Artifacts _This issue was automatically created by [Allstar](https://github.com/ossf/allstar/)._\n\n**Security Policy Violation**\nProject is out of compliance with Binary Artifacts policy: binaries present in source code\n\n**Rule Description**\nBinary Artifacts are an increased security risk in your repository. Binary artifacts cannot be reviewed, allowing the introduction of possibly obsolete or maliciously subverted executables. For more information see the [Security Scorecards Documentation](https://github.com/ossf/scorecard/blob/main/docs/checks.md#binary-artifacts) for Binary Artifacts.\n\n**Remediation Steps**\nTo remediate, remove the generated executable artifacts from the repository.\n\n**Artifacts Found**\n\n- gradle/wrapper/gradle-wrapper.jar\n- samples/BasicSample/gradle/wrapper/gradle-wrapper.jar\n- samples/BasicSampleWithoutCallbacks/gradle/wrapper/gradle-wrapper.jar\n\n**Additional Information**\nThis policy is drawn from [Security Scorecards](https://github.com/ossf/scorecard/), which is a tool that scores a project's adherence to security best practices. You may wish to run a Scorecards scan directly on this repository for more details.\n\n---\n\nAllstar has been installed on all Google managed GitHub orgs. Policies are gradually being rolled out and enforced by the GOSST and OSPO teams. Learn more at http://go/allstar\n\nThis issue will auto resolve when the policy is in compliance.\n\nIssue created by Allstar. See https://github.com/ossf/allstar/ for more information. For questions specific to the repository, please contact the owner or maintainer.",
+      "labels": [
+        "allstar"
+      ],
+      "state": "closed",
+      "created_at": "2022-03-23T02:46:42+00:00",
+      "closed_at": "2022-06-01T18:05:29+00:00",
+      "assignee": null,
+      "assignees": [],
+      "comments": 41,
+      "url": "https://github.com/google/agera/issues/176"
+    },
+    {
+      "number": 174,
+      "title": "Deploy the last artifact outside of jcenter",
+      "body": "Hi, \r\n\r\nI just started to integrate content square SDK which is using agera : https://mvnrepository.com/artifact/com.google.android.agera/agera/usages\r\n\r\nSo I had to add jcenter as a repository again.\r\n\r\nWould you be able to publish the last artifact on another repository?",
+      "text": "Deploy the last artifact outside of jcenter Hi, \r\n\r\nI just started to integrate content square SDK which is using agera : https://mvnrepository.com/artifact/com.google.android.agera/agera/usages\r\n\r\nSo I had to add jcenter as a repository again.\r\n\r\nWould you be able to publish the last artifact on another repository?",
+      "labels": [],
+      "state": "open",
+      "created_at": "2021-08-06T15:11:23+00:00",
+      "closed_at": null,
+      "assignee": null,
+      "assignees": [],
+      "comments": 1,
+      "url": "https://github.com/google/agera/issues/174"
+    },
+    {
+      "number": 173,
+      "title": "Androidx支持",
+      "body": "这个项目有没有计划兼容Androidx？",
+      "text": "Androidx支持 这个项目有没有计划兼容Androidx？",
+      "labels": [],
+      "state": "closed",
+      "created_at": "2020-05-19T06:53:54+00:00",
+      "closed_at": "2020-05-20T13:19:56+00:00",
+      "assignee": null,
+      "assignees": [],
+      "comments": 0,
+      "url": "https://github.com/google/agera/issues/173"
+    },
+    {
+      "number": 172,
+      "title": "Sample doesn't build, is this project dead?",
+      "body": "Just picked up this library and started trying out the codelabs at https://codelabs.developers.google.com/codelabs/android-agera/#13\r\n\r\nThe project does not build in (nearly) current Android Studio 3.2.1 with gradle warnings, such as:\r\n\r\n```\r\nWARNING: Configuration 'compile' is obsolete and has been replaced with 'implementation' and 'api'.\r\nIt will be removed at the end of 2018. For more information see: http://d.android.com/r/tools/update-dependency-configurations.html\r\n```\r\n\r\nand build failures such as\r\n\r\n```\r\nExecution failed for task ':app:processDebugResources'.\r\n> Android resource linking failed\r\n  Output:  W/ResourceType(11468): For resource 0x0101053d, entry index(1341) is beyond type entryCount(1320)\r\n  W/ResourceType(11468): For resource 0x0101053e, entry index(1342) is beyond type entryCount(1320)\r\n  W/ResourceType(11468): For resource 0x0101053b, entry index(1339) is beyond type entryCount(1320)\r\n  W/ResourceType(11468): For resource 0x0101053c, entry index(1340) is beyond type entryCount(1320)\r\n  D:\\src\\samples\\android-agera\\app\\src\\main\\res\\layout\\step2.xml:18: error: attribute orientation (aka com.example.android.codelabs.agera:orientation) not found.\r\n```\r\n\r\nJust want to make sure there is some life here before devoting my time to reviving that is only mostly dead.",
+      "text": "Sample doesn't build, is this project dead? Just picked up this library and started trying out the codelabs at https://codelabs.developers.google.com/codelabs/android-agera/#13\r\n\r\nThe project does not build in (nearly) current Android Studio 3.2.1 with gradle warnings, such as:\r\n\r\n```\r\nWARNING: Configuration 'compile' is obsolete and has been replaced with 'implementation' and 'api'.\r\nIt will be removed at the end of 2018. For more information see: http://d.android.com/r/tools/update-dependency-configurations.html\r\n```\r\n\r\nand build failures such as\r\n\r\n```\r\nExecution failed for task ':app:processDebugResources'.\r\n> Android resource linking failed\r\n  Output:  W/ResourceType(11468): For resource 0x0101053d, entry index(1341) is beyond type entryCount(1320)\r\n  W/ResourceType(11468): For resource 0x0101053e, entry index(1342) is beyond type entryCount(1320)\r\n  W/ResourceType(11468): For resource 0x0101053b, entry index(1339) is beyond type entryCount(1320)\r\n  W/ResourceType(11468): For resource 0x0101053c, entry index(1340) is beyond type entryCount(1320)\r\n  D:\\src\\samples\\android-agera\\app\\src\\main\\res\\layout\\step2.xml:18: error: attribute orientation (aka com.example.android.codelabs.agera:orientation) not found.\r\n```\r\n\r\nJust want to make sure there is some life here before devoting my time to reviving that is only mostly dead.",
+      "labels": [],
+      "state": "open",
+      "created_at": "2019-03-05T01:19:57+00:00",
+      "closed_at": null,
+      "assignee": null,
+      "assignees": [],
+      "comments": 7,
+      "url": "https://github.com/google/agera/issues/172"
+    },
+    {
+      "number": 171,
+      "title": "Could not find dependency \"com.google.android.agera:agera:1.4.0\"",
+      "body": "**Summary:**\r\n\r\nI get the following error message while building the project - ```Could not find dependency \"com.google.android.agera:agera:1.4.0```. The SDK Manager already has all the updates installed and there are no pending updates. Also, Android Studio is currently running on the latest stable build. \r\n\r\n**Steps to reproduce the issue:**\r\n\r\n1. Open Android Studio \r\n1. Add the follwoing dependency to your project. \r\n```implementation 'com.google.android.agera:agera:1.4.0'```\r\n1. Build the project\r\n\r\n**Expected Behavior:**\r\n\r\nThe project should build without any errors.\r\n\r\n**Observed Behavior:**\r\n\r\nThe project build fails with the following error message - ```Could not find dependency \"com.google.android.agera:agera:1.4.0\"```\r\n\r\n**Android Studio Version:**\r\n\r\nAndroid Studio 3.2.1\r\nBuild #AI-181.5540.7.32.5056338, built on October 9, 2018\r\nJRE: 1.8.0_152-release-1136-b06 amd64\r\nJVM: OpenJDK 64-Bit Server VM by JetBrains s.r.o\r\nWindows 10 10.0\r\n\r\n**Screenshot:**\r\n\r\n![agera-dependency-issue](https://user-images.githubusercontent.com/20839661/49733539-cdf62a00-fca7-11e8-837d-98c649ec6531.JPG)\r\n",
+      "text": "Could not find dependency \"com.google.android.agera:agera:1.4.0\" **Summary:**\r\n\r\nI get the following error message while building the project - ```Could not find dependency \"com.google.android.agera:agera:1.4.0```. The SDK Manager already has all the updates installed and there are no pending updates. Also, Android Studio is currently running on the latest stable build. \r\n\r\n**Steps to reproduce the issue:**\r\n\r\n1. Open Android Studio \r\n1. Add the follwoing dependency to your project. \r\n```implementation 'com.google.android.agera:agera:1.4.0'```\r\n1. Build the project\r\n\r\n**Expected Behavior:**\r\n\r\nThe project should build without any errors.\r\n\r\n**Observed Behavior:**\r\n\r\nThe project build fails with the following error message - ```Could not find dependency \"com.google.android.agera:agera:1.4.0\"```\r\n\r\n**Android Studio Version:**\r\n\r\nAndroid Studio 3.2.1\r\nBuild #AI-181.5540.7.32.5056338, built on October 9, 2018\r\nJRE: 1.8.0_152-release-1136-b06 amd64\r\nJVM: OpenJDK 64-Bit Server VM by JetBrains s.r.o\r\nWindows 10 10.0\r\n\r\n**Screenshot:**\r\n\r\n![agera-dependency-issue](https://user-images.githubusercontent.com/20839661/49733539-cdf62a00-fca7-11e8-837d-98c649ec6531.JPG)\r\n",
+      "labels": [],
+      "state": "closed",
+      "created_at": "2018-12-10T12:50:40+00:00",
+      "closed_at": "2018-12-31T07:33:23+00:00",
+      "assignee": null,
+      "assignees": [],
+      "comments": 6,
+      "url": "https://github.com/google/agera/issues/171"
+    },
+    {
+      "number": 169,
+      "title": "(gradle4.4.1, agera1.4.0) when I run proguard, I got these warnings:",
+      "body": "Warning: com.google.android.agera.rvadapter.RepositoryAdapter$ListUpdateRecord: can't find referenced class com.google.android.agera.rvadapter.RepositoryAdapter$ListUpdateAction\r\nWarning: com.google.android.agera.rvadapter.RepositoryAdapter$ListUpdateRecord: can't find referenced class com.google.android.agera.rvadapter.RepositoryAdapter$ListUpdateAction\r\nWarning: com.google.android.agera.rvadapter.RepositoryAdapter$ListUpdateRecorder: can't find referenced class com.google.android.agera.rvadapter.RepositoryAdapter$ListUpdateAction\r\n\r\n\r\nI have to add \"-dontwarn com.google.android.agera.**\" into my proguard file to avoid it.",
+      "text": "(gradle4.4.1, agera1.4.0) when I run proguard, I got these warnings: Warning: com.google.android.agera.rvadapter.RepositoryAdapter$ListUpdateRecord: can't find referenced class com.google.android.agera.rvadapter.RepositoryAdapter$ListUpdateAction\r\nWarning: com.google.android.agera.rvadapter.RepositoryAdapter$ListUpdateRecord: can't find referenced class com.google.android.agera.rvadapter.RepositoryAdapter$ListUpdateAction\r\nWarning: com.google.android.agera.rvadapter.RepositoryAdapter$ListUpdateRecorder: can't find referenced class com.google.android.agera.rvadapter.RepositoryAdapter$ListUpdateAction\r\n\r\n\r\nI have to add \"-dontwarn com.google.android.agera.**\" into my proguard file to avoid it.",
+      "labels": [],
+      "state": "closed",
+      "created_at": "2018-05-14T02:54:33+00:00",
+      "closed_at": "2019-03-20T01:24:42+00:00",
+      "assignee": null,
+      "assignees": [],
+      "comments": 0,
+      "url": "https://github.com/google/agera/issues/169"
+    },
+    {
+      "number": 168,
+      "title": "#44",
+      "body": "",
+      "text": "#44 ",
+      "labels": [],
+      "state": "open",
+      "created_at": "2018-05-08T15:05:24+00:00",
+      "closed_at": null,
+      "assignee": null,
+      "assignees": [],
+      "comments": 0,
+      "url": "https://github.com/google/agera/issues/168"
+    },
+    {
+      "number": 167,
+      "title": "Agera 是否支持线程并发再合并？",
+      "body": "Agera 是否支持线程并发再合并，类似java.util.concurrent.CountDownLatch的用法？",
+      "text": "Agera 是否支持线程并发再合并？ Agera 是否支持线程并发再合并，类似java.util.concurrent.CountDownLatch的用法？",
+      "labels": [],
+      "state": "closed",
+      "created_at": "2017-10-12T01:44:02+00:00",
+      "closed_at": "2017-10-18T01:25:02+00:00",
+      "assignee": null,
+      "assignees": [],
+      "comments": 1,
+      "url": "https://github.com/google/agera/issues/167"
+    },
+    {
+      "number": 166,
+      "title": "[Query]: About switch work-thread ",
+      "body": "Hi guys,\r\n          I'm coming again.,I'm a young developer,please forgive me for always disturbing you.\r\n          In Agera,I know switch work-thread used Executor to submit a task to execute to on the target thread(actually is Executor). but I have a confused that how to switch to main-Thread. \r\n         Of course,if I can provider a main-thread's Executor and then the rest of flows will runing on main-thread. but I don't know how to get/create main-thread's Executor.\r\n         Could you give some suggestions?\r\n\r\nThanks\r\nAgera's fens",
+      "text": "[Query]: About switch work-thread  Hi guys,\r\n          I'm coming again.,I'm a young developer,please forgive me for always disturbing you.\r\n          In Agera,I know switch work-thread used Executor to submit a task to execute to on the target thread(actually is Executor). but I have a confused that how to switch to main-Thread. \r\n         Of course,if I can provider a main-thread's Executor and then the rest of flows will runing on main-thread. but I don't know how to get/create main-thread's Executor.\r\n         Could you give some suggestions?\r\n\r\nThanks\r\nAgera's fens",
+      "labels": [],
+      "state": "closed",
+      "created_at": "2017-10-10T02:27:45+00:00",
+      "closed_at": "2017-10-11T10:04:03+00:00",
+      "assignee": null,
+      "assignees": [],
+      "comments": 10,
+      "url": "https://github.com/google/agera/issues/166"
+    },
+    {
+      "number": 165,
+      "title": "Query",
+      "body": "1.about Http part, lack to cookie manage.\r\n2.seems agera directives both a specific purpose,such as getFrom.. getTranster...\r\nin Rxjava, has  doOnNext..., just encapsulate Runnable.  if add this kind of  method in agera?\r\n\r\nin additation to, If add some https config in http part, such as sslsocketFactory,Hostname verfy etc.",
+      "text": "Query 1.about Http part, lack to cookie manage.\r\n2.seems agera directives both a specific purpose,such as getFrom.. getTranster...\r\nin Rxjava, has  doOnNext..., just encapsulate Runnable.  if add this kind of  method in agera?\r\n\r\nin additation to, If add some https config in http part, such as sslsocketFactory,Hostname verfy etc.",
+      "labels": [],
+      "state": "closed",
+      "created_at": "2017-09-07T09:03:13+00:00",
+      "closed_at": "2017-09-11T02:35:29+00:00",
+      "assignee": null,
+      "assignees": [],
+      "comments": 3,
+      "url": "https://github.com/google/agera/issues/165"
+    },
+    {
+      "number": 164,
+      "title": "[question] Push Event on a high speed frequency, Pull Data will too busy to attend to all",
+      "body": "When the Repository changes very fast, how to get every change? Custom Repository?\r\n```\r\n        val repo = Repositories.mutableRepository(\"\")\r\n        repo.addUpdatable {\r\n            SystemClock.sleep(10L)\r\n            Log.d(\"TEST\", repo.get())\r\n        }\r\n        thread {\r\n            while (true) {\r\n                SystemClock.sleep(1L)\r\n                repo.accept(System.currentTimeMillis().toString())\r\n            }\r\n        }\r\n```",
+      "text": "[question] Push Event on a high speed frequency, Pull Data will too busy to attend to all When the Repository changes very fast, how to get every change? Custom Repository?\r\n```\r\n        val repo = Repositories.mutableRepository(\"\")\r\n        repo.addUpdatable {\r\n            SystemClock.sleep(10L)\r\n            Log.d(\"TEST\", repo.get())\r\n        }\r\n        thread {\r\n            while (true) {\r\n                SystemClock.sleep(1L)\r\n                repo.accept(System.currentTimeMillis().toString())\r\n            }\r\n        }\r\n```",
+      "labels": [],
+      "state": "closed",
+      "created_at": "2017-07-21T03:55:17+00:00",
+      "closed_at": "2017-08-09T10:31:14+00:00",
+      "assignee": null,
+      "assignees": [],
+      "comments": 2,
+      "url": "https://github.com/google/agera/issues/164"
+    },
+    {
+      "number": 163,
+      "title": "Is this library dead?",
+      "body": "Last commit was 4 months ago",
+      "text": "Is this library dead? Last commit was 4 months ago",
+      "labels": [],
+      "state": "closed",
+      "created_at": "2017-07-14T22:14:56+00:00",
+      "closed_at": "2017-07-17T13:44:22+00:00",
+      "assignee": null,
+      "assignees": [],
+      "comments": 2,
+      "url": "https://github.com/google/agera/issues/163"
+    },
+    {
+      "number": 162,
+      "title": "About IdentityMultimap query.",
+      "body": "![capture](https://user-images.githubusercontent.com/16486494/27329609-1e17b3b6-55ae-11e7-9a31-ca9586db090a.PNG)\r\naccording abrove code from agera. \r\nmethod:  addKeyValuePair\r\npurpose: will additation key-pair that same key and different value.\r\nresult: we can see the key has exist, so the 'size' will add 1, and because value is no exist, so 'hasValue' still is false, and due to  (!hasValue) so the key-pair should be added to array's tail. but result return \"size == 0\",so return false, actually the key-pair had added to array's tail, right? if yes,I want to know why return false even if had added successfuly?\r\n\r\nThanks\r\nAgera's fans",
+      "text": "About IdentityMultimap query. ![capture](https://user-images.githubusercontent.com/16486494/27329609-1e17b3b6-55ae-11e7-9a31-ca9586db090a.PNG)\r\naccording abrove code from agera. \r\nmethod:  addKeyValuePair\r\npurpose: will additation key-pair that same key and different value.\r\nresult: we can see the key has exist, so the 'size' will add 1, and because value is no exist, so 'hasValue' still is false, and due to  (!hasValue) so the key-pair should be added to array's tail. but result return \"size == 0\",so return false, actually the key-pair had added to array's tail, right? if yes,I want to know why return false even if had added successfuly?\r\n\r\nThanks\r\nAgera's fans",
+      "labels": [],
+      "state": "closed",
+      "created_at": "2017-06-20T10:56:34+00:00",
+      "closed_at": "2017-06-21T11:08:51+00:00",
+      "assignee": null,
+      "assignees": [],
+      "comments": 3,
+      "url": "https://github.com/google/agera/issues/162"
+    },
+    {
+      "number": 161,
+      "title": "crash bug",
+      "body": "SqlDatabaseFunctions class should add catch IllegalStateException when do merge operator. this will happen \"java.lang.IllegalStateException: Cannot perform this operation because the connection pool has been closed.\"  thx.",
+      "text": "crash bug SqlDatabaseFunctions class should add catch IllegalStateException when do merge operator. this will happen \"java.lang.IllegalStateException: Cannot perform this operation because the connection pool has been closed.\"  thx.",
+      "labels": [],
+      "state": "closed",
+      "created_at": "2017-06-15T10:01:36+00:00",
+      "closed_at": "2018-05-20T05:07:52+00:00",
+      "assignee": null,
+      "assignees": [],
+      "comments": 3,
+      "url": "https://github.com/google/agera/issues/161"
+    },
+    {
+      "number": 160,
+      "title": "Wish to support Kotlin language.",
+      "body": "",
+      "text": "Wish to support Kotlin language. ",
+      "labels": [],
+      "state": "closed",
+      "created_at": "2017-06-06T06:16:56+00:00",
+      "closed_at": "2017-06-06T06:28:05+00:00",
+      "assignee": null,
+      "assignees": [],
+      "comments": 0,
+      "url": "https://github.com/google/agera/issues/160"
+    },
+    {
+      "number": 159,
+      "title": "[Question] Usages of non main thread to register an Updatable to a BaseObservable?",
+      "body": "Hi,\r\nI know `BaseObservable` checks for the calling thread to be a Looper thread, but I'm wondering if there are real use cases where this thread would not be the main one since using a Looper Thread properly outside an `IntentService` is not trivial, and using IntentServices with Agera doesn't seem obvious to me.\r\n\r\nIf anyone using BaseObservable outside of the main thread, please reply here, and explain why.\r\n\r\nThanks!",
+      "text": "[Question] Usages of non main thread to register an Updatable to a BaseObservable? Hi,\r\nI know `BaseObservable` checks for the calling thread to be a Looper thread, but I'm wondering if there are real use cases where this thread would not be the main one since using a Looper Thread properly outside an `IntentService` is not trivial, and using IntentServices with Agera doesn't seem obvious to me.\r\n\r\nIf anyone using BaseObservable outside of the main thread, please reply here, and explain why.\r\n\r\nThanks!",
+      "labels": [],
+      "state": "open",
+      "created_at": "2017-04-21T10:01:48+00:00",
+      "closed_at": null,
+      "assignee": null,
+      "assignees": [],
+      "comments": 5,
+      "url": "https://github.com/google/agera/issues/159"
+    },
+    {
+      "number": 144,
+      "title": "Exception when Response is Empty ",
+      "body": "I'm making a DELETE request to a server and when it success it returns empty string \r\nbut in Agera ,the response must not be an empty string because the responseBody will be null so it throws an exception here \r\n\r\n      @NonNull\r\n      public static <T> Result<T> success(@NonNull final T value) {\r\n        return new Result<>(checkNotNull(value), null);\r\n      }\r\n\r\nis there any workaround for this case ?",
+      "text": "Exception when Response is Empty  I'm making a DELETE request to a server and when it success it returns empty string \r\nbut in Agera ,the response must not be an empty string because the responseBody will be null so it throws an exception here \r\n\r\n      @NonNull\r\n      public static <T> Result<T> success(@NonNull final T value) {\r\n        return new Result<>(checkNotNull(value), null);\r\n      }\r\n\r\nis there any workaround for this case ?",
+      "labels": [],
+      "state": "closed",
+      "created_at": "2017-02-21T12:30:34+00:00",
+      "closed_at": "2017-03-07T14:23:29+00:00",
+      "assignee": null,
+      "assignees": [],
+      "comments": 4,
+      "url": "https://github.com/google/agera/issues/144"
+    },
+    {
+      "number": 115,
+      "title": "Add the 1.2.0 release to the GitHub releases screen",
+      "body": "Hi,\r\nThe newly released 1.2.0 version doesn't show up here: https://github.com/google/agera/releases\r\nIt should like the previous releases.\r\nIt'd be nice to have the changelog from 1.1.0 to 1.2.0 here too!",
+      "text": "Add the 1.2.0 release to the GitHub releases screen Hi,\r\nThe newly released 1.2.0 version doesn't show up here: https://github.com/google/agera/releases\r\nIt should like the previous releases.\r\nIt'd be nice to have the changelog from 1.1.0 to 1.2.0 here too!",
+      "labels": [],
+      "state": "closed",
+      "created_at": "2016-11-28T09:59:28+00:00",
+      "closed_at": "2016-11-28T10:03:53+00:00",
+      "assignee": null,
+      "assignees": [],
+      "comments": 1,
+      "url": "https://github.com/google/agera/issues/115"
+    },
+    {
+      "number": 114,
+      "title": "Crash when trying to remove not added updatable",
+      "body": "When trying to remove updateable which was not added app crashes with following stacktrace\r\n\r\n`Caused by: java.lang.IllegalStateException: Updatable not added, cannot remove.\r\n                                                                                at com.google.android.agera.BaseObservable.remove(BaseObservable.java:146)\r\n                                                                                at com.google.android.agera.BaseObservable.removeUpdatable(BaseObservable.java:94)\r\n                                                                                at com.google.android.agera.Repositories$SimpleRepository.removeUpdatable(Repositories.java:94)\r\n                                                                                at pl.fzymek.weatherprojector.viewmodel.SelectCityViewModel.shutdown(SelectCityViewModel.java:88)\r\n                                                                                at pl.fzymek.weatherprojector.presentation.select.SelectCityActivity.onDestroy(SelectCityActivity.java:35)`\r\n\r\nMaybe it should just do nothing like `ArrayList#remove(Object)`",
+      "text": "Crash when trying to remove not added updatable When trying to remove updateable which was not added app crashes with following stacktrace\r\n\r\n`Caused by: java.lang.IllegalStateException: Updatable not added, cannot remove.\r\n                                                                                at com.google.android.agera.BaseObservable.remove(BaseObservable.java:146)\r\n                                                                                at com.google.android.agera.BaseObservable.removeUpdatable(BaseObservable.java:94)\r\n                                                                                at com.google.android.agera.Repositories$SimpleRepository.removeUpdatable(Repositories.java:94)\r\n                                                                                at pl.fzymek.weatherprojector.viewmodel.SelectCityViewModel.shutdown(SelectCityViewModel.java:88)\r\n                                                                                at pl.fzymek.weatherprojector.presentation.select.SelectCityActivity.onDestroy(SelectCityActivity.java:35)`\r\n\r\nMaybe it should just do nothing like `ArrayList#remove(Object)`",
+      "labels": [],
+      "state": "closed",
+      "created_at": "2016-11-25T13:22:38+00:00",
+      "closed_at": "2016-11-25T14:01:22+00:00",
+      "assignee": null,
+      "assignees": [],
+      "comments": 1,
+      "url": "https://github.com/google/agera/issues/114"
+    },
+    {
+      "number": 112,
+      "title": "Compilation problems",
+      "body": "_Hey,\r\nI have checked out master branch and compilation attempt finishes with following error:_\r\nError:A problem occurred configuring project ':extensions:rvdatabinding'.\r\n> Could not find support-v4.jar (com.android.support:support-v4:24.1.1).\r\n  Searched in the following locations:\r\n      https://jcenter.bintray.com/com/android/support/support-v4/24.1.1/support-v4-24.1.1.jar\r\n\r\n_Change of settings.gradle from\r\ngradle.ext.buildToolsVersion = '24.0.0'\r\ngradle.ext.supportLibraryVersion = '24.1.1'\r\nto\r\ngradle.ext.buildToolsVersion = '24.0.2'\r\ngradle.ext.supportLibraryVersion = '24.2.0'_\r\n_fixes compilation error but when I try to run testapp I have following error:_\r\n\r\n> AGPBI: {\"kind\":\"error\",\"text\":\"Error converting bytecode to dex:\\nCause: com.android.dex.DexException: Multiple dex files define Landroid/support/v4/accessibilityservice/AccessibilityServiceInfoCompat$AccessibilityServiceInfoVersionImpl;\",\"sources\":[{}],\"original\":\"UNEXPECTED TOP-LEVEL EXCEPTION:\\ncom.android.dex.DexException: Multiple dex files define Landroid/support/v4/accessibilityservice/AccessibilityServiceInfoCompat$AccessibilityServiceInfoVersionImpl;\\n\\tat com.android.dx.merge.DexMerger.readSortableTypes(DexMerger.java:591)\\n\\tat com.android.dx.merge.DexMerger.getSortedTypes(DexMerger.java:546)\\n\\tat com.android.dx.merge.DexMerger.mergeClassDefs(DexMerger.java:528)\\n\\tat com.android.dx.merge.DexMerger.mergeDexes(DexMerger.java:164)\\n\\tat com.android.dx.merge.DexMerger.merge(DexMerger.java:188)\\n\\tat com.android.dx.command.dexer.Main.mergeLibraryDexBuffers(Main.java:504)\\n\\tat com.android.dx.command.dexer.Main.runMonoDex(Main.java:334)\\n\\tat com.android.dx.command.dexer.Main.run(Main.java:277)\\n\\tat com.android.dx.command.dexer.Main.main(Main.java:245)\\n\\tat com.android.dx.command.Main.main(Main.java:106)\\n\",\"tool\":\"Dex\"}\r\n> \r\n> :testapp:transformClassesWithDexForDebug FAILED\r\n> \r\n> FAILURE: Build failed with an exception.\r\n> \r\n> * What went wrong:\r\n> Execution failed for task ':testapp:transformClassesWithDexForDebug'.\r\n> > com.android.build.api.transform.TransformException: com.android.ide.common.process.ProcessException: java.util.concurrent.ExecutionException: com.android.ide.common.process.ProcessException: org.gradle.process.internal.ExecException: Process 'command 'C:\\Program Files\\Android\\Android Studio\\jre\\bin\\java.exe'' finished with non-zero exit value 2\r\n> \r\n> * Try:\r\n> Run with --stacktrace option to get the stack trace. Run with --info or --debug option to get more log output.\r\n> \r\n> BUILD FAILED\r\n> \r\n> Total time: 44.702 secs",
+      "text": "Compilation problems _Hey,\r\nI have checked out master branch and compilation attempt finishes with following error:_\r\nError:A problem occurred configuring project ':extensions:rvdatabinding'.\r\n> Could not find support-v4.jar (com.android.support:support-v4:24.1.1).\r\n  Searched in the following locations:\r\n      https://jcenter.bintray.com/com/android/support/support-v4/24.1.1/support-v4-24.1.1.jar\r\n\r\n_Change of settings.gradle from\r\ngradle.ext.buildToolsVersion = '24.0.0'\r\ngradle.ext.supportLibraryVersion = '24.1.1'\r\nto\r\ngradle.ext.buildToolsVersion = '24.0.2'\r\ngradle.ext.supportLibraryVersion = '24.2.0'_\r\n_fixes compilation error but when I try to run testapp I have following error:_\r\n\r\n> AGPBI: {\"kind\":\"error\",\"text\":\"Error converting bytecode to dex:\\nCause: com.android.dex.DexException: Multiple dex files define Landroid/support/v4/accessibilityservice/AccessibilityServiceInfoCompat$AccessibilityServiceInfoVersionImpl;\",\"sources\":[{}],\"original\":\"UNEXPECTED TOP-LEVEL EXCEPTION:\\ncom.android.dex.DexException: Multiple dex files define Landroid/support/v4/accessibilityservice/AccessibilityServiceInfoCompat$AccessibilityServiceInfoVersionImpl;\\n\\tat com.android.dx.merge.DexMerger.readSortableTypes(DexMerger.java:591)\\n\\tat com.android.dx.merge.DexMerger.getSortedTypes(DexMerger.java:546)\\n\\tat com.android.dx.merge.DexMerger.mergeClassDefs(DexMerger.java:528)\\n\\tat com.android.dx.merge.DexMerger.mergeDexes(DexMerger.java:164)\\n\\tat com.android.dx.merge.DexMerger.merge(DexMerger.java:188)\\n\\tat com.android.dx.command.dexer.Main.mergeLibraryDexBuffers(Main.java:504)\\n\\tat com.android.dx.command.dexer.Main.runMonoDex(Main.java:334)\\n\\tat com.android.dx.command.dexer.Main.run(Main.java:277)\\n\\tat com.android.dx.command.dexer.Main.main(Main.java:245)\\n\\tat com.android.dx.command.Main.main(Main.java:106)\\n\",\"tool\":\"Dex\"}\r\n> \r\n> :testapp:transformClassesWithDexForDebug FAILED\r\n> \r\n> FAILURE: Build failed with an exception.\r\n> \r\n> * What went wrong:\r\n> Execution failed for task ':testapp:transformClassesWithDexForDebug'.\r\n> > com.android.build.api.transform.TransformException: com.android.ide.common.process.ProcessException: java.util.concurrent.ExecutionException: com.android.ide.common.process.ProcessException: org.gradle.process.internal.ExecException: Process 'command 'C:\\Program Files\\Android\\Android Studio\\jre\\bin\\java.exe'' finished with non-zero exit value 2\r\n> \r\n> * Try:\r\n> Run with --stacktrace option to get the stack trace. Run with --info or --debug option to get more log output.\r\n> \r\n> BUILD FAILED\r\n> \r\n> Total time: 44.702 secs",
+      "labels": [],
+      "state": "closed",
+      "created_at": "2016-11-15T17:36:18+00:00",
+      "closed_at": "2016-11-28T10:09:50+00:00",
+      "assignee": null,
+      "assignees": [],
+      "comments": 1,
+      "url": "https://github.com/google/agera/issues/112"
+    },
+    {
+      "number": 111,
+      "title": "Loaders example",
+      "body": "Hi,\r\nLoaders is the recommended way to [make loading on Android data lifecycle aware](https://medium.com/google-developers/making-loading-data-on-android-lifecycle-aware-897e12760832#.xmy7fl7u8) and avoid reloading it when configuration changes. Could you give an example on how to use a compiled repository in a loader please? Or maybe we can talk on how to make it right here, and I do a pull request for a sample following the discussion?",
+      "text": "Loaders example Hi,\r\nLoaders is the recommended way to [make loading on Android data lifecycle aware](https://medium.com/google-developers/making-loading-data-on-android-lifecycle-aware-897e12760832#.xmy7fl7u8) and avoid reloading it when configuration changes. Could you give an example on how to use a compiled repository in a loader please? Or maybe we can talk on how to make it right here, and I do a pull request for a sample following the discussion?",
+      "labels": [],
+      "state": "closed",
+      "created_at": "2016-11-09T08:12:05+00:00",
+      "closed_at": "2016-12-19T16:29:00+00:00",
+      "assignee": null,
+      "assignees": [],
+      "comments": 2,
+      "url": "https://github.com/google/agera/issues/111"
+    },
+    {
+      "number": 110,
+      "title": "Can't use compiled repositories in kotlin",
+      "body": "**EDIT:** [Here's the kotlin issue in Youtrack](https://youtrack.jetbrains.com/issue/KT-14725)\r\nHi,\r\nI tried using complied repositories in kotlin, first manually, by writing the code myself in a new kotlin class, but with no success. I then tried to convert the `CalculatorActivityFinal.java` file to to kotlin with the IDE option (cmd+option+shift+K) (requires the IntelliJ/Android Studio Kotlin plugin), and the generated code couldn't compile either, displaying the same error.\r\nThis seems to be related to how kotlin handles generics type safety.\r\n\r\nHere's what I see after converting code to kotlin (all the errors are in `onStart()`):\r\n![screen shot 2016-11-09 at 08 26 23](https://cloud.githubusercontent.com/assets/6975237/20130327/5cd11a6e-a656-11e6-8c1d-8ad2c6a20f15.png)\r\nNote that the code above was generated after converting all lambdas to anonymous classes.\r\nThe main problematic line is the repository compilation:\r\n```kotlin\r\nmResultRepository = Repositories.repositoryWithInitialValue(Result.absent<String>()).observe(mValue1Repo, mValue2Repo, mOperationSelector).onUpdatesPerLoop().goTo(CalculatorExecutor.EXECUTOR).attemptTransform(Function<com.google.android.agera.Result<kotlin.String>, com.google.android.agera.Result<com.google.android.agera.Result<kotlin.String>>> { input1 -> CalculatorOperations.keepCpuBusy(input1) }).orEnd(Function<kotlin.Throwable, com.google.android.agera.Result<kotlin.String>> { failure -> Result.failure<String>(failure) }).getFrom(mValue1Repo).mergeIn(mValue2Repo, Merger<kotlin.Int, kotlin.Int, android.support.v4.util.Pair<kotlin.Int, kotlin.Int>> { a, b -> Pair.create(a, b) }).attemptMergeIn(mOperationSelector, Merger<android.support.v4.util.Pair<kotlin.Int, kotlin.Int>, com.google.android.agera.Result<kotlin.Int>, com.google.android.agera.Result<kotlin.Int>> { operands, operation -> CalculatorOperations.attemptOperation(operands, operation) }).orEnd(Function<kotlin.Throwable, com.google.android.agera.Result<kotlin.String>> { failure -> Result.failure<String>(failure) }).thenTransform(Function<kotlin.Int, com.google.android.agera.Result<kotlin.String>> { input -> Result.present(input.toString()) }).onConcurrentUpdate(RepositoryConfig.SEND_INTERRUPT).compile()\r\n```\r\n\r\nBefore trying with anonymous classes, I tried converting the codes with lambdas, which did not work too as you can see in the following screenshot:\r\n![screen shot 2016-11-09 at 10 27 54](https://cloud.githubusercontent.com/assets/6975237/20133381/97491cee-a667-11e6-83a8-61e51047dfda.png)\r\n\r\nI think it's absolutely impossible to compile an agera repository in kotlin with agera 1.1.0 and kotlin 1.0.5, so I'm asking how agera, or kotlin may be edited to support such cases",
+      "text": "Can't use compiled repositories in kotlin **EDIT:** [Here's the kotlin issue in Youtrack](https://youtrack.jetbrains.com/issue/KT-14725)\r\nHi,\r\nI tried using complied repositories in kotlin, first manually, by writing the code myself in a new kotlin class, but with no success. I then tried to convert the `CalculatorActivityFinal.java` file to to kotlin with the IDE option (cmd+option+shift+K) (requires the IntelliJ/Android Studio Kotlin plugin), and the generated code couldn't compile either, displaying the same error.\r\nThis seems to be related to how kotlin handles generics type safety.\r\n\r\nHere's what I see after converting code to kotlin (all the errors are in `onStart()`):\r\n![screen shot 2016-11-09 at 08 26 23](https://cloud.githubusercontent.com/assets/6975237/20130327/5cd11a6e-a656-11e6-8c1d-8ad2c6a20f15.png)\r\nNote that the code above was generated after converting all lambdas to anonymous classes.\r\nThe main problematic line is the repository compilation:\r\n```kotlin\r\nmResultRepository = Repositories.repositoryWithInitialValue(Result.absent<String>()).observe(mValue1Repo, mValue2Repo, mOperationSelector).onUpdatesPerLoop().goTo(CalculatorExecutor.EXECUTOR).attemptTransform(Function<com.google.android.agera.Result<kotlin.String>, com.google.android.agera.Result<com.google.android.agera.Result<kotlin.String>>> { input1 -> CalculatorOperations.keepCpuBusy(input1) }).orEnd(Function<kotlin.Throwable, com.google.android.agera.Result<kotlin.String>> { failure -> Result.failure<String>(failure) }).getFrom(mValue1Repo).mergeIn(mValue2Repo, Merger<kotlin.Int, kotlin.Int, android.support.v4.util.Pair<kotlin.Int, kotlin.Int>> { a, b -> Pair.create(a, b) }).attemptMergeIn(mOperationSelector, Merger<android.support.v4.util.Pair<kotlin.Int, kotlin.Int>, com.google.android.agera.Result<kotlin.Int>, com.google.android.agera.Result<kotlin.Int>> { operands, operation -> CalculatorOperations.attemptOperation(operands, operation) }).orEnd(Function<kotlin.Throwable, com.google.android.agera.Result<kotlin.String>> { failure -> Result.failure<String>(failure) }).thenTransform(Function<kotlin.Int, com.google.android.agera.Result<kotlin.String>> { input -> Result.present(input.toString()) }).onConcurrentUpdate(RepositoryConfig.SEND_INTERRUPT).compile()\r\n```\r\n\r\nBefore trying with anonymous classes, I tried converting the codes with lambdas, which did not work too as you can see in the following screenshot:\r\n![screen shot 2016-11-09 at 10 27 54](https://cloud.githubusercontent.com/assets/6975237/20133381/97491cee-a667-11e6-83a8-61e51047dfda.png)\r\n\r\nI think it's absolutely impossible to compile an agera repository in kotlin with agera 1.1.0 and kotlin 1.0.5, so I'm asking how agera, or kotlin may be edited to support such cases",
+      "labels": [],
+      "state": "closed",
+      "created_at": "2016-11-09T07:31:09+00:00",
+      "closed_at": "2016-12-19T16:30:37+00:00",
+      "assignee": null,
+      "assignees": [],
+      "comments": 6,
+      "url": "https://github.com/google/agera/issues/110"
+    },
+    {
+      "number": 106,
+      "title": "What is the main function of eventSources",
+      "body": "I know there is a function `observe()` in RepositoryCompilerStates.It notes that `Specifies the event source of the compiled repository`. But I have no idea about how to use it.\nI was using Agera to do some works during the past few mouths,like develop an AgeraBus just like RxBus or EventBus,and build an App based on Agera,but I've never using `observe()` function.\nI just using Agera like:\n`.repositoryWithInitialValue(def)\n                .observe()\n                .onUpdatesPerLoop()\n                .goTo(Executors.newSingleThreadExecutor())\n                .getFrom(.....)\n                .thenTransform(.......)\n                .compile();`\nI read the source code of this part and I got the point is eventSource will update the repository when `observableActivated` called:\n`@Override\n  protected void observableActivated() {\n    eventSource.addUpdatable(this);\n    maybeStartFlow();\n  }`\nBut is it useful?Adding an eventSource will just let the repository process the data twice,but the data is same so repository will not trigger the updatable to do updating.I cannot find any circumstance to use this function.\n",
+      "text": "What is the main function of eventSources I know there is a function `observe()` in RepositoryCompilerStates.It notes that `Specifies the event source of the compiled repository`. But I have no idea about how to use it.\nI was using Agera to do some works during the past few mouths,like develop an AgeraBus just like RxBus or EventBus,and build an App based on Agera,but I've never using `observe()` function.\nI just using Agera like:\n`.repositoryWithInitialValue(def)\n                .observe()\n                .onUpdatesPerLoop()\n                .goTo(Executors.newSingleThreadExecutor())\n                .getFrom(.....)\n                .thenTransform(.......)\n                .compile();`\nI read the source code of this part and I got the point is eventSource will update the repository when `observableActivated` called:\n`@Override\n  protected void observableActivated() {\n    eventSource.addUpdatable(this);\n    maybeStartFlow();\n  }`\nBut is it useful?Adding an eventSource will just let the repository process the data twice,but the data is same so repository will not trigger the updatable to do updating.I cannot find any circumstance to use this function.\n",
+      "labels": [],
+      "state": "closed",
+      "created_at": "2016-09-22T10:13:24+00:00",
+      "closed_at": "2016-09-23T17:03:50+00:00",
+      "assignee": null,
+      "assignees": [],
+      "comments": 1,
+      "url": "https://github.com/google/agera/issues/106"
+    },
+    {
+      "number": 105,
+      "title": "How does the updateable know that himself was removed from obserable, or make others konw that",
+      "body": "Thanks firstly, agera is amzing, but I think there is a flaw：\nwhen we do something like network, we always cancel the behavior under some circumstances, we need a callback like onCancel, I know that the `onDeactivation` method may tell us all the updateable was removed, but if I use `RepositoryCompiler` to get a Repository, I can not know that because the `onDeactivation` is protected, is there anyway to achieve this?\n",
+      "text": "How does the updateable know that himself was removed from obserable, or make others konw that Thanks firstly, agera is amzing, but I think there is a flaw：\nwhen we do something like network, we always cancel the behavior under some circumstances, we need a callback like onCancel, I know that the `onDeactivation` method may tell us all the updateable was removed, but if I use `RepositoryCompiler` to get a Repository, I can not know that because the `onDeactivation` is protected, is there anyway to achieve this?\n",
+      "labels": [],
+      "state": "closed",
+      "created_at": "2016-09-05T07:27:11+00:00",
+      "closed_at": "2016-11-04T08:06:59+00:00",
+      "assignee": null,
+      "assignees": [],
+      "comments": 2,
+      "url": "https://github.com/google/agera/issues/105"
+    },
+    {
+      "number": 102,
+      "title": "Error:Failed to resolve: com.google.android.agera:rvadapter:1.2.0-beta2",
+      "body": "There is only source.jar.\n\nhttps://bintray.com/ernstsson/Agera/agera#files/com/google/android/agera/rvadapter/1.2.0-beta2\n\nalso:\n\nFailed to resolve: com.google.android.agera:rvdatabinding:1.2.0-beta2\n",
+      "text": "Error:Failed to resolve: com.google.android.agera:rvadapter:1.2.0-beta2 There is only source.jar.\n\nhttps://bintray.com/ernstsson/Agera/agera#files/com/google/android/agera/rvadapter/1.2.0-beta2\n\nalso:\n\nFailed to resolve: com.google.android.agera:rvdatabinding:1.2.0-beta2\n",
+      "labels": [],
+      "state": "closed",
+      "created_at": "2016-08-20T14:12:47+00:00",
+      "closed_at": "2016-08-20T14:27:20+00:00",
+      "assignee": null,
+      "assignees": [],
+      "comments": 4,
+      "url": "https://github.com/google/agera/issues/102"
+    },
+    {
+      "number": 97,
+      "title": "About supporting more content values in DBColumn",
+      "body": "https://github.com/google/agera/blob/master/extensions/database/src/main/java/com/google/android/agera/database/SqlRequestCompiler.java#L93\n\nThe `SqlRequestCompiler#column` method only support `String` value, what about other content values such as `byte[]` for saving BLOB to SQLite? What should I do? DB module seems to be limited. Maybe we could add more `column` methods in `DBColumn`?\n",
+      "text": "About supporting more content values in DBColumn https://github.com/google/agera/blob/master/extensions/database/src/main/java/com/google/android/agera/database/SqlRequestCompiler.java#L93\n\nThe `SqlRequestCompiler#column` method only support `String` value, what about other content values such as `byte[]` for saving BLOB to SQLite? What should I do? DB module seems to be limited. Maybe we could add more `column` methods in `DBColumn`?\n",
+      "labels": [],
+      "state": "closed",
+      "created_at": "2016-08-14T02:41:23+00:00",
+      "closed_at": "2016-08-14T13:52:30+00:00",
+      "assignee": null,
+      "assignees": [],
+      "comments": 0,
+      "url": "https://github.com/google/agera/issues/97"
+    },
+    {
+      "number": 90,
+      "title": " ##",
+      "body": "时好时坏\n",
+      "text": " ## 时好时坏\n",
+      "labels": [],
+      "state": "closed",
+      "created_at": "2016-08-04T06:19:27+00:00",
+      "closed_at": "2016-08-05T16:04:07+00:00",
+      "assignee": null,
+      "assignees": [],
+      "comments": 0,
+      "url": "https://github.com/google/agera/issues/90"
+    },
+    {
+      "number": 86,
+      "title": "Fine grained updates for RecyclerView Adapter",
+      "body": "Hi!\n\nAgera RecyclerView Adapter always calls `notifyDataSetChanged()`, regardless of what changed, which is bad according to RecyclerView guys (you can ask @yigit or his teammates), and I think so too, as it makes the adapter invalidate everything even if just one item was added.\n\nFine grained data changes notifications such as `notifyItemChanged(int position)` or `notifyItemRemoved(int position)` are better for user experience (can have comprehensible animations following the changed that occurred), and performance.\n\nI'm not an Agera expert yet, but I would like to get advice, or better, a sample on how such an Adapter could work with Agera and if it could be integrated in the `rvadapter` official Agera extension.\n\nThanks!\n",
+      "text": "Fine grained updates for RecyclerView Adapter Hi!\n\nAgera RecyclerView Adapter always calls `notifyDataSetChanged()`, regardless of what changed, which is bad according to RecyclerView guys (you can ask @yigit or his teammates), and I think so too, as it makes the adapter invalidate everything even if just one item was added.\n\nFine grained data changes notifications such as `notifyItemChanged(int position)` or `notifyItemRemoved(int position)` are better for user experience (can have comprehensible animations following the changed that occurred), and performance.\n\nI'm not an Agera expert yet, but I would like to get advice, or better, a sample on how such an Adapter could work with Agera and if it could be integrated in the `rvadapter` official Agera extension.\n\nThanks!\n",
+      "labels": [
+        "rvadapter"
+      ],
+      "state": "closed",
+      "created_at": "2016-07-17T20:54:55+00:00",
+      "closed_at": "2017-04-21T14:00:13+00:00",
+      "assignee": "maxtroy",
+      "assignees": [
+        "maxtroy"
+      ],
+      "comments": 9,
+      "url": "https://github.com/google/agera/issues/86"
+    },
+    {
+      "number": 81,
+      "title": "translation of wiki for Chinese",
+      "body": "follow #33 \nthis link is output of translation.\n: https://github.com/captain-miao/AndroidAgeraTutorial/wiki\n\n[Agera-Wiki-CN](https://github.com/captain-miao/AndroidAgeraTutorial/wiki)\n",
+      "text": "translation of wiki for Chinese follow #33 \nthis link is output of translation.\n: https://github.com/captain-miao/AndroidAgeraTutorial/wiki\n\n[Agera-Wiki-CN](https://github.com/captain-miao/AndroidAgeraTutorial/wiki)\n",
+      "labels": [],
+      "state": "closed",
+      "created_at": "2016-06-06T04:38:46+00:00",
+      "closed_at": "2016-06-06T19:27:25+00:00",
+      "assignee": null,
+      "assignees": [],
+      "comments": 0,
+      "url": "https://github.com/google/agera/issues/81"
+    },
+    {
+      "number": 70,
+      "title": "Theme not set properly for devices with SDK lower than 21 in project testapp",
+      "body": "Hi, I think there is a minor issue about compatibility with devices whose SDK version is lower than 21.\ntestapp doesn't work on my device \"OPPO R8007\" with Android os 4.3.\n\nFile attached as below.\n![screen shot 2016-06-02 at 2 09 33 pm](https://cloud.githubusercontent.com/assets/1329281/15735462/b1e5f064-28cb-11e6-88f5-17764ff58061.png)\n",
+      "text": "Theme not set properly for devices with SDK lower than 21 in project testapp Hi, I think there is a minor issue about compatibility with devices whose SDK version is lower than 21.\ntestapp doesn't work on my device \"OPPO R8007\" with Android os 4.3.\n\nFile attached as below.\n![screen shot 2016-06-02 at 2 09 33 pm](https://cloud.githubusercontent.com/assets/1329281/15735462/b1e5f064-28cb-11e6-88f5-17764ff58061.png)\n",
+      "labels": [],
+      "state": "closed",
+      "created_at": "2016-06-02T06:11:20+00:00",
+      "closed_at": "2016-06-02T09:39:08+00:00",
+      "assignee": null,
+      "assignees": [],
+      "comments": 1,
+      "url": "https://github.com/google/agera/issues/70"
+    },
+    {
+      "number": 52,
+      "title": "[Question] How to do disable the update event when  Repository.addUpdatable.",
+      "body": "When Repository.addUpdatable(), will trigger update event. \nHow to disable the update event when  addUpdatable().\n\n```\n @Override\n  protected void observableActivated() {\n    eventSource.addUpdatable(this);\n    maybeStartFlow();\n  }\n\n  @Override\n  protected void observableDeactivated() {\n    eventSource.removeUpdatable(this);\n    maybeCancelFlow(deactivationConfig, false);\n  }\n```\n",
+      "text": "[Question] How to do disable the update event when  Repository.addUpdatable. When Repository.addUpdatable(), will trigger update event. \nHow to disable the update event when  addUpdatable().\n\n```\n @Override\n  protected void observableActivated() {\n    eventSource.addUpdatable(this);\n    maybeStartFlow();\n  }\n\n  @Override\n  protected void observableDeactivated() {\n    eventSource.removeUpdatable(this);\n    maybeCancelFlow(deactivationConfig, false);\n  }\n```\n",
+      "labels": [],
+      "state": "closed",
+      "created_at": "2016-05-23T15:45:09+00:00",
+      "closed_at": "2016-05-24T02:21:58+00:00",
+      "assignee": null,
+      "assignees": [],
+      "comments": 1,
+      "url": "https://github.com/google/agera/issues/52"
+    },
+    {
+      "number": 51,
+      "title": "Observable.addupdateble(null) throws IllegalStateException \"Updatable already added, cannot add.\"",
+      "body": "Should throw NPE\n",
+      "text": "Observable.addupdateble(null) throws IllegalStateException \"Updatable already added, cannot add.\" Should throw NPE\n",
+      "labels": [],
+      "state": "closed",
+      "created_at": "2016-05-23T13:35:38+00:00",
+      "closed_at": "2016-05-29T12:10:51+00:00",
+      "assignee": null,
+      "assignees": [],
+      "comments": 0,
+      "url": "https://github.com/google/agera/issues/51"
+    },
+    {
+      "number": 49,
+      "title": "Consider adding a compositeObservable of collection/list",
+      "body": "As suggested by @smile616 in #44 we should consider allowing to create `compositeObservable` of a `Collection` or `List` instead of only vararg\n",
+      "text": "Consider adding a compositeObservable of collection/list As suggested by @smile616 in #44 we should consider allowing to create `compositeObservable` of a `Collection` or `List` instead of only vararg\n",
+      "labels": [],
+      "state": "closed",
+      "created_at": "2016-05-13T11:31:05+00:00",
+      "closed_at": "2016-08-05T16:03:26+00:00",
+      "assignee": null,
+      "assignees": [],
+      "comments": 0,
+      "url": "https://github.com/google/agera/issues/49"
+    },
+    {
+      "number": 43,
+      "title": "Add confict supports on Database",
+      "body": "Right now, Agera doesn't use any conflict actions on the database.\n\nIs this is a good idea for this?\n",
+      "text": "Add confict supports on Database Right now, Agera doesn't use any conflict actions on the database.\n\nIs this is a good idea for this?\n",
+      "labels": [],
+      "state": "closed",
+      "created_at": "2016-05-08T04:42:12+00:00",
+      "closed_at": "2016-05-13T12:57:27+00:00",
+      "assignee": null,
+      "assignees": [],
+      "comments": 2,
+      "url": "https://github.com/google/agera/issues/43"
+    },
+    {
+      "number": 41,
+      "title": "Build failure on Ubuntu",
+      "body": "## Description\n\nI tried to build the project on Ubuntu (14.04.3 LTS, x86-64) and encountered the below compile error.\n\n``` java\n$ ./gradlew clean assembleRelease\nIncremental java compilation is an incubating feature.\n:agera:clean\n:testapp:clean UP-TO-DATE\n:extensions:content:clean UP-TO-DATE\n:extensions:database:clean UP-TO-DATE\n:extensions:net:clean UP-TO-DATE\n:extensions:rvadapter:clean UP-TO-DATE\n:agera:preBuild UP-TO-DATE\n:agera:preReleaseBuild UP-TO-DATE\n:agera:compileReleaseNdk UP-TO-DATE\n:agera:compileLint\n:agera:copyReleaseLint UP-TO-DATE\n:agera:checkReleaseManifest\n:agera:prepareReleaseDependencies\n:agera:compileReleaseAidl\n:agera:compileReleaseRenderscript\n:agera:generateReleaseBuildConfig\n:agera:mergeReleaseShaders\n:agera:compileReleaseShaders\n:agera:generateReleaseAssets\n:agera:mergeReleaseAssets\n:agera:generateReleaseResValues UP-TO-DATE\n:agera:generateReleaseResources\n:agera:packageReleaseResources\n:agera:processReleaseManifest\n:agera:processReleaseResources\n:agera:generateReleaseSources\n:agera:incrementalReleaseJavaCompilationSafeguard\n:agera:compileReleaseJavaWithJavac\n:agera:compileReleaseJavaWithJavac - is not incremental (e.g. outputs have changed, no previous execution, etc.).\n/home/hiroshi/git/github.com/google/agera/agera/src/main/java/com/google/android/agera/Common.java:106: error: cannot find symbol\n  static final class WorkerHandler extends Handler {\n                                           ^\n  symbol:   class Handler\n  location: class Common\n...\n```\n## Environment\n\nOS: Ubuntu 14.04.3 LTS, x86-64\nJava: Oracle Java 64-bit 1.8.0_66-b17\nAndroid Studio: 2.1\n## Solution\n\nA bit strangely, when I changed the order of import statements in `com.google.android.agera.Common` as below, the compile error was gone:\n\n``` java\ndiff --git a/agera/src/main/java/com/google/android/agera/Common.java b/agera/src/main/java/com/google/android/agera/Common.java\nindex 8bad1a8..47627bd 100644\n--- a/agera/src/main/java/com/google/android/agera/Common.java\n+++ b/agera/src/main/java/com/google/android/agera/Common.java\n@@ -18,10 +18,10 @@ package com.google.android.agera;\n import static com.google.android.agera.Preconditions.checkNotNull;\n import static com.google.android.agera.Result.failure;\n\n+import android.os.Handler;\n import com.google.android.agera.BaseObservable.Worker;\n import com.google.android.agera.Observables.LowPassFilterObservable;\n\n-import android.os.Handler;\n import android.os.Message;\n import android.support.annotation.NonNull;\n\n\n```\n\nI'm afraid it might be related to `com.google.android.agera.Common` and `com.google.android.agera.BaseObservable` has a cyclic package dependency. Though I believe the Java specification allows that, it might cause a bug or an unexpected behaviour of Java compiler.\n\nFor your information, I tried Oracle Java 7 and OpendJDK 7 but the result was same.\n\nThanks.\n",
+      "text": "Build failure on Ubuntu ## Description\n\nI tried to build the project on Ubuntu (14.04.3 LTS, x86-64) and encountered the below compile error.\n\n``` java\n$ ./gradlew clean assembleRelease\nIncremental java compilation is an incubating feature.\n:agera:clean\n:testapp:clean UP-TO-DATE\n:extensions:content:clean UP-TO-DATE\n:extensions:database:clean UP-TO-DATE\n:extensions:net:clean UP-TO-DATE\n:extensions:rvadapter:clean UP-TO-DATE\n:agera:preBuild UP-TO-DATE\n:agera:preReleaseBuild UP-TO-DATE\n:agera:compileReleaseNdk UP-TO-DATE\n:agera:compileLint\n:agera:copyReleaseLint UP-TO-DATE\n:agera:checkReleaseManifest\n:agera:prepareReleaseDependencies\n:agera:compileReleaseAidl\n:agera:compileReleaseRenderscript\n:agera:generateReleaseBuildConfig\n:agera:mergeReleaseShaders\n:agera:compileReleaseShaders\n:agera:generateReleaseAssets\n:agera:mergeReleaseAssets\n:agera:generateReleaseResValues UP-TO-DATE\n:agera:generateReleaseResources\n:agera:packageReleaseResources\n:agera:processReleaseManifest\n:agera:processReleaseResources\n:agera:generateReleaseSources\n:agera:incrementalReleaseJavaCompilationSafeguard\n:agera:compileReleaseJavaWithJavac\n:agera:compileReleaseJavaWithJavac - is not incremental (e.g. outputs have changed, no previous execution, etc.).\n/home/hiroshi/git/github.com/google/agera/agera/src/main/java/com/google/android/agera/Common.java:106: error: cannot find symbol\n  static final class WorkerHandler extends Handler {\n                                           ^\n  symbol:   class Handler\n  location: class Common\n...\n```\n## Environment\n\nOS: Ubuntu 14.04.3 LTS, x86-64\nJava: Oracle Java 64-bit 1.8.0_66-b17\nAndroid Studio: 2.1\n## Solution\n\nA bit strangely, when I changed the order of import statements in `com.google.android.agera.Common` as below, the compile error was gone:\n\n``` java\ndiff --git a/agera/src/main/java/com/google/android/agera/Common.java b/agera/src/main/java/com/google/android/agera/Common.java\nindex 8bad1a8..47627bd 100644\n--- a/agera/src/main/java/com/google/android/agera/Common.java\n+++ b/agera/src/main/java/com/google/android/agera/Common.java\n@@ -18,10 +18,10 @@ package com.google.android.agera;\n import static com.google.android.agera.Preconditions.checkNotNull;\n import static com.google.android.agera.Result.failure;\n\n+import android.os.Handler;\n import com.google.android.agera.BaseObservable.Worker;\n import com.google.android.agera.Observables.LowPassFilterObservable;\n\n-import android.os.Handler;\n import android.os.Message;\n import android.support.annotation.NonNull;\n\n\n```\n\nI'm afraid it might be related to `com.google.android.agera.Common` and `com.google.android.agera.BaseObservable` has a cyclic package dependency. Though I believe the Java specification allows that, it might cause a bug or an unexpected behaviour of Java compiler.\n\nFor your information, I tried Oracle Java 7 and OpendJDK 7 but the result was same.\n\nThanks.\n",
+      "labels": [],
+      "state": "closed",
+      "created_at": "2016-05-02T17:15:59+00:00",
+      "closed_at": "2016-05-03T07:30:52+00:00",
+      "assignee": null,
+      "assignees": [],
+      "comments": 6,
+      "url": "https://github.com/google/agera/issues/41"
+    },
+    {
+      "number": 39,
+      "title": "[Question] Some problem about error handling ",
+      "body": "Hi,sorry to bother you guys again.\nI know we can use Result & Attempt to do a better error handling in agera.\nBut I found a problem is agera is weak of handling unchecked exception,like RuntimeExeception.\nWhen I try this:\n\n```\nprivate Supplier<Result<Integer>> safeStrSupplier = new Supplier<Result<Integer>>() {\n        @NonNull\n        @Override\n        public Result<Integer> get() {\n\n            throw new RuntimeException(\"exception!!!\");\n        }\n    };\nsafeRepository = Repositories.repositoryWithInitialValue(Result.<Integer>absent())\n                .observe()\n                .onUpdatesPerLoop()\n                .attemptGetFrom(safeStrSupplier).orSkip()\n                .....\n```\n\nThe work flow will not skip but throw the exception.It means we cannot catch the exception unless we use try-catch block,does it?\n",
+      "text": "[Question] Some problem about error handling  Hi,sorry to bother you guys again.\nI know we can use Result & Attempt to do a better error handling in agera.\nBut I found a problem is agera is weak of handling unchecked exception,like RuntimeExeception.\nWhen I try this:\n\n```\nprivate Supplier<Result<Integer>> safeStrSupplier = new Supplier<Result<Integer>>() {\n        @NonNull\n        @Override\n        public Result<Integer> get() {\n\n            throw new RuntimeException(\"exception!!!\");\n        }\n    };\nsafeRepository = Repositories.repositoryWithInitialValue(Result.<Integer>absent())\n                .observe()\n                .onUpdatesPerLoop()\n                .attemptGetFrom(safeStrSupplier).orSkip()\n                .....\n```\n\nThe work flow will not skip but throw the exception.It means we cannot catch the exception unless we use try-catch block,does it?\n",
+      "labels": [],
+      "state": "closed",
+      "created_at": "2016-04-27T03:05:37+00:00",
+      "closed_at": "2016-05-20T06:10:30+00:00",
+      "assignee": null,
+      "assignees": [],
+      "comments": 4,
+      "url": "https://github.com/google/agera/issues/39"
+    },
+    {
+      "number": 38,
+      "title": "agera and screen rotation",
+      "body": "Hi\n\nHow I can handle screen rotation with agera repository?\nFor example, I create repository in activity onCreate(), do addUpdatable() in onResume() or onStart(), and repository start getting data from network very slowly on worker thread. \nThen activity recreated after screen rotation and, how I understand, new repository will be created in onCreate() and another one request will be executed. But here I want get result from first repository.\nMaybe I must only save created repository in global variable?\n\nThanks!\n",
+      "text": "agera and screen rotation Hi\n\nHow I can handle screen rotation with agera repository?\nFor example, I create repository in activity onCreate(), do addUpdatable() in onResume() or onStart(), and repository start getting data from network very slowly on worker thread. \nThen activity recreated after screen rotation and, how I understand, new repository will be created in onCreate() and another one request will be executed. But here I want get result from first repository.\nMaybe I must only save created repository in global variable?\n\nThanks!\n",
+      "labels": [],
+      "state": "closed",
+      "created_at": "2016-04-26T16:11:40+00:00",
+      "closed_at": "2016-04-30T17:29:55+00:00",
+      "assignee": null,
+      "assignees": [],
+      "comments": 4,
+      "url": "https://github.com/google/agera/issues/38"
+    },
+    {
+      "number": 37,
+      "title": "what is this",
+      "body": "why the f***\\* you, GOOGLE< a TITAN and AN EXAMPLE TO ALL OTHER, make a library without a description, without some more solid documentation ??? you you even publish this without taking a little time to talk more about it, give examples etc. etc. \n\nWHAT THE F***\\* can I understand from you bitmap example\n\nWHY you took the time to create a LOGO for this, and not take time to write some documentation  ?????????????????????????????\n",
+      "text": "what is this why the f***\\* you, GOOGLE< a TITAN and AN EXAMPLE TO ALL OTHER, make a library without a description, without some more solid documentation ??? you you even publish this without taking a little time to talk more about it, give examples etc. etc. \n\nWHAT THE F***\\* can I understand from you bitmap example\n\nWHY you took the time to create a LOGO for this, and not take time to write some documentation  ?????????????????????????????\n",
+      "labels": [],
+      "state": "closed",
+      "created_at": "2016-04-26T08:08:13+00:00",
+      "closed_at": "2016-04-26T08:09:17+00:00",
+      "assignee": null,
+      "assignees": [],
+      "comments": 2,
+      "url": "https://github.com/google/agera/issues/37"
+    },
+    {
+      "number": 35,
+      "title": "demo crash on huawei honor 6.0",
+      "body": "[ 04-25 10:02:40.358  3009: 3009 E/         ]\nprocess stopped due to unexpected signal 13\n04-25 10:02:40.358 18767-18767/com.google.android.agera.testapp D/HwCust: Create obj success use class android.widget.HwCustTextViewImpl\n04-25 10:02:40.372 18767-18767/com.google.android.agera.testapp I/HwCust: Constructor found for class android.widget.HwCustTextViewImpl\n04-25 10:02:40.372 18767-18767/com.google.android.agera.testapp D/HwCust: Create obj success use class android.widget.HwCustTextViewImpl\n04-25 10:02:40.400 18767-18793/com.google.android.agera.testapp I/System: core_booster, getBoosterConfig = true\n04-25 10:02:40.435 18767-18767/com.google.android.agera.testapp D/StrictMode: StrictMode policy violation; ~duration=7 ms: android.os.StrictMode$StrictModeDiskReadViolation: policy=327711 violation=2\n                                                                                  at android.os.StrictMode$AndroidBlockGuardPolicy.onReadFromDisk(StrictMode.java:1275)\n                                                                                  at libcore.io.BlockGuardOs.access(BlockGuardOs.java:67)\n                                                                                  at java.io.File.doAccess(File.java:284)\n                                                                                  at java.io.File.exists(File.java:364)\n                                                                                  at huawei.android.hwutil.ZipFileCache.openZipFile(ZipFileCache.java:145)\n                                                                                  at huawei.android.hwutil.ZipFileCache.<init>(ZipFileCache.java:73)\n                                                                                  at huawei.android.hwutil.ZipFileCache.getAndCheckCachedZipFile(ZipFileCache.java:81)\n                                                                                  at android.content.res.HwResources.getThemeDrawable(HwResources.java:710)\n                                                                                  at android.content.res.HwResources.loadDrawable(HwResources.java:652)\n                                                                                  at android.content.res.TypedArray.getDrawable(TypedArray.java:912)\n                                                                                  at android.view.View.<init>(View.java:3999)\n                                                                                  at android.widget.ImageView.<init>(ImageView.java:145)\n                                                                                  at android.widget.ImageButton.<init>(ImageButton.java:84)\n                                                                                  at android.widget.ImageButton.<init>(ImageButton.java:80)\n                                                                                  at android.widget.ActionMenuPresenter$OverflowMenuButton.<init>(ActionMenuPresenter.java:862)\n                                                                                  at android.widget.ActionMenuPresenter.initForMenu(ActionMenuPresenter.java:170)\n                                                                                  at com.android.internal.view.menu.MenuBuilder.addMenuPresenter(MenuBuilder.java:229)\n                                                                                  at android.widget.Toolbar.setMenu(Toolbar.java:404)\n                                                                                  at com.android.internal.widget.ToolbarWidgetWrapper.setMenu(ToolbarWidgetWrapper.java:391)\n                                                                                  at com.android.internal.widget.ActionBarOverlayLayout.setMenu(ActionBarOverlayLayout.java:795)\n                                                                                  at com.android.internal.policy.PhoneWindow.preparePanel(PhoneWindow.java:586)\n                                                                                  at com.android.internal.policy.PhoneWindow.doInvalidatePanelMenu(PhoneWindow.java:970)\n                                                                                  at com.android.internal.policy.PhoneWindow$1.run(PhoneWindow.java:285)\n                                                                                  at android.os.Handler.handleCallback(Handler.java:743)\n                                                                                  at android.os.Handler.dispatchMessage(Handler.java:95)\n                                                                                  at android.os.Looper.loop(Looper.java:150)\n                                                                                  at android.app.ActivityThread.main(ActivityThread.java:5546)\n                                                                                  at java.lang.reflect.Method.invoke(Native Method)\n                                                                                  at com.android.internal.os.ZygoteInit$MethodAndArgsCaller.run(ZygoteInit.java:794)\n                                                                                  at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:684)\n04-25 10:02:40.436 18767-18767/com.google.android.agera.testapp D/AndroidRuntime: Shutting down VM\n04-25 10:02:40.436 18767-18767/com.google.android.agera.testapp E/AndroidRuntime: FATAL EXCEPTION: main\n                                                                                  Process: com.google.android.agera.testapp, PID: 18767\n                                                                                  android.os.StrictMode$StrictModeViolation: policy=327711 violation=2\n                                                                                      at android.os.StrictMode.executeDeathPenalty(StrictMode.java:1522)\n                                                                                      at android.os.StrictMode.access$1300(StrictMode.java:122)\n                                                                                      at android.os.StrictMode$AndroidBlockGuardPolicy.handleViolation(StrictMode.java:1515)\n                                                                                      at android.os.StrictMode$AndroidBlockGuardPolicy$1.run(StrictMode.java:1397)\n                                                                                      at android.os.Handler.handleCallback(Handler.java:743)\n                                                                                      at android.os.Handler.dispatchMessage(Handler.java:95)\n                                                                                      at android.os.Looper.loop(Looper.java:150)\n                                                                                      at android.app.ActivityThread.main(ActivityThread.java:5546)\n                                                                                      at java.lang.reflect.Method.invoke(Native Method)\n                                                                                      at com.android.internal.os.ZygoteInit$MethodAndArgsCaller.run(ZygoteInit.java:794)\n                                                                                      at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:684)\n04-25 10:02:40.749 18767-18767/com.google.android.agera.testapp I/Process: Sending signal. PID: 18767 SIG: 9\n",
+      "text": "demo crash on huawei honor 6.0 [ 04-25 10:02:40.358  3009: 3009 E/         ]\nprocess stopped due to unexpected signal 13\n04-25 10:02:40.358 18767-18767/com.google.android.agera.testapp D/HwCust: Create obj success use class android.widget.HwCustTextViewImpl\n04-25 10:02:40.372 18767-18767/com.google.android.agera.testapp I/HwCust: Constructor found for class android.widget.HwCustTextViewImpl\n04-25 10:02:40.372 18767-18767/com.google.android.agera.testapp D/HwCust: Create obj success use class android.widget.HwCustTextViewImpl\n04-25 10:02:40.400 18767-18793/com.google.android.agera.testapp I/System: core_booster, getBoosterConfig = true\n04-25 10:02:40.435 18767-18767/com.google.android.agera.testapp D/StrictMode: StrictMode policy violation; ~duration=7 ms: android.os.StrictMode$StrictModeDiskReadViolation: policy=327711 violation=2\n                                                                                  at android.os.StrictMode$AndroidBlockGuardPolicy.onReadFromDisk(StrictMode.java:1275)\n                                                                                  at libcore.io.BlockGuardOs.access(BlockGuardOs.java:67)\n                                                                                  at java.io.File.doAccess(File.java:284)\n                                                                                  at java.io.File.exists(File.java:364)\n                                                                                  at huawei.android.hwutil.ZipFileCache.openZipFile(ZipFileCache.java:145)\n                                                                                  at huawei.android.hwutil.ZipFileCache.<init>(ZipFileCache.java:73)\n                                                                                  at huawei.android.hwutil.ZipFileCache.getAndCheckCachedZipFile(ZipFileCache.java:81)\n                                                                                  at android.content.res.HwResources.getThemeDrawable(HwResources.java:710)\n                                                                                  at android.content.res.HwResources.loadDrawable(HwResources.java:652)\n                                                                                  at android.content.res.TypedArray.getDrawable(TypedArray.java:912)\n                                                                                  at android.view.View.<init>(View.java:3999)\n                                                                                  at android.widget.ImageView.<init>(ImageView.java:145)\n                                                                                  at android.widget.ImageButton.<init>(ImageButton.java:84)\n                                                                                  at android.widget.ImageButton.<init>(ImageButton.java:80)\n                                                                                  at android.widget.ActionMenuPresenter$OverflowMenuButton.<init>(ActionMenuPresenter.java:862)\n                                                                                  at android.widget.ActionMenuPresenter.initForMenu(ActionMenuPresenter.java:170)\n                                                                                  at com.android.internal.view.menu.MenuBuilder.addMenuPresenter(MenuBuilder.java:229)\n                                                                                  at android.widget.Toolbar.setMenu(Toolbar.java:404)\n                                                                                  at com.android.internal.widget.ToolbarWidgetWrapper.setMenu(ToolbarWidgetWrapper.java:391)\n                                                                                  at com.android.internal.widget.ActionBarOverlayLayout.setMenu(ActionBarOverlayLayout.java:795)\n                                                                                  at com.android.internal.policy.PhoneWindow.preparePanel(PhoneWindow.java:586)\n                                                                                  at com.android.internal.policy.PhoneWindow.doInvalidatePanelMenu(PhoneWindow.java:970)\n                                                                                  at com.android.internal.policy.PhoneWindow$1.run(PhoneWindow.java:285)\n                                                                                  at android.os.Handler.handleCallback(Handler.java:743)\n                                                                                  at android.os.Handler.dispatchMessage(Handler.java:95)\n                                                                                  at android.os.Looper.loop(Looper.java:150)\n                                                                                  at android.app.ActivityThread.main(ActivityThread.java:5546)\n                                                                                  at java.lang.reflect.Method.invoke(Native Method)\n                                                                                  at com.android.internal.os.ZygoteInit$MethodAndArgsCaller.run(ZygoteInit.java:794)\n                                                                                  at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:684)\n04-25 10:02:40.436 18767-18767/com.google.android.agera.testapp D/AndroidRuntime: Shutting down VM\n04-25 10:02:40.436 18767-18767/com.google.android.agera.testapp E/AndroidRuntime: FATAL EXCEPTION: main\n                                                                                  Process: com.google.android.agera.testapp, PID: 18767\n                                                                                  android.os.StrictMode$StrictModeViolation: policy=327711 violation=2\n                                                                                      at android.os.StrictMode.executeDeathPenalty(StrictMode.java:1522)\n                                                                                      at android.os.StrictMode.access$1300(StrictMode.java:122)\n                                                                                      at android.os.StrictMode$AndroidBlockGuardPolicy.handleViolation(StrictMode.java:1515)\n                                                                                      at android.os.StrictMode$AndroidBlockGuardPolicy$1.run(StrictMode.java:1397)\n                                                                                      at android.os.Handler.handleCallback(Handler.java:743)\n                                                                                      at android.os.Handler.dispatchMessage(Handler.java:95)\n                                                                                      at android.os.Looper.loop(Looper.java:150)\n                                                                                      at android.app.ActivityThread.main(ActivityThread.java:5546)\n                                                                                      at java.lang.reflect.Method.invoke(Native Method)\n                                                                                      at com.android.internal.os.ZygoteInit$MethodAndArgsCaller.run(ZygoteInit.java:794)\n                                                                                      at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:684)\n04-25 10:02:40.749 18767-18767/com.google.android.agera.testapp I/Process: Sending signal. PID: 18767 SIG: 9\n",
+      "labels": [],
+      "state": "closed",
+      "created_at": "2016-04-25T02:05:25+00:00",
+      "closed_at": "2016-04-29T06:30:08+00:00",
+      "assignee": null,
+      "assignees": [],
+      "comments": 7,
+      "url": "https://github.com/google/agera/issues/35"
+    },
+    {
+      "number": 34,
+      "title": "Agera is only published on JCenter",
+      "body": "Will Agera be published on Maven Central too? Asking for a friend.\n",
+      "text": "Agera is only published on JCenter Will Agera be published on Maven Central too? Asking for a friend.\n",
+      "labels": [],
+      "state": "closed",
+      "created_at": "2016-04-23T01:24:34+00:00",
+      "closed_at": "2016-07-22T23:53:07+00:00",
+      "assignee": null,
+      "assignees": [],
+      "comments": 0,
+      "url": "https://github.com/google/agera/issues/34"
+    },
+    {
+      "number": 33,
+      "title": "translation of wiki for Korean",
+      "body": "hi. I'm GDE of South Korea.\nrecently, I saw this repository. I was interested in Reactive Android.\nso I decided that I would translate to Korean.\n\nthis link is output of translation.\n: https://github.com/ZeroBrain/agera-wiki-kr/wiki\n\nI worked with some GDGs for translation.\n\nI appreciate that I can do that.\n\nThank you so much for great job that making agera.\n",
+      "text": "translation of wiki for Korean hi. I'm GDE of South Korea.\nrecently, I saw this repository. I was interested in Reactive Android.\nso I decided that I would translate to Korean.\n\nthis link is output of translation.\n: https://github.com/ZeroBrain/agera-wiki-kr/wiki\n\nI worked with some GDGs for translation.\n\nI appreciate that I can do that.\n\nThank you so much for great job that making agera.\n",
+      "labels": [],
+      "state": "closed",
+      "created_at": "2016-04-22T15:16:29+00:00",
+      "closed_at": "2016-06-06T19:27:25+00:00",
+      "assignee": null,
+      "assignees": [],
+      "comments": 2,
+      "url": "https://github.com/google/agera/issues/33"
+    },
+    {
+      "number": 31,
+      "title": "Slow signal delivery from off-main thread",
+      "body": "[This](https://github.com/akarnokd/AgeraTest2/blob/master/app/src/main/java/hu/akarnokd/ageratest2/MainActivity.java#L95) code snippet takes significantly more time to run through than a similar [RxJava sequence](https://github.com/akarnokd/AgeraTest2/blob/master/app/src/main/java/hu/akarnokd/ageratest2/MainActivity.java#L131) when n is 10.000+ (i7 4790, Windows 7 x64, Studio 2.0, HAXM on).\n\nI have no experience with the platform or the intentions of this library, but my guess is that the mandatory hopping in the underlying Agera infrastructure creates excessive amounts of tasks/messages, basically for each `update()` signal.\n\nGiven only the base types, I'd reduce the overhead by coalescing the `update` signals into a simple number of calls that have to be done on the other side of the boundary:\n\n``` java\nimport android.os.Handler;\nimport android.os.Looper;\nimport android.os.Message;\nimport android.support.annotation.NonNull;\n\nimport com.google.android.agera.Observable;\nimport com.google.android.agera.Updatable;\n\nimport java.util.HashMap;\nimport java.util.Map;\nimport java.util.concurrent.atomic.AtomicLong;\n\n/**\n * Signals the update() coming from an upstream Observable on the specified Looper.\n */\npublic final class UpdateOn implements Observable {\n\n    final Observable source;\n\n    final Looper looper;\n\n    final Map<Updatable, UpdateOnUpdatable> map;\n\n    public UpdateOn(Observable source, Looper looper) {\n        this.source = source;\n        this.looper = looper;\n        this.map = new HashMap<>();\n    }\n\n\n    @Override\n    public void addUpdatable(@NonNull Updatable updatable) {\n        UpdateOnUpdatable u;\n        synchronized (this) {\n            if (map.containsKey(updatable)) {\n                throw new IllegalStateException(\"Updatable already added\");\n            }\n\n            u = new UpdateOnUpdatable(updatable, looper);\n            map.put(updatable, u);\n        }\n        source.addUpdatable(u);\n    }\n\n    @Override\n    public void removeUpdatable(@NonNull Updatable updatable) {\n        UpdateOnUpdatable u;\n        synchronized (this) {\n            u = map.remove(updatable);\n            if (u == null) {\n                throw new IllegalStateException(\"Updatable already removed\");\n            }\n        }\n        u.cancelled = true;\n        source.removeUpdatable(u);\n    }\n\n    static final class UpdateOnUpdatable implements Updatable, Handler.Callback {\n        final Updatable actual;\n\n        final Handler handler;\n\n        final AtomicLong count;\n\n        volatile boolean cancelled;\n\n        UpdateOnUpdatable(Updatable actual, Looper looper) {\n            this.actual = actual;\n            this.count = new AtomicLong();\n            this.handler = new Handler(looper, this);\n        }\n\n        @Override\n        public void update() {\n            if (count.getAndIncrement() == 0) {\n                Message msg = handler.obtainMessage();\n                handler.dispatchMessage(msg);\n            }\n        }\n\n        @Override\n        public boolean handleMessage(Message msg) {\n            long c = count.get();\n\n            for (;;) {\n                for (long i = 0; i < c; i++) {\n                    if (cancelled) {\n                        break;\n                    }\n                    actual.update();\n                }\n\n                c = count.addAndGet(-c);\n                if (c == 0L) {\n                    break;\n                }\n            }\n\n            return false;\n        }\n    }\n}\n```\n\n(Note, however, that Agera seems to send other types of messages through the looper/handler such as first/last updatable and my suggestion above might starve or be unfair towards those messages.)\n",
+      "text": "Slow signal delivery from off-main thread [This](https://github.com/akarnokd/AgeraTest2/blob/master/app/src/main/java/hu/akarnokd/ageratest2/MainActivity.java#L95) code snippet takes significantly more time to run through than a similar [RxJava sequence](https://github.com/akarnokd/AgeraTest2/blob/master/app/src/main/java/hu/akarnokd/ageratest2/MainActivity.java#L131) when n is 10.000+ (i7 4790, Windows 7 x64, Studio 2.0, HAXM on).\n\nI have no experience with the platform or the intentions of this library, but my guess is that the mandatory hopping in the underlying Agera infrastructure creates excessive amounts of tasks/messages, basically for each `update()` signal.\n\nGiven only the base types, I'd reduce the overhead by coalescing the `update` signals into a simple number of calls that have to be done on the other side of the boundary:\n\n``` java\nimport android.os.Handler;\nimport android.os.Looper;\nimport android.os.Message;\nimport android.support.annotation.NonNull;\n\nimport com.google.android.agera.Observable;\nimport com.google.android.agera.Updatable;\n\nimport java.util.HashMap;\nimport java.util.Map;\nimport java.util.concurrent.atomic.AtomicLong;\n\n/**\n * Signals the update() coming from an upstream Observable on the specified Looper.\n */\npublic final class UpdateOn implements Observable {\n\n    final Observable source;\n\n    final Looper looper;\n\n    final Map<Updatable, UpdateOnUpdatable> map;\n\n    public UpdateOn(Observable source, Looper looper) {\n        this.source = source;\n        this.looper = looper;\n        this.map = new HashMap<>();\n    }\n\n\n    @Override\n    public void addUpdatable(@NonNull Updatable updatable) {\n        UpdateOnUpdatable u;\n        synchronized (this) {\n            if (map.containsKey(updatable)) {\n                throw new IllegalStateException(\"Updatable already added\");\n            }\n\n            u = new UpdateOnUpdatable(updatable, looper);\n            map.put(updatable, u);\n        }\n        source.addUpdatable(u);\n    }\n\n    @Override\n    public void removeUpdatable(@NonNull Updatable updatable) {\n        UpdateOnUpdatable u;\n        synchronized (this) {\n            u = map.remove(updatable);\n            if (u == null) {\n                throw new IllegalStateException(\"Updatable already removed\");\n            }\n        }\n        u.cancelled = true;\n        source.removeUpdatable(u);\n    }\n\n    static final class UpdateOnUpdatable implements Updatable, Handler.Callback {\n        final Updatable actual;\n\n        final Handler handler;\n\n        final AtomicLong count;\n\n        volatile boolean cancelled;\n\n        UpdateOnUpdatable(Updatable actual, Looper looper) {\n            this.actual = actual;\n            this.count = new AtomicLong();\n            this.handler = new Handler(looper, this);\n        }\n\n        @Override\n        public void update() {\n            if (count.getAndIncrement() == 0) {\n                Message msg = handler.obtainMessage();\n                handler.dispatchMessage(msg);\n            }\n        }\n\n        @Override\n        public boolean handleMessage(Message msg) {\n            long c = count.get();\n\n            for (;;) {\n                for (long i = 0; i < c; i++) {\n                    if (cancelled) {\n                        break;\n                    }\n                    actual.update();\n                }\n\n                c = count.addAndGet(-c);\n                if (c == 0L) {\n                    break;\n                }\n            }\n\n            return false;\n        }\n    }\n}\n```\n\n(Note, however, that Agera seems to send other types of messages through the looper/handler such as first/last updatable and my suggestion above might starve or be unfair towards those messages.)\n",
+      "labels": [],
+      "state": "closed",
+      "created_at": "2016-04-21T14:35:10+00:00",
+      "closed_at": "2016-04-21T21:04:22+00:00",
+      "assignee": null,
+      "assignees": [],
+      "comments": 1,
+      "url": "https://github.com/google/agera/issues/31"
+    },
+    {
+      "number": 30,
+      "title": "[Question] WorkerHandler doesn't extend Handler",
+      "body": "I have cloned this repository and, when I try to compile it, I have an error telling me that WorkerHandler doesn't extend Handler.\nI have looked into it a little bit and I found out my problem comes from the keyword \"final\" before the argument \"message\" in the [\"handleMessage\" method](https://github.com/google/agera/blob/master/agera/src/main/java/com/google/android/agera/Common.java#L114).\nOne of the errors I have in Android Studio is : \n\n> Error:(113, 5) error: method does not override or implement a method from a supertype\n\nIf I remove the final keyword, it compiles just fine.\n\nI thought this might have something to do with Java 8 so I install Java 7 and update my alternative to use Java 7 but I have the same error.\n\nHere is a link to a pastebin with the result of my gradle assemble command from a freshly cloned copy : http://pastebin.com/Bss5XuwR\n\nI have asked around me for other people to try to compile and they manage to do it just fine.\n\nI'm running on Ubuntu 15.04 and I have tried with the following java version :\n- 1.7.0_79\n- 1.8.0_66\n- 1.8.0_91\n\nI'm sorry if this is a stupid question but I would really like to understand why it's happening.\n",
+      "text": "[Question] WorkerHandler doesn't extend Handler I have cloned this repository and, when I try to compile it, I have an error telling me that WorkerHandler doesn't extend Handler.\nI have looked into it a little bit and I found out my problem comes from the keyword \"final\" before the argument \"message\" in the [\"handleMessage\" method](https://github.com/google/agera/blob/master/agera/src/main/java/com/google/android/agera/Common.java#L114).\nOne of the errors I have in Android Studio is : \n\n> Error:(113, 5) error: method does not override or implement a method from a supertype\n\nIf I remove the final keyword, it compiles just fine.\n\nI thought this might have something to do with Java 8 so I install Java 7 and update my alternative to use Java 7 but I have the same error.\n\nHere is a link to a pastebin with the result of my gradle assemble command from a freshly cloned copy : http://pastebin.com/Bss5XuwR\n\nI have asked around me for other people to try to compile and they manage to do it just fine.\n\nI'm running on Ubuntu 15.04 and I have tried with the following java version :\n- 1.7.0_79\n- 1.8.0_66\n- 1.8.0_91\n\nI'm sorry if this is a stupid question but I would really like to understand why it's happening.\n",
+      "labels": [],
+      "state": "closed",
+      "created_at": "2016-04-21T10:56:28+00:00",
+      "closed_at": "2016-04-21T13:42:46+00:00",
+      "assignee": null,
+      "assignees": [],
+      "comments": 5,
+      "url": "https://github.com/google/agera/issues/30"
+    },
+    {
+      "number": 27,
+      "title": "[Question] A problem about using repository",
+      "body": "Hi,when I was reading chapter \"Activation lifecycle and event chain\",I know that observable can register two or more updatables,so I tried to register two updatables onto a sample observable which just notify these two updatables.And when I change my code to let the second updatable do a delay registration using handler.postDelay(Runnable r, long delayMillis),it also works and the second updatable receive the event later.\nBut when I using repository to do the same thing,the second updatable cannot receive the event when I tried to make it delay.I read the source code of agera and found that BaseObservable's function addUpdatable(final Updatable updatable) will send message MSG_FIRST_ADDED when the variable size just equals 1,it means if someone register two updatables and make the second one delay,it cannot receive the events.(But if we register it immediately after registering the first one,it works because using handler send message MSG_FIRST_ADDED is a time consuming operation)\nSo is there any workaround?\n",
+      "text": "[Question] A problem about using repository Hi,when I was reading chapter \"Activation lifecycle and event chain\",I know that observable can register two or more updatables,so I tried to register two updatables onto a sample observable which just notify these two updatables.And when I change my code to let the second updatable do a delay registration using handler.postDelay(Runnable r, long delayMillis),it also works and the second updatable receive the event later.\nBut when I using repository to do the same thing,the second updatable cannot receive the event when I tried to make it delay.I read the source code of agera and found that BaseObservable's function addUpdatable(final Updatable updatable) will send message MSG_FIRST_ADDED when the variable size just equals 1,it means if someone register two updatables and make the second one delay,it cannot receive the events.(But if we register it immediately after registering the first one,it works because using handler send message MSG_FIRST_ADDED is a time consuming operation)\nSo is there any workaround?\n",
+      "labels": [],
+      "state": "closed",
+      "created_at": "2016-04-20T15:01:04+00:00",
+      "closed_at": "2016-04-21T20:44:41+00:00",
+      "assignee": null,
+      "assignees": [],
+      "comments": 5,
+      "url": "https://github.com/google/agera/issues/27"
+    },
+    {
+      "number": 26,
+      "title": "BroadcastObservable",
+      "body": "I tried to read sources and I found that if you subscribe on different actions you can't really get the type of the action? And also you can't get any data from the intent?\n\nhttps://github.com/google/agera/blob/master/extensions/content/src/main/java/com/google/android/agera/content/ContentObservables.java#L104\n",
+      "text": "BroadcastObservable I tried to read sources and I found that if you subscribe on different actions you can't really get the type of the action? And also you can't get any data from the intent?\n\nhttps://github.com/google/agera/blob/master/extensions/content/src/main/java/com/google/android/agera/content/ContentObservables.java#L104\n",
+      "labels": [],
+      "state": "closed",
+      "created_at": "2016-04-20T14:51:42+00:00",
+      "closed_at": "2016-04-30T17:31:36+00:00",
+      "assignee": null,
+      "assignees": [],
+      "comments": 2,
+      "url": "https://github.com/google/agera/issues/26"
+    },
+    {
+      "number": 25,
+      "title": "Use gradle wrapper",
+      "body": "Would be nice to use a gradle wrapper for all projects in this repo to avoid build issues with incompatible gradle version.\n",
+      "text": "Use gradle wrapper Would be nice to use a gradle wrapper for all projects in this repo to avoid build issues with incompatible gradle version.\n",
+      "labels": [],
+      "state": "closed",
+      "created_at": "2016-04-20T10:56:45+00:00",
+      "closed_at": "2016-04-20T19:54:16+00:00",
+      "assignee": null,
+      "assignees": [],
+      "comments": 1,
+      "url": "https://github.com/google/agera/issues/25"
+    },
+    {
+      "number": 24,
+      "title": "[Question] databaseQueryFunction returns List",
+      "body": "While I understand that the extensions are just sample codes, is there any particular reason why databaseQueryFunction would return a List instead of the Cursor itself?\n",
+      "text": "[Question] databaseQueryFunction returns List While I understand that the extensions are just sample codes, is there any particular reason why databaseQueryFunction would return a List instead of the Cursor itself?\n",
+      "labels": [],
+      "state": "closed",
+      "created_at": "2016-04-20T05:34:07+00:00",
+      "closed_at": "2016-04-21T09:23:22+00:00",
+      "assignee": null,
+      "assignees": [],
+      "comments": 4,
+      "url": "https://github.com/google/agera/issues/24"
+    },
+    {
+      "number": 23,
+      "title": "A typo in one of the wiki pages? ",
+      "body": "In one of the wiki pages, [Incrementally-Agerifying-legacy-code](https://github.com/google/agera/wiki/Incrementally-Agerifying-legacy-code), there seems to be a typing mistake. In the sample code of _Exposing synchronous operations as repositories_, did you mean `Repositories.repositoryWithInitialValue(Result<ResponseBlob>.absent())` rather than the expression        `Repositories.repositoryWithInitialValue(Result.<ResponseBlob>absent())` ?\n",
+      "text": "A typo in one of the wiki pages?  In one of the wiki pages, [Incrementally-Agerifying-legacy-code](https://github.com/google/agera/wiki/Incrementally-Agerifying-legacy-code), there seems to be a typing mistake. In the sample code of _Exposing synchronous operations as repositories_, did you mean `Repositories.repositoryWithInitialValue(Result<ResponseBlob>.absent())` rather than the expression        `Repositories.repositoryWithInitialValue(Result.<ResponseBlob>absent())` ?\n",
+      "labels": [],
+      "state": "closed",
+      "created_at": "2016-04-20T00:31:11+00:00",
+      "closed_at": "2016-04-20T00:35:33+00:00",
+      "assignee": null,
+      "assignees": [],
+      "comments": 2,
+      "url": "https://github.com/google/agera/issues/23"
+    },
+    {
+      "number": 22,
+      "title": "Why HTTPUrlConnection and not okhttp or even retrofit ?",
+      "body": "It looks like there are more cutting edge alternatives than HTTPUrlConnection for network.\n\nIt seems to me that it would be more valuable at some point for Google to properly package volley + retrofit support and make it the official network layer of Android than adding one more library not linked with the rest and the best practices on the platform..\n\nOtherwise, that's an interesting project.\n",
+      "text": "Why HTTPUrlConnection and not okhttp or even retrofit ? It looks like there are more cutting edge alternatives than HTTPUrlConnection for network.\n\nIt seems to me that it would be more valuable at some point for Google to properly package volley + retrofit support and make it the official network layer of Android than adding one more library not linked with the rest and the best practices on the platform..\n\nOtherwise, that's an interesting project.\n",
+      "labels": [],
+      "state": "closed",
+      "created_at": "2016-04-19T18:08:29+00:00",
+      "closed_at": "2016-04-24T14:43:07+00:00",
+      "assignee": null,
+      "assignees": [],
+      "comments": 8,
+      "url": "https://github.com/google/agera/issues/22"
+    },
+    {
+      "number": 20,
+      "title": "Question: what's the relation to RxJava?",
+      "body": "This looks like a very interesting proposition. \n\nMy question - it's quite an elephant in the room, I should think - is what's the relation between this library and RxJava? \n\nIsn't it RxJava reinvented? Is it supposed to be more light-weight? Complementary? Or just inspired?\n\nNowhere do your docs seem to even acknowledge RxJava's existence (I'll stand corrected if I overlooked something), even though you're clearly adopting the same paradigm.\n\nI'd be very grateful if you were willing to shed some light on this (disclaimer: I'm not affiliated with RxJava nor its creators; just another Android dev on the lookout for the new shiny thing).\n",
+      "text": "Question: what's the relation to RxJava? This looks like a very interesting proposition. \n\nMy question - it's quite an elephant in the room, I should think - is what's the relation between this library and RxJava? \n\nIsn't it RxJava reinvented? Is it supposed to be more light-weight? Complementary? Or just inspired?\n\nNowhere do your docs seem to even acknowledge RxJava's existence (I'll stand corrected if I overlooked something), even though you're clearly adopting the same paradigm.\n\nI'd be very grateful if you were willing to shed some light on this (disclaimer: I'm not affiliated with RxJava nor its creators; just another Android dev on the lookout for the new shiny thing).\n",
+      "labels": [],
+      "state": "closed",
+      "created_at": "2016-04-19T10:24:35+00:00",
+      "closed_at": "2016-04-25T10:10:14+00:00",
+      "assignee": null,
+      "assignees": [],
+      "comments": 28,
+      "url": "https://github.com/google/agera/issues/20"
+    }
+  ],
+  "commits": [
+    {
+      "sha": "04045ccbf41ac5fc6806724127b33cbe0dda372c",
+      "message": "Tagged 1.4.0",
+      "author": null,
+      "committer": null,
+      "date": "2018-02-27T18:35:01+00:00",
+      "url": "https://github.com/google/agera/commit/04045ccbf41ac5fc6806724127b33cbe0dda372c"
+    },
+    {
+      "sha": "3b9ae7b6e44457e0d61c355961a6c9ac7cbe5c0a",
+      "message": "Changed bin version to 1.4.0-SNAPSHOT",
+      "author": null,
+      "committer": null,
+      "date": "2017-04-24T14:59:01+00:00",
+      "url": "https://github.com/google/agera/commit/3b9ae7b6e44457e0d61c355961a6c9ac7cbe5c0a"
+    },
+    {
+      "sha": "0292f8be19822ba6701ca7325b35bad3e2782509",
+      "message": "Tagged 1.4.0-alpha4",
+      "author": null,
+      "committer": null,
+      "date": "2017-04-24T14:55:52+00:00",
+      "url": "https://github.com/google/agera/commit/0292f8be19822ba6701ca7325b35bad3e2782509"
+    },
+    {
+      "sha": "3d54ab311c77e996a6d8150e07b29e7d218a2872",
+      "message": "RepoPresenter/RepoAdapter: fine-grained events support (#158)\n\n* Allow RepoPresenter subclasses to handle fine-grained events.\r\n\r\nNo DiffUtil is used, but the ListUpdateCallback interface is used to\r\nsimplify any case where a DiffResult is easily accessible by the\r\nRepoPresenter implementation.\r\n\r\n* Add fine-grained event support to compiled repository presenters\r\n\r\nThe compiled repository presenters use DiffUtil. With flashing light warnings\r\nabout the main thread performance hit.\r\n\r\nCopying the test helper classes over from rvadapter to rvdatabinding. I have\r\ninsufficient gradle knowledge to make cross-project test class dependency work.\r\nAlso fixed the package line of the existing copied test class HasPrivateConstructor.",
+      "author": "maxtroy",
+      "committer": null,
+      "date": "2017-04-21T14:00:12+00:00",
+      "url": "https://github.com/google/agera/commit/3d54ab311c77e996a6d8150e07b29e7d218a2872"
+    },
+    {
+      "sha": "1bc039a8ca8a3e17c9f9a2b7966cc3b8c155f617",
+      "message": "RepoAdapter: allow static items presented with 0 or more item views (#157)\n\nThis commit fixes how stable IDs are calculated for static items. Also:\r\n- used a different internal structure in RepoAdapter for better readability;\r\n- polished the code and tests a bit.",
+      "author": "maxtroy",
+      "committer": null,
+      "date": "2017-04-20T14:27:36+00:00",
+      "url": "https://github.com/google/agera/commit/1bc039a8ca8a3e17c9f9a2b7966cc3b8c155f617"
+    },
+    {
+      "sha": "c40c4ba27fe85750362281917dd5a3cd7b736bcc",
+      "message": "Fixed minor README issues",
+      "author": null,
+      "committer": null,
+      "date": "2017-03-31T16:32:17+00:00",
+      "url": "https://github.com/google/agera/commit/c40c4ba27fe85750362281917dd5a3cd7b736bcc"
+    },
+    {
+      "sha": "75c5ff53229fdc3d72bf444a8ee743e9c04f2b2c",
+      "message": "Changed bin version to 1.4.0-SNAPSHOT",
+      "author": null,
+      "committer": null,
+      "date": "2017-03-23T07:56:08+00:00",
+      "url": "https://github.com/google/agera/commit/75c5ff53229fdc3d72bf444a8ee743e9c04f2b2c"
+    },
+    {
+      "sha": "692ba49a132e388d4e6545f36ac7c5b09aab0a49",
+      "message": "Tagged 1.4.0-alpha2",
+      "author": null,
+      "committer": null,
+      "date": "2017-03-23T07:21:44+00:00",
+      "url": "https://github.com/google/agera/commit/692ba49a132e388d4e6545f36ac7c5b09aab0a49"
+    },
+    {
+      "sha": "91eec1c7810459bee053b75449c74ef04b378569",
+      "message": "Fixed testapp sanity test",
+      "author": null,
+      "committer": null,
+      "date": "2017-03-23T07:19:43+00:00",
+      "url": "https://github.com/google/agera/commit/91eec1c7810459bee053b75449c74ef04b378569"
+    },
+    {
+      "sha": "5da5f59ffd6bac3bbea56fd540afa98ccfd65856",
+      "message": "Added forCollection and collection binding (#156)",
+      "author": null,
+      "committer": "web-flow",
+      "date": "2017-03-22T12:25:04+00:00",
+      "url": "https://github.com/google/agera/commit/5da5f59ffd6bac3bbea56fd540afa98ccfd65856"
+    },
+    {
+      "sha": "2ffcaf6617890eb66b58c03c93768955294d70ec",
+      "message": "Simplified repository presenter compilers (#155)",
+      "author": null,
+      "committer": "web-flow",
+      "date": "2017-03-20T14:23:57+00:00",
+      "url": "https://github.com/google/agera/commit/2ffcaf6617890eb66b58c03c93768955294d70ec"
+    },
+    {
+      "sha": "a92431875792b1e8d7f0379ac68e9365eac70160",
+      "message": "Added support for static id for item repo presenters (#154)",
+      "author": null,
+      "committer": "web-flow",
+      "date": "2017-03-20T10:58:06+00:00",
+      "url": "https://github.com/google/agera/commit/a92431875792b1e8d7f0379ac68e9365eac70160"
+    },
+    {
+      "sha": "7bd61e35ca58c7ee87e2fbdab8237025eddb9299",
+      "message": "Simplified repo presenter compilers (#153)",
+      "author": null,
+      "committer": "web-flow",
+      "date": "2017-03-18T15:05:30+00:00",
+      "url": "https://github.com/google/agera/commit/7bd61e35ca58c7ee87e2fbdab8237025eddb9299"
+    },
+    {
+      "sha": "054df7566ce295cde240a365c1479bee8aa3c48f",
+      "message": "Changed bin version to 1.4.0-SNAPSHOT",
+      "author": null,
+      "committer": null,
+      "date": "2017-03-13T13:21:54+00:00",
+      "url": "https://github.com/google/agera/commit/054df7566ce295cde240a365c1479bee8aa3c48f"
+    },
+    {
+      "sha": "2084f5fc157e16b2f55a1055126c4647ab20357a",
+      "message": "Tagged 1.4.0-alpha1",
+      "author": null,
+      "committer": null,
+      "date": "2017-03-13T12:03:31+00:00",
+      "url": "https://github.com/google/agera/commit/2084f5fc157e16b2f55a1055126c4647ab20357a"
+    },
+    {
+      "sha": "fc79cb2f32472d095a3d3d19239c6b4393a63217",
+      "message": "Added item/result/list conversion functions (#152)",
+      "author": null,
+      "committer": "web-flow",
+      "date": "2017-03-11T23:40:41+00:00",
+      "url": "https://github.com/google/agera/commit/fc79cb2f32472d095a3d3d19239c6b4393a63217"
+    },
+    {
+      "sha": "7970f0b70105e3c874c9402988c095ced36eba6d",
+      "message": "Fixed lint warnings, updated to support lib 25.2.0 (#151)",
+      "author": null,
+      "committer": "web-flow",
+      "date": "2017-03-11T15:47:52+00:00",
+      "url": "https://github.com/google/agera/commit/7970f0b70105e3c874c9402988c095ced36eba6d"
+    },
+    {
+      "sha": "ba85a78053bede6055ebfc27456056bedb346d7d",
+      "message": "Added layout presenter (#149)",
+      "author": null,
+      "committer": "web-flow",
+      "date": "2017-03-10T21:56:57+00:00",
+      "url": "https://github.com/google/agera/commit/ba85a78053bede6055ebfc27456056bedb346d7d"
+    },
+    {
+      "sha": "f14356c3b0417ca8ae15c19a9112a4124861e5e5",
+      "message": "Added Result#asList method (#148)",
+      "author": null,
+      "committer": "web-flow",
+      "date": "2017-03-07T18:30:29+00:00",
+      "url": "https://github.com/google/agera/commit/f14356c3b0417ca8ae15c19a9112a4124861e5e5"
+    },
+    {
+      "sha": "f4829106af396e323f839bf4df8763da7e51cd0d",
+      "message": "Added nullBinder and nullReceiver (#147)",
+      "author": null,
+      "committer": "web-flow",
+      "date": "2017-03-07T16:26:12+00:00",
+      "url": "https://github.com/google/agera/commit/f4829106af396e323f839bf4df8763da7e51cd0d"
+    },
+    {
+      "sha": "b661e6be5997f5f7e1586b16d471030b1f08acf7",
+      "message": "Added data binding repository presenter recycling config (#146)",
+      "author": null,
+      "committer": "web-flow",
+      "date": "2017-03-07T16:15:39+00:00",
+      "url": "https://github.com/google/agera/commit/b661e6be5997f5f7e1586b16d471030b1f08acf7"
+    },
+    {
+      "sha": "d870cef353ce3577438e5c72bc3b91b47a4de75b",
+      "message": "Added forItem to RepositoryPresenter(s) (#145)",
+      "author": null,
+      "committer": "web-flow",
+      "date": "2017-03-07T13:26:31+00:00",
+      "url": "https://github.com/google/agera/commit/d870cef353ce3577438e5c72bc3b91b47a4de75b"
+    },
+    {
+      "sha": "8c34694a2a4b051201e631e128b9902a77c8797d",
+      "message": "Resource leak fix in test app (#143)\n\n* Added close request in database extention and test app\r\n\r\n* Clean up\r\n\r\n* Use database supplier to close database",
+      "author": "kushalsharma",
+      "committer": null,
+      "date": "2017-03-04T20:33:51+00:00",
+      "url": "https://github.com/google/agera/commit/8c34694a2a4b051201e631e128b9902a77c8797d"
+    },
+    {
+      "sha": "0600d79daf49c3db8de9570dc36874c39ca8f5d6",
+      "message": "Changed bin version to 1.4.0-SNAPSHOT",
+      "author": null,
+      "committer": null,
+      "date": "2017-03-01T11:17:54+00:00",
+      "url": "https://github.com/google/agera/commit/0600d79daf49c3db8de9570dc36874c39ca8f5d6"
+    },
+    {
+      "sha": "a0f08a287076d811716ba4eea6f9a6e06e3c6a56",
+      "message": "Tagged 1.3.0",
+      "author": null,
+      "committer": null,
+      "date": "2017-03-01T11:07:25+00:00",
+      "url": "https://github.com/google/agera/commit/a0f08a287076d811716ba4eea6f9a6e06e3c6a56"
+    },
+    {
+      "sha": "c917daf78e938b664c2d5913d08b799301a86aea",
+      "message": "Changed bin version to 1.3.0-SNAPSHOT",
+      "author": null,
+      "committer": null,
+      "date": "2017-03-01T11:06:33+00:00",
+      "url": "https://github.com/google/agera/commit/c917daf78e938b664c2d5913d08b799301a86aea"
+    },
+    {
+      "sha": "8c93ce8d355e11da9b14833010f40cc1eac0f51c",
+      "message": "Tagged 1.3.0-alpha3",
+      "author": null,
+      "committer": null,
+      "date": "2017-03-01T11:05:38+00:00",
+      "url": "https://github.com/google/agera/commit/8c93ce8d355e11da9b14833010f40cc1eac0f51c"
+    },
+    {
+      "sha": "e68d5610867461292418e7373896074c55d17482",
+      "message": "Changed support lib to 25.1.1 (#141)",
+      "author": null,
+      "committer": "web-flow",
+      "date": "2017-02-01T09:06:33+00:00",
+      "url": "https://github.com/google/agera/commit/e68d5610867461292418e7373896074c55d17482"
+    },
+    {
+      "sha": "9a0627d182da5a9d40017977199e371281291990",
+      "message": "Documented the data binding repo presenter compiler (#139)",
+      "author": null,
+      "committer": "web-flow",
+      "date": "2017-02-01T09:05:58+00:00",
+      "url": "https://github.com/google/agera/commit/9a0627d182da5a9d40017977199e371281291990"
+    },
+    {
+      "sha": "4e94f9ae839858b5a1e18e64900031ff43c76569",
+      "message": "Changed bin version to 1.3.0-SNAPSHOT",
+      "author": null,
+      "committer": null,
+      "date": "2017-01-22T18:36:04+00:00",
+      "url": "https://github.com/google/agera/commit/4e94f9ae839858b5a1e18e64900031ff43c76569"
+    },
+    {
+      "sha": "53b10b6fad58333be082cc70c1dec3de1759105d",
+      "message": "Tagged 1.3.0-alpha2",
+      "author": null,
+      "committer": null,
+      "date": "2017-01-16T10:14:40+00:00",
+      "url": "https://github.com/google/agera/commit/53b10b6fad58333be082cc70c1dec3de1759105d"
+    },
+    {
+      "sha": "38fd71f2c8360a22e740421ecded9f6cd815af35",
+      "message": "Simplified test app row handler (#140)",
+      "author": null,
+      "committer": "web-flow",
+      "date": "2017-01-10T18:16:04+00:00",
+      "url": "https://github.com/google/agera/commit/38fd71f2c8360a22e740421ecded9f6cd815af35"
+    },
+    {
+      "sha": "ff0237fb2a29fe73e159caaadf8392ad75da4461",
+      "message": "Removed layout annotation from data binding methods (#136)",
+      "author": null,
+      "committer": "web-flow",
+      "date": "2017-01-05T11:18:28+00:00",
+      "url": "https://github.com/google/agera/commit/ff0237fb2a29fe73e159caaadf8392ad75da4461"
+    },
+    {
+      "sha": "72dc235d47ca5889d7722eb90f0e4b7211b70382",
+      "message": "Extracted pool from test app row handler (#138)",
+      "author": null,
+      "committer": "web-flow",
+      "date": "2017-01-05T10:09:08+00:00",
+      "url": "https://github.com/google/agera/commit/72dc235d47ca5889d7722eb90f0e4b7211b70382"
+    },
+    {
+      "sha": "836adaf713b681d2484bc9b53aa3a2ff3e0e5cdf",
+      "message": "Optimized imports (#137)",
+      "author": null,
+      "committer": "web-flow",
+      "date": "2017-01-05T09:46:25+00:00",
+      "url": "https://github.com/google/agera/commit/836adaf713b681d2484bc9b53aa3a2ff3e0e5cdf"
+    },
+    {
+      "sha": "e5d8829ad5f39c08986229840dcd4a80781cb78a",
+      "message": "Changed support lib version (#135)",
+      "author": null,
+      "committer": "web-flow",
+      "date": "2016-12-21T14:52:03+00:00",
+      "url": "https://github.com/google/agera/commit/e5d8829ad5f39c08986229840dcd4a80781cb78a"
+    },
+    {
+      "sha": "41df9c753de25a17845cce20c2dade1918a0f165",
+      "message": "Changed testapp to demonstrate horizontal scrolling (#133)",
+      "author": null,
+      "committer": "web-flow",
+      "date": "2016-12-21T14:40:25+00:00",
+      "url": "https://github.com/google/agera/commit/41df9c753de25a17845cce20c2dade1918a0f165"
+    },
+    {
+      "sha": "70c3b6ccacceae1bb633dd0c3429db6b00669d45",
+      "message": "Changed bin version to 1.3.0-SNAPSHOT",
+      "author": null,
+      "committer": null,
+      "date": "2016-12-20T17:24:23+00:00",
+      "url": "https://github.com/google/agera/commit/70c3b6ccacceae1bb633dd0c3429db6b00669d45"
+    },
+    {
+      "sha": "d5b0bc1c5ff8510efcfb94a2d752382b25a100db",
+      "message": "Tagged 1.3.0-alpha1",
+      "author": null,
+      "committer": null,
+      "date": "2016-12-20T17:10:34+00:00",
+      "url": "https://github.com/google/agera/commit/d5b0bc1c5ff8510efcfb94a2d752382b25a100db"
+    },
+    {
+      "sha": "31d6170835800dab0ce645913df0829c08816bd7",
+      "message": "Clear out test app recyclerview ref. in onDestroyView (#132)",
+      "author": null,
+      "committer": "web-flow",
+      "date": "2016-12-19T19:30:39+00:00",
+      "url": "https://github.com/google/agera/commit/31d6170835800dab0ce645913df0829c08816bd7"
+    },
+    {
+      "sha": "a2f93d6f9e136cb432797ae093da32b45b67ccee",
+      "message": "Cleared out the testapp adapter in onDestroyView (#131)",
+      "author": null,
+      "committer": "web-flow",
+      "date": "2016-12-19T18:10:34+00:00",
+      "url": "https://github.com/google/agera/commit/a2f93d6f9e136cb432797ae093da32b45b67ccee"
+    },
+    {
+      "sha": "672310dc5be3d617c1b8ac5673753672ef096ff2",
+      "message": "Exposed onViewRecycled to RepositoryPresenter (#129)",
+      "author": null,
+      "committer": "web-flow",
+      "date": "2016-12-19T13:13:13+00:00",
+      "url": "https://github.com/google/agera/commit/672310dc5be3d617c1b8ac5673753672ef096ff2"
+    },
+    {
+      "sha": "45f0d26d72eeebd4ff73cd5b6052cdc4aef11e93",
+      "message": "Moved applicable testapp fragment logic to onCreate (#128)\n\nAlso allowed to make the store non-global",
+      "author": null,
+      "committer": "web-flow",
+      "date": "2016-12-19T11:06:19+00:00",
+      "url": "https://github.com/google/agera/commit/45f0d26d72eeebd4ff73cd5b6052cdc4aef11e93"
+    },
+    {
+      "sha": "bc4565eb7c96da101143d66da57e5bbea8dad4c2",
+      "message": "Simplified call to testapp note stable id (#127)",
+      "author": null,
+      "committer": "web-flow",
+      "date": "2016-12-19T10:33:42+00:00",
+      "url": "https://github.com/google/agera/commit/bc4565eb7c96da101143d66da57e5bbea8dad4c2"
+    },
+    {
+      "sha": "b2d45a7b3d4956b5c34c58cbe14ce2efdf317e3e",
+      "message": "Removed unorthodox use of repository in NotesStore (#126)",
+      "author": null,
+      "committer": "web-flow",
+      "date": "2016-12-19T10:23:37+00:00",
+      "url": "https://github.com/google/agera/commit/b2d45a7b3d4956b5c34c58cbe14ce2efdf317e3e"
+    },
+    {
+      "sha": "96e0902ae0248942a07da130058537baf4048391",
+      "message": "Replaced awkward testapp long click return with binding adapter (#125)",
+      "author": null,
+      "committer": "web-flow",
+      "date": "2016-12-19T10:08:48+00:00",
+      "url": "https://github.com/google/agera/commit/96e0902ae0248942a07da130058537baf4048391"
+    },
+    {
+      "sha": "b2a3b264ea95dc47d5bda490cc0dad48dfa22dc1",
+      "message": "Extracted Activity functionality to Fragment (#124)",
+      "author": null,
+      "committer": "web-flow",
+      "date": "2016-12-17T15:43:22+00:00",
+      "url": "https://github.com/google/agera/commit/b2a3b264ea95dc47d5bda490cc0dad48dfa22dc1"
+    },
+    {
+      "sha": "6bd3b06e975111dcb4354d7605f38c6073152099",
+      "message": "Moved testapp strict mode config to Application (#123)",
+      "author": null,
+      "committer": "web-flow",
+      "date": "2016-12-17T15:31:54+00:00",
+      "url": "https://github.com/google/agera/commit/6bd3b06e975111dcb4354d7605f38c6073152099"
+    },
+    {
+      "sha": "ca5c8825960534050a785125fcdb56839c0b69f9",
+      "message": "Expanded a static import in Result (#122)\n\nThe import caused an (unwarranted) error in Android Studio (not in javac)",
+      "author": null,
+      "committer": "web-flow",
+      "date": "2016-12-17T15:19:50+00:00",
+      "url": "https://github.com/google/agera/commit/ca5c8825960534050a785125fcdb56839c0b69f9"
+    },
+    {
+      "sha": "18d02a10806ab50de191e5411213922555553133",
+      "message": "Updated dependency versions (#121)",
+      "author": null,
+      "committer": "web-flow",
+      "date": "2016-12-17T15:07:31+00:00",
+      "url": "https://github.com/google/agera/commit/18d02a10806ab50de191e5411213922555553133"
+    },
+    {
+      "sha": "38d25908d860ed971247c13bd636a1e81ae2e946",
+      "message": "Changed gradle plugin version (#120)",
+      "author": null,
+      "committer": "web-flow",
+      "date": "2016-12-11T17:12:28+00:00",
+      "url": "https://github.com/google/agera/commit/38d25908d860ed971247c13bd636a1e81ae2e946"
+    },
+    {
+      "sha": "5cf4133fd2e46ccd9ecc8e5932f7ab9944d5b5c2",
+      "message": "Fixed coverage missing after move to 25 (#119)",
+      "author": null,
+      "committer": "web-flow",
+      "date": "2016-12-11T16:21:23+00:00",
+      "url": "https://github.com/google/agera/commit/5cf4133fd2e46ccd9ecc8e5932f7ab9944d5b5c2"
+    },
+    {
+      "sha": "51dad34baf8d35d79303b310c1795ddbdcc512de",
+      "message": "Added contains to result (#118)",
+      "author": null,
+      "committer": "web-flow",
+      "date": "2016-12-10T15:19:49+00:00",
+      "url": "https://github.com/google/agera/commit/51dad34baf8d35d79303b310c1795ddbdcc512de"
+    },
+    {
+      "sha": "5fed3b34fa179824f038b0495c67a84a30cc822b",
+      "message": "Upgraded to android 25 / gradle 2.2 (#116)",
+      "author": null,
+      "committer": "web-flow",
+      "date": "2016-11-28T15:42:37+00:00",
+      "url": "https://github.com/google/agera/commit/5fed3b34fa179824f038b0495c67a84a30cc822b"
+    },
+    {
+      "sha": "10378eee44ec1ee55cc5abdfb6777e351c613f68",
+      "message": "Changed stableIdForItem function to allow for any super type (#117)",
+      "author": null,
+      "committer": "web-flow",
+      "date": "2016-11-28T11:14:04+00:00",
+      "url": "https://github.com/google/agera/commit/10378eee44ec1ee55cc5abdfb6777e351c613f68"
+    },
+    {
+      "sha": "9098f74903eec94e823a1a84b06f4db9c4087c79",
+      "message": "Changed bin version to 1.3.0-SNAPSHOT",
+      "author": null,
+      "committer": null,
+      "date": "2016-11-28T09:42:40+00:00",
+      "url": "https://github.com/google/agera/commit/9098f74903eec94e823a1a84b06f4db9c4087c79"
+    },
+    {
+      "sha": "67171a5a200c3bc0f2177aa53e511b5f1eadc3cf",
+      "message": "Tagged 1.2.0",
+      "author": null,
+      "committer": null,
+      "date": "2016-11-28T09:28:38+00:00",
+      "url": "https://github.com/google/agera/commit/67171a5a200c3bc0f2177aa53e511b5f1eadc3cf"
+    },
+    {
+      "sha": "d816f6d632ae1c9688c9779f9a7a4ff04dd74d32",
+      "message": "Tagged 1.2.0-beta3",
+      "author": null,
+      "committer": null,
+      "date": "2016-11-04T07:56:42+00:00",
+      "url": "https://github.com/google/agera/commit/d816f6d632ae1c9688c9779f9a7a4ff04dd74d32"
+    },
+    {
+      "sha": "71f70169b9d700aa8c90dbe096769b0d21e50c71",
+      "message": "Removed flaky part of UI test caused by RV animation",
+      "author": null,
+      "committer": null,
+      "date": "2016-11-04T07:52:22+00:00",
+      "url": "https://github.com/google/agera/commit/71f70169b9d700aa8c90dbe096769b0d21e50c71"
+    },
+    {
+      "sha": "d38c1385057a629c28304668cc9683663ae80b73",
+      "message": "RecyclerView stable ids for rvadapter/rvdatabinding repository presenters. (#109)\n\nModified the testapp to use stable ids.\r\n  Notes are sorted on their content text instead of ID.\r\n  Whenever the content is changed causing a reorder,\r\n  notice the animations caused by the RecyclerView ItemAnimator.",
+      "author": "gardell",
+      "committer": null,
+      "date": "2016-10-13T12:08:42+00:00",
+      "url": "https://github.com/google/agera/commit/d38c1385057a629c28304668cc9683663ae80b73"
+    },
+    {
+      "sha": "2b241e54a5b80303a8699efaf0fa3eb1ad24774d",
+      "message": "Tidied up a few minor issues found in review (#108)",
+      "author": null,
+      "committer": "web-flow",
+      "date": "2016-10-08T12:46:50+00:00",
+      "url": "https://github.com/google/agera/commit/2b241e54a5b80303a8699efaf0fa3eb1ad24774d"
+    },
+    {
+      "sha": "1d10eee46b8d4144586669446c8711444f66863e",
+      "message": "Added explicit action filtering to BroadcastObservable (#104)",
+      "author": null,
+      "committer": "web-flow",
+      "date": "2016-09-02T13:22:25+00:00",
+      "url": "https://github.com/google/agera/commit/1d10eee46b8d4144586669446c8711444f66863e"
+    },
+    {
+      "sha": "a633144bf6fda77d3f1de8c923e0f9b68363e113",
+      "message": "Changed bin version to 1.2.0-SNAPSHOT (#103)",
+      "author": null,
+      "committer": "web-flow",
+      "date": "2016-09-02T12:43:16+00:00",
+      "url": "https://github.com/google/agera/commit/a633144bf6fda77d3f1de8c923e0f9b68363e113"
+    },
+    {
+      "sha": "bedf9caf2cb59ba6715312d0d68598a65e744f3a",
+      "message": "Tagged 1.2.0-beta2",
+      "author": null,
+      "committer": null,
+      "date": "2016-08-16T08:51:37+00:00",
+      "url": "https://github.com/google/agera/commit/bedf9caf2cb59ba6715312d0d68598a65e744f3a"
+    },
+    {
+      "sha": "6d425fb0c20c544a83d57dbab1cda664dc9ae5bd",
+      "message": "Changed DBColumn columns' value to be nullable (#101)\n\nPrior to this, the column does not support null value, leading us have\r\nto use NonNull column value, and in fact, we may need Nullable value in\r\nDB and the puts method of ContentValues support Nullable value, Maybe\r\nyou'll say emptyColumn can do it, but actually it's hard to use it. So\r\nI use Nullable instead of Nullable for the value argument. It will be\r\nconvenient.",
+      "author": "drakeet",
+      "committer": null,
+      "date": "2016-08-16T08:44:31+00:00",
+      "url": "https://github.com/google/agera/commit/6d425fb0c20c544a83d57dbab1cda664dc9ae5bd"
+    },
+    {
+      "sha": "f7b24a991a740cd4cefae388838ac38809897fae",
+      "message": "Reused function compiler instance per thread (#100)",
+      "author": null,
+      "committer": "web-flow",
+      "date": "2016-08-16T04:04:50+00:00",
+      "url": "https://github.com/google/agera/commit/f7b24a991a740cd4cefae388838ac38809897fae"
+    },
+    {
+      "sha": "d6736edeb5720036b44431925d7f10b45592da67",
+      "message": "Add configurable disposer for e.g. Closeable handling (#92)",
+      "author": "maxtroy",
+      "committer": null,
+      "date": "2016-08-16T03:50:30+00:00",
+      "url": "https://github.com/google/agera/commit/d6736edeb5720036b44431925d7f10b45592da67"
+    },
+    {
+      "sha": "4036f9880f34e80ca7d6feb2439ebfdb7fed43da",
+      "message": "Added support for more sql content values (#99)\n\nFixes #97",
+      "author": null,
+      "committer": "web-flow",
+      "date": "2016-08-14T13:52:30+00:00",
+      "url": "https://github.com/google/agera/commit/4036f9880f34e80ca7d6feb2439ebfdb7fed43da"
+    },
+    {
+      "sha": "98337c8823737776c15172a655eaa1449672e34b",
+      "message": "Added a few missing unit tests (#98)",
+      "author": null,
+      "committer": "web-flow",
+      "date": "2016-08-14T11:20:53+00:00",
+      "url": "https://github.com/google/agera/commit/98337c8823737776c15172a655eaa1449672e34b"
+    },
+    {
+      "sha": "14f962950d780421b3640fd13faac791ff111453",
+      "message": "Added basic IdentityMultimap unit tests (#96)",
+      "author": null,
+      "committer": "web-flow",
+      "date": "2016-08-14T03:59:37+00:00",
+      "url": "https://github.com/google/agera/commit/14f962950d780421b3640fd13faac791ff111453"
+    },
+    {
+      "sha": "ac38f82a004d2a6025108b20f4eb30fe231849fa",
+      "message": "Added missing final in AsyncUpdateDispatcher (#94)",
+      "author": null,
+      "committer": "web-flow",
+      "date": "2016-08-13T01:02:31+00:00",
+      "url": "https://github.com/google/agera/commit/ac38f82a004d2a6025108b20f4eb30fe231849fa"
+    },
+    {
+      "sha": "714df45e66a65c437bb639f67ad5a40676f12ee0",
+      "message": "Changed implementations of Observable to extend BaseObservable (#93)",
+      "author": null,
+      "committer": "web-flow",
+      "date": "2016-08-09T14:21:32+00:00",
+      "url": "https://github.com/google/agera/commit/714df45e66a65c437bb639f67ad5a40676f12ee0"
+    },
+    {
+      "sha": "e11702c177a65241220ca111699bdfae54ea3f30",
+      "message": "Changed gradle plugin version to 2.1.2 (#91)",
+      "author": null,
+      "committer": "web-flow",
+      "date": "2016-08-05T16:17:32+00:00",
+      "url": "https://github.com/google/agera/commit/e11702c177a65241220ca111699bdfae54ea3f30"
+    },
+    {
+      "sha": "ede53539d2697748e634bdd0e7b7981198bad5b1",
+      "message": "Updated sdk/support library version to 24 (#89)",
+      "author": null,
+      "committer": "web-flow",
+      "date": "2016-08-01T15:02:32+00:00",
+      "url": "https://github.com/google/agera/commit/ede53539d2697748e634bdd0e7b7981198bad5b1"
+    },
+    {
+      "sha": "846f2683463471fed99d4972e27d92babf9c60de",
+      "message": "Add 'attempt or continue' directive (#87)",
+      "author": "maxtroy",
+      "committer": null,
+      "date": "2016-07-31T23:08:49+00:00",
+      "url": "https://github.com/google/agera/commit/846f2683463471fed99d4972e27d92babf9c60de"
+    },
+    {
+      "sha": "bdccbe8ab509a13e347b4fa65629a963668334f0",
+      "message": "Changed bin version to 1.2.0-SNAPSHOT (#88)",
+      "author": null,
+      "committer": "web-flow",
+      "date": "2016-07-31T23:08:32+00:00",
+      "url": "https://github.com/google/agera/commit/bdccbe8ab509a13e347b4fa65629a963668334f0"
+    },
+    {
+      "sha": "5d0573ef79fb8b89c1f34736ddaad37253a8dd3f",
+      "message": "Tagged 1.1.0",
+      "author": null,
+      "committer": null,
+      "date": "2016-07-04T21:45:11+00:00",
+      "url": "https://github.com/google/agera/commit/5d0573ef79fb8b89c1f34736ddaad37253a8dd3f"
+    },
+    {
+      "sha": "b2138bbc0073d408873d3c135d7349d02652d1d9",
+      "message": "Added link to the Agera codelab",
+      "author": null,
+      "committer": null,
+      "date": "2016-07-04T21:41:28+00:00",
+      "url": "https://github.com/google/agera/commit/b2138bbc0073d408873d3c135d7349d02652d1d9"
+    },
+    {
+      "sha": "30dddf0f718ff24cdf892b22784f5029f2d83318",
+      "message": "Updated to latest support lib (#84)",
+      "author": null,
+      "committer": "web-flow",
+      "date": "2016-06-15T14:35:14+00:00",
+      "url": "https://github.com/google/agera/commit/30dddf0f718ff24cdf892b22784f5029f2d83318"
+    },
+    {
+      "sha": "6c6c54f03835d25f1b900dac9c4176a214cbb1d5",
+      "message": "Fixed a few static analysis warnings (#83)",
+      "author": null,
+      "committer": "web-flow",
+      "date": "2016-06-14T14:31:54+00:00",
+      "url": "https://github.com/google/agera/commit/6c6c54f03835d25f1b900dac9c4176a214cbb1d5"
+    },
+    {
+      "sha": "293c611fe1d16dbd2f85246d75fe52f07ab4d5c5",
+      "message": "Added link to retrofit adapter",
+      "author": null,
+      "committer": null,
+      "date": "2016-06-09T06:43:07+00:00",
+      "url": "https://github.com/google/agera/commit/293c611fe1d16dbd2f85246d75fe52f07ab4d5c5"
+    },
+    {
+      "sha": "9b21d1c94b55e15030f9bf771cb4ecffd7457667",
+      "message": "Added links to unofficial translations to README (#82)\n\nFixes #33\r\nFixes #81",
+      "author": null,
+      "committer": null,
+      "date": "2016-06-06T19:27:24+00:00",
+      "url": "https://github.com/google/agera/commit/9b21d1c94b55e15030f9bf771cb4ecffd7457667"
+    },
+    {
+      "sha": "c40c8fbcb7fd8a8f03d84a7f4563cd5ae9e5b69d",
+      "message": "Changed bin version to SNAPSHOT",
+      "author": null,
+      "committer": null,
+      "date": "2016-06-05T19:11:13+00:00",
+      "url": "https://github.com/google/agera/commit/c40c8fbcb7fd8a8f03d84a7f4563cd5ae9e5b69d"
+    },
+    {
+      "sha": "31f4c68d87236da642f568995de4956cb5ceb611",
+      "message": "Tagged 1.1.0-beta2",
+      "author": null,
+      "committer": null,
+      "date": "2016-06-05T18:54:06+00:00",
+      "url": "https://github.com/google/agera/commit/31f4c68d87236da642f568995de4956cb5ceb611"
+    },
+    {
+      "sha": "12c651ddf9e84d2f6ca9ea864f611e037445955f",
+      "message": "Removed storing of nonsense stack-trace in Result default failures (#79)",
+      "author": null,
+      "committer": null,
+      "date": "2016-06-04T13:54:02+00:00",
+      "url": "https://github.com/google/agera/commit/12c651ddf9e84d2f6ca9ea864f611e037445955f"
+    },
+    {
+      "sha": "eb8999e834ffec432bcad54bfeaaa77d080c2fc5",
+      "message": "Changed sort not to mutate input list (#78)",
+      "author": null,
+      "committer": null,
+      "date": "2016-06-04T13:25:38+00:00",
+      "url": "https://github.com/google/agera/commit/eb8999e834ffec432bcad54bfeaaa77d080c2fc5"
+    },
+    {
+      "sha": "8c0cb91f15d6d0d4ec83ad6cc707abe76a802866",
+      "message": "Fixed a bug causing low pass filter not to work (#74)",
+      "author": null,
+      "committer": null,
+      "date": "2016-06-04T06:19:34+00:00",
+      "url": "https://github.com/google/agera/commit/8c0cb91f15d6d0d4ec83ad6cc707abe76a802866"
+    },
+    {
+      "sha": "f9edc02371ac0655bba709a75c26ccac1574322d",
+      "message": "Changed Result#failure to return absent given the absent failure (#75)\n\nCan potentially happen when directly wrapping a throwable in .attemptX\r\n.orEnd (for instance .orEnd(Result::failure))",
+      "author": null,
+      "committer": null,
+      "date": "2016-06-04T06:00:13+00:00",
+      "url": "https://github.com/google/agera/commit/f9edc02371ac0655bba709a75c26ccac1574322d"
+    },
+    {
+      "sha": "b7c730f0f0269f0d5c22008217a9b8f3447645cc",
+      "message": "Changed bin version to SNAPSHOT (#77)",
+      "author": null,
+      "committer": null,
+      "date": "2016-06-04T05:59:36+00:00",
+      "url": "https://github.com/google/agera/commit/b7c730f0f0269f0d5c22008217a9b8f3447645cc"
+    },
+    {
+      "sha": "3cbb4d4565390aca5a992de332c5c129c7dedde5",
+      "message": "Tagged 1.1.0-beta1",
+      "author": null,
+      "committer": null,
+      "date": "2016-06-03T08:13:00+00:00",
+      "url": "https://github.com/google/agera/commit/3cbb4d4565390aca5a992de332c5c129c7dedde5"
+    },
+    {
+      "sha": "fdb834b548819ae2eca0b272bd78f4ee66ed6656",
+      "message": "Added clarifying comment in CompiledRepository maybeStartFlow",
+      "author": null,
+      "committer": null,
+      "date": "2016-06-03T08:03:03+00:00",
+      "url": "https://github.com/google/agera/commit/fdb834b548819ae2eca0b272bd78f4ee66ed6656"
+    },
+    {
+      "sha": "08b65cb7f935410b60760d7eccaf4ea01f77d77d",
+      "message": "Fixed restart racing condition in repo compiler (#73)",
+      "author": null,
+      "committer": null,
+      "date": "2016-06-02T16:06:35+00:00",
+      "url": "https://github.com/google/agera/commit/08b65cb7f935410b60760d7eccaf4ea01f77d77d"
+    },
+    {
+      "sha": "05d1f64533a66dd30a6a700fa5bc4a80e77ae052",
+      "message": "Update theme configuration to fix a compatible issue (#70). (#72)",
+      "author": "rayworks",
+      "committer": null,
+      "date": "2016-06-02T09:31:06+00:00",
+      "url": "https://github.com/google/agera/commit/05d1f64533a66dd30a6a700fa5bc4a80e77ae052"
+    },
+    {
+      "sha": "46db3cee8d04141d9ede41829976ce28381e20ca",
+      "message": "Fixed some problems in update scheduling (#69)",
+      "author": null,
+      "committer": null,
+      "date": "2016-06-01T15:22:32+00:00",
+      "url": "https://github.com/google/agera/commit/46db3cee8d04141d9ede41829976ce28381e20ca"
+    },
+    {
+      "sha": "b1f540360b166f3ba3f2accdb42f15f36b5ed71f",
+      "message": "Added repo adapter API doc clarification",
+      "author": null,
+      "committer": null,
+      "date": "2016-05-31T18:38:44+00:00",
+      "url": "https://github.com/google/agera/commit/b1f540360b166f3ba3f2accdb42f15f36b5ed71f"
+    },
+    {
+      "sha": "d397fe9f7262a67672fb40d8408fabd7a44bdb50",
+      "message": "Added whileVisible/whileActive to RepositoryAdapter (#67)",
+      "author": null,
+      "committer": null,
+      "date": "2016-05-31T16:00:35+00:00",
+      "url": "https://github.com/google/agera/commit/d397fe9f7262a67672fb40d8408fabd7a44bdb50"
+    },
+    {
+      "sha": "bde24d67de273bad85488f12a6802952f7fc7b0b",
+      "message": "Changed observable activated to be called immediately (#58)\n\nWhen adding an updatable observableActivated is now called immediately\r\nif the updatable is added from the same looper as the observable is\r\noperating on",
+      "author": null,
+      "committer": null,
+      "date": "2016-05-31T15:46:34+00:00",
+      "url": "https://github.com/google/agera/commit/bde24d67de273bad85488f12a6802952f7fc7b0b"
+    },
+    {
+      "sha": "8eb666c8e946bbb3c90b1f6ed539e69ba9d76924",
+      "message": "Removed unnecessary pendingUpdate update in BaseObservable (#68)",
+      "author": null,
+      "committer": null,
+      "date": "2016-05-31T15:20:25+00:00",
+      "url": "https://github.com/google/agera/commit/8eb666c8e946bbb3c90b1f6ed539e69ba9d76924"
+    },
+    {
+      "sha": "dd28d5528b6a72003134aae024bac3e45248b9aa",
+      "message": "Added sort and thenSort directives to FunctionCompiler (#66)\n\n* Added sort and thenSort directives to FunctionCompiler\r\n\r\nAlthough can use `morph (SortList<T> new)` to achieve the same\r\nfunction, but I think sort is a very common function, should not let\r\neach person alone to achieve a SortList Function. So I added the sort\r\ndirectives to make it more convenient.\r\n\r\n* Added some @NonNull/final and  checkNotNull for the sort directives\r\n\r\n* Added final to the apply method of SortFunction",
+      "author": "drakeet",
+      "committer": null,
+      "date": "2016-05-31T14:03:43+00:00",
+      "url": "https://github.com/google/agera/commit/dd28d5528b6a72003134aae024bac3e45248b9aa"
+    },
+    {
+      "sha": "6ef1fcb88bdfd357e2f0fe19adc8daa123796703",
+      "message": "Changed gradle files to minSdkVersion for each lib (#65)",
+      "author": null,
+      "committer": null,
+      "date": "2016-05-31T13:17:17+00:00",
+      "url": "https://github.com/google/agera/commit/6ef1fcb88bdfd357e2f0fe19adc8daa123796703"
+    },
+    {
+      "sha": "3b1697cf8a135a0d640dcc4e60791281249d8258",
+      "message": "Tidied up BaseObservable and improved performance (#59)\n\nChanged BaseObservable to use a private lock\r\nChanged BaseObservable to sendUpdate to read more easily\r\n\r\nUse a boolean and multimap to track update from/to observable/updatable\r\ninstead of using the much slower handler.hasMessage method\r\n\r\nAlso removed the check for myLooper() in sendUpdate that slows down\r\nupdates (especially from other threads). This makes an update execute\r\nfaster but one cycle later, instead of slower, but this cycle",
+      "author": null,
+      "committer": null,
+      "date": "2016-05-31T13:06:04+00:00",
+      "url": "https://github.com/google/agera/commit/3b1697cf8a135a0d640dcc4e60791281249d8258"
+    },
+    {
+      "sha": "b4842bd387626000288c179287a531a57a35117c",
+      "message": "Changed BaseObservable to throw NPE if adding/removing null updatable (#60)\n\nFixes #51",
+      "author": null,
+      "committer": null,
+      "date": "2016-05-29T12:10:51+00:00",
+      "url": "https://github.com/google/agera/commit/b4842bd387626000288c179287a531a57a35117c"
+    },
+    {
+      "sha": "5f7a7f3822553446f54bfd22f95feaab19a64cf0",
+      "message": "Improved performance on SimpleRepository (#57)\n\nExcluded the update from the lock around reference",
+      "author": null,
+      "committer": null,
+      "date": "2016-05-29T08:32:11+00:00",
+      "url": "https://github.com/google/agera/commit/5f7a7f3822553446f54bfd22f95feaab19a64cf0"
+    },
+    {
+      "sha": "bf6f1e26e452022a28ef0ce293b8db330f109c03",
+      "message": "Made a slight perf improvement of single repository (#55)\n\nRemoved checkNotNull but kept the behaviour of throwing\r\nNullPointerException",
+      "author": null,
+      "committer": null,
+      "date": "2016-05-29T08:10:28+00:00",
+      "url": "https://github.com/google/agera/commit/bf6f1e26e452022a28ef0ce293b8db330f109c03"
+    },
+    {
+      "sha": "34977ea92427dc456243640baa23bf2cd62a11f8",
+      "message": "Consolidated system observables (#53)",
+      "author": null,
+      "committer": null,
+      "date": "2016-05-26T17:44:55+00:00",
+      "url": "https://github.com/google/agera/commit/34977ea92427dc456243640baa23bf2cd62a11f8"
+    },
+    {
+      "sha": "5555880a4997cacc83fd9bbd8be8cd01d8d7cc77",
+      "message": "Added ability to bind to failures in Result (#54)",
+      "author": null,
+      "committer": null,
+      "date": "2016-05-26T12:40:54+00:00",
+      "url": "https://github.com/google/agera/commit/5555880a4997cacc83fd9bbd8be8cd01d8d7cc77"
+    },
+    {
+      "sha": "45df37bbf4dbc7fa1a4f673da47e283ce2979183",
+      "message": "Added databinding extension library (#50)",
+      "author": null,
+      "committer": null,
+      "date": "2016-05-26T07:25:00+00:00",
+      "url": "https://github.com/google/agera/commit/45df37bbf4dbc7fa1a4f673da47e283ce2979183"
+    },
+    {
+      "sha": "45b1c1bb19fbf65f744f5ee1c36028ae83adcf87",
+      "message": "Added RepositoryPresenter compiler (#45)",
+      "author": null,
+      "committer": null,
+      "date": "2016-05-26T06:08:28+00:00",
+      "url": "https://github.com/google/agera/commit/45b1c1bb19fbf65f744f5ee1c36028ae83adcf87"
+    },
+    {
+      "sha": "5e518b7b05f9e7a34a314945f68deff7b2c3e334",
+      "message": "Collapsed testapp with retrolambda",
+      "author": null,
+      "committer": null,
+      "date": "2016-05-19T17:52:56+00:00",
+      "url": "https://github.com/google/agera/commit/5e518b7b05f9e7a34a314945f68deff7b2c3e334"
+    },
+    {
+      "sha": "42c7440a3851c594d19316f45f45b3c21a2d0ece",
+      "message": "Added a few more corner case tests to core",
+      "author": null,
+      "committer": null,
+      "date": "2016-05-15T10:31:42+00:00",
+      "url": "https://github.com/google/agera/commit/42c7440a3851c594d19316f45f45b3c21a2d0ece"
+    },
+    {
+      "sha": "46bba7a8c0d8aaff88941030386ede1f66c49290",
+      "message": "Added test of illegal add/remove from non looper thread",
+      "author": null,
+      "committer": null,
+      "date": "2016-05-15T09:12:26+00:00",
+      "url": "https://github.com/google/agera/commit/46bba7a8c0d8aaff88941030386ede1f66c49290"
+    },
+    {
+      "sha": "e02dae6a9474d323fc52b5b3e3472ec125b3c221",
+      "message": "Added missing tests to (non)absent send result methods",
+      "author": null,
+      "committer": null,
+      "date": "2016-05-15T07:18:44+00:00",
+      "url": "https://github.com/google/agera/commit/e02dae6a9474d323fc52b5b3e3472ec125b3c221"
+    },
+    {
+      "sha": "5182f91a1b5ffae62c5fe21ff97975012e69f638",
+      "message": "Added func compiler unit tests",
+      "author": null,
+      "committer": null,
+      "date": "2016-05-15T07:33:14+00:00",
+      "url": "https://github.com/google/agera/commit/5182f91a1b5ffae62c5fe21ff97975012e69f638"
+    },
+    {
+      "sha": "478d09eefdb499d177f59f4efc512d8d22f533f0",
+      "message": "Added another network unit test",
+      "author": null,
+      "committer": null,
+      "date": "2016-05-14T21:25:58+00:00",
+      "url": "https://github.com/google/agera/commit/478d09eefdb499d177f59f4efc512d8d22f533f0"
+    },
+    {
+      "sha": "34c6c31de0887d471a8077896a9608a7555bace6",
+      "message": "Added some additional unit tests",
+      "author": null,
+      "committer": null,
+      "date": "2016-05-14T20:53:52+00:00",
+      "url": "https://github.com/google/agera/commit/34c6c31de0887d471a8077896a9608a7555bace6"
+    },
+    {
+      "sha": "bbf914627a36ff5b61828ae8842adf4d3309c109",
+      "message": "Added sql request compiler tests",
+      "author": null,
+      "committer": null,
+      "date": "2016-05-14T17:40:32+00:00",
+      "url": "https://github.com/google/agera/commit/bbf914627a36ff5b61828ae8842adf4d3309c109"
+    },
+    {
+      "sha": "37a5eb9630ab9a943ac16e0b9fc3ad30135ac3dc",
+      "message": "Replaced manual equals tests with equalsverifier",
+      "author": null,
+      "committer": null,
+      "date": "2016-05-14T15:38:57+00:00",
+      "url": "https://github.com/google/agera/commit/37a5eb9630ab9a943ac16e0b9fc3ad30135ac3dc"
+    },
+    {
+      "sha": "3da00fb57b2edc18396f0b664a6497a056d622a1",
+      "message": "Added more HttpRequest unit tests",
+      "author": null,
+      "committer": null,
+      "date": "2016-05-14T15:18:28+00:00",
+      "url": "https://github.com/google/agera/commit/3da00fb57b2edc18396f0b664a6497a056d622a1"
+    },
+    {
+      "sha": "0ce8ba2e606daea348688c5eb95aa90e9ee1b821",
+      "message": "Added unit testing of rvadapter",
+      "author": null,
+      "committer": null,
+      "date": "2016-05-14T14:32:23+00:00",
+      "url": "https://github.com/google/agera/commit/0ce8ba2e606daea348688c5eb95aa90e9ee1b821"
+    },
+    {
+      "sha": "f134b039084356195c1bb81bac433daa85fb9ae5",
+      "message": "Added support for sqlite conflict algorithms (#48)\n\nFixes #43",
+      "author": null,
+      "committer": null,
+      "date": "2016-05-13T12:57:26+00:00",
+      "url": "https://github.com/google/agera/commit/f134b039084356195c1bb81bac433daa85fb9ae5"
+    },
+    {
+      "sha": "4cc0c1524c942a39e2a01bb8b64ba9b81512748e",
+      "message": "Added .ifFailed(Non)AbsentSendTo to Result (#47)\n\nMost commonly absent is simply a value that hasn’t arrive yet. For\r\nerror handling it’s useful to easily be able to filter out these errors. Also, similarly absent can be filtered out.",
+      "author": null,
+      "committer": null,
+      "date": "2016-05-13T11:01:06+00:00",
+      "url": "https://github.com/google/agera/commit/4cc0c1524c942a39e2a01bb8b64ba9b81512748e"
+    },
+    {
+      "sha": "1f5fb99829206204117578cc5c0377d276fcaeea",
+      "message": "Added coverage badge",
+      "author": null,
+      "committer": null,
+      "date": "2016-05-13T09:56:25+00:00",
+      "url": "https://github.com/google/agera/commit/1f5fb99829206204117578cc5c0377d276fcaeea"
+    },
+    {
+      "sha": "b3654b251e792c109b688dc8cf889ac6e89e83bd",
+      "message": "Added travis cache",
+      "author": null,
+      "committer": null,
+      "date": "2016-05-13T09:54:41+00:00",
+      "url": "https://github.com/google/agera/commit/b3654b251e792c109b688dc8cf889ac6e89e83bd"
+    },
+    {
+      "sha": "9ad65c7e0147204575c33d4596b870b32f2b6aae",
+      "message": "Adding codecov support to travis",
+      "author": null,
+      "committer": null,
+      "date": "2016-05-13T09:41:40+00:00",
+      "url": "https://github.com/google/agera/commit/9ad65c7e0147204575c33d4596b870b32f2b6aae"
+    },
+    {
+      "sha": "994f5f9b451efbee0d08e307c657e8c5d22cc364",
+      "message": "Changed travis conf. to use jdk8",
+      "author": null,
+      "committer": null,
+      "date": "2016-05-13T05:47:09+00:00",
+      "url": "https://github.com/google/agera/commit/994f5f9b451efbee0d08e307c657e8c5d22cc364"
+    },
+    {
+      "sha": "7508bf750ee71a997c3606016a84bece893a2362",
+      "message": "Added bintray upload plugin",
+      "author": null,
+      "committer": null,
+      "date": "2016-05-08T09:30:05+00:00",
+      "url": "https://github.com/google/agera/commit/7508bf750ee71a997c3606016a84bece893a2362"
+    },
+    {
+      "sha": "30b98a19ec0c0f775489e9a03be8ff1d89ae9a77",
+      "message": "Added missing nonnull/finals",
+      "author": null,
+      "committer": null,
+      "date": "2016-05-12T18:54:04+00:00",
+      "url": "https://github.com/google/agera/commit/30b98a19ec0c0f775489e9a03be8ff1d89ae9a77"
+    },
+    {
+      "sha": "b541a376c917e4e0df7a8b9e95ea5b9cf39aa261",
+      "message": "Added headers missing from extracted inner classes",
+      "author": null,
+      "committer": null,
+      "date": "2016-05-08T16:07:30+00:00",
+      "url": "https://github.com/google/agera/commit/b541a376c917e4e0df7a8b9e95ea5b9cf39aa261"
+    },
+    {
+      "sha": "4711c2fff23254389b8486cb81c60dfb918f6d2c",
+      "message": "Extracted inner classes from test app activity",
+      "author": null,
+      "committer": null,
+      "date": "2016-05-08T15:39:38+00:00",
+      "url": "https://github.com/google/agera/commit/4711c2fff23254389b8486cb81c60dfb918f6d2c"
+    },
+    {
+      "sha": "ae33552bd96e23f11e7595fdac79dbd121246349",
+      "message": "Removed penaltyDeath from test app\n\nTo make life easier for potential Huawei users of the test app",
+      "author": null,
+      "committer": null,
+      "date": "2016-05-08T12:33:31+00:00",
+      "url": "https://github.com/google/agera/commit/ae33552bd96e23f11e7595fdac79dbd121246349"
+    },
+    {
+      "sha": "46c89215fd15681833b8c7908b691a2b48ab254f",
+      "message": "Added more observable tests\n\nTesting:\nDeduping of updates within loop\nKeep observables activated on quick reactivation",
+      "author": null,
+      "committer": null,
+      "date": "2016-05-07T22:19:40+00:00",
+      "url": "https://github.com/google/agera/commit/46c89215fd15681833b8c7908b691a2b48ab254f"
+    },
+    {
+      "sha": "1059462228c2b9701e2ff48110592bfc90db1ae0",
+      "message": "Tidied up unit tests",
+      "author": null,
+      "committer": null,
+      "date": "2016-05-07T20:23:47+00:00",
+      "url": "https://github.com/google/agera/commit/1059462228c2b9701e2ff48110592bfc90db1ae0"
+    },
+    {
+      "sha": "8d79f169f3ddd89e13106f86d5f1a19aa55256b2",
+      "message": "Exposed onViewRecycled to RepositoryPresenter",
+      "author": null,
+      "committer": null,
+      "date": "2016-05-07T17:49:20+00:00",
+      "url": "https://github.com/google/agera/commit/8d79f169f3ddd89e13106f86d5f1a19aa55256b2"
+    },
+    {
+      "sha": "ebe9c5745d49d8861d2b4160ae455b8f163c02e5",
+      "message": "Tidied up RepositoryAdapter",
+      "author": null,
+      "committer": null,
+      "date": "2016-05-02T11:03:33+00:00",
+      "url": "https://github.com/google/agera/commit/ebe9c5745d49d8861d2b4160ae455b8f163c02e5"
+    },
+    {
+      "sha": "a8b1523fb1584c1ce31e594181f84d5e01ce7f8d",
+      "message": "update gradle version from 2.1.0-rc1 to 2.1.0",
+      "author": "chthai64",
+      "committer": "chthai64",
+      "date": "2016-05-06T17:44:03+00:00",
+      "url": "https://github.com/google/agera/commit/a8b1523fb1584c1ce31e594181f84d5e01ce7f8d"
+    },
+    {
+      "sha": "a0a8d2193f82ead3d47c705c1505e50aeece56d9",
+      "message": "Pulled Common.WorkerHandler to package level\n\nFixes #41",
+      "author": null,
+      "committer": null,
+      "date": "2016-05-03T07:22:23+00:00",
+      "url": "https://github.com/google/agera/commit/a0a8d2193f82ead3d47c705c1505e50aeece56d9"
+    },
+    {
+      "sha": "78326e2de34e238bfa12ccc66f32f0555597ab29",
+      "message": "Minor gradle file restructuring",
+      "author": null,
+      "committer": null,
+      "date": "2016-05-01T07:40:35+00:00",
+      "url": "https://github.com/google/agera/commit/78326e2de34e238bfa12ccc66f32f0555597ab29"
+    },
+    {
+      "sha": "8b2798c7a17515b611977a2d5946a3e69889c51f",
+      "message": "Added a function that wrap a Throwable in a Result\n\nWhen ending an attemptXYZ operation with .orSkip the failure is not\nstored in the repository (as is the intention). To route the failure\nback into a repository of Result .orEnd needs to be used, and the\nThrowable needs to be wrapped in a Result. This function does exactly\nthat.",
+      "author": null,
+      "committer": null,
+      "date": "2016-04-30T19:11:13+00:00",
+      "url": "https://github.com/google/agera/commit/8b2798c7a17515b611977a2d5946a3e69889c51f"
+    },
+    {
+      "sha": "af3729ae891ab1775b64bbc31181a9c3a760d5ca",
+      "message": "Added missing Repository bindWith unit test\n\nAlso bumped coverage of Result",
+      "author": null,
+      "committer": null,
+      "date": "2016-04-30T22:28:59+00:00",
+      "url": "https://github.com/google/agera/commit/af3729ae891ab1775b64bbc31181a9c3a760d5ca"
+    },
+    {
+      "sha": "d7214d07e0aeb5e17fd8986e107394e1f898525e",
+      "message": "Tidied up some unused test code",
+      "author": null,
+      "committer": null,
+      "date": "2016-04-30T21:48:14+00:00",
+      "url": "https://github.com/google/agera/commit/d7214d07e0aeb5e17fd8986e107394e1f898525e"
+    },
+    {
+      "sha": "46e1505773869a377c2404031ead8bc513fa7f8d",
+      "message": "Changed BaseObservable to survive rotation\n\nIf LAST_REMOVED is sent when FIRST_ADDED is queued, both are instead\nremoved. Re-activating a repository within the same loop have no value\nand in this way a global repository can survive device rotation.",
+      "author": null,
+      "committer": null,
+      "date": "2016-04-30T16:03:27+00:00",
+      "url": "https://github.com/google/agera/commit/46e1505773869a377c2404031ead8bc513fa7f8d"
+    },
+    {
+      "sha": "92bdae9cee540c6ca151c558515eec07c1bdcb62",
+      "message": "Revert \"Changed WorkerHandler to make Observables survive rotation\"\n\nThis reverts commit 459cb702e686c0e013458059672048ba4c694953.",
+      "author": null,
+      "committer": null,
+      "date": "2016-04-30T17:56:45+00:00",
+      "url": "https://github.com/google/agera/commit/92bdae9cee540c6ca151c558515eec07c1bdcb62"
+    },
+    {
+      "sha": "459cb702e686c0e013458059672048ba4c694953",
+      "message": "Changed WorkerHandler to make Observables survive rotation\n\nIf LAST_REMOVED is queued when FIRST_ADDED is processed, do nothing.\nIf FIRST_ADDED is queued when LAST_REMOVED is processed, do nothing.",
+      "author": null,
+      "committer": null,
+      "date": "2016-04-30T16:03:27+00:00",
+      "url": "https://github.com/google/agera/commit/459cb702e686c0e013458059672048ba4c694953"
+    },
+    {
+      "sha": "0a315456685a4a45e55dfa345799d76c27a0048d",
+      "message": "Changed version to 1.1.0-SNAPSHOT\n\nMaster will be used for 1.1.0 features\n1.0.0 fixes (including the pending 1.0.0) to be done on the 1.0.x branch\n\nVersioning scheme as follows;\nMajor version for compatibility break (prey we never need it)\nMinor version for new features\nIncremental version for bug fixes",
+      "author": null,
+      "committer": null,
+      "date": "2016-04-30T06:27:43+00:00",
+      "url": "https://github.com/google/agera/commit/0a315456685a4a45e55dfa345799d76c27a0048d"
+    },
+    {
+      "sha": "f351f42c42eb2a16b6f0b27632b15515b49aef4f",
+      "message": "update gradle plugin to 2.1.0",
+      "author": "bxbxbai",
+      "committer": "bxbxbai",
+      "date": "2016-04-29T06:18:41+00:00",
+      "url": "https://github.com/google/agera/commit/f351f42c42eb2a16b6f0b27632b15515b49aef4f"
+    },
+    {
+      "sha": "116d4aa914722fe150820b5dbc0483b417a9a2b8",
+      "message": "Changed logo to raw content source",
+      "author": null,
+      "committer": null,
+      "date": "2016-04-24T10:27:00+00:00",
+      "url": "https://github.com/google/agera/commit/116d4aa914722fe150820b5dbc0483b417a9a2b8"
+    },
+    {
+      "sha": "dffaace356399929aef20fa87a6b2bad91dd6c65",
+      "message": "Changed version to 1.0.0-SNAPSHOT",
+      "author": null,
+      "committer": null,
+      "date": "2016-04-24T09:55:22+00:00",
+      "url": "https://github.com/google/agera/commit/dffaace356399929aef20fa87a6b2bad91dd6c65"
+    },
+    {
+      "sha": "3570c4167388fcd7b70bfb25e098b96cefca6db7",
+      "message": "Bumped version to rc2",
+      "author": null,
+      "committer": null,
+      "date": "2016-04-24T09:15:44+00:00",
+      "url": "https://github.com/google/agera/commit/3570c4167388fcd7b70bfb25e098b96cefca6db7"
+    },
+    {
+      "sha": "ae73aa176981096a17fd9efbd5a3f994ff48830c",
+      "message": "Revert \"Turned on no longer flaky concurrency interrupt test\"\n\nThis reverts commit 77fee57c2b5f8d6cab41a8103dc8d2c34f0f6cfa.",
+      "author": null,
+      "committer": null,
+      "date": "2016-04-24T08:17:39+00:00",
+      "url": "https://github.com/google/agera/commit/ae73aa176981096a17fd9efbd5a3f994ff48830c"
+    },
+    {
+      "sha": "77fee57c2b5f8d6cab41a8103dc8d2c34f0f6cfa",
+      "message": "Turned on no longer flaky concurrency interrupt test",
+      "author": null,
+      "committer": null,
+      "date": "2016-04-24T07:56:45+00:00",
+      "url": "https://github.com/google/agera/commit/77fee57c2b5f8d6cab41a8103dc8d2c34f0f6cfa"
+    },
+    {
+      "sha": "0749198b3a81b9845a52cc1f245945eaf99e91eb",
+      "message": "Bumped external dependencies",
+      "author": null,
+      "committer": null,
+      "date": "2016-04-23T13:24:28+00:00",
+      "url": "https://github.com/google/agera/commit/0749198b3a81b9845a52cc1f245945eaf99e91eb"
+    },
+    {
+      "sha": "f2d0ad71031c4ab4b0af4ee956fa36a6e7f63f22",
+      "message": "Optimised imports",
+      "author": null,
+      "committer": null,
+      "date": "2016-04-23T12:48:12+00:00",
+      "url": "https://github.com/google/agera/commit/f2d0ad71031c4ab4b0af4ee956fa36a6e7f63f22"
+    },
+    {
+      "sha": "6efcdb17aa6a1c4dc0dc47821554598b86a936e1",
+      "message": "Disabled flaky thread interrupt test",
+      "author": null,
+      "committer": null,
+      "date": "2016-04-21T21:14:37+00:00",
+      "url": "https://github.com/google/agera/commit/6efcdb17aa6a1c4dc0dc47821554598b86a936e1"
+    },
+    {
+      "sha": "e0313d4b82413bd39b6a6c763a0d3abaa24f824b",
+      "message": "Improved performance by reducing redundant updates\n\nResolves #31",
+      "author": null,
+      "committer": null,
+      "date": "2016-04-21T19:21:30+00:00",
+      "url": "https://github.com/google/agera/commit/e0313d4b82413bd39b6a6c763a0d3abaa24f824b"
+    },
+    {
+      "sha": "424282a62bf39c725fa3cefe55ff903be48f657b",
+      "message": "Added travis build config",
+      "author": null,
+      "committer": null,
+      "date": "2016-04-21T07:33:45+00:00",
+      "url": "https://github.com/google/agera/commit/424282a62bf39c725fa3cefe55ff903be48f657b"
+    },
+    {
+      "sha": "ebee157c0606cbb0e09041212ecbc9bff40426c0",
+      "message": "Added gradle wrapper",
+      "author": null,
+      "committer": null,
+      "date": "2016-04-20T19:53:24+00:00",
+      "url": "https://github.com/google/agera/commit/ebee157c0606cbb0e09041212ecbc9bff40426c0"
+    },
+    {
+      "sha": "f51967a6ffee5a14c5af956b89257d4ff6048424",
+      "message": "Change the default charset of HTTP responses to UTF-8.\n\nIt's the right thing to do.\nhttps://googleblog.blogspot.ch/2012/02/unicode-over-60-percent-of-web.html",
+      "author": "squarejesse",
+      "committer": null,
+      "date": "2016-04-19T17:33:22+00:00",
+      "url": "https://github.com/google/agera/commit/f51967a6ffee5a14c5af956b89257d4ff6048424"
+    },
+    {
+      "sha": "3fb3755d823f61029553aecd07aba70942b8f191",
+      "message": "Changed version to 1.0.0-SNAPSHOT",
+      "author": null,
+      "committer": null,
+      "date": "2016-04-20T09:36:16+00:00",
+      "url": "https://github.com/google/agera/commit/3fb3755d823f61029553aecd07aba70942b8f191"
+    },
+    {
+      "sha": "d78d124177f745f8e2faa0a9a78340994e6bb075",
+      "message": "Add RxJava issue to README",
+      "author": "JoseAlcerreca",
+      "committer": "JoseAlcerreca",
+      "date": "2016-04-19T18:57:34+00:00",
+      "url": "https://github.com/google/agera/commit/d78d124177f745f8e2faa0a9a78340994e6bb075"
+    },
+    {
+      "sha": "c648301e6e219c3673ef2c4180a4e3d202710523",
+      "message": "Added agera",
+      "author": "wrkben",
+      "committer": null,
+      "date": "2015-07-28T13:14:45+00:00",
+      "url": "https://github.com/google/agera/commit/c648301e6e219c3673ef2c4180a4e3d202710523"
+    }
+  ],
+  "contributors": [
+    {
+      "login": "maxtroy",
+      "contributions": 4,
+      "profile_url": "https://github.com/maxtroy"
+    },
+    {
+      "login": "drakeet",
+      "contributions": 2,
+      "profile_url": "https://github.com/drakeet"
+    },
+    {
+      "login": "gardell",
+      "contributions": 1,
+      "profile_url": "https://github.com/gardell"
+    },
+    {
+      "login": "JoseAlcerreca",
+      "contributions": 1,
+      "profile_url": "https://github.com/JoseAlcerreca"
+    },
+    {
+      "login": "kushalsharma",
+      "contributions": 1,
+      "profile_url": "https://github.com/kushalsharma"
+    },
+    {
+      "login": "wrkben",
+      "contributions": 1,
+      "profile_url": "https://github.com/wrkben"
+    },
+    {
+      "login": "bxbxbai",
+      "contributions": 1,
+      "profile_url": "https://github.com/bxbxbai"
+    },
+    {
+      "login": "chthai64",
+      "contributions": 1,
+      "profile_url": "https://github.com/chthai64"
+    },
+    {
+      "login": "squarejesse",
+      "contributions": 1,
+      "profile_url": "https://github.com/squarejesse"
+    },
+    {
+      "login": "rayworks",
+      "contributions": 1,
+      "profile_url": "https://github.com/rayworks"
+    }
+  ],
+  "collaborators": [],
+  "org_members": []
+}

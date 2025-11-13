@@ -1,0 +1,1330 @@
+[
+  {
+    "sha": "c0d2f624c09dc18e709e37c2ad90c039a4eb72a2",
+    "message": "Release 20250625",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2025-06-26T01:05:47+00:00",
+    "url": "https://github.com/openai/whisper/commit/c0d2f624c09dc18e709e37c2ad90c039a4eb72a2"
+  },
+  {
+    "sha": "db7fbc75fe2369780cdcaf7c7ada2a684c47ed16",
+    "message": "Release 20250625",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2025-06-26T01:02:39+00:00",
+    "url": "https://github.com/openai/whisper/commit/db7fbc75fe2369780cdcaf7c7ada2a684c47ed16"
+  },
+  {
+    "sha": "31243bad24cc746f07d4c8bfdd2d974872cb1803",
+    "message": "Release 20250625",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2025-06-26T01:00:48+00:00",
+    "url": "https://github.com/openai/whisper/commit/31243bad24cc746f07d4c8bfdd2d974872cb1803"
+  },
+  {
+    "sha": "1f8fc975d3f679035f55d9838158ab688e39a82e",
+    "message": "Fix: Update torch.load to use weights_only=True to prevent security w… (#2451)\n\n* Fix: Update torch.load to use weights_only=True to prevent security warning\n\n* Update __init__.py\n\n* Update __init__.py\n\n---------\n\nCo-authored-by: Jong Wook Kim <jongwook@openai.com>",
+    "author": "yaslack",
+    "committer": "web-flow",
+    "date": "2025-06-26T00:54:30+00:00",
+    "url": "https://github.com/openai/whisper/commit/1f8fc975d3f679035f55d9838158ab688e39a82e"
+  },
+  {
+    "sha": "679ae1d14167541384b4e732f80847e1c5095b19",
+    "message": "Fix: Ensure DTW cost tensor is on the same device as input tensor (#2561)\n\nCo-authored-by: Jong Wook Kim <jongwook@openai.com>",
+    "author": "nmharmon8",
+    "committer": "web-flow",
+    "date": "2025-06-26T00:42:09+00:00",
+    "url": "https://github.com/openai/whisper/commit/679ae1d14167541384b4e732f80847e1c5095b19"
+  },
+  {
+    "sha": "f50c4f264e072d17da320fb7266ef55f791fcc35",
+    "message": "docs: updated README to specify translation model limitation (#2547)\n\nUpdated README given info from https://github.com/openai/whisper/discussions/2483",
+    "author": "engnadeau",
+    "committer": "web-flow",
+    "date": "2025-06-26T00:03:47+00:00",
+    "url": "https://github.com/openai/whisper/commit/f50c4f264e072d17da320fb7266ef55f791fcc35"
+  },
+  {
+    "sha": "86899243e9fd1047a04a0e3991ef4b239c639d56",
+    "message": "Fixed triton kernel update to support latest triton versions (#2588)\n\n* Update triton kernel using _unsafe_update_src\n\n* support old triton versions\n\n* refactored changes to update triton kernel only once\n\n* Update triton_ops.py\n\n---------\n\nCo-authored-by: Jong Wook Kim <jongwook@openai.com>\nCo-authored-by: Jong Wook Kim <ilikekjw@gmail.com>",
+    "author": "ExtReMLapin",
+    "committer": "web-flow",
+    "date": "2025-06-26T00:02:54+00:00",
+    "url": "https://github.com/openai/whisper/commit/86899243e9fd1047a04a0e3991ef4b239c639d56"
+  },
+  {
+    "sha": "5dff4db81ac1d9d1b08a4904c2e9f1b560d3d932",
+    "message": "Fix: GitHub display errors for Jupyter notebooks (#2589)\n\n* Update LibriSpeech.ipynb\n\nUpdate LibriSpeech.ipynb\n\n* Update Multilingual_ASR.ipynb",
+    "author": "Learpcs",
+    "committer": "web-flow",
+    "date": "2025-06-25T23:55:15+00:00",
+    "url": "https://github.com/openai/whisper/commit/5dff4db81ac1d9d1b08a4904c2e9f1b560d3d932"
+  },
+  {
+    "sha": "dd985ac4b90cafeef8712f2998d62c59c3e62d22",
+    "message": "Bump the github-actions group with 3 updates (#2592)\n\nBumps the github-actions group with 3 updates: [actions/checkout](https://github.com/actions/checkout), [actions/setup-python](https://github.com/actions/setup-python) and [softprops/action-gh-release](https://github.com/softprops/action-gh-release).\n\n\nUpdates `actions/checkout` from 3 to 4\n- [Release notes](https://github.com/actions/checkout/releases)\n- [Changelog](https://github.com/actions/checkout/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/actions/checkout/compare/v3...v4)\n\nUpdates `actions/setup-python` from 4 to 5\n- [Release notes](https://github.com/actions/setup-python/releases)\n- [Commits](https://github.com/actions/setup-python/compare/v4...v5)\n\nUpdates `softprops/action-gh-release` from 1 to 2\n- [Release notes](https://github.com/softprops/action-gh-release/releases)\n- [Changelog](https://github.com/softprops/action-gh-release/blob/master/CHANGELOG.md)\n- [Commits](https://github.com/softprops/action-gh-release/compare/v1...v2)\n\n---\nupdated-dependencies:\n- dependency-name: actions/checkout\n  dependency-version: '4'\n  dependency-type: direct:production\n  update-type: version-update:semver-major\n  dependency-group: github-actions\n- dependency-name: actions/setup-python\n  dependency-version: '5'\n  dependency-type: direct:production\n  update-type: version-update:semver-major\n  dependency-group: github-actions\n- dependency-name: softprops/action-gh-release\n  dependency-version: '2'\n  dependency-type: direct:production\n  update-type: version-update:semver-major\n  dependency-group: github-actions\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-05-13T18:22:31+00:00",
+    "url": "https://github.com/openai/whisper/commit/dd985ac4b90cafeef8712f2998d62c59c3e62d22"
+  },
+  {
+    "sha": "e1e6aa60ff9d37dffec788af1380680cc7534365",
+    "message": "Keep GitHub Actions up to date with GitHub's Dependabot (#2486)\n\nAutomates the creation of pull requests like\r\n* #2430 \r\n\r\n* [Keeping your actions up to date with Dependabot](https://docs.github.com/en/code-security/dependabot/working-with-dependabot/keeping-your-actions-up-to-date-with-dependabot)\r\n* [Configuration options for the dependabot.yml file - package-ecosystem](https://docs.github.com/en/code-security/dependabot/dependabot-version-updates/configuration-options-for-the-dependabot.yml-file#package-ecosystem)",
+    "author": "cclauss",
+    "committer": "web-flow",
+    "date": "2025-05-13T18:10:43+00:00",
+    "url": "https://github.com/openai/whisper/commit/e1e6aa60ff9d37dffec788af1380680cc7534365"
+  },
+  {
+    "sha": "e6a5fc0ff03b40e420f83526d20ee2d29ebff4de",
+    "message": "pre-commit: Upgrade black v25.1.0 and isort v6.0.0 (#2514)",
+    "author": "cclauss",
+    "committer": "web-flow",
+    "date": "2025-05-13T16:43:34+00:00",
+    "url": "https://github.com/openai/whisper/commit/e6a5fc0ff03b40e420f83526d20ee2d29ebff4de"
+  },
+  {
+    "sha": "13907bed90989951b41ecb4448a258cd834ffbc6",
+    "message": "GitHub Actions: Add Python 3.13 to the testing (#2487)\n\n* GitHub Actions: Add Python 3.13 to the testing\n\n* GitHub Actions: Add Python 3.13 to the testing\n\n* numba==0.61.0rc2; python_version=='3.13'\n\n* triton>=2; python_version<'3.13'\n\n* fail-fast: false\n\n* Numba v0.61.0 is released\n\nhttps://github.com/numba/numba/releases\n\n* Update pyproject.toml",
+    "author": "cclauss",
+    "committer": "web-flow",
+    "date": "2025-05-13T04:10:40+00:00",
+    "url": "https://github.com/openai/whisper/commit/13907bed90989951b41ecb4448a258cd834ffbc6"
+  },
+  {
+    "sha": "517a43ecd132a2089d85f4ebc044728a71d49f6e",
+    "message": "Update python-publish.yml\n\nusing `-m build --sdist` instead of `setup.py sdist`",
+    "author": "jongwook",
+    "committer": "web-flow",
+    "date": "2025-01-04T20:56:16+00:00",
+    "url": "https://github.com/openai/whisper/commit/517a43ecd132a2089d85f4ebc044728a71d49f6e"
+  },
+  {
+    "sha": "dd4d010d2c585bc70aeddd166cd3e26b0bb62f31",
+    "message": "PEP 621: Migrate from setup.py to pyproject.toml (#2435)",
+    "author": "cclauss",
+    "committer": "web-flow",
+    "date": "2025-01-04T09:38:35+00:00",
+    "url": "https://github.com/openai/whisper/commit/dd4d010d2c585bc70aeddd166cd3e26b0bb62f31"
+  },
+  {
+    "sha": "26a7cacc83c2cfbbf743022da8331b29702ceedc",
+    "message": "pre-commit autoupdate && pre-commit run --all-files (#2484)\n\n* pre-commit autoupdate && pre-commit run --all-files\r\n\r\n* Black formatter needs a current version of Python",
+    "author": "cclauss",
+    "committer": "web-flow",
+    "date": "2025-01-04T09:02:18+00:00",
+    "url": "https://github.com/openai/whisper/commit/26a7cacc83c2cfbbf743022da8331b29702ceedc"
+  },
+  {
+    "sha": "6c1d8f1ea10b85ec0a0ed584edb5ad9c8efc3195",
+    "message": "Upgrade GitHub Actions (#2430)",
+    "author": "cclauss",
+    "committer": "web-flow",
+    "date": "2025-01-04T08:47:12+00:00",
+    "url": "https://github.com/openai/whisper/commit/6c1d8f1ea10b85ec0a0ed584edb5ad9c8efc3195"
+  },
+  {
+    "sha": "90db0de1896c23cbfaf0c58bc2d30665f709f170",
+    "message": "Bugfix: Illogical \"Avoid computing higher temperatures on no_speech\" (#1903)\n\n* Bugfix: Illogical \"Avoid computing higher temperatures on no_speech\"\r\n\r\nBugfix for https://github.com/openai/whisper/pull/1279\r\n\r\nIt's \"silence\" when decoding has failed due to `compression_ratio_threshold` too, when further down the code it's not \"silence\" anymore.\r\n\r\n\"Silence\" should be only when decoding has failed due to `logprob_threshold`.\r\n\r\nLike described there:\r\nhttps://github.com/openai/whisper/blob/8bc8860694949db53c42ba47ddc23786c2e02a8b/whisper/transcribe.py#L421\r\n\r\nAnd in code there:\r\nhttps://github.com/openai/whisper/blob/8bc8860694949db53c42ba47ddc23786c2e02a8b/whisper/transcribe.py#L243-L251\r\n\r\n* Fix if \"logprob_threshold=None\"\r\n\r\n---------\r\n\r\nCo-authored-by: Jong Wook Kim <jongwook@openai.com>",
+    "author": "Purfview",
+    "committer": "web-flow",
+    "date": "2024-12-01T05:47:01+00:00",
+    "url": "https://github.com/openai/whisper/commit/90db0de1896c23cbfaf0c58bc2d30665f709f170"
+  },
+  {
+    "sha": "fc5ded7d9045c693692f13853857c3f8baea3a7b",
+    "message": "Updating README and doc strings to reflect that n_mels can now be 128 (#2049)",
+    "author": "lvaughn",
+    "committer": "web-flow",
+    "date": "2024-11-26T17:37:01+00:00",
+    "url": "https://github.com/openai/whisper/commit/fc5ded7d9045c693692f13853857c3f8baea3a7b"
+  },
+  {
+    "sha": "173ff7dd1d9fb1c4fddea0d41d704cfefeb8908c",
+    "message": "fix typo data/README.md (#2433)",
+    "author": "YuZekai",
+    "committer": "web-flow",
+    "date": "2024-11-13T00:35:54+00:00",
+    "url": "https://github.com/openai/whisper/commit/173ff7dd1d9fb1c4fddea0d41d704cfefeb8908c"
+  },
+  {
+    "sha": "271445b2f24f00f8175c4fb7ae91876f7451dfc1",
+    "message": "Update README.md (#2379)\n\nDefault now uses Turbo instead of Small",
+    "author": "BotMaster3000",
+    "committer": "web-flow",
+    "date": "2024-11-04T07:00:30+00:00",
+    "url": "https://github.com/openai/whisper/commit/271445b2f24f00f8175c4fb7ae91876f7451dfc1"
+  },
+  {
+    "sha": "5979f03701209bb035a0a466f14131aeb1116cbb",
+    "message": "Add option to carry initial_prompt with the sliding window (#2343)\n\n* Add option to carry initial_prompt with the sliding window\r\n\r\nAdd an option `carry_initial_prompt = False` to `whisper.transcribe()`.\r\nWhen set to `True`, `initial_prompt` is prepended to each internal `decode()` call's `prompt`.\r\nIf there is not enough context space at the start of the prompt, the prompt is left-sliced to make space.\r\n\r\n* Prevent redundant initial_prompt_tokens\r\n\r\n* Revert unnecessary .gitignore change\r\n\r\n---------\r\n\r\nCo-authored-by: Kittsil <kittsil@gmail.com>\r\nCo-authored-by: Jong Wook Kim <jongwook@openai.com>",
+    "author": "kittsil",
+    "committer": "web-flow",
+    "date": "2024-10-26T14:17:31+00:00",
+    "url": "https://github.com/openai/whisper/commit/5979f03701209bb035a0a466f14131aeb1116cbb"
+  },
+  {
+    "sha": "cdb81479623391f0651f4f9175ad986e85777f31",
+    "message": "more pytorch versions in tests (#2408)",
+    "author": "jongwook",
+    "committer": "web-flow",
+    "date": "2024-10-26T00:30:02+00:00",
+    "url": "https://github.com/openai/whisper/commit/cdb81479623391f0651f4f9175ad986e85777f31"
+  },
+  {
+    "sha": "25639fc17ddc013d56c594bfbf7644f2185fad84",
+    "message": "Release 20240930",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2024-09-30T18:20:53+00:00",
+    "url": "https://github.com/openai/whisper/commit/25639fc17ddc013d56c594bfbf7644f2185fad84"
+  },
+  {
+    "sha": "260bbcfcb3cd17a6952f1a51d516e4b2f0e2559a",
+    "message": "allowing numpy 2 in tests (#2362)\n\n* allowing numpy 2 in tests\r\n\r\n* allowing numpy 2 in tests",
+    "author": "jongwook",
+    "committer": "web-flow",
+    "date": "2024-09-30T18:18:17+00:00",
+    "url": "https://github.com/openai/whisper/commit/260bbcfcb3cd17a6952f1a51d516e4b2f0e2559a"
+  },
+  {
+    "sha": "25e5c364e0a21ddefee46adb674c591f1ba610ba",
+    "message": "large-v3-turbo model (#2361)",
+    "author": "jongwook",
+    "committer": "web-flow",
+    "date": "2024-09-30T17:59:51+00:00",
+    "url": "https://github.com/openai/whisper/commit/25e5c364e0a21ddefee46adb674c591f1ba610ba"
+  },
+  {
+    "sha": "b66b46f32dd3934edd3e79b2821357f52d388501",
+    "message": "test on python/pytorch versions up to 3.12 and 2.4.1 (#2360)",
+    "author": "jongwook",
+    "committer": "web-flow",
+    "date": "2024-09-30T17:33:56+00:00",
+    "url": "https://github.com/openai/whisper/commit/b66b46f32dd3934edd3e79b2821357f52d388501"
+  },
+  {
+    "sha": "27f971320a50e65fd510b88be04219a6ade31f9b",
+    "message": "using sdpa if available (#2359)\n\n* using sdpa if available\r\n\r\n* Update model.py",
+    "author": "jongwook",
+    "committer": "web-flow",
+    "date": "2024-09-30T17:27:14+00:00",
+    "url": "https://github.com/openai/whisper/commit/27f971320a50e65fd510b88be04219a6ade31f9b"
+  },
+  {
+    "sha": "423492dda7806206abe56bdfe427c1096473a020",
+    "message": "Release 20240927",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2024-09-27T23:43:58+00:00",
+    "url": "https://github.com/openai/whisper/commit/423492dda7806206abe56bdfe427c1096473a020"
+  },
+  {
+    "sha": "279133e3107392276dc509148da1f41bfb532c7e",
+    "message": "pinning numpy<2 in tests (#2332)\n\n* pinning numpy<2 in tests\r\n\r\n* pip install together\r\n\r\n* pip install together",
+    "author": "jongwook",
+    "committer": "web-flow",
+    "date": "2024-09-10T17:43:21+00:00",
+    "url": "https://github.com/openai/whisper/commit/279133e3107392276dc509148da1f41bfb532c7e"
+  },
+  {
+    "sha": "32d55d5d76c9ecbe2dfa3e6735896c648156ab63",
+    "message": "Relax triton requirements for compatibility with pytorch 2.4 and newer (#2307)\n\n* Relax triton requirements for compatibility with pytorch 2.4 and newer\r\n\r\nSimilar to https://github.com/openai/whisper/pull/1802, but now when pytorch upgrades to 2.4, it requires triton==3.0.0. I am not sure if it makes sense to remove the upper bound version constraints\r\n\r\n* Update requirements.txt",
+    "author": "xingjianan",
+    "committer": "web-flow",
+    "date": "2024-09-10T16:53:08+00:00",
+    "url": "https://github.com/openai/whisper/commit/32d55d5d76c9ecbe2dfa3e6735896c648156ab63"
+  },
+  {
+    "sha": "ba3f3cd54b0e5b8ce1ab3de13e32122d0d5f98ab",
+    "message": "Skip silence around hallucinations (#1838)\n\n* Add clip_timestamps option\r\n\r\n* Add hallucination_silence_threshold option\r\n\r\n* Fix typing for python < 3.9\r\n\r\n---------\r\n\r\nCo-authored-by: Jong Wook Kim <jongwook@openai.com>",
+    "author": "ryanheise",
+    "committer": "web-flow",
+    "date": "2023-12-18T20:11:16+00:00",
+    "url": "https://github.com/openai/whisper/commit/ba3f3cd54b0e5b8ce1ab3de13e32122d0d5f98ab"
+  },
+  {
+    "sha": "8bc8860694949db53c42ba47ddc23786c2e02a8b",
+    "message": "Fix triton env marker (#1887)",
+    "author": "169",
+    "committer": "web-flow",
+    "date": "2023-12-11T15:39:08+00:00",
+    "url": "https://github.com/openai/whisper/commit/8bc8860694949db53c42ba47ddc23786c2e02a8b"
+  },
+  {
+    "sha": "e58f28804528831904c3b6f2c0e473f346223433",
+    "message": "Release 20231117",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2023-11-17T19:59:28+00:00",
+    "url": "https://github.com/openai/whisper/commit/e58f28804528831904c3b6f2c0e473f346223433"
+  },
+  {
+    "sha": "1cea4357687b676b293cb5473e1ade25f5b1cef7",
+    "message": "Relax triton requirements for compatibility with pytorch 2.1 and newer (#1802)",
+    "author": "eindenbom",
+    "committer": "web-flow",
+    "date": "2023-11-13T17:43:42+00:00",
+    "url": "https://github.com/openai/whisper/commit/1cea4357687b676b293cb5473e1ade25f5b1cef7"
+  },
+  {
+    "sha": "fcfeaf1b61994c071bba62da47d7846933576ac9",
+    "message": "Release 20231106",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2023-11-06T18:14:04+00:00",
+    "url": "https://github.com/openai/whisper/commit/fcfeaf1b61994c071bba62da47d7846933576ac9"
+  },
+  {
+    "sha": "c5d42560760a05584c1c79546a098287e5a771eb",
+    "message": "large-v3 (#1761)\n\n* mel_filters() loads 128 mel bins\r\n\r\n* can load 100-language models\r\n\r\n* large-v3 checkpoint and evals\r\n\r\n* add mandarin alias\r\n\r\n* remove unused path\r\n\r\n* flake8 fix\r\n\r\n* formatting fix",
+    "author": "jongwook",
+    "committer": "web-flow",
+    "date": "2023-11-06T18:10:30+00:00",
+    "url": "https://github.com/openai/whisper/commit/c5d42560760a05584c1c79546a098287e5a771eb"
+  },
+  {
+    "sha": "f6f01c561c45ad6ab421405e18ae22fd0c698e92",
+    "message": "Release 20231105",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2023-11-06T11:08:56+00:00",
+    "url": "https://github.com/openai/whisper/commit/f6f01c561c45ad6ab421405e18ae22fd0c698e92"
+  },
+  {
+    "sha": "746aaaeafa4ae746f97284ff43e3abe9af835b1d",
+    "message": "remove tiktoken pin (#1759)",
+    "author": "jongwook",
+    "committer": "web-flow",
+    "date": "2023-11-06T11:05:21+00:00",
+    "url": "https://github.com/openai/whisper/commit/746aaaeafa4ae746f97284ff43e3abe9af835b1d"
+  },
+  {
+    "sha": "b9f17e1f2da9fe735910c94593dba8d7c25f2a4a",
+    "message": "docs: Disambiguation of the term \"relative speed\" in the README (#1751)\n\n* docs: defines relative speed in README\r\n\r\n* combined paragraphs\r\n\r\n---------\r\n\r\nCo-authored-by: Jong Wook Kim <jongwook@nyu.edu>",
+    "author": "philippefutureboy",
+    "committer": "web-flow",
+    "date": "2023-11-06T10:43:07+00:00",
+    "url": "https://github.com/openai/whisper/commit/b9f17e1f2da9fe735910c94593dba8d7c25f2a4a"
+  },
+  {
+    "sha": "7dfcd56304a7025f949a3d69bd38eb0916622453",
+    "message": "allow_pickle=False while loading of mel matrix IN audio.py (#1511)\n\n* Update audio.py\r\n\r\n The `mel_filters` function is using a `np.load` function to load a pre-computed mel filterbank matrix. This function is not thread-safe, which means that if it is called from multiple threads at the same time, it may corrupt the data.\r\n\r\nTo fix this, you can use the `torch.load` function instead. This function is thread-safe, so it will not corrupt the data if it is called from multiple threads at the same time.\r\n\r\n* Update audio.py\r\n\r\nupdated the docstring\r\n\r\n* allow_pickle=False\r\n\r\n* newline\r\n\r\n---------\r\n\r\nCo-authored-by: Jong Wook Kim <jongwook@nyu.edu>\r\nCo-authored-by: Jong Wook Kim <jongwook@openai.com>",
+    "author": "mzamini92",
+    "committer": "web-flow",
+    "date": "2023-11-06T10:28:51+00:00",
+    "url": "https://github.com/openai/whisper/commit/7dfcd56304a7025f949a3d69bd38eb0916622453"
+  },
+  {
+    "sha": "b7d277acd59c19edab3c75b8bf362ddd27fddcc7",
+    "message": "handling transcribe exceptions. (#1682)\n\n* handling transcribe() exceptions.\r\n\r\n* printing stacktrace\r\n\r\n---------\r\n\r\nCo-authored-by: invalid <invalid@email.com>\r\nCo-authored-by: Jong Wook Kim <jongwook@nyu.edu>\r\nCo-authored-by: Jong Wook Kim <jongwook@openai.com>",
+    "author": "zuccon",
+    "committer": "web-flow",
+    "date": "2023-11-06T10:06:19+00:00",
+    "url": "https://github.com/openai/whisper/commit/b7d277acd59c19edab3c75b8bf362ddd27fddcc7"
+  },
+  {
+    "sha": "6ed314fe4109eed40b79500eaf465935905e1aa7",
+    "message": "Add new option to generate subtitles by a specific number of words (#1729)\n\n* ADD parser for new argument --max_words_count\r\n\r\n* ADD max_words_count in words_options\r\nADD warning for max_line_width compatibility\r\n\r\n* ADD logic for max_words_count\r\n\r\n* rename to max_words_per_line\r\n\r\n* make them kwargs\r\n\r\n* allow specifying file path by --model\r\n\r\n* black formatting\r\n\r\n---------\r\n\r\nCo-authored-by: Jong Wook Kim <jongwook@nyu.edu>",
+    "author": "amolinasalazar",
+    "committer": "web-flow",
+    "date": "2023-11-06T09:49:33+00:00",
+    "url": "https://github.com/openai/whisper/commit/6ed314fe4109eed40b79500eaf465935905e1aa7"
+  },
+  {
+    "sha": "b38a1f20f4b23f3f3099af2c3e0ca95627276ddf",
+    "message": "Fix exception when an audio file with no speech is provided (#1396)\n\nCo-authored-by: Jong Wook Kim <jongwook@openai.com>",
+    "author": "jordimas",
+    "committer": "web-flow",
+    "date": "2023-10-10T17:01:01+00:00",
+    "url": "https://github.com/openai/whisper/commit/b38a1f20f4b23f3f3099af2c3e0ca95627276ddf"
+  },
+  {
+    "sha": "0a60fcaa9b86748389a656aa013c416030287d47",
+    "message": "Release 20230918",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2023-09-19T00:13:19+00:00",
+    "url": "https://github.com/openai/whisper/commit/0a60fcaa9b86748389a656aa013c416030287d47"
+  },
+  {
+    "sha": "5f957da5ca9ab45a4ac149047e6a8004bc9d25bc",
+    "message": "Update test.yml",
+    "author": "jongwook",
+    "committer": "web-flow",
+    "date": "2023-09-18T23:38:17+00:00",
+    "url": "https://github.com/openai/whisper/commit/5f957da5ca9ab45a4ac149047e6a8004bc9d25bc"
+  },
+  {
+    "sha": "8b330df0961ff64499609d70f1ba7c6a8a2f9b1a",
+    "message": "Add .pre-commit-config.yaml (#1528)\n\n* Add .pre-commit-config.yaml\r\n\r\nCo-authored-by: arthur <arthur@rtzr.ai>\r\n\r\n* flake8 E741\r\n\r\n---------\r\n\r\nCo-authored-by: Jong Wook Kim <jongwook@openai.com>",
+    "author": "kimdwkimdw",
+    "committer": "web-flow",
+    "date": "2023-09-18T23:15:33+00:00",
+    "url": "https://github.com/openai/whisper/commit/8b330df0961ff64499609d70f1ba7c6a8a2f9b1a"
+  },
+  {
+    "sha": "21010ef454fb25954b0914785180311fb077add9",
+    "message": "fix doc of TextDecoder (#1526)\n\nSigned-off-by: haoshengqiang <haoshengqiang@xiaohongshu.com>\r\nCo-authored-by: haoshengqiang <haoshengqiang@xiaohongshu.com>",
+    "author": "HSQ79815",
+    "committer": "web-flow",
+    "date": "2023-09-18T23:09:59+00:00",
+    "url": "https://github.com/openai/whisper/commit/21010ef454fb25954b0914785180311fb077add9"
+  },
+  {
+    "sha": "29b7df62317180a18531e2acbc9c4f52fbf8f639",
+    "message": "Update model-card.md (#1643)\n\nfixed a few typos",
+    "author": "NinoRisteski",
+    "committer": "web-flow",
+    "date": "2023-09-18T22:59:49+00:00",
+    "url": "https://github.com/openai/whisper/commit/29b7df62317180a18531e2acbc9c4f52fbf8f639"
+  },
+  {
+    "sha": "e8622f9afc4eba139bf796c210f5c01081000472",
+    "message": "word timing tweaks (#1559)\n\n* word timing tweaks\r\n\r\n* comment on eot\r\n\r\n* clearer comments",
+    "author": "taylorchu",
+    "committer": "web-flow",
+    "date": "2023-08-07T21:48:56+00:00",
+    "url": "https://github.com/openai/whisper/commit/e8622f9afc4eba139bf796c210f5c01081000472"
+  },
+  {
+    "sha": "b91c907694f96a3fb9da03d4bbdc83fbcd3a40a4",
+    "message": "Avoid rearranging all caches (#1483)\n\n* avoid rearranging all kv_caches\r\n\r\n* avoid calculating the same kv_cache from cross attn\r\n\r\n* Update decoding.py\r\n\r\n* linter fix\r\n\r\n---------\r\n\r\nCo-authored-by: Jong Wook Kim <jongwook@openai.com>",
+    "author": "wangchou",
+    "committer": "web-flow",
+    "date": "2023-07-06T19:48:08+00:00",
+    "url": "https://github.com/openai/whisper/commit/b91c907694f96a3fb9da03d4bbdc83fbcd3a40a4"
+  },
+  {
+    "sha": "f572f2161ba831bae131364c3bffdead7af6d210",
+    "message": "Improve timestamp heuristics. (#1461)\n\n* Improve timestamp heuristics.\r\n\r\n* Track pauses with last_speech_timestamp",
+    "author": "ryanheise",
+    "committer": "web-flow",
+    "date": "2023-06-29T23:51:24+00:00",
+    "url": "https://github.com/openai/whisper/commit/f572f2161ba831bae131364c3bffdead7af6d210"
+  },
+  {
+    "sha": "248b6cb124225dd263bb9bd32d060b6517e067f8",
+    "message": "fix condition_on_previous_text (#1224)\n\nprompt_reset_since is set before all_tokens is extended hence does not have the expected effect.",
+    "author": "funboarder13920",
+    "committer": "web-flow",
+    "date": "2023-05-05T07:31:35+00:00",
+    "url": "https://github.com/openai/whisper/commit/248b6cb124225dd263bb9bd32d060b6517e067f8"
+  },
+  {
+    "sha": "7ca9fbea86987a11266c0a6205bc284c089e5fbc",
+    "message": "Fix numba depreceation notice (#1233)\n\nFrom numba 0.57 raise a warning if `nopython` is not supplied:\r\nhttps://numba.readthedocs.io/en/stable/reference/deprecation.html#deprecation-of-object-mode-fall-back-behaviour-when-using-jit",
+    "author": "m3at",
+    "committer": "web-flow",
+    "date": "2023-05-05T06:48:06+00:00",
+    "url": "https://github.com/openai/whisper/commit/7ca9fbea86987a11266c0a6205bc284c089e5fbc"
+  },
+  {
+    "sha": "b1c0815c7959fed6e9e1840799c0a7eae8db095c",
+    "message": "Updated README.md to provide more insight on BLEU and specific appendices (#1236)\n\n* Updated README.md to provide more insight on BLEU and specific appendices in the research paper\r\n\r\n* Update README.md\r\n\r\n---------\r\n\r\nCo-authored-by: Jong Wook Kim <jongwook@openai.com>",
+    "author": "brett-b112",
+    "committer": "web-flow",
+    "date": "2023-05-05T06:47:45+00:00",
+    "url": "https://github.com/openai/whisper/commit/b1c0815c7959fed6e9e1840799c0a7eae8db095c"
+  },
+  {
+    "sha": "e334ff141d5444fbf6904edaaf408e5b0b416fe8",
+    "message": "Avoid computing higher temperatures on no_speech segments (#1279)\n\n* Avoid computing higher temperatures on no_speech\r\n\r\nIn decode_with_fallback, we compute higher temperatures in the case where compression_ratio is too high or avg_logprob is too low.\r\nBut as the computation of no_speech_prob doens't depend on sampling, we can avoid computing higher temperatures if we detect in the first one that the no_speech condition is fulfilled\r\n\r\n* Update transcribe.py\r\n\r\n---------\r\n\r\nCo-authored-by: Jong Wook Kim <jongwook@openai.com>",
+    "author": "TheoBoyer",
+    "committer": "web-flow",
+    "date": "2023-05-05T00:02:36+00:00",
+    "url": "https://github.com/openai/whisper/commit/e334ff141d5444fbf6904edaaf408e5b0b416fe8"
+  },
+  {
+    "sha": "55237228425e39828bbb964fd7bf774c9962eb67",
+    "message": "Dropped unused execute bit from mel_filters.npz. (#1254)",
+    "author": "petterreinholdtsen",
+    "committer": "web-flow",
+    "date": "2023-05-04T17:58:56+00:00",
+    "url": "https://github.com/openai/whisper/commit/55237228425e39828bbb964fd7bf774c9962eb67"
+  },
+  {
+    "sha": "8035e9ef4890a06824a9a56a54d0feea9588f23b",
+    "message": "Drop ffmpeg-python dependency and call ffmpeg directly. (#1242)\n\n* Drop ffmpeg-python dependency and call ffmpeg directly.\r\n\r\nThe last ffmpeg-python module release was in 2019[1], upstream seem to be\r\nunavailable[2] and the project development seem to have stagnated[3].  As\r\nthe features it provide is trivial to replace using the Python native\r\nsubprocess module, drop the dependency.\r\n\r\n [1] <URL: https://github.com/kkroening/ffmpeg-python/tags >\r\n [2] <URL: https://github.com/kkroening/ffmpeg-python/issues/760 >\r\n [3] <URL: https://openhub.net/p/ffmpeg-python >\r\n\r\n* Rewrote to use subprocess.run() instead of subprocess.Popen().\r\n\r\n* formatting changes\r\n\r\n* formatting update\r\n\r\n* isort fix\r\n\r\n* Error checking\r\n\r\n* isort 🤦🏻\r\n\r\n* flake8 fix\r\n\r\n* minor spelling changes\r\n\r\n---------\r\n\r\nCo-authored-by: Jong Wook Kim <jongwook@openai.com>",
+    "author": "petterreinholdtsen",
+    "committer": "web-flow",
+    "date": "2023-05-04T17:53:59+00:00",
+    "url": "https://github.com/openai/whisper/commit/8035e9ef4890a06824a9a56a54d0feea9588f23b"
+  },
+  {
+    "sha": "e69930cb9c92c6d821225ccf9cc2fb0029f07635",
+    "message": "Python 3.11 (#1171)\n\n* python 3.11\r\n\r\n* python 3.11\r\n\r\n* fix\r\n\r\n* fix\r\n\r\n* fix\r\n\r\n* revert changes\r\n\r\n* Update requirements.txt\r\n\r\n* Trying pip3 install instead\r\n\r\n* Excluding cp39 - torch 1.10.2\r\n\r\n* Removing 1.10.2 from test\r\n\r\n---------\r\n\r\nCo-authored-by: Jong Wook Kim <jongwook@openai.com>",
+    "author": "johnnynunez",
+    "committer": "web-flow",
+    "date": "2023-05-04T17:42:09+00:00",
+    "url": "https://github.com/openai/whisper/commit/e69930cb9c92c6d821225ccf9cc2fb0029f07635"
+  },
+  {
+    "sha": "c09a7ae299c4c34c5839a76380ae407e7d785914",
+    "message": "Update decoding.py (#1219)",
+    "author": "jongwook",
+    "committer": "web-flow",
+    "date": "2023-04-11T22:13:13+00:00",
+    "url": "https://github.com/openai/whisper/commit/c09a7ae299c4c34c5839a76380ae407e7d785914"
+  },
+  {
+    "sha": "b0022b3283232b2b9f19262360cd80ec9975aeb4",
+    "message": "Update decoding.py (#1155)\n\n* Update decoding.py\r\n\r\nFollowing the suggestions of @Jeronymous in https://github.com/openai/whisper/pull/914 and https://github.com/openai/whisper/discussions/924, it solves the problem of endless loop.\r\n\r\n* Removed blank line and whitespaces in empty lines.\r\n\r\n* Suggested changes according to the linter\r\n\r\n---------\r\n\r\nCo-authored-by: Jong Wook Kim <jongwook@openai.com>",
+    "author": "FernanOrtega",
+    "committer": "web-flow",
+    "date": "2023-04-11T22:06:03+00:00",
+    "url": "https://github.com/openai/whisper/commit/b0022b3283232b2b9f19262360cd80ec9975aeb4"
+  },
+  {
+    "sha": "76c901ab8d4558992c44138479c4d69eb52fadcb",
+    "message": "Update README.md to reference tiktoken (#1105)\n\nCo-authored-by: Jong Wook Kim <jongwook@openai.com>",
+    "author": "bushyn",
+    "committer": "web-flow",
+    "date": "2023-04-11T00:39:17+00:00",
+    "url": "https://github.com/openai/whisper/commit/76c901ab8d4558992c44138479c4d69eb52fadcb"
+  },
+  {
+    "sha": "43940fc9780cb91c4f94899755b4648e19d7b977",
+    "message": "Implement max line width and max line count, and make word highlighting optional (#1184)\n\n* Add highlight_words, max_line_width, max_line_count\r\n\r\n* Refactor subtitle generator\r\n\r\n---------\r\n\r\nCo-authored-by: Jong Wook Kim <jongwook@openai.com>",
+    "author": "ryanheise",
+    "committer": "web-flow",
+    "date": "2023-04-11T00:28:35+00:00",
+    "url": "https://github.com/openai/whisper/commit/43940fc9780cb91c4f94899755b4648e19d7b977"
+  },
+  {
+    "sha": "255887f219e6b632bc1a6aac1caf28eecfca1bac",
+    "message": "Squash long words at window and sentence boundaries. (#1114)\n\n* Squash long words at window and sentence boundaries.\r\n\r\n* Formatting requirements.\r\n\r\n* Fix squashing logic to point to correct words.\r\n\r\n---------\r\n\r\nCo-authored-by: Jong Wook Kim <jongwook@openai.com>",
+    "author": "ryanheise",
+    "committer": "web-flow",
+    "date": "2023-04-11T00:23:53+00:00",
+    "url": "https://github.com/openai/whisper/commit/255887f219e6b632bc1a6aac1caf28eecfca1bac"
+  },
+  {
+    "sha": "a151816b6b123824c1630e9aed48b04fb90cf4cd",
+    "message": "python-publish.yml: bump actions version to fix node warning (#1211)",
+    "author": "kbdharun",
+    "committer": "web-flow",
+    "date": "2023-04-10T20:54:09+00:00",
+    "url": "https://github.com/openai/whisper/commit/a151816b6b123824c1630e9aed48b04fb90cf4cd"
+  },
+  {
+    "sha": "b5851c6c40e753606765ac45b85b298e3ae9e00d",
+    "message": "Update tokenizer.py (#1163)",
+    "author": "jongwook",
+    "committer": "web-flow",
+    "date": "2023-03-29T20:12:36+00:00",
+    "url": "https://github.com/openai/whisper/commit/b5851c6c40e753606765ac45b85b298e3ae9e00d"
+  },
+  {
+    "sha": "6dea21fd7f7253bfe450f1e2512a0fe47ee2d258",
+    "message": "Release 20230314",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2023-03-15T07:39:05+00:00",
+    "url": "https://github.com/openai/whisper/commit/6dea21fd7f7253bfe450f1e2512a0fe47ee2d258"
+  },
+  {
+    "sha": "79c43e48592bd5cd9d893236a617d2ddeee8d878",
+    "message": "abort find_alignment on empty input (#1090)",
+    "author": "jongwook",
+    "committer": "web-flow",
+    "date": "2023-03-14T19:47:58+00:00",
+    "url": "https://github.com/openai/whisper/commit/79c43e48592bd5cd9d893236a617d2ddeee8d878"
+  },
+  {
+    "sha": "5f9ac653b7f0fa772af9aa8e2cec89726b526c3e",
+    "message": "Fix truncated words list when the replacement character is decoded (#1089)",
+    "author": "guillaumekln",
+    "committer": "web-flow",
+    "date": "2023-03-14T16:32:41+00:00",
+    "url": "https://github.com/openai/whisper/commit/5f9ac653b7f0fa772af9aa8e2cec89726b526c3e"
+  },
+  {
+    "sha": "ba88b8e1b38fb6098bfe1e06b09533592e776067",
+    "message": "fix github language stats getting dominated by jupyter notebook (#1076)\n\nCo-authored-by: Akash Mahajan <akash.mahajan@microsoft.com>\r\nCo-authored-by: Jong Wook Kim <jongwook@openai.com>",
+    "author": "akashmjn",
+    "committer": "web-flow",
+    "date": "2023-03-14T07:07:09+00:00",
+    "url": "https://github.com/openai/whisper/commit/ba88b8e1b38fb6098bfe1e06b09533592e776067"
+  },
+  {
+    "sha": "671ac5a4ceb8980403554da94feb995161fb5fef",
+    "message": "Fix alignment between the segments and the list of words (#1087)\n\n* Fix alignment between the segments and the list of words\r\n\r\n* Ensure the word index does not overflow",
+    "author": "guillaumekln",
+    "committer": "web-flow",
+    "date": "2023-03-13T23:34:09+00:00",
+    "url": "https://github.com/openai/whisper/commit/671ac5a4ceb8980403554da94feb995161fb5fef"
+  },
+  {
+    "sha": "839639a223b92ad61851baae9ad8a695ccb41ce5",
+    "message": "Use tiktoken (#1044)\n\n* use tiktoken==0.3.0\r\n\r\n* formatting\r\n\r\n* tuple should be safer\r\n\r\n* Update whisper/tokenizer.py\r\n\r\nCo-authored-by: Ruhollah Majdoddin <r.majdodin@gmail.com>\r\n\r\n* use tiktoken 0.3.1\r\n\r\n* reflecting suggestions\r\n\r\n* cleanup\r\n\r\n* bypassing load_tiktoken_bpe to avoid blobfile dep\r\n\r\n---------\r\n\r\nCo-authored-by: Ruhollah Majdoddin <r.majdodin@gmail.com>",
+    "author": "jongwook",
+    "committer": "web-flow",
+    "date": "2023-03-13T09:34:16+00:00",
+    "url": "https://github.com/openai/whisper/commit/839639a223b92ad61851baae9ad8a695ccb41ce5"
+  },
+  {
+    "sha": "ad3250a846fe7553a25064a2dc593e492dadf040",
+    "message": "Release 20230308",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2023-03-08T23:48:57+00:00",
+    "url": "https://github.com/openai/whisper/commit/ad3250a846fe7553a25064a2dc593e492dadf040"
+  },
+  {
+    "sha": "c4b50c0824b780a843a9043899af0c62385dbe65",
+    "message": "kwargs in decode() for convenience (#1061)\n\n* kwargs in decode() for convenience\r\n\r\n* formatting fix",
+    "author": "jongwook",
+    "committer": "web-flow",
+    "date": "2023-03-08T23:46:38+00:00",
+    "url": "https://github.com/openai/whisper/commit/c4b50c0824b780a843a9043899af0c62385dbe65"
+  },
+  {
+    "sha": "38f2f4d99d297c2fc09f9f5f28eaa06b017e24a3",
+    "message": "fix all_tokens handling that caused more repetitions and discrepancy in JSON (#1060)",
+    "author": "jongwook",
+    "committer": "web-flow",
+    "date": "2023-03-08T23:34:07+00:00",
+    "url": "https://github.com/openai/whisper/commit/38f2f4d99d297c2fc09f9f5f28eaa06b017e24a3"
+  },
+  {
+    "sha": "aac47c98349b98cec5ca7b1be53960fb59f4436b",
+    "message": "fix typo",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2023-03-08T04:43:49+00:00",
+    "url": "https://github.com/openai/whisper/commit/aac47c98349b98cec5ca7b1be53960fb59f4436b"
+  },
+  {
+    "sha": "26807ec6d3cd9d3ce153d143dc840ea312dc1fad",
+    "message": "Release 20230307",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2023-03-08T04:36:29+00:00",
+    "url": "https://github.com/openai/whisper/commit/26807ec6d3cd9d3ce153d143dc840ea312dc1fad"
+  },
+  {
+    "sha": "919a713499d4c4f76ecf448617ada8e9ac008fbb",
+    "message": "attempt to fix the repetition/hallucination issue identified in #1046 (#1052)\n\n* attempt to fix the repetition/hallucination issue identified in #1046\r\n\r\n* zero-pad the audio instead of spectrogram\r\n\r\n* formatting fix\r\n\r\n* delete debug print",
+    "author": "jongwook",
+    "committer": "web-flow",
+    "date": "2023-03-08T04:08:45+00:00",
+    "url": "https://github.com/openai/whisper/commit/919a713499d4c4f76ecf448617ada8e9ac008fbb"
+  },
+  {
+    "sha": "38e990d853b77690e544e71a2d2df0de3de63f80",
+    "message": "Use triton==2.0.0 (#1053)",
+    "author": "jongwook",
+    "committer": "web-flow",
+    "date": "2023-03-08T00:56:31+00:00",
+    "url": "https://github.com/openai/whisper/commit/38e990d853b77690e544e71a2d2df0de3de63f80"
+  },
+  {
+    "sha": "924e1f8e06c02b6c0036ff742c09f1b6c509521c",
+    "message": "Try installing triton only if linux & x86_64 (#1051)",
+    "author": "jongwook",
+    "committer": "web-flow",
+    "date": "2023-03-07T19:31:40+00:00",
+    "url": "https://github.com/openai/whisper/commit/924e1f8e06c02b6c0036ff742c09f1b6c509521c"
+  },
+  {
+    "sha": "4b0d5e58d0bc07977b078241e122afaa3310d1f2",
+    "message": "Update setup.py",
+    "author": "jongwook",
+    "committer": "web-flow",
+    "date": "2023-03-07T12:47:46+00:00",
+    "url": "https://github.com/openai/whisper/commit/4b0d5e58d0bc07977b078241e122afaa3310d1f2"
+  },
+  {
+    "sha": "8180fde939369f2e39bbafb4f155e20cc2157bd0",
+    "message": "Release 20230306",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2023-03-07T02:50:41+00:00",
+    "url": "https://github.com/openai/whisper/commit/8180fde939369f2e39bbafb4f155e20cc2157bd0"
+  },
+  {
+    "sha": "c6e4e5efb3a1743bc24368528367d9fc8494f959",
+    "message": "remove auxiliary audio extension (#1021)\n\nCo-authored-by: Jong Wook Kim <jongwook@openai.com>",
+    "author": "ain-soph",
+    "committer": "web-flow",
+    "date": "2023-03-07T01:48:14+00:00",
+    "url": "https://github.com/openai/whisper/commit/c6e4e5efb3a1743bc24368528367d9fc8494f959"
+  },
+  {
+    "sha": "b80bcf610d89960bc658b61af9c333fc6d978d78",
+    "message": "apply formatting with `black` (#1038)\n\n* applying black (with the default 88-column limit)\r\n\r\n* add flake8\r\n\r\n* add isort\r\n\r\n* fix isort",
+    "author": "jongwook",
+    "committer": "web-flow",
+    "date": "2023-03-06T23:50:37+00:00",
+    "url": "https://github.com/openai/whisper/commit/b80bcf610d89960bc658b61af9c333fc6d978d78"
+  },
+  {
+    "sha": "500d0fe9668fae5fe2af2b6a3c4950f8a29aa145",
+    "message": "word-level timestamps in `transcribe()` (#869)\n\n* word-level timestamps in `transcribe()`\r\n\r\n* moving to `timing.py`\r\n\r\n* numba implementation for dtw, replacing dtw-python\r\n\r\n* triton implementation for dtw\r\n\r\n* add test for dtw implementations\r\n\r\n* triton implementation of median_filter\r\n\r\n* a simple word-level timestamps test\r\n\r\n* add scipy as dev dependency\r\n\r\n* installs an older version of Triton if CUDA < 11.4\r\n\r\n* fix broken merge\r\n\r\n* loosen nvcc version match regex\r\n\r\n* find_alignment() function\r\n\r\n* miscellaneous improvements\r\n\r\n* skip median filtering when the input is too small\r\n\r\n* Expose punctuation options in cli and transcribe() (#973)\r\n\r\n* fix merge error\r\n\r\n* fix merge error 2\r\n\r\n* annotating that word_timestamps is experimental\r\n\r\n---------\r\n\r\nCo-authored-by: ryanheise <ryan@ryanheise.com>",
+    "author": "jongwook",
+    "committer": "web-flow",
+    "date": "2023-03-06T22:00:49+00:00",
+    "url": "https://github.com/openai/whisper/commit/500d0fe9668fae5fe2af2b6a3c4950f8a29aa145"
+  },
+  {
+    "sha": "eab8d920edf3947294c466f3912c24ed4b191264",
+    "message": "Decoding improvements (#1033)\n\n* suppress task tokens (transcribe/translate)\r\n\r\n* not ignoring the last segment ending with one timestamp",
+    "author": "jongwook",
+    "committer": "web-flow",
+    "date": "2023-03-06T19:32:32+00:00",
+    "url": "https://github.com/openai/whisper/commit/eab8d920edf3947294c466f3912c24ed4b191264"
+  },
+  {
+    "sha": "3e1780fd37686666f568be9c99f5b5e3e4f2eb92",
+    "message": "Update README.md (#894)\n\nFixed a few typos and made general improvements for clarity.\r\n\r\nCo-authored-by: Jong Wook Kim <jongwook@openai.com>",
+    "author": "roman-vasi1enko",
+    "committer": "web-flow",
+    "date": "2023-03-04T00:41:59+00:00",
+    "url": "https://github.com/openai/whisper/commit/3e1780fd37686666f568be9c99f5b5e3e4f2eb92"
+  },
+  {
+    "sha": "7858aa9c08d98f75575035ecd6481f462d66ca27",
+    "message": "Fix infinite loop caused by incorrect timestamp tokens prediction (#914)\n\n* Fix infinite loop caused by incorrect timestamp tokens prediction\r\n\r\nhttps://github.com/openai/whisper/discussions/810\r\n\r\n* Update decoding.py\r\n\r\n---------\r\n\r\nCo-authored-by: Jong Wook Kim <jongwook@openai.com>",
+    "author": "andrewchernyh",
+    "committer": "web-flow",
+    "date": "2023-02-01T23:46:51+00:00",
+    "url": "https://github.com/openai/whisper/commit/7858aa9c08d98f75575035ecd6481f462d66ca27"
+  },
+  {
+    "sha": "5c1a8c10e762bf9c29fcf6b3e40f17bc8ab09864",
+    "message": "clarify that 3.11 is not supported",
+    "author": "jongwook",
+    "committer": "web-flow",
+    "date": "2023-01-27T08:01:49+00:00",
+    "url": "https://github.com/openai/whisper/commit/5c1a8c10e762bf9c29fcf6b3e40f17bc8ab09864"
+  },
+  {
+    "sha": "4e635c66441dfae3c6c72365f802293afffca3ef",
+    "message": "Update README.md about Python 3.8+ requirement",
+    "author": "jongwook",
+    "committer": "web-flow",
+    "date": "2023-01-24T22:45:56+00:00",
+    "url": "https://github.com/openai/whisper/commit/4e635c66441dfae3c6c72365f802293afffca3ef"
+  },
+  {
+    "sha": "a6b36ede1f060860d5676a543176a6439d91eae6",
+    "message": "drop python 3.7 support (#889)",
+    "author": "jongwook",
+    "committer": "web-flow",
+    "date": "2023-01-24T22:05:57+00:00",
+    "url": "https://github.com/openai/whisper/commit/a6b36ede1f060860d5676a543176a6439d91eae6"
+  },
+  {
+    "sha": "55f690af7914c672c69733b7e04ef5a41b2b2774",
+    "message": "Release 20230124",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2023-01-24T19:11:08+00:00",
+    "url": "https://github.com/openai/whisper/commit/55f690af7914c672c69733b7e04ef5a41b2b2774"
+  },
+  {
+    "sha": "7f1ef223abea88cf9d0b8067316601ac7436094e",
+    "message": "handle printing even if sys.stdout.buffer is not available (#887)",
+    "author": "jongwook",
+    "committer": "web-flow",
+    "date": "2023-01-24T18:12:04+00:00",
+    "url": "https://github.com/openai/whisper/commit/7f1ef223abea88cf9d0b8067316601ac7436094e"
+  },
+  {
+    "sha": "f5bfe004eccc3837a0d198baf7602ec7bccffafd",
+    "message": "Add TSV formatted output in transcript, using integer start/end times in milliseconds. (#228)\n\n* Add CSV format output in transcript, containing lines of characters formatted like: <startTime-in-integer-milliseconds>, <endTime-in-integer-milliseconds>, <transcript-including-commas>\r\n\r\n* for easier reading by spreadsheets importing CSV, the third\r\n\r\ncolumn of the CSV file is delimited by quotes, and any quote\r\ncharacters that might be in the transcript (which would interfere with\r\nparsing the third column as a string) are converted to \"''\".\r\n\r\n* fix syntax error\r\n\r\n* docstring edit\r\n\r\nCo-authored-by: Jong Wook Kim <jongwook@openai.com>\r\nCo-authored-by: Jong Wook Kim <jongwook@nyu.edu>",
+    "author": "NielsMayer",
+    "committer": "web-flow",
+    "date": "2023-01-22T08:27:17+00:00",
+    "url": "https://github.com/openai/whisper/commit/f5bfe004eccc3837a0d198baf7602ec7bccffafd"
+  },
+  {
+    "sha": "da600abd2b296a5450770b872c3765d0a5a5c769",
+    "message": "Added --output_format option (#333)\n\n* Added --output option\r\n\r\n--output option will help select the output files that will be generated.\r\n\r\nCorrected the logic, which wrongly shows progress bar when verbose is set to False\r\n\r\n* Changed output_files variable\r\n\r\n* Changed back the tqdm verbose\r\n\r\n* refactor output format handling\r\n\r\nCo-authored-by: Jong Wook Kim <jongwook@openai.com>\r\nCo-authored-by: Jong Wook Kim <jongwook@nyu.edu>",
+    "author": "Aaryan369",
+    "committer": "web-flow",
+    "date": "2023-01-22T07:58:38+00:00",
+    "url": "https://github.com/openai/whisper/commit/da600abd2b296a5450770b872c3765d0a5a5c769"
+  },
+  {
+    "sha": "9f7aba609971434b9de2a8d34ca2de766976904d",
+    "message": "Handle XDG_CACHE_HOME properly for download_root (#864)\n\nCo-authored-by: Jong Wook Kim <jongwook@openai.com>",
+    "author": "zefr0x",
+    "committer": "web-flow",
+    "date": "2023-01-21T09:09:39+00:00",
+    "url": "https://github.com/openai/whisper/commit/9f7aba609971434b9de2a8d34ca2de766976904d"
+  },
+  {
+    "sha": "12e1089462a2ea92e9ade6145e7be5b6883676ff",
+    "message": "use stdout for printing transcription progress (#867)",
+    "author": "jongwook",
+    "committer": "web-flow",
+    "date": "2023-01-20T08:54:05+00:00",
+    "url": "https://github.com/openai/whisper/commit/12e1089462a2ea92e9ade6145e7be5b6883676ff"
+  },
+  {
+    "sha": "ea1c266709125f68a89acdc0c6ddbde6773eb0ed",
+    "message": "Fix bug where mm is mistakenly replaced with hmm in e.g. 20mm (#659)\n\nCo-authored-by: Jong Wook Kim <jongwook@nyu.edu>",
+    "author": "HennerM",
+    "committer": "web-flow",
+    "date": "2023-01-18T18:41:11+00:00",
+    "url": "https://github.com/openai/whisper/commit/ea1c266709125f68a89acdc0c6ddbde6773eb0ed"
+  },
+  {
+    "sha": "8135a7c31ccda72d03569429b4d79fd3a059d62a",
+    "message": "verbose outputs from pytest",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2023-01-18T18:30:18+00:00",
+    "url": "https://github.com/openai/whisper/commit/8135a7c31ccda72d03569429b4d79fd3a059d62a"
+  },
+  {
+    "sha": "9d646db9d885d7d86fa5f40aa29a48147379ed70",
+    "message": "print '?' if a letter can't be encoded using the system default encoding (#859)",
+    "author": "jongwook",
+    "committer": "web-flow",
+    "date": "2023-01-18T07:28:36+00:00",
+    "url": "https://github.com/openai/whisper/commit/9d646db9d885d7d86fa5f40aa29a48147379ed70"
+  },
+  {
+    "sha": "37a4f1be6d178bc8dad010dc33bcbbc69350e6bf",
+    "message": "Release 20230117",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2023-01-18T00:08:28+00:00",
+    "url": "https://github.com/openai/whisper/commit/37a4f1be6d178bc8dad010dc33bcbbc69350e6bf"
+  },
+  {
+    "sha": "b9f9b433aecb1169120a62687a63c49d9e142e18",
+    "message": "Add github action to automatically push to pypi on Release x.y.z commit (#681)\n\n* Add github action to automatically push to pypi on Release x.y.z commit\r\n\r\n* some housekeeping for pypi upload\r\n\r\n* add version.py\r\n\r\nCo-authored-by: Jong Wook Kim <jongwook@nyu.edu>",
+    "author": "rom1504",
+    "committer": "web-flow",
+    "date": "2023-01-17T23:50:26+00:00",
+    "url": "https://github.com/openai/whisper/commit/b9f9b433aecb1169120a62687a63c49d9e142e18"
+  },
+  {
+    "sha": "f0083e7eb20d032390e42f6f6039947fa8669c93",
+    "message": "Use ndimage.median_filter instead of signal.medfilter (#812)\n\nFor a 30s long audio file which didn't have any silence, ndimage.median_filter took 7s where signa.medfilter took 30s.\r\n\r\nCo-authored-by: Umar Farooqi <umar@paystash.com>\r\nCo-authored-by: Jong Wook Kim <jongwook@nyu.edu>",
+    "author": null,
+    "committer": "web-flow",
+    "date": "2023-01-17T22:43:05+00:00",
+    "url": "https://github.com/openai/whisper/commit/f0083e7eb20d032390e42f6f6039947fa8669c93"
+  },
+  {
+    "sha": "a84191faae9a1984511f826b42befa7e256f5a51",
+    "message": "rename GitHub workflow",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2023-01-17T21:54:40+00:00",
+    "url": "https://github.com/openai/whisper/commit/a84191faae9a1984511f826b42befa7e256f5a51"
+  },
+  {
+    "sha": "b1d213c0c784e04f7f413ae841c4bd352638491d",
+    "message": "allow test_transcribe to run on CPU when CUDA is not available",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2023-01-17T21:43:36+00:00",
+    "url": "https://github.com/openai/whisper/commit/b1d213c0c784e04f7f413ae841c4bd352638491d"
+  },
+  {
+    "sha": "493dfffa37505bee2184d0452429b73ddc007de0",
+    "message": "add github action to run pytest",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2023-01-17T21:35:48+00:00",
+    "url": "https://github.com/openai/whisper/commit/493dfffa37505bee2184d0452429b73ddc007de0"
+  },
+  {
+    "sha": "0f39c89d9212e4d0c64b915cf7ba3c1f0b59fecc",
+    "message": "Update README.md (#804)",
+    "author": "mikkovedru",
+    "committer": "web-flow",
+    "date": "2023-01-17T07:46:42+00:00",
+    "url": "https://github.com/openai/whisper/commit/0f39c89d9212e4d0c64b915cf7ba3c1f0b59fecc"
+  },
+  {
+    "sha": "6df3ea1fb55dc75ce26f4f73e75d8644ca396414",
+    "message": "Support batch-dimension in log_mel_spectogram (#839)",
+    "author": "HennerM",
+    "committer": "web-flow",
+    "date": "2023-01-17T07:46:15+00:00",
+    "url": "https://github.com/openai/whisper/commit/6df3ea1fb55dc75ce26f4f73e75d8644ca396414"
+  },
+  {
+    "sha": "70861c7ce3d2e94269c2d4d8e0caf30614c7cb63",
+    "message": "Fix tiny transcribe() docstring typo (#857)\n\ns/successfully/successively, which I believe was the intent.",
+    "author": "adamreis",
+    "committer": "web-flow",
+    "date": "2023-01-17T06:42:01+00:00",
+    "url": "https://github.com/openai/whisper/commit/70861c7ce3d2e94269c2d4d8e0caf30614c7cb63"
+  },
+  {
+    "sha": "f82bc59f5ea234d4b97fb2860842ed38519f7e65",
+    "message": "torch.concatenate -> torch.cat for compatibility",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2023-01-10T18:53:18+00:00",
+    "url": "https://github.com/openai/whisper/commit/f82bc59f5ea234d4b97fb2860842ed38519f7e65"
+  },
+  {
+    "sha": "28769fcfe50755a817ab922a7bc83483159600a9",
+    "message": "word-level timestamps in Multilingual_ASR notebook",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2022-12-31T17:03:42+00:00",
+    "url": "https://github.com/openai/whisper/commit/28769fcfe50755a817ab922a7bc83483159600a9"
+  },
+  {
+    "sha": "53807677fe8bc892fe0fff970e8b24ddd3848596",
+    "message": "MultiHeadAttention to return qk as well",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2022-12-30T08:53:06+00:00",
+    "url": "https://github.com/openai/whisper/commit/53807677fe8bc892fe0fff970e8b24ddd3848596"
+  },
+  {
+    "sha": "9323b2526c2fe3fa7c139f4998c6f27bd71b50bb",
+    "message": "Revert \"saving the qk matrix in the attention module for convenience\"\n\nThis reverts commit 68e44bd83ce6c3e352f74b266aa39d8b649af9e3.",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2022-12-30T06:53:31+00:00",
+    "url": "https://github.com/openai/whisper/commit/9323b2526c2fe3fa7c139f4998c6f27bd71b50bb"
+  },
+  {
+    "sha": "68e44bd83ce6c3e352f74b266aa39d8b649af9e3",
+    "message": "saving the qk matrix in the attention module for convenience",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2022-12-30T06:02:52+00:00",
+    "url": "https://github.com/openai/whisper/commit/68e44bd83ce6c3e352f74b266aa39d8b649af9e3"
+  },
+  {
+    "sha": "0b5dcfdef7ec04250b76e13f1630e32b0935ce76",
+    "message": "large-v2 figure and arxiv url update",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2022-12-09T05:12:39+00:00",
+    "url": "https://github.com/openai/whisper/commit/0b5dcfdef7ec04250b76e13f1630e32b0935ce76"
+  },
+  {
+    "sha": "b9265e5796f5d80c18d1f9231ab234225676780b",
+    "message": "Update Hebrew language code to he per IANA registry (#401)\n\n* Update Hebrew language code to he per IANA registry\r\n\r\nPer [IANA registry](https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry), `iw` was deprecated as the code for Hebrew in 1989 and the preferred code is `he`\r\n\r\nThe correct subtag: \r\n```\r\n%%\r\nType: language\r\nSubtag: he\r\nDescription: Hebrew\r\nAdded: 2005-10-16\r\nSuppress-Script: Hebr\r\n%%\r\n``` \r\nAnd the deprecation\r\n```\r\n%%\r\nType: language\r\nSubtag: iw\r\nDescription: Hebrew\r\nAdded: 2005-10-16\r\nDeprecated: 1989-01-01\r\nPreferred-Value: he\r\nSuppress-Script: Hebr\r\n%%\r\n```\r\n\r\n* Update hebrew ISO code to he\r\n\r\nPer discussion, it's ok to make this change without backwards compatibility",
+    "author": "altryne",
+    "committer": "web-flow",
+    "date": "2022-12-07T18:45:31+00:00",
+    "url": "https://github.com/openai/whisper/commit/b9265e5796f5d80c18d1f9231ab234225676780b"
+  },
+  {
+    "sha": "fd8f80c8b880dd7c284c109ca7f03dbe978bc532",
+    "message": "Explicitly closing model file after reading it (#630)",
+    "author": "paulharter",
+    "committer": "web-flow",
+    "date": "2022-12-06T17:07:19+00:00",
+    "url": "https://github.com/openai/whisper/commit/fd8f80c8b880dd7c284c109ca7f03dbe978bc532"
+  },
+  {
+    "sha": "4179ed2475cc84cba66868b516232ef1b74dacdf",
+    "message": "add large-v2 model\n\n- The \"large-v2\" model is trained for more epochs with regularization and shows improved performance compared to the previous large.\n- It has the same architecture as the original large model.\n- When `load_model(\"large\")` is called, the \"large-v2\" model will be loaded.\n- We will soon update the paper regarding this new model.",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2022-12-05T16:07:14+00:00",
+    "url": "https://github.com/openai/whisper/commit/4179ed2475cc84cba66868b516232ef1b74dacdf"
+  },
+  {
+    "sha": "ec1b34bb90dc2822ce4ebac23970b84dbb03ec6c",
+    "message": "fix compression ratio function (#561)",
+    "author": "jumon",
+    "committer": "web-flow",
+    "date": "2022-12-04T23:27:42+00:00",
+    "url": "https://github.com/openai/whisper/commit/ec1b34bb90dc2822ce4ebac23970b84dbb03ec6c"
+  },
+  {
+    "sha": "eff383b27b783e280c089475852ba83f20f64998",
+    "message": "invoking __call__ instead of forward()",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2022-11-16T12:18:50+00:00",
+    "url": "https://github.com/openai/whisper/commit/eff383b27b783e280c089475852ba83f20f64998"
+  },
+  {
+    "sha": "02aa851a4910201f0db56960064d7e121a01002c",
+    "message": "fix to return only the text token ids",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2022-11-16T00:25:11+00:00",
+    "url": "https://github.com/openai/whisper/commit/02aa851a4910201f0db56960064d7e121a01002c"
+  },
+  {
+    "sha": "76148a56c56d4a5869335d5b5b478c293d4d1910",
+    "message": "suppress generating non-timestamp tokens at the beginning (#532)",
+    "author": "jumon",
+    "committer": "web-flow",
+    "date": "2022-11-15T19:44:36+00:00",
+    "url": "https://github.com/openai/whisper/commit/76148a56c56d4a5869335d5b5b478c293d4d1910"
+  },
+  {
+    "sha": "9f70a352f9f8630ab3aa0d06af5cb9532bd8c21d",
+    "message": "Fix attention caching to make it actually work (#370)",
+    "author": "vickianand",
+    "committer": "web-flow",
+    "date": "2022-10-19T23:44:03+00:00",
+    "url": "https://github.com/openai/whisper/commit/9f70a352f9f8630ab3aa0d06af5cb9532bd8c21d"
+  },
+  {
+    "sha": "7f3e408e092e73d472036ae2e3fba1e7c68ca4e6",
+    "message": "Add package metadata to setup.py (#315)\n\nAdd project summary, license, etc. for display with\r\n\"pip show\" and similar Python package distribution tools.",
+    "author": "brainwane",
+    "committer": "web-flow",
+    "date": "2022-10-17T20:51:16+00:00",
+    "url": "https://github.com/openai/whisper/commit/7f3e408e092e73d472036ae2e3fba1e7c68ca4e6"
+  },
+  {
+    "sha": "f68057001688ae75e59c168019850bc0f2a5e742",
+    "message": "Fix bug (#305)\n\nFix bug: RuntimeError: Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu! (when checking argument for argument index in method wrapper__index_select)",
+    "author": "MichaelMonashev",
+    "committer": "web-flow",
+    "date": "2022-10-17T18:38:20+00:00",
+    "url": "https://github.com/openai/whisper/commit/f68057001688ae75e59c168019850bc0f2a5e742"
+  },
+  {
+    "sha": "d18e9ea5dd2ca57c697e8e55f9e654f06ede25d0",
+    "message": "transcribe() on English-only model won't complain when language=\"en\" is not given",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2022-10-09T09:40:12+00:00",
+    "url": "https://github.com/openai/whisper/commit/d18e9ea5dd2ca57c697e8e55f9e654f06ede25d0"
+  },
+  {
+    "sha": "82725cea9c339cdc3a2004a622bba766b1871945",
+    "message": "infer download_root from XDG_CACHE_HOME if avail (#257)",
+    "author": "dmarx",
+    "committer": "web-flow",
+    "date": "2022-10-09T09:14:03+00:00",
+    "url": "https://github.com/openai/whisper/commit/82725cea9c339cdc3a2004a622bba766b1871945"
+  },
+  {
+    "sha": "35713c66e087b5d6fdf8207c6099f6a391bf32b0",
+    "message": "Add --threads option to transcribe (#278)\n\n* Add --threads option to transcribe\r\n\r\nTorch on CPU uses by default number_of_cores/2. This option allows to\r\noverride this default.\r\n\r\n* Update transcribe.py\r\n\r\nCo-authored-by: Jong Wook Kim <ilikekjw@gmail.com>",
+    "author": "eudoxos",
+    "committer": "web-flow",
+    "date": "2022-10-09T09:11:15+00:00",
+    "url": "https://github.com/openai/whisper/commit/35713c66e087b5d6fdf8207c6099f6a391bf32b0"
+  },
+  {
+    "sha": "9e653bd0ea0f1e9493cb4939733e9de249493cfb",
+    "message": "Fixed CoW RuntimeError in DecodingTask.run() (#240)",
+    "author": "CorentinJ",
+    "committer": "web-flow",
+    "date": "2022-10-04T15:49:31+00:00",
+    "url": "https://github.com/openai/whisper/commit/9e653bd0ea0f1e9493cb4939733e9de249493cfb"
+  },
+  {
+    "sha": "02b74308fff49aa0d5dd603faefa76d2edd8d56b",
+    "message": "Fix timestamps and strip extraneous whitespace in WebVTT output (#219)\n\n* Use two-digit hours in WebVTT timestamps\r\n\r\nPer the WebVTT specification [0]:\r\n\r\n> A WebVTT timestamp consists of the following components, in the given\r\n> order:\r\n>\r\n> 1. Optionally (required if hours is non-zero):\r\n>   1. Two or more ASCII digits, representing the hours as a base ten\r\n>      integer.\r\n>   2. A U+003A COLON character (:)\r\n\r\nYouTube won’t accept timestamps containing single-digit hours.\r\n\r\n[0] https://www.w3.org/TR/webvtt1/#webvtt-timestamp\r\n\r\n* Strip segment text in WebVTT output\r\n\r\nWe already do this for plain text and SubRip output, so we should do it\r\nfor WebVTT too.",
+    "author": "tomstuart",
+    "committer": "web-flow",
+    "date": "2022-10-03T21:51:07+00:00",
+    "url": "https://github.com/openai/whisper/commit/02b74308fff49aa0d5dd603faefa76d2edd8d56b"
+  },
+  {
+    "sha": "0b1ba3d46ebf7fe6f953acfd8cad62a4f851b49f",
+    "message": "Add model_dir to arguments (#202)\n\n* Add model_dir to arguments\r\n\r\n* minor formatting change\r\n\r\nCo-authored-by: Jong Wook Kim <jongwook@openai.com>",
+    "author": "jibinmathew69",
+    "committer": "web-flow",
+    "date": "2022-09-30T21:45:51+00:00",
+    "url": "https://github.com/openai/whisper/commit/0b1ba3d46ebf7fe6f953acfd8cad62a4f851b49f"
+  },
+  {
+    "sha": "60132ade70e00b843d93542fcb37b58c0d8bf9e7",
+    "message": "Use , character instead of . for SRT output. (#197)\n\nThe SRT format uses the decimal comma character as the fractional separator rather than the decimal point character. Adjust format_timestamp and write_srt to specify the separator character.\r\n\r\nSee https://en.wikipedia.org/wiki/SubRip#:~:text=the%20fractional%20separator%20used%20is%20the%20comma%2C%20since%20the%20program%20was%20written%20in%20france.",
+    "author": "codebycaleb",
+    "committer": "web-flow",
+    "date": "2022-09-30T03:44:12+00:00",
+    "url": "https://github.com/openai/whisper/commit/60132ade70e00b843d93542fcb37b58c0d8bf9e7"
+  },
+  {
+    "sha": "7cb4cc21bf58907914310e7c38523258728bb048",
+    "message": "allowing nonzero initial temperature",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2022-09-30T01:05:12+00:00",
+    "url": "https://github.com/openai/whisper/commit/7cb4cc21bf58907914310e7c38523258728bb048"
+  },
+  {
+    "sha": "30dc5c581bcd98d668bf9ea64dad9b2e65d5b24d",
+    "message": "pointer to the show and tell section",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2022-09-29T21:57:12+00:00",
+    "url": "https://github.com/openai/whisper/commit/30dc5c581bcd98d668bf9ea64dad9b2e65d5b24d"
+  },
+  {
+    "sha": "5905e503b8114577e22540b540c64bcfc98d5ad3",
+    "message": "Update README.md (#161)\n\n* Update README.md\r\n\r\n* merging paragraphs\r\n\r\nCo-authored-by: Jong Wook Kim <jongwook@nyu.edu>",
+    "author": "szpasztor",
+    "committer": "web-flow",
+    "date": "2022-09-29T21:18:54+00:00",
+    "url": "https://github.com/openai/whisper/commit/5905e503b8114577e22540b540c64bcfc98d5ad3"
+  },
+  {
+    "sha": "0457aac3427c35da24bc7adcf8e1cdb4566f18d6",
+    "message": "Adds missing command for install (mac) (#90)\n\n* Adds missing command for install (mac)\r\n\r\nRequired for users who didn't previously have Rust installed.\r\n\r\n* minor wording change\r\n\r\nCo-authored-by: Jong Wook Kim <jongwook@nyu.edu>",
+    "author": "flockonus",
+    "committer": "web-flow",
+    "date": "2022-09-29T21:08:58+00:00",
+    "url": "https://github.com/openai/whisper/commit/0457aac3427c35da24bc7adcf8e1cdb4566f18d6"
+  },
+  {
+    "sha": "deafef05f33179b8dd865893eb4705b513f906dc",
+    "message": "Update audio.py (#178)\n\nadd '-nostdin' argument",
+    "author": "sawadata",
+    "committer": "web-flow",
+    "date": "2022-09-29T19:34:04+00:00",
+    "url": "https://github.com/openai/whisper/commit/deafef05f33179b8dd865893eb4705b513f906dc"
+  },
+  {
+    "sha": "2b0c2971af0ad616ffca0e0df5324b4ce5152914",
+    "message": "Don't update duration if last timestamp is same as begin (#191)",
+    "author": "vickianand",
+    "committer": "web-flow",
+    "date": "2022-09-29T19:27:48+00:00",
+    "url": "https://github.com/openai/whisper/commit/2b0c2971af0ad616ffca0e0df5324b4ce5152914"
+  },
+  {
+    "sha": "62fe7f1009a534986ac1d32a4aef8c244d029c28",
+    "message": "patience definition to match the paper",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2022-09-28T02:00:41+00:00",
+    "url": "https://github.com/openai/whisper/commit/62fe7f1009a534986ac1d32a4aef8c244d029c28"
+  },
+  {
+    "sha": "b4308c478217f00436c387694e5e848cc87c7fb5",
+    "message": "fix: transcribe verbosity (#140)",
+    "author": "nick-konovalchuk",
+    "committer": "web-flow",
+    "date": "2022-09-26T18:46:21+00:00",
+    "url": "https://github.com/openai/whisper/commit/b4308c478217f00436c387694e5e848cc87c7fb5"
+  },
+  {
+    "sha": "9c8183a1790efa6f8c7e47fc9b73131c4b66e153",
+    "message": "Use PyTorch as logits transpose for ONNX support (#141)",
+    "author": "mgoin",
+    "committer": "web-flow",
+    "date": "2022-09-26T17:54:26+00:00",
+    "url": "https://github.com/openai/whisper/commit/9c8183a1790efa6f8c7e47fc9b73131c4b66e153"
+  },
+  {
+    "sha": "2037b65f3f57ff5174c32dcf6c081de07aadb2d4",
+    "message": "Context prompt (#128)\n\nCo-authored-by: Jong Wook Kim <jongwook@nyu.edu>",
+    "author": "VulumeCode",
+    "committer": "web-flow",
+    "date": "2022-09-26T12:22:33+00:00",
+    "url": "https://github.com/openai/whisper/commit/2037b65f3f57ff5174c32dcf6c081de07aadb2d4"
+  },
+  {
+    "sha": "fc0f40981ded1c74db4ce57878b4d7f56fec1b9c",
+    "message": "Write each sentence as a separate line for the txt output (#101)\n\n* Write each sentence as a separate line for the txt output\r\n\r\nWrite each sentence as a separate line for the txt output\r\n\r\n* Update utils.py\r\n\r\nCo-authored-by: EliEron <example@example.com>\r\nCo-authored-by: Jong Wook Kim <jongwook@nyu.edu>",
+    "author": "EliEron",
+    "committer": "web-flow",
+    "date": "2022-09-26T11:52:28+00:00",
+    "url": "https://github.com/openai/whisper/commit/fc0f40981ded1c74db4ce57878b4d7f56fec1b9c"
+  },
+  {
+    "sha": "520796a34c46f7e6c56a65b50d9c6e09e2637b5d",
+    "message": "fix token suppression (#123)",
+    "author": "VulumeCode",
+    "committer": "web-flow",
+    "date": "2022-09-26T11:35:21+00:00",
+    "url": "https://github.com/openai/whisper/commit/520796a34c46f7e6c56a65b50d9c6e09e2637b5d"
+  },
+  {
+    "sha": "ead77fab97e3abaec98a29e28f70874d619670e8",
+    "message": "add srt subtitle export utility (#102)\n\n* add srt subtitle export utility\r\n\r\n* simplifying\r\n\r\nCo-authored-by: Jong Wook Kim <jongwook@nyu.edu>",
+    "author": "fcakyon",
+    "committer": "web-flow",
+    "date": "2022-09-26T10:50:26+00:00",
+    "url": "https://github.com/openai/whisper/commit/ead77fab97e3abaec98a29e28f70874d619670e8"
+  },
+  {
+    "sha": "5485428c81fa390e212eea0bcd646815a71112da",
+    "message": "arch linux ffmpeg install (#93)",
+    "author": "stupid-kid-af",
+    "committer": "web-flow",
+    "date": "2022-09-26T10:24:47+00:00",
+    "url": "https://github.com/openai/whisper/commit/5485428c81fa390e212eea0bcd646815a71112da"
+  },
+  {
+    "sha": "9e7e418ff1e7a9f1c5f72a753385c683ff57b967",
+    "message": "add progress bar for transcribe loop (#100)\n\n* add progress bar to transcribe loop\r\n\r\n* improved warning message for English-only models\r\n\r\n* add --condition_on_previous_text\r\n\r\n* progressbar renames\r\n\r\nCo-authored-by: Jong Wook Kim <jongwook@nyu.edu>",
+    "author": "fcakyon",
+    "committer": "web-flow",
+    "date": "2022-09-26T10:24:13+00:00",
+    "url": "https://github.com/openai/whisper/commit/9e7e418ff1e7a9f1c5f72a753385c683ff57b967"
+  },
+  {
+    "sha": "5d8d3e75a4826fe5f01205d81c3017a805fc2bf9",
+    "message": "add --condition_on_previous_text",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2022-09-25T12:16:08+00:00",
+    "url": "https://github.com/openai/whisper/commit/5d8d3e75a4826fe5f01205d81c3017a805fc2bf9"
+  },
+  {
+    "sha": "2d3032de014c514d5c029baccb898b5342463674",
+    "message": "improved warning message for English-only models",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2022-09-25T09:10:36+00:00",
+    "url": "https://github.com/openai/whisper/commit/2d3032de014c514d5c029baccb898b5342463674"
+  },
+  {
+    "sha": "8cf36f3508c9acd341a45eb2364239a3d81458b9",
+    "message": "allow hyphens and single quotes between words",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2022-09-23T11:11:27+00:00",
+    "url": "https://github.com/openai/whisper/commit/8cf36f3508c9acd341a45eb2364239a3d81458b9"
+  },
+  {
+    "sha": "15ab54826343c27cfaf44ce31e9c8fb63d0aa775",
+    "message": "nocaptions -> nospeech to match the paper figure",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2022-09-23T06:45:32+00:00",
+    "url": "https://github.com/openai/whisper/commit/15ab54826343c27cfaf44ce31e9c8fb63d0aa775"
+  },
+  {
+    "sha": "61989529b7e25762ac65c79d251d872397975db1",
+    "message": "Fix possible mistake when loading model to device (#57)\n\nBefore this change, the model is loaded into GPU regardless of the value of \"device\" argument in CLI.\r\n\r\n(e.g. whisper \"test.wav\" --device cpu loads into GPU anyway)",
+    "author": "abumj",
+    "committer": "web-flow",
+    "date": "2022-09-23T06:21:47+00:00",
+    "url": "https://github.com/openai/whisper/commit/61989529b7e25762ac65c79d251d872397975db1"
+  },
+  {
+    "sha": "f296bcd3fac41525f1c5ab467062776f8e13e4d0",
+    "message": "Avoid keeping redundant copies of model weights in memory during load (#42)\n\n* don't keep copies of model weights in host memory\r\n\r\n* adding type annotation\r\n\r\nCo-authored-by: Jong Wook Kim <jongwook@nyu.edu>",
+    "author": "drdaxxy",
+    "committer": "web-flow",
+    "date": "2022-09-23T03:57:39+00:00",
+    "url": "https://github.com/openai/whisper/commit/f296bcd3fac41525f1c5ab467062776f8e13e4d0"
+  },
+  {
+    "sha": "a4fe05aa71254cfd9fd1b11422df7aa30bfb13b8",
+    "message": "Add conda environment.yml (and fix requirements.txt) (#8)\n\n* fix: more-itertools name in requirements.txt\r\n\r\n* feature: minimal environment.yml for conda\r\n\r\n* Revert \"feature: minimal environment.yml for conda\"\r\n\r\nThis reverts commit 8fd7438b368b0eb5df85f667fea911f293fa5e6d.\r\n\r\nCo-authored-by: Jong Wook Kim <jongwook@nyu.edu>",
+    "author": "sradc",
+    "committer": "web-flow",
+    "date": "2022-09-23T03:30:45+00:00",
+    "url": "https://github.com/openai/whisper/commit/a4fe05aa71254cfd9fd1b11422df7aa30bfb13b8"
+  },
+  {
+    "sha": "957ffc77de9a15a67f1d847e8d7c00365787c56c",
+    "message": "Add rust as a dependency (#30)\n\n* Add rust as a dependency\r\n\r\n* Update README.md\r\n\r\nCo-authored-by: Jong Wook Kim <ilikekjw@gmail.com>",
+    "author": "gglanzani",
+    "committer": "web-flow",
+    "date": "2022-09-23T03:26:38+00:00",
+    "url": "https://github.com/openai/whisper/commit/957ffc77de9a15a67f1d847e8d7c00365787c56c"
+  },
+  {
+    "sha": "59f543e2188ca5846d3595479f78ce1c2be2bfa2",
+    "message": "Fix exception cause in audio.py (#33)",
+    "author": "cool-RR",
+    "committer": "web-flow",
+    "date": "2022-09-23T03:12:37+00:00",
+    "url": "https://github.com/openai/whisper/commit/59f543e2188ca5846d3595479f78ce1c2be2bfa2"
+  },
+  {
+    "sha": "c85eaaae293366fb1ac6a4e1c06cb374e4c341de",
+    "message": "Use UTF-8 encoding to save the txt and vtt files (#37)\n\nExplicitly set the text encoding to UTF-8 in order to avoid UnicodeEncodeErrors\r\n\r\nCo-authored-by: Jong Wook Kim <jongwook@nyu.edu>",
+    "author": "hanacchi",
+    "committer": "web-flow",
+    "date": "2022-09-23T03:10:55+00:00",
+    "url": "https://github.com/openai/whisper/commit/c85eaaae293366fb1ac6a4e1c06cb374e4c341de"
+  },
+  {
+    "sha": "759e8d47a8c56ee4a8c5ece1aaf6e60e60df8dd4",
+    "message": "Fix output_dir argument when audio file is a path (#45)",
+    "author": "EliEron",
+    "committer": "web-flow",
+    "date": "2022-09-23T02:38:37+00:00",
+    "url": "https://github.com/openai/whisper/commit/759e8d47a8c56ee4a8c5ece1aaf6e60e60df8dd4"
+  },
+  {
+    "sha": "c0607e8d222b04886bfea12346dacdf04af4ea13",
+    "message": "Add scoop install for windows (#48)\n\nAdding scoop install to setup for windows for ffmpeg",
+    "author": "bubthegreat",
+    "committer": "web-flow",
+    "date": "2022-09-23T02:37:57+00:00",
+    "url": "https://github.com/openai/whisper/commit/c0607e8d222b04886bfea12346dacdf04af4ea13"
+  },
+  {
+    "sha": "e90b8fa7e845ae184ed9aa0babcf3cde6f16719e",
+    "message": "Merge pull request #14 from bquast/patch-1\n\nmake LICENSE a link instead of code-formatted text",
+    "author": "jongwook",
+    "committer": "web-flow",
+    "date": "2022-09-22T02:51:05+00:00",
+    "url": "https://github.com/openai/whisper/commit/e90b8fa7e845ae184ed9aa0babcf3cde6f16719e"
+  },
+  {
+    "sha": "f83cb83a4220e626e0e43c7481126c251072e3e9",
+    "message": "Merge pull request #24 from ldanilov/patch-1\n\nfixes the link to the model paper",
+    "author": "jongwook",
+    "committer": "web-flow",
+    "date": "2022-09-22T02:48:57+00:00",
+    "url": "https://github.com/openai/whisper/commit/f83cb83a4220e626e0e43c7481126c251072e3e9"
+  },
+  {
+    "sha": "45fc3d43c19e9185b16666c01234ac14e7accfd7",
+    "message": "fixes the link to the model paper",
+    "author": "ldanilov",
+    "committer": "web-flow",
+    "date": "2022-09-22T01:25:17+00:00",
+    "url": "https://github.com/openai/whisper/commit/45fc3d43c19e9185b16666c01234ac14e7accfd7"
+  },
+  {
+    "sha": "08a739ad79ac90d0d03c41a726a8bcc3ce9fe0e7",
+    "message": "make LICENSE a link instead of code-formatted text",
+    "author": "bquast",
+    "committer": "web-flow",
+    "date": "2022-09-21T21:17:02+00:00",
+    "url": "https://github.com/openai/whisper/commit/08a739ad79ac90d0d03c41a726a8bcc3ce9fe0e7"
+  },
+  {
+    "sha": "49a3ffc99735e3d1e8843c85de6a3aca36f03ae2",
+    "message": "add section Available models and languages",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2022-09-21T20:36:25+00:00",
+    "url": "https://github.com/openai/whisper/commit/49a3ffc99735e3d1e8843c85de6a3aca36f03ae2"
+  },
+  {
+    "sha": "cfd6bdda2192558352d04c4086ed838793e9b535",
+    "message": "a note on speed-accuracy tradeoffs",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2022-09-21T17:58:56+00:00",
+    "url": "https://github.com/openai/whisper/commit/cfd6bdda2192558352d04c4086ed838793e9b535"
+  },
+  {
+    "sha": "834f00a0ea7521239df548009567b3a507c9b166",
+    "message": "making small model the default",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2022-09-21T17:45:03+00:00",
+    "url": "https://github.com/openai/whisper/commit/834f00a0ea7521239df548009567b3a507c9b166"
+  },
+  {
+    "sha": "6e3be77e1a105e59086e3e21ff5f609fd6fa89a5",
+    "message": "initial commit",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2022-09-21T15:43:20+00:00",
+    "url": "https://github.com/openai/whisper/commit/6e3be77e1a105e59086e3e21ff5f609fd6fa89a5"
+  }
+]

@@ -1,0 +1,4002 @@
+[
+  {
+    "sha": "8d4fc4a85cde93a0502909fdccec1b807d903a38",
+    "message": "MNT Bump to Python 3.11 for remaining pymin CI builds (#32555)\n\nCo-authored-by: Loïc Estève <loic.esteve@ymail.com>",
+    "author": "DeaMariaLeon",
+    "committer": "web-flow",
+    "date": "2025-10-23T15:50:46+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/8d4fc4a85cde93a0502909fdccec1b807d903a38"
+  },
+  {
+    "sha": "081dffd88dde7195261f020b62bdfd2d0eb56305",
+    "message": "CI Handle `[all random seeds]` commit marker in GHA (#32505)\n\nCo-authored-by: Loïc Estève <loic.esteve@ymail.com>",
+    "author": "thomass-dev",
+    "committer": "web-flow",
+    "date": "2025-10-23T15:49:06+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/081dffd88dde7195261f020b62bdfd2d0eb56305"
+  },
+  {
+    "sha": "eaab848275da772e4295d57c0c263d9cd39e1417",
+    "message": "DOC: Clarify recommended usage of fit_transform() vs fit().transform() in TargetEncoder (#32347)",
+    "author": "Achyuthan-S",
+    "committer": "web-flow",
+    "date": "2025-10-23T15:15:35+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/eaab848275da772e4295d57c0c263d9cd39e1417"
+  },
+  {
+    "sha": "3eb55e2a8c5303aa24237654997245315cb0471d",
+    "message": "MNT Remove tomli additional dependency from .pre-commit.yaml (#32550)",
+    "author": "lesteve",
+    "committer": "web-flow",
+    "date": "2025-10-23T11:47:58+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/3eb55e2a8c5303aa24237654997245315cb0471d"
+  },
+  {
+    "sha": "4f8ed074ca1ccbcbe62498fc9c0e5c553d91306e",
+    "message": "FEA Add array API support for temperature scaling in CalibratedClassifierCV (#32246)\n\nCo-authored-by: Lucy Liu <jliu176@gmail.com>",
+    "author": "OmarManzoor",
+    "committer": "web-flow",
+    "date": "2025-10-23T11:34:24+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/4f8ed074ca1ccbcbe62498fc9c0e5c553d91306e"
+  },
+  {
+    "sha": "f1261a9356fe4519ac25af3a2e2b7ec31de3be96",
+    "message": "MNT Use const for DEFAULT_SEED in _random.pxd (#32537)",
+    "author": "Nitin-Prata",
+    "committer": "web-flow",
+    "date": "2025-10-22T15:13:13+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/f1261a9356fe4519ac25af3a2e2b7ec31de3be96"
+  },
+  {
+    "sha": "a3a3b5ad15c7566746288ed32d9875cd8542db95",
+    "message": ":lock: :robot: CI Update lock files for scipy-dev CI build(s) :lock: :robot: (#32542)\n\nCo-authored-by: Lock file bot <noreply@github.com>\nCo-authored-by: Olivier Grisel <olivier.grisel@ensta.org>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-10-21T16:22:24+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/a3a3b5ad15c7566746288ed32d9875cd8542db95"
+  },
+  {
+    "sha": "7211ee4dc422dd9fc8ed380fd7523f78257cacb4",
+    "message": "MNT Clean up deprecations for 1.8: fit_params (#32521)",
+    "author": "FrancoisPgm",
+    "committer": "web-flow",
+    "date": "2025-10-21T16:18:19+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/7211ee4dc422dd9fc8ed380fd7523f78257cacb4"
+  },
+  {
+    "sha": "597646a32b8b8737ee1e0a566186307d336ac461",
+    "message": "MAINT add jupyter extension and pre-commit in devcontainer (#32342)\n\nCo-authored-by: Loïc Estève <loic.esteve@ymail.com>",
+    "author": "glemaitre",
+    "committer": "web-flow",
+    "date": "2025-10-21T16:10:06+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/597646a32b8b8737ee1e0a566186307d336ac461"
+  },
+  {
+    "sha": "b65c6f0b9f40ebdbe9e44007f8387f9d145abaee",
+    "message": "DOC update the list of scikit-learn members (#32548)",
+    "author": "glemaitre",
+    "committer": "web-flow",
+    "date": "2025-10-21T13:57:22+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/b65c6f0b9f40ebdbe9e44007f8387f9d145abaee"
+  },
+  {
+    "sha": "f5511be2376a86b92c36d776e43a687a7bf9a2f6",
+    "message": "MNT bump to Python 3.11 for `pymin_conda_forge_openblas_min_dependencies` (#32530)",
+    "author": "StefanieSenger",
+    "committer": "web-flow",
+    "date": "2025-10-21T08:56:55+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/f5511be2376a86b92c36d776e43a687a7bf9a2f6"
+  },
+  {
+    "sha": "7f91c8fa00271785ab94a4cf50c96344a0d0030a",
+    "message": "MNT: Replace internal _searchsorted helper with api xp.searchsorted support (#32547)\n\nCo-authored-by: Zubair Shakoor <zubair.shakoor@A006-00863.local>",
+    "author": "zubairshakoorarbisoft",
+    "committer": "web-flow",
+    "date": "2025-10-20T16:16:40+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/7f91c8fa00271785ab94a4cf50c96344a0d0030a"
+  },
+  {
+    "sha": "f498ff2f1b9a8c0602823eef19882d970c50145d",
+    "message": "MNT Fix 'make clean' for free-threaded Python (#32531)",
+    "author": "lesteve",
+    "committer": "web-flow",
+    "date": "2025-10-20T14:18:36+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/f498ff2f1b9a8c0602823eef19882d970c50145d"
+  },
+  {
+    "sha": "e44838d8c85a8063df9803924358f26bd985fef6",
+    "message": "MNT Fix pandas 3 `select_dtypes` warning (#32545)",
+    "author": "ogrisel",
+    "committer": "web-flow",
+    "date": "2025-10-20T13:48:35+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/e44838d8c85a8063df9803924358f26bd985fef6"
+  },
+  {
+    "sha": "e2d44a25905ccf9235038a32745482c0f417b254",
+    "message": "DOC: Fix typo in LatentDirichletAllocation user guide (#32539)",
+    "author": "yuanx749",
+    "committer": "web-flow",
+    "date": "2025-10-20T13:45:42+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/e2d44a25905ccf9235038a32745482c0f417b254"
+  },
+  {
+    "sha": "12a04b6c531fd1349fe68f8da07533c784eaf132",
+    "message": "MNT Clean up deprecations for 1.8: base_estimator arg in SelfTrainingClassifier (#32524)",
+    "author": "FrancoisPgm",
+    "committer": "web-flow",
+    "date": "2025-10-20T12:17:22+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/12a04b6c531fd1349fe68f8da07533c784eaf132"
+  },
+  {
+    "sha": "43c5887114a1d8999d411ae2eb99bc039852954d",
+    "message": "MNT Clean up deprecations for 1.8: generate_only in check_estimator (#32525)",
+    "author": "FrancoisPgm",
+    "committer": "web-flow",
+    "date": "2025-10-20T12:16:00+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/43c5887114a1d8999d411ae2eb99bc039852954d"
+  },
+  {
+    "sha": "6a406603fc0728deb67f402ad910c4449d4ea876",
+    "message": "MNT Clean up deprecations for 1.8: _estimator_html_repr (#32527)",
+    "author": "FrancoisPgm",
+    "committer": "web-flow",
+    "date": "2025-10-20T12:14:25+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/6a406603fc0728deb67f402ad910c4449d4ea876"
+  },
+  {
+    "sha": "c932a1ccdb49cfff1b957498a74632b57365c600",
+    "message": ":lock: :robot: CI Update lock files for free-threaded CI build(s) :lock: :robot: (#32541)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-10-20T08:12:08+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/c932a1ccdb49cfff1b957498a74632b57365c600"
+  },
+  {
+    "sha": "de4fb46086f003bf6978d36c11053521ca32e047",
+    "message": ":lock: :robot: CI Update lock files for array-api CI build(s) :lock: :robot: (#32543)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-10-20T08:11:50+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/de4fb46086f003bf6978d36c11053521ca32e047"
+  },
+  {
+    "sha": "661959893e3f204815afc8abf5e031bd56edec34",
+    "message": ":lock: :robot: CI Update lock files for main CI build(s) :lock: :robot: (#32544)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-10-20T08:11:05+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/661959893e3f204815afc8abf5e031bd56edec34"
+  },
+  {
+    "sha": "428a8cbdcbc0241c40209ac68653ac11b9e9e505",
+    "message": "FIX Substitute validate_data when both _check_feature_names and _check_n_features are used (#32481)",
+    "author": "Microcosmos22",
+    "committer": "web-flow",
+    "date": "2025-10-18T13:01:57+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/428a8cbdcbc0241c40209ac68653ac11b9e9e505"
+  },
+  {
+    "sha": "e409401e6a7c1431b0e3ba38b58adea41c197219",
+    "message": "DOC: Remove 'print(__doc__)' in scikit-learn examples (#32529)",
+    "author": "star1327p",
+    "committer": "web-flow",
+    "date": "2025-10-18T06:26:03+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/e409401e6a7c1431b0e3ba38b58adea41c197219"
+  },
+  {
+    "sha": "baf965de6b054b9161f1439744d402b57ec732c1",
+    "message": "CI Remove python 3.10 wheels (#32522)",
+    "author": "DeaMariaLeon",
+    "committer": "web-flow",
+    "date": "2025-10-17T14:13:12+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/baf965de6b054b9161f1439744d402b57ec732c1"
+  },
+  {
+    "sha": "7d8b4396a133127b6fa9780915bb3545a53603d0",
+    "message": "DOC Add reference to OpenMP parallelism in MiniBatchKMeans doc (#32520)\n\nCo-authored-by: Loïc Estève <loic.esteve@ymail.com>",
+    "author": "KennethEnevoldsen",
+    "committer": "web-flow",
+    "date": "2025-10-17T14:11:19+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/7d8b4396a133127b6fa9780915bb3545a53603d0"
+  },
+  {
+    "sha": "c6b547c57e79cb72bb19b5e032ad2a2f028bdfea",
+    "message": "FIX Guess theme based on estimator parent node color (#32477)",
+    "author": "rouk1",
+    "committer": "web-flow",
+    "date": "2025-10-17T12:14:54+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/c6b547c57e79cb72bb19b5e032ad2a2f028bdfea"
+  },
+  {
+    "sha": "56c74de012ab2c464824938b455e370fd58a34ed",
+    "message": "Fix pandas warning for pandas 3.0 (#32523)",
+    "author": "ogrisel",
+    "committer": "web-flow",
+    "date": "2025-10-17T10:08:15+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/56c74de012ab2c464824938b455e370fd58a34ed"
+  },
+  {
+    "sha": "a9b3898e56c9e97b63d4699160b1de440e3f2947",
+    "message": "DOC Add cross-refs to references in examples (#32514)",
+    "author": "star1327p",
+    "committer": "web-flow",
+    "date": "2025-10-17T07:09:21+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/a9b3898e56c9e97b63d4699160b1de440e3f2947"
+  },
+  {
+    "sha": "6e222813b8f84621f9c98f2fcf496fa53f607007",
+    "message": "CI Set `COMMIT_MESSAGE` to allow commit markers detection in `unit-tests.yml` (#32501)",
+    "author": "thomass-dev",
+    "committer": "web-flow",
+    "date": "2025-10-16T15:17:49+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/6e222813b8f84621f9c98f2fcf496fa53f607007"
+  },
+  {
+    "sha": "0c27a07f68e0eda7e1fcbce44a7615addec7f232",
+    "message": "DOC Clarify splitter criteria in Random Forest and Decision Tree (#32416)",
+    "author": "ArturoAmorQ",
+    "committer": "web-flow",
+    "date": "2025-10-16T06:53:51+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/0c27a07f68e0eda7e1fcbce44a7615addec7f232"
+  },
+  {
+    "sha": "796de8ea12f98e74e79242babe31a3692472e69c",
+    "message": "CI Update test file regex for check-changelog.yml rule (#32507)",
+    "author": "DeaMariaLeon",
+    "committer": "web-flow",
+    "date": "2025-10-15T16:23:44+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/796de8ea12f98e74e79242babe31a3692472e69c"
+  },
+  {
+    "sha": "90ef87a79e959dd6969bc67c2ef1cbb65a11389d",
+    "message": "Fix `cython-lint` reported problem in `sklearn/cluster/_hdbscan/_tree.pyx` (#32499)",
+    "author": "ogrisel",
+    "committer": "web-flow",
+    "date": "2025-10-14T16:57:20+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/90ef87a79e959dd6969bc67c2ef1cbb65a11389d"
+  },
+  {
+    "sha": "38a5ab4d4841effc258142e148fcf8a3df809dd3",
+    "message": "DOC Correct typos and format issues in examples (#32494)",
+    "author": "star1327p",
+    "committer": "web-flow",
+    "date": "2025-10-14T12:54:12+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/38a5ab4d4841effc258142e148fcf8a3df809dd3"
+  },
+  {
+    "sha": "79c11ad64d67fd8dd3ea7f59f8d1b876b4385f18",
+    "message": "DOC make build instructions more coherent in `doc/developers/advanced_installation.rst` (#32343)",
+    "author": "AnneBeyer",
+    "committer": "web-flow",
+    "date": "2025-10-14T09:56:49+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/79c11ad64d67fd8dd3ea7f59f8d1b876b4385f18"
+  },
+  {
+    "sha": "bde39c1afc8de16ff50ff743b40b89acfd44dd4c",
+    "message": "CI Do not close automated wheels issue when tests pass (#32493)",
+    "author": "lesteve",
+    "committer": "web-flow",
+    "date": "2025-10-13T15:45:19+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/bde39c1afc8de16ff50ff743b40b89acfd44dd4c"
+  },
+  {
+    "sha": "5f1491a703ce531a2db45adc7d8fcec5493cdf99",
+    "message": "Add support for array API to RidgeCV, RidgeClassifier and RidgeClassifierCV (#27961)\n\nCo-authored-by: Olivier Grisel <olivier.grisel@ensta.org>\nCo-authored-by: Omar Salman <omar.salman@arbisoft.com>",
+    "author": "jeromedockes",
+    "committer": "web-flow",
+    "date": "2025-10-13T15:41:02+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/5f1491a703ce531a2db45adc7d8fcec5493cdf99"
+  },
+  {
+    "sha": "7b7ba5e93f19e515e00840f491c8ea1f24115154",
+    "message": ":lock: :robot: CI Update lock files for main CI build(s) :lock: :robot: (#32486)\n\nCo-authored-by: Lock file bot <noreply@github.com>\nCo-authored-by: Olivier Grisel <olivier.grisel@ensta.org>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-10-13T15:04:15+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/7b7ba5e93f19e515e00840f491c8ea1f24115154"
+  },
+  {
+    "sha": "fdeeda1550fea670cc216fb6b07f80846fa4a164",
+    "message": "MNT Enforce `--ban-relative-imports` in cython-lint (#32489)\n\nCo-authored-by: Loïc Estève <loic.esteve@ymail.com>",
+    "author": "MarcoGorelli",
+    "committer": "web-flow",
+    "date": "2025-10-13T12:22:14+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/fdeeda1550fea670cc216fb6b07f80846fa4a164"
+  },
+  {
+    "sha": "eab19cb0d57262e41cc5f7ed647d2004d90b039e",
+    "message": "MAINT remove the conda-forge/label/python_rc from the free-threaded lock file config (#32488)",
+    "author": "ogrisel",
+    "committer": "web-flow",
+    "date": "2025-10-13T12:11:10+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/eab19cb0d57262e41cc5f7ed647d2004d90b039e"
+  },
+  {
+    "sha": "c895909eb91655b6b8719b9c70f3f6e3932a0f28",
+    "message": "CI Add link to changelog instructions when check-changelog fails (#32464)\n\nCo-authored-by: Loïc Estève <loic.esteve@ymail.com>",
+    "author": "EmilyXinyi",
+    "committer": "web-flow",
+    "date": "2025-10-13T11:33:23+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/c895909eb91655b6b8719b9c70f3f6e3932a0f28"
+  },
+  {
+    "sha": "c05ef224774db0d04e30f89f3e782c42f0951f25",
+    "message": "MNT Clean-up deprecations for 1.8: Remove the positional arg deprecation warning for groups param in RFE (#32454)",
+    "author": "FrancoisPgm",
+    "committer": "web-flow",
+    "date": "2025-10-13T10:57:52+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/c05ef224774db0d04e30f89f3e782c42f0951f25"
+  },
+  {
+    "sha": "3441e6652b3f7878cf7588ca4d0f9accd391cdc2",
+    "message": "DOC: Consolidate the references in Incremental PCA (#32461)",
+    "author": "star1327p",
+    "committer": "web-flow",
+    "date": "2025-10-13T09:28:41+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/3441e6652b3f7878cf7588ca4d0f9accd391cdc2"
+  },
+  {
+    "sha": "8abb89f0788d5a7763936ff317c30c4e35ce722f",
+    "message": ":lock: :robot: CI Update lock files for free-threaded CI build(s) :lock: :robot: (#32483)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-10-13T07:40:27+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/8abb89f0788d5a7763936ff317c30c4e35ce722f"
+  },
+  {
+    "sha": "fc60c4659e11d1fa31839410438d21bcce2e259b",
+    "message": ":lock: :robot: CI Update lock files for scipy-dev CI build(s) :lock: :robot: (#32484)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-10-13T07:39:49+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/fc60c4659e11d1fa31839410438d21bcce2e259b"
+  },
+  {
+    "sha": "b37320bad2a45968213c247b5b46ee29a71bb212",
+    "message": ":lock: :robot: CI Update lock files for array-api CI build(s) :lock: :robot: (#32485)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-10-13T07:39:08+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/b37320bad2a45968213c247b5b46ee29a71bb212"
+  },
+  {
+    "sha": "5bbbc77f97a8b362e12e4cc365ae35780cfcc3f7",
+    "message": "DOC: Replace hard-coded \"10%\" with validation_fraction in MLPClassifi… (#32468)",
+    "author": "Flakes342",
+    "committer": "web-flow",
+    "date": "2025-10-12T02:05:42+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/5bbbc77f97a8b362e12e4cc365ae35780cfcc3f7"
+  },
+  {
+    "sha": "c89ea9c4427878d144f475709cf0eb8771cd908a",
+    "message": "MNT Fix script to bump dependencies (#32471)",
+    "author": "lesteve",
+    "committer": "web-flow",
+    "date": "2025-10-11T07:00:01+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/c89ea9c4427878d144f475709cf0eb8771cd908a"
+  },
+  {
+    "sha": "50a1465b90bbeb4f42cfb910234b486e6415d02e",
+    "message": "MAINT remove XFAIL marker in `test_weighted_percentile_array_api_consistency` for array-api-strict (#32470)",
+    "author": "ogrisel",
+    "committer": "web-flow",
+    "date": "2025-10-11T05:21:20+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/50a1465b90bbeb4f42cfb910234b486e6415d02e"
+  },
+  {
+    "sha": "90d55e84594045e5c1866cd8752447d9077244ac",
+    "message": "MNT Use absolute import in sklearn/metrics/_pairwise_distances_reduction/_base.pyx.tp (#32469)",
+    "author": "VYaswanthKumar",
+    "committer": "web-flow",
+    "date": "2025-10-10T14:20:05+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/90d55e84594045e5c1866cd8752447d9077244ac"
+  },
+  {
+    "sha": "fad0826be6af1dd301b1f20629a943259517b94d",
+    "message": "DOC Adapt explanation of non-regression test (#32466)",
+    "author": "AnneBeyer",
+    "committer": "web-flow",
+    "date": "2025-10-10T10:01:50+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/fad0826be6af1dd301b1f20629a943259517b94d"
+  },
+  {
+    "sha": "5b75124adffe7ae07eebb3870a40e9a27e49f979",
+    "message": "MNT Use absolute imports in sklearn/svm/_liblinear.pyx (#32465)",
+    "author": "Nithurshen",
+    "committer": "web-flow",
+    "date": "2025-10-10T06:36:52+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/5b75124adffe7ae07eebb3870a40e9a27e49f979"
+  },
+  {
+    "sha": "bb9971f630bbb6b1479c1bae7d436c6450fa4627",
+    "message": "MNT Clean-up deprecations for 1.8: Deprecation of response_method=None in make_scorer (#32457)",
+    "author": "FrancoisPgm",
+    "committer": "web-flow",
+    "date": "2025-10-09T16:01:49+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/bb9971f630bbb6b1479c1bae7d436c6450fa4627"
+  },
+  {
+    "sha": "dd30610def362bb5763264ab591856213aacea02",
+    "message": "MNT Clean-up deprecations for 1.8: Deprecation of copy_X in TheilSenRegressor (#32456)",
+    "author": "FrancoisPgm",
+    "committer": "web-flow",
+    "date": "2025-10-09T16:01:19+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/dd30610def362bb5763264ab591856213aacea02"
+  },
+  {
+    "sha": "f63ec5414571268e0bb2613376f35d37591721b2",
+    "message": "MNT Clean-up deprecations for 1.8: Rename force_all_finite to ensure_all_finite (#32452)\n\nCo-authored-by: Jérémie du Boisberranger <jeremie@probabl.ai>",
+    "author": "FrancoisPgm",
+    "committer": "web-flow",
+    "date": "2025-10-09T15:34:46+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/f63ec5414571268e0bb2613376f35d37591721b2"
+  },
+  {
+    "sha": "f4161e7dad3fddea617ddbf0308c49302d28af63",
+    "message": "FEA Add array API support for brier_score_loss, log_loss, d2_brier_score and d2_log_loss_score (#32422)",
+    "author": "OmarManzoor",
+    "committer": "web-flow",
+    "date": "2025-10-09T14:40:07+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/f4161e7dad3fddea617ddbf0308c49302d28af63"
+  },
+  {
+    "sha": "12468c57a94959ea853146a1043d6f2db4111a00",
+    "message": "MNT Switch to absolute imports in sklearn/metrics/cluster/_expected_mutual_info_fast.pyx (#32453)",
+    "author": "Dex947",
+    "committer": "web-flow",
+    "date": "2025-10-09T12:00:49+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/12468c57a94959ea853146a1043d6f2db4111a00"
+  },
+  {
+    "sha": "fd0343ef9954153e6dfecf8f9548c39b0dce0781",
+    "message": "MNT Switch to absolute imports in sklearn/metrics/_pairwise_distances_reduction/_base.pxd.tp (#32450)",
+    "author": "Dex947",
+    "committer": "web-flow",
+    "date": "2025-10-09T10:52:51+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/fd0343ef9954153e6dfecf8f9548c39b0dce0781"
+  },
+  {
+    "sha": "887e6964413dd835b0ad7a8373c5fd4886fa5c16",
+    "message": "MNT Use absolute imports in sklearn/cluster/_hdbscan/_tree.pxd (#32451)",
+    "author": "Dex947",
+    "committer": "web-flow",
+    "date": "2025-10-09T10:03:43+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/887e6964413dd835b0ad7a8373c5fd4886fa5c16"
+  },
+  {
+    "sha": "9d9789684941e6a065955459c351fedd5c363184",
+    "message": "MNT Switch to absolute imports in sklearn/metrics/_pairwise_distances_reduction/_argkmin.pyx.tp (#32442)",
+    "author": "Dex947",
+    "committer": "web-flow",
+    "date": "2025-10-09T08:08:02+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/9d9789684941e6a065955459c351fedd5c363184"
+  },
+  {
+    "sha": "08124f7fd762f7d76b0c15d1068d6f9f67fae888",
+    "message": "MNT Switch to absolute imports in sklearn/metrics/_pairwise_distances_reduction/_datasets_pair.pxd.tp (#32444)",
+    "author": "Jongwan93",
+    "committer": "web-flow",
+    "date": "2025-10-09T08:02:08+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/08124f7fd762f7d76b0c15d1068d6f9f67fae888"
+  },
+  {
+    "sha": "5e6c2bb56b30f25fa677b2a54087af238747f9a6",
+    "message": "MNT Switch to absolute imports in sklearn/metrics/_pairwise_distances_reduction/_datasets_pair.pyx.tp (#32445)",
+    "author": "Jongwan93",
+    "committer": "web-flow",
+    "date": "2025-10-09T08:01:44+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/5e6c2bb56b30f25fa677b2a54087af238747f9a6"
+  },
+  {
+    "sha": "f621117e4950b8f78d96a984c8d69ecc1f3e4db7",
+    "message": "MNT Switch to absolute imports in sklearn/metrics/_pairwise_distances_reduction/_argkmin.pxd.tp (#32440)",
+    "author": "Dex947",
+    "committer": "web-flow",
+    "date": "2025-10-08T16:38:18+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/f621117e4950b8f78d96a984c8d69ecc1f3e4db7"
+  },
+  {
+    "sha": "9eb74c4146a75bd684da48286f8be9a0aa58441e",
+    "message": "FEA Add support for sparse input matrices in TSNE (#32433)",
+    "author": "ArturoAmorQ",
+    "committer": "web-flow",
+    "date": "2025-10-08T16:14:02+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/9eb74c4146a75bd684da48286f8be9a0aa58441e"
+  },
+  {
+    "sha": "6110ebee13c9f3722d66b398c988e2f1f5776055",
+    "message": "MNT Switch to absolute imports in sklearn/tree/_criterion.pxd (#32438)",
+    "author": "Nitin-Prata",
+    "committer": "web-flow",
+    "date": "2025-10-08T15:49:33+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/6110ebee13c9f3722d66b398c988e2f1f5776055"
+  },
+  {
+    "sha": "87a25cd1f5d2116a10bf7e77b849b0f6abd4dde3",
+    "message": "MNT Use absolute imports in sklearn/svm/_libsvm_sparse.pyx (#32437)",
+    "author": "Nitin-Prata",
+    "committer": "web-flow",
+    "date": "2025-10-08T15:36:30+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/87a25cd1f5d2116a10bf7e77b849b0f6abd4dde3"
+  },
+  {
+    "sha": "4345455b1fa2a979d4cbd5317537a92e5a215e37",
+    "message": "MNT Use absolute imports in _argkmin_classmode.pyx.tp (#32436)",
+    "author": "Microcosmos22",
+    "committer": "web-flow",
+    "date": "2025-10-08T15:00:39+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/4345455b1fa2a979d4cbd5317537a92e5a215e37"
+  },
+  {
+    "sha": "3258ef8e7ec3c81c33ad7c1262a6e2d3acccfa9f",
+    "message": "FIX: handling pandas missing values in HTML repr  (#32341)",
+    "author": "DeaMariaLeon",
+    "committer": "web-flow",
+    "date": "2025-10-08T14:30:05+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/3258ef8e7ec3c81c33ad7c1262a6e2d3acccfa9f"
+  },
+  {
+    "sha": "f32651751ddc01b07d3598ea3e7dfe40b739c7ac",
+    "message": "DOC Update the upper bounds policy in the making a release docs (#32432)",
+    "author": "jeremiedbb",
+    "committer": "web-flow",
+    "date": "2025-10-08T14:23:11+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/f32651751ddc01b07d3598ea3e7dfe40b739c7ac"
+  },
+  {
+    "sha": "d54c1820badeb1e817af73a2694f4103c29f65fc",
+    "message": "CI Dependabot update with CUDA CI fix (#32413)\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>\nCo-authored-by: Loïc Estève <loic.esteve@ymail.com>",
+    "author": "betatim",
+    "committer": "web-flow",
+    "date": "2025-10-08T13:39:27+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/d54c1820badeb1e817af73a2694f4103c29f65fc"
+  },
+  {
+    "sha": "ea9e824705cc6313aa65413e9ee245fa974f8dd6",
+    "message": " MNT Replace relative import in sklearn/metrics/_dist_metrics.pyx.tp (#32426)",
+    "author": "Abelarm",
+    "committer": "web-flow",
+    "date": "2025-10-08T06:52:37+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/ea9e824705cc6313aa65413e9ee245fa974f8dd6"
+  },
+  {
+    "sha": "27ecbad0283d6479ccf99bf44dea4b592bc47715",
+    "message": "MNT Replace relative import in sklearn/metrics/_dist_metrics.pxd.tp (#32425)",
+    "author": "Abelarm",
+    "committer": "web-flow",
+    "date": "2025-10-08T06:51:42+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/27ecbad0283d6479ccf99bf44dea4b592bc47715"
+  },
+  {
+    "sha": "fb4e08e0a7467d734bd9670fc6089c6fa24ecc04",
+    "message": "MNT Switch to absolute imports in sklearn/preprocessing/_target_encoder_fast.pyx (#32424)",
+    "author": "jimzijun",
+    "committer": "web-flow",
+    "date": "2025-10-08T06:50:56+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/fb4e08e0a7467d734bd9670fc6089c6fa24ecc04"
+  },
+  {
+    "sha": "d163a7aa0de5bccb2c7047ef805c8b2569bb8f3a",
+    "message": "MNT Switch to absolute imports in sklearn/preprocessing/_csr_polynomial_expansion.pyx (#32423)",
+    "author": "jimzijun",
+    "committer": "web-flow",
+    "date": "2025-10-08T06:50:15+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/d163a7aa0de5bccb2c7047ef805c8b2569bb8f3a"
+  },
+  {
+    "sha": "9d14d129c8d37585b15cb70295a694664390d0d0",
+    "message": "MNT Use absolute imports in sklearn/utils/_fast_dict.pxd (#32421)",
+    "author": "dipak0000812",
+    "committer": "web-flow",
+    "date": "2025-10-07T16:15:35+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/9d14d129c8d37585b15cb70295a694664390d0d0"
+  },
+  {
+    "sha": "7ea267c1e1864b0c306c51586ecdb43fdc900844",
+    "message": "BLD Improve dependency tracking in Cython meson generator (#32420)",
+    "author": "lesteve",
+    "committer": "web-flow",
+    "date": "2025-10-07T15:43:02+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/7ea267c1e1864b0c306c51586ecdb43fdc900844"
+  },
+  {
+    "sha": "b36cc829941fe0e42a3df4359c286e533e8007fd",
+    "message": "MNT Use absolute imports in _middle_term_computer.pyx.tp (#32419)",
+    "author": "HulusiOzy",
+    "committer": "web-flow",
+    "date": "2025-10-07T13:43:50+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/b36cc829941fe0e42a3df4359c286e533e8007fd"
+  },
+  {
+    "sha": "b83196979a255a527e803f965167a46a671160c6",
+    "message": "MNT Use absolute imports in _radius_neighbors_classmode.pyx.tp (#32418)",
+    "author": "HulusiOzy",
+    "committer": "web-flow",
+    "date": "2025-10-07T13:43:06+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/b83196979a255a527e803f965167a46a671160c6"
+  },
+  {
+    "sha": "ed0e7a0ae9b70cc5faefefb52e5fda0dc84ecbe5",
+    "message": "CI Revert pytest verbose and skipped summary (#32417)",
+    "author": "lesteve",
+    "committer": "web-flow",
+    "date": "2025-10-07T13:16:53+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/ed0e7a0ae9b70cc5faefefb52e5fda0dc84ecbe5"
+  },
+  {
+    "sha": "b2df9ed13121a63c4e3b7d1f2b7ed41268a016ec",
+    "message": "FIX ColumnTransformer on polars dataframes using transformers with sparse output (#32188)\n\nCo-authored-by: Jérémie du Boisberranger <jeremie@probabl.ai>",
+    "author": "ph-ll-pp",
+    "committer": "web-flow",
+    "date": "2025-10-07T12:47:32+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/b2df9ed13121a63c4e3b7d1f2b7ed41268a016ec"
+  },
+  {
+    "sha": "f851cda86c106983718118af710ae1866bc59b6a",
+    "message": "CI Add macOS-15 CI with array API tests (#32349)",
+    "author": "lesteve",
+    "committer": "web-flow",
+    "date": "2025-10-07T11:54:48+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/f851cda86c106983718118af710ae1866bc59b6a"
+  },
+  {
+    "sha": "9ff895066e687df48644f22fd655edf71423f5ec",
+    "message": "MNT Switch to absolute imports in sklearn/utils/_heap.pxd (#32410)",
+    "author": "HulusiOzy",
+    "committer": "web-flow",
+    "date": "2025-10-07T10:39:10+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/9ff895066e687df48644f22fd655edf71423f5ec"
+  },
+  {
+    "sha": "444c20d78046b6dc6a714db41d9a9fbb15e4ab81",
+    "message": "ENH: StratifiedShuffleSplit to mention classes with too few members (#32265)\n\nCo-authored-by: Adrin Jalali <adrin.jalali@gmail.com>",
+    "author": "MarcBresson",
+    "committer": "web-flow",
+    "date": "2025-10-07T09:17:21+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/444c20d78046b6dc6a714db41d9a9fbb15e4ab81"
+  },
+  {
+    "sha": "1e9d400fb725aac22a380d59f88e81b7715b6b27",
+    "message": "DOC Align docstring of is_classifier and is_clusterer (#32415)",
+    "author": "lbittarello",
+    "committer": "web-flow",
+    "date": "2025-10-07T09:02:53+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/1e9d400fb725aac22a380d59f88e81b7715b6b27"
+  },
+  {
+    "sha": "0a96fcbffe6236305bfd2d373f45b88fa84ec361",
+    "message": "FIX normalization in semi_supervised label_propagation (#31924)\n\nCo-authored-by: antoinebaker <antoinebaker@users.noreply.github.com>",
+    "author": "dschult",
+    "committer": "web-flow",
+    "date": "2025-10-07T08:58:26+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/0a96fcbffe6236305bfd2d373f45b88fa84ec361"
+  },
+  {
+    "sha": "124e19c0bd366e069ee2cf12803eafbb05a7d43f",
+    "message": "MNT Switch to absolute imports in sklearn/metrics/_pairwise_distances_reduction/_radius_neighbors.pxd.tp (#32411)",
+    "author": "HulusiOzy",
+    "committer": "web-flow",
+    "date": "2025-10-07T04:50:30+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/124e19c0bd366e069ee2cf12803eafbb05a7d43f"
+  },
+  {
+    "sha": "3cecd0245b2d1c26bf5b5326a9e8a0e9f46d38e1",
+    "message": "MNT Switch to absolute imports in sklearn/metrics/_pairwise_distances_reduction/_radius_neighbors.pyx.tp (#32412)",
+    "author": "HulusiOzy",
+    "committer": "web-flow",
+    "date": "2025-10-07T03:55:25+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/3cecd0245b2d1c26bf5b5326a9e8a0e9f46d38e1"
+  },
+  {
+    "sha": "2a02bd3c8291616c276c67b855a31ed45957063f",
+    "message": "MNT Refactor the screening in enet_coordinate_descent_gram (#32197)\n\nCo-authored-by: Olivier Grisel <olivier.grisel@ensta.org>",
+    "author": "OmarManzoor",
+    "committer": "web-flow",
+    "date": "2025-10-07T00:53:23+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/2a02bd3c8291616c276c67b855a31ed45957063f"
+  },
+  {
+    "sha": "5ebcc4b973aededfb011005b13039eade9e0f785",
+    "message": "Add array API support to `precision_recall_curve` (#32249)",
+    "author": "lucyleeow",
+    "committer": "web-flow",
+    "date": "2025-10-07T00:52:48+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/5ebcc4b973aededfb011005b13039eade9e0f785"
+  },
+  {
+    "sha": "d0ae1a3cbc081db7c1c7bf1f2a301170a4170ba8",
+    "message": "Register scorer objects for `d2_log_loss_score` and `d2_brier_score` (#32356)\n\nCo-authored-by: Omar Salman <omar.salman@arbisoft.com>",
+    "author": "ogrisel",
+    "committer": "web-flow",
+    "date": "2025-10-07T00:51:39+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/d0ae1a3cbc081db7c1c7bf1f2a301170a4170ba8"
+  },
+  {
+    "sha": "652890cdcdff335e673992ebe7334df34d3a2350",
+    "message": "MNT Switch to absolute imports in sklearn/metrics/_pairwise_fast.pyx (#32408)",
+    "author": "Nitin-Prata",
+    "committer": "web-flow",
+    "date": "2025-10-06T21:21:26+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/652890cdcdff335e673992ebe7334df34d3a2350"
+  },
+  {
+    "sha": "86dc069b4ce9c65eb8c1e884622fe9739e3296ca",
+    "message": "MNT Switch to absolute imports in sklearn/tree/_tree.pyx (#32409)",
+    "author": "Kyle-Shaw",
+    "committer": "web-flow",
+    "date": "2025-10-06T20:49:22+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/86dc069b4ce9c65eb8c1e884622fe9739e3296ca"
+  },
+  {
+    "sha": "cf908eea1406ff09cbca72453fc649061b60ac96",
+    "message": "MNT Use absolute imports  in sklearn/utils/_random.pyx (#32407)",
+    "author": "LeomaxFilho",
+    "committer": "web-flow",
+    "date": "2025-10-06T20:31:33+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/cf908eea1406ff09cbca72453fc649061b60ac96"
+  },
+  {
+    "sha": "a01649f836e1e70ecc4e0a938c7839f9fac1d947",
+    "message": "DOC add Chen2024 AUPRC reference to user guide (#29155)\n\nCo-authored-by: Adrin Jalali <adrin.jalali@gmail.com>",
+    "author": "agitter",
+    "committer": "web-flow",
+    "date": "2025-10-06T14:55:22+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/a01649f836e1e70ecc4e0a938c7839f9fac1d947"
+  },
+  {
+    "sha": "9c87794cc16edbfb9c7ace6817b35b745a3410bd",
+    "message": "DOC Rendering of D2 Brier score section in User Guide (#32404)",
+    "author": "Muhammad-Waseem14",
+    "committer": "web-flow",
+    "date": "2025-10-06T14:23:24+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/9c87794cc16edbfb9c7ace6817b35b745a3410bd"
+  },
+  {
+    "sha": "1c246a965ae640e3484504469e6a6350911f8245",
+    "message": "MNT Move test from test_multiclass to test_base (#32403)",
+    "author": "j-hendricks",
+    "committer": "web-flow",
+    "date": "2025-10-06T12:23:29+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/1c246a965ae640e3484504469e6a6350911f8245"
+  },
+  {
+    "sha": "2031e155c776da40a1146f37edbabb7013fe70cc",
+    "message": "DOC remove external link that redirected to some weird site (#32402)",
+    "author": "AnneBeyer",
+    "committer": "web-flow",
+    "date": "2025-10-06T12:10:20+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/2031e155c776da40a1146f37edbabb7013fe70cc"
+  },
+  {
+    "sha": "c2e258631523c5fac778a66cf0f28b0bb8757e70",
+    "message": "MNT: Fix flaky tests in tree module (#32190)",
+    "author": "cakedev0",
+    "committer": "web-flow",
+    "date": "2025-10-06T11:55:57+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/c2e258631523c5fac778a66cf0f28b0bb8757e70"
+  },
+  {
+    "sha": "fef3cc01b77d3eb2a9f09f671480858e85b73368",
+    "message": "DOC Fix decision boundary colouring in the `plot_svm_tie_breaking.py` example (#32361)",
+    "author": "virchan",
+    "committer": "web-flow",
+    "date": "2025-10-06T11:46:45+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/fef3cc01b77d3eb2a9f09f671480858e85b73368"
+  },
+  {
+    "sha": "a02f94c27a30f1c16ab9d4c275ded10d46797c97",
+    "message": "DOC Use `versionchanged` in `RocCurveDisplay` `name` param (#32371)",
+    "author": "lucyleeow",
+    "committer": "web-flow",
+    "date": "2025-10-06T11:07:16+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/a02f94c27a30f1c16ab9d4c275ded10d46797c97"
+  },
+  {
+    "sha": "09685cda683bb334fe7a75003b08b3c9a19ed151",
+    "message": "MNT Switch to absolute imports in sklearn/linear_model/_sgd_fast.pyx.tp (#32373)",
+    "author": "Sagarshresti18",
+    "committer": "web-flow",
+    "date": "2025-10-06T10:58:25+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/09685cda683bb334fe7a75003b08b3c9a19ed151"
+  },
+  {
+    "sha": "48da497b4ecc3eeadb3c96aecebcbe03b4514d7e",
+    "message": "ENH No limit on max_features for SelectFromModel (#31939)\n\nCo-authored-by: Adrin Jalali <adrin.jalali@gmail.com>\nCo-authored-by: Jérémie du Boisberranger <jeremie@probabl.ai>",
+    "author": "ThibaultDECO",
+    "committer": "web-flow",
+    "date": "2025-10-06T10:48:38+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/48da497b4ecc3eeadb3c96aecebcbe03b4514d7e"
+  },
+  {
+    "sha": "f6eb6e08e1e18d2ea02fd0b33c6361e055457b36",
+    "message": ":lock: :robot: CI Update lock files for main CI build(s) :lock: :robot: (#32391)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-10-06T08:43:20+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/f6eb6e08e1e18d2ea02fd0b33c6361e055457b36"
+  },
+  {
+    "sha": "3e1524c6ff07e57421bb85dc5eb2466afbc3427a",
+    "message": ":lock: :robot: CI Update lock files for free-threaded CI build(s) :lock: :robot: (#32390)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-10-06T08:35:55+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/3e1524c6ff07e57421bb85dc5eb2466afbc3427a"
+  },
+  {
+    "sha": "e65187aa44ad5bbdb1c7a99159071dc449817840",
+    "message": ":lock: :robot: CI Update lock files for array-api CI build(s) :lock: :robot: (#32389)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-10-06T08:35:09+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/e65187aa44ad5bbdb1c7a99159071dc449817840"
+  },
+  {
+    "sha": "a80b9d5df138dc995945c6d7cacd1d74216dd38f",
+    "message": ":lock: :robot: CI Update lock files for scipy-dev CI build(s) :lock: :robot: (#32388)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-10-06T08:34:01+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/a80b9d5df138dc995945c6d7cacd1d74216dd38f"
+  },
+  {
+    "sha": "db6c8a034ce8129e4b2d85ae72f9fe91161e171c",
+    "message": "MNT Use absolute import in sklearn/cluster/_hierarchical_fast.pxd (#32381)",
+    "author": "zodchi94",
+    "committer": "web-flow",
+    "date": "2025-10-06T08:21:27+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/db6c8a034ce8129e4b2d85ae72f9fe91161e171c"
+  },
+  {
+    "sha": "b98081dfb56a2474590b7d44d05644ebfa2619ac",
+    "message": "MNT Use absolute imports in sklearn/cluster Cython files (#32395)",
+    "author": "Nithurshen",
+    "committer": "web-flow",
+    "date": "2025-10-06T08:20:17+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/b98081dfb56a2474590b7d44d05644ebfa2619ac"
+  },
+  {
+    "sha": "53d26203ed5f1f2f18b38d191fda4967d5c1f7e9",
+    "message": "MNT Use absolute imports in sklearn/tree/_utils.pyx (#32398)",
+    "author": "QuanHNguyen232",
+    "committer": "web-flow",
+    "date": "2025-10-06T08:18:45+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/53d26203ed5f1f2f18b38d191fda4967d5c1f7e9"
+  },
+  {
+    "sha": "90a4496fc6b381c8304043a640792efdfcb90273",
+    "message": "MNT Use absolute imports in sklearn/tree/_utils.pxd (#32397)",
+    "author": "QuanHNguyen232",
+    "committer": "web-flow",
+    "date": "2025-10-06T08:17:35+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/90a4496fc6b381c8304043a640792efdfcb90273"
+  },
+  {
+    "sha": "66cd31e1dc98b56f39f4c83ef5d8cf2600996d35",
+    "message": "MNT Use absolute import in _random.pxd (#32396)",
+    "author": "zodchi94",
+    "committer": "web-flow",
+    "date": "2025-10-06T08:16:08+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/66cd31e1dc98b56f39f4c83ef5d8cf2600996d35"
+  },
+  {
+    "sha": "46a9fb7df633c4e6e035094397d2d890cb814ee5",
+    "message": "MNT Use absolute imports in sklearn/svm/_libsvm.pyx (#32392)",
+    "author": "Nithurshen",
+    "committer": "web-flow",
+    "date": "2025-10-06T08:15:01+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/46a9fb7df633c4e6e035094397d2d890cb814ee5"
+  },
+  {
+    "sha": "cc420cd1023a198f8a29657a5883281af4981d06",
+    "message": "MNT Switch to absolute imports in sklearn/manifold/_barnes_hut_tsne.pyx (#32387)",
+    "author": "christianstec",
+    "committer": "web-flow",
+    "date": "2025-10-06T08:14:33+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/cc420cd1023a198f8a29657a5883281af4981d06"
+  },
+  {
+    "sha": "bfc755694229d4775ac1b35aa9ccce7fabac6dcf",
+    "message": "MNT Switch to absolute imports in sklearn/manifold/_utils.pyx (#32386)\n\nCo-authored-by: Christian Stec <cstec999@gmail.com>",
+    "author": "christianstec",
+    "committer": "web-flow",
+    "date": "2025-10-06T08:14:09+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/bfc755694229d4775ac1b35aa9ccce7fabac6dcf"
+  },
+  {
+    "sha": "e299cf17f6783ec7f9c4f02ef4af33ba744522f2",
+    "message": "MNT Switch to absolute imports in sklearn/tree/_splitter.pyx (#32383)",
+    "author": "QuanHNguyen232",
+    "committer": "web-flow",
+    "date": "2025-10-06T08:13:39+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/e299cf17f6783ec7f9c4f02ef4af33ba744522f2"
+  },
+  {
+    "sha": "5b7769b10dfb38fdc539b98c6395afb9003d5a36",
+    "message": "MNT Switch to absolute imports in sklearn/tree/_splitter.pxd (#32382)",
+    "author": "QuanHNguyen232",
+    "committer": "web-flow",
+    "date": "2025-10-06T08:12:59+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/5b7769b10dfb38fdc539b98c6395afb9003d5a36"
+  },
+  {
+    "sha": "fbbd0f8ae7d1dc3b314784f71b096e886314e6f7",
+    "message": "MNT Use absolute import in sklearn/decomposition/_online_lda_fast.pyx (#32377)",
+    "author": "kianelbo",
+    "committer": "web-flow",
+    "date": "2025-10-06T08:08:17+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/fbbd0f8ae7d1dc3b314784f71b096e886314e6f7"
+  },
+  {
+    "sha": "1b7c56e862a3cc36931ebdce3013f46d98ba8639",
+    "message": "MNT Use absolute cimport in sklearn/cluster/_hdbscan/_reachability.pyx (#32376)",
+    "author": "kianelbo",
+    "committer": "web-flow",
+    "date": "2025-10-06T08:07:52+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/1b7c56e862a3cc36931ebdce3013f46d98ba8639"
+  },
+  {
+    "sha": "dc72b5c2b37c08ec1f21da0bc14f1b1c8d6bbddf",
+    "message": "MNT Switch to absolute imports in sklearn/tree/_partitioner.pxd (#32375)",
+    "author": "QuanHNguyen232",
+    "committer": "web-flow",
+    "date": "2025-10-06T08:07:35+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/dc72b5c2b37c08ec1f21da0bc14f1b1c8d6bbddf"
+  },
+  {
+    "sha": "af4e66cc6ee6e495f251dfee6f9326690e0c431c",
+    "message": "MNT Switch to absolute imports in sklearn/utils/_heap.pyx (#32370)",
+    "author": "miguelrfernandes",
+    "committer": "web-flow",
+    "date": "2025-10-06T08:04:58+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/af4e66cc6ee6e495f251dfee6f9326690e0c431c"
+  },
+  {
+    "sha": "830a7df3a02e295c5cbdfa4d833bad93f8e977f2",
+    "message": "MNT Switch to absolute imports in sklearn/metrics/_pairwise_distances_reduction/_base.pyx.tp (#32369)",
+    "author": "GKK-Hub",
+    "committer": "web-flow",
+    "date": "2025-10-06T08:04:26+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/830a7df3a02e295c5cbdfa4d833bad93f8e977f2"
+  },
+  {
+    "sha": "77e9cbd91ece2e7ad2302c972eb9b1515f271ecd",
+    "message": "MNT Switch to absolute imports in sklearn/cluster/_k_means_common.pyx (#32367)",
+    "author": "Nitin-Prata",
+    "committer": "web-flow",
+    "date": "2025-10-06T08:03:58+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/77e9cbd91ece2e7ad2302c972eb9b1515f271ecd"
+  },
+  {
+    "sha": "c03b144c090e8a231dc02556300c522d573bb7ad",
+    "message": "MNT Switch to absolute imports in sklearn/cluster/_hdbscan/_linkage.pyx (#32366)",
+    "author": "GKK-Hub",
+    "committer": "web-flow",
+    "date": "2025-10-06T08:03:31+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/c03b144c090e8a231dc02556300c522d573bb7ad"
+  },
+  {
+    "sha": "7c38e106eda6c2a678882803763e90ab5c35d3e2",
+    "message": "MNT Switch to absolute imports in sklearn/neighbors/_quad_tree.pxd (#32365)",
+    "author": "QuanHNguyen232",
+    "committer": "web-flow",
+    "date": "2025-10-06T08:02:32+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/7c38e106eda6c2a678882803763e90ab5c35d3e2"
+  },
+  {
+    "sha": "131bfb0b23a3f48f419e5e93635abfd28791f634",
+    "message": "MNT Switch to absolute imports in sklearn/neighbors/_partition_nodes.pxd (#32364)",
+    "author": "QuanHNguyen232",
+    "committer": "web-flow",
+    "date": "2025-10-06T08:02:01+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/131bfb0b23a3f48f419e5e93635abfd28791f634"
+  },
+  {
+    "sha": "f20fa080c8a52345f3af4472db5ee976db1c8c05",
+    "message": "MNT Switch to absolute imports in sklearn\\utils\\arrayfuncs.pyx (#32363)",
+    "author": "GKK-Hub",
+    "committer": "web-flow",
+    "date": "2025-10-06T08:01:30+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/f20fa080c8a52345f3af4472db5ee976db1c8c05"
+  },
+  {
+    "sha": "20a325a962b74447e6b186ef07f33825d7b41fac",
+    "message": "MNT Switch to absolute import in _middle_term_computer.pxd.tp (#32359)",
+    "author": "nicholasfarr",
+    "committer": "web-flow",
+    "date": "2025-10-06T08:00:56+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/20a325a962b74447e6b186ef07f33825d7b41fac"
+  },
+  {
+    "sha": "0bfa45b15ff2b87d1839ec7dd04198bc74299ad3",
+    "message": "MNT Switch to absolute imports in sklearn/feature_extraction/_hashing_fast.pyx (#32358)",
+    "author": "hvtruong",
+    "committer": "web-flow",
+    "date": "2025-10-06T08:00:03+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/0bfa45b15ff2b87d1839ec7dd04198bc74299ad3"
+  },
+  {
+    "sha": "8b20a1936b73903c180a430999b35e30612969e7",
+    "message": "MNT Switch to absolute imports in sklearn/neighbors/_quad_tree.pyx (#32357)",
+    "author": "ranjodhsingh1729",
+    "committer": "web-flow",
+    "date": "2025-10-06T07:59:28+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/8b20a1936b73903c180a430999b35e30612969e7"
+  },
+  {
+    "sha": "05b031c4c27da10eaa482dffaa430e1527ef8f03",
+    "message": "DOC Rework Decision boundary of semi-supervised methods example (#32024)\n\nCo-authored-by: ArturoAmorQ <arturo.amor-quiroz@polytechnique.edu>\nCo-authored-by: Stefanie Senger <91849487+StefanieSenger@users.noreply.github.com>\nCo-authored-by: Virgil Chan <virchan.math@gmail.com>\nCo-authored-by: Stefanie Senger <stefanie.senger@posteo.de>",
+    "author": "ArturoAmorQ",
+    "committer": "web-flow",
+    "date": "2025-10-05T05:10:57+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/05b031c4c27da10eaa482dffaa430e1527ef8f03"
+  },
+  {
+    "sha": "eb6dd0a9f8bf446b8adeb968d19ff978271df0e8",
+    "message": "FIX an issue with SGD models(SGDRegressor etc.) convergence criteria (#31856)\n\nCo-authored-by: Guillaume Lemaitre <guillaume@probabl.ai>\nCo-authored-by: Adrin Jalali <adrin.jalali@gmail.com>\nCo-authored-by: Omar Salman <omar.salman@arbisoft.com>\nCo-authored-by: antoinebaker <antoinebaker@users.noreply.github.com>",
+    "author": "kostayScr",
+    "committer": "web-flow",
+    "date": "2025-10-03T10:46:08+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/eb6dd0a9f8bf446b8adeb968d19ff978271df0e8"
+  },
+  {
+    "sha": "86906384af8ff337557486d262e88ef3c83c824f",
+    "message": "CI Improve CPU info display (#32344)\n\nCo-authored-by: Jérémie du Boisberranger <jeremie@probabl.ai>",
+    "author": "lesteve",
+    "committer": "web-flow",
+    "date": "2025-10-02T20:24:26+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/86906384af8ff337557486d262e88ef3c83c824f"
+  },
+  {
+    "sha": "965b29d52a910ec05e4cd02d6de0b9bb37110cfc",
+    "message": "MNT Use absolute import in _gradient_boosting.pyx (#32346)",
+    "author": "Ganasekhar-gif",
+    "committer": "web-flow",
+    "date": "2025-10-02T16:00:10+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/965b29d52a910ec05e4cd02d6de0b9bb37110cfc"
+  },
+  {
+    "sha": "43ee03ac4a041fcb4eca9ea6e9f13c567069b0d2",
+    "message": "MNT Use absolute in sklearn/svm/_liblinear.pxi (#32338)",
+    "author": "xuzhang0327",
+    "committer": "web-flow",
+    "date": "2025-10-02T15:04:26+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/43ee03ac4a041fcb4eca9ea6e9f13c567069b0d2"
+  },
+  {
+    "sha": "0e18b96fa234adcd32ad82cfc0c0565c7196c38a",
+    "message": "MNT Use absolute import in sklearn/neighbors/_binary_tree.pxi.tp (#32339)",
+    "author": "mahdiabid91",
+    "committer": "web-flow",
+    "date": "2025-10-02T14:47:34+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/0e18b96fa234adcd32ad82cfc0c0565c7196c38a"
+  },
+  {
+    "sha": "840dd1fa59e724494be7e38f1e3586a0b62a3358",
+    "message": "DOC: Revise the formatting of author/license note (#32305)",
+    "author": "star1327p",
+    "committer": "web-flow",
+    "date": "2025-10-02T14:15:14+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/840dd1fa59e724494be7e38f1e3586a0b62a3358"
+  },
+  {
+    "sha": "4f26f4a75d1b46d88914473652644589ac1c8e6b",
+    "message": "MNT Use relative import in sklearn/cluster/_hierarchical_fast.pyx (#32337)",
+    "author": "mahdiabid91",
+    "committer": "web-flow",
+    "date": "2025-10-02T14:15:01+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/4f26f4a75d1b46d88914473652644589ac1c8e6b"
+  },
+  {
+    "sha": "d2447ead9cab752c706e50194e1ca57ef86a5ba1",
+    "message": "MNT Use absolute import in sklearn/linear_model/_sag_fast.pyx.tp (#32336)",
+    "author": "xuzhang0327",
+    "committer": "web-flow",
+    "date": "2025-10-02T14:05:12+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/d2447ead9cab752c706e50194e1ca57ef86a5ba1"
+  },
+  {
+    "sha": "97856c1371c479c350f6050a324e2a98f03f9cb5",
+    "message": "MNT Use absolute imports in sklearn/utils/_seq_dataset.pxd.tp and sklearn/utils/_seq_dataset.pyx.tp (#32335)",
+    "author": "basilegithub",
+    "committer": "web-flow",
+    "date": "2025-10-02T13:52:52+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/97856c1371c479c350f6050a324e2a98f03f9cb5"
+  },
+  {
+    "sha": "a4aa832cfc504f61be1dc0666b8f8596c0a7778a",
+    "message": "CI Add cpu information for all OS (#32333)",
+    "author": "fabarca",
+    "committer": "web-flow",
+    "date": "2025-10-02T13:47:50+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/a4aa832cfc504f61be1dc0666b8f8596c0a7778a"
+  },
+  {
+    "sha": "dda4148889ed5507f52af5beb3fb4ada8893c5a2",
+    "message": "MNT Use absolute imports in sklearn/utils/_sorting.pxd (#32334)",
+    "author": "basilegithub",
+    "committer": "web-flow",
+    "date": "2025-10-02T13:31:34+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/dda4148889ed5507f52af5beb3fb4ada8893c5a2"
+  },
+  {
+    "sha": "82ca013ec379b3d522fcbf5fbf14f7ed8ee02a23",
+    "message": "MNT Modified relative to absolute import paths in sklearn/utils/_vector_sentinel.pxd (#32332)",
+    "author": "basilegithub",
+    "committer": "web-flow",
+    "date": "2025-10-02T13:27:20+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/82ca013ec379b3d522fcbf5fbf14f7ed8ee02a23"
+  },
+  {
+    "sha": "72a3122c656600ef1a205ee8f721aa67ad9a5f33",
+    "message": "FIX estimator HTML repr force dark or light color (#32330)",
+    "author": "rouk1",
+    "committer": "web-flow",
+    "date": "2025-10-02T13:22:34+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/72a3122c656600ef1a205ee8f721aa67ad9a5f33"
+  },
+  {
+    "sha": "ff8aaf607eba82bebdfba7951fc8485b90d6c7a0",
+    "message": "MNT Modified relative to absolute import paths in sklearn/utils/_weight_vector.pyx.tp (#32331)",
+    "author": "basilegithub",
+    "committer": "web-flow",
+    "date": "2025-10-02T13:22:26+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/ff8aaf607eba82bebdfba7951fc8485b90d6c7a0"
+  },
+  {
+    "sha": "5049c591ef20c008647df0279126c5842b03e045",
+    "message": "MNT Deprecate `estimator_name` in favour of `name` in `PrecisionRecallDisplay` (#32310)",
+    "author": "lucyleeow",
+    "committer": "web-flow",
+    "date": "2025-10-02T13:01:51+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/5049c591ef20c008647df0279126c5842b03e045"
+  },
+  {
+    "sha": "6055af8bd23589b0ba942aef48febb26044c1ff1",
+    "message": "DOC use https for git clone in the doc (#32320)\n\nCo-authored-by: Loïc Estève <loic.esteve@ymail.com>",
+    "author": "ogrisel",
+    "committer": "web-flow",
+    "date": "2025-10-02T12:00:30+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/6055af8bd23589b0ba942aef48febb26044c1ff1"
+  },
+  {
+    "sha": "da6a43aa5bc9f519638e3992812677fa7e7f72d1",
+    "message": "MNT Use absolute imports in sklearn/tree/tree.pxd (#32328)",
+    "author": "basilegithub",
+    "committer": "web-flow",
+    "date": "2025-10-02T11:56:14+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/da6a43aa5bc9f519638e3992812677fa7e7f72d1"
+  },
+  {
+    "sha": "5c0bf33e951d756f379fb210c910236044502e63",
+    "message": "MNT Use absolute imports in linear_model/_cd_fast.pyx (#32327)\n\nCo-authored-by: Jérémie du Boisberranger <jeremie@probabl.ai>",
+    "author": "xuzhang0327",
+    "committer": "web-flow",
+    "date": "2025-10-02T11:53:36+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/5c0bf33e951d756f379fb210c910236044502e63"
+  },
+  {
+    "sha": "fad52d3d0f558f70ab8ea2f4506682b30d29afc1",
+    "message": "MNT Switch to absolute imports in sklearn/utils/murmurhash.* and sklearn/utils/sparsefuncs_fast.pyx",
+    "author": "rvraghvender",
+    "committer": "web-flow",
+    "date": "2025-10-02T11:37:03+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/fad52d3d0f558f70ab8ea2f4506682b30d29afc1"
+  },
+  {
+    "sha": "6b99bdbd3ea91dc9d80aa23c51144ffe7f22556d",
+    "message": "MNT Use absolute imports in sklearn/tree/_criterion.pyx (#32326)",
+    "author": "basilegithub",
+    "committer": "web-flow",
+    "date": "2025-10-02T10:35:29+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/6b99bdbd3ea91dc9d80aa23c51144ffe7f22556d"
+  },
+  {
+    "sha": "45a9e856be89a8d1203801c3c7585e37e9060898",
+    "message": "MNT Switch to absolute imports for cython files under the folder sklearn/ensemble/_hist_gradient_boosting/ (#32325)",
+    "author": "fabarca",
+    "committer": "web-flow",
+    "date": "2025-10-02T10:08:54+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/45a9e856be89a8d1203801c3c7585e37e9060898"
+  },
+  {
+    "sha": "c4edb683054c6a392036c7ab967d0aede88e3ccd",
+    "message": "MNT Use absolute imports in sklearn/metrics/_pairwise_distances_reduction/_base.pxd.tp (#32323)",
+    "author": "basilegithub",
+    "committer": "web-flow",
+    "date": "2025-10-02T10:07:41+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/c4edb683054c6a392036c7ab967d0aede88e3ccd"
+  },
+  {
+    "sha": "fef4d159a351a09a5f152876c4fd6bc587fddec6",
+    "message": "MNT Replace relative import in sklearn/utils/sparsefuncs_fast.pyx (#32322)",
+    "author": "rvraghvender",
+    "committer": "web-flow",
+    "date": "2025-10-02T09:36:36+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/fef4d159a351a09a5f152876c4fd6bc587fddec6"
+  },
+  {
+    "sha": "2b3d121c884aadbf437aec75defed633934d753f",
+    "message": "MNT Switch to absolute imports in sklearn/ensemble/_hist_gradient_boosting/_gradient_boosting.pyx (#32321)",
+    "author": "fabarca",
+    "committer": "web-flow",
+    "date": "2025-10-02T09:24:43+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/2b3d121c884aadbf437aec75defed633934d753f"
+  },
+  {
+    "sha": "47cc69c52a62196e82d14c43a021638a73beec3d",
+    "message": "MNT fix mps error for and update some recent change logs (#32319)",
+    "author": "OmarManzoor",
+    "committer": "web-flow",
+    "date": "2025-10-02T09:14:45+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/47cc69c52a62196e82d14c43a021638a73beec3d"
+  },
+  {
+    "sha": "d81258ac9ad7403d103de36da228b307b88772e3",
+    "message": "CI Add Windows ARM64 GHA runner (#31867)",
+    "author": "vask2108",
+    "committer": "web-flow",
+    "date": "2025-10-02T09:04:57+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/d81258ac9ad7403d103de36da228b307b88772e3"
+  },
+  {
+    "sha": "d5c3201291e73e6f3dd6847e3f80557370e8f24c",
+    "message": "MNT Clean-up deprecations for 1.8: Imputer drops empty feature when keep_empty_features=False even if strategy='constant' (#32266)\n\nCo-authored-by: Jérémie du Boisberranger <jeremie@probabl.ai>",
+    "author": "FrancoisPgm",
+    "committer": "web-flow",
+    "date": "2025-10-02T08:25:26+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/d5c3201291e73e6f3dd6847e3f80557370e8f24c"
+  },
+  {
+    "sha": "5befb8d0bb08db1d30efb920d8966eb1010b2760",
+    "message": "DOC Fix broken link to Kernel PCA paper (#32314)",
+    "author": "sotagg",
+    "committer": "web-flow",
+    "date": "2025-10-02T08:19:01+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/5befb8d0bb08db1d30efb920d8966eb1010b2760"
+  },
+  {
+    "sha": "fe1ff2f2f32c173a5db6167104945fe421230832",
+    "message": "MNT Add initial setup for devcontainer (#31096)",
+    "author": "lesteve",
+    "committer": "web-flow",
+    "date": "2025-10-02T08:03:02+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/fe1ff2f2f32c173a5db6167104945fe421230832"
+  },
+  {
+    "sha": "9d4e225096b4addd9195024e1b206bc9c8168ab8",
+    "message": "MNT Switch to absolute imports in sklearn/utils/_fast_dict.pyx (#32317)",
+    "author": "dipak0000812",
+    "committer": "web-flow",
+    "date": "2025-10-02T07:52:53+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/9d4e225096b4addd9195024e1b206bc9c8168ab8"
+  },
+  {
+    "sha": "d2ca0e0c2c41d6e084305082ebff8f6a0f637db0",
+    "message": "MNT Switch to absolute imports in sklearn/cluster/_dbscan_inner.pyx (#32316)",
+    "author": "lesteve",
+    "committer": "web-flow",
+    "date": "2025-10-02T06:36:42+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/d2ca0e0c2c41d6e084305082ebff8f6a0f637db0"
+  },
+  {
+    "sha": "e74055d0ae8f19647eb5b6aa30593eb5faea9a20",
+    "message": "FIX Fix EPSILON variable initialization in `quad_tree.pxd` (#32291)",
+    "author": "cakedev0",
+    "committer": "web-flow",
+    "date": "2025-10-02T06:05:14+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/e74055d0ae8f19647eb5b6aa30593eb5faea9a20"
+  },
+  {
+    "sha": "d6dd0579b6bbb1378d2bf2c9303e0cb272ea5cfc",
+    "message": "PERF: don't use stable sort in `_weighted_percentile` (#32285)",
+    "author": "cakedev0",
+    "committer": "web-flow",
+    "date": "2025-10-01T17:11:21+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/d6dd0579b6bbb1378d2bf2c9303e0cb272ea5cfc"
+  },
+  {
+    "sha": "289c0e1ba418bd54b3c484c81ee784f1ec9814f2",
+    "message": "TST Fix too sensitive test in `test_sparse_pca.py` (#32221)",
+    "author": "marenwestermann",
+    "committer": "web-flow",
+    "date": "2025-10-01T14:37:13+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/289c0e1ba418bd54b3c484c81ee784f1ec9814f2"
+  },
+  {
+    "sha": "4ba9a8a3b20e2b1ad94e15a7f10bd3b2ef66517a",
+    "message": "DOC Improve the `SelectFromModel` docstring regarding `max_features` (#32307)",
+    "author": "betatim",
+    "committer": "web-flow",
+    "date": "2025-10-01T12:32:51+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/4ba9a8a3b20e2b1ad94e15a7f10bd3b2ef66517a"
+  },
+  {
+    "sha": "3cc6c810c988ef1af2ea7d0cf821d19d36974e7b",
+    "message": "FIX Decision trees decision path: fix/add handling of missing values (#32280)",
+    "author": "cakedev0",
+    "committer": "web-flow",
+    "date": "2025-09-30T17:16:44+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/3cc6c810c988ef1af2ea7d0cf821d19d36974e7b"
+  },
+  {
+    "sha": "ef0fa0329d1986b6d97301f63be570b336233c9a",
+    "message": "FIX free-threaded failure because dictionary changed size during iteration (#32264)",
+    "author": "lesteve",
+    "committer": "web-flow",
+    "date": "2025-09-30T14:54:13+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/ef0fa0329d1986b6d97301f63be570b336233c9a"
+  },
+  {
+    "sha": "e891db8003c2e7b14f7f4e314958e31fbdc6ccc5",
+    "message": "MNT Clean-up deprecations for 1.8: algorithm param in AdaBoostClassifier (#32262)",
+    "author": "FrancoisPgm",
+    "committer": "web-flow",
+    "date": "2025-09-30T10:31:23+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/e891db8003c2e7b14f7f4e314958e31fbdc6ccc5"
+  },
+  {
+    "sha": "8c14a32e33a2024d05c5bb4f2087cd4d309cd275",
+    "message": "CI Work-around hang in macOS Intel wheels with scipy 1.16.2 (#32273)",
+    "author": "lesteve",
+    "committer": "web-flow",
+    "date": "2025-09-30T10:25:00+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/8c14a32e33a2024d05c5bb4f2087cd4d309cd275"
+  },
+  {
+    "sha": "11816f7ef31629a66c419f10f1411d5a801bf3bd",
+    "message": "MNT Remove redundant code in discriminant_analysis.py (#32282)",
+    "author": "sotagg",
+    "committer": "web-flow",
+    "date": "2025-09-30T10:23:19+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/11816f7ef31629a66c419f10f1411d5a801bf3bd"
+  },
+  {
+    "sha": "b659f221863ba660bd8ee13a20ba5cd03ce07624",
+    "message": ":lock: :robot: CI Update lock files for free-threaded CI build(s) :lock: :robot: (#32296)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-09-30T10:17:43+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/b659f221863ba660bd8ee13a20ba5cd03ce07624"
+  },
+  {
+    "sha": "f72246afcf3762c423e3e5ac9babf559aac54815",
+    "message": "MNT remove duplicate docs extra and clean up comments (#32300)",
+    "author": "harshil-sanghvi",
+    "committer": "web-flow",
+    "date": "2025-09-30T08:37:36+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/f72246afcf3762c423e3e5ac9babf559aac54815"
+  },
+  {
+    "sha": "7ef2e3990c94028fc72cdcdee4e41e194f4f788b",
+    "message": "DOC Make functions reference links in `Ridge` (#32301)",
+    "author": "lucyleeow",
+    "committer": "web-flow",
+    "date": "2025-09-30T08:36:07+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/7ef2e3990c94028fc72cdcdee4e41e194f4f788b"
+  },
+  {
+    "sha": "8eb56f29acbeb797ab60f054698241a887db12a3",
+    "message": ":lock: :robot: CI Update lock files for scipy-dev CI build(s) :lock: :robot: (#32295)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-09-30T08:32:11+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/8eb56f29acbeb797ab60f054698241a887db12a3"
+  },
+  {
+    "sha": "6f5306f2c76399a276390f7e07ee246fb0394e13",
+    "message": ":lock: :robot: CI Update lock files for array-api CI build(s) :lock: :robot: (#32297)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-09-30T08:31:39+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/6f5306f2c76399a276390f7e07ee246fb0394e13"
+  },
+  {
+    "sha": "3e49c337913212c591ed54826c0deac90a4840ca",
+    "message": ":lock: :robot: CI Update lock files for main CI build(s) :lock: :robot: (#32298)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-09-30T08:31:04+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/3e49c337913212c591ed54826c0deac90a4840ca"
+  },
+  {
+    "sha": "411abafa81b6d679283b2396ad7f8570334a8cb3",
+    "message": "Fix FEATURE_THRESHOLD initialization in trees (#32259)\n\nCo-authored-by: Loïc Estève <loic.esteve@ymail.com>\nCo-authored-by: Arthur Lacote <arthur.lcte@gmail.com>",
+    "author": "sercant",
+    "committer": "web-flow",
+    "date": "2025-09-30T08:15:37+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/411abafa81b6d679283b2396ad7f8570334a8cb3"
+  },
+  {
+    "sha": "c4ae73c77e7e69776bd53b8623e755c54cdd0a39",
+    "message": "DOC: Poisson criterion is not slower than MSE in decision trees (#32203)",
+    "author": "cakedev0",
+    "committer": "web-flow",
+    "date": "2025-09-29T14:17:57+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/c4ae73c77e7e69776bd53b8623e755c54cdd0a39"
+  },
+  {
+    "sha": "5bdce5682e5f1b9d4ba11093d8b27635b3e5c8d1",
+    "message": "MNT ensure `_average` respects `xp` in all metrics (#32293)",
+    "author": "virchan",
+    "committer": "web-flow",
+    "date": "2025-09-29T07:36:26+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/5bdce5682e5f1b9d4ba11093d8b27635b3e5c8d1"
+  },
+  {
+    "sha": "aae146987f3ded82dc631dc1f194863917c575b4",
+    "message": "FIX deprecate `stable_cumsum` (#32258)\n\nCo-authored-by: Lucy Liu <jliu176@gmail.com>",
+    "author": "otizonaizit",
+    "committer": "web-flow",
+    "date": "2025-09-27T10:43:58+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/aae146987f3ded82dc631dc1f194863917c575b4"
+  },
+  {
+    "sha": "10673424823b8aee90f424d8e165e08678cf63b2",
+    "message": "DOC Fix Sphinx `make html` failure on Windows (#32133)\n\nCo-authored-by: Thomas J. Fan <thomasjpfan@gmail.com>\nCo-authored-by: Loïc Estève <loic.esteve@ymail.com>",
+    "author": "virchan",
+    "committer": "web-flow",
+    "date": "2025-09-27T04:19:31+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/10673424823b8aee90f424d8e165e08678cf63b2"
+  },
+  {
+    "sha": "3498b6f2958839b5e89f21dcefc67ceb72de589c",
+    "message": "FEA Add array API support for cross_val_predict (#32270)",
+    "author": "OmarManzoor",
+    "committer": "web-flow",
+    "date": "2025-09-26T10:15:20+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/3498b6f2958839b5e89f21dcefc67ceb72de589c"
+  },
+  {
+    "sha": "47ebc5d6e08a320e2e6d9c56075f4873c788681b",
+    "message": "DOC add a point about org bans due to AI (#32254)\n\nCo-authored-by: Reshama Shaikh <reshama.stat@gmail.com>\nCo-authored-by: Yao Xiao <108576690+Charlie-XIAO@users.noreply.github.com>",
+    "author": "adrinjalali",
+    "committer": "web-flow",
+    "date": "2025-09-26T08:46:27+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/47ebc5d6e08a320e2e6d9c56075f4873c788681b"
+  },
+  {
+    "sha": "4fd34545e517d164881126ce539aa8bfabae86d2",
+    "message": "MNT Add Python 3.14 to metadata of pyproject.toml (#32268)\n\nCo-authored-by: Adrin Jalali <adrin.jalali@gmail.com>",
+    "author": "ChVeen",
+    "committer": "web-flow",
+    "date": "2025-09-25T13:22:08+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/4fd34545e517d164881126ce539aa8bfabae86d2"
+  },
+  {
+    "sha": "2c9ae645b2e36a852156a27721836b804e94867d",
+    "message": "DOC clean up docs around `get_n_splits` in splitters (#32257)",
+    "author": "StefanieSenger",
+    "committer": "web-flow",
+    "date": "2025-09-25T12:44:26+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/2c9ae645b2e36a852156a27721836b804e94867d"
+  },
+  {
+    "sha": "59220e352f12dd32d01fcdbec0bdf1ee3af625d1",
+    "message": "MNT Refactor `_average_weighted_percentile` to avoid double sort (#31775)\n\nCo-authored-by: Olivier Grisel <olivier.grisel@ensta.org>",
+    "author": "lucyleeow",
+    "committer": "web-flow",
+    "date": "2025-09-25T12:38:23+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/59220e352f12dd32d01fcdbec0bdf1ee3af625d1"
+  },
+  {
+    "sha": "f1adb8aa2dc3666474aa81481ff1c87d883a5759",
+    "message": "MNT Bump Python to 3.12 in Binder environment (#32267)",
+    "author": "lesteve",
+    "committer": "web-flow",
+    "date": "2025-09-25T08:48:55+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/f1adb8aa2dc3666474aa81481ff1c87d883a5759"
+  },
+  {
+    "sha": "c3506f5177ccf36614b4e5930aad81e8f6a8ba7f",
+    "message": "DOC Add link to plot_lasso_lars_ic in LassoLarsIC docstring (#31617)\n\nCo-authored-by: adrinjalali <adrin.jalali@gmail.com>",
+    "author": "VirenPassi",
+    "committer": "web-flow",
+    "date": "2025-09-24T15:14:15+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/c3506f5177ccf36614b4e5930aad81e8f6a8ba7f"
+  },
+  {
+    "sha": "d2ca910ef35d271e19b62dcdfcfcdbe76290ebe6",
+    "message": "DOC Use \\mathbb{R} instead of \\mathcal{R} in ldq_qda.rst (#32260)",
+    "author": "sotagg",
+    "committer": "web-flow",
+    "date": "2025-09-24T11:07:24+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/d2ca910ef35d271e19b62dcdfcfcdbe76290ebe6"
+  },
+  {
+    "sha": "b4da3a8ad8a4743fdf139ca16fd3f7435b77471d",
+    "message": "DOC: Add reference URLs to randomized SVD (#32261)",
+    "author": "star1327p",
+    "committer": "web-flow",
+    "date": "2025-09-24T08:25:31+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/b4da3a8ad8a4743fdf139ca16fd3f7435b77471d"
+  },
+  {
+    "sha": "ce7b3fe4223d04082e343e461c98e659adb5501c",
+    "message": "Fix: AttributeError in str_escape when handling numpy.int64 in sklearn.tree._export.py in /sklearn/tree/_export.py (#31036)",
+    "author": "guilhermecsnpeixoto",
+    "committer": "web-flow",
+    "date": "2025-09-23T14:01:47+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/ce7b3fe4223d04082e343e461c98e659adb5501c"
+  },
+  {
+    "sha": "293e5b86fed3f4257e7bb83db8dc2488208411c2",
+    "message": "MNT Make diabetes data match the original source (#31977)",
+    "author": "jondo",
+    "committer": "web-flow",
+    "date": "2025-09-23T12:43:15+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/293e5b86fed3f4257e7bb83db8dc2488208411c2"
+  },
+  {
+    "sha": "306a55eb6fba5f34062a21c59a8a1900cdeb7eaa",
+    "message": "DOC: Fix typos in the scikit-learn Examples (#32241)",
+    "author": "star1327p",
+    "committer": "web-flow",
+    "date": "2025-09-23T11:14:28+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/306a55eb6fba5f34062a21c59a8a1900cdeb7eaa"
+  },
+  {
+    "sha": "92f14e24c9f529febabc961b028d41f92f30c427",
+    "message": "FIX Repair PCA array API support tag for svd_solver \"full\", \"covariance_eigh\", or \"auto\" (#32198)",
+    "author": "icfaust",
+    "committer": "web-flow",
+    "date": "2025-09-23T08:28:12+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/92f14e24c9f529febabc961b028d41f92f30c427"
+  },
+  {
+    "sha": "f7e7ce02dc24708c36fb5dfc90a8ea3432dddb7c",
+    "message": "Target value described as \"average\" instead of \"median\" in sklearn.datasets.fetch_california_housing documentation (#32232)",
+    "author": "utsab345",
+    "committer": "web-flow",
+    "date": "2025-09-23T05:22:50+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/f7e7ce02dc24708c36fb5dfc90a8ea3432dddb7c"
+  },
+  {
+    "sha": "be6bce6c629e1ed2f50336e2fe89867c9ef848cd",
+    "message": "DOC Fix transpose notation in lda_qda.rst (#32250)",
+    "author": "sotagg",
+    "committer": "web-flow",
+    "date": "2025-09-22T12:35:21+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/be6bce6c629e1ed2f50336e2fe89867c9ef848cd"
+  },
+  {
+    "sha": "a963f6759f14e64054535bad9000a1c2b427c3ae",
+    "message": ":lock: :robot: CI Update lock files for free-threaded CI build(s) :lock: :robot: (#32243)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-09-22T09:28:38+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/a963f6759f14e64054535bad9000a1c2b427c3ae"
+  },
+  {
+    "sha": "c9a0d2da49b1612fdacb75139f405344716ed35e",
+    "message": "DOC Fix docstring in `RocDisplayCurve` and add `from_cv_results` to see also (#32237)",
+    "author": "lucyleeow",
+    "committer": "web-flow",
+    "date": "2025-09-22T09:16:52+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/c9a0d2da49b1612fdacb75139f405344716ed35e"
+  },
+  {
+    "sha": "fea9b41ef9ebc7617e4658d31fc1ba0e306a8b80",
+    "message": ":lock: :robot: CI Update lock files for scipy-dev CI build(s) :lock: :robot: (#32242)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-09-22T08:34:06+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/fea9b41ef9ebc7617e4658d31fc1ba0e306a8b80"
+  },
+  {
+    "sha": "ec0c4e86d6d70c6adb5b5c297b8ab448acd1d9ea",
+    "message": ":lock: :robot: CI Update lock files for array-api CI build(s) :lock: :robot: (#32244)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-09-22T08:33:42+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/ec0c4e86d6d70c6adb5b5c297b8ab448acd1d9ea"
+  },
+  {
+    "sha": "50a1d6fdae0209b9e9fa979fddd6e1e4c4d2becd",
+    "message": ":lock: :robot: CI Update lock files for main CI build(s) :lock: :robot: (#32245)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-09-22T08:33:03+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/50a1d6fdae0209b9e9fa979fddd6e1e4c4d2becd"
+  },
+  {
+    "sha": "61b4e09fd033cf55729c3223c550e18738e3132c",
+    "message": "Fixed a typo in linear_model.rst (#32240)",
+    "author": "ImadSaddik",
+    "committer": "web-flow",
+    "date": "2025-09-22T04:07:51+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/61b4e09fd033cf55729c3223c550e18738e3132c"
+  },
+  {
+    "sha": "d3cd3619f47be684426a17331b1ba98702d7136e",
+    "message": "MNT Refactor linear discriminant analysis (#32234)",
+    "author": "sotagg",
+    "committer": "web-flow",
+    "date": "2025-09-21T06:27:41+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/d3cd3619f47be684426a17331b1ba98702d7136e"
+  },
+  {
+    "sha": "27cc4b7fea10e8f37426c25c92ee97e1c3836ff7",
+    "message": "DOC: Add the Stochastic Variational Inference paper link (#32227)",
+    "author": "star1327p",
+    "committer": "web-flow",
+    "date": "2025-09-21T04:34:43+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/27cc4b7fea10e8f37426c25c92ee97e1c3836ff7"
+  },
+  {
+    "sha": "261106c2b174b450f289341fe4d0b96a36da02ac",
+    "message": "DOC Clarify usage of d2_pinball_score with make_scorer (#32215)\n\nCo-authored-by: ArturoAmorQ <arturo.amor-quiroz@polytechnique.edu>\nCo-authored-by: Lucy Liu <jliu176@gmail.com>",
+    "author": "ArturoAmorQ",
+    "committer": "web-flow",
+    "date": "2025-09-19T10:40:49+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/261106c2b174b450f289341fe4d0b96a36da02ac"
+  },
+  {
+    "sha": "5f32b894190628be14601ee5495cc8971468aba3",
+    "message": "DOC Fix terminology in PCA example (#32211)",
+    "author": "sotagg",
+    "committer": "web-flow",
+    "date": "2025-09-19T08:01:47+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/5f32b894190628be14601ee5495cc8971468aba3"
+  },
+  {
+    "sha": "5e2775b66ee362cbc43baf79fe0184af5cd7ef32",
+    "message": "DOC: Update a reference link in HDBSCAN (#32183)",
+    "author": "star1327p",
+    "committer": "web-flow",
+    "date": "2025-09-18T08:39:58+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/5e2775b66ee362cbc43baf79fe0184af5cd7ef32"
+  },
+  {
+    "sha": "c17bd2374da53815e7bc358da84246af69d255f2",
+    "message": "DOC Add link to plot_grid_search_text_feature_extraction.py under TfidfVectorizer (#30974)\n\nCo-authored-by: Maren Westermann <maren.westermann@gmail.com>",
+    "author": "AnthonyPrudent",
+    "committer": "web-flow",
+    "date": "2025-09-17T19:00:16+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/c17bd2374da53815e7bc358da84246af69d255f2"
+  },
+  {
+    "sha": "be9ac7a680dd10d7b5f4f1f9ab47c69a4d3e3071",
+    "message": "DOC: Add example refs for Ridge/Lasso in user guide (#32209)",
+    "author": "Username46786",
+    "committer": "web-flow",
+    "date": "2025-09-17T14:39:49+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/be9ac7a680dd10d7b5f4f1f9ab47c69a4d3e3071"
+  },
+  {
+    "sha": "b4368b572c517045028887240c7cb73cb7a71cba",
+    "message": "DOC: Expand a bit the tree building stopping conditions (#32206)",
+    "author": "cakedev0",
+    "committer": "web-flow",
+    "date": "2025-09-17T14:27:33+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/b4368b572c517045028887240c7cb73cb7a71cba"
+  },
+  {
+    "sha": "e8dc918c2a9fb1abb350f7822b2c4e18d90c7a5c",
+    "message": "DOC Make sure all parameter tables use the same font (#32144)",
+    "author": "jeremiedbb",
+    "committer": "web-flow",
+    "date": "2025-09-17T08:23:37+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/e8dc918c2a9fb1abb350f7822b2c4e18d90c7a5c"
+  },
+  {
+    "sha": "a9c852d97e4b47ebf9c4a7a8aa82a601f3763143",
+    "message": "DOC Refactor cross decomposition example  (#32177)",
+    "author": "sotagg",
+    "committer": "web-flow",
+    "date": "2025-09-16T13:41:52+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/a9c852d97e4b47ebf9c4a7a8aa82a601f3763143"
+  },
+  {
+    "sha": "10e58837f46bfcfd8ea295de5faa8fc1cf7e6c87",
+    "message": "ENH improve alignment \"?\"/\"i\" and color in HTML diagram (#31969)\n\nCo-authored-by: Jérémie du Boisberranger <jeremie@probabl.ai>",
+    "author": "glemaitre",
+    "committer": "web-flow",
+    "date": "2025-09-16T13:08:16+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/10e58837f46bfcfd8ea295de5faa8fc1cf7e6c87"
+  },
+  {
+    "sha": "396edeba21339554ec32e8d2e591fbbec900651a",
+    "message": "Revert \"API make murmurhash3_32 private (#32103)\" (#32131)",
+    "author": "jeremiedbb",
+    "committer": "web-flow",
+    "date": "2025-09-15T08:31:28+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/396edeba21339554ec32e8d2e591fbbec900651a"
+  },
+  {
+    "sha": "c4c9c8e56144b3d16ca2db99d4016fd29806c260",
+    "message": "TST Fix the error message in test_min_dependencies_readme (#32149)",
+    "author": "jeremiedbb",
+    "committer": "web-flow",
+    "date": "2025-09-15T08:27:54+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/c4c9c8e56144b3d16ca2db99d4016fd29806c260"
+  },
+  {
+    "sha": "510a8f86f430e5106b6690d271aeda3f72d3d179",
+    "message": ":lock: :robot: CI Update lock files for free-threaded CI build(s) :lock: :robot: (#32185)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-09-15T08:26:59+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/510a8f86f430e5106b6690d271aeda3f72d3d179"
+  },
+  {
+    "sha": "d8272c1f09f18ef598dec39fa6f492b11d89a400",
+    "message": ":lock: :robot: CI Update lock files for array-api CI build(s) :lock: :robot: (#32186)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-09-15T08:26:33+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/d8272c1f09f18ef598dec39fa6f492b11d89a400"
+  },
+  {
+    "sha": "df22d7a8c7ed43cc968a4916a6d4238c1ad8f1f6",
+    "message": ":lock: :robot: CI Update lock files for main CI build(s) :lock: :robot: (#32187)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-09-15T08:26:00+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/df22d7a8c7ed43cc968a4916a6d4238c1ad8f1f6"
+  },
+  {
+    "sha": "f8f7c27bf30ca6abeb2f570c2ebf1dab74bbc4be",
+    "message": "PERF: Decision trees: improve prefs by ~20% with very simple changes (#32181)",
+    "author": "cakedev0",
+    "committer": "web-flow",
+    "date": "2025-09-15T07:27:32+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/f8f7c27bf30ca6abeb2f570c2ebf1dab74bbc4be"
+  },
+  {
+    "sha": "d13cda7a9095353f88c1f81d7a3cef6b28b03cf0",
+    "message": "DOC: Minor revision to the API Reference cross-links (#32166)\n\nCo-authored-by: Jérémie du Boisberranger <jeremie@probabl.ai>",
+    "author": "star1327p",
+    "committer": "web-flow",
+    "date": "2025-09-12T12:39:28+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/d13cda7a9095353f88c1f81d7a3cef6b28b03cf0"
+  },
+  {
+    "sha": "5ba1a9509b56b91ccf553d99396a5edd0c04cf29",
+    "message": "MNT meson-python 0.17.1+ required to build sklearn (#32151)\n\nSigned-off-by: Adam J. Stewart <ajstewart426@gmail.com>\nCo-authored-by: Jérémie du Boisberranger <jeremie@probabl.ai>",
+    "author": "adamjstewart",
+    "committer": "web-flow",
+    "date": "2025-09-11T18:49:33+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/5ba1a9509b56b91ccf553d99396a5edd0c04cf29"
+  },
+  {
+    "sha": "34b76bc75fdb051ca2690418cf708a68f64b9082",
+    "message": "DOC add links to plot_grid_search_stats.py (#30965)\n\nCo-authored-by: Maren Westermann <maren.westermann@gmail.com>",
+    "author": "Cheath2",
+    "committer": "web-flow",
+    "date": "2025-09-11T18:31:17+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/34b76bc75fdb051ca2690418cf708a68f64b9082"
+  },
+  {
+    "sha": "4eea6476d52ed2eeaeb0273e2c1e72e6de7a6c9f",
+    "message": "DOC: Improve description of explained_variance_score (#32164)\n\nCo-authored-by: Jérémie du Boisberranger <jeremie@probabl.ai>",
+    "author": "Ravichandranayakar",
+    "committer": "web-flow",
+    "date": "2025-09-11T18:08:25+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/4eea6476d52ed2eeaeb0273e2c1e72e6de7a6c9f"
+  },
+  {
+    "sha": "fc8122a7041f16baab6699d95d92e15868c283dd",
+    "message": "ENH add gap safe screening rules to enet_coordinate_descent_gram (#31987)\n\nCo-authored-by: Olivier Grisel <olivier.grisel@ensta.org>",
+    "author": "lorentzenchr",
+    "committer": "web-flow",
+    "date": "2025-09-11T16:45:26+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/fc8122a7041f16baab6699d95d92e15868c283dd"
+  },
+  {
+    "sha": "e714369c14f4afb6c683291f9a671cd6b9fe807b",
+    "message": "DOC Fix typo in Birch user guide (#32165)",
+    "author": "FrancoisPgm",
+    "committer": "web-flow",
+    "date": "2025-09-11T16:38:45+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/e714369c14f4afb6c683291f9a671cd6b9fe807b"
+  },
+  {
+    "sha": "ea24af03ae4258320ce33cc8ff06b7432aac854d",
+    "message": "MNT Clean-up deprecations for 1.8: _estimator_type in sklearn.base mixins (#32156)",
+    "author": "FrancoisPgm",
+    "committer": "web-flow",
+    "date": "2025-09-11T16:12:52+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/ea24af03ae4258320ce33cc8ff06b7432aac854d"
+  },
+  {
+    "sha": "1fc884825b9ce795afa0c389955a0eabc28ff578",
+    "message": "MNT Clean-up deprecation for 1.8: cv=\"prefit\" in Calibration (#32157)",
+    "author": "FrancoisPgm",
+    "committer": "web-flow",
+    "date": "2025-09-11T15:35:02+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/1fc884825b9ce795afa0c389955a0eabc28ff578"
+  },
+  {
+    "sha": "21e0df780772e9567b09249a05a42dfde6de465d",
+    "message": "MNT Clean-up deprecation for 1.8: _raise_or_warn_if_not_fitted in Pipeline (#32159)",
+    "author": "FrancoisPgm",
+    "committer": "web-flow",
+    "date": "2025-09-11T14:21:25+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/21e0df780772e9567b09249a05a42dfde6de465d"
+  },
+  {
+    "sha": "bc33e16e0782962c9c161f3e67842995cbae31cf",
+    "message": "MNT Clean-up deprecation for 1.8: copy attribute of Birch (#32160)",
+    "author": "FrancoisPgm",
+    "committer": "web-flow",
+    "date": "2025-09-11T14:20:37+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/bc33e16e0782962c9c161f3e67842995cbae31cf"
+  },
+  {
+    "sha": "d84df8919e8622b5dc1fb0f7c4ecf1afe447fa78",
+    "message": "MNT fix typo in deprecation TODO number (#32158)",
+    "author": "FrancoisPgm",
+    "committer": "web-flow",
+    "date": "2025-09-11T13:33:50+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/d84df8919e8622b5dc1fb0f7c4ecf1afe447fa78"
+  },
+  {
+    "sha": "33060be706a3956f2dbe4d1eaf121ec4ca18ef51",
+    "message": "MNT - Tree module: Fix test that breaks when random_seed changed (#32139)",
+    "author": "cakedev0",
+    "committer": "web-flow",
+    "date": "2025-09-11T13:26:03+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/33060be706a3956f2dbe4d1eaf121ec4ca18ef51"
+  },
+  {
+    "sha": "2fef2875956e53959efe60dc9ca343cb1295562c",
+    "message": "MNT Bump min dependencies for 1.8 (Follow-up) (#32148)",
+    "author": "jeremiedbb",
+    "committer": "web-flow",
+    "date": "2025-09-11T12:14:01+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/2fef2875956e53959efe60dc9ca343cb1295562c"
+  },
+  {
+    "sha": "8bdcb930aa99513f13a6aae868c136856e561e43",
+    "message": "FIX range (and default) of eta0 in SGD (#31933)",
+    "author": "lorentzenchr",
+    "committer": "web-flow",
+    "date": "2025-09-11T10:59:56+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/8bdcb930aa99513f13a6aae868c136856e561e43"
+  },
+  {
+    "sha": "40f68d27c9e3f65c98041108ca1e16255eacbc9f",
+    "message": "DOC improve readability of formula in MLP doc (#32147)",
+    "author": "sotagg",
+    "committer": "web-flow",
+    "date": "2025-09-10T12:48:16+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/40f68d27c9e3f65c98041108ca1e16255eacbc9f"
+  },
+  {
+    "sha": "7d29bc5f04a59a3123678d33fe7b582d475775fd",
+    "message": "MNT Bump min dependencies anticipating next release on november (#31656)\n\nCo-authored-by: Jérémie du Boisberranger <jeremie@probabl.ai>",
+    "author": "GaetandeCast",
+    "committer": "web-flow",
+    "date": "2025-09-09T16:58:12+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/7d29bc5f04a59a3123678d33fe7b582d475775fd"
+  },
+  {
+    "sha": "b84097bf8b5ead05c8801ea1e1be92a1aaadfb8b",
+    "message": "API Change default value of HDBSCAN.copy (#31973)\n\nCo-authored-by: Jérémie du Boisberranger <jeremie@probabl.ai>",
+    "author": "Sarthakpurii",
+    "committer": "web-flow",
+    "date": "2025-09-09T13:30:37+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/b84097bf8b5ead05c8801ea1e1be92a1aaadfb8b"
+  },
+  {
+    "sha": "d80a24d553d0b8a566c9d605cbf765f63a2fd65a",
+    "message": "MNT Improve error message for binary/multiclass sparse input to classification metrics (#32047)",
+    "author": "lucyleeow",
+    "committer": "web-flow",
+    "date": "2025-09-09T12:02:24+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/d80a24d553d0b8a566c9d605cbf765f63a2fd65a"
+  },
+  {
+    "sha": "60d815307a6ae482af964873f86f20f254143c42",
+    "message": "MAINT Clean up deprecations for 1.8: scoring='max_error' (#31753)",
+    "author": "natmokval",
+    "committer": "web-flow",
+    "date": "2025-09-09T10:49:04+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/60d815307a6ae482af964873f86f20f254143c42"
+  },
+  {
+    "sha": "1bcc3e2ca6938f3cd057bfe53e8173b73146c6d5",
+    "message": "DOC Make whole parameter cell clickable in HTML repr (#32094)",
+    "author": "jeremiedbb",
+    "committer": "web-flow",
+    "date": "2025-09-09T10:29:06+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/1bcc3e2ca6938f3cd057bfe53e8173b73146c6d5"
+  },
+  {
+    "sha": "c185c8e88134428c31cb6222ba47d1331512ae6a",
+    "message": "DOC: Fix linting issues in LogisticRegression and RidgeClassifier docstrings (#31959)\n\nCo-authored-by: Maurya Ghogare <mauryaghogare10@gmail.com>\nCo-authored-by: Rishi Prasad <rishiprasad@Rishis-MacBook-Air.local>\nCo-authored-by: Stefanie Senger <stefanie.senger@posteo.de>\nCo-authored-by: Stefanie Senger <91849487+StefanieSenger@users.noreply.github.com>",
+    "author": "RishiP2006",
+    "committer": "web-flow",
+    "date": "2025-09-09T10:24:06+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/c185c8e88134428c31cb6222ba47d1331512ae6a"
+  },
+  {
+    "sha": "46e0d098ddab68df161ae4a243cc80367193a966",
+    "message": "MNT Update SECURITY.md after 1.7.2 release (#32136)",
+    "author": "jeremiedbb",
+    "committer": "web-flow",
+    "date": "2025-09-09T10:19:05+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/46e0d098ddab68df161ae4a243cc80367193a966"
+  },
+  {
+    "sha": "18d0952099031203d5683a2453ee9e0e439988ad",
+    "message": "DOC Update news for 1.7.2 (#32135)",
+    "author": "jeremiedbb",
+    "committer": "web-flow",
+    "date": "2025-09-09T10:18:56+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/18d0952099031203d5683a2453ee9e0e439988ad"
+  },
+  {
+    "sha": "93eeb3311b76fe600d466659c583b7222d387f33",
+    "message": "DOC Forward changelog 1.7.2 (#32134)",
+    "author": "jeremiedbb",
+    "committer": "web-flow",
+    "date": "2025-09-09T10:18:48+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/93eeb3311b76fe600d466659c583b7222d387f33"
+  },
+  {
+    "sha": "68218f7891d527e05aa39f08c37ca22208841997",
+    "message": "FIX SparseCoder now passes our common tests (#32077)\n\nCo-authored-by: Jérémie du Boisberranger <jeremie@probabl.ai>",
+    "author": "FrancoisPgm",
+    "committer": "web-flow",
+    "date": "2025-09-09T08:19:52+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/68218f7891d527e05aa39f08c37ca22208841997"
+  },
+  {
+    "sha": "6ce02fc50de5b7d8bab4e60f38cc2d95dcd83734",
+    "message": "ENH add gap safe screening rules to enet_coordinate_descent_multi_task (#32014)",
+    "author": "lorentzenchr",
+    "committer": "web-flow",
+    "date": "2025-09-09T03:12:31+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/6ce02fc50de5b7d8bab4e60f38cc2d95dcd83734"
+  },
+  {
+    "sha": "0df2d0771f08a29c01180ae51676bb8cb4f25bb5",
+    "message": "DOC: Update a few invalid reference links (#32053)",
+    "author": "star1327p",
+    "committer": "web-flow",
+    "date": "2025-09-09T02:31:10+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/0df2d0771f08a29c01180ae51676bb8cb4f25bb5"
+  },
+  {
+    "sha": "ceafd5813e78016b2128829b9c436a633f3c8f18",
+    "message": "DOC remove plot_logistic.py example (#30942)\n\nCo-authored-by: Stefanie Senger <91849487+StefanieSenger@users.noreply.github.com>\nCo-authored-by: Maren Westermann <maren.westermann@gmail.com>",
+    "author": "shbradki",
+    "committer": "web-flow",
+    "date": "2025-09-08T18:21:09+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/ceafd5813e78016b2128829b9c436a633f3c8f18"
+  },
+  {
+    "sha": "eabfce9fe050e3aa4acf7fbd99ccf60bcd842099",
+    "message": "DOC merge plot_ward_structured_vs_unstructured and plot_agglomerative_clustering (#30861)\n\nCo-authored-by: Adrin Jalali <adrin.jalali@gmail.com>\nCo-authored-by: Maren Westermann <maren.westermann@gmail.com>",
+    "author": "mahmadza",
+    "committer": "web-flow",
+    "date": "2025-09-08T17:44:05+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/eabfce9fe050e3aa4acf7fbd99ccf60bcd842099"
+  },
+  {
+    "sha": "730d651ad97b3d1e158b60c1cce87e12aecd6b30",
+    "message": "FEA Implement classical MDS (#31322)",
+    "author": "dkobak",
+    "committer": "web-flow",
+    "date": "2025-09-08T10:33:01+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/730d651ad97b3d1e158b60c1cce87e12aecd6b30"
+  },
+  {
+    "sha": "7f2692036a38fc1b95824a43326ed4206302a87a",
+    "message": "API make murmurhash3_32 private (#32103)\n\nCo-authored-by: Jérémie du Boisberranger <jeremie@probabl.ai>\nCo-authored-by: Olivier Grisel <olivier.grisel@ensta.org>",
+    "author": "FrancoisPgm",
+    "committer": "web-flow",
+    "date": "2025-09-08T09:28:51+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/7f2692036a38fc1b95824a43326ed4206302a87a"
+  },
+  {
+    "sha": "bfc03f52d73bfcbf1f038b684505219c81a79fb7",
+    "message": ":lock: :robot: CI Update lock files for main CI build(s) :lock: :robot: (#32129)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-09-08T08:12:17+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/bfc03f52d73bfcbf1f038b684505219c81a79fb7"
+  },
+  {
+    "sha": "1f8a2e80fee6897250991ab89a06d33b1c2acda9",
+    "message": ":lock: :robot: CI Update lock files for array-api CI build(s) :lock: :robot: (#32128)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-09-08T08:10:42+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/1f8a2e80fee6897250991ab89a06d33b1c2acda9"
+  },
+  {
+    "sha": "bbfa49a70dffeac993e002e38adbbbb84ce1ca0b",
+    "message": ":lock: :robot: CI Update lock files for free-threaded CI build(s) :lock: :robot: (#32127)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-09-08T08:09:57+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/bbfa49a70dffeac993e002e38adbbbb84ce1ca0b"
+  },
+  {
+    "sha": "f330fa8abe24bd6fbd9b97b7ea43249ead6e5ba7",
+    "message": ":lock: :robot: CI Update lock files for scipy-dev CI build(s) :lock: :robot: (#32126)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-09-08T08:09:18+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/f330fa8abe24bd6fbd9b97b7ea43249ead6e5ba7"
+  },
+  {
+    "sha": "8a5847e79ca0b06085195a231b5a45c70d4d2411",
+    "message": "DOC remove unused imports (#32116)",
+    "author": "sotagg",
+    "committer": "web-flow",
+    "date": "2025-09-08T01:46:16+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/8a5847e79ca0b06085195a231b5a45c70d4d2411"
+  },
+  {
+    "sha": "4434a80618964fd5200ea6d5053e4f06d2375391",
+    "message": "DOC: Remove an extra \")\" parenthesis in `model_evaluation.rst` (#32118)",
+    "author": "star1327p",
+    "committer": "web-flow",
+    "date": "2025-09-08T01:37:10+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/4434a80618964fd5200ea6d5053e4f06d2375391"
+  },
+  {
+    "sha": "0033630cd35d5945ea8c1b5beff6efe9583cd523",
+    "message": "DOC Add links to example plot_image_denoising.py (#30864)\n\nCo-authored-by: Stefanie Senger <91849487+StefanieSenger@users.noreply.github.com>\nCo-authored-by: Maren Westermann <maren.westermann@gmail.com>",
+    "author": "GesaLoof",
+    "committer": "web-flow",
+    "date": "2025-09-06T21:05:10+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/0033630cd35d5945ea8c1b5beff6efe9583cd523"
+  },
+  {
+    "sha": "1c5c8f03659d303e4df8fd08813c9fb35a0c0e35",
+    "message": "MNT refactoring in routing _MetadataRequester (#31534)\n\nCo-authored-by: Omar Salman <omar.salman2007@gmail.com>\nCo-authored-by: Stefanie Senger <91849487+StefanieSenger@users.noreply.github.com>",
+    "author": "adrinjalali",
+    "committer": "web-flow",
+    "date": "2025-09-05T09:55:25+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/1c5c8f03659d303e4df8fd08813c9fb35a0c0e35"
+  },
+  {
+    "sha": "91d5640a82dd0bd35c8c438ef22ff3c2cd56bce3",
+    "message": "ENH add gap safe screening rules to sparse_ enet_coordinate_descent (#31986)",
+    "author": "lorentzenchr",
+    "committer": "web-flow",
+    "date": "2025-09-05T06:09:42+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/91d5640a82dd0bd35c8c438ef22ff3c2cd56bce3"
+  },
+  {
+    "sha": "629cac67e922573bdca1c2f3c046ad01c08bbb2d",
+    "message": "CI Fix free-threaded remaining issues (#32096)",
+    "author": "lesteve",
+    "committer": "web-flow",
+    "date": "2025-09-04T13:25:08+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/629cac67e922573bdca1c2f3c046ad01c08bbb2d"
+  },
+  {
+    "sha": "e98e09c54d2b1c12b16a1741539b9cf03e05a99b",
+    "message": "DOC Fix latex formatting in ElasticNet docstring (#32058)\n\nCo-authored-by: Devansh Baghla <devanshbaghla34@gmail.com>\nCo-authored-by: Jérémie du Boisberranger <jeremie@probabl.ai>",
+    "author": "dbXD320",
+    "committer": "web-flow",
+    "date": "2025-09-04T13:02:01+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/e98e09c54d2b1c12b16a1741539b9cf03e05a99b"
+  },
+  {
+    "sha": "f72958d81b897ec1c9d5ddd62a99c00850832200",
+    "message": "DOC fix whatsnew entries for 1.8 (#32081)",
+    "author": "lorentzenchr",
+    "committer": "web-flow",
+    "date": "2025-09-04T08:54:32+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/f72958d81b897ec1c9d5ddd62a99c00850832200"
+  },
+  {
+    "sha": "332ab38d9bdf20ae58d394cb7542b1b5174c13b3",
+    "message": "DOC Amend whats new for 29822 to be feature (#32102)",
+    "author": "lucyleeow",
+    "committer": "web-flow",
+    "date": "2025-09-04T05:17:21+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/332ab38d9bdf20ae58d394cb7542b1b5174c13b3"
+  },
+  {
+    "sha": "e653ac6da08a78a3a9b57b7e4fd77af3e1327c5a",
+    "message": "Adjust contributor name in What's New documentation (#32093)\n\nCo-authored-by: rnmourao <robertonunesmourao@yahoo.com.br>",
+    "author": "maf-rnmourao",
+    "committer": "web-flow",
+    "date": "2025-09-03T14:33:21+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/e653ac6da08a78a3a9b57b7e4fd77af3e1327c5a"
+  },
+  {
+    "sha": "69fd8e53f61395e3d8b4a7cefeb25351d8301050",
+    "message": "MNT Skip test relying on `np.seterr` for Pyodide (#32089)",
+    "author": "lesteve",
+    "committer": "web-flow",
+    "date": "2025-09-03T13:35:26+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/69fd8e53f61395e3d8b4a7cefeb25351d8301050"
+  },
+  {
+    "sha": "be9dd4d4c1f03b8d27311f2d43fcb3c88bdea55c",
+    "message": "DOC Fix dataclass imports in tags example (#32091)",
+    "author": "sotagg",
+    "committer": "web-flow",
+    "date": "2025-09-03T11:56:19+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/be9dd4d4c1f03b8d27311f2d43fcb3c88bdea55c"
+  },
+  {
+    "sha": "ad04078a22edff875e478e7f67f1a3bd60bc086e",
+    "message": "MNT Avoid pytest warnings when pytest-run-parallel is not installed (#32088)",
+    "author": "lesteve",
+    "committer": "web-flow",
+    "date": "2025-09-03T07:25:29+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/ad04078a22edff875e478e7f67f1a3bd60bc086e"
+  },
+  {
+    "sha": "4976c1291448cd5ab7ba3f97dab4814321be7845",
+    "message": "DOC Fix changelog entry (#32084)\n\nCo-authored-by: Loïc Estève <loic.esteve@ymail.com>",
+    "author": "lucyleeow",
+    "committer": "web-flow",
+    "date": "2025-09-03T07:23:47+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/4976c1291448cd5ab7ba3f97dab4814321be7845"
+  },
+  {
+    "sha": "6488763b5c590af935011b8637fd50bc0204adba",
+    "message": "DOC Note that changelog entries should contain a single bullet (#32085)",
+    "author": "lucyleeow",
+    "committer": "web-flow",
+    "date": "2025-09-03T04:57:41+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/6488763b5c590af935011b8637fd50bc0204adba"
+  },
+  {
+    "sha": "835355a0eed6b5def306b70696d3f1f314e241c9",
+    "message": "DOC review comments for LogisticRegressionCV docstrings (#32082)",
+    "author": "lorentzenchr",
+    "committer": "web-flow",
+    "date": "2025-09-02T21:04:01+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/835355a0eed6b5def306b70696d3f1f314e241c9"
+  },
+  {
+    "sha": "3edc4d6779f1c965576a21155dac41e641d2122e",
+    "message": "ENH Add a link + tooltip to each parameter docstring in params table display (#31564)\n\nCo-authored-by: Guillaume Lemaitre <guillaume@probabl.ai>\nCo-authored-by: Jérémie du Boisberranger <jeremie@probabl.ai>",
+    "author": "DeaMariaLeon",
+    "committer": "web-flow",
+    "date": "2025-09-02T20:21:38+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/3edc4d6779f1c965576a21155dac41e641d2122e"
+  },
+  {
+    "sha": "90338a43e8cd5e22a173ffa56e1fd93e64a08a1d",
+    "message": "MNT Mark cython extensions as free-threaded compatible (#31342)",
+    "author": "lesteve",
+    "committer": "web-flow",
+    "date": "2025-09-02T16:04:16+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/90338a43e8cd5e22a173ffa56e1fd93e64a08a1d"
+  },
+  {
+    "sha": "30b98cdf4e6b4fde24fc97361f7dfec6955ce745",
+    "message": "DOC improve docstring of LogisticRegression and LogisticRegressionCV (#32059)\n\nCo-authored-by: Olivier Grisel <olivier.grisel@ensta.org>",
+    "author": "lorentzenchr",
+    "committer": "web-flow",
+    "date": "2025-09-02T15:53:36+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/30b98cdf4e6b4fde24fc97361f7dfec6955ce745"
+  },
+  {
+    "sha": "b138521fe46dd73197ffad891c564c3550e640de",
+    "message": "CI Add Python 3.14 free-threaded wheels (#32079)",
+    "author": "lesteve",
+    "committer": "web-flow",
+    "date": "2025-09-02T15:51:36+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/b138521fe46dd73197ffad891c564c3550e640de"
+  },
+  {
+    "sha": "c7866e6ff7d5b6ffbd7d359a3a98d3016ad8636d",
+    "message": "TST fix platform sensitive test: test_float_precision (#32035)\n\nCo-authored-by: Jérémie du Boisberranger <jeremie@probabl.ai>",
+    "author": "ogrisel",
+    "committer": "web-flow",
+    "date": "2025-09-02T13:55:41+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/c7866e6ff7d5b6ffbd7d359a3a98d3016ad8636d"
+  },
+  {
+    "sha": "96f48da633a3f39cc13a608f332ab0c10f27a3fe",
+    "message": "MRG Add Warning for NaNs in Yeo-Johnson Inverse Transform with Extremely Skewed Data (#29307)\n\nCo-authored-by: rnmourao <robertonunesmourao@yahoo.com.br>",
+    "author": "maf-rnmourao",
+    "committer": "web-flow",
+    "date": "2025-09-02T10:43:05+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/96f48da633a3f39cc13a608f332ab0c10f27a3fe"
+  },
+  {
+    "sha": "ed0a98a22b9039ed4db6c943fabc0e4c4f80083f",
+    "message": "CI Run free-threaded test suite with pytest-run-parallel (#32023)",
+    "author": "lesteve",
+    "committer": "web-flow",
+    "date": "2025-09-02T08:36:34+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/ed0a98a22b9039ed4db6c943fabc0e4c4f80083f"
+  },
+  {
+    "sha": "e3b383a2d1d2703560a63d0eb775130fc3584e4e",
+    "message": "MNT remove the `steps` attribute from _BaseComposition (#32040)",
+    "author": "sotagg",
+    "committer": "web-flow",
+    "date": "2025-09-01T12:57:24+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/e3b383a2d1d2703560a63d0eb775130fc3584e4e"
+  },
+  {
+    "sha": "42b6fc8c6f762696004daa46a90f28619edcb963",
+    "message": "MNT Remove xfail now that array-api-strict >2.3.1 (#32052)",
+    "author": "lucyleeow",
+    "committer": "web-flow",
+    "date": "2025-09-01T12:44:12+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/42b6fc8c6f762696004daa46a90f28619edcb963"
+  },
+  {
+    "sha": "0c984ae879b3962a2f2eaf86bafeb273abb15a7a",
+    "message": "CI Revert Python 3.13.7 work arounds in wheels (#32068)",
+    "author": "lesteve",
+    "committer": "web-flow",
+    "date": "2025-09-01T12:21:11+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/0c984ae879b3962a2f2eaf86bafeb273abb15a7a"
+  },
+  {
+    "sha": "f2d793b50c407ec495756cac70e1415e981067dc",
+    "message": "MNT Improve metadata routing warning message (#32070)",
+    "author": "Flakes342",
+    "committer": "web-flow",
+    "date": "2025-09-01T12:17:28+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/f2d793b50c407ec495756cac70e1415e981067dc"
+  },
+  {
+    "sha": "8a12e07c17029d6ad3b6d0d936a15e8c2d267bc8",
+    "message": "MAINT remove useless np.abs in test  (#32069)",
+    "author": "FrancoisPgm",
+    "committer": "web-flow",
+    "date": "2025-09-01T10:17:47+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/8a12e07c17029d6ad3b6d0d936a15e8c2d267bc8"
+  },
+  {
+    "sha": "6c862372d850e1193b5c43d7cf58e81d88b2fca4",
+    "message": "TST Add option to use strict xfail mode in `parametrize_with_checks` (#31951)\n\nCo-authored-by: Loïc Estève <loic.esteve@ymail.com>\nCo-authored-by: Adrin Jalali <adrin.jalali@gmail.com>",
+    "author": "betatim",
+    "committer": "web-flow",
+    "date": "2025-09-01T10:15:02+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/6c862372d850e1193b5c43d7cf58e81d88b2fca4"
+  },
+  {
+    "sha": "6d233b9ba5b04aa492a42b7d2c31416e0acc277b",
+    "message": ":lock: :robot: CI Update lock files for main CI build(s) :lock: :robot: (#32066)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-09-01T08:34:21+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/6d233b9ba5b04aa492a42b7d2c31416e0acc277b"
+  },
+  {
+    "sha": "de0e21ed10afe37d72059cd98551398ff1a3bdff",
+    "message": ":lock: :robot: CI Update lock files for free-threaded CI build(s) :lock: :robot: (#32064)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-09-01T08:28:46+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/de0e21ed10afe37d72059cd98551398ff1a3bdff"
+  },
+  {
+    "sha": "b7b8dd73acec266c47d28fcc48c664e6b26e9b9e",
+    "message": ":lock: :robot: CI Update lock files for array-api CI build(s) :lock: :robot: (#32065)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-09-01T08:28:18+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/b7b8dd73acec266c47d28fcc48c664e6b26e9b9e"
+  },
+  {
+    "sha": "db3e21b18750c422d3da8ee29cdcba11d16a1a69",
+    "message": ":lock: :robot: CI Update lock files for scipy-dev CI build(s) :lock: :robot: (#32063)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-09-01T08:27:39+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/db3e21b18750c422d3da8ee29cdcba11d16a1a69"
+  },
+  {
+    "sha": "285883c039a2fda45ec303324812437dcb82d516",
+    "message": "FIX make sure _PassthroughScorer works with meta-estimators (#31898)\n\nCo-authored-by: Stefanie Senger <91849487+StefanieSenger@users.noreply.github.com>",
+    "author": "adrinjalali",
+    "committer": "web-flow",
+    "date": "2025-08-31T14:47:57+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/285883c039a2fda45ec303324812437dcb82d516"
+  },
+  {
+    "sha": "b5c51300eda03d6e102e1d96c86149d4f48d3541",
+    "message": "MNT remove PA_C from SGD and (re-) use eta0 (#31932)",
+    "author": "lorentzenchr",
+    "committer": "web-flow",
+    "date": "2025-08-31T08:58:16+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/b5c51300eda03d6e102e1d96c86149d4f48d3541"
+  },
+  {
+    "sha": "59c4b7a0270eae60e67fab11503378bea901b6fb",
+    "message": "CI Use pytest-xdist in debian 32 build (#32031)",
+    "author": "lesteve",
+    "committer": "web-flow",
+    "date": "2025-08-29T15:02:35+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/59c4b7a0270eae60e67fab11503378bea901b6fb"
+  },
+  {
+    "sha": "1a783c9e65370a722c0306b393abc9fb1888056e",
+    "message": "DOC Use un-cropped image for thumbnails (#32037)",
+    "author": "DeaMariaLeon",
+    "committer": "web-flow",
+    "date": "2025-08-29T13:17:16+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/1a783c9e65370a722c0306b393abc9fb1888056e"
+  },
+  {
+    "sha": "98f9eec56af478ebd30893d668a291dd8a3b6ad4",
+    "message": "MNT Add changelog README and PR checklist to PR template (#32038)",
+    "author": "lesteve",
+    "committer": "web-flow",
+    "date": "2025-08-29T12:19:53+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/98f9eec56af478ebd30893d668a291dd8a3b6ad4"
+  },
+  {
+    "sha": "2e4e40babb3ab86d2ed2185bc0dba7fdba9414f1",
+    "message": "DOC Build website with a Scikit-learn logo that is complete - not cropped (#32017)",
+    "author": "DeaMariaLeon",
+    "committer": "web-flow",
+    "date": "2025-08-29T08:18:16+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/2e4e40babb3ab86d2ed2185bc0dba7fdba9414f1"
+  },
+  {
+    "sha": "0eba4d410bcc4237ce425927841ec3bf7a079e7a",
+    "message": "MNT fix typo and internal documentation in LinearModelLoss and Newton solver (#32039)\n\nCo-authored-by: Olivier Grisel <olivier.grisel@ensta.org>",
+    "author": "lorentzenchr",
+    "committer": "web-flow",
+    "date": "2025-08-28T21:10:37+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/0eba4d410bcc4237ce425927841ec3bf7a079e7a"
+  },
+  {
+    "sha": "2bcfd2e7df72b60499b5eeae0300c5716ec721db",
+    "message": "DOC Add TargetEncoder to Categorical Feature Support example (#32019)\n\nCo-authored-by: ArturoAmorQ <arturo.amor-quiroz@polytechnique.edu>\nCo-authored-by: Thomas J. Fan <thomasjpfan@gmail.com>\nCo-authored-by: Virgil Chan <virchan.math@gmail.com>",
+    "author": "ArturoAmorQ",
+    "committer": "web-flow",
+    "date": "2025-08-28T17:09:12+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/2bcfd2e7df72b60499b5eeae0300c5716ec721db"
+  },
+  {
+    "sha": "ef4885fc6dc1f7a071d847d7f42702cf090352bc",
+    "message": "MNT `np.nan_to_num` -> `xpx.nan_to_num` (#32033)",
+    "author": "lucascolley",
+    "committer": "web-flow",
+    "date": "2025-08-28T16:48:00+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/ef4885fc6dc1f7a071d847d7f42702cf090352bc"
+  },
+  {
+    "sha": "00acd12342f4cc89e51ff326597f963d84e26620",
+    "message": "ENH speedup coordinate descent by avoiding calls to axpy in innermost loop (#31956)",
+    "author": "lorentzenchr",
+    "committer": "web-flow",
+    "date": "2025-08-28T16:32:16+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/00acd12342f4cc89e51ff326597f963d84e26620"
+  },
+  {
+    "sha": "573695653d88803aabbf1c40e4d0664398cb700c",
+    "message": "CI add codecov to GitHub Action workflow (#31941)\n\nCo-authored-by: Loïc Estève <loic.esteve@ymail.com>",
+    "author": "StefanieSenger",
+    "committer": "web-flow",
+    "date": "2025-08-28T16:24:01+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/573695653d88803aabbf1c40e4d0664398cb700c"
+  },
+  {
+    "sha": "56da56f46bc353de2cfb4d48758188a2d3d828b6",
+    "message": "DOC Add reference links to Bayesian Regression (#32016)",
+    "author": "star1327p",
+    "committer": "web-flow",
+    "date": "2025-08-28T14:39:07+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/56da56f46bc353de2cfb4d48758188a2d3d828b6"
+  },
+  {
+    "sha": "726ed184ed80b0191732baaaf5825b86b41db4d2",
+    "message": "CI Add Python 3.14 nightly wheels (#32012)\n\nCo-authored-by: Olivier Grisel <olivier.grisel@ensta.org>",
+    "author": "lesteve",
+    "committer": "web-flow",
+    "date": "2025-08-27T10:28:25+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/726ed184ed80b0191732baaaf5825b86b41db4d2"
+  },
+  {
+    "sha": "48cba5addb2d9b64cbbbca83407745d5dda0abac",
+    "message": "FEA Make standard scaler compatible to Array API (#27113)\n\nCo-authored-by: Edoardo Abati <29585319+EdAbati@users.noreply.github.com>\nCo-authored-by: Olivier Grisel <olivier.grisel@ensta.org>\nCo-authored-by: Charles Hill <charles.hill@etegent.com>\nCo-authored-by: Omar Salman <omar.salman@arbisoft.com>\nCo-authored-by: Loïc Estève <loic.esteve@ymail.com>",
+    "author": "AlexanderFabisch",
+    "committer": "web-flow",
+    "date": "2025-08-27T08:51:38+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/48cba5addb2d9b64cbbbca83407745d5dda0abac"
+  },
+  {
+    "sha": "872be3cd81c85aa2b0c666107076b613f05cb359",
+    "message": "DOC Fix rst substitution casing in README.rst (#32015)\n\nCo-authored-by: Loïc Estève <loic.esteve@ymail.com>",
+    "author": "juni2003",
+    "committer": "web-flow",
+    "date": "2025-08-26T07:53:10+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/872be3cd81c85aa2b0c666107076b613f05cb359"
+  },
+  {
+    "sha": "969df01458465d930fd7afe1747cfd085c0da717",
+    "message": "Customized dir method to recognize available_if decorator (#31928)\n\nCo-authored-by: John Hendricks <jwh8zc@virginia.edu>\nCo-authored-by: Miguel Parece <MiguelParece@users.noreply.github.com>",
+    "author": "j-hendricks",
+    "committer": "web-flow",
+    "date": "2025-08-26T06:56:03+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/969df01458465d930fd7afe1747cfd085c0da717"
+  },
+  {
+    "sha": "a86b32dcbd5f3a13dc1d995ddde217b9521799e6",
+    "message": "ENH use np.cumsum directly instead of stable_cumsum for LLE (#31996)",
+    "author": "otizonaizit",
+    "committer": "web-flow",
+    "date": "2025-08-25T12:51:14+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/a86b32dcbd5f3a13dc1d995ddde217b9521799e6"
+  },
+  {
+    "sha": "74142b326c86862d9105e4504b17298930726d89",
+    "message": "ENH use np.cumsum directly instead of stable_cumsum in AdaBoost (#31995)",
+    "author": "otizonaizit",
+    "committer": "web-flow",
+    "date": "2025-08-25T12:47:10+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/74142b326c86862d9105e4504b17298930726d89"
+  },
+  {
+    "sha": "e6f5ac5d2c4c7d74c306c074c46b9eefa7215315",
+    "message": ":lock: :robot: CI Update lock files for main CI build(s) :lock: :robot: (#32009)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-08-25T09:51:40+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/e6f5ac5d2c4c7d74c306c074c46b9eefa7215315"
+  },
+  {
+    "sha": "dea1c1b652e13db1e877e38edd0e8f2f76c92d2e",
+    "message": ":lock: :robot: CI Update lock files for scipy-dev CI build(s) :lock: :robot: (#32006)\n\nCo-authored-by: Lock file bot <noreply@github.com>\nCo-authored-by: Olivier Grisel <olivier.grisel@ensta.org>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-08-25T09:31:12+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/dea1c1b652e13db1e877e38edd0e8f2f76c92d2e"
+  },
+  {
+    "sha": "cd82ba36d2d442decc5ce516733f7553625d5cb4",
+    "message": ":lock: :robot: CI Update lock files for array-api CI build(s) :lock: :robot: (#32008)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-08-25T08:50:23+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/cd82ba36d2d442decc5ce516733f7553625d5cb4"
+  },
+  {
+    "sha": "e2402d1d807483fdd07f11804b4422af4ce3ecd6",
+    "message": ":lock: :robot: CI Update lock files for free-threaded CI build(s) :lock: :robot: (#32007)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-08-25T08:49:54+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/e2402d1d807483fdd07f11804b4422af4ce3ecd6"
+  },
+  {
+    "sha": "d8ba1de6d5db50c837ce6f0ade8f116cc8f2efd2",
+    "message": "MNT Avoid DeprecationWarning in numpy-dev (#32010)",
+    "author": "lesteve",
+    "committer": "web-flow",
+    "date": "2025-08-25T07:53:34+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/d8ba1de6d5db50c837ce6f0ade8f116cc8f2efd2"
+  },
+  {
+    "sha": "f2cd677bcbcf6931111d7fe9e8a857a5d518e806",
+    "message": "MNT bump array-api-extra to v0.8.0 (#31993)",
+    "author": "lucascolley",
+    "committer": "web-flow",
+    "date": "2025-08-25T07:07:29+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/f2cd677bcbcf6931111d7fe9e8a857a5d518e806"
+  },
+  {
+    "sha": "7cc45810c6c6d9e9023748b854efbfc47ce83da2",
+    "message": "DOC: Correct punctuation typos in Model Evaluation Section (#32001)",
+    "author": "star1327p",
+    "committer": "web-flow",
+    "date": "2025-08-23T15:40:04+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/7cc45810c6c6d9e9023748b854efbfc47ce83da2"
+  },
+  {
+    "sha": "450cb20733c448893b44890fc0cbfc5977c153bb",
+    "message": "ENH use xp.cumulative_sum and xp.searchsorted directly instead of stable_cumsum (#31994)",
+    "author": "otizonaizit",
+    "committer": "web-flow",
+    "date": "2025-08-22T17:06:19+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/450cb20733c448893b44890fc0cbfc5977c153bb"
+  },
+  {
+    "sha": "f19ff9c596faf62940b2498d8c315e2bb01e03a6",
+    "message": "Make the test suite itself thread-safe to be able to detect thread-safety problems with or without free-threading (#30041)\n\nCo-authored-by: Loïc Estève <loic.esteve@ymail.com>",
+    "author": "ogrisel",
+    "committer": "web-flow",
+    "date": "2025-08-22T17:01:50+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/f19ff9c596faf62940b2498d8c315e2bb01e03a6"
+  },
+  {
+    "sha": "d5715fb24288ca388605b27cc184cd526e9442ac",
+    "message": "ENH use np.cumsum instead of stable_cumsum in kmeans++ (#31991)",
+    "author": "otizonaizit",
+    "committer": "web-flow",
+    "date": "2025-08-22T14:41:50+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/d5715fb24288ca388605b27cc184cd526e9442ac"
+  },
+  {
+    "sha": "492e1ecd008e5e62c6d232c51228ebc5a8cdba15",
+    "message": "ENH add gap safe screening rules to enet_coordinate_descent (#31882)",
+    "author": "lorentzenchr",
+    "committer": "web-flow",
+    "date": "2025-08-22T09:03:40+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/492e1ecd008e5e62c6d232c51228ebc5a8cdba15"
+  },
+  {
+    "sha": "884e5124ae26f6edb031f672865d668e23f2c693",
+    "message": "CI Work around loky windows 3.13.7 for free threaded wheel (#31982)",
+    "author": "lesteve",
+    "committer": "web-flow",
+    "date": "2025-08-22T08:44:59+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/884e5124ae26f6edb031f672865d668e23f2c693"
+  },
+  {
+    "sha": "866fef153ab4243d24217b8177e56ada3cddd61f",
+    "message": "MNT DNPY_NO_DEPRECATED_API=NPY_1_22_API_VERSION and security fixes (#31984)",
+    "author": "lorentzenchr",
+    "committer": "web-flow",
+    "date": "2025-08-22T05:24:07+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/866fef153ab4243d24217b8177e56ada3cddd61f"
+  },
+  {
+    "sha": "b10b73a9b982bbbc3240aa6f0ab6c8e2a2cbd302",
+    "message": "Fix uncomparable values in SimpleImputer tie-breaking strategy (#31820)\n\nCo-authored-by: Jérémie du Boisberranger <jeremie@probabl.ai>\nCo-authored-by: Tim Head <betatim@gmail.com>",
+    "author": "AlexandreAbraham",
+    "committer": "web-flow",
+    "date": "2025-08-21T15:18:33+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/b10b73a9b982bbbc3240aa6f0ab6c8e2a2cbd302"
+  },
+  {
+    "sha": "faf69cbf3814f7d14387c8bea64f9d04aaca12ab",
+    "message": "TST Fix test_sparse_matmul_to_dense for all random seeds (#31983)",
+    "author": "jeremiedbb",
+    "committer": "web-flow",
+    "date": "2025-08-21T14:27:16+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/faf69cbf3814f7d14387c8bea64f9d04aaca12ab"
+  },
+  {
+    "sha": "6aa5a6fa2828cef96881c3b91bf15f872f3a6bb0",
+    "message": "DOC improved plot_semi_supervised_newsgroups.py example (#31104)",
+    "author": "elhambbi",
+    "committer": "web-flow",
+    "date": "2025-08-21T07:48:16+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/6aa5a6fa2828cef96881c3b91bf15f872f3a6bb0"
+  },
+  {
+    "sha": "75cd236d609cef18e8408a057a8e74496bbb4051",
+    "message": "docs: minor typos fixed (#31945)\n\nCo-authored-by: Work <Work@Maitreys-MacBook-Pro.local>",
+    "author": "maitreytalware",
+    "committer": "web-flow",
+    "date": "2025-08-20T15:08:21+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/75cd236d609cef18e8408a057a8e74496bbb4051"
+  },
+  {
+    "sha": "17bf6272bdfdb7655759c63bfef2c355ded1d212",
+    "message": "DOC remove custom scorer from scratch from docs (#31890)",
+    "author": "adrinjalali",
+    "committer": "web-flow",
+    "date": "2025-08-20T06:44:05+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/17bf6272bdfdb7655759c63bfef2c355ded1d212"
+  },
+  {
+    "sha": "18bc6db64b650475051b87aa4004bef2234342a5",
+    "message": "DOC: Update a link to Cython-related code (#31967)",
+    "author": "star1327p",
+    "committer": "web-flow",
+    "date": "2025-08-19T12:27:45+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/18bc6db64b650475051b87aa4004bef2234342a5"
+  },
+  {
+    "sha": "092e57778312986610ddfd316ba337179e1515ca",
+    "message": "CI Temporary work-around for Windows wheels on Python 3.13 (#31964)",
+    "author": "lesteve",
+    "committer": "web-flow",
+    "date": "2025-08-19T11:37:16+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/092e57778312986610ddfd316ba337179e1515ca"
+  },
+  {
+    "sha": "3883ba73ac4aa0f7abbf9b99e070dafcac7716b4",
+    "message": "TST add test_multi_task_lasso_vs_skglm (#31957)",
+    "author": "lorentzenchr",
+    "committer": "web-flow",
+    "date": "2025-08-19T08:50:45+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/3883ba73ac4aa0f7abbf9b99e070dafcac7716b4"
+  },
+  {
+    "sha": "28831879f2b5a8f623623735480399735c1bb742",
+    "message": "ENH avoid copies of X in `_alpha_grid` for coordinate descent (#31946)",
+    "author": "lorentzenchr",
+    "committer": "web-flow",
+    "date": "2025-08-19T04:45:02+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/28831879f2b5a8f623623735480399735c1bb742"
+  },
+  {
+    "sha": "e1021ba9cbec47a5cdb588c6d3cf120fe4c30db2",
+    "message": "ENH add sparse_matmul_to_dense (#31952)",
+    "author": "lorentzenchr",
+    "committer": "web-flow",
+    "date": "2025-08-19T01:11:14+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/e1021ba9cbec47a5cdb588c6d3cf120fe4c30db2"
+  },
+  {
+    "sha": "28312283a939c478b52daae106f5511bbb6fc283",
+    "message": "MNT update Cython 3.0.10 to 3.1.2 (#31905)",
+    "author": "lorentzenchr",
+    "committer": "web-flow",
+    "date": "2025-08-18T13:48:06+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/28312283a939c478b52daae106f5511bbb6fc283"
+  },
+  {
+    "sha": "5ff34f79e1d9c6e7d655ccc3140f20800f3f0d30",
+    "message": ":lock: :robot: CI Update lock files for scipy-dev CI build(s) :lock: :robot: (#31960)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-08-18T10:02:28+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/5ff34f79e1d9c6e7d655ccc3140f20800f3f0d30"
+  },
+  {
+    "sha": "a4e053e4b9ec5afbf446db1eb2a306bd7e13d579",
+    "message": ":lock: :robot: CI Update lock files for free-threaded CI build(s) :lock: :robot: (#31961)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-08-18T10:02:04+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/a4e053e4b9ec5afbf446db1eb2a306bd7e13d579"
+  },
+  {
+    "sha": "50ee91d35e821a17826494f2931ad0fbaa6d48a3",
+    "message": ":lock: :robot: CI Update lock files for array-api CI build(s) :lock: :robot: (#31962)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-08-18T10:01:25+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/50ee91d35e821a17826494f2931ad0fbaa6d48a3"
+  },
+  {
+    "sha": "4e2063d8c8091b2fa75412d86697dfdb0e5c2fb3",
+    "message": ":lock: :robot: CI Update lock files for main CI build(s) :lock: :robot: (#31918)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-08-18T10:00:03+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/4e2063d8c8091b2fa75412d86697dfdb0e5c2fb3"
+  },
+  {
+    "sha": "e099dba29ecbc6612c9a5ba715ef0f60915f97f5",
+    "message": "DOC: Fix formatting issues with bold font and ` backquote` (#31950)",
+    "author": "star1327p",
+    "committer": "web-flow",
+    "date": "2025-08-16T14:39:45+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/e099dba29ecbc6612c9a5ba715ef0f60915f97f5"
+  },
+  {
+    "sha": "6f422d897b8b69c828c622abfa01a4a05ffc294d",
+    "message": "MNT reduce test duration (#31953)",
+    "author": "lorentzenchr",
+    "committer": "web-flow",
+    "date": "2025-08-16T14:24:25+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/6f422d897b8b69c828c622abfa01a4a05ffc294d"
+  },
+  {
+    "sha": "42cbd9d388909db09b47c5a0bdd6ae586aa1eb4f",
+    "message": "TST/MNT clean up some tests in coordinate descent (#31909)",
+    "author": "lorentzenchr",
+    "committer": "web-flow",
+    "date": "2025-08-14T08:52:01+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/42cbd9d388909db09b47c5a0bdd6ae586aa1eb4f"
+  },
+  {
+    "sha": "78301f59bcd35c542e9bdabeab04f39e9ca099c3",
+    "message": "TST Make test_dtype_preprocess_data pass for all global random seeds (#31935)",
+    "author": "lorentzenchr",
+    "committer": "web-flow",
+    "date": "2025-08-13T12:36:39+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/78301f59bcd35c542e9bdabeab04f39e9ca099c3"
+  },
+  {
+    "sha": "b265982ce37a542e6bc7b29eacd8dcba92be102b",
+    "message": "DOC relabel some PRs as efficiency (#31934)",
+    "author": "lorentzenchr",
+    "committer": "web-flow",
+    "date": "2025-08-13T11:14:06+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/b265982ce37a542e6bc7b29eacd8dcba92be102b"
+  },
+  {
+    "sha": "e402663a5d0aacb3b6b077f8e4189518ccc282cc",
+    "message": "DOC Clean up `Building from source` instructions on macOS (#31938)",
+    "author": "DeaMariaLeon",
+    "committer": "web-flow",
+    "date": "2025-08-13T10:10:21+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/e402663a5d0aacb3b6b077f8e4189518ccc282cc"
+  },
+  {
+    "sha": "33a733ee407d9ad6b4ec5c7f352277719d2701e5",
+    "message": "ENH/FIX stopping criterion for coordinate descent `gap <= tol` (#31906)",
+    "author": "lorentzenchr",
+    "committer": "web-flow",
+    "date": "2025-08-13T06:38:32+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/33a733ee407d9ad6b4ec5c7f352277719d2701e5"
+  },
+  {
+    "sha": "3c74809cb3efed228e903677c2d32763a5066b01",
+    "message": "DEP PassiveAggressiveClassifier and PassiveAggressiveRegressor (#29097)",
+    "author": "lorentzenchr",
+    "committer": "web-flow",
+    "date": "2025-08-12T14:55:50+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/3c74809cb3efed228e903677c2d32763a5066b01"
+  },
+  {
+    "sha": "e8872910c52d470633fc99ebf928f052471ab363",
+    "message": "DOC Improve wording in Getting Started page (#31926)\n\nCo-authored-by: ArturoAmorQ <arturo.amor-quiroz@polytechnique.edu>",
+    "author": "ArturoAmorQ",
+    "committer": "web-flow",
+    "date": "2025-08-12T08:26:48+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/e8872910c52d470633fc99ebf928f052471ab363"
+  },
+  {
+    "sha": "3adeabd5aa34543e65ce50137e699a72d17a5193",
+    "message": "DOC better internal docstring for Cython enet_coordinate_descent (#31919)",
+    "author": "lorentzenchr",
+    "committer": "web-flow",
+    "date": "2025-08-11T23:24:21+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/3adeabd5aa34543e65ce50137e699a72d17a5193"
+  },
+  {
+    "sha": "ff0d6d14095995ef39b3142dbfc25869d0b7a4d5",
+    "message": "DOC Minor updates to DBSCAN clustering documentation (#31914)",
+    "author": "star1327p",
+    "committer": "web-flow",
+    "date": "2025-08-11T15:15:33+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/ff0d6d14095995ef39b3142dbfc25869d0b7a4d5"
+  },
+  {
+    "sha": "7a261528009f79a517cd2b89468ef5ebcb47834f",
+    "message": "CI Remove conda environment cache in CUDA CI (#31900)",
+    "author": "lesteve",
+    "committer": "web-flow",
+    "date": "2025-08-11T13:15:08+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/7a261528009f79a517cd2b89468ef5ebcb47834f"
+  },
+  {
+    "sha": "df3ae8640fa70bcd56def22908c2fd6c4d7b18f3",
+    "message": "Move Nicolas from active maintainer to emeritus (#31921)",
+    "author": "NicolasHug",
+    "committer": "web-flow",
+    "date": "2025-08-11T13:01:25+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/df3ae8640fa70bcd56def22908c2fd6c4d7b18f3"
+  },
+  {
+    "sha": "c786c6963d285f0b3fb5105f62210861479f7113",
+    "message": ":lock: :robot: CI Update lock files for scipy-dev CI build(s) :lock: :robot: (#31916)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-08-11T08:42:53+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/c786c6963d285f0b3fb5105f62210861479f7113"
+  },
+  {
+    "sha": "f1cbccb5d7dfabebe84a8c9114893d532ff8e842",
+    "message": ":lock: :robot: CI Update lock files for free-threaded CI build(s) :lock: :robot: (#31917)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-08-11T08:42:19+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/f1cbccb5d7dfabebe84a8c9114893d532ff8e842"
+  },
+  {
+    "sha": "24844a05117f7dac895990e9d4fe47df98805f5b",
+    "message": "FIX make scorer.repr work with a partial score_func (#31891)",
+    "author": "adrinjalali",
+    "committer": "web-flow",
+    "date": "2025-08-11T08:35:55+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/24844a05117f7dac895990e9d4fe47df98805f5b"
+  },
+  {
+    "sha": "a9a7b7db513a129b9d0c78536800d7a9d0ebe695",
+    "message": "CI Add ccache for GitHub Actions (#31895)\n\nCo-authored-by: Loïc Estève <loic.esteve@ymail.com>",
+    "author": "StefanieSenger",
+    "committer": "web-flow",
+    "date": "2025-08-11T08:25:15+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/a9a7b7db513a129b9d0c78536800d7a9d0ebe695"
+  },
+  {
+    "sha": "217fe948d41b405f29ffba178c35d48bf9fdbfdf",
+    "message": "FIX LogisticRegression warm start with newton-cholesky solver (#31866)",
+    "author": "lorentzenchr",
+    "committer": "web-flow",
+    "date": "2025-08-11T08:18:12+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/217fe948d41b405f29ffba178c35d48bf9fdbfdf"
+  },
+  {
+    "sha": "ba3e753972fb753953ca971a63473682c212eb20",
+    "message": ":lock: :robot: CI Update lock files for array-api CI build(s) :lock: :robot: (#31878)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-08-11T07:38:52+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/ba3e753972fb753953ca971a63473682c212eb20"
+  },
+  {
+    "sha": "a665c603446315d59e640ddc3cf2c8693e611163",
+    "message": "MNT instruct AI tools to not open pull requests in github PULL_REQUEST_TEMPLATE.md (#31643)",
+    "author": "StefanieSenger",
+    "committer": "web-flow",
+    "date": "2025-08-08T16:17:50+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/a665c603446315d59e640ddc3cf2c8693e611163"
+  },
+  {
+    "sha": "6fd23fca53845b32b249f2b36051c081b65e2fab",
+    "message": "ENH/DOC clearer sample weight validation error msg (#31873)\n\nCo-authored-by: Adrin Jalali <adrin.jalali@gmail.com>",
+    "author": "kapslock123",
+    "committer": "web-flow",
+    "date": "2025-08-08T10:58:56+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/6fd23fca53845b32b249f2b36051c081b65e2fab"
+  },
+  {
+    "sha": "8525ba5d3c3b5423a5599e654ce73b931882a434",
+    "message": "ENH speedup enet_coordinate_descent_gram (#31880)",
+    "author": "lorentzenchr",
+    "committer": "web-flow",
+    "date": "2025-08-08T05:51:17+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/8525ba5d3c3b5423a5599e654ce73b931882a434"
+  },
+  {
+    "sha": "52fb066f9dd8eeb841843c27d3d56b28352e1bf0",
+    "message": "DOC: Fix typo in _HTMLDocumentationLinkMixin docstring (#31887)",
+    "author": "sotagg",
+    "committer": "web-flow",
+    "date": "2025-08-07T11:35:07+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/52fb066f9dd8eeb841843c27d3d56b28352e1bf0"
+  },
+  {
+    "sha": "1a6e34cef509f8a51fd6327b87485b300e793abf",
+    "message": "CI First step towards moving Azure CI to GHA (#31832)",
+    "author": "lesteve",
+    "committer": "web-flow",
+    "date": "2025-08-07T08:26:31+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/1a6e34cef509f8a51fd6327b87485b300e793abf"
+  },
+  {
+    "sha": "b824c721ca44451393deadd58b0c72ee91e912b3",
+    "message": "DOC Improve wording in Categorical Feature support example (#31864)\n\nCo-authored-by: ArturoAmorQ <arturo.amor-quiroz@polytechnique.edu>\nCo-authored-by: Christian Lorentzen <lorentzen.ch@gmail.com>",
+    "author": "ArturoAmorQ",
+    "committer": "web-flow",
+    "date": "2025-08-06T17:30:02+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/b824c721ca44451393deadd58b0c72ee91e912b3"
+  },
+  {
+    "sha": "adb1ae76d798e822984d4e312c90c6ca8f01a3df",
+    "message": "DOC Add vector quantization example to KBinsDiscretizer docs (#31613)\n\nCo-authored-by: Stefanie Senger <91849487+StefanieSenger@users.noreply.github.com>",
+    "author": "pw42020",
+    "committer": "web-flow",
+    "date": "2025-08-05T12:23:18+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/adb1ae76d798e822984d4e312c90c6ca8f01a3df"
+  },
+  {
+    "sha": "aa5893321678409059983c734f157c7e64069155",
+    "message": "Add FAQ entry about the spam label (#31822)\n\nCo-authored-by: Stefanie Senger <91849487+StefanieSenger@users.noreply.github.com>\nCo-authored-by: Olivier Grisel <olivier.grisel@ensta.org>\nCo-authored-by: Adrin Jalali <adrin.jalali@gmail.com>\nCo-authored-by: Arturo Amor <86408019+ArturoAmorQ@users.noreply.github.com>",
+    "author": "betatim",
+    "committer": "web-flow",
+    "date": "2025-08-05T09:26:37+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/aa5893321678409059983c734f157c7e64069155"
+  },
+  {
+    "sha": "4a4e5f52726aa5c2b21a2cda326a8be921271611",
+    "message": "Bump pypa/cibuildwheel from 3.0.0 to 3.1.2 in the actions group (#31865)\n\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-04T11:48:50+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/4a4e5f52726aa5c2b21a2cda326a8be921271611"
+  },
+  {
+    "sha": "52d93e141a5d874bd288f15cc1d8990f09721aad",
+    "message": "Fix requires_fit tag for stateless FeatureHasher and HashingVectorizer (#31851)\n\nCo-authored-by: Jérémie du Boisberranger <jeremie@probabl.ai>",
+    "author": "hqkqn32",
+    "committer": "web-flow",
+    "date": "2025-08-04T10:41:00+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/52d93e141a5d874bd288f15cc1d8990f09721aad"
+  },
+  {
+    "sha": "760edca5fb5cc3538b98ebc55171806e2a6e3e84",
+    "message": "DOC Enhance DBSCAN docstrings with clearer parameter guidance and descriptions (#31835)",
+    "author": "sape94",
+    "committer": "web-flow",
+    "date": "2025-08-04T09:38:10+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/760edca5fb5cc3538b98ebc55171806e2a6e3e84"
+  },
+  {
+    "sha": "fe08016877e8bd715816cf9fbfb1fb697c3446d2",
+    "message": "ENH avoid double input validation in ElasticNet and Lasso (#31848)\n\nCo-authored-by: Jérémie du Boisberranger <jeremie@probabl.ai>",
+    "author": "lorentzenchr",
+    "committer": "web-flow",
+    "date": "2025-08-04T09:38:06+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/fe08016877e8bd715816cf9fbfb1fb697c3446d2"
+  },
+  {
+    "sha": "1ff785e0503fb35131b859dc871b0af1f8ef4ae2",
+    "message": "ENH Array API support for confusion_matrix (#30562)\n\nCo-authored-by: Virgil Chan <virchan.math@gmail.com>\nCo-authored-by: Olivier Grisel <olivier.grisel@ensta.org>\nCo-authored-by: Loïc Estève <loic.esteve@ymail.com>\nCo-authored-by: Omar Salman <omar.salman@arbisoft.com>",
+    "author": "StefanieSenger",
+    "committer": "web-flow",
+    "date": "2025-08-04T09:14:50+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/1ff785e0503fb35131b859dc871b0af1f8ef4ae2"
+  },
+  {
+    "sha": "e890e6b7a75d1a57ad98800dd01e63a02450faf6",
+    "message": ":lock: :robot: CI Update lock files for main CI build(s) :lock: :robot: (#31877)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-08-04T08:58:21+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/e890e6b7a75d1a57ad98800dd01e63a02450faf6"
+  },
+  {
+    "sha": "4787aa667c9babfbcb45d00bd7a69c8dbecdfce6",
+    "message": ":lock: :robot: CI Update lock files for free-threaded CI build(s) :lock: :robot: (#31876)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-08-04T08:57:22+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/4787aa667c9babfbcb45d00bd7a69c8dbecdfce6"
+  },
+  {
+    "sha": "1c1214b1922f29f1a2fc1b983c2b60e694c629f9",
+    "message": ":lock: :robot: CI Update lock files for scipy-dev CI build(s) :lock: :robot: (#31875)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-08-04T08:56:38+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/1c1214b1922f29f1a2fc1b983c2b60e694c629f9"
+  },
+  {
+    "sha": "bf606a466502a62e2daaae3287b3133650dd36c3",
+    "message": "DOC add 2nd author to whatsnew of #31068 temperature scaling (#31868)",
+    "author": "lorentzenchr",
+    "committer": "web-flow",
+    "date": "2025-08-04T08:19:14+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/bf606a466502a62e2daaae3287b3133650dd36c3"
+  },
+  {
+    "sha": "7d1d96819172e2a7c826f04c68b9d93188cf6a92",
+    "message": "FEA add temperature scaling to `CalibratedClassifierCV` (#31068)\n\nCo-authored-by: Christian Lorentzen <lorentzen.ch@gmail.com>",
+    "author": "virchan",
+    "committer": "web-flow",
+    "date": "2025-08-01T23:21:14+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/7d1d96819172e2a7c826f04c68b9d93188cf6a92"
+  },
+  {
+    "sha": "e8ab2632c6544631b6f21dda06e39083d5a7fbdc",
+    "message": "TST random seed global /svm/tests/test_svm.py (#25891)\n\nCo-authored-by: Jérémie du Boisberranger <jeremie@probabl.ai>",
+    "author": "Veghit",
+    "committer": "web-flow",
+    "date": "2025-08-01T12:33:44+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/e8ab2632c6544631b6f21dda06e39083d5a7fbdc"
+  },
+  {
+    "sha": "4d3497cf6d4d50977b1ef661dfb07359e8a971f1",
+    "message": "DOC d2 brier score updates (#31863)",
+    "author": "OmarManzoor",
+    "committer": "web-flow",
+    "date": "2025-08-01T09:25:42+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/4d3497cf6d4d50977b1ef661dfb07359e8a971f1"
+  },
+  {
+    "sha": "3d35e02d762e305fc3500b5ec59418340eeb90bf",
+    "message": "TST better PassiveAggressive test against simple implementation (#31857)",
+    "author": "lorentzenchr",
+    "committer": "web-flow",
+    "date": "2025-07-31T14:32:17+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/3d35e02d762e305fc3500b5ec59418340eeb90bf"
+  },
+  {
+    "sha": "d578de556f52deded5053c233df9f652d8cb7668",
+    "message": "Merge commit from fork\n\n* Split bot lint comment in two\n\n* Use curl to download script after artifact has been downloaded\n\n* Use actions/checkout with sparse checkout and clean-up variable usage\n\n* runner.temp is not defined at job level somehow ...\n\n* fix\n\n* Better error when PR_NUMBER is not a number\n\n* Control PR number from workflow_run than leaving it to the user\n\n* remove debug\n\n* tweak\n\n* Remove unneeded pr_number.txt artifact",
+    "author": "lesteve",
+    "committer": "web-flow",
+    "date": "2025-07-31T14:31:51+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/d578de556f52deded5053c233df9f652d8cb7668"
+  },
+  {
+    "sha": "6e2d44cc8bf96c13da88b57a721ad9e9a40866f7",
+    "message": "Merge commit from fork\n\n* Split bot lint comment in two\n\n* Use curl to download script after artifact has been downloaded\n\n* Use actions/checkout with sparse checkout and clean-up variable usage\n\n* runner.temp is not defined at job level somehow ...\n\n* fix\n\n* Better error when PR_NUMBER is not a number\n\n* Control PR number from workflow_run than leaving it to the user\n\n* remove debug\n\n* tweak\n\n* Remove unneeded pr_number.txt artifact",
+    "author": "lesteve",
+    "committer": "web-flow",
+    "date": "2025-07-31T14:31:27+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/6e2d44cc8bf96c13da88b57a721ad9e9a40866f7"
+  },
+  {
+    "sha": "810b9204772b36f44bbb0f075bcf0004bdb45aeb",
+    "message": "FEA D2 Brier Score (#28971)\n\nCo-authored-by: Olivier Grisel <olivier.grisel@ensta.org>",
+    "author": "OmarManzoor",
+    "committer": "web-flow",
+    "date": "2025-07-31T13:47:59+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/810b9204772b36f44bbb0f075bcf0004bdb45aeb"
+  },
+  {
+    "sha": "a589342b9d4a426c95d6ce78eb6d40d288508a07",
+    "message": "MNT Update .git-blame-ignore-revs with import change PRs (#31858)",
+    "author": "lesteve",
+    "committer": "web-flow",
+    "date": "2025-07-31T12:36:25+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/a589342b9d4a426c95d6ce78eb6d40d288508a07"
+  },
+  {
+    "sha": "ae9d0887a9351ecbbdc7f71c7f017fd148d96447",
+    "message": "MNT Improve codespell support (and add CI) and make it fix few typos (#31027)\n\nCo-authored-by: Loïc Estève <loic.esteve@ymail.com>",
+    "author": "yarikoptic",
+    "committer": "web-flow",
+    "date": "2025-07-31T11:14:12+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/ae9d0887a9351ecbbdc7f71c7f017fd148d96447"
+  },
+  {
+    "sha": "8dc7ea909946bec0717a0c4c2f0a3fc63a005d80",
+    "message": "TST use global_random_seed in `sklearn/linear_model/tests/test_logistic.py` (#31362)",
+    "author": "DeaMariaLeon",
+    "committer": "web-flow",
+    "date": "2025-07-30T17:42:59+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/8dc7ea909946bec0717a0c4c2f0a3fc63a005d80"
+  },
+  {
+    "sha": "af4f330f8e8057c50451ad1883d3694d9df0c5a7",
+    "message": "MNT Remove redundant mkdir calls (#31833)",
+    "author": "jeremiedbb",
+    "committer": "web-flow",
+    "date": "2025-07-30T12:47:53+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/af4f330f8e8057c50451ad1883d3694d9df0c5a7"
+  },
+  {
+    "sha": "1fe659545c70d9f805c1c4097dd2fce9a6285a12",
+    "message": "MNT Switch to absolute imports enforced by `ruff` (#31847)",
+    "author": "lesteve",
+    "committer": "web-flow",
+    "date": "2025-07-29T13:42:22+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/1fe659545c70d9f805c1c4097dd2fce9a6285a12"
+  },
+  {
+    "sha": "da90c58fc3247adf147266106454d443b911b3a8",
+    "message": "DOC add note for `**fit_params` in `fit_transform` if not expected by `fit` (#31830)",
+    "author": "StefanieSenger",
+    "committer": "web-flow",
+    "date": "2025-07-29T10:09:19+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/da90c58fc3247adf147266106454d443b911b3a8"
+  },
+  {
+    "sha": "4b79fdf17b7fdc2237999198c446acb15c341032",
+    "message": "MNT refactor _rescale_data in linear models into _preprocess_data (#31418)",
+    "author": "lorentzenchr",
+    "committer": "web-flow",
+    "date": "2025-07-29T08:46:09+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/4b79fdf17b7fdc2237999198c446acb15c341032"
+  },
+  {
+    "sha": "29b379a7624afe4de5fb62a2fc151662d2933c88",
+    "message": "FIX Preserve y dimensions within TransformedTargetRegressor (#31563)\n\nCo-authored-by: Jérémie du Boisberranger <jeremie@probabl.ai>",
+    "author": "kryggird",
+    "committer": "web-flow",
+    "date": "2025-07-28T15:24:35+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/29b379a7624afe4de5fb62a2fc151662d2933c88"
+  },
+  {
+    "sha": "4abf564cb4ac58d61fbbe83552c28f764284a69d",
+    "message": "MNT Consistently use relative imports (#31817)",
+    "author": "jeremiedbb",
+    "committer": "web-flow",
+    "date": "2025-07-28T12:05:49+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/4abf564cb4ac58d61fbbe83552c28f764284a69d"
+  },
+  {
+    "sha": "18e89a4fbfd742ac0af6316f13ccdc1a67f6e5af",
+    "message": ":lock: :robot: CI Update lock files for main CI build(s) :lock: :robot: (#31846)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-07-28T08:23:20+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/18e89a4fbfd742ac0af6316f13ccdc1a67f6e5af"
+  },
+  {
+    "sha": "a0f671435976fd8914aa755a9ba80849dbaaec6a",
+    "message": ":lock: :robot: CI Update lock files for array-api CI build(s) :lock: :robot: (#31845)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-07-28T08:22:39+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/a0f671435976fd8914aa755a9ba80849dbaaec6a"
+  },
+  {
+    "sha": "4622effc22eee2d5150d729ed2ed2cef00d18795",
+    "message": ":lock: :robot: CI Update lock files for free-threaded CI build(s) :lock: :robot: (#31844)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-07-28T08:21:07+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/4622effc22eee2d5150d729ed2ed2cef00d18795"
+  },
+  {
+    "sha": "49af3c98f3f529f1611c141ee161794e72d1591b",
+    "message": ":lock: :robot: CI Update lock files for scipy-dev CI build(s) :lock: :robot: (#31843)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-07-28T08:20:44+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/49af3c98f3f529f1611c141ee161794e72d1591b"
+  },
+  {
+    "sha": "27e52567278abd23c643a8eded7cd8a078057ef6",
+    "message": "MNT Add `_check_sample_weights` to classification metrics (#31701)",
+    "author": "lucyleeow",
+    "committer": "web-flow",
+    "date": "2025-07-27T07:12:38+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/27e52567278abd23c643a8eded7cd8a078057ef6"
+  },
+  {
+    "sha": "ed5f530645d98e4a80a97475b0699b6c6105409d",
+    "message": "FIX OneVsRestClassifier to ensure that predict == argmax(decision_function) (#15504)\n\nCo-authored-by: Lakshmi Krishnan <lakshmik@graphcore.ai>\nCo-authored-by: Jérémie du Boisberranger <jeremie@probabl.ai>",
+    "author": "lakrish",
+    "committer": "web-flow",
+    "date": "2025-07-25T22:54:40+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/ed5f530645d98e4a80a97475b0699b6c6105409d"
+  },
+  {
+    "sha": "91486d635732be3bd76c9f06342f7f62057e18c6",
+    "message": "API Replace y_pred with y_score in DetCurveDisplay and PrecisionRecallDisplay (#31764)\n\nCo-authored-by: Jérémie du Boisberranger <jeremie@probabl.ai>",
+    "author": "luiser1401",
+    "committer": "web-flow",
+    "date": "2025-07-25T18:14:14+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/91486d635732be3bd76c9f06342f7f62057e18c6"
+  },
+  {
+    "sha": "c84c33ecf1d22e3d69374a2ac3b51dd2b32ec519",
+    "message": "FIX Add input validation to _basePCA.inverse_transform (#29310)\n\nCo-authored-by: Jérémie du Boisberranger <jeremie@probabl.ai>",
+    "author": "icfaust",
+    "committer": "web-flow",
+    "date": "2025-07-25T18:10:29+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/c84c33ecf1d22e3d69374a2ac3b51dd2b32ec519"
+  },
+  {
+    "sha": "25aeaf3312ad2f0a00b0365a966d5236e88b689f",
+    "message": "ENH Add clip parameter to MaxAbsScaler (#31790)\n\nCo-authored-by: Jérémie du Boisberranger <jeremie@probabl.ai>",
+    "author": "glevv",
+    "committer": "web-flow",
+    "date": "2025-07-25T17:08:53+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/25aeaf3312ad2f0a00b0365a966d5236e88b689f"
+  },
+  {
+    "sha": "5833812fa5363b3c982c95c02b7a8d74c6cab594",
+    "message": "DOC Clarify 'ovr' as the default decision function shape strategy in the SVM documentation (#29651)",
+    "author": "Shashank1202",
+    "committer": "web-flow",
+    "date": "2025-07-25T17:03:21+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/5833812fa5363b3c982c95c02b7a8d74c6cab594"
+  },
+  {
+    "sha": "6037c681712fb8160cfa22747263e76955224cbc",
+    "message": "MNT Remove `ColumnTransformer.remainder` from `get_metadata_routing` if remainder is not an estimator (#31826)\n\nCo-authored-by: Jérémie du Boisberranger <jeremie@probabl.ai>",
+    "author": "StefanieSenger",
+    "committer": "web-flow",
+    "date": "2025-07-25T16:27:05+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/6037c681712fb8160cfa22747263e76955224cbc"
+  },
+  {
+    "sha": "4e5f63601a708259ab8a6f697ab66f8d9ccba5df",
+    "message": "MNT Improve _check_array_api_dispatch docstring (#31831)",
+    "author": "lesteve",
+    "committer": "web-flow",
+    "date": "2025-07-25T11:20:42+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/4e5f63601a708259ab8a6f697ab66f8d9ccba5df"
+  },
+  {
+    "sha": "5c4adffbcd84dd6a6e3f3726bbe467da77c4da53",
+    "message": "MNT Use context managers to safely close dataset files (#31836)\n\nCo-authored-by: Ved Thorat <vedthorat1029@gmail.com>",
+    "author": "pushkar-hue",
+    "committer": "web-flow",
+    "date": "2025-07-25T10:26:45+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/5c4adffbcd84dd6a6e3f3726bbe467da77c4da53"
+  },
+  {
+    "sha": "aa680bc461a52301ff718cab81ce2be01dac2d04",
+    "message": "TST fix check_array_api_input device check (#31814)\n\nCo-authored-by: Loïc Estève <loic.esteve@ymail.com>",
+    "author": "StefanieSenger",
+    "committer": "web-flow",
+    "date": "2025-07-24T10:36:54+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/aa680bc461a52301ff718cab81ce2be01dac2d04"
+  },
+  {
+    "sha": "d80b0c7216ed64aa62f1dcd3a18bf28d83198c6b",
+    "message": "DOC Fix KernelPCA docstrings for transform functions to match PCA class docstrings. (#31823)",
+    "author": "MarekPokropinski",
+    "committer": "web-flow",
+    "date": "2025-07-23T13:05:37+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/d80b0c7216ed64aa62f1dcd3a18bf28d83198c6b"
+  },
+  {
+    "sha": "0ca4ac2a26f2067f614db8fe024212342ebf71ba",
+    "message": "MNT Use float64 epsilon when clipping initial probabilities in GradientBoosting (#31575)\n\nCo-authored-by: Jérémie du Boisberranger <jeremie@probabl.ai>",
+    "author": "mohiuddin-khan-shiam",
+    "committer": "web-flow",
+    "date": "2025-07-23T13:03:08+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/0ca4ac2a26f2067f614db8fe024212342ebf71ba"
+  },
+  {
+    "sha": "e15920c8c133c85db7c334a306ec4fdd3bec31c1",
+    "message": "Corrected broken link in documentation (#31818)\n\nCo-authored-by: Thomas J. Fan <thomasjpfan@gmail.com>",
+    "author": "elenafillo",
+    "committer": "web-flow",
+    "date": "2025-07-23T12:45:23+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/e15920c8c133c85db7c334a306ec4fdd3bec31c1"
+  },
+  {
+    "sha": "f6939e86646f3d377e9f765dc5b24aa092212c3b",
+    "message": "DOC Increase prominence of starting from existing issues (#31660)\n\nCo-authored-by: Stefanie Senger <91849487+StefanieSenger@users.noreply.github.com>",
+    "author": "betatim",
+    "committer": "web-flow",
+    "date": "2025-07-23T12:45:18+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/f6939e86646f3d377e9f765dc5b24aa092212c3b"
+  },
+  {
+    "sha": "a1f59523ef989216364502414bfa13137ee8a9a6",
+    "message": " DOC improve doc for `_check_n_features` and `_check_feature_names` (#31585)\n\nCo-authored-by: Jérémie du Boisberranger <jeremie@probabl.ai>",
+    "author": "VirenPassi",
+    "committer": "web-flow",
+    "date": "2025-07-22T22:30:11+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/a1f59523ef989216364502414bfa13137ee8a9a6"
+  },
+  {
+    "sha": "2ef48534e5634d29fa277f0273288e6867d4e963",
+    "message": "MNT Add caller name to scale input validation (#31816)\n\nCo-authored-by: L G Nithish Reddy <your-reddylnithish@gmail.com>\nCo-authored-by: Jérémie du Boisberranger <jeremie@probabl.ai>",
+    "author": "nithish-74",
+    "committer": "web-flow",
+    "date": "2025-07-22T21:40:05+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/2ef48534e5634d29fa277f0273288e6867d4e963"
+  },
+  {
+    "sha": "a619e7988de42ec38fc4b2f18e87dbae456e7392",
+    "message": ":lock: :robot: CI Update lock files for scipy-dev CI build(s) :lock: :robot: (#31800)\n\nCo-authored-by: Lock file bot <noreply@github.com>\nCo-authored-by: Jérémie du Boisberranger <jeremie@probabl.ai>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-07-22T13:10:46+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/a619e7988de42ec38fc4b2f18e87dbae456e7392"
+  },
+  {
+    "sha": "6058580e01c061a40c196506357ea3919452520a",
+    "message": "CI Use venv rather than virtualenv (#31812)",
+    "author": "lesteve",
+    "committer": "web-flow",
+    "date": "2025-07-22T12:52:56+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/6058580e01c061a40c196506357ea3919452520a"
+  },
+  {
+    "sha": "5464d9a6ce1fc872282bf943c8f40b0829f43ed2",
+    "message": "CI Fix Azure install.sh bash regex match (#31813)",
+    "author": "lesteve",
+    "committer": "web-flow",
+    "date": "2025-07-22T12:35:40+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/5464d9a6ce1fc872282bf943c8f40b0829f43ed2"
+  },
+  {
+    "sha": "1c1ec5b5d8db4e3b0793a0454a5e435e6a4973e6",
+    "message": "DOC: Fix assume_centered parameter documentation in EmpiricalCovariance (#31809)\n\nCo-authored-by: Krishnan Vignesh <krishnanvignesh@Krishnans-MacBook-Air.local>\nCo-authored-by: Jérémie du Boisberranger <jeremie@probabl.ai>",
+    "author": "Krish0909",
+    "committer": "web-flow",
+    "date": "2025-07-22T12:30:13+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/1c1ec5b5d8db4e3b0793a0454a5e435e6a4973e6"
+  },
+  {
+    "sha": "3843f82258f364787457c3399297e54b119b8ebd",
+    "message": "Fix empty column check in ColumnTransformer to be compatible with pandas>=3 (#31807)\n\nCo-authored-by: Jérémie du Boisberranger <jeremie@probabl.ai>\nCo-authored-by: Tim Head <betatim@gmail.com>",
+    "author": "jorisvandenbossche",
+    "committer": "web-flow",
+    "date": "2025-07-22T12:17:21+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/3843f82258f364787457c3399297e54b119b8ebd"
+  },
+  {
+    "sha": "30eb7627247053b6f3b1019e37704bf3171b8bfe",
+    "message": "DOC fix metadata REQUESTER_DOC indentation (#31805)",
+    "author": "MatthewSZhang",
+    "committer": "web-flow",
+    "date": "2025-07-22T05:53:36+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/30eb7627247053b6f3b1019e37704bf3171b8bfe"
+  },
+  {
+    "sha": "13c7ce8c6b4dc146b45d38f423c8c99c7efacaf3",
+    "message": "Update multi_class deprecation to be removed in 1.8 (#31795)",
+    "author": "pras529",
+    "committer": "web-flow",
+    "date": "2025-07-21T09:05:01+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/13c7ce8c6b4dc146b45d38f423c8c99c7efacaf3"
+  },
+  {
+    "sha": "420deba82c9bf4180557d2110c96874840435c0c",
+    "message": "DOC Update two more reference links (#31765)",
+    "author": "star1327p",
+    "committer": "web-flow",
+    "date": "2025-07-21T08:16:25+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/420deba82c9bf4180557d2110c96874840435c0c"
+  },
+  {
+    "sha": "5b1eb74d89049e8a50aa1606b9535ae5a77fac00",
+    "message": "CI Use miniforge for wheel building [cd build] (#31793)",
+    "author": "thomasjpfan",
+    "committer": "web-flow",
+    "date": "2025-07-21T08:15:10+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/5b1eb74d89049e8a50aa1606b9535ae5a77fac00"
+  },
+  {
+    "sha": "cdcdde06b109457400f7616bda9d113dccc4fdae",
+    "message": ":lock: :robot: CI Update lock files for free-threaded CI build(s) :lock: :robot: (#31801)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-07-21T07:53:55+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/cdcdde06b109457400f7616bda9d113dccc4fdae"
+  },
+  {
+    "sha": "7e6afd9adcf524b43aad9b4232dacf3cdc3da01f",
+    "message": ":lock: :robot: CI Update lock files for array-api CI build(s) :lock: :robot: (#31802)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-07-21T07:53:20+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/7e6afd9adcf524b43aad9b4232dacf3cdc3da01f"
+  },
+  {
+    "sha": "ed996fa9ffd3f372ddec69b23e141bc3d95bcfe6",
+    "message": ":lock: :robot: CI Update lock files for main CI build(s) :lock: :robot: (#31803)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-07-21T07:52:55+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/ed996fa9ffd3f372ddec69b23e141bc3d95bcfe6"
+  },
+  {
+    "sha": "6d2c9f20d135c2b31b578151c0407d47b9c5d9e7",
+    "message": "FIX Add validation for FeatureUnion transformer outputs (#31318) (#31559)\n\nCo-authored-by: Jérémie du Boisberranger <jeremie@probabl.ai>",
+    "author": "gguiomar",
+    "committer": "web-flow",
+    "date": "2025-07-19T21:40:45+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/6d2c9f20d135c2b31b578151c0407d47b9c5d9e7"
+  },
+  {
+    "sha": "a64b6b241d8456c600b64d0a5219da701da4efa3",
+    "message": "DOC Fix `pos_label` docstring in Display classes (#31696)",
+    "author": "lucyleeow",
+    "committer": "web-flow",
+    "date": "2025-07-18T15:32:20+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/a64b6b241d8456c600b64d0a5219da701da4efa3"
+  },
+  {
+    "sha": "a048a408fd220beaaa224814ac364be3f96a8eb8",
+    "message": "MNT Remove unused utils._array_api functions (#31785)",
+    "author": "lesteve",
+    "committer": "web-flow",
+    "date": "2025-07-18T14:29:53+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/a048a408fd220beaaa224814ac364be3f96a8eb8"
+  },
+  {
+    "sha": "57a670410d6103e18be077e26b4d5d49d2678846",
+    "message": "DOC improve linear model coefficient interpretation example (#31760)\n\nCo-authored-by: Stefanie Senger <91849487+StefanieSenger@users.noreply.github.com>",
+    "author": "MarieSacksick",
+    "committer": "web-flow",
+    "date": "2025-07-18T14:12:13+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/57a670410d6103e18be077e26b4d5d49d2678846"
+  },
+  {
+    "sha": "919527eadb98bfa4805bb182c022f5c32f5d363e",
+    "message": "DOC Fix release checklist formatting (#31783)",
+    "author": "jeremiedbb",
+    "committer": "web-flow",
+    "date": "2025-07-18T14:02:51+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/919527eadb98bfa4805bb182c022f5c32f5d363e"
+  },
+  {
+    "sha": "298b03e341c4b2a816e777d7f20f0aff26f40f9e",
+    "message": "MNT Add tags to GaussianMixture array API and precise them for PCA (#31784)",
+    "author": "lesteve",
+    "committer": "web-flow",
+    "date": "2025-07-18T14:00:27+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/298b03e341c4b2a816e777d7f20f0aff26f40f9e"
+  },
+  {
+    "sha": "f462edd741c3cbfccc1c6a2d64a2a66a6599d3f8",
+    "message": "MNT Update SECURITY.md for 1.7.1 (#31782)",
+    "author": "jeremiedbb",
+    "committer": "web-flow",
+    "date": "2025-07-18T10:14:02+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/f462edd741c3cbfccc1c6a2d64a2a66a6599d3f8"
+  },
+  {
+    "sha": "dfc2b8dd9982ceca9392a005c9a12a57823f6436",
+    "message": "DOC Forward changelog 1.7.1 (#31779)",
+    "author": "jeremiedbb",
+    "committer": "web-flow",
+    "date": "2025-07-18T09:46:59+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/dfc2b8dd9982ceca9392a005c9a12a57823f6436"
+  },
+  {
+    "sha": "6cd690b93e10e1fb88fadcfa22aa614f89fadc22",
+    "message": "DOC update news for 1.7.1 (#31780)",
+    "author": "jeremiedbb",
+    "committer": "web-flow",
+    "date": "2025-07-18T09:02:12+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/6cd690b93e10e1fb88fadcfa22aa614f89fadc22"
+  },
+  {
+    "sha": "588f396e44f8c1904b1ca1522437253da61c8eff",
+    "message": "DOC Update plots in Categorical Feature Support in GBDT example (#31062)\n\nCo-authored-by: ArturoAmorQ <arturo.amor-quiroz@polytechnique.edu>\nCo-authored-by: Lucy Liu <jliu176@gmail.com>",
+    "author": "ArturoAmorQ",
+    "committer": "web-flow",
+    "date": "2025-07-17T14:42:26+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/588f396e44f8c1904b1ca1522437253da61c8eff"
+  },
+  {
+    "sha": "f1229ff2545ea9d0cba4fe762be079fa5adf0993",
+    "message": "CI Avoid miniconda CondaToSNonInteractiveError and stop using the default channel (#31771)",
+    "author": "lesteve",
+    "committer": "web-flow",
+    "date": "2025-07-16T15:13:36+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/f1229ff2545ea9d0cba4fe762be079fa5adf0993"
+  },
+  {
+    "sha": "fe6960bac60a600479ea6d65f28a03115be7364c",
+    "message": "FIX: Regression in DecisionBoundaryDisplay.from_estimator with colors and plot_method='contour' (#31553)\n\nCo-authored-by: Jérémie du Boisberranger <jeremie@probabl.ai>",
+    "author": "jshn9515",
+    "committer": "web-flow",
+    "date": "2025-07-15T12:53:31+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/fe6960bac60a600479ea6d65f28a03115be7364c"
+  },
+  {
+    "sha": "bab34a04f0f5a9590fabe142dd49fe1664dc008b",
+    "message": ":lock: :robot: CI Update lock files for scipy-dev CI build(s) :lock: :robot: (#31755)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-07-15T12:38:34+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/bab34a04f0f5a9590fabe142dd49fe1664dc008b"
+  },
+  {
+    "sha": "2495f8ec16a375164d238916c71ad4cff21235c9",
+    "message": ":lock: :robot: CI Update lock files for free-threaded CI build(s) :lock: :robot: (#31756)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-07-15T12:38:00+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/2495f8ec16a375164d238916c71ad4cff21235c9"
+  },
+  {
+    "sha": "5dc24c048e6df0daed03eeaae2df48f77df6bb60",
+    "message": ":lock: :robot: CI Update lock files for array-api CI build(s) :lock: :robot: (#31757)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-07-15T12:37:36+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/5dc24c048e6df0daed03eeaae2df48f77df6bb60"
+  },
+  {
+    "sha": "c47fbe3323b66472767e89408a78a36f67d704a5",
+    "message": ":lock: :robot: CI Update lock files for main CI build(s) :lock: :robot: (#31758)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-07-15T12:36:40+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/c47fbe3323b66472767e89408a78a36f67d704a5"
+  },
+  {
+    "sha": "68483539614102ba8e083277ed7123e6a9fece53",
+    "message": "Mention possibility of regression targets in warning about unique classes >50% of n_samples (#31689)\n\nCo-authored-by: Jérémie du Boisberranger <jeremie@probabl.ai>",
+    "author": "lucyleeow",
+    "committer": "web-flow",
+    "date": "2025-07-14T16:29:59+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/68483539614102ba8e083277ed7123e6a9fece53"
+  },
+  {
+    "sha": "e4b08493660f28065775fccacc78f404f79cfbcc",
+    "message": "FIX Avoid fitting a pipeline without steps (#31723)",
+    "author": "DeaMariaLeon",
+    "committer": "web-flow",
+    "date": "2025-07-14T13:02:41+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/e4b08493660f28065775fccacc78f404f79cfbcc"
+  },
+  {
+    "sha": "9b7a86fb6d45905eec7b7afd01d3ae32643c8180",
+    "message": "Fix spurious warning from type_of_target when called on estimator.classes_ (#31584)\n\nCo-authored-by: Jérémie du Boisberranger <jeremie@probabl.ai>\nCo-authored-by: Lucy Liu <jliu176@gmail.com>",
+    "author": "saskra",
+    "committer": "web-flow",
+    "date": "2025-07-14T01:21:58+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/9b7a86fb6d45905eec7b7afd01d3ae32643c8180"
+  },
+  {
+    "sha": "f187311fb7dbdf37f27868f9f054494171003068",
+    "message": "Fix `PandasAdapter` causes crash or misattributed features (#31079)\n\nCo-authored-by: Jérémie du Boisberranger <jeremie@probabl.ai>",
+    "author": "nicolas-bolle",
+    "committer": "web-flow",
+    "date": "2025-07-11T16:12:40+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/f187311fb7dbdf37f27868f9f054494171003068"
+  },
+  {
+    "sha": "aed81edbfcbe0422ef98fb066b93cb06e1c6cbf6",
+    "message": "MNT Add more sample weight checks in regression metric common tests (#31726)",
+    "author": "lucyleeow",
+    "committer": "web-flow",
+    "date": "2025-07-11T09:39:17+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/aed81edbfcbe0422ef98fb066b93cb06e1c6cbf6"
+  },
+  {
+    "sha": "fc95dd24fd6d7202e7b05535713637229807025b",
+    "message": "DOC: Update a link to a research paper (#31739)",
+    "author": "star1327p",
+    "committer": "web-flow",
+    "date": "2025-07-11T09:29:26+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/fc95dd24fd6d7202e7b05535713637229807025b"
+  },
+  {
+    "sha": "f93e7d445c69102a33600238b1fe87ba09e0332c",
+    "message": "MNT Update pre-commit ruff legacy alias (#31740)",
+    "author": "DimitriPapadopoulos",
+    "committer": "web-flow",
+    "date": "2025-07-11T09:09:48+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/f93e7d445c69102a33600238b1fe87ba09e0332c"
+  },
+  {
+    "sha": "4206d140f3fdca4cd59b4fb9309d4dbced3fcf0a",
+    "message": "MNT little refactor and doc improvement for metadata routing consumes() methods (#31703)\n\nCo-authored-by: Lucy Liu <jliu176@gmail.com>",
+    "author": "StefanieSenger",
+    "committer": "web-flow",
+    "date": "2025-07-11T01:32:25+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/4206d140f3fdca4cd59b4fb9309d4dbced3fcf0a"
+  },
+  {
+    "sha": "46f5423c5751d970a59a04809ffdf912a9542601",
+    "message": "CI Remove constraints for scipy version in `pylatest_conda_mkl_no_openmp` job (#31729)",
+    "author": "StefanieSenger",
+    "committer": "web-flow",
+    "date": "2025-07-10T15:00:11+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/46f5423c5751d970a59a04809ffdf912a9542601"
+  },
+  {
+    "sha": "953af7df7d6ab17a2c07a06647aac9026e562344",
+    "message": "TST use global_random_seed in sklearn/covariance/tests/test_covariance.py (#31734)",
+    "author": "natmokval",
+    "committer": "web-flow",
+    "date": "2025-07-10T13:20:03+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/953af7df7d6ab17a2c07a06647aac9026e562344"
+  },
+  {
+    "sha": "8a6d61372ae13f5fd5ad7388d06d35fa65370030",
+    "message": "DOC: Correct several math typos in the User Guide (#31736)",
+    "author": "star1327p",
+    "committer": "web-flow",
+    "date": "2025-07-10T13:14:37+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/8a6d61372ae13f5fd5ad7388d06d35fa65370030"
+  },
+  {
+    "sha": "bd5d5f6b6f94a8e99c69fba5a14c3de0d39c949e",
+    "message": "DOC Fix broken formatting of `cohen_kappa_score` docstring (#31732)",
+    "author": "StefanieSenger",
+    "committer": "web-flow",
+    "date": "2025-07-10T01:02:27+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/bd5d5f6b6f94a8e99c69fba5a14c3de0d39c949e"
+  },
+  {
+    "sha": "0872e9ae5612f31a80d213dd93441dfc3c8fee5e",
+    "message": "TST use global_random_seed in sklearn/covariance/tests/test_graphical… (#31692)\n\nCo-authored-by: Jérémie du Boisberranger <jeremie@probabl.ai>",
+    "author": "0xs1d",
+    "committer": "web-flow",
+    "date": "2025-07-08T15:08:55+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/0872e9ae5612f31a80d213dd93441dfc3c8fee5e"
+  },
+  {
+    "sha": "e97113477e475afa83c61f066818f68e1863373b",
+    "message": "CI Move some pip_dependencies to conda_dependencies (#31623)",
+    "author": "StefanieSenger",
+    "committer": "web-flow",
+    "date": "2025-07-08T13:03:13+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/e97113477e475afa83c61f066818f68e1863373b"
+  },
+  {
+    "sha": "57df491e0f2535a526bf332dca765f25122498f1",
+    "message": "FIX short deprecation cycle for private module (#31500)\n\nCo-authored-by: Jérémie du Boisberranger <jeremie@probabl.ai>",
+    "author": "glemaitre",
+    "committer": "web-flow",
+    "date": "2025-07-08T12:46:58+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/57df491e0f2535a526bf332dca765f25122498f1"
+  },
+  {
+    "sha": "2a7c960c0f31d7daa5026325808f051edf14b3ce",
+    "message": "TST use global_random_seed in sklearn/compose/tests/test_column_transformer.py (#31720)",
+    "author": "natmokval",
+    "committer": "web-flow",
+    "date": "2025-07-08T09:30:07+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/2a7c960c0f31d7daa5026325808f051edf14b3ce"
+  },
+  {
+    "sha": "cfd5f7833dfb3794e711e79e4a3373e599d5a1f0",
+    "message": "MNT Remove built_with_meson logic (#31718)",
+    "author": "lesteve",
+    "committer": "web-flow",
+    "date": "2025-07-07T13:43:10+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/cfd5f7833dfb3794e711e79e4a3373e599d5a1f0"
+  },
+  {
+    "sha": "09960fe4712c298130c11405f87df14adc01c823",
+    "message": "DOC add link for Discussions in the footer (#31704)",
+    "author": "reshamas",
+    "committer": "web-flow",
+    "date": "2025-07-07T10:04:21+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/09960fe4712c298130c11405f87df14adc01c823"
+  },
+  {
+    "sha": "ef82b778ecaeee11d6bfd005f59e882410d330b6",
+    "message": "BLD Use Cython's shared memoryview utility to reduce wheel size (#31151)\n\nCo-authored-by: Loïc Estève <loic.esteve@ymail.com>",
+    "author": "thomasjpfan",
+    "committer": "web-flow",
+    "date": "2025-07-07T09:56:02+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/ef82b778ecaeee11d6bfd005f59e882410d330b6"
+  },
+  {
+    "sha": "961afc72e0222cb108b77b68c145ea4424f089da",
+    "message": "MNT Avoid numpy array resize refcheck in svmlight format (#31435)\n\nCo-authored-by: Jérémie du Boisberranger <jeremie@probabl.ai>",
+    "author": "msimacek",
+    "committer": "web-flow",
+    "date": "2025-07-07T09:20:29+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/961afc72e0222cb108b77b68c145ea4424f089da"
+  },
+  {
+    "sha": "5e7e7bdef29a6c2a078e9cdcdfdf457cd2056461",
+    "message": ":lock: :robot: CI Update lock files for main CI build(s) :lock: :robot: (#31716)\n\nCo-authored-by: Lock file bot <noreply@github.com>\nCo-authored-by: Jérémie du Boisberranger <jeremie@probabl.ai>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-07-07T09:15:55+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/5e7e7bdef29a6c2a078e9cdcdfdf457cd2056461"
+  },
+  {
+    "sha": "e4073eedd5fdcc399673e308276d1082ffa86891",
+    "message": "FIX Revert tarfile_extractall clean-up (#31685)\n\nCo-authored-by: Loïc Estève <loic.esteve@ymail.com>",
+    "author": "jeremiedbb",
+    "committer": "web-flow",
+    "date": "2025-07-07T09:10:42+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/e4073eedd5fdcc399673e308276d1082ffa86891"
+  },
+  {
+    "sha": "274a8003e0de3183389e8c373367e2a54e03d9e2",
+    "message": ":lock: :robot: CI Update lock files for free-threaded CI build(s) :lock: :robot: (#31714)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-07-07T08:35:59+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/274a8003e0de3183389e8c373367e2a54e03d9e2"
+  },
+  {
+    "sha": "542ab5c690803ddfd53436b6c77409c087d50070",
+    "message": "DOC Fix typo in `ensemble.rst` (#31711)",
+    "author": "lucyleeow",
+    "committer": "web-flow",
+    "date": "2025-07-07T07:50:11+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/542ab5c690803ddfd53436b6c77409c087d50070"
+  },
+  {
+    "sha": "a09c4f16b187bd1db7d81afc89fe9a94bdc3f961",
+    "message": ":lock: :robot: CI Update lock files for array-api CI build(s) :lock: :robot: (#31715)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-07-07T07:48:42+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/a09c4f16b187bd1db7d81afc89fe9a94bdc3f961"
+  },
+  {
+    "sha": "023f9cc1c7d7f094c0a78154006cb5d86275f6ba",
+    "message": ":lock: :robot: CI Update lock files for scipy-dev CI build(s) :lock: :robot: (#31713)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-07-07T07:46:58+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/023f9cc1c7d7f094c0a78154006cb5d86275f6ba"
+  },
+  {
+    "sha": "9489ee698f98c316b2f1b2237e6c8a55b5293d95",
+    "message": "DOC: Replace the tag XXX with Note in Glossary (#31710)",
+    "author": "star1327p",
+    "committer": "web-flow",
+    "date": "2025-07-07T02:43:54+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/9489ee698f98c316b2f1b2237e6c8a55b5293d95"
+  },
+  {
+    "sha": "744600948a1c48ef0485b185d51726bb70b49fae",
+    "message": "DOC Make references to scipy modules/functions links in `pairwise.py` (#31694)",
+    "author": "lucyleeow",
+    "committer": "web-flow",
+    "date": "2025-07-03T10:50:38+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/744600948a1c48ef0485b185d51726bb70b49fae"
+  },
+  {
+    "sha": "ef1e77ff5c06dbe785f6110caec355c59ac43ae3",
+    "message": "Revert \":lock: :robot: CI Update lock files for main CI build(s) :lock: :robot: (#31632)\" (#31691)",
+    "author": "adrinjalali",
+    "committer": "web-flow",
+    "date": "2025-07-03T09:24:52+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/ef1e77ff5c06dbe785f6110caec355c59ac43ae3"
+  },
+  {
+    "sha": "e9402fae0007f2b4b8f29ff38975c76453d4857f",
+    "message": "ENH improve error message for string indexing on axis=0 (#31494)\n\nCo-authored-by: Jérémie du Boisberranger <jeremie@probabl.ai>",
+    "author": "Roshangoli",
+    "committer": "web-flow",
+    "date": "2025-07-02T17:30:25+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/e9402fae0007f2b4b8f29ff38975c76453d4857f"
+  },
+  {
+    "sha": "54751c505e349880a5fc638694b669cd76835de5",
+    "message": "FIX wrong >= in error message in `_locally_linear_embedding` (#29716)",
+    "author": "AdrianoCLeao",
+    "committer": "web-flow",
+    "date": "2025-07-02T16:18:12+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/54751c505e349880a5fc638694b669cd76835de5"
+  },
+  {
+    "sha": "b790f5bc75a260c6165fa6e5d3f9fee6a1423b70",
+    "message": "MAINT CI cleanups and checks (#31690)",
+    "author": "ogrisel",
+    "committer": "web-flow",
+    "date": "2025-07-02T16:05:36+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/b790f5bc75a260c6165fa6e5d3f9fee6a1423b70"
+  },
+  {
+    "sha": "41de3caa69488868d930f0b0d1165122ff2e74bd",
+    "message": "DOC Recommend setting `array_api_dispatch` globally in array API docs (#31687)",
+    "author": "lucyleeow",
+    "committer": "web-flow",
+    "date": "2025-07-02T15:31:39+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/41de3caa69488868d930f0b0d1165122ff2e74bd"
+  },
+  {
+    "sha": "d0575ec626f3d7916a4cd11fee5974ff5c8a93ae",
+    "message": "DOC Improve docstrings for scikit-learn configuration functions (#31486)\n\nCo-authored-by: Adrin Jalali <adrin.jalali@gmail.com>",
+    "author": "StefanieSenger",
+    "committer": "web-flow",
+    "date": "2025-07-02T13:13:10+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/d0575ec626f3d7916a4cd11fee5974ff5c8a93ae"
+  },
+  {
+    "sha": "30816ac520a70e069eb867278ef8c414633284d0",
+    "message": "DOC Add Links to plot_lof_novelty_detection example (#31405)\n\nCo-authored-by: Jsy <jsy@zhouhantaodeMacBook-Pro.local>\nCo-authored-by: Stefanie Senger <91849487+StefanieSenger@users.noreply.github.com>",
+    "author": "SiyuJin-1",
+    "committer": "web-flow",
+    "date": "2025-07-02T13:05:19+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/30816ac520a70e069eb867278ef8c414633284d0"
+  },
+  {
+    "sha": "977d19d8368d921d5259e848c4e3fb82d903c612",
+    "message": ":lock: :robot: CI Update lock files for main CI build(s) :lock: :robot: (#31632)\n\nCo-authored-by: Lock file bot <noreply@github.com>\nCo-authored-by: Olivier Grisel <olivier.grisel@ensta.org>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-07-02T10:56:46+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/977d19d8368d921d5259e848c4e3fb82d903c612"
+  },
+  {
+    "sha": "62c6f743850ccf8a6f34ef0edab963177595ab2a",
+    "message": "MAINT upgrade CI to cibuildwheel 3.0 (#31688)\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "ogrisel",
+    "committer": "web-flow",
+    "date": "2025-07-02T09:26:40+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/62c6f743850ccf8a6f34ef0edab963177595ab2a"
+  },
+  {
+    "sha": "ca28dbf27e38c7fe033694854d9d45f1eee5b233",
+    "message": ":lock: :robot: CI Update lock files for scipy-dev CI build(s) :lock: :robot: (#31630)\n\nCo-authored-by: Lock file bot <noreply@github.com>\nCo-authored-by: Olivier Grisel <olivier.grisel@ensta.org>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-07-02T09:10:02+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/ca28dbf27e38c7fe033694854d9d45f1eee5b233"
+  },
+  {
+    "sha": "00763ab11120db234874234c49cddd03ba38c9dc",
+    "message": "MNT Reduce iteration over steps in `_sk_visual_block_` (#29022)\n\nCo-authored-by: Jérémie du Boisberranger <jeremie@probabl.ai>",
+    "author": "deepyaman",
+    "committer": "web-flow",
+    "date": "2025-07-01T15:05:51+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/00763ab11120db234874234c49cddd03ba38c9dc"
+  },
+  {
+    "sha": "aa2131f9bdcfa7ff0dacfd6a47c207cbb68a49fa",
+    "message": "EFF Make `GaussianProcessRegressor.predict` faster when return_std and return_cov are false (#31431)\n\nCo-authored-by: Loïc Estève <loic.esteve@ymail.com>\nCo-authored-by: Jérémie du Boisberranger <jeremie@probabl.ai>",
+    "author": "RafaAyGar",
+    "committer": "web-flow",
+    "date": "2025-07-01T11:44:58+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/aa2131f9bdcfa7ff0dacfd6a47c207cbb68a49fa"
+  },
+  {
+    "sha": "36ef203a8b1cbd5792e76a850b7f3f3c976f1987",
+    "message": "ENH Add array API for PolynomialFeatures (#31580)\n\nCo-authored-by: Olivier Grisel <olivier.grisel@ensta.org>",
+    "author": "OmarManzoor",
+    "committer": "web-flow",
+    "date": "2025-07-01T09:46:19+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/36ef203a8b1cbd5792e76a850b7f3f3c976f1987"
+  },
+  {
+    "sha": "6eeb16782ba417b2a00c436da0b83edadfcd7575",
+    "message": "MAINT: make scipy-doctest usage forward-compatible (#31609)\n\nCo-authored-by: Jérémie du Boisberranger <jeremie@probabl.ai>",
+    "author": "ev-br",
+    "committer": "web-flow",
+    "date": "2025-06-30T12:57:18+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/6eeb16782ba417b2a00c436da0b83edadfcd7575"
+  },
+  {
+    "sha": "dedcf1f9df9536916afade887ec2708e2032426a",
+    "message": "BLD fix missing license file (#31594)\n\nCo-authored-by: Jérémie du Boisberranger <jeremie@probabl.ai>",
+    "author": "adrinjalali",
+    "committer": "web-flow",
+    "date": "2025-06-30T11:27:42+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/dedcf1f9df9536916afade887ec2708e2032426a"
+  },
+  {
+    "sha": "15fac6da46dc7cac03b9b0ce36ba87129ced73e4",
+    "message": ":lock: :robot: CI Update lock files for array-api CI build(s) :lock: :robot: (#31631)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-06-30T08:23:29+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/15fac6da46dc7cac03b9b0ce36ba87129ced73e4"
+  },
+  {
+    "sha": "02ba22050c5ac0e193ff2d55c317540fc5955f03",
+    "message": ":lock: :robot: CI Update lock files for free-threaded CI build(s) :lock: :robot: (#31629)\n\nCo-authored-by: Lock file bot <noreply@github.com>",
+    "author": "scikit-learn-bot",
+    "committer": "web-flow",
+    "date": "2025-06-30T08:22:53+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/02ba22050c5ac0e193ff2d55c317540fc5955f03"
+  },
+  {
+    "sha": "a303122542d65236731cd05cfcacf9f97da76979",
+    "message": "DOC: Remove FIXME tags from glossary (#31677)",
+    "author": "ShauryaDusht",
+    "committer": "web-flow",
+    "date": "2025-06-29T18:15:21+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/a303122542d65236731cd05cfcacf9f97da76979"
+  },
+  {
+    "sha": "2520cebb977afbd086516df6f9529571f0a1a449",
+    "message": "DOC Fix typo math formating (#31622)",
+    "author": "star1327p",
+    "committer": "web-flow",
+    "date": "2025-06-29T17:13:20+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/2520cebb977afbd086516df6f9529571f0a1a449"
+  },
+  {
+    "sha": "1aeef806dc764f540b890d241d38b45c72a043a9",
+    "message": "DOC fix minor typo in `TimeSeriesSplit` docstrings (#31640)\n\nCo-authored-by: Jérémie du Boisberranger <jeremie@probabl.ai>",
+    "author": "sylvaincom",
+    "committer": "web-flow",
+    "date": "2025-06-29T17:09:10+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/1aeef806dc764f540b890d241d38b45c72a043a9"
+  },
+  {
+    "sha": "db215136ffb6d8e1e299fb7cdc93d1da7ff0e1fb",
+    "message": "DOC fix typo and improve whatsnew of #31665 (#31669)\n\nCo-authored-by: Jérémie du Boisberranger <jeremie@probabl.ai>\nCo-authored-by: Virgil Chan <virchan.math@gmail.com>",
+    "author": "lorentzenchr",
+    "committer": "web-flow",
+    "date": "2025-06-29T16:53:32+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/db215136ffb6d8e1e299fb7cdc93d1da7ff0e1fb"
+  },
+  {
+    "sha": "983d9820aedd42a4eb12a3a9d160c4a358c183b8",
+    "message": "MNT Remove deprecated `iprint` and `disp` usage in scipy 1.15 LBFGS (#31642)\n\nCo-authored-by: Tim Head <betatim@gmail.com>",
+    "author": "lesteve",
+    "committer": "web-flow",
+    "date": "2025-06-29T16:34:08+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/983d9820aedd42a4eb12a3a9d160c4a358c183b8"
+  },
+  {
+    "sha": "969ed537b936c552e3c381779a1663acd108dfab",
+    "message": "DOC Fixed typo (#31667)",
+    "author": "burkh4rt",
+    "committer": "web-flow",
+    "date": "2025-06-29T16:08:18+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/969ed537b936c552e3c381779a1663acd108dfab"
+  },
+  {
+    "sha": "687e84a126965b4179b02d86041a9e997eba87c9",
+    "message": "ENH avoid np.square(X) in enet_coordinate_descent to save memory (#31665)",
+    "author": "lorentzenchr",
+    "committer": "web-flow",
+    "date": "2025-06-27T14:56:54+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/687e84a126965b4179b02d86041a9e997eba87c9"
+  },
+  {
+    "sha": "0202fd3116e32b1f84c941f1a2fb26b52c5d04d5",
+    "message": "MNT fix typo in changelog of #31414 (#31661)",
+    "author": "antoinebaker",
+    "committer": "web-flow",
+    "date": "2025-06-27T07:07:59+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/0202fd3116e32b1f84c941f1a2fb26b52c5d04d5"
+  },
+  {
+    "sha": "20b8d0b4e2e7086f853a8e8d07c7496a882b8b91",
+    "message": "Add array API tests for `pairwise_distances` (#31658)\n\nCo-authored-by: Olivier Grisel <olivier.grisel@ensta.org>\nCo-authored-by: Tim Head <betatim@gmail.com>",
+    "author": "lucyleeow",
+    "committer": "web-flow",
+    "date": "2025-06-26T14:33:04+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/20b8d0b4e2e7086f853a8e8d07c7496a882b8b91"
+  },
+  {
+    "sha": "20d33d5232b9ad544eb7eaad71bf1745cb7efca8",
+    "message": "DOC Clarify how mixed array input types handled in array api (#31452)",
+    "author": "lucyleeow",
+    "committer": "web-flow",
+    "date": "2025-06-26T14:15:36+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/20d33d5232b9ad544eb7eaad71bf1745cb7efca8"
+  },
+  {
+    "sha": "6ccb204ab065b4f744702f4471652a6f804e6332",
+    "message": "feat: support Intel GPUs in Array API testing (#31650)",
+    "author": "icfaust",
+    "committer": "web-flow",
+    "date": "2025-06-26T13:07:04+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/6ccb204ab065b4f744702f4471652a6f804e6332"
+  },
+  {
+    "sha": "ba954b785e592d53193385c7f1d6d9e53806b4db",
+    "message": "Fix `make_swiss_roll` docstring to resolve a copyright ambiguity (#31646)",
+    "author": "ogrisel",
+    "committer": "web-flow",
+    "date": "2025-06-26T10:03:49+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/ba954b785e592d53193385c7f1d6d9e53806b4db"
+  },
+  {
+    "sha": "b51965a1b38d5a0254af1e8083b1f0e7cf29c782",
+    "message": "FIX use pyarrow types in pyarrow.filter() for older pyarrow versions (#31605)\n\nCo-authored-by: Christian Lorentzen <lorentzen.ch@gmail.com>",
+    "author": "StefanieSenger",
+    "committer": "web-flow",
+    "date": "2025-06-26T09:06:40+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/b51965a1b38d5a0254af1e8083b1f0e7cf29c782"
+  },
+  {
+    "sha": "f3470f81e093e5f52ebd39a50abe5d8c7a24f5af",
+    "message": "ENH Add support for np.nan values in SplineTransformer (#28043)",
+    "author": "StefanieSenger",
+    "committer": "web-flow",
+    "date": "2025-06-26T08:41:11+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/f3470f81e093e5f52ebd39a50abe5d8c7a24f5af"
+  },
+  {
+    "sha": "4daff41cdda332a54ce0fa811024b3edb6873406",
+    "message": "FIX GaussianMixture sample method to correctly handle mps (#31639)\n\nCo-authored-by: Olivier Grisel <olivier.grisel@ensta.org>",
+    "author": "OmarManzoor",
+    "committer": "web-flow",
+    "date": "2025-06-26T08:15:00+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/4daff41cdda332a54ce0fa811024b3edb6873406"
+  },
+  {
+    "sha": "c92330fee2f602802446a0c3c6023f1908004d13",
+    "message": "CI Avoid Windows timeout by switching to OpenBLAS  (#31641)\n\nCo-authored-by: Loïc Estève <loic.esteve@ymail.com>",
+    "author": "glemaitre",
+    "committer": "web-flow",
+    "date": "2025-06-26T07:52:31+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/c92330fee2f602802446a0c3c6023f1908004d13"
+  },
+  {
+    "sha": "9028b518e7a906a806a1dc8994f2714cc980c941",
+    "message": "MNT Fix typos in pairwise tests (#31651)",
+    "author": "lucyleeow",
+    "committer": "web-flow",
+    "date": "2025-06-25T06:47:16+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/9028b518e7a906a806a1dc8994f2714cc980c941"
+  },
+  {
+    "sha": "bd60ea7219defd223d26173637984a52c0734536",
+    "message": "DOC Fix misleading statement about model refitting in permutation importance docs (#31596)",
+    "author": "GaetandeCast",
+    "committer": "web-flow",
+    "date": "2025-06-24T13:42:05+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/bd60ea7219defd223d26173637984a52c0734536"
+  },
+  {
+    "sha": "651a4ae9c712e1a6c188db2c6e767119a03dbe47",
+    "message": "GOV more pragmatic decision making process for small PRs (#31430)",
+    "author": "lorentzenchr",
+    "committer": "web-flow",
+    "date": "2025-06-23T18:27:35+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/651a4ae9c712e1a6c188db2c6e767119a03dbe47"
+  },
+  {
+    "sha": "543092020dc1bfa42b7722c9245b53cf277fe1b4",
+    "message": "MNT Simplify inefficient regex (#31603)",
+    "author": "lesteve",
+    "committer": "web-flow",
+    "date": "2025-06-23T08:35:57+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/543092020dc1bfa42b7722c9245b53cf277fe1b4"
+  },
+  {
+    "sha": "bde701db13cebd5d5ed0bc049fb0bc9693c6c5dc",
+    "message": "MNT Use `_add_to_diagonal` in GaussianMixture (#31607)",
+    "author": "lesteve",
+    "committer": "web-flow",
+    "date": "2025-06-20T14:09:13+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/bde701db13cebd5d5ed0bc049fb0bc9693c6c5dc"
+  },
+  {
+    "sha": "8792943676605c86b21a323bbb4ab621bf16ae54",
+    "message": "DOC Revise the math formatting for eta_0 (#31598)",
+    "author": "star1327p",
+    "committer": "web-flow",
+    "date": "2025-06-20T09:13:02+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/8792943676605c86b21a323bbb4ab621bf16ae54"
+  },
+  {
+    "sha": "0fc081a4e131b08cb6d22f77f250733f265097b4",
+    "message": "Fix `_fill_or_add_to_diagonal` when `reshape` returns copy (#31445)\n\nCo-authored-by: Thomas J. Fan <thomasjpfan@gmail.com>",
+    "author": "lucyleeow",
+    "committer": "web-flow",
+    "date": "2025-06-19T14:48:50+00:00",
+    "url": "https://github.com/scikit-learn/scikit-learn/commit/0fc081a4e131b08cb6d22f77f250733f265097b4"
+  }
+]

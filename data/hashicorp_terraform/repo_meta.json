@@ -1,0 +1,11 @@
+{
+  "full_name": "hashicorp/terraform",
+  "description": "Terraform enables you to safely and predictably create, change, and improve infrastructure. It is a source-available tool that codifies APIs into declarative configuration files that can be shared amongst team members, treated as code, edited, reviewed, and versioned.",
+  "language": "Go",
+  "created_at": "2014-03-13T22:25:48+00:00",
+  "updated_at": "2025-10-22T09:30:49+00:00",
+  "stargazers": 46926,
+  "forks": 10073,
+  "url": "https://github.com/hashicorp/terraform",
+  "organization": "hashicorp"
+}

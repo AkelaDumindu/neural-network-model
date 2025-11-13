@@ -1,0 +1,11 @@
+{
+  "full_name": "OWASP/mastg",
+  "description": "The OWASP Mobile Application Security Testing Guide (MASTG) is a comprehensive manual for mobile app security testing and reverse engineering. It describes technical processes for verifying the OWASP Mobile Security Weakness Enumeration (MASWE) weaknesses, which are in alignment with the OWASP MASVS.",
+  "language": "Python",
+  "created_at": "2016-09-30T08:22:29+00:00",
+  "updated_at": "2025-10-22T22:40:12+00:00",
+  "stargazers": 12517,
+  "forks": 2535,
+  "url": "https://github.com/OWASP/mastg",
+  "organization": "OWASP"
+}

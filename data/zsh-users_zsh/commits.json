@@ -1,0 +1,4002 @@
+[
+  {
+    "sha": "044267cecb0e44eab578dd091289cae9e8b963ff",
+    "message": "github #131: add missing options",
+    "author": "crpb",
+    "committer": null,
+    "date": "2025-04-12T11:20:15+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/044267cecb0e44eab578dd091289cae9e8b963ff"
+  },
+  {
+    "sha": "a53cd5eacbcb326b9ba2c0eb4fa89da39c68ed62",
+    "message": "github #147: Clean up some leaked variables in completion functions",
+    "author": "kevincox",
+    "committer": null,
+    "date": "2025-10-07T20:48:42+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/a53cd5eacbcb326b9ba2c0eb4fa89da39c68ed62"
+  },
+  {
+    "sha": "48e612fa0747fc375975476c4d97705d1b1b748c",
+    "message": "53999: remove further remnants of ansi2knr support from AIX specific code",
+    "author": null,
+    "committer": null,
+    "date": "2025-10-23T17:20:03+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/48e612fa0747fc375975476c4d97705d1b1b748c"
+  },
+  {
+    "sha": "fa40c50ee0e7c67baa43948d88e1e358b4513107",
+    "message": "54000: new completion for FreeBSD's bectl",
+    "author": null,
+    "committer": null,
+    "date": "2025-10-23T17:16:01+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/fa40c50ee0e7c67baa43948d88e1e358b4513107"
+  },
+  {
+    "sha": "e20df6ee53d7eda6193e67b556f6d34aa208d3dd",
+    "message": "53992: check for declaration of fpurge() instead of link-ability\n\nmusl-libc has fpurge() but does not declare it in stdio.h. zsh does not\nneed fpurge() if musl is in use.",
+    "author": "floppym",
+    "committer": "Jun-T",
+    "date": "2025-10-21T14:59:18+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/e20df6ee53d7eda6193e67b556f6d34aa208d3dd"
+  },
+  {
+    "sha": "fb4e83852daaee30d24f3c220a444c537fd4bb1a",
+    "message": "53985: update git completion for new options in 2.51",
+    "author": null,
+    "committer": null,
+    "date": "2025-10-02T21:06:00+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/fb4e83852daaee30d24f3c220a444c537fd4bb1a"
+  },
+  {
+    "sha": "071e325c826a89b792056c3faf0c400b8c0c5738",
+    "message": "53981: _dnf5: fix completion of local rpm files",
+    "author": null,
+    "committer": "Jun-T",
+    "date": "2025-09-29T23:47:15+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/071e325c826a89b792056c3faf0c400b8c0c5738"
+  },
+  {
+    "sha": "32d1158b8fbdbdec783ebad82d648b2ddf4d1a48",
+    "message": "github #145: update completion: _install\n\ncurrent to:\n  DragonFly 6.4.2, FreeBSD 14.3, NetBSD 10.1, OpenBSD 7.7, macOS 15.6.1\n\n- -S[temp file] removed except for DragonFly; all other BSDs have\n  removed this flag, and I can't find a commercial Unix that supports it\n- -S[flush] replaces old -S opt on Darwin, FreeBSD\n- -S disabled on OpenBSD which still supports it as a noop/compat option\n- corrected +N flag to -N\n- remove -C for NetBSD, it appears that this was never supported\n- several other updates (mostly Net/Free flags added to Darwin/DragonFly)",
+    "author": "rrotter",
+    "committer": null,
+    "date": "2025-09-24T03:48:13+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/32d1158b8fbdbdec783ebad82d648b2ddf4d1a48"
+  },
+  {
+    "sha": "6f6cdea2b3a587604541dcc459aa326d6ff93152",
+    "message": "53970 based on github #131 by Christopher Bock: complete all dataset properties for zfs allow and support comma separated list for zfs scripts",
+    "author": null,
+    "committer": null,
+    "date": "2025-09-29T12:32:10+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/6f6cdea2b3a587604541dcc459aa326d6ff93152"
+  },
+  {
+    "sha": "89c0256ef612c2cb809a55cf6d1a72158245da9f",
+    "message": "53969: completion updates for Unix utilities in macOS 15.5",
+    "author": null,
+    "committer": null,
+    "date": "2025-09-29T12:24:39+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/89c0256ef612c2cb809a55cf6d1a72158245da9f"
+  },
+  {
+    "sha": "3b08c1f0442382495bd481fc5fa6f7fd83a82551",
+    "message": "53968: new lvm2 and blkid completions",
+    "author": null,
+    "committer": null,
+    "date": "2025-09-29T12:20:05+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/3b08c1f0442382495bd481fc5fa6f7fd83a82551"
+  },
+  {
+    "sha": "59247a8a6f77d7a903add949635bae066f7395e7",
+    "message": "53967: update completions affected by FreeBSD 14.3",
+    "author": null,
+    "committer": null,
+    "date": "2025-09-25T07:28:35+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/59247a8a6f77d7a903add949635bae066f7395e7"
+  },
+  {
+    "sha": "f5432a7127b1cb4e9b3f6690c5ab433ab1dd9339",
+    "message": "53966: completion update based on nmcli 1.52.0",
+    "author": null,
+    "committer": null,
+    "date": "2025-09-25T07:17:10+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/f5432a7127b1cb4e9b3f6690c5ab433ab1dd9339"
+  },
+  {
+    "sha": "8f4002a1e4d8381945b0fa0fec4a1b479acd93b4",
+    "message": "github #143: list only remote branches for `git checkout --guess`",
+    "author": "mgkurtz",
+    "committer": null,
+    "date": "2025-09-02T07:36:30+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/8f4002a1e4d8381945b0fa0fec4a1b479acd93b4"
+  },
+  {
+    "sha": "c45baa2510f190b42f26bac60baeea482d3c7942",
+    "message": "github #142: Fix text for git merge --squash/--no-squash",
+    "author": "elliotberman",
+    "committer": null,
+    "date": "2025-08-21T01:01:35+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/c45baa2510f190b42f26bac60baeea482d3c7942"
+  },
+  {
+    "sha": "5ee53bb245ea22c53652d82f8db5a2429eb704f7",
+    "message": "github #141: complete apt why/why-not",
+    "author": "crpb",
+    "committer": null,
+    "date": "2025-08-16T16:22:01+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/5ee53bb245ea22c53652d82f8db5a2429eb704f7"
+  },
+  {
+    "sha": "1cb9a052dc3e0853dff24cb839ec061a7cd099bf",
+    "message": "fix and improve completion for ssh-keygen",
+    "author": "e-kwsm",
+    "committer": null,
+    "date": "2025-06-14T05:55:31+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/1cb9a052dc3e0853dff24cb839ec061a7cd099bf"
+  },
+  {
+    "sha": "c6b695429481dd8d0b597cdcf0ebfe4b9a8a4541",
+    "message": "53947: fix for broken completion of tags and paths with ansible-galaxy",
+    "author": null,
+    "committer": null,
+    "date": "2025-09-23T22:03:16+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/c6b695429481dd8d0b597cdcf0ebfe4b9a8a4541"
+  },
+  {
+    "sha": "3cd363c8804a4569e601f4486a0001b1de14811f",
+    "message": "53907: re-apply 6d40d9b (Handle SIGIOT as an alias to SIGABRT)\n\nIt was mistakenly reverted by c006d76.",
+    "author": "Jun-T",
+    "committer": "Jun-T",
+    "date": "2025-09-03T01:34:50+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/3cd363c8804a4569e601f4486a0001b1de14811f"
+  },
+  {
+    "sha": "dff057259dea8e5c7c10986fec90905c93f2ac59",
+    "message": "53898: update _pmap, _date, _pgrep, _sysctl\n\n_pmap is moved from Linux/Command/ to Unix/Command",
+    "author": "Jun-T",
+    "committer": "Jun-T",
+    "date": "2025-09-01T02:11:01+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/dff057259dea8e5c7c10986fec90905c93f2ac59"
+  },
+  {
+    "sha": "7d4fc84519ad5ad5e12c7d0a3eddb02d920e6707",
+    "message": "53866: fix _man for NetBSD",
+    "author": "Jun-T",
+    "committer": "Jun-T",
+    "date": "2025-08-28T00:15:08+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/7d4fc84519ad5ad5e12c7d0a3eddb02d920e6707"
+  },
+  {
+    "sha": "9e01ede43ff2a990be679f94de103e87fadb2ec3",
+    "message": "unposted: Test release: zsh-5.9.0.3-test.",
+    "author": "llua",
+    "committer": "llua",
+    "date": "2025-08-24T23:17:27+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/9e01ede43ff2a990be679f94de103e87fadb2ec3"
+  },
+  {
+    "sha": "b35c4f956ce91f3531e43c70064c2f1532b0b5dd",
+    "message": "53808: docs: clarify Yn globqual explanation",
+    "author": "okdana",
+    "committer": "okdana",
+    "date": "2025-08-16T21:24:48+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/b35c4f956ce91f3531e43c70064c2f1532b0b5dd"
+  },
+  {
+    "sha": "19767e11291d96acf567003c69972a973b717f39",
+    "message": "53827: fix/update _sbuild",
+    "author": "Jun-T",
+    "committer": "Jun-T",
+    "date": "2025-08-06T15:58:15+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/19767e11291d96acf567003c69972a973b717f39"
+  },
+  {
+    "sha": "cdd97739d8796299311f87fbd15dbbe0ced8968f",
+    "message": "53824: _sbuild: short options with arg should be \"-c arg\"",
+    "author": "dkogan",
+    "committer": "Jun-T",
+    "date": "2025-08-03T15:27:27+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/cdd97739d8796299311f87fbd15dbbe0ced8968f"
+  },
+  {
+    "sha": "6e6c12c81f3da547b52bf5cbaff929eb47e3561a",
+    "message": "53825: fix regexp in in __git_extract_aliases",
+    "author": "Frederick888",
+    "committer": "Jun-T",
+    "date": "2025-08-03T15:03:34+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/6e6c12c81f3da547b52bf5cbaff929eb47e3561a"
+  },
+  {
+    "sha": "33aafecc7e9e3224e0283fe8be098ede39f48f61",
+    "message": "53821: add missing manpage name in cross reference\n\nand many small improvements. See comments in zman.yo for the usage\nof new yodl macros for cross reference.",
+    "author": "Jun-T",
+    "committer": "Jun-T",
+    "date": "2025-07-18T14:26:56+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/33aafecc7e9e3224e0283fe8be098ede39f48f61"
+  },
+  {
+    "sha": "9dcd08e585d6670f07a0328607961daa552eb6e1",
+    "message": "53820: detect integer overflow when parsing history word designators.",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2025-07-13T17:26:09+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/9dcd08e585d6670f07a0328607961daa552eb6e1"
+  },
+  {
+    "sha": "f5abf18f2c0cb1ad5fae67d12e218148b9541d66",
+    "message": "53807: new completion for nettop command",
+    "author": "Jun-T",
+    "committer": "Jun-T",
+    "date": "2025-07-01T02:21:09+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/f5abf18f2c0cb1ad5fae67d12e218148b9541d66"
+  },
+  {
+    "sha": "f3b2aab86df03180aaaa8d1c405a6b5462092ed4",
+    "message": "53806: fix/update _lldb",
+    "author": "Jun-T",
+    "committer": "Jun-T",
+    "date": "2025-07-01T02:18:13+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/f3b2aab86df03180aaaa8d1c405a6b5462092ed4"
+  },
+  {
+    "sha": "821f39d8b210b5d531adf5919dd1d0ce397e117c",
+    "message": "53805: update _less for less-678",
+    "author": "Jun-T",
+    "committer": "Jun-T",
+    "date": "2025-07-01T02:15:30+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/821f39d8b210b5d531adf5919dd1d0ce397e117c"
+  },
+  {
+    "sha": "96beb5ced9f3763dba142c15614476e043af3b43",
+    "message": "53738: Fix memory leak in command substitution.\nThis happened if the substituion had a here document but the parse failed.",
+    "author": null,
+    "committer": null,
+    "date": "2025-06-10T15:56:41+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/96beb5ced9f3763dba142c15614476e043af3b43"
+  },
+  {
+    "sha": "4171ca56481387db79649933c442f6b1f7b6ca7c",
+    "message": "53734: update macos completions\n\ntweaked per workers/53735",
+    "author": "rrotter",
+    "committer": "okdana",
+    "date": "2025-06-05T04:20:33+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/4171ca56481387db79649933c442f6b1f7b6ca7c"
+  },
+  {
+    "sha": "309c05aaa928bfaf5549a6a630a4778a17ef981f",
+    "message": "unposted: fix return value in _subversion",
+    "author": "Mikachu",
+    "committer": "Mikachu",
+    "date": "2025-06-05T13:03:31+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/309c05aaa928bfaf5549a6a630a4778a17ef981f"
+  },
+  {
+    "sha": "07a50d57a2369824b2934b5d6f0aba642b631358",
+    "message": "github #131: completion: minor updates\n\n_apt-file: add list-indices (wording tweaked by dana)\n\n_bug: update bts backends from `reportbug --bts help` output\n\n_debsnap: complete -l as --list\n\n_deb_architectures: update archs (source: popcon)\n\n_losetup: remove \"--delete\"\n\n_rsync: add PROGRESS2 to --info\n\n_x_utils: add eventtype \"button\"",
+    "author": "crpb",
+    "committer": "okdana",
+    "date": "2025-04-12T11:20:15+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/07a50d57a2369824b2934b5d6f0aba642b631358"
+  },
+  {
+    "sha": "606967dbdc4a2ab714ee4d3639c3bb5f3f58151f",
+    "message": "github #131: completion: remove wanna-build\n\nlast seen in squeeze",
+    "author": "crpb",
+    "committer": "okdana",
+    "date": "2025-04-12T11:20:15+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/606967dbdc4a2ab714ee4d3639c3bb5f3f58151f"
+  },
+  {
+    "sha": "abced20c0a943f74ffbd37071d40ecfd02851caf",
+    "message": "github #131: completion: add debmany, dhomepage, dpkg-info, which-pkg-broke\n\ndhomepage tweaked by dana",
+    "author": "crpb",
+    "committer": "okdana",
+    "date": "2025-04-12T11:20:15+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/abced20c0a943f74ffbd37071d40ecfd02851caf"
+  },
+  {
+    "sha": "2a3b09d669f76444c1b320eb3b0cac6e3960d7ae",
+    "message": "github #138: completion: darwin/_networksetup: fix socks flags",
+    "author": "bryango",
+    "committer": "okdana",
+    "date": "2025-06-04T02:12:34+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/2a3b09d669f76444c1b320eb3b0cac6e3960d7ae"
+  },
+  {
+    "sha": "bde2b183ffc9fa89d1d8aed82f7f95c692e6751a",
+    "message": "53709: tests: add misc. glob-qualifier tests",
+    "author": "okdana",
+    "committer": "okdana",
+    "date": "2025-06-03T07:01:15+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/bde2b183ffc9fa89d1d8aed82f7f95c692e6751a"
+  },
+  {
+    "sha": "a9bde1b8d15473ea95f581618b22c1c25d0eeb52",
+    "message": "53709: docs: clarify glob-qualifier syntax",
+    "author": "okdana",
+    "committer": "okdana",
+    "date": "2025-06-03T07:00:22+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/a9bde1b8d15473ea95f581618b22c1c25d0eeb52"
+  },
+  {
+    "sha": "6600350d20772b0c7f0f0422c99622441b7560a2",
+    "message": "github #136: completion: add col",
+    "author": "okdana",
+    "committer": "okdana",
+    "date": "2025-05-22T10:19:47+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/6600350d20772b0c7f0f0422c99622441b7560a2"
+  },
+  {
+    "sha": "1a61fa3745e2b50f49e203ddf3e1f07b242ea1cc",
+    "message": "53713: ${ ... } should not clobber $REPLY\n\nAlso fix some ChangeLog email address paste errors",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2025-05-31T15:10:33+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/1a61fa3745e2b50f49e203ddf3e1f07b242ea1cc"
+  },
+  {
+    "sha": "62d717a8602faee51193cadfe6aab777e5954b65",
+    "message": "completion: _gcc: Add `c1x` `c2x` `c23` `c2y` `gnu2x` `gnu23` `gnu2y`\n\nSigned-off-by: Ling Wang <lingwang@wcysite.com>",
+    "author": "wychlw",
+    "committer": "okdana",
+    "date": "2025-05-25T19:49:47+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/62d717a8602faee51193cadfe6aab777e5954b65"
+  },
+  {
+    "sha": "454bc91dea21dce7dba1aa506428f6a50f1b426b",
+    "message": "github #137: completion: add cacaclock (caca-utils)\n\nwith minor tweaks to fix things lost when addressing feedback",
+    "author": "crpb",
+    "committer": "okdana",
+    "date": "2025-05-24T09:24:25+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/454bc91dea21dce7dba1aa506428f6a50f1b426b"
+  },
+  {
+    "sha": "87208856489e87a969263097f5175aa7e1184d93",
+    "message": "53662: tests: add extra namespace tests\n\nrelates to workers/53660",
+    "author": "okdana",
+    "committer": "okdana",
+    "date": "2025-05-24T14:05:35+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/87208856489e87a969263097f5175aa7e1184d93"
+  },
+  {
+    "sha": "e1bb74cfb7363731884ccb878cb35eff5f3d0cbf",
+    "message": "53664: remove a slightly confusing example",
+    "author": "Mikachu",
+    "committer": "Mikachu",
+    "date": "2025-05-23T08:53:32+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/e1bb74cfb7363731884ccb878cb35eff5f3d0cbf"
+  },
+  {
+    "sha": "bfb8ec65a6dabc2f16e3a1fc7e96fdeca8c985ef",
+    "message": "53660: Clarify namespaces starting with a .",
+    "author": "Mikachu",
+    "committer": "Mikachu",
+    "date": "2025-05-22T01:35:19+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/bfb8ec65a6dabc2f16e3a1fc7e96fdeca8c985ef"
+  },
+  {
+    "sha": "87c055fb4d076c0d9bfffbef16ac8dd9348903df",
+    "message": "53636: docs: clarify valid parameter names",
+    "author": "okdana",
+    "committer": "okdana",
+    "date": "2025-05-19T23:30:08+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/87c055fb4d076c0d9bfffbef16ac8dd9348903df"
+  },
+  {
+    "sha": "d02b58b96a62a8800f41bcd9f5e6ed820444bbcc",
+    "message": "53633: docs: add note about `compadd -o` requiring explicit group name\n\nrewording of https://github.com/zsh-users/zsh/pull/135",
+    "author": "RocketMaDev",
+    "committer": "okdana",
+    "date": "2025-05-19T03:26:12+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/d02b58b96a62a8800f41bcd9f5e6ed820444bbcc"
+  },
+  {
+    "sha": "f24958a7abc34ed8eadb0ee8fc5df6abe0e0b9a8",
+    "message": "unposted (mentioned on github #134): __git_worktrees: Match the order of $(git worktree list).\n\nThe output of __git_worktrees() now matches the output of `git worktree list`\nexactly, modulo the 'list-separator' style.",
+    "author": "danielshahaf",
+    "committer": "danielshahaf",
+    "date": "2025-05-18T03:06:59+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/f24958a7abc34ed8eadb0ee8fc5df6abe0e0b9a8"
+  },
+  {
+    "sha": "2ccf41e5772cbfb22802365a26872b796833a7c6",
+    "message": "github #134 (+ implement commit review suggestion): __git_worktrees: Use a library function\n\nUsing _describe makes the completions and descriptions line up in\ncolumns, and makes the function honour the list-separator style.",
+    "author": "danielshahaf",
+    "committer": "danielshahaf",
+    "date": "2025-05-18T03:06:16+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/2ccf41e5772cbfb22802365a26872b796833a7c6"
+  },
+  {
+    "sha": "fceece6a8a6a006b1ba546882aea10f9e03b0970",
+    "message": "unposted: Fix a ChangeLog typo reported offlist.",
+    "author": "danielshahaf",
+    "committer": "danielshahaf",
+    "date": "2025-05-17T02:32:38+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/fceece6a8a6a006b1ba546882aea10f9e03b0970"
+  },
+  {
+    "sha": "8438d3e703a50b7aa92b1dd4ce839dc11f7165f8",
+    "message": "unposted: ChangeLog: fix minor attribution-line errors",
+    "author": "okdana",
+    "committer": "okdana",
+    "date": "2025-05-16T17:10:19+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/8438d3e703a50b7aa92b1dd4ce839dc11f7165f8"
+  },
+  {
+    "sha": "0767fdaae34cd088ad12f081a2d95e298a43879b",
+    "message": "53626: tests: make `whence -s` test use `grep -c` instead of `wc -l`\n\nfixes broken test on platforms like macos where `wc -l` output is padded",
+    "author": "okdana",
+    "committer": "okdana",
+    "date": "2025-05-16T17:06:39+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/0767fdaae34cd088ad12f081a2d95e298a43879b"
+  },
+  {
+    "sha": "b1f003e0fff5cca0932e74800929780b434496b4",
+    "message": "unposted: NEWS: mention _shadow + mkshadow\n\nsee workers/50323",
+    "author": "okdana",
+    "committer": "okdana",
+    "date": "2025-05-14T22:55:33+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/b1f003e0fff5cca0932e74800929780b434496b4"
+  },
+  {
+    "sha": "25399e543795899df39539a06e887f6f03e7b1c8",
+    "message": "unposted: fix silly bug wherein ${(!)ref} uppercased the referent name",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2025-05-14T20:39:14+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/25399e543795899df39539a06e887f6f03e7b1c8"
+  },
+  {
+    "sha": "ead0dd6b76f37851b98395a932153a31a3601545",
+    "message": "github #133: _which: complete `whence -x`",
+    "author": "crpb",
+    "committer": "okdana",
+    "date": "2025-05-14T18:08:27+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/ead0dd6b76f37851b98395a932153a31a3601545"
+  },
+  {
+    "sha": "8e95a9ca31c8d0b19836c45dff0ca92d31b2e66f",
+    "message": "unposted: Remove a spurious blank link, which affected the rendered output.",
+    "author": "danielshahaf",
+    "committer": "danielshahaf",
+    "date": "2025-05-14T16:50:48+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/8e95a9ca31c8d0b19836c45dff0ca92d31b2e66f"
+  },
+  {
+    "sha": "60639c67f0cdab2b89fce481753f791321aa53de",
+    "message": "users/30257: Add a test for an ERR_RETURN bug fixed in workers/51076.",
+    "author": "danielshahaf",
+    "committer": "danielshahaf",
+    "date": "2025-05-14T16:24:13+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/60639c67f0cdab2b89fce481753f791321aa53de"
+  },
+  {
+    "sha": "5db0d046b65a464f9be3560ab4eb298cd30864a1",
+    "message": "53607: Stop printing /usr/bin/foo -> /usr/bin/foo in 'whence -s'.\n\nMakes the new test PASS.\n\nReview-by: Bart Schaefer",
+    "author": "danielshahaf",
+    "committer": "danielshahaf",
+    "date": "2025-05-14T14:52:41+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/5db0d046b65a464f9be3560ab4eb298cd30864a1"
+  },
+  {
+    "sha": "ed0c98f63f127ba9cec593154caff20158929924",
+    "message": "53524 (cf. 53607): Add an XFAIL test for a 'whence -s' bug involving non-symlink arguments.",
+    "author": "danielshahaf",
+    "committer": "danielshahaf",
+    "date": "2025-05-14T14:48:48+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/ed0c98f63f127ba9cec593154caff20158929924"
+  },
+  {
+    "sha": "a2f390701ad0fe2253c721356138ec21b7120362",
+    "message": "53588: zsystem flock: handle optargs in the same word\n\nwith small tweak to test, just in case",
+    "author": "okdana",
+    "committer": "okdana",
+    "date": "2025-05-14T03:11:59+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/a2f390701ad0fe2253c721356138ec21b7120362"
+  },
+  {
+    "sha": "b0fa403a3da0f01cb75eeea701c652b007b5db1b",
+    "message": "53602: \"typeset -nu\" always refers to at a call level above the declaration",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2025-05-13T04:29:16+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/b0fa403a3da0f01cb75eeea701c652b007b5db1b"
+  },
+  {
+    "sha": "1706805d4612d1575da80db64d3d8f2f16e6ed56",
+    "message": "unposted: fix bad pointer found by valgrind",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2025-05-10T00:00:33+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/1706805d4612d1575da80db64d3d8f2f16e6ed56"
+  },
+  {
+    "sha": "abd541e18c1a8c311834ed85d9abd5f3fd27495f",
+    "message": "53568: fix additional problems with reference scoping, update documentation\n\nScope exits could miss some scope updates in named reference chains.\nReferences declared -u behave like any other reference upon scope exit.",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2025-05-09T23:38:28+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/abd541e18c1a8c311834ed85d9abd5f3fd27495f"
+  },
+  {
+    "sha": "d01a2870ea7fcdf81f8e36d11062a3cc7514a27e",
+    "message": "53532: mark --enable-zsh-mem as deprecated.",
+    "author": null,
+    "committer": null,
+    "date": "2025-05-09T08:31:37+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/d01a2870ea7fcdf81f8e36d11062a3cc7514a27e"
+  },
+  {
+    "sha": "f555e902db1e4acec7961374153ec19843e2833a",
+    "message": "53546,53557 (plus test): Fix scoping of \"placeholder\" named references\n\nWhen using placeholders declared several levels earlier than assignment:\n1) Searching \"up\" for \"typeset -n -u\" could find deeper locals than intended\n2) Searching for a subscript reference could skip to the top level\n3) Exiting a function scope could incorrectly change the reference level",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2025-05-06T17:46:23+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/f555e902db1e4acec7961374153ec19843e2833a"
+  },
+  {
+    "sha": "d89f3a1d0863a32597e02beaf1a084bca278f772",
+    "message": "53535: fix builds with interactive manpagers",
+    "author": "vegerot",
+    "committer": "okdana",
+    "date": "2025-05-02T21:47:51+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/d89f3a1d0863a32597e02beaf1a084bca278f772"
+  },
+  {
+    "sha": "7de89c95764f3d3511ebbeaf354f1e83a6b5dbcf",
+    "message": "53529: A04redirect fix.\n\nSometimes permissions in system directories can affect the error for non-existent\nfiles.  Use the local directory instead.",
+    "author": null,
+    "committer": null,
+    "date": "2025-05-01T08:16:45+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/7de89c95764f3d3511ebbeaf354f1e83a6b5dbcf"
+  },
+  {
+    "sha": "001cba48ce3b964cf01fb3e2af54b20eacbc9bf5",
+    "message": "unposted: README: add missed note about <<< redirection\n\nthis was meant to be posted as part of workers/49813, but it was missed in the\nactual commit somehow. see workers/53528",
+    "author": "Mikachu",
+    "committer": "okdana",
+    "date": "2022-03-08T18:34:20+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/001cba48ce3b964cf01fb3e2af54b20eacbc9bf5"
+  },
+  {
+    "sha": "80de57d5a63870e61a3d48efa1406ac05bbd2b5b",
+    "message": "53527: remove zgetopt\n\nreverts most of 84ef0c523, 0e369f37d, and 9b68cf38f\n\nfeature was not ready. may be re-added after 5.10 release",
+    "author": "okdana",
+    "committer": "okdana",
+    "date": "2025-04-28T21:18:42+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/80de57d5a63870e61a3d48efa1406ac05bbd2b5b"
+  },
+  {
+    "sha": "9b68cf38f08fdf352fb1dc6fb97438210aee48b6",
+    "message": "unposted: document zparseopts's lack of support for abbreviating long options\n\nper workers/53520",
+    "author": "okdana",
+    "committer": "okdana",
+    "date": "2025-04-27T15:36:49+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/9b68cf38f08fdf352fb1dc6fb97438210aee48b6"
+  },
+  {
+    "sha": "0e369f37d637874b45faa43a0896e70f45739abc",
+    "message": "unposted: docs: adjust zgetopt wording\n\nper workers/53518",
+    "author": "okdana",
+    "committer": "okdana",
+    "date": "2025-04-27T15:04:49+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/0e369f37d637874b45faa43a0896e70f45739abc"
+  },
+  {
+    "sha": "84ef0c523878625feeed8cd0a5c142929d8b4d06",
+    "message": "53516: add zgetopt contrib function",
+    "author": "okdana",
+    "committer": "okdana",
+    "date": "2025-04-27T12:58:23+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/84ef0c523878625feeed8cd0a5c142929d8b4d06"
+  },
+  {
+    "sha": "2601c191865d3d49e3e57fbb9f6224bcbd22f7a4",
+    "message": "53515: tests: correct ztst documentation error",
+    "author": "okdana",
+    "committer": "okdana",
+    "date": "2025-04-27T12:47:53+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/2601c191865d3d49e3e57fbb9f6224bcbd22f7a4"
+  },
+  {
+    "sha": "ad677029f8dac0b2782309912f93e64eb670acb1",
+    "message": "unposted: fix seq numbers for old changelog entry",
+    "author": "Mikachu",
+    "committer": "Mikachu",
+    "date": "2025-04-24T18:08:08+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/ad677029f8dac0b2782309912f93e64eb670acb1"
+  },
+  {
+    "sha": "dd21cda278a64d1949c284282d7305ea22564052",
+    "message": "unposted: Test release: zsh-5.9.0.2-test.",
+    "author": null,
+    "committer": null,
+    "date": "2025-04-21T00:40:22+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/dd21cda278a64d1949c284282d7305ea22564052"
+  },
+  {
+    "sha": "b86f5d4c62cc44cd4faa5954f03d0da094e5c513",
+    "message": "53463: _hosts: allow overriding the default matching control",
+    "author": null,
+    "committer": null,
+    "date": "2025-04-12T16:37:00+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/b86f5d4c62cc44cd4faa5954f03d0da094e5c513"
+  },
+  {
+    "sha": "8c3c45732131433645686cdb6bbbb8974230c5a9",
+    "message": "53483: zparseopts -G: accept only '--' as parsing terminator",
+    "author": "okdana",
+    "committer": "okdana",
+    "date": "2025-04-13T23:00:54+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/8c3c45732131433645686cdb6bbbb8974230c5a9"
+  },
+  {
+    "sha": "494fcd1799d4d2d236d3183de12b0c99ceb83b1c",
+    "message": "53482: zparseopts -G: always add options with optional args to array with =",
+    "author": "okdana",
+    "committer": "okdana",
+    "date": "2025-04-13T22:15:53+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/494fcd1799d4d2d236d3183de12b0c99ceb83b1c"
+  },
+  {
+    "sha": "bacc78ec3f9d75ff242d0592b2f44484e1198801",
+    "message": "53454: fix interrupt handling in savehistfile()",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2025-04-15T17:03:23+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/bacc78ec3f9d75ff242d0592b2f44484e1198801"
+  },
+  {
+    "sha": "ba1473181fc13e032205a8c81a59b56b8e33df4d",
+    "message": "unposted: add missing Changelog entry for _typeset fix",
+    "author": null,
+    "committer": null,
+    "date": "2025-04-15T14:34:33+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/ba1473181fc13e032205a8c81a59b56b8e33df4d"
+  },
+  {
+    "sha": "86cc28004d1360210c70a05ce7b6b6bcf486886f",
+    "message": "53485: NEWS: update for version 5.10",
+    "author": null,
+    "committer": null,
+    "date": "2025-04-15T14:29:21+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/86cc28004d1360210c70a05ce7b6b6bcf486886f"
+  },
+  {
+    "sha": "e19cfe7caca143e66bd57acef43f3e64f7992d7b",
+    "message": "_typeset: fix typo",
+    "author": "Mikachu",
+    "committer": "Mikachu",
+    "date": "2022-12-23T13:27:35+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/e19cfe7caca143e66bd57acef43f3e64f7992d7b"
+  },
+  {
+    "sha": "18a49bd7c5058e2ffb958ffd002eac836a301895",
+    "message": "unposted: NEWS: update per w/53257 and w/53260",
+    "author": "okdana",
+    "committer": "okdana",
+    "date": "2025-04-13T21:55:58+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/18a49bd7c5058e2ffb958ffd002eac836a301895"
+  },
+  {
+    "sha": "73c70cece07a9d9e69cf09871877ab28b06d5cfb",
+    "message": "53449: do not complete indices for empty array subscripts",
+    "author": "andelink",
+    "committer": null,
+    "date": "2025-04-04T14:53:57+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/73c70cece07a9d9e69cf09871877ab28b06d5cfb"
+  },
+  {
+    "sha": "5858f6a12252eb82b7b5942e64dd8679854f0063",
+    "message": "53445: extra-verbose mode support on some recent Linux and BSD systems",
+    "author": null,
+    "committer": null,
+    "date": "2025-04-04T10:49:31+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/5858f6a12252eb82b7b5942e64dd8679854f0063"
+  },
+  {
+    "sha": "e7163e69d90f8dcd5cdeea054df929b635f89260",
+    "message": "53431: fix assignment via named reference to parameters in outer scopes",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2025-03-31T22:25:34+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/e7163e69d90f8dcd5cdeea054df929b635f89260"
+  },
+  {
+    "sha": "b707a60351bb9224fb808b3155dfef3288eef039",
+    "message": "53414: attempting to preview the \"restore\" keyword is nonsensical",
+    "author": "ferdnyc",
+    "committer": "bartschaefer",
+    "date": "2025-03-31T22:22:00+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/b707a60351bb9224fb808b3155dfef3288eef039"
+  },
+  {
+    "sha": "d70b70ada6b84602dd7793e0416378d3b4d0a8ad",
+    "message": "53413: \"print -rP\" in preview, in case of special characters",
+    "author": "ferdnyc",
+    "committer": "bartschaefer",
+    "date": "2025-03-31T22:17:42+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/d70b70ada6b84602dd7793e0416378d3b4d0a8ad"
+  },
+  {
+    "sha": "435cb1b748ce1f2f5c38edc1d64f4ee2424f9b3a",
+    "message": "53399: don't load ZLE early to set keymap\n\nWhen zsh is run with -o vi / -o emacs, instead of loading ZLE to force\nthe change, only record the option state. Then when ZLE starts, the vi\noption determines the default keymap.",
+    "author": null,
+    "committer": null,
+    "date": "2025-03-03T00:24:46+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/435cb1b748ce1f2f5c38edc1d64f4ee2424f9b3a"
+  },
+  {
+    "sha": "71f35afa1cd48d6c25a517797e543cb2aa23a47b",
+    "message": "53394: drop OSC and DCS sequences in key input\n\nThey are likely to be terminal query responses not keys. If they do match a\nkeybinding that's not affected. Also does likewise for certain CSI sequences.",
+    "author": null,
+    "committer": null,
+    "date": "2025-03-03T00:15:00+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/71f35afa1cd48d6c25a517797e543cb2aa23a47b"
+  },
+  {
+    "sha": "d315401a032cfada4ff733b20d708a5e76d75e48",
+    "message": "53368: ignore no-op changes to EMACS/VI options",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2025-03-02T19:23:22+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/d315401a032cfada4ff733b20d708a5e76d75e48"
+  },
+  {
+    "sha": "eb8e217f1ba41c2146218bc74643a48c1a82d8b9",
+    "message": "53395: complete snapshot ranges for zfs destroy",
+    "author": null,
+    "committer": null,
+    "date": "2025-02-28T19:58:34+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/eb8e217f1ba41c2146218bc74643a48c1a82d8b9"
+  },
+  {
+    "sha": "f77e469ad60973f45e1ee178f1d66686d326a75a",
+    "message": "53393: Complete python module arguments\n\nPython modules can behave like commands in their own right. This allows\nmodules to define _python_module-* functions that are used to complete\nmodule arguments. Also gets the ball rolling by defining completions for\nvenv, http.server, and json.tool.",
+    "author": "rpigott",
+    "committer": null,
+    "date": "2025-02-27T19:01:45+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/f77e469ad60973f45e1ee178f1d66686d326a75a"
+  },
+  {
+    "sha": "1818323f451f426f20ca47c50e8fc63824578479",
+    "message": "github #129: fix _gpg completion\n\n1) As for now, `--local-user` completion is irrelevant: it completes system users, while gpg expects private keys IDs\n\n2) `secret-keys` completion was also broken and completed nothing.\nThe reason of that to happen was in that fact that it assumed `uid` token would be next after `fpr` (same as it do in public-keys completion), while in current gnupg versions there is at least `grp` token, and potentially can be others.\nSo, instead i+=2 I made `until \"uid\"` loop.",
+    "author": "msva",
+    "committer": null,
+    "date": "2025-02-19T10:20:14+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/1818323f451f426f20ca47c50e8fc63824578479"
+  },
+  {
+    "sha": "e160cf85f05c3106189edf2158146b9f522d1f1c",
+    "message": "53378: support new pipebuf resource limit on FreeBSD\n\nAlso add other newer limits to the documentation.",
+    "author": null,
+    "committer": null,
+    "date": "2025-02-27T15:02:02+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/e160cf85f05c3106189edf2158146b9f522d1f1c"
+  },
+  {
+    "sha": "8701313c615394654f47586c9a4961ac8893bf5b",
+    "message": "53363: permit \"typeset -n +m pattern\"\n\nAlso fix spurious error printing the value of a read-only named reference",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2025-02-15T22:29:51+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/8701313c615394654f47586c9a4961ac8893bf5b"
+  },
+  {
+    "sha": "2e08ea1aef9d47b2919d7e5bd2cb6bb01c8029fc",
+    "message": "53358: adapt completion to reflect 53348 and extend exclusion lists to cover more + options",
+    "author": null,
+    "committer": null,
+    "date": "2025-02-13T22:11:09+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/2e08ea1aef9d47b2919d7e5bd2cb6bb01c8029fc"
+  },
+  {
+    "sha": "3ce354c049d265371187147dc4541b56fd60d786",
+    "message": "53360: domenuselect() fails if the previous completion did not generate a list\n\n(fix for segfault)",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2025-02-13T04:11:47+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/3ce354c049d265371187147dc4541b56fd60d786"
+  },
+  {
+    "sha": "6b25a593d9dab13fd0314467ff93ba88546b3470",
+    "message": "53346 (cf. 53350): Util/helpfiles: fix use of \"man\" on file paths",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2025-02-13T04:06:43+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/6b25a593d9dab13fd0314467ff93ba88546b3470"
+  },
+  {
+    "sha": "7a54b36fa88aa35f44c42715503f716a1612e3b7",
+    "message": "53348: Revise handling of incompatible typeset options when used with -n",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2025-02-13T04:03:07+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/7a54b36fa88aa35f44c42715503f716a1612e3b7"
+  },
+  {
+    "sha": "51cb3f0f83649b7ca59d62447519f7ea53fb5ec4",
+    "message": "unposted: remove a few more files by 'make clean'\n\nDoc/zsh.{idx,kys} and Etc/FAQ{01-06}.html. These files are already in\n.gitignore",
+    "author": "Jun-T",
+    "committer": "Jun-T",
+    "date": "2025-02-04T06:39:36+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/51cb3f0f83649b7ca59d62447519f7ea53fb5ec4"
+  },
+  {
+    "sha": "8cddd97297365f91e0f816f5364e06f77b0a2358",
+    "message": "github #118: completion(git-rebase): non-interactive mode also supports --autosquash",
+    "author": "e-kwsm",
+    "committer": null,
+    "date": "2024-04-02T15:36:22+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/8cddd97297365f91e0f816f5364e06f77b0a2358"
+  },
+  {
+    "sha": "13417c27014aee0bb201988ecd81421f2e987c8c",
+    "message": "53338: complete typeset -n option",
+    "author": null,
+    "committer": null,
+    "date": "2025-01-30T11:53:48+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/13417c27014aee0bb201988ecd81421f2e987c8c"
+  },
+  {
+    "sha": "20990fa7e4bad34bd7e3c145f93f19cb811e8856",
+    "message": "53337: allow nameref -p",
+    "author": null,
+    "committer": null,
+    "date": "2025-01-30T11:51:37+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/20990fa7e4bad34bd7e3c145f93f19cb811e8856"
+  },
+  {
+    "sha": "e3f7f2fc8527409f42330e44bf9ff44d8c50efe1",
+    "message": "53336: avoid GNU make specific use of $< in a non-inference rule",
+    "author": null,
+    "committer": null,
+    "date": "2025-01-30T11:47:08+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/e3f7f2fc8527409f42330e44bf9ff44d8c50efe1"
+  },
+  {
+    "sha": "86a0891952f8cd83138bc2b6fe760190c67c8ff9",
+    "message": "53335: Remove unused dupstring_glen() function\n\nAlso make use of the dupstring_wlen() variant in more places to avoid a strlen()",
+    "author": null,
+    "committer": null,
+    "date": "2025-01-30T11:41:53+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/86a0891952f8cd83138bc2b6fe760190c67c8ff9"
+  },
+  {
+    "sha": "f7b5cc431bdda1f7123aca740bf7c535b98ca616",
+    "message": "53332, 53334: Avoid strlen calls after sprintf",
+    "author": null,
+    "committer": null,
+    "date": "2025-01-30T11:30:40+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/f7b5cc431bdda1f7123aca740bf7c535b98ca616"
+  },
+  {
+    "sha": "4f3d69e2a0bc6b4d98a4aa3ef37ebea44cbda51f",
+    "message": "53329: adapt .zle.sgr for CSI sequences that use : instead of ;",
+    "author": null,
+    "committer": null,
+    "date": "2025-01-27T22:50:27+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/4f3d69e2a0bc6b4d98a4aa3ef37ebea44cbda51f"
+  },
+  {
+    "sha": "45b79fa2cb353582fa6001c75c5f4e2ef4d5fa37",
+    "message": "github #128: Updated completion for neovim",
+    "author": null,
+    "committer": null,
+    "date": "2025-01-21T18:51:53+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/45b79fa2cb353582fa6001c75c5f4e2ef4d5fa37"
+  },
+  {
+    "sha": "a61b105795620943206c1f85be801943cadbb1c3",
+    "message": "github #126: Fix some typos",
+    "author": "Freed-Wu",
+    "committer": null,
+    "date": "2024-11-26T11:39:33+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/a61b105795620943206c1f85be801943cadbb1c3"
+  },
+  {
+    "sha": "9f9ceb7768b51334ccdd0f6e32b20399ba261933",
+    "message": "github #125: Add completion for irb --no-pager",
+    "author": "kyanagi",
+    "committer": null,
+    "date": "2024-11-25T05:34:16+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/9f9ceb7768b51334ccdd0f6e32b20399ba261933"
+  },
+  {
+    "sha": "a07ff879c0ed41222671fe92c62436435703645d",
+    "message": "unposted: fix quoting in openldap completion",
+    "author": null,
+    "committer": null,
+    "date": "2025-01-27T22:26:08+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/a07ff879c0ed41222671fe92c62436435703645d"
+  },
+  {
+    "sha": "65285fac236dec95564bdd082ac637976c9d41c4",
+    "message": "53327: update for git 2.47",
+    "author": null,
+    "committer": null,
+    "date": "2025-01-27T22:14:34+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/65285fac236dec95564bdd082ac637976c9d41c4"
+  },
+  {
+    "sha": "4e4274eda6012aead1f236502b163ba063bc465a",
+    "message": "53328: completion options update",
+    "author": null,
+    "committer": null,
+    "date": "2025-01-27T22:10:16+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/4e4274eda6012aead1f236502b163ba063bc465a"
+  },
+  {
+    "sha": "f3b865b9155269ba0dee7ced93b061e78df507c1",
+    "message": "53326: completion updates for core Linux utils",
+    "author": null,
+    "committer": null,
+    "date": "2025-01-27T22:06:16+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/f3b865b9155269ba0dee7ced93b061e78df507c1"
+  },
+  {
+    "sha": "87aba4d437f5fef46917c1235c00b9162d7bcbd0",
+    "message": "53325: cover newer BSD releases in completion",
+    "author": null,
+    "committer": null,
+    "date": "2025-01-27T22:00:17+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/87aba4d437f5fef46917c1235c00b9162d7bcbd0"
+  },
+  {
+    "sha": "db01c79cf83290b9ac9d77e66d832551b7022f71",
+    "message": "Julian Prein: 53309: remove uncommon / obsolete options -t and -W",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2025-01-20T18:57:58+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/db01c79cf83290b9ac9d77e66d832551b7022f71"
+  },
+  {
+    "sha": "263659acb73d0222e641dfd8d37e48e96582de02",
+    "message": "53294: fix multibyte handling in \"select\" prompts",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2025-01-03T17:18:23+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/263659acb73d0222e641dfd8d37e48e96582de02"
+  },
+  {
+    "sha": "3f43a2ffd1cfff92ed4627b75d84fbfc1b9abbbc",
+    "message": "53293: fix menu() and texinode() in yodl docs",
+    "author": "Jun-T",
+    "committer": "Jun-T",
+    "date": "2025-01-03T14:38:21+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/3f43a2ffd1cfff92ed4627b75d84fbfc1b9abbbc"
+  },
+  {
+    "sha": "98e486fb5642f04c0909d3cd487382f5901e984e",
+    "message": "53297: Test/A08time: allow %nU/%nS result to be 0",
+    "author": "okdana",
+    "committer": "okdana",
+    "date": "2025-01-02T23:06:34+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/98e486fb5642f04c0909d3cd487382f5901e984e"
+  },
+  {
+    "sha": "32cd93bcb04278a6a9c9d2e0af3e1d025841c6d4",
+    "message": "unposted: _zparseopts: update per workers/53260",
+    "author": "okdana",
+    "committer": "okdana",
+    "date": "2024-12-31T02:10:26+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/32cd93bcb04278a6a9c9d2e0af3e1d025841c6d4"
+  },
+  {
+    "sha": "d051857e03d474bf7a122148f323bd90d8c16b36",
+    "message": "53260: zparseopts: add options -v (argv) and -G (GNU-style parsing)",
+    "author": "okdana",
+    "committer": "okdana",
+    "date": "2024-12-26T15:39:11+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/d051857e03d474bf7a122148f323bd90d8c16b36"
+  },
+  {
+    "sha": "6bb792dba89016c250bc9f2581c9c267dd322254",
+    "message": "53257: use monotonic clock where appropriate\n\nupdate the following features to use the monotonic clock for calculating time\ndeltas and intervals:\n\n* MAILCHECK parameter\n* PERIOD parameter\n* SECONDS parameter\n* %(nS.t.f) prompt-expansion sequence\n* time built-in's elapsed time and cpu % values\n* zsh/zftp ZFTP_TMOUT parameter\n* zsh/zprof timings\n\nalso use CLOCK_MONOTONIC_RAW instead of CLOCK_MONOTONIC on macOS",
+    "author": "okdana",
+    "committer": "okdana",
+    "date": "2024-12-26T15:36:45+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/6bb792dba89016c250bc9f2581c9c267dd322254"
+  },
+  {
+    "sha": "7798fd88ac42f55980fb9832f2f7e379392fe6aa",
+    "message": "53251: _man: fix page completion on macOS, update fall-back paths, etc.\n\n- fix broken page completion on macOS and FreeBSD (regression caused by\n  workers/50278)\n\n- update fall-back paths to include /usr/local/share/man (fixes issues like\n  workers/53249 for systems without `manpath` or equivalent)\n\n- fold macOS completion into FreeBSD's, as macOS 13+ uses it now with little\n  modification\n\n- add -K option for FreeBSD and -h option for mandoc/NetBSD, complete\n  pre-processor sequences, complete section lists with commas for man-db\n\n- exclude HTML pages for FreeBSD-likes",
+    "author": "okdana",
+    "committer": "okdana",
+    "date": "2024-12-16T16:52:22+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/7798fd88ac42f55980fb9832f2f7e379392fe6aa"
+  },
+  {
+    "sha": "d905c7a0d7d8fb789e7f508eb4610ddfa280cf54",
+    "message": "52108: docs: document benefits of `_normal -p`\n\nnote: commit was severely delayed",
+    "author": "okdana",
+    "committer": "okdana",
+    "date": "2024-12-16T16:37:55+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/d905c7a0d7d8fb789e7f508eb4610ddfa280cf54"
+  },
+  {
+    "sha": "86d5f24a3d28541f242eb3807379301ea976de87",
+    "message": "53228: Remove references to Patches \"Archive\" from FAQ",
+    "author": null,
+    "committer": null,
+    "date": "2024-11-09T01:08:48+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/86d5f24a3d28541f242eb3807379301ea976de87"
+  },
+  {
+    "sha": "cdb457841ce4b61993a794c2eeacda3a56493723",
+    "message": "github #122: Add c17, iso9899:2017, c18, iso9899:2018, gnu17, gnu18, c++20, gnu++20, c++23, gnu++23 to gcc completion",
+    "author": "Freed-Wu",
+    "committer": null,
+    "date": "2024-09-23T05:53:55+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/cdb457841ce4b61993a794c2eeacda3a56493723"
+  },
+  {
+    "sha": "9269deb528235f12da56a7f35956d7bb1b1c7133",
+    "message": "github #123: Make okular's completion support *.epub files.",
+    "author": "shlomif",
+    "committer": null,
+    "date": "2024-10-14T07:06:55+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/9269deb528235f12da56a7f35956d7bb1b1c7133"
+  },
+  {
+    "sha": "d7866eff3bb2dfa6f7adb88d9d0662d21c018246",
+    "message": "github #124: _dpkg: remove --largemem, --smallmem options\n\nThese options were deleted in 2009:\nhttps://bugs.debian.org/cgi-bin/bugreport.cgi?bug=468106",
+    "author": "rrotter",
+    "committer": null,
+    "date": "2024-11-04T17:29:41+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/d7866eff3bb2dfa6f7adb88d9d0662d21c018246"
+  },
+  {
+    "sha": "3c0f932300adbc099658375137cffcaf10678cc1",
+    "message": "53243: fix use of vi-fetch-history with a range",
+    "author": null,
+    "committer": null,
+    "date": "2024-11-23T21:31:44+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/3c0f932300adbc099658375137cffcaf10678cc1"
+  },
+  {
+    "sha": "638e09af6e032e63d3a3f7e4ac4ffaf5bcf446d0",
+    "message": "53244: rename user in test case to reduce likelihood of failure due to user existing",
+    "author": null,
+    "committer": null,
+    "date": "2024-11-23T21:29:19+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/638e09af6e032e63d3a3f7e4ac4ffaf5bcf446d0"
+  },
+  {
+    "sha": "4ca2f3fd7d800d16c8691be4d459daefd236bdf2",
+    "message": "Remove stray invisible byte from 47731 entry",
+    "author": "lzaoral",
+    "committer": "bartschaefer",
+    "date": "2024-11-22T22:21:06+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/4ca2f3fd7d800d16c8691be4d459daefd236bdf2"
+  },
+  {
+    "sha": "b70b241cc5ca88cc129ff9ba14f8af2e889b90e6",
+    "message": "53238 (+53239 Mikael): support dnf5\n\nsome options etc for dnf4 are also updated",
+    "author": "Jun-T",
+    "committer": "Jun-T",
+    "date": "2024-11-21T03:26:51+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/b70b241cc5ca88cc129ff9ba14f8af2e889b90e6"
+  },
+  {
+    "sha": "ec8fc4024f5be0a76f5604ddc18380c7053d2649",
+    "message": "Karel Balej: 53240, 53241: updated completions for mpc add, mpc insert",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-11-13T03:48:56+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/ec8fc4024f5be0a76f5604ddc18380c7053d2649"
+  },
+  {
+    "sha": "6973a9ea843b1504e4c39ed560ee6e99d829ee8f",
+    "message": "53137 + 53213: support creating intro.html",
+    "author": "Jun-T",
+    "committer": "Jun-T",
+    "date": "2024-11-12T03:34:39+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/6973a9ea843b1504e4c39ed560ee6e99d829ee8f"
+  },
+  {
+    "sha": "393cb298aaa849bae62e7294fecb1b60d0dd3910",
+    "message": "53174: add Completion/Base/Utility/_as_if",
+    "author": null,
+    "committer": null,
+    "date": "2024-11-11T15:46:08+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/393cb298aaa849bae62e7294fecb1b60d0dd3910"
+  },
+  {
+    "sha": "9b8af0900fd8167543e5786b46e70d3f32d45e2b",
+    "message": "53144: _sysctl: support completion with the dot delimiter on linux",
+    "author": null,
+    "committer": null,
+    "date": "2024-11-11T14:27:52+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/9b8af0900fd8167543e5786b46e70d3f32d45e2b"
+  },
+  {
+    "sha": "f282ff579284c7dd918438bc8e30fba4f6776c8c",
+    "message": "53209 + tests: do not unmetafy via string pointers into global parameter table",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-11-05T21:50:51+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/f282ff579284c7dd918438bc8e30fba4f6776c8c"
+  },
+  {
+    "sha": "ac1fd06d7ce073c86f00d50fd74464bcb5194e97",
+    "message": "53146: flags cannot be copied from an undefined function (cf. ca6f4466)",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-10-16T20:07:56+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/ac1fd06d7ce073c86f00d50fd74464bcb5194e97"
+  },
+  {
+    "sha": "383526da422cf1c962d9be7e9e6ac166e226bf2b",
+    "message": "53134: use -undefined dynamic_lookup on recent macOS",
+    "author": "Jun-T",
+    "committer": "Jun-T",
+    "date": "2024-10-02T02:57:12+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/383526da422cf1c962d9be7e9e6ac166e226bf2b"
+  },
+  {
+    "sha": "ec57ac0940c3f194c2c33e2860b2c2399d368837",
+    "message": "53103: fix spurious test failure on Solaris",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-09-22T01:02:33+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/ec57ac0940c3f194c2c33e2860b2c2399d368837"
+  },
+  {
+    "sha": "91c56ed27a7e191a257778af831e3d491cdb995c",
+    "message": "53095: fix completion for chmod/chown --reference with escaped filename",
+    "author": "qmega",
+    "committer": null,
+    "date": "2024-09-16T08:13:38+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/91c56ed27a7e191a257778af831e3d491cdb995c"
+  },
+  {
+    "sha": "62131ae0499da56ecad237e5f82007a73cfff4fd",
+    "message": "53094: remove unused autoconf tests",
+    "author": null,
+    "committer": null,
+    "date": "2024-09-18T08:58:55+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/62131ae0499da56ecad237e5f82007a73cfff4fd"
+  },
+  {
+    "sha": "06f423f8a99a3a1d40551cc88cfdcb3a3fe84616",
+    "message": "53093: silence compiler warning when USE_LSEEK is not defined",
+    "author": null,
+    "committer": null,
+    "date": "2024-09-18T08:56:39+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/06f423f8a99a3a1d40551cc88cfdcb3a3fe84616"
+  },
+  {
+    "sha": "ad4afde923bc6e809795c99544f5937d159c6bb9",
+    "message": "53092: silence deprecated header warning on older Linux systems",
+    "author": null,
+    "committer": null,
+    "date": "2024-09-18T08:53:41+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/ad4afde923bc6e809795c99544f5937d159c6bb9"
+  },
+  {
+    "sha": "8ad625d90c2df0246aa921c51d248a3b28f43da9",
+    "message": "53088: enable `time' on builtins, assignments, and current-shell actions",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-09-14T19:40:56+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/8ad625d90c2df0246aa921c51d248a3b28f43da9"
+  },
+  {
+    "sha": "6bc8c60933b398fbae11901efac61394814da69e",
+    "message": "unposted (c.f. Emil Velikov: 53072): remove completion that has been imported by the upstream project",
+    "author": null,
+    "committer": null,
+    "date": "2024-09-14T17:49:06+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/6bc8c60933b398fbae11901efac61394814da69e"
+  },
+  {
+    "sha": "c8f01742899f8f7358b6e9188853dc91f790ef21",
+    "message": "53087: don't produce spurious error when zpty is missing",
+    "author": null,
+    "committer": null,
+    "date": "2024-09-14T17:43:26+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/c8f01742899f8f7358b6e9188853dc91f790ef21"
+  },
+  {
+    "sha": "5ffaffdea354b7eea3aac9ed328c1a507f08e539",
+    "message": "53086: change flags used for building dynamic modules on Haiku OS",
+    "author": null,
+    "committer": null,
+    "date": "2024-09-14T17:41:06+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/5ffaffdea354b7eea3aac9ed328c1a507f08e539"
+  },
+  {
+    "sha": "701fad5021db0b3d07eaf90013a1ad760aaca78c",
+    "message": "53085: support for BSDs in $ZSH_EXEPATH implementation",
+    "author": null,
+    "committer": null,
+    "date": "2024-09-14T17:38:23+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/701fad5021db0b3d07eaf90013a1ad760aaca78c"
+  },
+  {
+    "sha": "0cd2c953b486c85bc4b7983dee18065d0a53cb04",
+    "message": "53084: yet another approach to the /dev/fd autoconf test because of shells emulating /dev/fd",
+    "author": null,
+    "committer": null,
+    "date": "2024-09-14T17:33:10+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/0cd2c953b486c85bc4b7983dee18065d0a53cb04"
+  },
+  {
+    "sha": "55ff6f88649a592eb42e04e7434fd89349d4518a",
+    "message": "53083: handle Haiku specific resource limit for open vnode monitors",
+    "author": null,
+    "committer": null,
+    "date": "2024-09-14T17:30:30+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/55ff6f88649a592eb42e04e7434fd89349d4518a"
+  },
+  {
+    "sha": "33976537684eb5d1111a0aeb58cabeb3d3acf393",
+    "message": "53082: remove a couple of unused #defines",
+    "author": null,
+    "committer": null,
+    "date": "2024-09-14T17:27:07+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/33976537684eb5d1111a0aeb58cabeb3d3acf393"
+  },
+  {
+    "sha": "8dd271fdec526241ad3ed9c7f2641127a939893c",
+    "message": "53081: remove old BeOS support code",
+    "author": null,
+    "committer": null,
+    "date": "2024-09-14T17:21:58+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/8dd271fdec526241ad3ed9c7f2641127a939893c"
+  },
+  {
+    "sha": "79593399c4bfa3eefb7eaa379fdc922b9c14c0df",
+    "message": "53080: remove code for systems that only have the old pre-POSIX signal()",
+    "author": null,
+    "committer": null,
+    "date": "2024-09-14T17:14:40+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/79593399c4bfa3eefb7eaa379fdc922b9c14c0df"
+  },
+  {
+    "sha": "6b9704e2c4e4c8524137a9c15bf9b166a975f3eb",
+    "message": "53060: silence build warnings",
+    "author": null,
+    "committer": null,
+    "date": "2024-08-31T14:10:12+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/6b9704e2c4e4c8524137a9c15bf9b166a975f3eb"
+  },
+  {
+    "sha": "58bda5913007f53c91ae60cd22483dd222ea5618",
+    "message": "53056: new zsh/random module defining an SRANDOM parameter and zrand_float() and zrand_int() math functions",
+    "author": null,
+    "committer": null,
+    "date": "2024-08-30T13:06:06+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/58bda5913007f53c91ae60cd22483dd222ea5618"
+  },
+  {
+    "sha": "06e66b6b5af3778998aef0455aaaf6dfdf7e5145",
+    "message": "github #120: Update _git to reflect `--recursive` being an alias\n\n`--recursive` and `--recurse-submodules` are aliased according to https://github.com/git/git/blob/99c33bed562b41de6ce9bd3fd561303d39645048/builtin/clone.c#L105",
+    "author": "Semnodime",
+    "committer": null,
+    "date": "2024-05-29T04:33:55+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/06e66b6b5af3778998aef0455aaaf6dfdf7e5145"
+  },
+  {
+    "sha": "45f8ee1bee16115f5fc0f62d937e66c9b69ec548",
+    "message": "53058: new completion for zstd",
+    "author": null,
+    "committer": null,
+    "date": "2024-08-31T10:02:48+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/45f8ee1bee16115f5fc0f62d937e66c9b69ec548"
+  },
+  {
+    "sha": "6973d1d16f12923d3af5454b24cd1d2a73f4281a",
+    "message": "53057: complete glob qualifiers following an equals expansion",
+    "author": null,
+    "committer": null,
+    "date": "2024-08-31T10:01:33+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/6973d1d16f12923d3af5454b24cd1d2a73f4281a"
+  },
+  {
+    "sha": "678fb68879e52a7e608dbbb859f98c2f9ff171eb",
+    "message": "53052: update setxkbmap completion with newer options",
+    "author": null,
+    "committer": null,
+    "date": "2024-08-31T09:58:33+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/678fb68879e52a7e608dbbb859f98c2f9ff171eb"
+  },
+  {
+    "sha": "606ef4b430a8848e89e07dbc3e3db47fc019a505",
+    "message": "unposted: remove reference to removed sample code\n\nthe example in expn.yo was mdified by commit bb441f77a7 and does not\nuse _wanted any more",
+    "author": "Jun-T",
+    "committer": "Jun-T",
+    "date": "2024-08-26T11:29:36+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/606ef4b430a8848e89e07dbc3e3db47fc019a505"
+  },
+  {
+    "sha": "5977d3cdd4b241ab7afff868ed58afc00b45c424",
+    "message": "unposted: fix parsing of Bang token in value side of array element assignment",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-08-16T01:06:19+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/5977d3cdd4b241ab7afff868ed58afc00b45c424"
+  },
+  {
+    "sha": "8a811b369b8c7338a90bb85e12bc9f0cfb2b6b6d",
+    "message": "53031: Completion/Unix/Command/_git: add missing terminator in case statement",
+    "author": "christian-heusel",
+    "committer": null,
+    "date": "2024-08-14T02:32:34+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/8a811b369b8c7338a90bb85e12bc9f0cfb2b6b6d"
+  },
+  {
+    "sha": "b2f24ff0d2a9631f331c1841491ce60e69c20ca6",
+    "message": "53026: fix failure to free old value when setting new value of reference",
+    "author": "Jun-T",
+    "committer": "bartschaefer",
+    "date": "2024-08-06T21:37:39+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/b2f24ff0d2a9631f331c1841491ce60e69c20ca6"
+  },
+  {
+    "sha": "72751bfe1f9e37145c12e244ebb1729c27aff901",
+    "message": "53025: fix memory leaks and pointer errors upon named reference self-reference",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-08-05T22:59:48+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/72751bfe1f9e37145c12e244ebb1729c27aff901"
+  },
+  {
+    "sha": "65da4674410abac23e41f89f29f6613d74858854",
+    "message": "53023: fix memory leak of unset private parameter",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-08-05T22:49:15+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/65da4674410abac23e41f89f29f6613d74858854"
+  },
+  {
+    "sha": "4616ea398a5c1b04299dff9d25a8bc264c685540",
+    "message": "53005: off-by-one error when resetting signals on subshell entrance",
+    "author": "paltherr",
+    "committer": "bartschaefer",
+    "date": "2024-08-05T02:12:32+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/4616ea398a5c1b04299dff9d25a8bc264c685540"
+  },
+  {
+    "sha": "5cb32ec5ab1eafdad62500e7e6bdada2c3205a59",
+    "message": "52989: _rsync: support rsync 3.2.4+ remote filename handling.",
+    "author": null,
+    "committer": null,
+    "date": "2024-08-04T00:07:51+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/5cb32ec5ab1eafdad62500e7e6bdada2c3205a59"
+  },
+  {
+    "sha": "0bb140f9911851e9712dba311925f9c9ab521fd2",
+    "message": "52999: import OLDPWD from environment if set",
+    "author": "p-w-stephenson",
+    "committer": "p-w-stephenson",
+    "date": "2024-07-28T19:33:07+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/0bb140f9911851e9712dba311925f9c9ab521fd2"
+  },
+  {
+    "sha": "09c5b10dc2affbe4e46f69e64d573b197c14b988",
+    "message": "Missed commit of ChangeLog for 52977 / da733f5d",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-07-14T04:04:22+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/09c5b10dc2affbe4e46f69e64d573b197c14b988"
+  },
+  {
+    "sha": "2a54de167586c3b8b03019b5c52021c608bd310e",
+    "message": "52985: avoid adding original param to restorelist",
+    "author": "Jun-T",
+    "committer": "Jun-T",
+    "date": "2024-07-04T02:51:09+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/2a54de167586c3b8b03019b5c52021c608bd310e"
+  },
+  {
+    "sha": "da733f5df691d01caff0a01addba234aad1b6864",
+    "message": "52977: ERR_EXIT/ERR_RETURN are respected by the final command in && / || lists",
+    "author": "paltherr",
+    "committer": "bartschaefer",
+    "date": "2024-06-29T04:05:42+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/da733f5df691d01caff0a01addba234aad1b6864"
+  },
+  {
+    "sha": "98a877d32c5ec047c3985183db655cccc707920f",
+    "message": "52968: use pdfroff to create intro.pdf\n\nroff2ps is removed in groff-1.23.0 (Jul. 2023). The \"doubled output\"\nproblem was fixed in groff-1.22.3 (Nov. 2014).",
+    "author": "Jun-T",
+    "committer": "Jun-T",
+    "date": "2024-06-24T03:54:08+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/98a877d32c5ec047c3985183db655cccc707920f"
+  },
+  {
+    "sha": "a3b56d4f03e493985aa652248e9476c1f8181e4e",
+    "message": "52951: make sure to close memstream for 'print -v'",
+    "author": "Jun-T",
+    "committer": "Jun-T",
+    "date": "2024-06-13T02:12:41+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/a3b56d4f03e493985aa652248e9476c1f8181e4e"
+  },
+  {
+    "sha": "9a79a60c90ca0001f1d792dc01c0da0dcf179668",
+    "message": "52946: Revert \"Handle completer filenames with funny characters in them\"\n\nThis reverts commit 88f47569030b12345aee3bd857e424351ee61726.",
+    "author": "Mikachu",
+    "committer": "Mikachu",
+    "date": "2024-06-08T15:49:54+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/9a79a60c90ca0001f1d792dc01c0da0dcf179668"
+  },
+  {
+    "sha": "9dcaf78997508f45105f11a28932fcb6b113d27e",
+    "message": "users/29882: Explain $RANDOM predictability",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-05-25T02:27:14+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/9dcaf78997508f45105f11a28932fcb6b113d27e"
+  },
+  {
+    "sha": "300ce96080b0679038db946ef34ac5c2d26646b5",
+    "message": "52910: Improve handling of **/ patterns",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-05-25T02:24:23+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/300ce96080b0679038db946ef34ac5c2d26646b5"
+  },
+  {
+    "sha": "7f196de9d7f1034a6a8cc7730280f21f7eb0a7f3",
+    "message": "52904: Improve quoting of paths passed via _call_program to \"git ls-files\"",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-05-25T02:22:44+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/7f196de9d7f1034a6a8cc7730280f21f7eb0a7f3"
+  },
+  {
+    "sha": "bd19d4e3948253af621fcb6e1a1f8a7b37115fdd",
+    "message": "52895: Partial revert of 44274 which broke _baudrates\n\n_description does not accept -o numeric, which resulted in\n_description:zformat:89: invalid argument: expl\n\nThe array is already sorted correctly in the completer so I don't see\nany need to have the completion sort it again anyway.",
+    "author": "Mikachu",
+    "committer": "Mikachu",
+    "date": "2024-04-20T22:53:50+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/bd19d4e3948253af621fcb6e1a1f8a7b37115fdd"
+  },
+  {
+    "sha": "f6e005a9ef55b1fbc5291729faa2ab46bf3d9e8f",
+    "message": "Ooops, missed the actualy patch from the foregoing...",
+    "author": null,
+    "committer": null,
+    "date": "2024-05-13T10:26:06+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/f6e005a9ef55b1fbc5291729faa2ab46bf3d9e8f"
+  },
+  {
+    "sha": "efb7a962073988b4212820b02017980f5ec83f38",
+    "message": "52924: Set zfsessions to NULL after free",
+    "author": null,
+    "committer": null,
+    "date": "2024-05-10T10:21:31+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/efb7a962073988b4212820b02017980f5ec83f38"
+  },
+  {
+    "sha": "acdcf9d8542a4461c0fceb98fdfef7380a128f78",
+    "message": "52915: be explicit about pattern syntax in conditions",
+    "author": null,
+    "committer": null,
+    "date": "2024-05-08T08:28:06+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/acdcf9d8542a4461c0fceb98fdfef7380a128f78"
+  },
+  {
+    "sha": "a66e92918568881af110a3e2e3018b317c054e4a",
+    "message": "52878: Fix ${foo:^bar} where bar is an associative array",
+    "author": "Mikachu",
+    "committer": "Mikachu",
+    "date": "2024-04-05T22:19:53+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/a66e92918568881af110a3e2e3018b317c054e4a"
+  },
+  {
+    "sha": "49c6978dbbb717847344e7cef99e4ee26f56d234",
+    "message": "52865: Documentation update for 52864",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-04-02T05:38:27+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/49c6978dbbb717847344e7cef99e4ee26f56d234"
+  },
+  {
+    "sha": "76019f71742fab725011e4fd0402e941544cf5ab",
+    "message": "52864: Change ${|var|...} to ${{var} ...}, limit local REPLY to ${|...}",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-04-02T05:35:33+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/76019f71742fab725011e4fd0402e941544cf5ab"
+  },
+  {
+    "sha": "5ba43e58c269100a6e3adcfc118ae93346ba0165",
+    "message": "52781: HIST IGNORE_DUPS + HIST_REDUCE_BLANKS treats whitespace as significant",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-04-02T05:29:07+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/5ba43e58c269100a6e3adcfc118ae93346ba0165"
+  },
+  {
+    "sha": "f57ad185b31e927bffc8e24566ef0584bddce5bb",
+    "message": "github #115: completion(ruby): completer opts for irb\n\nIRB now has `--regexp-completor` and `--type-completor` options added by:\nhttps://github.com/ruby/irb/commit/1dec2708c92559487e51c5f3a3030b74a62270e5",
+    "author": "okuramasafumi",
+    "committer": null,
+    "date": "2024-03-17T14:44:54+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/f57ad185b31e927bffc8e24566ef0584bddce5bb"
+  },
+  {
+    "sha": "a967c4a4357e05710139ffaa87017ac00f9d04fa",
+    "message": "52859: use _date_formats for fc and complete -m/-M for vared",
+    "author": null,
+    "committer": null,
+    "date": "2024-04-01T21:27:09+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/a967c4a4357e05710139ffaa87017ac00f9d04fa"
+  },
+  {
+    "sha": "c7ae3701607a00162e19a7ba1e23aef3158acdd0",
+    "message": "52798: handle comments in ssh config",
+    "author": null,
+    "committer": null,
+    "date": "2024-03-25T23:06:05+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/c7ae3701607a00162e19a7ba1e23aef3158acdd0"
+  },
+  {
+    "sha": "b727b74fe23c532050b959fe4ce0382c7213af6b",
+    "message": "52768: Handle completer filenames with funny characters in them\n\nFor example, a file called _foo;bar will cause this to happen:\n% hello [press tab]zsh: command not found: _foo\nzsh: command not found: bar",
+    "author": "Mikachu",
+    "committer": "Mikachu",
+    "date": "2024-03-18T14:59:43+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/b727b74fe23c532050b959fe4ce0382c7213af6b"
+  },
+  {
+    "sha": "017738cd60743b21832e5ee66b849b5adea1a28d",
+    "message": "52780: unneccessary returns in hlgroup",
+    "author": null,
+    "committer": null,
+    "date": "2024-03-21T09:25:07+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/017738cd60743b21832e5ee66b849b5adea1a28d"
+  },
+  {
+    "sha": "7139d3b286bba5874548eb6faca25cf9bb90f7be",
+    "message": "52783: allow for unset hash element",
+    "author": null,
+    "committer": null,
+    "date": "2024-03-20T22:40:23+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/7139d3b286bba5874548eb6faca25cf9bb90f7be"
+  },
+  {
+    "sha": "cd5ae4a909ea7b09b860c3be29d46a0f616c147d",
+    "message": "unposted: remove reference to fp_PROG_CC_STDC macro which was removed in 52750",
+    "author": null,
+    "committer": null,
+    "date": "2024-03-20T22:30:47+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/cd5ae4a909ea7b09b860c3be29d46a0f616c147d"
+  },
+  {
+    "sha": "93334b207ff7a7b0fe7d85ccea5b0aeccab0a4da",
+    "message": "52770: handle newrole in SELinux completions",
+    "author": null,
+    "committer": null,
+    "date": "2024-03-18T20:34:11+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/93334b207ff7a7b0fe7d85ccea5b0aeccab0a4da"
+  },
+  {
+    "sha": "1e995cbb384ddc931ba025a0f1cbc210d259f588",
+    "message": "52769: fix completion of ansible keywords and --step option",
+    "author": null,
+    "committer": null,
+    "date": "2024-03-18T20:12:55+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/1e995cbb384ddc931ba025a0f1cbc210d259f588"
+  },
+  {
+    "sha": "57248b88830ce56adc243a40c7773fb3825cab34",
+    "message": "52750: remove ansi2knr support for old pre-ansi K&R compilers",
+    "author": null,
+    "committer": null,
+    "date": "2024-03-18T19:02:34+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/57248b88830ce56adc243a40c7773fb3825cab34"
+  },
+  {
+    "sha": "25182cc2e69ab1cfeeb3f0faa1d28d774393043b",
+    "message": "52759: ${ ... } trims one trailing newline; \"${ ... }\" preserves that newline.",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-03-17T21:28:28+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/25182cc2e69ab1cfeeb3f0faa1d28d774393043b"
+  },
+  {
+    "sha": "45b0a838aa6e05131523dee291c561cf86f04771",
+    "message": "unposted: Note bug that HIST_IGNORE_DUPS mishandles quoted whitespace.",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-03-14T20:22:11+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/45b0a838aa6e05131523dee291c561cf86f04771"
+  },
+  {
+    "sha": "326e8635fe01239ddf14c09785eeca2394e32b95",
+    "message": "52752: typeset -p fixes for local exports and \"export -x\" / \"readonly -r\" output.",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-03-14T20:11:31+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/326e8635fe01239ddf14c09785eeca2394e32b95"
+  },
+  {
+    "sha": "21fe2dce441116e90a6611527f1fcbccdc97a856",
+    "message": "52753: Clarify \"nocorrect\" when introducing precommand modifiers.",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-03-14T04:10:23+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/21fe2dce441116e90a6611527f1fcbccdc97a856"
+  },
+  {
+    "sha": "d1e041188db6900e7f8aca2e9fec71d74270babc",
+    "message": "unposted: update doc for \"colors\" for workers/47489,50212 (italic and bright)",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-03-13T18:36:16+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/d1e041188db6900e7f8aca2e9fec71d74270babc"
+  },
+  {
+    "sha": "8adfbfc1f05200d566b9830232d0dabf82c84283",
+    "message": "unposted: \"typeset -p\" has problems with special parameters having NULL values",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-03-13T01:02:38+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/8adfbfc1f05200d566b9830232d0dabf82c84283"
+  },
+  {
+    "sha": "7c875adb0968b308e9b989ae5ac8d245b58810f2",
+    "message": "52742: fix bad interactions of \"typeset -p\" with GLOBAL_EXPORT",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-03-13T01:00:19+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/7c875adb0968b308e9b989ae5ac8d245b58810f2"
+  },
+  {
+    "sha": "37f434498eb626a10e3009216afa306e5ae841c6",
+    "message": "52724: fix .zle.sgr for empty sequences",
+    "author": null,
+    "committer": null,
+    "date": "2024-03-12T23:35:10+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/37f434498eb626a10e3009216afa306e5ae841c6"
+  },
+  {
+    "sha": "ea5a5d6ec430cad1a73f3179fcc018c90a315c35",
+    "message": "52725: updated named reference semantics",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-03-10T06:02:57+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/ea5a5d6ec430cad1a73f3179fcc018c90a315c35"
+  },
+  {
+    "sha": "47c7bc9b1493c7374f076b5471cfd57ee30f4ba5",
+    "message": "52721: fix metafication and regexp/subject confusion in pcre_match error message",
+    "author": null,
+    "committer": null,
+    "date": "2024-03-09T11:45:46+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/47c7bc9b1493c7374f076b5471cfd57ee30f4ba5"
+  },
+  {
+    "sha": "fa9b3ad5977ede0a4635cd86276dd0f0c2f6f03e",
+    "message": "52704: improve zsh_eval_context documentation",
+    "author": null,
+    "committer": null,
+    "date": "2024-03-08T11:07:05+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/fa9b3ad5977ede0a4635cd86276dd0f0c2f6f03e"
+  },
+  {
+    "sha": "330821de01ebf1115079222f719c9a28cc26ff57",
+    "message": "52692: local typeset of the name of a named reference hides the reference",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-03-06T05:13:33+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/330821de01ebf1115079222f719c9a28cc26ff57"
+  },
+  {
+    "sha": "b56250e9b99d9cd0e70261ff6e7f6f33583c1b04",
+    "message": "52685: fix typo in the name of bash's BASH_ENV variable.",
+    "author": null,
+    "committer": null,
+    "date": "2024-03-05T19:57:35+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/b56250e9b99d9cd0e70261ff6e7f6f33583c1b04"
+  },
+  {
+    "sha": "c0a392b3924951a316f7183e89afd302c5f680e8",
+    "message": "unposted (cf. 52615): use META_NOALLOC for 52591",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-03-05T05:39:29+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/c0a392b3924951a316f7183e89afd302c5f680e8"
+  },
+  {
+    "sha": "d27ea2ae02275b255f9efbf929d1dc7932aebc57",
+    "message": "unposted (cf. 52617): only scalars can instantiate a declared named reference",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-03-05T05:36:45+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/d27ea2ae02275b255f9efbf929d1dc7932aebc57"
+  },
+  {
+    "sha": "83e9dd15c1d76fc5199b98572b271d471fc98dff",
+    "message": "unposted: fix typo in entry attribution",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-03-05T05:25:26+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/83e9dd15c1d76fc5199b98572b271d471fc98dff"
+  },
+  {
+    "sha": "0848b7534ed918503c36a4b217ab5f6053805763",
+    "message": "52659: Fix crash on unset-through-nameref, add regression test",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-03-05T05:21:20+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/0848b7534ed918503c36a4b217ab5f6053805763"
+  },
+  {
+    "sha": "700f675bf0dcd89f685b9c87b416ecb2e40e6a55",
+    "message": "Add missing test case from 52652",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-03-05T05:15:29+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/700f675bf0dcd89f685b9c87b416ecb2e40e6a55"
+  },
+  {
+    "sha": "610b18875ad9f4498a57e9af6903bcac3b14ff46",
+    "message": "52650 plus minor fixes: add -u for named references pointing to \"upper\" scope",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-03-05T05:07:01+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/610b18875ad9f4498a57e9af6903bcac3b14ff46"
+  },
+  {
+    "sha": "05c7b21e2b30873d002b50b37e2fbd3803d4b608",
+    "message": "52646: extend support for highlight groups to completion explanation strings and WATCHFMT",
+    "author": null,
+    "committer": null,
+    "date": "2024-03-04T23:11:02+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/05c7b21e2b30873d002b50b37e2fbd3803d4b608"
+  },
+  {
+    "sha": "36a2d5cfa49a6b7d699269cb4f22d5f3d0255bc8",
+    "message": "52641: incarg: add a backward variant and make it repeatable",
+    "author": "midchildan",
+    "committer": null,
+    "date": "2024-02-29T13:34:33+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/36a2d5cfa49a6b7d699269cb4f22d5f3d0255bc8"
+  },
+  {
+    "sha": "d1ff06f99185bb14554c6a48e0466aee6466ecac",
+    "message": "52652: fix obscure bug unsetting the array part of a tied parameter pair",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-03-03T05:37:25+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/d1ff06f99185bb14554c6a48e0466aee6466ecac"
+  },
+  {
+    "sha": "145397b6dc6fc2cbb5fc529e36fb540b9fc7ec59",
+    "message": "52635: show file name when test has crashed",
+    "author": "Jun-T",
+    "committer": "bartschaefer",
+    "date": "2024-03-03T04:26:01+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/145397b6dc6fc2cbb5fc529e36fb540b9fc7ec59"
+  },
+  {
+    "sha": "4fb96cc639f8f04a84dd488e61caacdecf11d65e",
+    "message": "52612: %l replacment of zwarning() does literal string output",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-03-02T17:22:43+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/4fb96cc639f8f04a84dd488e61caacdecf11d65e"
+  },
+  {
+    "sha": "13f73d84d3a69085df148e7cfe03ed6448a1238b",
+    "message": "52645: unset through a nameref keep up-scope parameters declared unset\n\nOthewise unset of a reference to a global wipes out all parameters of\nthe same name.",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-03-01T23:43:50+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/13f73d84d3a69085df148e7cfe03ed6448a1238b"
+  },
+  {
+    "sha": "85172998f499cb789570714ffdd43f1ca3b53e58",
+    "message": "52619 (plus tests): no empty element when appending array to unset scalar",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-02-29T04:40:26+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/85172998f499cb789570714ffdd43f1ca3b53e58"
+  },
+  {
+    "sha": "69c58874611a586c68be14ce7965029dc00f41b7",
+    "message": "52622 (tweaked, c.f. 52626): adjust number of columns and drop right-parenthesis in \"kill -L\" output",
+    "author": null,
+    "committer": null,
+    "date": "2024-02-28T12:59:10+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/69c58874611a586c68be14ce7965029dc00f41b7"
+  },
+  {
+    "sha": "3078e07729930bfbff647b9b63452b58a54ecc70",
+    "message": "52623: add some Solaris signal descriptions",
+    "author": null,
+    "committer": null,
+    "date": "2024-02-28T12:55:51+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/3078e07729930bfbff647b9b63452b58a54ecc70"
+  },
+  {
+    "sha": "5331ff11c64d9d292f4fe817723af6e0a067fa1f",
+    "message": "52594: support for POSIX real-time signals with kill and trap\n\nAlso add new -L option to kill for a more verbose listing of signals",
+    "author": null,
+    "committer": null,
+    "date": "2024-02-27T23:21:11+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/5331ff11c64d9d292f4fe817723af6e0a067fa1f"
+  },
+  {
+    "sha": "b68002d927b1577bbed453d7bbbe39b55acf7bd0",
+    "message": "Fix META_NOALLOC to META_STATIC in 'bad interpreter' metafy",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-02-25T05:28:35+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/b68002d927b1577bbed453d7bbbe39b55acf7bd0"
+  },
+  {
+    "sha": "6c50d155625d83bde35dc78bc6920c9795462d58",
+    "message": "52597: fix character counts in context of operator and operand errors",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-02-25T05:16:15+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/6c50d155625d83bde35dc78bc6920c9795462d58"
+  },
+  {
+    "sha": "69c0c646bbabb1caaeb62242e9323a62bf3cd57a",
+    "message": "52596: metafy interpreter name for error message",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-02-25T04:45:29+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/69c0c646bbabb1caaeb62242e9323a62bf3cd57a"
+  },
+  {
+    "sha": "4c0ebc155ebab1e2babda2a218cba1131cf74109",
+    "message": "52591: printf builtin must pass metafied strings to math evaluation",
+    "author": null,
+    "committer": "bartschaefer",
+    "date": "2024-02-25T04:41:33+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/4c0ebc155ebab1e2babda2a218cba1131cf74109"
+  },
+  {
+    "sha": "4b9cd6b8bd5f67500e716f8485aebd31a9f7cf47",
+    "message": "52583: extra check for proper scope and existence of readonly specials",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-02-23T17:51:06+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/4b9cd6b8bd5f67500e716f8485aebd31a9f7cf47"
+  },
+  {
+    "sha": "40d5200c8b882708ecd411bd88760e20deec82fd",
+    "message": "52552: newer Java supports passing source files directly to java",
+    "author": null,
+    "committer": null,
+    "date": "2024-02-22T18:07:01+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/40d5200c8b882708ecd411bd88760e20deec82fd"
+  },
+  {
+    "sha": "6b21e5c0e201876f6659b563b56da9a993ae6c03",
+    "message": "52559: revise \"typeset -p\" with respect to local readonly special parameters\n\nUpdate doc and tests to describe handling of global readonly specials and\nto account for side-effects on zsh/param/private.",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-02-21T04:16:03+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/6b21e5c0e201876f6659b563b56da9a993ae6c03"
+  },
+  {
+    "sha": "a6ea12286709273e7896916dc8a107cd52f01d26",
+    "message": "52549: document return works in a script",
+    "author": null,
+    "committer": null,
+    "date": "2024-02-19T11:10:04+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/a6ea12286709273e7896916dc8a107cd52f01d26"
+  },
+  {
+    "sha": "d2f63d0d92f17d935787e6b0d39d89fe591fa910",
+    "message": "* 52544: _diff_options: support macOS Ventura or newer",
+    "author": "Jun-T",
+    "committer": "Jun-T",
+    "date": "2024-02-18T23:50:27+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/d2f63d0d92f17d935787e6b0d39d89fe591fa910"
+  },
+  {
+    "sha": "4a86a54d2b17af3bd389e93810c10d0c39c20e92",
+    "message": "52558: word splitting differences of nofork; update ToC; formatting fixes",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-02-18T22:25:20+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/4a86a54d2b17af3bd389e93810c10d0c39c20e92"
+  },
+  {
+    "sha": "336249e7eae1439a7d96e6aec413af1c78624859",
+    "message": "unposted: referent of named reference cannot start with digits\n\nThis duplicates ksh behavior and doesn't change useful functionality.",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-02-18T20:19:25+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/336249e7eae1439a7d96e6aec413af1c78624859"
+  },
+  {
+    "sha": "f1e7481b8690a6ef71a83853f05645cb774778ab",
+    "message": "45837: fix process group restoration upon exit",
+    "author": null,
+    "committer": null,
+    "date": "2024-02-18T18:52:50+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/f1e7481b8690a6ef71a83853f05645cb774778ab"
+  },
+  {
+    "sha": "c2cf21c8f012db611bab1c92ee68e8af9d09fb65",
+    "message": "Merge branch 'master' of git://git.code.sf.net/p/zsh/code",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-02-18T18:32:07+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/c2cf21c8f012db611bab1c92ee68e8af9d09fb65"
+  },
+  {
+    "sha": "00b12da9c08e6c41de5359d80dde28fce03bb2f7",
+    "message": "52556: regression test for unset referent (left out of last commit)",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-02-18T18:31:21+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/00b12da9c08e6c41de5359d80dde28fce03bb2f7"
+  },
+  {
+    "sha": "b3cad1c24cb588f5b0cbb617fe6f7fc0fade11af",
+    "message": "52515: (+ tests in 52527) avoid sh errors when running shebang-less scripts with paths starting with - or +",
+    "author": null,
+    "committer": null,
+    "date": "2024-02-18T18:22:37+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/b3cad1c24cb588f5b0cbb617fe6f7fc0fade11af"
+  },
+  {
+    "sha": "8c59638522d8ed06cb962d41c11d1fade27abaa9",
+    "message": "52556: fix crash when changing type of unset referent via named reference",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-02-18T04:27:56+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/8c59638522d8ed06cb962d41c11d1fade27abaa9"
+  },
+  {
+    "sha": "74722b8d4ed20828950d396a523dcde1aa10b466",
+    "message": "52546: incarg: avoid unneeded subshell",
+    "author": "Mikachu",
+    "committer": "Mikachu",
+    "date": "2024-02-16T07:42:42+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/74722b8d4ed20828950d396a523dcde1aa10b466"
+  },
+  {
+    "sha": "374051cae5fe304f1694ee0bf96b1fbb4fe2ae07",
+    "message": "52523: fixes to preceding incarg patch",
+    "author": "midchildan",
+    "committer": null,
+    "date": "2024-02-05T16:16:01+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/374051cae5fe304f1694ee0bf96b1fbb4fe2ae07"
+  },
+  {
+    "sha": "fb9a7cc5dd07910afa7ebea174b379350cae4c91",
+    "message": "52520: add new features and improvements to the \"incarg\" ZLE widget\n\n- Decrement integers without defining a new widget\n- Preserve the number of leading zeros\n- Increment binaries, octals, and hexadecimals\n- Move the cursor to the end of the incremented integer\n- Create a sequence of integers across terminal panes\n- Add a Vim variant\n- Also add tests",
+    "author": "midchildan",
+    "committer": null,
+    "date": "2024-02-02T16:28:00+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/fb9a7cc5dd07910afa7ebea174b379350cae4c91"
+  },
+  {
+    "sha": "2d2086557ef80117e939253a68580abe07c89fe2",
+    "message": "github #112: Completion: todo.sh uses shorthelp and not showhelp",
+    "author": "MeisterP",
+    "committer": null,
+    "date": "2024-02-14T17:56:40+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/2d2086557ef80117e939253a68580abe07c89fe2"
+  },
+  {
+    "sha": "173c0b14ab9ad1f54e74a2573d8212a720df1762",
+    "message": "52535: documentation for highlight groups and layers",
+    "author": null,
+    "committer": null,
+    "date": "2024-02-15T13:50:56+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/173c0b14ab9ad1f54e74a2573d8212a720df1762"
+  },
+  {
+    "sha": "14c230dc3216b7fe0f63d797347e14178d4ede2b",
+    "message": "52533: add module to provide alternate readonly views of the content of .zle.hlgroups",
+    "author": null,
+    "committer": null,
+    "date": "2024-02-15T13:48:04+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/14c230dc3216b7fe0f63d797347e14178d4ede2b"
+  },
+  {
+    "sha": "04ae7dc64cde2fa6b7354f685596ff570404a2c9",
+    "message": "52526: metafy terminfo capabilities",
+    "author": "Mikachu",
+    "committer": "Mikachu",
+    "date": "2024-02-09T18:26:54+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/04ae7dc64cde2fa6b7354f685596ff570404a2c9"
+  },
+  {
+    "sha": "791aaf88cca53036d19ad2e247c783744ccf3837",
+    "message": "cf. users/29635: additional detail of parameter expansion in math context.",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-02-05T04:46:49+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/791aaf88cca53036d19ad2e247c783744ccf3837"
+  },
+  {
+    "sha": "58ff6c68d5022c013d58caf1ee6d5c78dc7d67a8",
+    "message": "52521: mapfile (mis)handling of empty/unreadable files",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-02-05T00:13:31+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/58ff6c68d5022c013d58caf1ee6d5c78dc7d67a8"
+  },
+  {
+    "sha": "653be0823da9a6b085a0092ac3a7b8792afc142a",
+    "message": "52517: ensure that %H is followed by {\n\nThe previous code would accept any character after %H assuming it\nwas a {, which was probably also a buffer overrun sometimes.",
+    "author": "Mikachu",
+    "committer": "Mikachu",
+    "date": "2024-02-04T15:44:21+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/653be0823da9a6b085a0092ac3a7b8792afc142a"
+  },
+  {
+    "sha": "ec446a6f349c3f0a31ccd4cd21a257555bf53382",
+    "message": "52516: fix crash in %H when hlgroups is empty\n\ntypeset -A .zle.hlgroups; print -P %H",
+    "author": "Mikachu",
+    "committer": "Mikachu",
+    "date": "2024-02-04T15:25:14+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/ec446a6f349c3f0a31ccd4cd21a257555bf53382"
+  },
+  {
+    "sha": "c8f0946ddc428ff2d44e304d188b238c20c56484",
+    "message": "unposted: updates and fixed omissions for the printdefines utility",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-02-04T06:00:35+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/c8f0946ddc428ff2d44e304d188b238c20c56484"
+  },
+  {
+    "sha": "2744208ab3eab1741157e01484d08095bd8ef528",
+    "message": "unposted: elaboration on Roman's \"slurp\" implementation from zsh-users",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-02-04T04:10:52+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/2744208ab3eab1741157e01484d08095bd8ef528"
+  },
+  {
+    "sha": "c039a74e094bb6a4d965899f67fe34d2b84dda8d",
+    "message": "Typos in previous commit comments",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-02-04T03:55:41+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/c039a74e094bb6a4d965899f67fe34d2b84dda8d"
+  },
+  {
+    "sha": "ce8909b49428e260c15dce22d764f2831295645a",
+    "message": "unposted: Record as comments some notes about namespace usage exceptions.",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-02-04T03:52:39+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/ce8909b49428e260c15dce22d764f2831295645a"
+  },
+  {
+    "sha": "8801665e5b241c3adac9c36b6135d057c5ab2a59",
+    "message": "52513: fixes and doc for using nofork substitutions with private parameters\n\nAlso fixes a crash bug with {fd}>&N redirections and private parameters",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-02-03T20:07:14+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/8801665e5b241c3adac9c36b6135d057c5ab2a59"
+  },
+  {
+    "sha": "18400b68e49b242da55ca3a465ea496d26f47938",
+    "message": "52510: document how ${ ... } et al. affect use of \"private\"; add index entries",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-01-29T02:22:36+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/18400b68e49b242da55ca3a465ea496d26f47938"
+  },
+  {
+    "sha": "d7cf4f25ebe2ec00b5e557e8202d74fa86a36062",
+    "message": "52509: manage internals of stdio objects when performing redirections.",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-01-29T01:14:23+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/d7cf4f25ebe2ec00b5e557e8202d74fa86a36062"
+  },
+  {
+    "sha": "85545af42b8f9278136125324c37c1f88b461421",
+    "message": "52500: add layer token to zle attributes\n\nThis provide control over the precedence of highlighting where\ndifferent regions overlap.",
+    "author": null,
+    "committer": null,
+    "date": "2024-01-27T23:47:10+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/85545af42b8f9278136125324c37c1f88b461421"
+  },
+  {
+    "sha": "3c5dacd503a2ac81059346b37d16ab5d1b6a1e04",
+    "message": "52499: support highlight groups\n\nThese are defined in a .zle.hlgroups associative array and referenced\nusing %H in prompt strings or hl= in zle_highlight/region_highlight.",
+    "author": null,
+    "committer": null,
+    "date": "2024-01-27T23:34:05+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/3c5dacd503a2ac81059346b37d16ab5d1b6a1e04"
+  },
+  {
+    "sha": "8e622c25b24fb0b0d6e705fab97960351e123c65",
+    "message": "unposted: remove unused variable to silence compiler warning",
+    "author": "okapia",
+    "committer": null,
+    "date": "2024-01-22T22:19:23+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/8e622c25b24fb0b0d6e705fab97960351e123c65"
+  },
+  {
+    "sha": "fe276d3873c758ca17e06c31b3c05a3713cfe193",
+    "message": "52442: mark hookdef.name as const\n\nAt least *zle_main* uses const strings to initialize its\nstructure *zlehooks*.",
+    "author": "jo-so",
+    "committer": null,
+    "date": "2024-01-01T18:10:21+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/fe276d3873c758ca17e06c31b3c05a3713cfe193"
+  },
+  {
+    "sha": "4929910267a00b8f9958d9e1710580e30d1d5a18",
+    "message": "52444: module: Mark name argument of some functions const",
+    "author": "jo-so",
+    "committer": null,
+    "date": "2024-01-01T18:10:20+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/4929910267a00b8f9958d9e1710580e30d1d5a18"
+  },
+  {
+    "sha": "98affe1115dfdab932432c09160f46ca3d269fb7",
+    "message": "52441: zle_vi: Mark variables with const init as const\n\nBecause these variables are initialized with as constant string, they should\nbe marked as *const* to make the compiler running with `-Wwrite-strings`\nmore happy.",
+    "author": "jo-so",
+    "committer": null,
+    "date": "2024-01-01T18:10:18+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/98affe1115dfdab932432c09160f46ca3d269fb7"
+  },
+  {
+    "sha": "ce033e2b9cadf51b4d043b0737fd3acee9f5eef2",
+    "message": "52440: zle.textobjects: Mark variables as const\n\nBecause these variables are initialized with as constant string, they should\nbe marked as *const* to make the compiler running with `-Wwrite-strings`\nmore happy.",
+    "author": "jo-so",
+    "committer": null,
+    "date": "2024-01-01T18:10:16+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/ce033e2b9cadf51b4d043b0737fd3acee9f5eef2"
+  },
+  {
+    "sha": "698af7bc1387462c8e87767d7eaeb7e30c6f0b2b",
+    "message": "52405, 52502: add empty elements to $match for optional captures that don't match",
+    "author": null,
+    "committer": null,
+    "date": "2024-01-26T06:33:38+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/698af7bc1387462c8e87767d7eaeb7e30c6f0b2b"
+  },
+  {
+    "sha": "742049a4cbd9c4f1683081cb812aef994415f112",
+    "message": "github #110: Fix incorrect completion for `dnf --showduplicates`",
+    "author": "OpenSauce04",
+    "committer": null,
+    "date": "2024-01-18T23:31:03+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/742049a4cbd9c4f1683081cb812aef994415f112"
+  },
+  {
+    "sha": "0119a57e9c3724a6ff72247d278163dc3e507328",
+    "message": "github #108: add perlbrew completion",
+    "author": "orel1",
+    "committer": null,
+    "date": "2024-01-10T20:28:51+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/0119a57e9c3724a6ff72247d278163dc3e507328"
+  },
+  {
+    "sha": "1a3ebb68d607c8f20077f50af16934b9236d5e41",
+    "message": "52385: avoid \"tr\" in test output formatting",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-01-26T05:58:25+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/1a3ebb68d607c8f20077f50af16934b9236d5e41"
+  },
+  {
+    "sha": "2a538491ebdaaf41ad07e5b7a4d4d994faafb355",
+    "message": "52496 + 52377: clarify SPROMPT behavior when CORRECT_ALL is set",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-01-25T02:06:44+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/2a538491ebdaaf41ad07e5b7a4d4d994faafb355"
+  },
+  {
+    "sha": "1f861ceba1d5740798caa0a3f208f3047c6e3ff5",
+    "message": "52492: prevent indexing error on recursive arithmetic in array subscript\n\nOperator returns error when operand returns error",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-01-25T02:00:16+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/1f861ceba1d5740798caa0a3f208f3047c6e3ff5"
+  },
+  {
+    "sha": "b3e763cc228b182019c22a3490312f7b17df4029",
+    "message": "52482: strip trailing newlines in emulation modes of ${ command; }",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-01-25T01:56:21+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/b3e763cc228b182019c22a3490312f7b17df4029"
+  },
+  {
+    "sha": "0fccdf0d57fb8ed4b88df6681d15822f3c4e784f",
+    "message": "52476 + cf. 52479: more FAQs about nofork substitution",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-01-25T01:42:36+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/0fccdf0d57fb8ed4b88df6681d15822f3c4e784f"
+  },
+  {
+    "sha": "0459cc2eafa5041d1fff362a4aa8f6022b957c03",
+    "message": "52477: fix \"zcurses mouse delay ...\" and one other typo",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-01-25T01:36:18+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/0459cc2eafa5041d1fff362a4aa8f6022b957c03"
+  },
+  {
+    "sha": "c72b4a74ef3e5031a72cab13d7d6365e8d7ef0fc",
+    "message": "52473: zstyle -q for testing existence of a zstyle setting",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-01-25T01:32:45+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/c72b4a74ef3e5031a72cab13d7d6365e8d7ef0fc"
+  },
+  {
+    "sha": "3406089647393c7593e37ee0661a179a9d848c49",
+    "message": "52468: save and restore state of correct TTY when using read -s / -d",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-01-25T01:27:41+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/3406089647393c7593e37ee0661a179a9d848c49"
+  },
+  {
+    "sha": "dde12593db1d1ed83e985c8ca5e82fee2ad400be",
+    "message": "Fix a typo\n\n$ valgrind --tool=massif --help | grep time-unit\n    --time-unit=i|ms|B        time unit: instructions executed, milliseconds",
+    "author": "Freed-Wu",
+    "committer": "phy1729",
+    "date": "2024-01-11T14:03:52+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/dde12593db1d1ed83e985c8ca5e82fee2ad400be"
+  },
+  {
+    "sha": "d6e4ddd4d48b6ac9c0a29b95e0e2fc0e6012d725",
+    "message": "52465: use NULL_GLOB when expanding zmv input pattern to avoid NOMATCH exit",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2024-01-06T04:38:58+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/d6e4ddd4d48b6ac9c0a29b95e0e2fc0e6012d725"
+  },
+  {
+    "sha": "a528af5c57436c730144e35d97547163c57c8420",
+    "message": "52413: support Citrus version of iconv on macOS, DragonFly, NetBSD",
+    "author": "Jun-T",
+    "committer": "Jun-T",
+    "date": "2023-12-16T14:22:58+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/a528af5c57436c730144e35d97547163c57c8420"
+  },
+  {
+    "sha": "4c89849c98172c951a9def3690e8647dae76308f",
+    "message": "52383: Avoid incompatible pointer types in terminfo global variable checks",
+    "author": "fweimer-rh",
+    "committer": null,
+    "date": "2023-12-08T20:58:07+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/4c89849c98172c951a9def3690e8647dae76308f"
+  },
+  {
+    "sha": "0b5850c162161512a7faceb7a8acad1c119c5630",
+    "message": "52394: alter form of /dev/fd test to work where /bin/sh is ksh such as on Solaris 11",
+    "author": null,
+    "committer": null,
+    "date": "2023-12-13T10:45:38+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/0b5850c162161512a7faceb7a8acad1c119c5630"
+  },
+  {
+    "sha": "10c3ed20c7068a0564a812ddc232c8f35500813d",
+    "message": "52393: fix tests on Solaris by omitting -a option to diff as it is not supported there",
+    "author": null,
+    "committer": null,
+    "date": "2023-12-13T10:40:03+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/10c3ed20c7068a0564a812ddc232c8f35500813d"
+  },
+  {
+    "sha": "58840922eeefc90f3e688853ac6ec365fadc3445",
+    "message": "52392: use octal escape to match = without error messages from awk",
+    "author": null,
+    "committer": null,
+    "date": "2023-12-13T10:34:12+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/58840922eeefc90f3e688853ac6ec365fadc3445"
+  },
+  {
+    "sha": "25f5618b17cf5e9b5add518dffd512fe8503c6b2",
+    "message": "52382: avoid the non-standard \\e in C code, preferring \\033",
+    "author": null,
+    "committer": null,
+    "date": "2023-12-13T10:27:32+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/25f5618b17cf5e9b5add518dffd512fe8503c6b2"
+  },
+  {
+    "sha": "4da0f689c42e5a60972a69255d5e7e4fdd41d0be",
+    "message": "unposted: Fix longstanding typo in comment",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-12-10T03:48:48+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/4da0f689c42e5a60972a69255d5e7e4fdd41d0be"
+  },
+  {
+    "sha": "71b7008ceb504822ab1e415951868b986bf57d74",
+    "message": "52366 + fix typo: rename find_targets as _ant_targets, replace one sed with substitution",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-12-10T03:47:09+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/71b7008ceb504822ab1e415951868b986bf57d74"
+  },
+  {
+    "sha": "0ecc456fb2a4dda75e9910bb019d381406f040e8",
+    "message": "52365: record state of exited background jobs so as to be visible in TRAPCHLD",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-12-10T03:36:47+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/0ecc456fb2a4dda75e9910bb019d381406f040e8"
+  },
+  {
+    "sha": "618f842b464c090f4a6fb02a9f4d217be9270466",
+    "message": "52326, 52372: add -q option to kill for sigqueue",
+    "author": null,
+    "committer": null,
+    "date": "2023-12-05T17:49:42+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/618f842b464c090f4a6fb02a9f4d217be9270466"
+  },
+  {
+    "sha": "0394b7cf1787f1fdeedf3e7fa1ad0ba976bdc862",
+    "message": "52373: fix _numbers for suffixes containing % and update affected functions",
+    "author": null,
+    "committer": null,
+    "date": "2023-12-05T17:46:25+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/0394b7cf1787f1fdeedf3e7fa1ad0ba976bdc862"
+  },
+  {
+    "sha": "57d70d1b704ee0bb6b7cae8413940914abae4156",
+    "message": "unposted:  Undo typo in previous commit",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-12-05T04:24:26+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/57d70d1b704ee0bb6b7cae8413940914abae4156"
+  },
+  {
+    "sha": "9e6a54a3680f079fe5433d985c196e6c30ea57e8",
+    "message": "52356: add missing function index entries",
+    "author": "Jun-T",
+    "committer": "Jun-T",
+    "date": "2023-12-04T07:47:24+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/9e6a54a3680f079fe5433d985c196e6c30ea57e8"
+  },
+  {
+    "sha": "cceace0eb64ccd20085366e6466a841ce37b2704",
+    "message": "52361: fix quoting of _ant target files",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-12-02T23:26:46+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/cceace0eb64ccd20085366e6466a841ce37b2704"
+  },
+  {
+    "sha": "1ba0fff93cc1aea65b61eacef32c6cefe8d7b7c8",
+    "message": "52360: simplify and improve bad-descriptor detection in %prep section",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-12-02T23:14:12+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/1ba0fff93cc1aea65b61eacef32c6cefe8d7b7c8"
+  },
+  {
+    "sha": "10bb67df5a223691d977f94cf12db6533c1e3c55",
+    "message": "unposted:  Fix email address in some entry attributions",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-12-02T22:41:01+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/10bb67df5a223691d977f94cf12db6533c1e3c55"
+  },
+  {
+    "sha": "02a99863b0f9243479cdf9aae220c91cd8facae6",
+    "message": "52145: Prompt theme with current time and abbreviated VCS_info.",
+    "author": "psprint",
+    "committer": "bartschaefer",
+    "date": "2023-11-29T23:28:56+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/02a99863b0f9243479cdf9aae220c91cd8facae6"
+  },
+  {
+    "sha": "fbec213cc5ab0d0316c98bd9ddb883bae3bbdbc5",
+    "message": "52325: Clarify doc for edge cases of named references and nofork substitution\n\nUnposted whitespace change avoids a parse error in ${ ... } with comments.",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-11-23T21:23:55+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/fbec213cc5ab0d0316c98bd9ddb883bae3bbdbc5"
+  },
+  {
+    "sha": "7a84713bb7a1527d4ef9bfa8c745d1bfa7da9d59",
+    "message": "unposted: fix missing closing brace from 52301",
+    "author": null,
+    "committer": null,
+    "date": "2023-11-21T23:09:57+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/7a84713bb7a1527d4ef9bfa8c745d1bfa7da9d59"
+  },
+  {
+    "sha": "6aa15f57fd5bee298c8320dab19d167dac3d46ed",
+    "message": "52315: completion options update",
+    "author": null,
+    "committer": null,
+    "date": "2023-11-21T23:07:37+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/6aa15f57fd5bee298c8320dab19d167dac3d46ed"
+  },
+  {
+    "sha": "fcf080ab578de00c799eb287ef8bdc201c313fee",
+    "message": "52313: Src/exec.c: multios are not interactive and check for write errors.",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-11-19T00:22:24+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/fcf080ab578de00c799eb287ef8bdc201c313fee"
+  },
+  {
+    "sha": "e32da8611197a56482ac3da7a85fc9e1d02e7b98",
+    "message": "Unposted (cf. 52296): correct description of \"vared -e\"",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-11-19T00:08:28+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/e32da8611197a56482ac3da7a85fc9e1d02e7b98"
+  },
+  {
+    "sha": "8f0a8131fad30c627d72f24a6a88ac0053cd3790",
+    "message": "52307: new completion for many SELinux tools",
+    "author": null,
+    "committer": null,
+    "date": "2023-11-17T17:25:21+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/8f0a8131fad30c627d72f24a6a88ac0053cd3790"
+  },
+  {
+    "sha": "6306dcfaa52237fbaa76eafe7bc396e68eda66ca",
+    "message": "52303: updates to completions for macOS 13",
+    "author": null,
+    "committer": null,
+    "date": "2023-11-17T17:13:41+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/6306dcfaa52237fbaa76eafe7bc396e68eda66ca"
+  },
+  {
+    "sha": "ddfc81a2b81e19c13f60bfff30f28ed520df8f57",
+    "message": "52309: fix cases that hang with all signals blocked.\n\n* no job control inside <<(substition)\n* allow interrupt of multios reading from a terminal",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-11-16T04:29:50+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/ddfc81a2b81e19c13f60bfff30f28ed520df8f57"
+  },
+  {
+    "sha": "0840f34e1fb38df43b69bc5f189babfc938e3c63",
+    "message": "52308: FAQ for new features, fix some old answers",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-11-16T04:23:54+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/0840f34e1fb38df43b69bc5f189babfc938e3c63"
+  },
+  {
+    "sha": "420d2c713f95cade62a8db77229c2649252e348d",
+    "message": "52275: rationality in zgetdir() and zgetcwd()",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-11-16T04:21:51+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/420d2c713f95cade62a8db77229c2649252e348d"
+  },
+  {
+    "sha": "e6ad117ccb548c8411610571c92fa4094f275460",
+    "message": "52202: improve handling of quoting in ${var/pattern/replacement}",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-11-16T04:16:04+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/e6ad117ccb548c8411610571c92fa4094f275460"
+  },
+  {
+    "sha": "be223aedee772fc31e12ec8c5277f50aae25b0fe",
+    "message": "github #106: update tmux completion (20230919); tweak Util/check-tmux-state\n\n- update tmux completion functions\n- tweak check-tmux-state to take current file format into account",
+    "author": "atomicstack",
+    "committer": null,
+    "date": "2023-10-09T20:26:27+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/be223aedee772fc31e12ec8c5277f50aae25b0fe"
+  },
+  {
+    "sha": "5c7a97ff7d8f80a2ac823c47aaca26738e16f960",
+    "message": "unposted (cf. 52167): mutt's -a takes a list of files terminated by --",
+    "author": null,
+    "committer": null,
+    "date": "2023-11-14T20:19:30+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/5c7a97ff7d8f80a2ac823c47aaca26738e16f960"
+  },
+  {
+    "sha": "424746982b47c4a202fe7e4ff9e401a6cd4c222d",
+    "message": "52301: update options in completions for ruby 3.2, gem 3.4.10 and ri 6.5",
+    "author": null,
+    "committer": null,
+    "date": "2023-11-14T19:39:23+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/424746982b47c4a202fe7e4ff9e401a6cd4c222d"
+  },
+  {
+    "sha": "c3cb5a3e0cd9b6e21d5e404649098c7c659c8f9a",
+    "message": "52300: update completion options for ansible 2.15.2",
+    "author": null,
+    "committer": null,
+    "date": "2023-11-14T19:36:31+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/c3cb5a3e0cd9b6e21d5e404649098c7c659c8f9a"
+  },
+  {
+    "sha": "d8a3bff4f5b4d3df42de8f03adc70f8d0721398f",
+    "message": "52280: update git completion for new options in git through to version 2.42.0",
+    "author": null,
+    "committer": null,
+    "date": "2023-11-09T15:48:12+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/d8a3bff4f5b4d3df42de8f03adc70f8d0721398f"
+  },
+  {
+    "sha": "2573786fd3e81e080189fd5e39be14034cc55bd1",
+    "message": "github #105: add \"-I\" for \"zle\" completion",
+    "author": "aoyama-val",
+    "committer": null,
+    "date": "2023-11-01T16:38:40+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/2573786fd3e81e080189fd5e39be14034cc55bd1"
+  },
+  {
+    "sha": "7cd5b7f1fc42e73ceadfeabc1f1e9dfa3151bf42",
+    "message": "52168: add completion for xfce's xfconf-query(1)",
+    "author": "llua",
+    "committer": null,
+    "date": "2023-09-21T00:50:49+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/7cd5b7f1fc42e73ceadfeabc1f1e9dfa3151bf42"
+  },
+  {
+    "sha": "bad8af1808e3809285fbb33a5a168f09247c4793",
+    "message": "52271: use correct form for unused parameter",
+    "author": null,
+    "committer": null,
+    "date": "2023-11-08T01:32:23+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/bad8af1808e3809285fbb33a5a168f09247c4793"
+  },
+  {
+    "sha": "985cc5aae87b9c231a210d689c7c8511ed060869",
+    "message": "Unposted: List of files was omitted from 50569 log entry",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-11-03T17:15:00+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/985cc5aae87b9c231a210d689c7c8511ed060869"
+  },
+  {
+    "sha": "03f52f1da6a41529982482442360c9378211b4ce",
+    "message": "50569: missed file from commit f36fccbb",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-11-03T06:27:53+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/03f52f1da6a41529982482442360c9378211b4ce"
+  },
+  {
+    "sha": "364ecf7099c3441be1e138a432617b64c207f519",
+    "message": "52268: update nmcli completion to networkmanager 1.42.2",
+    "author": null,
+    "committer": null,
+    "date": "2023-11-02T15:26:16+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/364ecf7099c3441be1e138a432617b64c207f519"
+  },
+  {
+    "sha": "8e65233747ac8cd125f54931d951036a9af13995",
+    "message": "52266: update completion for strace to 2.6.5",
+    "author": null,
+    "committer": null,
+    "date": "2023-11-01T22:44:45+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/8e65233747ac8cd125f54931d951036a9af13995"
+  },
+  {
+    "sha": "491e268e8b221918531d4b4b8ef254090b019c04",
+    "message": "52265: update completions for some util-linux tools to version 2.39.2",
+    "author": null,
+    "committer": null,
+    "date": "2023-11-01T21:59:48+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/491e268e8b221918531d4b4b8ef254090b019c04"
+  },
+  {
+    "sha": "de635b4ee56c188ccbaf0009027f9d1c0d42af0f",
+    "message": "52253: support pcre callouts with shell evaluation of the callout string",
+    "author": null,
+    "committer": null,
+    "date": "2023-10-31T00:04:19+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/de635b4ee56c188ccbaf0009027f9d1c0d42af0f"
+  },
+  {
+    "sha": "a9b0ccd661db7292a4ab52b3ffe6fbc8dc8ade4f",
+    "message": "52260: handle variable assignments before the command in sudo completion",
+    "author": null,
+    "committer": null,
+    "date": "2023-10-31T18:48:20+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/a9b0ccd661db7292a4ab52b3ffe6fbc8dc8ade4f"
+  },
+  {
+    "sha": "9f57ca4ac8ae071727b1d77cbb8c4c0d893b9099",
+    "message": "52252: Coverity defect 1547827",
+    "author": null,
+    "committer": null,
+    "date": "2023-10-31T23:34:29+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/9f57ca4ac8ae071727b1d77cbb8c4c0d893b9099"
+  },
+  {
+    "sha": "8ebbf25a71ec3e194616d2d10bef629efa266bee",
+    "message": "52179: Fix gradlew completion when it isn't in PATH",
+    "author": "syohex",
+    "committer": null,
+    "date": "2023-09-23T03:13:36+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/8ebbf25a71ec3e194616d2d10bef629efa266bee"
+  },
+  {
+    "sha": "97e43105637d92c20cdf0eb60577329af681d870",
+    "message": "github #102: Ensure todo.sh completion uses builtin commands\n\nthe `todo.sh` script allows redefining commands locally, which can mess\nup this completion script. We are using the `command` subcommand to\navoid that.",
+    "author": "BuonOmo",
+    "committer": "phy1729",
+    "date": "2023-09-26T16:59:55+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/97e43105637d92c20cdf0eb60577329af681d870"
+  },
+  {
+    "sha": "f36fccbb84e5d36ebdecede0c29e8e0c588336c9",
+    "message": "50569 (Daniel Shahaf): main keymap defaults to emacs\n\nTweaked to make the sample .zshrc code better match the former C code,\nand to remove the declaration of no-longer-used variable \"ed\".",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-10-27T03:55:45+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/f36fccbb84e5d36ebdecede0c29e8e0c588336c9"
+  },
+  {
+    "sha": "d86cc841f78086b03fc22d2971ff82cdb3904d4d",
+    "message": "52240: use work-var $s not $suffix when setting flags",
+    "author": "psprint",
+    "committer": "bartschaefer",
+    "date": "2023-10-26T20:41:03+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/d86cc841f78086b03fc22d2971ff82cdb3904d4d"
+  },
+  {
+    "sha": "98a6892cb138a53dc4a265e29e60dbbd813f3d73",
+    "message": "52244: Fix a batch of minor defects reported by Coverity.\n\nCoverity defects 1547831, 1547826 (remove unused function), 1521551,\n1500752, 1500747, 1401549, 1372423, 1270645, 1255799, 1255792, 1255789,\n1255787, 1255782, 1255750",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-10-26T15:27:18+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/98a6892cb138a53dc4a265e29e60dbbd813f3d73"
+  },
+  {
+    "sha": "0c15cc8712b5b3c83d52b1c27f416db80d3426aa",
+    "message": "github #104: fix small typo",
+    "author": "orzomaxx",
+    "committer": "phy1729",
+    "date": "2023-10-21T06:05:52+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/0c15cc8712b5b3c83d52b1c27f416db80d3426aa"
+  },
+  {
+    "sha": "5fd8cccf54e8bda291b8f45ca9dacfa4205a1ced",
+    "message": "github #103: fix completion for zpool upgrade\n\nThis is done by simply adding a missing backslash to the code.\n\nFixes: 85bf9740a0 (\"49668: update zfs completion\")\nSigned-off-by: Christian Heusel <christian@heusel.eu>",
+    "author": "christian-heusel",
+    "committer": "phy1729",
+    "date": "2023-10-13T19:31:54+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/5fd8cccf54e8bda291b8f45ca9dacfa4205a1ced"
+  },
+  {
+    "sha": "20739b5458d19b81afafb8b7ed96476562f69f0f",
+    "message": "Unposted (cf. 52221, 52227, 52228): typos and unnecessary inclusions",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-10-17T16:35:27+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/20739b5458d19b81afafb8b7ed96476562f69f0f"
+  },
+  {
+    "sha": "457ab9f9fe12a093dd41a6c96bff6db209471ecc",
+    "message": "52222: Document bracketed-paste-url-magic",
+    "author": "Mikachu",
+    "committer": "Mikachu",
+    "date": "2022-06-06T10:43:57+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/457ab9f9fe12a093dd41a6c96bff6db209471ecc"
+  },
+  {
+    "sha": "6b34f3dc14d5caf7f4e3ef0a6416224edf905c48",
+    "message": "51490: Use time_t for lastt which stores result of time(0)\n\nCoverity complained about this, and possibly some more people would in 15\nyears",
+    "author": "Mikachu",
+    "committer": "Mikachu",
+    "date": "2023-02-28T13:25:57+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/6b34f3dc14d5caf7f4e3ef0a6416224edf905c48"
+  },
+  {
+    "sha": "c9da370470754fe4760a5c62671174fce4441931",
+    "message": "52056: _sccs: don't handle subcommands in main namespace\n\nIf someone using sccs wants to save typing, they can just do\nalias get=\"sccs get\" anyway.",
+    "author": "Mikachu",
+    "committer": "Mikachu",
+    "date": "2023-08-15T13:13:48+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/c9da370470754fe4760a5c62671174fce4441931"
+  },
+  {
+    "sha": "a709643b769178697173f4db9796b06bca460e26",
+    "message": "unposted (cf. 52219): fix typo",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-10-15T23:40:34+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/a709643b769178697173f4db9796b06bca460e26"
+  },
+  {
+    "sha": "487fba3fb3b33fd9c5248744adc89153c7a00f26",
+    "message": "52218: update notes since 5.9 release",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-10-15T22:03:58+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/487fba3fb3b33fd9c5248744adc89153c7a00f26"
+  },
+  {
+    "sha": "70320635b4b50b1e84f70e17bf40f107d140bdcf",
+    "message": "52189: ignore compadd -M if -U also specified as they don't make sense together\n\nThis fixes df completion.",
+    "author": null,
+    "committer": null,
+    "date": "2023-09-26T21:08:54+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/70320635b4b50b1e84f70e17bf40f107d140bdcf"
+  },
+  {
+    "sha": "985952e2f616c816e24c4cf5aee70416e4f23e07",
+    "message": "52217: update completions for FreeBSD 14",
+    "author": null,
+    "committer": null,
+    "date": "2023-10-10T22:57:16+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/985952e2f616c816e24c4cf5aee70416e4f23e07"
+  },
+  {
+    "sha": "4878c2b1307d54cbdc218ee674403c03bc1e02c1",
+    "message": "52216: metafy usernames to allow for them to be UTF-8 encoded",
+    "author": null,
+    "committer": null,
+    "date": "2023-10-10T21:46:15+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/4878c2b1307d54cbdc218ee674403c03bc1e02c1"
+  },
+  {
+    "sha": "83f8a71a7cc2137a1d4638228b3d83717c15af54",
+    "message": "52214: allow extra byte for nul terminator in allocation",
+    "author": null,
+    "committer": null,
+    "date": "2023-10-08T21:47:25+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/83f8a71a7cc2137a1d4638228b3d83717c15af54"
+  },
+  {
+    "sha": "a920e368b87f24e95b015eb091e1112c378c2939",
+    "message": "unposted (cf. 52166): remove obsolete helper for svk",
+    "author": null,
+    "committer": null,
+    "date": "2023-10-10T22:37:35+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/a920e368b87f24e95b015eb091e1112c378c2939"
+  },
+  {
+    "sha": "60479a7a180a837df4d973b5b9b50f4cd566bef9",
+    "message": "51812: run-help for docker, perf, podman, ssh, svnadmin",
+    "author": "jo-so",
+    "committer": null,
+    "date": "2023-05-31T17:45:59+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/60479a7a180a837df4d973b5b9b50f4cd566bef9"
+  },
+  {
+    "sha": "1ffc6d0ef58bd0e6e4e0cb170af8c3325d77b376",
+    "message": "52204: fix thinko, unmeta() buffer should not be freed",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-10-05T14:58:27+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/1ffc6d0ef58bd0e6e4e0cb170af8c3325d77b376"
+  },
+  {
+    "sha": "86196843bd8a1d7afc81631881b2e98385e5c4a7",
+    "message": "52198: put back incorrectly removed zfree()",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-10-04T04:21:54+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/86196843bd8a1d7afc81631881b2e98385e5c4a7"
+  },
+  {
+    "sha": "0f0ba0539e9fdc063c73e3ac6751f77395c193ec",
+    "message": "52195: cached_username is already metafied when initializing LOGNAME",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-10-01T20:38:25+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/0f0ba0539e9fdc063c73e3ac6751f77395c193ec"
+  },
+  {
+    "sha": "29644f12e742883ec9502205cffb318e446d7ca3",
+    "message": "52193: handle UTF8-encoded USERNAME and therefore home directory in zcompile\n\nIncludes one unposted thinko fix ztrdup -> dupstring",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-10-01T18:34:33+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/29644f12e742883ec9502205cffb318e446d7ca3"
+  },
+  {
+    "sha": "1b8446e1cd6dcd0644c1c96b952e11cbc472a24d",
+    "message": "52188: skip tests that fail if multibyte is not available",
+    "author": "Jun-T",
+    "committer": "Jun-T",
+    "date": "2023-09-27T14:45:00+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/1b8446e1cd6dcd0644c1c96b952e11cbc472a24d"
+  },
+  {
+    "sha": "02e33c54d85208c7d9b96d91a26d04069ff19ed2",
+    "message": "52169: a few more improvements of (#) flag\n\nfix (#X) in C locale in FreeBSD, DragonFly, NetBSD.\nNegative values such as ${(#X):--1} are now error.\nUCS4 is limited to < 0x8000_0000 (in OSes without __STDC_ISO_10646__).",
+    "author": "Jun-T",
+    "committer": "Jun-T",
+    "date": "2023-09-26T16:56:47+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/02e33c54d85208c7d9b96d91a26d04069ff19ed2"
+  },
+  {
+    "sha": "e4e9afe373479076ee448b16944a421836ba5a40",
+    "message": "52180: clarify array behavior of ${|var|...} and REPLY",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-09-23T14:30:55+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/e4e9afe373479076ee448b16944a421836ba5a40"
+  },
+  {
+    "sha": "b35799269750de2801f8bf292f4374c2fa0f7a09",
+    "message": "52176: metafy return from ${ ... } substitution",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-09-23T01:29:40+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/b35799269750de2801f8bf292f4374c2fa0f7a09"
+  },
+  {
+    "sha": "9eb2b047035273891c66f6d0fc23edb22d6bfad5",
+    "message": "51747: ip accepts the reduction of link to l.",
+    "author": "jo-so",
+    "committer": null,
+    "date": "2023-05-17T22:12:45+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/9eb2b047035273891c66f6d0fc23edb22d6bfad5"
+  },
+  {
+    "sha": "f093b41f09ab18459a75c86c0a896aa36432803b",
+    "message": "51776: run-help-openssl: Reduce code and use new manpages\n\nOpenssl switches the naming of manpages to the common style\nopenssl-$SUBCOMMAND, e.g. openssl-enc. For backward compatibility try to\nshow the manpage with the old name if the new one doesn't exist.",
+    "author": "jo-so",
+    "committer": null,
+    "date": "2023-05-23T16:25:41+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/f093b41f09ab18459a75c86c0a896aa36432803b"
+  },
+  {
+    "sha": "12b61965b5f78f95109ad9f67199c43e3c90693a",
+    "message": "51857: Include fusermount3 in fusermount completions\n\nfusermount3 is part of libfuse version 3, while fusermount is part of\nlibfuse version 2. Since they share the exact same command line\ninterface, we can reuse the completions.",
+    "author": "wfdewith",
+    "committer": null,
+    "date": "2023-06-08T14:58:38+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/12b61965b5f78f95109ad9f67199c43e3c90693a"
+  },
+  {
+    "sha": "d92b1a3547e4d7e602316e12f0a896356579c1ab",
+    "message": "51980: Add glob qualifier grouping operator to completion\n\nAlso improve wording in documentation to make glob qualifier grouping\neasier to find by explicit use of terms 'logical OR' and 'logical AND'.",
+    "author": "Koston-0xDEADBEEF",
+    "committer": null,
+    "date": "2023-07-20T10:52:08+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/d92b1a3547e4d7e602316e12f0a896356579c1ab"
+  },
+  {
+    "sha": "bfc419e0c6dcc796b5171ae6c316fd60ffab8030",
+    "message": "52102: Add subcommand autopurge to apt completion\n\nAutopurge (like autoremove) take the same options like purge and remove the\ngiven packages along with their dependencies they become unused.",
+    "author": "jo-so",
+    "committer": null,
+    "date": "2023-08-27T15:57:27+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/bfc419e0c6dcc796b5171ae6c316fd60ffab8030"
+  },
+  {
+    "sha": "fa17566b658f8bc42f958a68ff9df634667b4def",
+    "message": "52141: Add trailer token completion for git commit --trailer\n\nVia 842587016d in the git project there has been support for git commit\ntrailer tokens for the bash completion system. This commit adds similar\nsupport to zsh. It includes additional hardening of the regexp and\nallows for tokens which include a '.'. This can be found in git via\n9a0ec17606.",
+    "author": "waterkip",
+    "committer": null,
+    "date": "2023-09-14T02:53:04+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/fa17566b658f8bc42f958a68ff9df634667b4def"
+  },
+  {
+    "sha": "d3394f35939815bb5436b7ce4ca07069444bf78c",
+    "message": "52163: completion update for OpenZFS 2.2",
+    "author": null,
+    "committer": null,
+    "date": "2023-09-20T17:49:49+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/d3394f35939815bb5436b7ce4ca07069444bf78c"
+  },
+  {
+    "sha": "1becbba0b614c9ef17ba28aa51c4e8e7d21f1e0f",
+    "message": "users/29160, workers/52156: Fix repetition of substitution modifier.",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-09-17T03:51:27+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/1becbba0b614c9ef17ba28aa51c4e8e7d21f1e0f"
+  },
+  {
+    "sha": "f72757ccf30610fe8fdd1ed76d080971f767edaf",
+    "message": "52082: Enable linewise edit-command when in visual-line mode.",
+    "author": "HoppenR",
+    "committer": "bartschaefer",
+    "date": "2023-09-17T03:06:12+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/f72757ccf30610fe8fdd1ed76d080971f767edaf"
+  },
+  {
+    "sha": "293d36ae1e34049e3f831b4b010d8ad028ff3196",
+    "message": "52155: Test file missed out from previous commit",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-09-17T03:03:32+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/293d36ae1e34049e3f831b4b010d8ad028ff3196"
+  },
+  {
+    "sha": "3aaef16569a6b9bd5ca0a2a323cc0643772f9c56",
+    "message": "52154, 52155: Implement, document, and test non-forking command substitution.\n\nComprises workers/51957, 51985, 51987, 51988, 51993, 52131, 52139, plus\nfixes for return values, parse errors, and trailing newlines (which were\nincorrectly removed) in ${ ... }",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-09-17T00:34:39+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/3aaef16569a6b9bd5ca0a2a323cc0643772f9c56"
+  },
+  {
+    "sha": "355cfc1b95ca65e7ab9ada5b59a82ed4f651556f",
+    "message": "52153: mapfile without HAVE_MMAP should not trim newlines",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-09-16T20:08:59+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/355cfc1b95ca65e7ab9ada5b59a82ed4f651556f"
+  },
+  {
+    "sha": "aecef41f2e47e738214cf6c55a383b4eae87902f",
+    "message": "52142: Move _history_modifiers call to _parameter\n\n_parameters is used in many contexts, like assignments in command\nposition, assignment after typeset, etc, where history modifiers are not\nvalid. _brace_parameter already calls _history_modifiers explicitly so\nthis seems more in line with that.",
+    "author": "Mikachu",
+    "committer": "Mikachu",
+    "date": "2023-09-14T11:57:07+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/aecef41f2e47e738214cf6c55a383b4eae87902f"
+  },
+  {
+    "sha": "0eab788437d42afb290637441f88542fc496c307",
+    "message": "52122 + 52129: fix (#) parameter expansion flag\n\nWithout the X flag, null string \"\" is substituted for bad math expression.",
+    "author": "Jun-T",
+    "committer": "Jun-T",
+    "date": "2023-09-13T00:59:42+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/0eab788437d42afb290637441f88542fc496c307"
+  },
+  {
+    "sha": "96ce0abf6b7607ca2df64759c495d153132d07bd",
+    "message": "52125: getoutput() must not free() after gettempname(..., 1) for heap",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-09-11T04:00:23+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/96ce0abf6b7607ca2df64759c495d153132d07bd"
+  },
+  {
+    "sha": "d95197a2ec43c79958aaf198189d4f138422a331",
+    "message": "unposted: extra quoting of words in \"eval\" for safety",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-09-10T05:11:50+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/d95197a2ec43c79958aaf198189d4f138422a331"
+  },
+  {
+    "sha": "d82ea848bf1350c5f0d668801ff9355ac4e0ad7f",
+    "message": "52114: improve _nice\n\nsupport -n option, complete only external commands",
+    "author": "Jun-T",
+    "committer": "Jun-T",
+    "date": "2023-09-07T13:37:16+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/d82ea848bf1350c5f0d668801ff9355ac4e0ad7f"
+  },
+  {
+    "sha": "e3c2af216b1f77202ef5240179dabcf4aab66f91",
+    "message": "52115: permit repeated \"private\" declarations as long as types aren't changed",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-09-06T01:04:09+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/e3c2af216b1f77202ef5240179dabcf4aab66f91"
+  },
+  {
+    "sha": "c0caef561323b91ea0c4aa101b564f92ab51b68d",
+    "message": "52112: use '_normal -p subcmd' to complete only external command",
+    "author": "Jun-T",
+    "committer": "Jun-T",
+    "date": "2023-09-04T06:07:52+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/c0caef561323b91ea0c4aa101b564f92ab51b68d"
+  },
+  {
+    "sha": "9ff1b2810e70658b2364b737478e9a996de0a644",
+    "message": "users/29220: fix bug with assignment to private following explicit unset",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-09-03T18:42:00+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/9ff1b2810e70658b2364b737478e9a996de0a644"
+  },
+  {
+    "sha": "a8853323dd631ba26869ea6e0bf1b8098247731d",
+    "message": "52098, 52099, 52100, 52105(+minor tweak): update for latest macOS",
+    "author": "syohex",
+    "committer": "Jun-T",
+    "date": "2023-08-28T04:12:50+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/a8853323dd631ba26869ea6e0bf1b8098247731d"
+  },
+  {
+    "sha": "53fe16e9b52f44e2c9327901ef60b5a5a4384a96",
+    "message": "51858 (+52073): virsh's edit command accepts all domains",
+    "author": "532910",
+    "committer": "Jun-T",
+    "date": "2023-08-28T03:02:15+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/53fe16e9b52f44e2c9327901ef60b5a5a4384a96"
+  },
+  {
+    "sha": "5f984319b5154e9370dbf9c2012b12a133708f48",
+    "message": "Marlon Richert: 51861: fix _approximate when compadd has been overridden\n\nBefore this patch, if compadd had been overridden by a function of the\nsame name, _approximate would not do corrections.",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-08-27T22:27:45+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/5f984319b5154e9370dbf9c2012b12a133708f48"
+  },
+  {
+    "sha": "2a854aae481e7eb064729db28a71ed0efb2f33e6",
+    "message": "52028: improvements to _shadow / _unshadow, plus helper and doc",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-08-27T22:22:14+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/2a854aae481e7eb064729db28a71ed0efb2f33e6"
+  },
+  {
+    "sha": "97b4a30c4e5f4837bac7c5c67bd583d3aeaf7886",
+    "message": "52053: whitelist capability CAP_WAKE_ALARM\n\nSince the systemd update v254 from July 28, 2023, the capability\n'CAP_WAKE_ALARM' is passed by default to some user process (especially\ndesktop managers). Since 'CAP_WAKE_ALARM' is very narrow in focus, it\nis preferable that zsh does not consider it as a 'privileged'\ncapability.",
+    "author": null,
+    "committer": "bartschaefer",
+    "date": "2023-08-27T22:05:08+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/97b4a30c4e5f4837bac7c5c67bd583d3aeaf7886"
+  },
+  {
+    "sha": "660a629864ba2493b473f749b8bc010bcbbb0cf0",
+    "message": "52034: update sqlite3 completion for version 3.42.0",
+    "author": "syohex",
+    "committer": "bartschaefer",
+    "date": "2023-08-27T21:59:03+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/660a629864ba2493b473f749b8bc010bcbbb0cf0"
+  },
+  {
+    "sha": "094f230e36a4de266921ed21c0d8f3f37e634073",
+    "message": "users/29175: Don't need to forget zle edits if none",
+    "author": "gnojus",
+    "committer": null,
+    "date": "2023-08-21T12:48:06+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/094f230e36a4de266921ed21c0d8f3f37e634073"
+  },
+  {
+    "sha": "d36b9ae0dc4fdf3324f8d2ff66a174785a485932",
+    "message": "52059 (+52070): _scons: fix for options --jobs and --question",
+    "author": "syohex",
+    "committer": "Jun-T",
+    "date": "2023-08-21T08:35:25+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/d36b9ae0dc4fdf3324f8d2ff66a174785a485932"
+  },
+  {
+    "sha": "7233c7a750eb0a321a67281404b74b4ea0917384",
+    "message": "29130, 21931 (Ray): document what typeset -t is for.\n\nThis replaces documenting what it isn't for.",
+    "author": null,
+    "committer": null,
+    "date": "2023-08-16T12:17:14+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/7233c7a750eb0a321a67281404b74b4ea0917384"
+  },
+  {
+    "sha": "9b9870a6dc526e9d1f4406a730cbaa17a462e46f",
+    "message": "52037: complete only external commands for env/watch\n\nalso includes a few minor fixes for _date, _env and _watch",
+    "author": "Jun-T",
+    "committer": "Jun-T",
+    "date": "2023-08-14T06:51:12+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/9b9870a6dc526e9d1f4406a730cbaa17a462e46f"
+  },
+  {
+    "sha": "40a6265aa3f611178ccb99b05522f458ac466f61",
+    "message": "52013,52014,52015,52016,52017,52018: updates for coreutils option changes",
+    "author": "syohex",
+    "committer": "bartschaefer",
+    "date": "2023-08-06T20:35:20+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/40a6265aa3f611178ccb99b05522f458ac466f61"
+  },
+  {
+    "sha": "aa8e4a02904b3a1c4b3064eb7502d887f7de958b",
+    "message": "52008: Pattern bug with branches + exclusion\n\nAdd tests.",
+    "author": null,
+    "committer": null,
+    "date": "2023-08-01T13:32:55+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/aa8e4a02904b3a1c4b3064eb7502d887f7de958b"
+  },
+  {
+    "sha": "95269147fcbd85961d652ab419bb168a8aafcd14",
+    "message": "github #100: _qemu: add -enable-kvm and -bios suggestion",
+    "author": "HexorCatZ",
+    "committer": "okdana",
+    "date": "2023-07-30T21:33:42+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/95269147fcbd85961d652ab419bb168a8aafcd14"
+  },
+  {
+    "sha": "c4cfb674653996e68830022c7066f19ce78421b5",
+    "message": "unposted (cf. 51968): improve documentation of typeset -gn and -r",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-07-27T03:27:51+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/c4cfb674653996e68830022c7066f19ce78421b5"
+  },
+  {
+    "sha": "baa19d2a85758d6b6bcbcd8b78f065a3be262fb3",
+    "message": "51945: assorted documentation improvements, bug fixes, and new test\n\n1) Document the behavior of \"typeset -n existing_var\" (via Jun T. comment)\n2) Prohibit \"typeset -nm pattern\" because, well, it's insane.  Add test.\n3) Improve doc for ${(!)ref} including ${{t!)ref} (Jun T.)\n4) Fix doc for how-to unset of a named ref (Jun T.)\n5) Allow \"typeset +r -n ref\" and \"typeset +r +n ref\" (Jun T.)\n6) Fix \"typeset -r -n ref=param\" to create readonly references\n7) Avoid accidental removal of PM_UNSET flag (Jun T.) and update test\n8) Fix \"typeset -gn ref=value\" and add a test for it\n9) Add tests for read-only reference behavior\n10) Fix infinite recursion when resolving scope of an unset local\nnamed reference, add test.",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-07-27T03:15:21+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/baa19d2a85758d6b6bcbcd8b78f065a3be262fb3"
+  },
+  {
+    "sha": "5ff23c2c6db430398b0421c61fea11e8202c281a",
+    "message": "51979: Update free completion for procps-ng version 4.0.3",
+    "author": "syohex",
+    "committer": "bartschaefer",
+    "date": "2023-07-27T03:01:06+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/5ff23c2c6db430398b0421c61fea11e8202c281a"
+  },
+  {
+    "sha": "ec61c9a5c012ad5f72516a7a0e976a87214d2007",
+    "message": "51964: support pidof variants other than procps",
+    "author": "syohex",
+    "committer": "bartschaefer",
+    "date": "2023-07-27T02:58:00+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/ec61c9a5c012ad5f72516a7a0e976a87214d2007"
+  },
+  {
+    "sha": "aa85564319f4d511fae04a3cdf7a0b1fba1f67fe",
+    "message": "51969: read -d and -s should not reset terminal state when stdin is redirected",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-07-27T02:54:30+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/aa85564319f4d511fae04a3cdf7a0b1fba1f67fe"
+  },
+  {
+    "sha": "301412c0e8f413cacf601f3a8de3f43098fd6179",
+    "message": "Fix reversed article numbers in most recent entry",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-07-27T02:50:52+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/301412c0e8f413cacf601f3a8de3f43098fd6179"
+  },
+  {
+    "sha": "fb5a6a871c718bbe6b841d1a2b6c5fd2d7859ce8",
+    "message": "51950 (tweak per 51949): correct Thingy refcount in raw_getbyte()",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-07-27T02:49:50+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/fb5a6a871c718bbe6b841d1a2b6c5fd2d7859ce8"
+  },
+  {
+    "sha": "1ac393169ab0d77e86905acc652943be8d26679d",
+    "message": "51927: Update procps watch completion for version 4.0.3",
+    "author": "syohex",
+    "committer": "bartschaefer",
+    "date": "2023-07-27T02:44:51+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/1ac393169ab0d77e86905acc652943be8d26679d"
+  },
+  {
+    "sha": "d70e3780fc74eb6c7d8d7ea7701266725e180f23",
+    "message": "unposted (cf. 51899): document _shadow",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-07-27T02:39:15+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/d70e3780fc74eb6c7d8d7ea7701266725e180f23"
+  },
+  {
+    "sha": "03695f4b5819d5f20ad0ad241d9255ba8cbd8e91",
+    "message": "51977: PIPEFAIL interaction with ERREXIT / ERRRETURN\n\nEnsure the list-level error handling code is executed if we detect pipe failure for a foreground job.\n\nAdd tests.",
+    "author": null,
+    "committer": null,
+    "date": "2023-07-20T09:46:14+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/03695f4b5819d5f20ad0ad241d9255ba8cbd8e91"
+  },
+  {
+    "sha": "5ec4695033b9a3a57492b60439d9e3a922d9bcd1",
+    "message": "github #99: _trash: add completion for trash-d\n\nhttps://github.com/rushsteve1/trash-d",
+    "author": "mirsella",
+    "committer": "okdana",
+    "date": "2023-07-10T10:50:48+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/5ec4695033b9a3a57492b60439d9e3a922d9bcd1"
+  },
+  {
+    "sha": "c4ec7442f1138f2c525f98febb0db6def0fbe142",
+    "message": "51897: update _softwareupdate\n\nbased on 51895 (Shohei YOSHIDA)",
+    "author": "Jun-T",
+    "committer": "Jun-T",
+    "date": "2023-07-10T13:13:52+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/c4ec7442f1138f2c525f98febb0db6def0fbe142"
+  },
+  {
+    "sha": "5ead24c8819efb3cd0d24a6ff4f178e1a5defee9",
+    "message": "51890: fix \"whence -wa\" for multiple arguments",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-07-10T02:28:28+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/5ead24c8819efb3cd0d24a6ff4f178e1a5defee9"
+  },
+  {
+    "sha": "a84fdd7c8f77935ecce99ff2b0bdba738821ed79",
+    "message": "51889: fix module loading problem with full RELRO\n\nIf full RELRO (relocation read-only, one of the security enhancement\nmethods for ELF-based systems) is used when building zsh (as in binary\npackages of most Linuxes), loading a module (e.g. zsh/zftp) fails unless\nall the modules it depends on are already loaded. With this patch the\nnecessary modules are automatically loaded.",
+    "author": "Jun-T",
+    "committer": "Jun-T",
+    "date": "2023-06-26T08:13:04+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/a84fdd7c8f77935ecce99ff2b0bdba738821ed79"
+  },
+  {
+    "sha": "1b9bc3441ca0e6d155243084d6e7b98925dc02cb",
+    "message": "51884: reset IFS if it contains invalid characters\n\nThis happens only if MULTIBYTE option is on.",
+    "author": "Jun-T",
+    "committer": "Jun-T",
+    "date": "2023-06-26T07:52:40+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/1b9bc3441ca0e6d155243084d6e7b98925dc02cb"
+  },
+  {
+    "sha": "4345eed1fe5dd6c881b948331cfa8f4a48beda42",
+    "message": "51887: namespaces recognized in math, incorrect usages rejected.",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-06-22T20:36:40+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/4345eed1fe5dd6c881b948331cfa8f4a48beda42"
+  },
+  {
+    "sha": "e7a8dbb16c6c779211c56ecd20cd82ecc138ed2a",
+    "message": "Missed ChangeLog entry from previous commit.",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-06-22T20:15:40+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/e7a8dbb16c6c779211c56ecd20cd82ecc138ed2a"
+  },
+  {
+    "sha": "6c993144bde84e145800ff007b1c698a867c7196",
+    "message": "51860: simplify suffix handling in _prefix to remove less accurate hack\n\nThis solves the following problems in the _prefix completer:\n- The old code had logic for dealing with compstate[unambiguous] that\n  was unnecessary. It works fine without it.\n- Because of this logic, if a widget set compstate[insert]=1 after\n  calling _main_complete, an `x` was left after the completion on the\n  command line.\n- If the same widget also set `compstate[to_end]=`, then instead, the\n  last character of the inserted completion would be treated as an\n  autoremovable suffix, with the actual suffix being inserted to the\n  line as a normal character.\n- After inserting a completion, the cursor would move to the end of the\n  entire current word on the command, not the end of word that was\n  inserted. This is not what you want with _prefix, since you are trying\n  to complete a word _before_ the one on the command line, after which\n  you usually want to insert a separator, such as a space or slash,\n  before the next word.",
+    "author": "marlonrichert",
+    "committer": "bartschaefer",
+    "date": "2023-06-22T20:13:09+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/6c993144bde84e145800ff007b1c698a867c7196"
+  },
+  {
+    "sha": "4f6a1b3717bb84b8243b13c4ec9171945893c934",
+    "message": "51813: differentiate empty $2 from omitted $2 in version comparisons",
+    "author": null,
+    "committer": "bartschaefer",
+    "date": "2023-06-22T19:52:12+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/4f6a1b3717bb84b8243b13c4ec9171945893c934"
+  },
+  {
+    "sha": "10bdbd8b5b0b43445aff23dcd412f25cf6aa328a",
+    "message": "51877: do not build pcre module if pcre2-config is not found",
+    "author": "Jun-T",
+    "committer": "Jun-T",
+    "date": "2023-06-20T09:14:27+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/10bdbd8b5b0b43445aff23dcd412f25cf6aa328a"
+  },
+  {
+    "sha": "ecd3f9c9506c7720dc6c0833dc5d5eb00e4459c4",
+    "message": "51862: support texinfo-7.0",
+    "author": "Jun-T",
+    "committer": "Jun-T",
+    "date": "2023-06-19T02:19:25+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/ecd3f9c9506c7720dc6c0833dc5d5eb00e4459c4"
+  },
+  {
+    "sha": "cd1a0a70972e717aa93c5fd6b36f476b5593c206",
+    "message": "51826: correctly read metafied null character from history file",
+    "author": "Jun-T",
+    "committer": "Jun-T",
+    "date": "2023-06-08T06:36:31+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/cd1a0a70972e717aa93c5fd6b36f476b5593c206"
+  },
+  {
+    "sha": "2778fc5d7a1bf974147ee7e9b116adac97e20eea",
+    "message": "51817: protect ':' in _rcctl\n\nThis was in 51817 but missed in commit 0577daf.\nAlso remove _ant.rej that was added by the commit.",
+    "author": null,
+    "committer": "Jun-T",
+    "date": "2023-06-08T06:25:13+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/2778fc5d7a1bf974147ee7e9b116adac97e20eea"
+  },
+  {
+    "sha": "58852b3246e41be1512d5d167bb47b69c099c324",
+    "message": "Protect another : from history modifier expansion",
+    "author": null,
+    "committer": null,
+    "date": "2023-06-02T15:29:32+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/58852b3246e41be1512d5d167bb47b69c099c324"
+  },
+  {
+    "sha": "0577dafcaa9d5f7cdbf5637b2dea5ed71dd5af81",
+    "message": "Protect some :s from history modifier expansion",
+    "author": null,
+    "committer": null,
+    "date": "2023-06-02T15:09:53+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/0577dafcaa9d5f7cdbf5637b2dea5ed71dd5af81"
+  },
+  {
+    "sha": "78102120b9c9e7485e7f537864fc2c24fbe0071a",
+    "message": "51816: add :S history modifier with pattern match",
+    "author": null,
+    "committer": null,
+    "date": "2023-06-06T08:16:46+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/78102120b9c9e7485e7f537864fc2c24fbe0071a"
+  },
+  {
+    "sha": "63400fdbc5b8ce639a885629e4b1087b4277691d",
+    "message": "51779: update completion test for 51761",
+    "author": "marlonrichert",
+    "committer": "Jun-T",
+    "date": "2023-06-06T02:03:09+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/63400fdbc5b8ce639a885629e4b1087b4277691d"
+  },
+  {
+    "sha": "88eeade0bcdba8beb4a94534312b8febbc608697",
+    "message": "51739: detect invalid history word beginning",
+    "author": null,
+    "committer": null,
+    "date": "2023-05-25T14:47:23+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/88eeade0bcdba8beb4a94534312b8febbc608697"
+  },
+  {
+    "sha": "f80ad32c3f4e6239d9d6853d14ff36e28154f075",
+    "message": "51769: fix compilation when HAVE_GETRUSAGE is not defined\n\nAlso silence compiler warning when HAVE_SETUPTERM is not defined.",
+    "author": null,
+    "committer": null,
+    "date": "2023-05-21T01:36:21+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/f80ad32c3f4e6239d9d6853d14ff36e28154f075"
+  },
+  {
+    "sha": "b41dd30c90a90dd28c551af7e7f76ae29b6220d0",
+    "message": "51761: Use zstyle verbose for _parameters descriptions\n\nAccording to the manual, extra-verbose means \"more verbose at the cost\nof a probable decrease in completion speed\". That's not the case here.",
+    "author": "marlonrichert",
+    "committer": null,
+    "date": "2023-05-18T20:53:28+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/b41dd30c90a90dd28c551af7e7f76ae29b6220d0"
+  },
+  {
+    "sha": "caa1c38c6f0000b6ed6a6a50e8dca037ad82308a",
+    "message": "51348: Fix subscript completion bugs inside ~[...]\n\nWhen completing inside ~[...] (_with_ the trailing `]` present), the\nfollowing bugs occured:\n- Subscript completion was skipped entirely when there were one or more\n  slashes ('/') in the subscript, which is incorrect, since slashes are\n  allowed there.\n- Instead of going through _complete, $_comps[-subscript-] was called\n  immediately, causing _setup to be skipped.\n- If succesful, _main_complete was exited right after, causing\n  menu-style, comppostfuncs and other essential completion features to\n  be skipped.",
+    "author": "marlonrichert",
+    "committer": null,
+    "date": "2023-05-05T11:41:59+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/caa1c38c6f0000b6ed6a6a50e8dca037ad82308a"
+  },
+  {
+    "sha": "9a5f213573fbda6a6d23e985113eaeb849d4ee6d",
+    "message": "51759: Show alias values in command completions\n\nShow the value of each alias when descriptions are shown. Enabled by default.",
+    "author": "marlonrichert",
+    "committer": null,
+    "date": "2023-05-18T20:53:29+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/9a5f213573fbda6a6d23e985113eaeb849d4ee6d"
+  },
+  {
+    "sha": "1f64d0912720ba35f92020c3c1e128039cac5df8",
+    "message": "51760: r and R were listed in the wrong order.",
+    "author": "marlonrichert",
+    "committer": null,
+    "date": "2023-05-18T20:53:27+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/1f64d0912720ba35f92020c3c1e128039cac5df8"
+  },
+  {
+    "sha": "bb441f77a70bf7b5f13ab8f9113ba9b7a1593479",
+    "message": "51758: Make dynamic dir completion easier to implement",
+    "author": "marlonrichert",
+    "committer": null,
+    "date": "2023-05-18T20:44:54+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/bb441f77a70bf7b5f13ab8f9113ba9b7a1593479"
+  },
+  {
+    "sha": "a95198e268ec1d432c37afc8dc4f8839acc0c8d0",
+    "message": "51722: Safety for extracting elements of $historywords",
+    "author": "p-w-stephenson",
+    "committer": "p-w-stephenson",
+    "date": "2023-05-13T20:49:07+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/a95198e268ec1d432c37afc8dc4f8839acc0c8d0"
+  },
+  {
+    "sha": "b4d1c756f50909b4a13e5c8fe5f26f71e9d54f63",
+    "message": "51738: support pcre's alternative DFA matching algorithm",
+    "author": null,
+    "committer": null,
+    "date": "2023-05-12T22:59:00+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/b4d1c756f50909b4a13e5c8fe5f26f71e9d54f63"
+  },
+  {
+    "sha": "f3f371deb376478176866fd770fbcf9bc0d0609f",
+    "message": "51728: assign pcre named capture groups to a hash",
+    "author": null,
+    "committer": null,
+    "date": "2023-05-12T22:56:48+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/f3f371deb376478176866fd770fbcf9bc0d0609f"
+  },
+  {
+    "sha": "b62e911341c8ec7446378b477c47da4256053dc0",
+    "message": "51723: migrate pcre module to pcre2",
+    "author": null,
+    "committer": null,
+    "date": "2023-05-12T22:53:32+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/b62e911341c8ec7446378b477c47da4256053dc0"
+  },
+  {
+    "sha": "9b9f3adde89e18945cf4e9029c500615d5092d87",
+    "message": "50612: vcs_info: fix typo",
+    "author": "felipec",
+    "committer": null,
+    "date": "2022-09-07T20:46:12+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/9b9f3adde89e18945cf4e9029c500615d5092d87"
+  },
+  {
+    "sha": "51d5ddb02bef3162251df151bf114215614028fe",
+    "message": "github #98: feat: add `shortcuts` completions",
+    "author": "vidhanio",
+    "committer": null,
+    "date": "2023-03-10T06:00:56+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/51d5ddb02bef3162251df151bf114215614028fe"
+  },
+  {
+    "sha": "8943b5e4505faec8d02e8535417491a87fc74d4e",
+    "message": "users/29070: clean up tokens in cmdstr before compctl completion",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-05-11T19:37:52+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/8943b5e4505faec8d02e8535417491a87fc74d4e"
+  },
+  {
+    "sha": "f376f95c47202fb1c00f41577347e25ed5d37439",
+    "message": "51609: fix reference to select(2)",
+    "author": null,
+    "committer": "bartschaefer",
+    "date": "2023-05-11T19:32:49+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/f376f95c47202fb1c00f41577347e25ed5d37439"
+  },
+  {
+    "sha": "8bee6e6f92bf649bb1c1b9b4c3c981bb5e469466",
+    "message": "51340: update _rake for version 13",
+    "author": "syohex",
+    "committer": "bartschaefer",
+    "date": "2023-05-11T18:48:32+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/8bee6e6f92bf649bb1c1b9b4c3c981bb5e469466"
+  },
+  {
+    "sha": "ace2822019b44cc1b67015215bba3b336fe27228",
+    "message": "51331: update _pydoc for version 3.11",
+    "author": "syohex",
+    "committer": "bartschaefer",
+    "date": "2023-05-11T18:44:38+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/ace2822019b44cc1b67015215bba3b336fe27228"
+  },
+  {
+    "sha": "b2421219836d571b4f0ffa9568740922fa7005b8",
+    "message": "51593: improve search for command name after skipping prefix assignments\n\nThis is aimed mostly at use of run-help as a standalone function rather\nthan as a widget.  When run-help is invoked outside widget context,\nthere's no source line to search for the original command name, so this\nattempts searching the arguments.",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-05-11T04:17:51+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/b2421219836d571b4f0ffa9568740922fa7005b8"
+  },
+  {
+    "sha": "7f2bdf55a3fc09f7615f84119c135458c3e75a74",
+    "message": "51692: not skip tests for [[ -r/-N file ]] on Cygwin",
+    "author": "Jun-T",
+    "committer": "Jun-T",
+    "date": "2023-05-08T03:53:37+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/7f2bdf55a3fc09f7615f84119c135458c3e75a74"
+  },
+  {
+    "sha": "858b8de3d70fe76a3637c281bc2c8e3a6d961a2c",
+    "message": "51670: prevent possible underflow in gettext()",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-04-22T21:40:23+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/858b8de3d70fe76a3637c281bc2c8e3a6d961a2c"
+  },
+  {
+    "sha": "ba3631b4148dcd7c645354e28a8b4c7fdde9a2b7",
+    "message": "51663: fix a typo in 51582 (_ssh)",
+    "author": "Jun-T",
+    "committer": "Jun-T",
+    "date": "2023-04-18T04:03:39+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/ba3631b4148dcd7c645354e28a8b4c7fdde9a2b7"
+  },
+  {
+    "sha": "8f5fe841a63fecdab4416578653549689f2c592f",
+    "message": "51652: fix running of TRAPEXIT explicitly.\n\nThis is a special case where TRAPEXIT is unset within a TRAPEXIT\nas it should never run in a nested context, so just save the\nfunction structure temporarily on the heap.",
+    "author": null,
+    "committer": null,
+    "date": "2023-04-17T08:30:34+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/8f5fe841a63fecdab4416578653549689f2c592f"
+  },
+  {
+    "sha": "d6e69b72990f42549fbe8fc54dd7edd14bc66701",
+    "message": "Add missed ChangeLog entry for 12e5db14",
+    "author": null,
+    "committer": null,
+    "date": "2023-04-13T10:18:43+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/d6e69b72990f42549fbe8fc54dd7edd14bc66701"
+  },
+  {
+    "sha": "e5f8cc99f524db8db7c7fbe5957609db63869d0e",
+    "message": "51639: new parameter ZSH_EXEPATH (full path of zsh executable)\n\nThe full pathname is obatined by a reliable method on macOS and systems\nthat support procfs. But on other systems (FreeBSD, OpenBSD, ...) it is\nguessed from argv[0], PWD and PATH.",
+    "author": "Jun-T",
+    "committer": "Jun-T",
+    "date": "2023-04-11T12:43:15+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/e5f8cc99f524db8db7c7fbe5957609db63869d0e"
+  },
+  {
+    "sha": "8a9aea907ac4844e2ee7348c4fa6417ae9873991",
+    "message": "51631: initialize $_ by copying it from environment",
+    "author": "Jun-T",
+    "committer": "Jun-T",
+    "date": "2023-04-09T11:44:58+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/8a9aea907ac4844e2ee7348c4fa6417ae9873991"
+  },
+  {
+    "sha": "98b4d4bdca15393d3cce9e072867ee6526de5d2e",
+    "message": "51632: nmetafy $_ when exporting it to child",
+    "author": "Jun-T",
+    "committer": "Jun-T",
+    "date": "2023-04-09T11:33:32+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/98b4d4bdca15393d3cce9e072867ee6526de5d2e"
+  },
+  {
+    "sha": "b411dc570217f337540c018f82797f248ec81754",
+    "message": "51597: fix 'vared -c var' when var is unset",
+    "author": "Jun-T",
+    "committer": "Jun-T",
+    "date": "2023-04-03T07:04:31+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/b411dc570217f337540c018f82797f248ec81754"
+  },
+  {
+    "sha": "c006d7609703afcfb2162c36d4f745125df45879",
+    "message": "51604: %M in TIMEFMT should report in kilobytes",
+    "author": "Jun-T",
+    "committer": "Jun-T",
+    "date": "2023-03-30T05:58:07+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/c006d7609703afcfb2162c36d4f745125df45879"
+  },
+  {
+    "sha": "12e5db145b098a62ff11b88eea26f473ea2ecdcf",
+    "message": "51608: Don't execute commands after \"continue &&\"\n\nAlso ! continue ||",
+    "author": null,
+    "committer": null,
+    "date": "2023-03-29T09:52:05+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/12e5db145b098a62ff11b88eea26f473ea2ecdcf"
+  },
+  {
+    "sha": "6d40d9b63b41188cc846918e19bbf2982b9305b9",
+    "message": "51602: Handle SIGIOT as an alias to SIGABRT if they are the same signal number",
+    "author": "Mikachu",
+    "committer": "Mikachu",
+    "date": "2023-03-26T08:26:25+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/6d40d9b63b41188cc846918e19bbf2982b9305b9"
+  },
+  {
+    "sha": "121810dba601a047f0a8b97fa1515b0704b21e06",
+    "message": "51589: Update nm options\n\n- Update Binutils nm 2.40.0\n- Update elftoolchain nm 0.7.1",
+    "author": "syohex",
+    "committer": null,
+    "date": "2023-03-20T02:16:36+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/121810dba601a047f0a8b97fa1515b0704b21e06"
+  },
+  {
+    "sha": "324d0e7cc710fd0dd8e3a50ccc0a4ba57ec6cb7a",
+    "message": "51603: complete dates and times in the form that git accepts",
+    "author": null,
+    "committer": null,
+    "date": "2023-03-27T19:11:34+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/324d0e7cc710fd0dd8e3a50ccc0a4ba57ec6cb7a"
+  },
+  {
+    "sha": "6763f45e77b130fdcecd244440552095b5ee23b5",
+    "message": "58586: print \"%s\" with invalid multibyte character\n\nTreat each byte that is invalid or part of an incopmlete set as a single byte.",
+    "author": null,
+    "committer": null,
+    "date": "2023-03-22T10:24:11+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/6763f45e77b130fdcecd244440552095b5ee23b5"
+  },
+  {
+    "sha": "9bd477dce9a5887d42a5365aaf8906ac1f118510",
+    "message": "51583: update completion of git attributes",
+    "author": null,
+    "committer": null,
+    "date": "2023-03-16T21:16:52+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/9bd477dce9a5887d42a5365aaf8906ac1f118510"
+  },
+  {
+    "sha": "6386dd94fd0fe771e9c79864ad2a24e4f2ff123e",
+    "message": "51582: openssh 9.3 completion update",
+    "author": null,
+    "committer": null,
+    "date": "2023-03-16T21:15:28+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/6386dd94fd0fe771e9c79864ad2a24e4f2ff123e"
+  },
+  {
+    "sha": "ea229be4cfb6a734938648df4322fc4473e1712e",
+    "message": "51581: update completions to cover changes in OpenBSD 7.2",
+    "author": null,
+    "committer": null,
+    "date": "2023-03-16T21:12:48+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/ea229be4cfb6a734938648df4322fc4473e1712e"
+  },
+  {
+    "sha": "4b7a9fd0ecb750646cac76c41383f8391cd0fdd9",
+    "message": "51573: additional \"typset -p -m\" fix for namespaces\n\nThe \"-m pattern\" option is supposed to enable printing namespaces, but\nthat didn't work when combined with -p.\n\nThe -p option could also cause an unset parameter to become set if a\nnamed reference pointed at it.",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-03-15T03:51:15+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/4b7a9fd0ecb750646cac76c41383f8391cd0fdd9"
+  },
+  {
+    "sha": "dd13048b3b8cf710f44424ce9fedc2b56c31fde3",
+    "message": "51572: fix \"shift\" error when running standalone",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-03-14T02:46:39+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/dd13048b3b8cf710f44424ce9fedc2b56c31fde3"
+  },
+  {
+    "sha": "6725cbc05fc7943290896ae80d706f335eec96ba",
+    "message": "Sven Joachim: 51563: Fix unmatched double quote",
+    "author": "zwenna",
+    "committer": "bartschaefer",
+    "date": "2023-03-14T02:44:25+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/6725cbc05fc7943290896ae80d706f335eec96ba"
+  },
+  {
+    "sha": "32ffa7453d385acfc0a2c14e3ed739589647ad64",
+    "message": "Merge intervening change by OPK.",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-03-11T21:23:16+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/32ffa7453d385acfc0a2c14e3ed739589647ad64"
+  },
+  {
+    "sha": "29503debc778535011f085589d94448db25f8efa",
+    "message": "51558: Clarify \"for\" with positional parameters and named reference.",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-03-11T21:22:10+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/29503debc778535011f085589d94448db25f8efa"
+  },
+  {
+    "sha": "25dceb1dea4ee1c23dcc02f3f7f5c0bf345c492c",
+    "message": "51557: Clarify availability of ksh-mode parameters, improve vi-mode detection.",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-03-11T21:20:21+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/25dceb1dea4ee1c23dcc02f3f7f5c0bf345c492c"
+  },
+  {
+    "sha": "211682b78faf253b6d02cea7371f2fe03ada36f1",
+    "message": "51539: don't complete diff options to git blame",
+    "author": null,
+    "committer": null,
+    "date": "2023-03-11T12:52:05+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/211682b78faf253b6d02cea7371f2fe03ada36f1"
+  },
+  {
+    "sha": "8424fe5e23dbae3983bdb03a91c49f467865fc33",
+    "message": "51534: update for recent changes in zsh.h",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-03-08T01:57:06+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/8424fe5e23dbae3983bdb03a91c49f467865fc33"
+  },
+  {
+    "sha": "42640b26136cbc1e35df08210028a3c3f41161f9",
+    "message": "51511: More discussion of unsupported ksh features",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-03-07T04:08:12+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/42640b26136cbc1e35df08210028a3c3f41161f9"
+  },
+  {
+    "sha": "b17431e6dd4977a166b8d577fee03ccd68822957",
+    "message": "51511: Documentation for namespaces",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-03-07T04:04:31+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/b17431e6dd4977a166b8d577fee03ccd68822957"
+  },
+  {
+    "sha": "8d009d35a9eeacb1bbe9399316d2649a47102014",
+    "message": "51510: Skip namespaces in \"set\"/\"typeset\" output, add tests, fix bug",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-03-07T04:01:04+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/8d009d35a9eeacb1bbe9399316d2649a47102014"
+  },
+  {
+    "sha": "0562be0af8127bb728774de47e4e8851461bd8e2",
+    "message": "51509 (+ fix typo): Add ${(!)name} for the referred-to name of a named reference\n\nExtend ${!name} in ksh emulation for same",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-03-07T03:54:48+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/0562be0af8127bb728774de47e4e8851461bd8e2"
+  },
+  {
+    "sha": "ac1bf482ba43d4bf68708625e56a42860541d851",
+    "message": "51524: dependency on zsh/zle for linkage",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-03-06T22:54:28+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/ac1bf482ba43d4bf68708625e56a42860541d851"
+  },
+  {
+    "sha": "9bd9693fdb2f752b19bfdf9c958c05db7d2393ba",
+    "message": "51486: clarify module development section",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-03-05T22:21:18+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/9bd9693fdb2f752b19bfdf9c958c05db7d2393ba"
+  },
+  {
+    "sha": "ea0bd72dd84a783355969e0a9a1584ce7b1ea08b",
+    "message": "51485: module for several ksh93 features, mostly enabled only in ksh emulation.",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-03-05T22:16:31+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/ea0bd72dd84a783355969e0a9a1584ce7b1ea08b"
+  },
+  {
+    "sha": "4bc1f6e0d2b60976b9c0412d72097ee1c812139b",
+    "message": "51484: Extend named reference handling for special parameters, improve doc.",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-03-05T22:06:25+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/4bc1f6e0d2b60976b9c0412d72097ee1c812139b"
+  },
+  {
+    "sha": "a9ba1662165823a0303a03fdeddb2ce4ca3814e5",
+    "message": "51483: Enable assignment and expansion of parameters with ksh-like namespace prefixes.",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-03-05T22:03:42+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/a9ba1662165823a0303a03fdeddb2ce4ca3814e5"
+  },
+  {
+    "sha": "806d096b0e7a64bf9712be1cb8159a1ef5b4bf81",
+    "message": "unposted: fix memory leak flagged by coverity",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-03-05T21:26:57+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/806d096b0e7a64bf9712be1cb8159a1ef5b4bf81"
+  },
+  {
+    "sha": "86a5278f9f5ab516ff2b099d64af2d5567983b5a",
+    "message": "51491: Check should use zlemetacs instead of zlecs\n\nCoverity noticed that this first branch of the if statement has \"meta\"\nadded to all the variable names except this zlecs at the end, so change\nit to match.",
+    "author": "Mikachu",
+    "committer": "Mikachu",
+    "date": "2023-02-28T13:35:52+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/86a5278f9f5ab516ff2b099d64af2d5567983b5a"
+  },
+  {
+    "sha": "b3980ecc583bfe34db46d47538448af1a953095e",
+    "message": "51464: utility to interpret zsh.h constants",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-02-27T03:26:46+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/b3980ecc583bfe34db46d47538448af1a953095e"
+  },
+  {
+    "sha": "3d8c567d581831ed2a60b34d8a855531b0cf197d",
+    "message": "Fix typo",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-02-27T03:18:19+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/3d8c567d581831ed2a60b34d8a855531b0cf197d"
+  },
+  {
+    "sha": "ec4bd3169d0734ca8ec74ccc52235e71d7e59166",
+    "message": "51460: avoid crash on bad parameter autofeature",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-02-27T02:54:10+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/ec4bd3169d0734ca8ec74ccc52235e71d7e59166"
+  },
+  {
+    "sha": "d76004588b26c179893431122ebfe064d58cf907",
+    "message": "51473: Update cal/ncal completion\n\n- Support util-linux and bsdmainutils cal on Linux\n- Support each BSD's implementations",
+    "author": "syohex",
+    "committer": null,
+    "date": "2023-02-23T07:39:35+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/d76004588b26c179893431122ebfe064d58cf907"
+  },
+  {
+    "sha": "bb36b80178e38adf67188a7367b88dd9de6b39db",
+    "message": "51470 (tweaked, c.f. 51476): Separate cdpath elements in path-directories completion",
+    "author": null,
+    "committer": null,
+    "date": "2023-02-21T22:12:47+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/bb36b80178e38adf67188a7367b88dd9de6b39db"
+  },
+  {
+    "sha": "f604645d06d03a43de8c0c7192be0fda59c26758",
+    "message": "51474: make -e and --vault-id options repeatable and update for new options to ansible 2.13.2",
+    "author": null,
+    "committer": null,
+    "date": "2023-02-24T11:34:14+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/f604645d06d03a43de8c0c7192be0fda59c26758"
+  },
+  {
+    "sha": "82f307bddfaff0f6e45bf315ff43ea4192529cad",
+    "message": "Fix access to autoloaded parameter.\n\nNamerefef resolution needs to happen on the parameter after autoload.",
+    "author": null,
+    "committer": null,
+    "date": "2023-02-21T12:16:40+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/82f307bddfaff0f6e45bf315ff43ea4192529cad"
+  },
+  {
+    "sha": "d2768f2f886c34dafa535b46796948b6a860d974",
+    "message": "51431: \"typeset -p\" shouldn't change parameter flags",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-02-20T18:32:40+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/d2768f2f886c34dafa535b46796948b6a860d974"
+  },
+  {
+    "sha": "76be800073255eb3cdc1bcdec3159a973f163ad7",
+    "message": "51456: complete only modified files with git add -u\n\nAlso fix a typo, add a missing =, add a prompt for function name after\ngit blame -L and git worktree --force has gained a short -f form.",
+    "author": null,
+    "committer": null,
+    "date": "2023-02-19T14:06:45+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/76be800073255eb3cdc1bcdec3159a973f163ad7"
+  },
+  {
+    "sha": "c83ce203f5c78d3b4da8d59807fcfbcc23be2a21",
+    "message": "51455, 51461: new completion for the OpenLDAP client tools including a helper function for LDAP search filters",
+    "author": null,
+    "committer": null,
+    "date": "2023-02-18T00:10:10+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/c83ce203f5c78d3b4da8d59807fcfbcc23be2a21"
+  },
+  {
+    "sha": "6f4aa1d9496ed37e6ebbf70d86a35a9d5e1fb605",
+    "message": "51447: silence compiler maybe-uninitialized warning by combining a couple of variables",
+    "author": null,
+    "committer": null,
+    "date": "2023-02-17T22:38:14+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/6f4aa1d9496ed37e6ebbf70d86a35a9d5e1fb605"
+  },
+  {
+    "sha": "619cf4fbd5843b3b6cb94be3ce5a2953bfc29dc5",
+    "message": "51391: complete remote branch names respecting --delete for git push",
+    "author": "Osse",
+    "committer": null,
+    "date": "2023-02-10T07:23:01+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/619cf4fbd5843b3b6cb94be3ce5a2953bfc29dc5"
+  },
+  {
+    "sha": "32cceefa95903190829af26723b7ad51c163040c",
+    "message": "51437: Fix incorrectly-passed test case, masked by unrelated bug.\n\nA bug with zmodload when unloading/reloading a static module caused the\nstate of the shell options to change during K01 test.  Worked around it.\nAlso changed warnnestedvar messages to look more like other such.",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-02-15T01:54:42+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/32cceefa95903190829af26723b7ad51c163040c"
+  },
+  {
+    "sha": "7e0c4406ceba1e021bf37680d6a6b8dcd3dd657f",
+    "message": "51424: $(<...) shouldn't try to open a file with NO_EXEC",
+    "author": null,
+    "committer": null,
+    "date": "2023-02-14T09:21:19+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/7e0c4406ceba1e021bf37680d6a6b8dcd3dd657f"
+  },
+  {
+    "sha": "03887bb03fbca246fa94b5b5f2266572c0b6d038",
+    "message": "51430: Misc. problems with typeset and $parameters\n\n* Fix and test for regression of assignment when using typeset command\n* Fix output of typeset +m and $parameters[ref]\n* Prevent segfault in typeset",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-02-14T02:20:11+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/03887bb03fbca246fa94b5b5f2266572c0b6d038"
+  },
+  {
+    "sha": "f4c706f0c84bddb7777d38635c4ba1d43703e2e5",
+    "message": "51417: Check subscripts in named reference values more rigorously.",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-02-12T20:20:33+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/f4c706f0c84bddb7777d38635c4ba1d43703e2e5"
+  },
+  {
+    "sha": "acb15e3cc9af6c5b51e570765e6734e958d32aef",
+    "message": "51403: Tests and documentation for 51402, clean up some other tests.",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-02-12T19:57:31+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/acb15e3cc9af6c5b51e570765e6734e958d32aef"
+  },
+  {
+    "sha": "3eed6f70cdfea63cfdc380a4df8382fff38af55d",
+    "message": "51402: Some ksh/bash features, additional sanity checking\n\n* Add \"unset -n\"\n* Allow and enforce \"typeset -n -r\" for read-only references\n* \"can't change type via subscript reference\" error\n* Better checking for self-referential declarations/assignments\n* Ksh-style \"foo=bar; typeset -n foo\" creates foo=bar reference\n* Support \"typeset -n ref; for ref in ...\"\n* Subscripted references use NO_EXEC for safety\n* References assigned in called scopes reset scope at end\n* Allow named references to $! $? $$ $- $0 $_",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-02-12T19:51:41+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/3eed6f70cdfea63cfdc380a4df8382fff38af55d"
+  },
+  {
+    "sha": "e807ac1157015581c1466407cbe722179244be37",
+    "message": "51375: Clarify documentation, fix typos, add indexing.",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-02-12T19:32:11+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/e807ac1157015581c1466407cbe722179244be37"
+  },
+  {
+    "sha": "3e55a135c10d3582af22a3e6dc616f57ea212df8",
+    "message": "51374: Expose named references in $parameters, fix substitution error.",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-02-12T19:29:10+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/3e55a135c10d3582af22a3e6dc616f57ea212df8"
+  },
+  {
+    "sha": "102145b0487ddd7d2a048a0787b79146434d2cd6",
+    "message": "51362: Begin documentation for named references.",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-02-12T19:25:42+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/102145b0487ddd7d2a048a0787b79146434d2cd6"
+  },
+  {
+    "sha": "143e153259efbb6b6b0d804b753bc2a69e422660",
+    "message": "51361: Tests for 51360.",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-02-12T19:23:06+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/143e153259efbb6b6b0d804b753bc2a69e422660"
+  },
+  {
+    "sha": "511e020c68955f737036b7febd360615517a3637",
+    "message": "51360: Initial implementation of named references.",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-02-12T19:21:23+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/511e020c68955f737036b7febd360615517a3637"
+  },
+  {
+    "sha": "d3edf318306e37d2d96c4e4ea442d10207722e94",
+    "message": "51404: Nullify filelist after deleting (fix segfault)",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-02-12T17:52:39+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/d3edf318306e37d2d96c4e4ea442d10207722e94"
+  },
+  {
+    "sha": "6502d05897a7d9441fcabfd24f203cffe4da59aa",
+    "message": "51320, 51383: fixes to prevent later reappearance of old attributes\n\nAlso associated test updates and a test fix for TERM=dumb.",
+    "author": null,
+    "committer": null,
+    "date": "2023-02-08T23:10:19+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/6502d05897a7d9441fcabfd24f203cffe4da59aa"
+  },
+  {
+    "sha": "d6b027c3c1203da5f3c6451bd6e2e0b81bd766b6",
+    "message": "51350: ${(S)...//#%...} didn't match the whole string",
+    "author": null,
+    "committer": null,
+    "date": "2023-02-06T14:16:17+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/d6b027c3c1203da5f3c6451bd6e2e0b81bd766b6"
+  },
+  {
+    "sha": "bffdbccda69683ce857dfad457e3209c0f00aa0c",
+    "message": "51354: Fix markup in man page version",
+    "author": "danielshahaf",
+    "committer": "danielshahaf",
+    "date": "2023-02-02T17:54:17+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/bffdbccda69683ce857dfad457e3209c0f00aa0c"
+  },
+  {
+    "sha": "76d095df9de31d46b0ca042039855ffc286f5fdb",
+    "message": "51306: error message in ${unset?error} should be expanded",
+    "author": null,
+    "committer": null,
+    "date": "2023-02-02T10:12:17+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/76d095df9de31d46b0ca042039855ffc286f5fdb"
+  },
+  {
+    "sha": "21baad1037c1aa85384a81dd77a4661676336133",
+    "message": "51307: Improve error on attempt to define function from aliased name",
+    "author": null,
+    "committer": null,
+    "date": "2023-02-02T10:09:21+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/21baad1037c1aa85384a81dd77a4661676336133"
+  },
+  {
+    "sha": "c8c894f83fbb07b4f65b2ac8db639680062b25d9",
+    "message": "51342: update PARAMDEF description",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-02-01T01:45:42+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/c8c894f83fbb07b4f65b2ac8db639680062b25d9"
+  },
+  {
+    "sha": "88ccf2be1e3ba70608e69639c8929254ff01fcc8",
+    "message": "51337: parameter attributes cross-reference typeset equivalents (or lack thereof)",
+    "author": "bartschaefer",
+    "committer": "bartschaefer",
+    "date": "2023-02-01T01:08:57+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/88ccf2be1e3ba70608e69639c8929254ff01fcc8"
+  },
+  {
+    "sha": "096e72ce78ac9fb6fa944261d6cc386f6d067326",
+    "message": "unposted (cribbed from users/28784 by Roman): Add XFail tests for substituting a single-quoting backslash.",
+    "author": "danielshahaf",
+    "committer": "danielshahaf",
+    "date": "2023-01-27T18:42:20+00:00",
+    "url": "https://github.com/zsh-users/zsh/commit/096e72ce78ac9fb6fa944261d6cc386f6d067326"
+  }
+]

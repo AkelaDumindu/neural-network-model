@@ -1,0 +1,11 @@
+{
+  "full_name": "PaddlePaddle/Paddle",
+  "description": "PArallel Distributed Deep LEarning: Machine Learning Framework from Industrial Practice （『飞桨』核心框架，深度学习&机器学习高性能单机、分布式训练和跨平台部署）",
+  "language": "C++",
+  "created_at": "2016-08-15T06:59:08+00:00",
+  "updated_at": "2025-10-23T01:26:01+00:00",
+  "stargazers": 23331,
+  "forks": 5854,
+  "url": "https://github.com/PaddlePaddle/Paddle",
+  "organization": "PaddlePaddle"
+}

@@ -1,0 +1,4002 @@
+[
+  {
+    "sha": "99f299572bbb42f6668fbe704b179b9b5d0da92b",
+    "message": "Merge pull request #718 from dash-project/bug-dash-tilepattern\n\nadded underfilled blocks to 1d Tile Pattern",
+    "author": "dhinf",
+    "committer": "web-flow",
+    "date": "2021-04-28T08:24:20+00:00",
+    "url": "https://github.com/dash-project/dash/commit/99f299572bbb42f6668fbe704b179b9b5d0da92b"
+  },
+  {
+    "sha": "57286f13d45b5860f7c5c0e7420d4a14141a8a35",
+    "message": "removed old replaced methods",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2021-04-27T15:55:49+00:00",
+    "url": "https://github.com/dash-project/dash/commit/57286f13d45b5860f7c5c0e7420d4a14141a8a35"
+  },
+  {
+    "sha": "e6644eafa75e919f31c98856d8426f7f974f6ac6",
+    "message": "added underfilled blocks to 1d Tile Pattern",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2021-04-27T15:48:11+00:00",
+    "url": "https://github.com/dash-project/dash/commit/e6644eafa75e919f31c98856d8426f7f974f6ac6"
+  },
+  {
+    "sha": "c56193149c334e552df6f8439c3fb1510048b7f1",
+    "message": "Merge pull request #717 from dash-project/feat-halo\n\nFeat halo",
+    "author": "dhinf",
+    "committer": "web-flow",
+    "date": "2021-02-01T09:18:40+00:00",
+    "url": "https://github.com/dash-project/dash/commit/c56193149c334e552df6f8439c3fb1510048b7f1"
+  },
+  {
+    "sha": "8cd21372769c77aba66853b50b7acd3a5dc532d3",
+    "message": "Merge branch 'feat-halo' of https://github.com/dash-project/dash into feat-halo",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2021-02-01T00:07:52+00:00",
+    "url": "https://github.com/dash-project/dash/commit/8cd21372769c77aba66853b50b7acd3a5dc532d3"
+  },
+  {
+    "sha": "7e78d0a0dd146b0ea669e6ef46149ce197592d1a",
+    "message": "adapted to new name changes in Halo.h",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2021-02-01T00:06:56+00:00",
+    "url": "https://github.com/dash-project/dash/commit/7e78d0a0dd146b0ea669e6ef46149ce197592d1a"
+  },
+  {
+    "sha": "cb417dc2f52304dcc2de8a159792d6d99f34db17",
+    "message": "minor name changes, inner and inner+boundary view check to small block extent",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2021-02-01T00:05:59+00:00",
+    "url": "https://github.com/dash-project/dash/commit/cb417dc2f52304dcc2de8a159792d6d99f34db17"
+  },
+  {
+    "sha": "4a5a33d606258043fba17e821ff42b6726365e1e",
+    "message": "Merge branch 'development' of https://github.com/dash-project/dash into feat-halo",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2021-01-31T00:36:40+00:00",
+    "url": "https://github.com/dash-project/dash/commit/4a5a33d606258043fba17e821ff42b6726365e1e"
+  },
+  {
+    "sha": "d281d9913e7b51a9465c57570d0e948fcfeedcd3",
+    "message": "fixed outdated extention access",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2021-01-31T00:27:04+00:00",
+    "url": "https://github.com/dash-project/dash/commit/d281d9913e7b51a9465c57570d0e948fcfeedcd3"
+  },
+  {
+    "sha": "d7733a6506dd411c6db266d24d24b1ac742ef163",
+    "message": "Updated config.yml",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2021-01-31T00:12:05+00:00",
+    "url": "https://github.com/dash-project/dash/commit/d7733a6506dd411c6db266d24d24b1ac742ef163"
+  },
+  {
+    "sha": "128a8e52abac85d5b15a7bb1dd4f807ba70c9f7d",
+    "message": "fixed glob_bound ref in halo_block, unused code fragments",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2021-01-30T23:46:52+00:00",
+    "url": "https://github.com/dash-project/dash/commit/128a8e52abac85d5b15a7bb1dd4f807ba70c9f7d"
+  },
+  {
+    "sha": "0fb4dc5398b81c22b7c3309fd7435b28188413ce",
+    "message": "restructured halo and boundary environment",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2021-01-29T22:36:19+00:00",
+    "url": "https://github.com/dash-project/dash/commit/0fb4dc5398b81c22b7c3309fd7435b28188413ce"
+  },
+  {
+    "sha": "e1af0564260dab7a9cb1b1350e75e7869adbefc0",
+    "message": "Merge pull request #713 from dash-project/bug-dash-hdf5-pattern\n\nadded underfilled blocks to TilePattern",
+    "author": "dhinf",
+    "committer": "web-flow",
+    "date": "2021-01-11T13:02:36+00:00",
+    "url": "https://github.com/dash-project/dash/commit/e1af0564260dab7a9cb1b1350e75e7869adbefc0"
+  },
+  {
+    "sha": "1c3cacb0510d9a4241817fe45dd2466812e9da8d",
+    "message": "Merge branch 'development' into bug-dash-hdf5-pattern",
+    "author": "dhinf",
+    "committer": "web-flow",
+    "date": "2021-01-11T12:40:13+00:00",
+    "url": "https://github.com/dash-project/dash/commit/1c3cacb0510d9a4241817fe45dd2466812e9da8d"
+  },
+  {
+    "sha": "d5e120411ba02c265714ba57a0cf9ab7ff8c0058",
+    "message": "refactored and fixed signal and packing environment",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2020-08-28T13:07:43+00:00",
+    "url": "https://github.com/dash-project/dash/commit/d5e120411ba02c265714ba57a0cf9ab7ff8c0058"
+  },
+  {
+    "sha": "ac9975626ddf3ac119b676d01a0960d2a5f016d1",
+    "message": "fixes teamspec neighbor bug and adds array based argument to neighbor functions",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2020-08-28T13:06:54+00:00",
+    "url": "https://github.com/dash-project/dash/commit/ac9975626ddf3ac119b676d01a0960d2a5f016d1"
+  },
+  {
+    "sha": "e70de57f383078213b2d056e41c295db7ddcb44f",
+    "message": "removed HaloWrapper friendship in matrix",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2020-08-28T12:14:29+00:00",
+    "url": "https://github.com/dash-project/dash/commit/e70de57f383078213b2d056e41c295db7ddcb44f"
+  },
+  {
+    "sha": "b24c540b90c938e3a677bae99ce1cee49520ec8b",
+    "message": "removed the slow vs fast solution, because iterators are fast too now",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2020-08-28T12:13:21+00:00",
+    "url": "https://github.com/dash-project/dash/commit/b24c540b90c938e3a677bae99ce1cee49520ec8b"
+  },
+  {
+    "sha": "19d57268751d86a1e2c342cc4492d1efe9add2fb",
+    "message": "Merge pull request #716 from bertwesarg/debug-fix-typo\n\ndart/mpi: Fix typo in debug statement",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2020-07-13T09:09:23+00:00",
+    "url": "https://github.com/dash-project/dash/commit/19d57268751d86a1e2c342cc4492d1efe9add2fb"
+  },
+  {
+    "sha": "d7950eeca9cb10625341a306f63ab6332da33b21",
+    "message": "dart/mpi: Fix typo in debug statement",
+    "author": "bertwesarg",
+    "committer": "bertwesarg",
+    "date": "2020-07-13T08:57:49+00:00",
+    "url": "https://github.com/dash-project/dash/commit/d7950eeca9cb10625341a306f63ab6332da33b21"
+  },
+  {
+    "sha": "27827b379ea6e1305527f426b750e5f2274242e8",
+    "message": "Merge pull request #715 from bertwesarg/wrapper-expand-before-sub\n\nwrapper: Expand CMake lists before using it in the wrapper",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2020-07-02T20:59:04+00:00",
+    "url": "https://github.com/dash-project/dash/commit/27827b379ea6e1305527f426b750e5f2274242e8"
+  },
+  {
+    "sha": "f22946afa96c243b1c9b86cf742c1dee7136c580",
+    "message": "Merge pull request #714 from bertwesarg/cmake-quote-target-props\n\nbuild: Quote properties in `set_target_properties`",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2020-07-02T07:33:05+00:00",
+    "url": "https://github.com/dash-project/dash/commit/f22946afa96c243b1c9b86cf742c1dee7136c580"
+  },
+  {
+    "sha": "d4e1d7a7c8f8296ca3adfd2afb914b1655821532",
+    "message": "wrapper: Expand CMake lists before using it in the wrapper",
+    "author": "bertwesarg",
+    "committer": "bertwesarg",
+    "date": "2020-07-02T07:22:33+00:00",
+    "url": "https://github.com/dash-project/dash/commit/d4e1d7a7c8f8296ca3adfd2afb914b1655821532"
+  },
+  {
+    "sha": "103b52c9dfdaf0ff68d196bdbb6a321a072cf989",
+    "message": "build: Quote properties in `set_target_properties`\n\nAvoids errors like:\n\n```\nCMake Error at dart-impl/base/CMakeLists.txt:113 (set_target_properties):\n  set_target_properties called with incorrect number of arguments.\n```",
+    "author": "bertwesarg",
+    "committer": "bertwesarg",
+    "date": "2020-07-02T05:57:26+00:00",
+    "url": "https://github.com/dash-project/dash/commit/103b52c9dfdaf0ff68d196bdbb6a321a072cf989"
+  },
+  {
+    "sha": "d2c275f65ee4bfcf7762c9b68659ac780b9645e0",
+    "message": "added underfilled blocks to TilePattern and underfilled TilePattern support to hdf5",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2020-06-26T15:14:32+00:00",
+    "url": "https://github.com/dash-project/dash/commit/d2c275f65ee4bfcf7762c9b68659ac780b9645e0"
+  },
+  {
+    "sha": "6e38c7aef836f59df53a4f85ffdce08ff8579454",
+    "message": "Merge branch 'development' into feat-halo",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2020-06-16T10:01:20+00:00",
+    "url": "https://github.com/dash-project/dash/commit/6e38c7aef836f59df53a4f85ffdce08ff8579454"
+  },
+  {
+    "sha": "68a7b518aba3b2112deb69d6454ffe0fac56881a",
+    "message": "Merge pull request #710 from dash-project/bug-dash-gcc10\n\nfixes compile and linking errors for gcc 10 and clang 10",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2020-06-15T07:25:07+00:00",
+    "url": "https://github.com/dash-project/dash/commit/68a7b518aba3b2112deb69d6454ffe0fac56881a"
+  },
+  {
+    "sha": "5f943229185d425ff96f0f67e0eac2a0265e3807",
+    "message": "Update dash/include/dash/GlobPtr.h\n\nCo-authored-by: Bert Wesarg <bert.wesarg@tu-dresden.de>",
+    "author": "dhinf",
+    "committer": "web-flow",
+    "date": "2020-06-11T13:00:34+00:00",
+    "url": "https://github.com/dash-project/dash/commit/5f943229185d425ff96f0f67e0eac2a0265e3807"
+  },
+  {
+    "sha": "7e5c809baa4d9b8f847cf81b2fa54d21a7685d36",
+    "message": "fixes compile and linking errors for gcc 10 and clang 10",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2020-06-10T15:59:04+00:00",
+    "url": "https://github.com/dash-project/dash/commit/7e5c809baa4d9b8f847cf81b2fa54d21a7685d36"
+  },
+  {
+    "sha": "cf45c2c83c1e7d71e7197a94bec3fbbaf341090b",
+    "message": "Merge pull request #709 from bertwesarg/fix-dart-mpi-type-cont-max\n\ndart/mpi: Correctly use `MPI_DATATYPE_NULL` to denote an invalid type",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2020-06-09T13:33:04+00:00",
+    "url": "https://github.com/dash-project/dash/commit/cf45c2c83c1e7d71e7197a94bec3fbbaf341090b"
+  },
+  {
+    "sha": "48aca0802406ad4bb0ffda8c7801b60e4c87d87b",
+    "message": "dart/mpi: Correctly use `MPI_DATATYPE_NULL` to denote an invalid type",
+    "author": "bertwesarg",
+    "committer": "bertwesarg",
+    "date": "2020-06-09T13:09:39+00:00",
+    "url": "https://github.com/dash-project/dash/commit/48aca0802406ad4bb0ffda8c7801b60e4c87d87b"
+  },
+  {
+    "sha": "1653727d137db9f1047af1ae42ad3567dc0ae831",
+    "message": "Merge branch 'feat-halo' of https://github.com/dash-project/dash into feat-halo",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2020-06-09T12:41:05+00:00",
+    "url": "https://github.com/dash-project/dash/commit/1653727d137db9f1047af1ae42ad3567dc0ae831"
+  },
+  {
+    "sha": "d3544efeb8aa0df313c4ee84395aa08824972369",
+    "message": "fixed alias for stencil point value",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2020-05-27T06:49:02+00:00",
+    "url": "https://github.com/dash-project/dash/commit/d3544efeb8aa0df313c4ee84395aa08824972369"
+  },
+  {
+    "sha": "ddc4d3fc762af082d6a4c261e637b3543412232e",
+    "message": "first step of restructering",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2020-04-23T08:55:41+00:00",
+    "url": "https://github.com/dash-project/dash/commit/ddc4d3fc762af082d6a4c261e637b3543412232e"
+  },
+  {
+    "sha": "e34d000ca9165112b01c56e797a9b2fc9a5a0848",
+    "message": "fix: region wise update (blocking and async)",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2020-04-01T10:39:24+00:00",
+    "url": "https://github.com/dash-project/dash/commit/e34d000ca9165112b01c56e797a9b2fc9a5a0848"
+  },
+  {
+    "sha": "7f199cea15a92bf8952e6d4be7ac86b3503037fa",
+    "message": "fixed wrong region_number in HaloSpec",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2020-03-30T12:06:11+00:00",
+    "url": "https://github.com/dash-project/dash/commit/7f199cea15a92bf8952e6d4be7ac86b3503037fa"
+  },
+  {
+    "sha": "5f7c9071c8490abfad8afccc6e27b3cbc51174ef",
+    "message": "fixed constructors",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2020-03-30T09:34:04+00:00",
+    "url": "https://github.com/dash-project/dash/commit/5f7c9071c8490abfad8afccc6e27b3cbc51174ef"
+  },
+  {
+    "sha": "8606b0414571a6af76f27de76f7dfe6569b7ddbd",
+    "message": "addef factory for stencil specs, for now only full stencil can be created. minor bug fixes",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2020-03-28T20:21:24+00:00",
+    "url": "https://github.com/dash-project/dash/commit/8606b0414571a6af76f27de76f7dfe6569b7ddbd"
+  },
+  {
+    "sha": "ecf5b6b5e1cfaa73ed1d6dfd9cc7bee6497adb68",
+    "message": "added new coordinate based access for the halo wrapper",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2020-03-28T20:20:25+00:00",
+    "url": "https://github.com/dash-project/dash/commit/ecf5b6b5e1cfaa73ed1d6dfd9cc7bee6497adb68"
+  },
+  {
+    "sha": "ef9abb69ddfd004bc5708d3e95f19d3314e812d4",
+    "message": "Allocated dynamic memory at page boundaries",
+    "author": "devreal",
+    "committer": "dhinf",
+    "date": "2020-02-12T14:17:25+00:00",
+    "url": "https://github.com/dash-project/dash/commit/ef9abb69ddfd004bc5708d3e95f19d3314e812d4"
+  },
+  {
+    "sha": "00785353cecc3e2a1aafeaeae6eab3741a4918d3",
+    "message": "started to clean up code and fix warnings",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2019-12-13T15:36:32+00:00",
+    "url": "https://github.com/dash-project/dash/commit/00785353cecc3e2a1aafeaeae6eab3741a4918d3"
+  },
+  {
+    "sha": "688ed2cb78d9f6fe907e93280682eb069d9fe851",
+    "message": "added missing include",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2019-08-20T07:14:48+00:00",
+    "url": "https://github.com/dash-project/dash/commit/688ed2cb78d9f6fe907e93280682eb069d9fe851"
+  },
+  {
+    "sha": "9b0074e8d6706a55e653f492ab360a338718ec9b",
+    "message": "fixed errors for different extents between local views",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2019-08-19T14:20:38+00:00",
+    "url": "https://github.com/dash-project/dash/commit/9b0074e8d6706a55e653f492ab360a338718ec9b"
+  },
+  {
+    "sha": "5601fe4eca6a67b94d7b68451117d01562f3eb1e",
+    "message": "fixed merge conflicts",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2019-08-09T10:39:28+00:00",
+    "url": "https://github.com/dash-project/dash/commit/5601fe4eca6a67b94d7b68451117d01562f3eb1e"
+  },
+  {
+    "sha": "5e5e1ad8cc6b02c9e14e2b2056fe1e364e026824",
+    "message": "fixed bugs",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2019-08-09T08:07:18+00:00",
+    "url": "https://github.com/dash-project/dash/commit/5e5e1ad8cc6b02c9e14e2b2056fe1e364e026824"
+  },
+  {
+    "sha": "915fc053bf6b818ea6fd081a5389670f8fed5a2f",
+    "message": "optimized inner and outer stencil iterator",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2019-07-23T14:19:08+00:00",
+    "url": "https://github.com/dash-project/dash/commit/915fc053bf6b818ea6fd081a5389670f8fed5a2f"
+  },
+  {
+    "sha": "afccf0e235b3f46f000df5ae5e7da34f34aaab1f",
+    "message": "replaced RegionIter with GlobViewIter -> reduced code redundancy",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2019-07-16T10:46:12+00:00",
+    "url": "https://github.com/dash-project/dash/commit/afccf0e235b3f46f000df5ae5e7da34f34aaab1f"
+  },
+  {
+    "sha": "f4339e2af1e5b42cb0f409c3f91e50815002e997",
+    "message": "fixed move constructor and move and copy assignment operator",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2019-07-16T10:45:24+00:00",
+    "url": "https://github.com/dash-project/dash/commit/f4339e2af1e5b42cb0f409c3f91e50815002e997"
+  },
+  {
+    "sha": "98a0df5793cad63350f9d3ac642e908aff63d55d",
+    "message": "replaced volatile based busy waiting with dart_get and minor code optimizations",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2019-07-12T11:51:48+00:00",
+    "url": "https://github.com/dash-project/dash/commit/98a0df5793cad63350f9d3ac642e908aff63d55d"
+  },
+  {
+    "sha": "3a0e0a5f45ff4c1d738738fa17a8d8f209475c08",
+    "message": "added missing regions to _signal_handles",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2019-07-10T11:49:11+00:00",
+    "url": "https://github.com/dash-project/dash/commit/3a0e0a5f45ff4c1d738738fa17a8d8f209475c08"
+  },
+  {
+    "sha": "ce0affa0cd84af14c909a5bde93c8dab171f4a18",
+    "message": "fixed region Region output, added signal for non packed but used halo regions",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2019-07-10T11:35:13+00:00",
+    "url": "https://github.com/dash-project/dash/commit/ce0affa0cd84af14c909a5bde93c8dab171f4a18"
+  },
+  {
+    "sha": "db6b16544ce250c263340852c5717c40675fc15f",
+    "message": "fixed RegionIterator operator* and method dart_gptr(); some fixes packed transfer",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2019-07-05T11:02:44+00:00",
+    "url": "https://github.com/dash-project/dash/commit/db6b16544ce250c263340852c5717c40675fc15f"
+  },
+  {
+    "sha": "ac4320cc5bc2ae8a84e8b9a3b84efb5e15c9f355",
+    "message": "Now halos are packed and transfered.",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2019-07-02T11:44:40+00:00",
+    "url": "https://github.com/dash-project/dash/commit/ac4320cc5bc2ae8a84e8b9a3b84efb5e15c9f355"
+  },
+  {
+    "sha": "6a29e74d8ca5851f58a7c4f3fa360254dcecdc6d",
+    "message": "added mapped boundary regions to support region wise boundary iterator",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2019-06-20T14:35:26+00:00",
+    "url": "https://github.com/dash-project/dash/commit/6a29e74d8ca5851f58a7c4f3fa360254dcecdc6d"
+  },
+  {
+    "sha": "201a81647adcc1429b18f69f424f8647afae2000",
+    "message": "now region border indicator uses a boolean for pre and post center area",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2019-06-13T14:14:28+00:00",
+    "url": "https://github.com/dash-project/dash/commit/201a81647adcc1429b18f69f424f8647afae2000"
+  },
+  {
+    "sha": "79e1c45d1fda1f68ea385fce1df3517ec2192196",
+    "message": "added boundary region dependency check for bordering halo regions",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2019-06-07T12:02:51+00:00",
+    "url": "https://github.com/dash-project/dash/commit/79e1c45d1fda1f68ea385fce1df3517ec2192196"
+  },
+  {
+    "sha": "c8313c05a290877380987e01e4847a4cb4a2aa96",
+    "message": "fixed update in inner stencil operator",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2019-06-05T14:20:15+00:00",
+    "url": "https://github.com/dash-project/dash/commit/c8313c05a290877380987e01e4847a4cb4a2aa96"
+  },
+  {
+    "sha": "9fe9227c70cc00654d62628d76f83fb6a6192674",
+    "message": "removed reference when returning coords",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2019-06-05T14:19:38+00:00",
+    "url": "https://github.com/dash-project/dash/commit/9fe9227c70cc00654d62628d76f83fb6a6192674"
+  },
+  {
+    "sha": "c606809ff0be48f12ed54d7034ceff7e3131694d",
+    "message": "enables assignment operator for StencilIterator",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2019-06-05T09:05:17+00:00",
+    "url": "https://github.com/dash-project/dash/commit/c606809ff0be48f12ed54d7034ceff7e3131694d"
+  },
+  {
+    "sha": "7d4f6ac009b113581b4fd19c94c40014cf46bbbf",
+    "message": "fixed update function of inner stencil operator for 2D specialization; added update function for blocking",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2019-06-05T09:04:21+00:00",
+    "url": "https://github.com/dash-project/dash/commit/7d4f6ac009b113581b4fd19c94c40014cf46bbbf"
+  },
+  {
+    "sha": "6b5bfb17464b07b4dd86624a021b2e8a5ca0f516",
+    "message": "name change in RegionCoords: MaxIndex is NumRegionsMax now",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2019-06-05T09:02:51+00:00",
+    "url": "https://github.com/dash-project/dash/commit/6b5bfb17464b07b4dd86624a021b2e8a5ca0f516"
+  },
+  {
+    "sha": "401543ef53b955d6c8f15ba3ceec1cbf4a9cb94f",
+    "message": "fixed alias for stencil point value",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2020-05-27T06:49:02+00:00",
+    "url": "https://github.com/dash-project/dash/commit/401543ef53b955d6c8f15ba3ceec1cbf4a9cb94f"
+  },
+  {
+    "sha": "22f6487c4ea2a86c9d6e223892048a7dd6042a5b",
+    "message": "Merge pull request #706 from bertwesarg/wrapper-improvements\n\nWrapper improvements",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2020-05-26T11:33:54+00:00",
+    "url": "https://github.com/dash-project/dash/commit/22f6487c4ea2a86c9d6e223892048a7dd6042a5b"
+  },
+  {
+    "sha": "86910739a35b834bb6f9e949c5d3219f7fdb61b6",
+    "message": "Merge pull request #703 from dash-project/bug-copy\n\nfixed dash::copy bug - wrong elements were copied when a view based i…",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2020-05-26T11:33:31+00:00",
+    "url": "https://github.com/dash-project/dash/commit/86910739a35b834bb6f9e949c5d3219f7fdb61b6"
+  },
+  {
+    "sha": "70103b9b2b32d71701c4b97038974c3bd8e8b10f",
+    "message": "Merge branch 'development' into bug-copy",
+    "author": "dhinf",
+    "committer": "web-flow",
+    "date": "2020-05-26T10:40:05+00:00",
+    "url": "https://github.com/dash-project/dash/commit/70103b9b2b32d71701c4b97038974c3bd8e8b10f"
+  },
+  {
+    "sha": "d67e331de1b308a75a0c7f18e5a5d0323337ac18",
+    "message": "Merge pull request #705 from bertwesarg/arguments-to-build-scripts\n\nArguments to build scripts",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2020-05-26T09:20:46+00:00",
+    "url": "https://github.com/dash-project/dash/commit/d67e331de1b308a75a0c7f18e5a5d0323337ac18"
+  },
+  {
+    "sha": "1f73f4308a5d3ef348be2e2b8a6ad2611a234a96",
+    "message": "dash-mpicxx: Add `--dash:version`",
+    "author": "bertwesarg",
+    "committer": "bertwesarg",
+    "date": "2020-05-19T10:43:28+00:00",
+    "url": "https://github.com/dash-project/dash/commit/1f73f4308a5d3ef348be2e2b8a6ad2611a234a96"
+  },
+  {
+    "sha": "3673b877d31b7668f508e17fc57200a587ad9a96",
+    "message": "dash-mpicxx: Add `--dash:help`",
+    "author": "bertwesarg",
+    "committer": "bertwesarg",
+    "date": "2020-05-19T10:33:22+00:00",
+    "url": "https://github.com/dash-project/dash/commit/3673b877d31b7668f508e17fc57200a587ad9a96"
+  },
+  {
+    "sha": "4faf7ecc05f257c25cab94912d189954c02fd1a6",
+    "message": "dash-mpicxx: Generalize `--dash:` argument handling",
+    "author": "bertwesarg",
+    "committer": "bertwesarg",
+    "date": "2020-05-19T10:01:30+00:00",
+    "url": "https://github.com/dash-project/dash/commit/4faf7ecc05f257c25cab94912d189954c02fd1a6"
+  },
+  {
+    "sha": "56885323a542dd1ff079c4877c405926deded42f",
+    "message": "dash-mpicxx: Improve quoting",
+    "author": "bertwesarg",
+    "committer": "bertwesarg",
+    "date": "2020-05-19T09:32:21+00:00",
+    "url": "https://github.com/dash-project/dash/commit/56885323a542dd1ff079c4877c405926deded42f"
+  },
+  {
+    "sha": "8a1c1dc0ccc2a6facec3ebc5b6644b61c0d7d903",
+    "message": "Merge pull request #707 from bertwesarg/dart-h-remove-extern-C\n\ndart.h: Remove `extern \"C\"`",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2020-05-25T14:05:23+00:00",
+    "url": "https://github.com/dash-project/dash/commit/8a1c1dc0ccc2a6facec3ebc5b6644b61c0d7d903"
+  },
+  {
+    "sha": "cdc6a741e9f9994bb5f910ebf0c28da42e4b6ced",
+    "message": "dart.h: Remove `extern \"C\"`\n\nAll headers include have this already and it is error prone to include\nsystem headers inside such a scope\n\nReported-by: S.Schueller@itc.rwth-aachen.de",
+    "author": "bertwesarg",
+    "committer": "bertwesarg",
+    "date": "2020-05-25T13:42:12+00:00",
+    "url": "https://github.com/dash-project/dash/commit/cdc6a741e9f9994bb5f910ebf0c28da42e4b6ced"
+  },
+  {
+    "sha": "598b7a2017b9b77331689adadb6c6bb6c088514e",
+    "message": "build scripts: allow to pass arguments to cmake",
+    "author": "bertwesarg",
+    "committer": "bertwesarg",
+    "date": "2020-05-15T11:39:04+00:00",
+    "url": "https://github.com/dash-project/dash/commit/598b7a2017b9b77331689adadb6c6bb6c088514e"
+  },
+  {
+    "sha": "625cb4d5465e5fc7d6bb3ba6f3d4952fb31c51bd",
+    "message": "build scripts: no need for a escaped newline after `&&`",
+    "author": "bertwesarg",
+    "committer": "bertwesarg",
+    "date": "2020-05-15T11:36:44+00:00",
+    "url": "https://github.com/dash-project/dash/commit/625cb4d5465e5fc7d6bb3ba6f3d4952fb31c51bd"
+  },
+  {
+    "sha": "5cdf9371d25304f52b6aa0703c74978589ea31b5",
+    "message": "fixed dash::copy bug - wrong elements were copied when a view based iterator were used",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2020-05-05T10:13:21+00:00",
+    "url": "https://github.com/dash-project/dash/commit/5cdf9371d25304f52b6aa0703c74978589ea31b5"
+  },
+  {
+    "sha": "3c29e472d65d90a0f2f726750bb1dbeef3faa01c",
+    "message": "merge",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2020-04-27T11:54:13+00:00",
+    "url": "https://github.com/dash-project/dash/commit/3c29e472d65d90a0f2f726750bb1dbeef3faa01c"
+  },
+  {
+    "sha": "b458839fb2a098626113e12a544b1c033425ef39",
+    "message": "first step of restructering",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2020-04-23T08:55:41+00:00",
+    "url": "https://github.com/dash-project/dash/commit/b458839fb2a098626113e12a544b1c033425ef39"
+  },
+  {
+    "sha": "c6521de90c4d5fe4fdc16f736943b471bed6730e",
+    "message": "fix: region wise update (blocking and async)",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2020-04-01T10:39:24+00:00",
+    "url": "https://github.com/dash-project/dash/commit/c6521de90c4d5fe4fdc16f736943b471bed6730e"
+  },
+  {
+    "sha": "0cb993b64b09c6ba0a6482b9a6980926112712e0",
+    "message": "fixed wrong region_number in HaloSpec",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2020-03-30T12:06:11+00:00",
+    "url": "https://github.com/dash-project/dash/commit/0cb993b64b09c6ba0a6482b9a6980926112712e0"
+  },
+  {
+    "sha": "1f31220d54525dfb9646d2c9291782435ccdbf3a",
+    "message": "fixed constructors",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2020-03-30T09:34:04+00:00",
+    "url": "https://github.com/dash-project/dash/commit/1f31220d54525dfb9646d2c9291782435ccdbf3a"
+  },
+  {
+    "sha": "cfd02ef8facdf46237285b6d8da5b6b128dc5d80",
+    "message": "addef factory for stencil specs, for now only full stencil can be created. minor bug fixes",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2020-03-28T20:21:24+00:00",
+    "url": "https://github.com/dash-project/dash/commit/cfd02ef8facdf46237285b6d8da5b6b128dc5d80"
+  },
+  {
+    "sha": "6e932b20b8e8d0b2a1fc0a0c10d3bd28720f2797",
+    "message": "added new coordinate based access for the halo wrapper",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2020-03-28T20:20:25+00:00",
+    "url": "https://github.com/dash-project/dash/commit/6e932b20b8e8d0b2a1fc0a0c10d3bd28720f2797"
+  },
+  {
+    "sha": "f84e89ecfd262eefb6b7decf341ebc3fdcef1add",
+    "message": "Merge pull request #697 from anindex/bug-692-pattern\n\nPatch for issue #692",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2020-03-03T09:28:52+00:00",
+    "url": "https://github.com/dash-project/dash/commit/f84e89ecfd262eefb6b7decf341ebc3fdcef1add"
+  },
+  {
+    "sha": "467fe1e4b824bacd6ccbd229f8f1678b54bf1dd3",
+    "message": "Remove example fix because it make CI fails (not enable HDF5)",
+    "author": "anindex",
+    "committer": "anindex",
+    "date": "2020-03-02T17:06:42+00:00",
+    "url": "https://github.com/dash-project/dash/commit/467fe1e4b824bacd6ccbd229f8f1678b54bf1dd3"
+  },
+  {
+    "sha": "a03215d63258d5704a8dd965b256948c6ba43dda",
+    "message": "Fix bug causing missing explicit index type transfer in StoreHDF function calls",
+    "author": "anindex",
+    "committer": "anindex",
+    "date": "2020-03-02T16:46:12+00:00",
+    "url": "https://github.com/dash-project/dash/commit/a03215d63258d5704a8dd965b256948c6ba43dda"
+  },
+  {
+    "sha": "59db2c3d6243d692947f55372b7da2d8635a0568",
+    "message": "Add TileFunctionalCheck for avaialble checking(drafted)",
+    "author": "anindex",
+    "committer": "anindex",
+    "date": "2020-03-02T12:01:19+00:00",
+    "url": "https://github.com/dash-project/dash/commit/59db2c3d6243d692947f55372b7da2d8635a0568"
+  },
+  {
+    "sha": "2289ce851a64a1e209dc90fa25aa6682b2056ad2",
+    "message": "Merge remote-tracking branch 'upstream/bug-692-pattern-local-blockspec-' into bug-692-hdf5",
+    "author": "anindex",
+    "committer": "anindex",
+    "date": "2020-03-02T09:30:26+00:00",
+    "url": "https://github.com/dash-project/dash/commit/2289ce851a64a1e209dc90fa25aa6682b2056ad2"
+  },
+  {
+    "sha": "08316c131f576d8c0cbd5b2c0557d5c3bd9187c6",
+    "message": "Merge pull request #685 from anindex/bug-682-hwloc2-likwid\n\nFix compilation issues #682 hwloc 2.x and likwid",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2020-02-28T10:47:07+00:00",
+    "url": "https://github.com/dash-project/dash/commit/08316c131f576d8c0cbd5b2c0557d5c3bd9187c6"
+  },
+  {
+    "sha": "c79b6441d2f8a2b0f90e855ee60a330ee4a4dfb6",
+    "message": "Merge pull request #677 from dash-project/bug-c++17-cstddef\n\nAdd missing include for cstddef before checking __cpp_lib_byte",
+    "author": "dhinf",
+    "committer": "web-flow",
+    "date": "2020-02-28T08:00:56+00:00",
+    "url": "https://github.com/dash-project/dash/commit/c79b6441d2f8a2b0f90e855ee60a330ee4a4dfb6"
+  },
+  {
+    "sha": "f4dd3be3829796409e2e2c7cc72aa839122cadcb",
+    "message": "Merge branch 'development' into bug-c++17-cstddef",
+    "author": "dhinf",
+    "committer": "web-flow",
+    "date": "2020-02-28T07:24:51+00:00",
+    "url": "https://github.com/dash-project/dash/commit/f4dd3be3829796409e2e2c7cc72aa839122cadcb"
+  },
+  {
+    "sha": "0d3d2fcf41628ee2d6fa086164ab3e50bb020bbb",
+    "message": "Merge branch 'development' into bug-682-hwloc2-likwid",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2020-02-25T20:05:36+00:00",
+    "url": "https://github.com/dash-project/dash/commit/0d3d2fcf41628ee2d6fa086164ab3e50bb020bbb"
+  },
+  {
+    "sha": "85e1f3f0a5b8891c0ca22e6e6fa822382028159f",
+    "message": "Merge branch 'development' into bug-692-pattern-local-blockspec-",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2020-02-25T10:33:22+00:00",
+    "url": "https://github.com/dash-project/dash/commit/85e1f3f0a5b8891c0ca22e6e6fa822382028159f"
+  },
+  {
+    "sha": "5974ecd3038853f0884c0d0bf78b17e0ae2641a3",
+    "message": "Add local_blockspec() call to 1D TilePattern specialization",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2020-02-25T10:27:12+00:00",
+    "url": "https://github.com/dash-project/dash/commit/5974ecd3038853f0884c0d0bf78b17e0ae2641a3"
+  },
+  {
+    "sha": "425857a98707d800433784d194f78f95780162eb",
+    "message": "Merge pull request #691 from bertwesarg/build-make-dash-C\n\nbuild*.sh: Use `make -C $BUILD_DIR …` to save the user some brain cells",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2020-02-24T16:19:54+00:00",
+    "url": "https://github.com/dash-project/dash/commit/425857a98707d800433784d194f78f95780162eb"
+  },
+  {
+    "sha": "2236bcf7e2aa83610d0060032941c6b71ca6c210",
+    "message": "build*.sh: Use `make -C $BUILD_DIR …` to save the user some brain cells",
+    "author": "bertwesarg",
+    "committer": "bertwesarg",
+    "date": "2020-02-21T10:06:20+00:00",
+    "url": "https://github.com/dash-project/dash/commit/2236bcf7e2aa83610d0060032941c6b71ca6c210"
+  },
+  {
+    "sha": "25eb93a9e8204d274591b022b4b43ced62212f91",
+    "message": "Merge pull request #684 from bertwesarg/define-cleanup\n\nMove 'make sure dynamic windows are enabled` define into .c file",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2020-02-17T09:25:08+00:00",
+    "url": "https://github.com/dash-project/dash/commit/25eb93a9e8204d274591b022b4b43ced62212f91"
+  },
+  {
+    "sha": "6080d7d832495c66e01fbcb5a117f956c6243d97",
+    "message": "merge memalign",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2020-02-12T14:38:34+00:00",
+    "url": "https://github.com/dash-project/dash/commit/6080d7d832495c66e01fbcb5a117f956c6243d97"
+  },
+  {
+    "sha": "74d0a166479898a88189e2faa98b9349f8e3ab23",
+    "message": "Allocated dynamic memory at page boundaries",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2020-02-12T14:17:25+00:00",
+    "url": "https://github.com/dash-project/dash/commit/74d0a166479898a88189e2faa98b9349f8e3ab23"
+  },
+  {
+    "sha": "2dcdb999d14b030cfdbb79ecdee73d78d7c1b68f",
+    "message": "get numma node number and socket number in likwid",
+    "author": null,
+    "committer": null,
+    "date": "2020-01-31T15:46:10+00:00",
+    "url": "https://github.com/dash-project/dash/commit/2dcdb999d14b030cfdbb79ecdee73d78d7c1b68f"
+  },
+  {
+    "sha": "be3988ac52a58a149a896b525224df255a1d5cfb",
+    "message": "Fix compile issue with hwloc 2.x",
+    "author": null,
+    "committer": null,
+    "date": "2020-01-31T14:22:12+00:00",
+    "url": "https://github.com/dash-project/dash/commit/be3988ac52a58a149a896b525224df255a1d5cfb"
+  },
+  {
+    "sha": "8926c9a46dafd1f6a93198d55441eda743cff5d5",
+    "message": "Add version dependency for hwloc socket number query",
+    "author": null,
+    "committer": null,
+    "date": "2020-01-31T14:06:39+00:00",
+    "url": "https://github.com/dash-project/dash/commit/8926c9a46dafd1f6a93198d55441eda743cff5d5"
+  },
+  {
+    "sha": "02cb04b914b090a27ecc611a50156486084aa463",
+    "message": "Add sockets (packages) number query using hwloc, fix likwid compiling issue",
+    "author": null,
+    "committer": null,
+    "date": "2020-01-31T13:54:05+00:00",
+    "url": "https://github.com/dash-project/dash/commit/02cb04b914b090a27ecc611a50156486084aa463"
+  },
+  {
+    "sha": "babaa18cd617bd132b9dd848b883b9621e7e28f1",
+    "message": "Move 'make sure dynamic windows are enabled` define into .c file\n\nThe `DART_MPI_ENABLE_DYNAMIC_WINDOWS` is only used inside the .c file,\nso why adding the fallback into the .h file. Worth, the header is\ninstalled and used by the header-lib part of DASH\n`dash/include/dash/iterator/internal/GlobPtrBase.h`. Thus it gives the\nimpression, that you could change the value of\n`DART_MPI_ENABLE_DYNAMIC_WINDOWS` after the installation of DASH.",
+    "author": "bertwesarg",
+    "committer": "bertwesarg",
+    "date": "2020-01-31T12:30:19+00:00",
+    "url": "https://github.com/dash-project/dash/commit/babaa18cd617bd132b9dd848b883b9621e7e28f1"
+  },
+  {
+    "sha": "a3ae1d7d54c1742bf5b83ad5e3d6bb816d27dc8a",
+    "message": "Merge branch 'development' into bug-c++17-cstddef",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2020-01-28T19:04:52+00:00",
+    "url": "https://github.com/dash-project/dash/commit/a3ae1d7d54c1742bf5b83ad5e3d6bb816d27dc8a"
+  },
+  {
+    "sha": "d72dfc5c76bd4f4c3d8072f99cc8c00142f98312",
+    "message": "Merge pull request #675 from anindex/sup-build-macOS\n\nSupport DASH builds and tests on MacOS",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2020-01-28T19:04:32+00:00",
+    "url": "https://github.com/dash-project/dash/commit/d72dfc5c76bd4f4c3d8072f99cc8c00142f98312"
+  },
+  {
+    "sha": "d87d21010dff56e6e0d449d72167ae4803654046",
+    "message": "Add missing include for cstddef before checking __cpp_lib_byte",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2020-01-02T12:11:37+00:00",
+    "url": "https://github.com/dash-project/dash/commit/d87d21010dff56e6e0d449d72167ae4803654046"
+  },
+  {
+    "sha": "735fda0466793a7e1c33163fdd64d85581483197",
+    "message": "started to clean up code and fix warnings",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2019-12-13T15:36:32+00:00",
+    "url": "https://github.com/dash-project/dash/commit/735fda0466793a7e1c33163fdd64d85581483197"
+  },
+  {
+    "sha": "eb22d3c8c54238263cb7aaeee7de3b1fbc225df5",
+    "message": "using posix_memalign all the way",
+    "author": null,
+    "committer": null,
+    "date": "2019-12-11T15:40:34+00:00",
+    "url": "https://github.com/dash-project/dash/commit/eb22d3c8c54238263cb7aaeee7de3b1fbc225df5"
+  },
+  {
+    "sha": "7c160dad154002a61a25d16df1f31079d24a615b",
+    "message": "remove malloc.h where not needed",
+    "author": null,
+    "committer": null,
+    "date": "2019-12-11T15:34:17+00:00",
+    "url": "https://github.com/dash-project/dash/commit/7c160dad154002a61a25d16df1f31079d24a615b"
+  },
+  {
+    "sha": "38a745237a2e21a9c282563ac09c33a7fa587ff2",
+    "message": "minor error",
+    "author": null,
+    "committer": null,
+    "date": "2019-12-11T15:27:50+00:00",
+    "url": "https://github.com/dash-project/dash/commit/38a745237a2e21a9c282563ac09c33a7fa587ff2"
+  },
+  {
+    "sha": "ec79c5f6e5cb6d5157ad8e10918ce5598a33020a",
+    "message": "minor error",
+    "author": null,
+    "committer": null,
+    "date": "2019-12-11T15:25:08+00:00",
+    "url": "https://github.com/dash-project/dash/commit/ec79c5f6e5cb6d5157ad8e10918ce5598a33020a"
+  },
+  {
+    "sha": "f80e85f47b265255737db3d7c4a061672f5a8aca",
+    "message": "Support sched_getcpu for macOS",
+    "author": null,
+    "committer": null,
+    "date": "2019-12-11T15:21:43+00:00",
+    "url": "https://github.com/dash-project/dash/commit/f80e85f47b265255737db3d7c4a061672f5a8aca"
+  },
+  {
+    "sha": "34712f48698f7098b93a818f76688f6db75c9573",
+    "message": "Weird ifdef DART__PLATFORM__LINUX, its else block return error while HWLOC or PAPI enabled",
+    "author": null,
+    "committer": null,
+    "date": "2019-12-11T13:27:33+00:00",
+    "url": "https://github.com/dash-project/dash/commit/34712f48698f7098b93a818f76688f6db75c9573"
+  },
+  {
+    "sha": "a3c8c1c944ae15b4d92906ca0d93b7006fa2fb3f",
+    "message": "Add POSIX macro definition in Timestamp.h for macOS",
+    "author": null,
+    "committer": null,
+    "date": "2019-12-06T10:56:00+00:00",
+    "url": "https://github.com/dash-project/dash/commit/a3c8c1c944ae15b4d92906ca0d93b7006fa2fb3f"
+  },
+  {
+    "sha": "a5a496fc4e5ddd26f7cc92a52a017f5a7048f3dd",
+    "message": "Fix memalign",
+    "author": null,
+    "committer": null,
+    "date": "2019-12-04T10:30:32+00:00",
+    "url": "https://github.com/dash-project/dash/commit/a5a496fc4e5ddd26f7cc92a52a017f5a7048f3dd"
+  },
+  {
+    "sha": "7e386cfd7f7622cad594cfa61efbd6109c5eaeab",
+    "message": "Fix rt linker macOS",
+    "author": null,
+    "committer": null,
+    "date": "2019-12-04T10:28:06+00:00",
+    "url": "https://github.com/dash-project/dash/commit/7e386cfd7f7622cad594cfa61efbd6109c5eaeab"
+  },
+  {
+    "sha": "d05d01dfc283609badb1c04868be7c64829c301c",
+    "message": "malloc porting for macOS",
+    "author": null,
+    "committer": null,
+    "date": "2019-12-04T10:16:50+00:00",
+    "url": "https://github.com/dash-project/dash/commit/d05d01dfc283609badb1c04868be7c64829c301c"
+  },
+  {
+    "sha": "8316b2342d3ecc4e20bb9adc62cade7e95e00fb8",
+    "message": "Fix HOST_NAME_MAX for macOS",
+    "author": null,
+    "committer": null,
+    "date": "2019-12-04T10:12:42+00:00",
+    "url": "https://github.com/dash-project/dash/commit/8316b2342d3ecc4e20bb9adc62cade7e95e00fb8"
+  },
+  {
+    "sha": "534a40fad3d0a6107a3c1e2a5a989eebe0a6855b",
+    "message": "Merge pull request #671 from dash-project/bug-659-tests-containersize\n\nBug 659 tests containersize",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2019-10-30T14:46:50+00:00",
+    "url": "https://github.com/dash-project/dash/commit/534a40fad3d0a6107a3c1e2a5a989eebe0a6855b"
+  },
+  {
+    "sha": "18ba021c3fd2bdec5be54e1d0ba9f56441ed2663",
+    "message": "Removes unneeded size relation",
+    "author": "Rodario",
+    "committer": "Rodario",
+    "date": "2019-10-30T13:46:09+00:00",
+    "url": "https://github.com/dash-project/dash/commit/18ba021c3fd2bdec5be54e1d0ba9f56441ed2663"
+  },
+  {
+    "sha": "b4e368b7642d4b9f112dfd3193e3824faf0f1edc",
+    "message": "deletes flush not related to containersize fix",
+    "author": "Rodario",
+    "committer": "Rodario",
+    "date": "2019-10-30T11:47:12+00:00",
+    "url": "https://github.com/dash-project/dash/commit/b4e368b7642d4b9f112dfd3193e3824faf0f1edc"
+  },
+  {
+    "sha": "602900abf46065ebcf75a11184b7e85b15a86a7d",
+    "message": "Fixes static row and collumn size",
+    "author": "Rodario",
+    "committer": "Rodario",
+    "date": "2019-09-24T08:34:58+00:00",
+    "url": "https://github.com/dash-project/dash/commit/602900abf46065ebcf75a11184b7e85b15a86a7d"
+  },
+  {
+    "sha": "f41b2b49013ac2608c62da7f1b3692a38640a0c8",
+    "message": "Fixes static containeer size",
+    "author": "Rodario",
+    "committer": "Rodario",
+    "date": "2019-09-23T10:37:08+00:00",
+    "url": "https://github.com/dash-project/dash/commit/f41b2b49013ac2608c62da7f1b3692a38640a0c8"
+  },
+  {
+    "sha": "72daea509aa148d8160f59403cf93360218db150",
+    "message": "fixes sintax and adds flush in AllocationPolicy",
+    "author": "Rodario",
+    "committer": "Rodario",
+    "date": "2019-09-23T08:26:07+00:00",
+    "url": "https://github.com/dash-project/dash/commit/72daea509aa148d8160f59403cf93360218db150"
+  },
+  {
+    "sha": "72a6ea7db00978aa506cae21cee4876a050cc73a",
+    "message": "added missing include",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2019-08-20T07:14:48+00:00",
+    "url": "https://github.com/dash-project/dash/commit/72a6ea7db00978aa506cae21cee4876a050cc73a"
+  },
+  {
+    "sha": "3979a3e4b94e0c1d8e040511f43721f6f9083cc7",
+    "message": "fixed errors for different extents between local views",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2019-08-19T14:20:38+00:00",
+    "url": "https://github.com/dash-project/dash/commit/3979a3e4b94e0c1d8e040511f43721f6f9083cc7"
+  },
+  {
+    "sha": "964c45ab23b352bae5a777c6da57108d100eb0a3",
+    "message": "Merge pull request #664 from dash-project/dash-logging-context\n\nLeave context empty in single-argument DASH_LOG_* macros calls",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2019-08-19T13:58:34+00:00",
+    "url": "https://github.com/dash-project/dash/commit/964c45ab23b352bae5a777c6da57108d100eb0a3"
+  },
+  {
+    "sha": "e2a13b2674262d35073642e5154fcbf2ee12f2e2",
+    "message": "fixed merge conflicts",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2019-08-09T10:39:28+00:00",
+    "url": "https://github.com/dash-project/dash/commit/e2a13b2674262d35073642e5154fcbf2ee12f2e2"
+  },
+  {
+    "sha": "42eece3411a0dd307cb498afd04cbb56a08afa21",
+    "message": "Merge branch 'development' of https://github.com/dash-project/dash into feat-halo",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2019-08-09T09:17:14+00:00",
+    "url": "https://github.com/dash-project/dash/commit/42eece3411a0dd307cb498afd04cbb56a08afa21"
+  },
+  {
+    "sha": "bd88aff0ffaffc1862e85b1855b21e3b7384f139",
+    "message": "fixed bugs",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2019-08-09T08:07:18+00:00",
+    "url": "https://github.com/dash-project/dash/commit/bd88aff0ffaffc1862e85b1855b21e3b7384f139"
+  },
+  {
+    "sha": "840a2c090ab42294fb85004d353b3b21c8efb04f",
+    "message": "Merge branch 'development' into dash-logging-context",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2019-08-02T13:09:46+00:00",
+    "url": "https://github.com/dash-project/dash/commit/840a2c090ab42294fb85004d353b3b21c8efb04f"
+  },
+  {
+    "sha": "5b1a1ec52a082fb0bcb620473ed0c49f37266b7a",
+    "message": "Merge pull request #649 from dash-project/bug-620-tilepattern\n\nTilePattern: Fix coordinate <-> index conversion",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2019-08-02T13:08:30+00:00",
+    "url": "https://github.com/dash-project/dash/commit/5b1a1ec52a082fb0bcb620473ed0c49f37266b7a"
+  },
+  {
+    "sha": "7a57d24a948e4c8f4f9074aa3e3976a87b8019bc",
+    "message": "Merge branch 'development' into bug-620-tilepattern",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2019-08-01T21:24:44+00:00",
+    "url": "https://github.com/dash-project/dash/commit/7a57d24a948e4c8f4f9074aa3e3976a87b8019bc"
+  },
+  {
+    "sha": "f8c2e470cba69460830d1297d5d28ea87c7841a1",
+    "message": "optimized inner and outer stencil iterator",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2019-07-23T14:19:08+00:00",
+    "url": "https://github.com/dash-project/dash/commit/f8c2e470cba69460830d1297d5d28ea87c7841a1"
+  },
+  {
+    "sha": "854ddf556844ce32a1739a953430afce0c4c8f2b",
+    "message": "Don't make the context mandatory, leave it empty if not provided",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2019-07-22T15:37:49+00:00",
+    "url": "https://github.com/dash-project/dash/commit/854ddf556844ce32a1739a953430afce0c4c8f2b"
+  },
+  {
+    "sha": "85e20a7bdbf683191e3e19b04b18db2cd104fe1a",
+    "message": "Make context in DASH_LOG_* macros explicit",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2019-07-22T14:35:23+00:00",
+    "url": "https://github.com/dash-project/dash/commit/85e20a7bdbf683191e3e19b04b18db2cd104fe1a"
+  },
+  {
+    "sha": "d41cb35d69cae46144ee4bb5c5d12502011ec6e5",
+    "message": "Merge pull request #659 from dash-project/bug-656-copy\n\nRewrite dash::copy\r\n\r\nFixes #656 and #657",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2019-07-18T15:46:20+00:00",
+    "url": "https://github.com/dash-project/dash/commit/d41cb35d69cae46144ee4bb5c5d12502011ec6e5"
+  },
+  {
+    "sha": "909438cc4793496101c4696e89d26ad2b8b9a79d",
+    "message": "Merge branch 'development' into bug-656-copy",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2019-07-18T13:04:18+00:00",
+    "url": "https://github.com/dash-project/dash/commit/909438cc4793496101c4696e89d26ad2b8b9a79d"
+  },
+  {
+    "sha": "0cddb6792c42adde358553beca229d4c789d26ef",
+    "message": "Merge pull request #662 from dash-project/bug-661-teamlocality\n\nFix silent memory corruption in DART locality",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2019-07-18T11:55:49+00:00",
+    "url": "https://github.com/dash-project/dash/commit/0cddb6792c42adde358553beca229d4c789d26ef"
+  },
+  {
+    "sha": "f5788fbcb5f3c91bc4ca46c5cc9273f922585478",
+    "message": "Use _Static_assert in C11 and beyond",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2019-07-18T11:21:17+00:00",
+    "url": "https://github.com/dash-project/dash/commit/f5788fbcb5f3c91bc4ca46c5cc9273f922585478"
+  },
+  {
+    "sha": "4f8d9f91124abbc4d6e1b1fc835c70bd408da2f0",
+    "message": "Remove unnecessary barrier from locality_finalize",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2019-07-18T09:57:54+00:00",
+    "url": "https://github.com/dash-project/dash/commit/4f8d9f91124abbc4d6e1b1fc835c70bd408da2f0"
+  },
+  {
+    "sha": "596f5244a159c796d0ed956557912bc9377f930c",
+    "message": "Allocate enough space in locality to handle all possible teams",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2019-07-18T09:57:01+00:00",
+    "url": "https://github.com/dash-project/dash/commit/596f5244a159c796d0ed956557912bc9377f930c"
+  },
+  {
+    "sha": "445d598290af6a20294fefbd32bf4fc73079de83",
+    "message": "Copy: Swap order of arguments for DASH_ASSERT_RETURNS",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2019-07-18T07:14:50+00:00",
+    "url": "https://github.com/dash-project/dash/commit/445d598290af6a20294fefbd32bf4fc73079de83"
+  },
+  {
+    "sha": "b4349014cb5a0883c31237c3b70039727bdd40ad",
+    "message": "Copy: Use dart_flush_[local_]all",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2019-07-16T15:11:49+00:00",
+    "url": "https://github.com/dash-project/dash/commit/b4349014cb5a0883c31237c3b70039727bdd40ad"
+  },
+  {
+    "sha": "6bac80dafa4f194e3c0d2080f62daec715f27e13",
+    "message": "Make handle-less copy the default",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2019-07-16T13:29:33+00:00",
+    "url": "https://github.com/dash-project/dash/commit/6bac80dafa4f194e3c0d2080f62daec715f27e13"
+  },
+  {
+    "sha": "cc66a80d39b7bd171933a1d5bfddc5a9e13e09cf",
+    "message": "Add async copy benchmark",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2019-07-16T13:22:15+00:00",
+    "url": "https://github.com/dash-project/dash/commit/cc66a80d39b7bd171933a1d5bfddc5a9e13e09cf"
+  },
+  {
+    "sha": "e20557e6a729d344e30a9f25396c5a5bb371c74f",
+    "message": "Fixes to copy benchmark",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2019-07-16T13:10:42+00:00",
+    "url": "https://github.com/dash-project/dash/commit/e20557e6a729d344e30a9f25396c5a5bb371c74f"
+  },
+  {
+    "sha": "7dfabdcc77777a72d56326a74e42934e12402c6f",
+    "message": "Add copy benchmark",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2019-07-16T12:26:07+00:00",
+    "url": "https://github.com/dash-project/dash/commit/7dfabdcc77777a72d56326a74e42934e12402c6f"
+  },
+  {
+    "sha": "57f51e428f15834e175dd861c0260e4e79a04e1e",
+    "message": "Copy: Control selection of handles through template arg",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2019-07-16T12:25:50+00:00",
+    "url": "https://github.com/dash-project/dash/commit/57f51e428f15834e175dd861c0260e4e79a04e1e"
+  },
+  {
+    "sha": "e83a08581f5b582f0824ddc449dd8547367b0899",
+    "message": "replaced RegionIter with GlobViewIter -> reduced code redundancy",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2019-07-16T10:46:12+00:00",
+    "url": "https://github.com/dash-project/dash/commit/e83a08581f5b582f0824ddc449dd8547367b0899"
+  },
+  {
+    "sha": "fe46973f33ec63cb87f88797db2e5f4f3c42fd59",
+    "message": "fixed move constructor and move and copy assignment operator",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2019-07-16T10:45:24+00:00",
+    "url": "https://github.com/dash-project/dash/commit/fe46973f33ec63cb87f88797db2e5f4f3c42fd59"
+  },
+  {
+    "sha": "d91bcae86763ac07455b2de9504e0ff949183ffa",
+    "message": "Correctly handle input and output types, make sure they are compatible",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2019-07-16T09:31:53+00:00",
+    "url": "https://github.com/dash-project/dash/commit/d91bcae86763ac07455b2de9504e0ff949183ffa"
+  },
+  {
+    "sha": "62b2353a117cf999d816622c01fbdf224ebdf70b",
+    "message": "Copy: Remove unnecessary const casts",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2019-07-15T08:51:11+00:00",
+    "url": "https://github.com/dash-project/dash/commit/62b2353a117cf999d816622c01fbdf224ebdf70b"
+  },
+  {
+    "sha": "b8a749717039023455b66e4f6e253f5aebbccdec",
+    "message": "Copy: constify local_copy_chunk",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2019-07-15T08:20:24+00:00",
+    "url": "https://github.com/dash-project/dash/commit/b8a749717039023455b66e4f6e253f5aebbccdec"
+  },
+  {
+    "sha": "732380cb3a9e2c3fcc6d0cd401567cc0914c0b02",
+    "message": "Copy: Allow the use of handle-less put/get in dash::copy",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2019-07-15T08:07:11+00:00",
+    "url": "https://github.com/dash-project/dash/commit/732380cb3a9e2c3fcc6d0cd401567cc0914c0b02"
+  },
+  {
+    "sha": "21bc1037a3fd226dcc1bc7278231a8dbcfb83493",
+    "message": "Copy: cleanup to address review comments",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2019-07-15T07:49:28+00:00",
+    "url": "https://github.com/dash-project/dash/commit/21bc1037a3fd226dcc1bc7278231a8dbcfb83493"
+  },
+  {
+    "sha": "181e524b8f06afe7a27e919a70b7299021867715",
+    "message": "Copy: Postpone handling of local transfers if they exceed pagesize",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2019-07-15T07:47:56+00:00",
+    "url": "https://github.com/dash-project/dash/commit/181e524b8f06afe7a27e919a70b7299021867715"
+  },
+  {
+    "sha": "50f03b940eec8db18801857917317c7368a35084",
+    "message": "Copy: use std::copy instead of std::memcpy",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2019-07-15T07:44:31+00:00",
+    "url": "https://github.com/dash-project/dash/commit/50f03b940eec8db18801857917317c7368a35084"
+  },
+  {
+    "sha": "67a3636ce67cbffa6d92aeed7f51962ac4e7f2e5",
+    "message": "Remove has_view label from GlobPtr",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2019-07-13T10:51:40+00:00",
+    "url": "https://github.com/dash-project/dash/commit/67a3636ce67cbffa6d92aeed7f51962ac4e7f2e5"
+  },
+  {
+    "sha": "cd7e5f1f7331bebaf2ab416ff66d860d9ccc17c2",
+    "message": "Use viewspec on all patterns, no need for overload using has_view",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2019-07-13T10:49:01+00:00",
+    "url": "https://github.com/dash-project/dash/commit/cd7e5f1f7331bebaf2ab416ff66d860d9ccc17c2"
+  },
+  {
+    "sha": "eca3d8f1f45639b6e923ede385300774f426822b",
+    "message": "Add scale-down test-case provided by @bertwesarg",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2019-07-13T09:37:16+00:00",
+    "url": "https://github.com/dash-project/dash/commit/eca3d8f1f45639b6e923ede385300774f426822b"
+  },
+  {
+    "sha": "b7be5be10b120f3ad2b857a6cb3318a0193eaa70",
+    "message": "Directly copy a chunk if it is the only chunk to process",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2019-07-12T17:36:38+00:00",
+    "url": "https://github.com/dash-project/dash/commit/b7be5be10b120f3ad2b857a6cb3318a0193eaa70"
+  },
+  {
+    "sha": "6bf4a92af3583ad9002f5320c32a075613e916d4",
+    "message": "dash::copy: defer copying of local chunks until all remote transfers are kicked off",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2019-07-12T17:32:29+00:00",
+    "url": "https://github.com/dash-project/dash/commit/6bf4a92af3583ad9002f5320c32a075613e916d4"
+  },
+  {
+    "sha": "d14b2600fa8ea9823af3afccfef70632c3a12fe3",
+    "message": "Small fixes to ContiguousRange",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2019-07-12T17:30:57+00:00",
+    "url": "https://github.com/dash-project/dash/commit/d14b2600fa8ea9823af3afccfef70632c3a12fe3"
+  },
+  {
+    "sha": "663183c2a3fc86eea6392f0ceac82f9358147d83",
+    "message": "Add copy tests for full global <-> local",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2019-07-12T17:30:27+00:00",
+    "url": "https://github.com/dash-project/dash/commit/663183c2a3fc86eea6392f0ceac82f9358147d83"
+  },
+  {
+    "sha": "f0d5939e341f220daf8deae60da6f8b2aa3e8912",
+    "message": "Fix GlobViewIter operator<<",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2019-07-12T17:29:55+00:00",
+    "url": "https://github.com/dash-project/dash/commit/f0d5939e341f220daf8deae60da6f8b2aa3e8912"
+  },
+  {
+    "sha": "4538066eb8b2a696f9d1195745703febf076acd8",
+    "message": "Revamp dash::copy to respect iteration space, fix local-to-global copy",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2019-07-12T13:47:27+00:00",
+    "url": "https://github.com/dash-project/dash/commit/4538066eb8b2a696f9d1195745703febf076acd8"
+  },
+  {
+    "sha": "6c97ae3ab10b2aba35ab5d4a016f2eb0d0338d02",
+    "message": "Fix erroneous nullptr guard in dash::internal::increment",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2019-07-12T13:38:59+00:00",
+    "url": "https://github.com/dash-project/dash/commit/6c97ae3ab10b2aba35ab5d4a016f2eb0d0338d02"
+  },
+  {
+    "sha": "9235f037033e46bc0ba338af1f57507b179d8e4b",
+    "message": "Add size_type member to Glob*Iter, forwarded from pattern",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2019-07-12T13:38:14+00:00",
+    "url": "https://github.com/dash-project/dash/commit/9235f037033e46bc0ba338af1f57507b179d8e4b"
+  },
+  {
+    "sha": "4c13bf1b2a5f83b05808b19d79355da72325d2f8",
+    "message": "Add has_view member to GlobPtr",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2019-07-12T13:37:46+00:00",
+    "url": "https://github.com/dash-project/dash/commit/4c13bf1b2a5f83b05808b19d79355da72325d2f8"
+  },
+  {
+    "sha": "8a847a3a237ee282577defc31548993754939c19",
+    "message": "replaced volatile based busy waiting with dart_get and minor code optimizations",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2019-07-12T11:51:48+00:00",
+    "url": "https://github.com/dash-project/dash/commit/8a847a3a237ee282577defc31548993754939c19"
+  },
+  {
+    "sha": "bf5e77d6015e750f1202d457ef8c55029bb528bc",
+    "message": "Merge pull request #654 from dash-project/fix-calling-dash-size\n\nTeamSpec: `size()` calls `dash::size()` not `CartesianIndexSpace::size()`",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2019-07-10T12:37:54+00:00",
+    "url": "https://github.com/dash-project/dash/commit/bf5e77d6015e750f1202d457ef8c55029bb528bc"
+  },
+  {
+    "sha": "289004e7e740ddad81f3282e9be731a4a70df454",
+    "message": "added missing regions to _signal_handles",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2019-07-10T11:49:11+00:00",
+    "url": "https://github.com/dash-project/dash/commit/289004e7e740ddad81f3282e9be731a4a70df454"
+  },
+  {
+    "sha": "b59a826b53ff4e942cba9a56a2385ec1ddc8b2ed",
+    "message": "fixed region Region output, added signal for non packed but used halo regions",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2019-07-10T11:35:13+00:00",
+    "url": "https://github.com/dash-project/dash/commit/b59a826b53ff4e942cba9a56a2385ec1ddc8b2ed"
+  },
+  {
+    "sha": "87b05b44328043c7854af91ae6674d3917c9d7c0",
+    "message": "TeamSpec: `size()` calls `dash::size()` not `CartesianIndexSpace::size()`",
+    "author": "bertwesarg",
+    "committer": "bertwesarg",
+    "date": "2019-07-10T11:32:25+00:00",
+    "url": "https://github.com/dash-project/dash/commit/87b05b44328043c7854af91ae6674d3917c9d7c0"
+  },
+  {
+    "sha": "9c01036c192366e55ceb4990c999de53ce9715d7",
+    "message": "fixed RegionIterator operator* and method dart_gptr(); some fixes packed transfer",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2019-07-05T11:02:44+00:00",
+    "url": "https://github.com/dash-project/dash/commit/9c01036c192366e55ceb4990c999de53ce9715d7"
+  },
+  {
+    "sha": "812a547542b79bdc910d0a823d5594d615386e09",
+    "message": "Merge branch 'development' of https://github.com/dash-project/dash into feat-halo",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2019-07-05T10:35:08+00:00",
+    "url": "https://github.com/dash-project/dash/commit/812a547542b79bdc910d0a823d5594d615386e09"
+  },
+  {
+    "sha": "c85bbdc697f061b3f2be8abb8f9c8d8e26b4e7bf",
+    "message": "Merge pull request #652 from dash-project/bug-dartmpi-unifiedmem\n\nFix invocation of MPI_Win_get_attr",
+    "author": "dhinf",
+    "committer": "web-flow",
+    "date": "2019-07-03T12:52:31+00:00",
+    "url": "https://github.com/dash-project/dash/commit/c85bbdc697f061b3f2be8abb8f9c8d8e26b4e7bf"
+  },
+  {
+    "sha": "29b5038f6e770651cbb56c20b1e56ceebc49d58f",
+    "message": "Fix invocation of MPI_Win_get_attr",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2019-07-03T11:59:48+00:00",
+    "url": "https://github.com/dash-project/dash/commit/29b5038f6e770651cbb56c20b1e56ceebc49d58f"
+  },
+  {
+    "sha": "01c487a13003fe876188cd5c1aaffa23813f1e5b",
+    "message": "Merge pull request #650 from bertwesarg/avoid-uninit-variable\n\nlocality: Avoid `Conditional jump or move depends on uninitialised value`",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2019-07-03T11:50:25+00:00",
+    "url": "https://github.com/dash-project/dash/commit/01c487a13003fe876188cd5c1aaffa23813f1e5b"
+  },
+  {
+    "sha": "6bf2531baa6a620fc7e7f253e16e21d8dca33370",
+    "message": "Now halos are packed and transfered.",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2019-07-02T11:44:40+00:00",
+    "url": "https://github.com/dash-project/dash/commit/6bf2531baa6a620fc7e7f253e16e21d8dca33370"
+  },
+  {
+    "sha": "fdd47a1c1be5ac9ed27d33cb89ae50cb70a59d2e",
+    "message": "added mapped boundary regions to support region wise boundary iterator",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2019-06-20T14:35:26+00:00",
+    "url": "https://github.com/dash-project/dash/commit/fdd47a1c1be5ac9ed27d33cb89ae50cb70a59d2e"
+  },
+  {
+    "sha": "a0183d5996592a4b356bd38484577da73250632a",
+    "message": "now region border indicator uses a boolean for pre and post center area",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2019-06-13T14:14:28+00:00",
+    "url": "https://github.com/dash-project/dash/commit/a0183d5996592a4b356bd38484577da73250632a"
+  },
+  {
+    "sha": "142a78a5e269b96d0254f53bc60fd829aff8f130",
+    "message": "added boundary region dependency check for bordering halo regions",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2019-06-07T12:02:51+00:00",
+    "url": "https://github.com/dash-project/dash/commit/142a78a5e269b96d0254f53bc60fd829aff8f130"
+  },
+  {
+    "sha": "8146358f69c3f1ac19aca0c2eb3fb439a4b99849",
+    "message": "locality: Avoid `Conditional jump or move depends on uninitialised value`\n\n```\nConditional jump or move depends on uninitialised value(s)\n   at 0x145430: dart__base__locality__domain__destruct (domain_locality.c:132)\n   by 0x14850C: dart__base__locality__delete (locality.c:227)\n   by 0x148621: dart__base__locality__finalize (locality.c:85)\n   by 0x1410D7: dart__mpi__locality_finalize (dart_locality_priv.c:37)\n   by 0x140AA6: dart_exit (dart_initialization.c:292)\n   by 0x13089A: dash::finalize() (Init.cc:96)\n Uninitialised value was created by a heap allocation\n   at 0x4C2FB0F: malloc (vg_replace_malloc.c:299)\n   by 0x148375: dart__base__locality__create (locality.c:135)\n   by 0x141097: dart__mpi__locality_init (dart_locality_priv.c:22)\n   by 0x1408A5: do_init (dart_initialization.c:205)\n   by 0x140902: dart_init (dart_initialization.c:235)\n   by 0x13036E: dash::init(int*, char***) (Init.cc:49)\n```",
+    "author": "bertwesarg",
+    "committer": "bertwesarg",
+    "date": "2019-06-07T11:26:06+00:00",
+    "url": "https://github.com/dash-project/dash/commit/8146358f69c3f1ac19aca0c2eb3fb439a4b99849"
+  },
+  {
+    "sha": "de705d2db15fdcc16437e0b153c9d4dfc657a8d1",
+    "message": "fixed update in inner stencil operator",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2019-06-05T14:20:15+00:00",
+    "url": "https://github.com/dash-project/dash/commit/de705d2db15fdcc16437e0b153c9d4dfc657a8d1"
+  },
+  {
+    "sha": "56092472d3b0dc22781a588ced487eaedc4967f0",
+    "message": "removed reference when returning coords",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2019-06-05T14:19:38+00:00",
+    "url": "https://github.com/dash-project/dash/commit/56092472d3b0dc22781a588ced487eaedc4967f0"
+  },
+  {
+    "sha": "1fec0d76248554777388f39742d2041cb0e7782d",
+    "message": "enables assignment operator for StencilIterator",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2019-06-05T09:05:17+00:00",
+    "url": "https://github.com/dash-project/dash/commit/1fec0d76248554777388f39742d2041cb0e7782d"
+  },
+  {
+    "sha": "56882feb3274c45a621e514afe2bbb5fff5bc2d6",
+    "message": "fixed update function of inner stencil operator for 2D specialization; added update function for blocking",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2019-06-05T09:04:21+00:00",
+    "url": "https://github.com/dash-project/dash/commit/56882feb3274c45a621e514afe2bbb5fff5bc2d6"
+  },
+  {
+    "sha": "114ade3f377dd35723cd5f0480a262614209d52a",
+    "message": "name change in RegionCoords: MaxIndex is NumRegionsMax now",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2019-06-05T09:02:51+00:00",
+    "url": "https://github.com/dash-project/dash/commit/114ade3f377dd35723cd5f0480a262614209d52a"
+  },
+  {
+    "sha": "dd9636f13842d7ea6813d07071e57134917e67ad",
+    "message": "Implement ShiftTilePattern::coords without using _memory_layout",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2019-05-17T09:45:53+00:00",
+    "url": "https://github.com/dash-project/dash/commit/dd9636f13842d7ea6813d07071e57134917e67ad"
+  },
+  {
+    "sha": "c59673e93633fa4899498c7e0a242b3479d74db2",
+    "message": "TilePattern: use global_at instead of _memory_layout.at everywhere",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2019-05-16T15:20:01+00:00",
+    "url": "https://github.com/dash-project/dash/commit/c59673e93633fa4899498c7e0a242b3479d74db2"
+  },
+  {
+    "sha": "aac47344e7473ba9bec469654bf6dfc2ac4dd103",
+    "message": "Fix erroneous dimension in viewspec offset",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2019-05-16T14:39:18+00:00",
+    "url": "https://github.com/dash-project/dash/commit/aac47344e7473ba9bec469654bf6dfc2ac4dd103"
+  },
+  {
+    "sha": "96f5159fd95e2a6166e6551e4ab300b43df496cc",
+    "message": "Get global index in Halo.h, not local",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2019-05-16T14:38:50+00:00",
+    "url": "https://github.com/dash-project/dash/commit/96f5159fd95e2a6166e6551e4ab300b43df496cc"
+  },
+  {
+    "sha": "f52ce5b5a62f8f9e432c010d9b2bd498986419f3",
+    "message": "Fix erroneous variable name introduced earlier",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2019-05-16T13:05:59+00:00",
+    "url": "https://github.com/dash-project/dash/commit/f52ce5b5a62f8f9e432c010d9b2bd498986419f3"
+  },
+  {
+    "sha": "46fc2338c613e414f13ca055bd9d73c9cce6c074",
+    "message": "Add test for 4D TilePattern",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2019-05-16T12:53:17+00:00",
+    "url": "https://github.com/dash-project/dash/commit/46fc2338c613e414f13ca055bd9d73c9cce6c074"
+  },
+  {
+    "sha": "eaf123406abb68043871411a48ba5a3fee62a58f",
+    "message": "Sweep through patterns fixing viewspec usage",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2019-05-16T12:52:56+00:00",
+    "url": "https://github.com/dash-project/dash/commit/eaf123406abb68043871411a48ba5a3fee62a58f"
+  },
+  {
+    "sha": "d4e73ac7902cb46d2543e65cb0327ff80ce537c5",
+    "message": "Pattern concept: do not expose [local_]memory_layout and add missing coords() member",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2019-05-16T12:52:01+00:00",
+    "url": "https://github.com/dash-project/dash/commit/d4e73ac7902cb46d2543e65cb0327ff80ce537c5"
+  },
+  {
+    "sha": "009ffd43f9b2ad90e159fab88e84beeb16b55a37",
+    "message": "TilePattern: properly implement coords() member function",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2019-05-16T12:34:59+00:00",
+    "url": "https://github.com/dash-project/dash/commit/009ffd43f9b2ad90e159fab88e84beeb16b55a37"
+  },
+  {
+    "sha": "472b6297e8381bcf1385828c1c946a255c97bf15",
+    "message": "CartesianIndexSpace: throw exception if not implemented",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2019-05-16T12:27:50+00:00",
+    "url": "https://github.com/dash-project/dash/commit/472b6297e8381bcf1385828c1c946a255c97bf15"
+  },
+  {
+    "sha": "fb201484d7914bddddb2d10739e4424a1ba30961",
+    "message": "Merge pull request #644 from dash-project/feat-dart-mpi-unified\n\nImprovements to DART-MPI",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2019-05-07T09:11:41+00:00",
+    "url": "https://github.com/dash-project/dash/commit/fb201484d7914bddddb2d10739e4424a1ba30961"
+  },
+  {
+    "sha": "8df38013f21c73d928be3e8d179ea25c1f5adec0",
+    "message": "Merge branch 'development' into feat-dart-mpi-unified",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2019-05-02T16:02:20+00:00",
+    "url": "https://github.com/dash-project/dash/commit/8df38013f21c73d928be3e8d179ea25c1f5adec0"
+  },
+  {
+    "sha": "23cb4a7ab1fe8ea0f3943e0b43e091976c37356c",
+    "message": "Merge pull request #645 from bertwesarg/revise-factorize\n\nRevise math::factorize()",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2019-05-02T15:07:16+00:00",
+    "url": "https://github.com/dash-project/dash/commit/23cb4a7ab1fe8ea0f3943e0b43e091976c37356c"
+  },
+  {
+    "sha": "4e0d0f60ef6f3acbfccc40ab89ee22cb074414b7",
+    "message": "math::factorize: Add type and value checks",
+    "author": "bertwesarg",
+    "committer": "bertwesarg",
+    "date": "2019-05-01T19:43:00+00:00",
+    "url": "https://github.com/dash-project/dash/commit/4e0d0f60ef6f3acbfccc40ab89ee22cb074414b7"
+  },
+  {
+    "sha": "e88adae7615adf1276ae27ef62b8326a0ac3d912",
+    "message": "math::factorize: Avoid sqrt and use n for the upper bound",
+    "author": "bertwesarg",
+    "committer": "bertwesarg",
+    "date": "2019-04-30T10:14:54+00:00",
+    "url": "https://github.com/dash-project/dash/commit/e88adae7615adf1276ae27ef62b8326a0ac3d912"
+  },
+  {
+    "sha": "9e016279f80cca9b1eeb3c731571920aa2303583",
+    "message": "math::factorize: Drop special case for 2",
+    "author": "bertwesarg",
+    "committer": "bertwesarg",
+    "date": "2019-04-30T09:04:10+00:00",
+    "url": "https://github.com/dash-project/dash/commit/9e016279f80cca9b1eeb3c731571920aa2303583"
+  },
+  {
+    "sha": "c7cd2328fa0d32d1a335bcd09e611303a4381b6f",
+    "message": "math::factorize: Avoid condition in loops",
+    "author": "bertwesarg",
+    "committer": "bertwesarg",
+    "date": "2019-04-30T09:02:03+00:00",
+    "url": "https://github.com/dash-project/dash/commit/c7cd2328fa0d32d1a335bcd09e611303a4381b6f"
+  },
+  {
+    "sha": "18492014af18b95d9068b09bf1d40c34facf8636",
+    "message": "math::factors: Reuse math::factorize()",
+    "author": "bertwesarg",
+    "committer": "bertwesarg",
+    "date": "2019-04-30T08:54:27+00:00",
+    "url": "https://github.com/dash-project/dash/commit/18492014af18b95d9068b09bf1d40c34facf8636"
+  },
+  {
+    "sha": "7afe6a1355d687facd3d67fe1a6331c5a182ff7c",
+    "message": "doc: 4 is not prime",
+    "author": "bertwesarg",
+    "committer": "bertwesarg",
+    "date": "2019-04-30T08:52:46+00:00",
+    "url": "https://github.com/dash-project/dash/commit/7afe6a1355d687facd3d67fe1a6331c5a182ff7c"
+  },
+  {
+    "sha": "92ecfd6ba5e415b3335832332d1ca69de7d0bdd2",
+    "message": "test: Use descriptive names in the `EQAsserter` class\n\nBefore:\n\n```\nExpected equality of these values:\n  _e\n    Which is: 10\n  _a\n    Which is: 0\n```\n\nAfter:\n\n```\nExpected equality of these values:\n  expected\n    Which is: 10\n  actual\n    Which is: 0\n```",
+    "author": "bertwesarg",
+    "committer": "bertwesarg",
+    "date": "2019-04-30T12:31:30+00:00",
+    "url": "https://github.com/dash-project/dash/commit/92ecfd6ba5e415b3335832332d1ca69de7d0bdd2"
+  },
+  {
+    "sha": "6cfcd80f9fb2989a362cff5cc37b1f5e8f97ed3d",
+    "message": "gtest: Link against full external gtest library by path instead of by name",
+    "author": "bertwesarg",
+    "committer": "bertwesarg",
+    "date": "2019-04-30T12:19:44+00:00",
+    "url": "https://github.com/dash-project/dash/commit/6cfcd80f9fb2989a362cff5cc37b1f5e8f97ed3d"
+  },
+  {
+    "sha": "dfd188011f39a254936df195144863e4f28ccd80",
+    "message": "test: Drop unused GTest forward declarations",
+    "author": "bertwesarg",
+    "committer": "bertwesarg",
+    "date": "2019-04-30T12:19:13+00:00",
+    "url": "https://github.com/dash-project/dash/commit/dfd188011f39a254936df195144863e4f28ccd80"
+  },
+  {
+    "sha": "ba5d99f7c456c1384fd007a96e4b7d0b9d93ca65",
+    "message": "Merge pull request #646 from dash-project/bug-globiter-empty\n\nGlobIter: fix edge-case of empty container",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2019-04-30T20:03:57+00:00",
+    "url": "https://github.com/dash-project/dash/commit/ba5d99f7c456c1384fd007a96e4b7d0b9d93ca65"
+  },
+  {
+    "sha": "394b2b7ac376331bb21c050e88780c064e8a9b7b",
+    "message": "Merge branch 'development' into feat-dart-mpi-unified",
+    "author": "dhinf",
+    "committer": "web-flow",
+    "date": "2019-04-30T13:31:23+00:00",
+    "url": "https://github.com/dash-project/dash/commit/394b2b7ac376331bb21c050e88780c064e8a9b7b"
+  },
+  {
+    "sha": "67c4fe1dcd87f0f5c9d8f586569d990cb87a8f7d",
+    "message": "GlobIter: fix edge-case of empty container",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2019-04-30T12:58:25+00:00",
+    "url": "https://github.com/dash-project/dash/commit/67c4fe1dcd87f0f5c9d8f586569d990cb87a8f7d"
+  },
+  {
+    "sha": "44fcdc41e3beb224872671dbf3297ee6145e0f21",
+    "message": "Merge branch 'feat-dart-mpi-unified' of github.com:dash-project/dash into feat-dart-mpi-unified",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2019-04-30T12:51:41+00:00",
+    "url": "https://github.com/dash-project/dash/commit/44fcdc41e3beb224872671dbf3297ee6145e0f21"
+  },
+  {
+    "sha": "8b4009274eaa02db15c83ced70814105349b393b",
+    "message": "Harmonize check for types and bail out as early as possible.",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2019-04-30T12:51:24+00:00",
+    "url": "https://github.com/dash-project/dash/commit/8b4009274eaa02db15c83ced70814105349b393b"
+  },
+  {
+    "sha": "61533d4eb8f2971629378b99a39c1a3e7630986d",
+    "message": "Merge pull request #643 from dash-project/bug-517-unorderedmap\n\nFix UnorderedMap deallocation",
+    "author": "dhinf",
+    "committer": "web-flow",
+    "date": "2019-04-30T10:28:19+00:00",
+    "url": "https://github.com/dash-project/dash/commit/61533d4eb8f2971629378b99a39c1a3e7630986d"
+  },
+  {
+    "sha": "5f602177da1353c678c2b2421662048600b93e8d",
+    "message": "Merge branch 'development' into feat-dart-mpi-unified",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2019-04-30T10:07:28+00:00",
+    "url": "https://github.com/dash-project/dash/commit/5f602177da1353c678c2b2421662048600b93e8d"
+  },
+  {
+    "sha": "2e38db07d77e19c344c05cf354d2d4cebfaac687",
+    "message": "Purge all references to ENABLE_UNIFIED_MEMORY_MODEL",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2019-04-30T09:21:06+00:00",
+    "url": "https://github.com/dash-project/dash/commit/2e38db07d77e19c344c05cf354d2d4cebfaac687"
+  },
+  {
+    "sha": "2606428ec920e01c70cbe5b4f09fbd4db27c22cd",
+    "message": "Parse value of DART_LOG_LEVEL case insensitive",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2019-04-30T09:13:30+00:00",
+    "url": "https://github.com/dash-project/dash/commit/2606428ec920e01c70cbe5b4f09fbd4db27c22cd"
+  },
+  {
+    "sha": "f5cdf7317aea1d5356a5a36ba186244aae96b665",
+    "message": "Pass MPI_MODE_NOCHECK to MPI_Win_allocate",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2019-04-30T09:12:48+00:00",
+    "url": "https://github.com/dash-project/dash/commit/f5cdf7317aea1d5356a5a36ba186244aae96b665"
+  },
+  {
+    "sha": "91e45400a124c84011836e66c843ae9489d7591c",
+    "message": "Use MPI_Win_allocate for pre-allocated memory if shared memory is disabled",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2019-04-30T09:11:39+00:00",
+    "url": "https://github.com/dash-project/dash/commit/91e45400a124c84011836e66c843ae9489d7591c"
+  },
+  {
+    "sha": "716500af18ad4ac7f616dd0803946256224a97c0",
+    "message": "Use same_size/same_disp_unit where possible",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2019-04-30T09:10:53+00:00",
+    "url": "https://github.com/dash-project/dash/commit/716500af18ad4ac7f616dd0803946256224a97c0"
+  },
+  {
+    "sha": "0823a068f579bca5b039ccb3b1212a986deeeb79",
+    "message": "DART-MPI: check for MPI_WIN_UNIFIED and call MPI_WIN_SYNC only if necessary",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2019-04-30T08:12:23+00:00",
+    "url": "https://github.com/dash-project/dash/commit/0823a068f579bca5b039ccb3b1212a986deeeb79"
+  },
+  {
+    "sha": "ecd3e2e3c846f7529e3b0905c6ca3ff36d4736e1",
+    "message": "Merge branch 'development' into bug-517-unorderedmap",
+    "author": "dhinf",
+    "committer": "web-flow",
+    "date": "2019-04-30T07:19:54+00:00",
+    "url": "https://github.com/dash-project/dash/commit/ecd3e2e3c846f7529e3b0905c6ca3ff36d4736e1"
+  },
+  {
+    "sha": "9b8b87c38455ef8b7dd6089111280a85a87d3122",
+    "message": "Merge pull request #641 from dash-project/bug-dart-locality-unitnodes\n\nCorrectly determine the number of units per node",
+    "author": "dhinf",
+    "committer": "web-flow",
+    "date": "2019-04-30T07:19:26+00:00",
+    "url": "https://github.com/dash-project/dash/commit/9b8b87c38455ef8b7dd6089111280a85a87d3122"
+  },
+  {
+    "sha": "ad5d0430c386e25fb735fbf387d318c30447d6f5",
+    "message": "Add declaration tests for Matrix and UnorderedMap",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2019-04-30T06:36:56+00:00",
+    "url": "https://github.com/dash-project/dash/commit/ad5d0430c386e25fb735fbf387d318c30447d6f5"
+  },
+  {
+    "sha": "20b8e6c8dc145c4e32b7791442ded54f83a5a863",
+    "message": "UnorderedMap: Do not use other DASH containers during deallocation",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2019-04-30T06:36:30+00:00",
+    "url": "https://github.com/dash-project/dash/commit/20b8e6c8dc145c4e32b7791442ded54f83a5a863"
+  },
+  {
+    "sha": "c7eda0f47f5264d18292c84c1f25db3f93dcefac",
+    "message": "DART host topology: don't strncpy overlapping strings",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2019-04-12T11:36:48+00:00",
+    "url": "https://github.com/dash-project/dash/commit/c7eda0f47f5264d18292c84c1f25db3f93dcefac"
+  },
+  {
+    "sha": "f31daad21bf5abe8b39d095f4aacd6af8d059198",
+    "message": "DART host topology: correctly determine max number of units per node",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2019-04-12T11:36:02+00:00",
+    "url": "https://github.com/dash-project/dash/commit/f31daad21bf5abe8b39d095f4aacd6af8d059198"
+  },
+  {
+    "sha": "0187c52bdecf4db75f3f97ba8cc862dbecf7a0c7",
+    "message": "Merge pull request #640 from bertwesarg/fix-pragma-error\n\nDo not use `#pragma error`",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2019-03-29T09:31:43+00:00",
+    "url": "https://github.com/dash-project/dash/commit/0187c52bdecf4db75f3f97ba8cc862dbecf7a0c7"
+  },
+  {
+    "sha": "1436524f29b169a77ceff7319c66c075ddef8339",
+    "message": "Do not use `#pragma error`\n\n`#error` is standardized.",
+    "author": "bertwesarg",
+    "committer": "bertwesarg",
+    "date": "2019-03-29T08:07:17+00:00",
+    "url": "https://github.com/dash-project/dash/commit/1436524f29b169a77ceff7319c66c075ddef8339"
+  },
+  {
+    "sha": "60c8f737d60a030f0cbe2e41b15ea174a3e97789",
+    "message": "Merge pull request #629 from dash-project/bug-dash-team-dealloc\n\nFIX: Remove team dealloc functions in move assignment and construction",
+    "author": null,
+    "committer": "web-flow",
+    "date": "2019-03-27T10:35:05+00:00",
+    "url": "https://github.com/dash-project/dash/commit/60c8f737d60a030f0cbe2e41b15ea174a3e97789"
+  },
+  {
+    "sha": "888c9e8f4982b756b04d6d9a0c1a4aa8cad96228",
+    "message": "minor fix in Matrix iterator",
+    "author": null,
+    "committer": null,
+    "date": "2019-02-26T15:07:25+00:00",
+    "url": "https://github.com/dash-project/dash/commit/888c9e8f4982b756b04d6d9a0c1a4aa8cad96228"
+  },
+  {
+    "sha": "cfe1cac9f4b1b71da1e453c1fa9dbe6d503e6867",
+    "message": "rename comment",
+    "author": null,
+    "committer": null,
+    "date": "2019-02-26T14:58:02+00:00",
+    "url": "https://github.com/dash-project/dash/commit/cfe1cac9f4b1b71da1e453c1fa9dbe6d503e6867"
+  },
+  {
+    "sha": "28c49be90dbac7240e47e7eb590ab5a0bec61e7c",
+    "message": "modernize and simplify GlobIter; remove broken code",
+    "author": null,
+    "committer": null,
+    "date": "2019-02-26T14:54:01+00:00",
+    "url": "https://github.com/dash-project/dash/commit/28c49be90dbac7240e47e7eb590ab5a0bec61e7c"
+  },
+  {
+    "sha": "baec6274a4272ff91a95a400969b056816adad54",
+    "message": "constexprify all the things",
+    "author": null,
+    "committer": null,
+    "date": "2019-02-26T10:46:41+00:00",
+    "url": "https://github.com/dash-project/dash/commit/baec6274a4272ff91a95a400969b056816adad54"
+  },
+  {
+    "sha": "58976cb79149a7e2d33aa29fa56b49a4eb95bc56",
+    "message": "remove debug code",
+    "author": null,
+    "committer": null,
+    "date": "2019-02-25T10:21:27+00:00",
+    "url": "https://github.com/dash-project/dash/commit/58976cb79149a7e2d33aa29fa56b49a4eb95bc56"
+  },
+  {
+    "sha": "d8985212f4e822bae7012e35b1d0e70fb5182f33",
+    "message": "fix handling of local position",
+    "author": null,
+    "committer": null,
+    "date": "2019-02-25T10:20:03+00:00",
+    "url": "https://github.com/dash-project/dash/commit/d8985212f4e822bae7012e35b1d0e70fb5182f33"
+  },
+  {
+    "sha": "094f4ad9882b9ef0f10257b63d8f4877e387afa5",
+    "message": "more simpler code",
+    "author": null,
+    "committer": null,
+    "date": "2019-02-25T08:03:40+00:00",
+    "url": "https://github.com/dash-project/dash/commit/094f4ad9882b9ef0f10257b63d8f4877e387afa5"
+  },
+  {
+    "sha": "1b04154260651d58998cd5e8d82de81340f00f0d",
+    "message": "fix GlobIter semantics. Remove non-sense code.",
+    "author": null,
+    "committer": null,
+    "date": "2019-02-25T07:40:42+00:00",
+    "url": "https://github.com/dash-project/dash/commit/1b04154260651d58998cd5e8d82de81340f00f0d"
+  },
+  {
+    "sha": "9ec8b1fcfad731822c6aaca3c9e874f3c2b9c994",
+    "message": "fix typo in comment",
+    "author": null,
+    "committer": null,
+    "date": "2019-02-24T17:54:04+00:00",
+    "url": "https://github.com/dash-project/dash/commit/9ec8b1fcfad731822c6aaca3c9e874f3c2b9c994"
+  },
+  {
+    "sha": "795acd22cfd874bcfcc1293a375de60db4a917e8",
+    "message": "remove duplicate code",
+    "author": null,
+    "committer": null,
+    "date": "2019-02-24T17:51:04+00:00",
+    "url": "https://github.com/dash-project/dash/commit/795acd22cfd874bcfcc1293a375de60db4a917e8"
+  },
+  {
+    "sha": "547dc99e0a47ff842b44b6640d9224142cad727a",
+    "message": "fix iterator move in container move assignment",
+    "author": null,
+    "committer": null,
+    "date": "2019-02-24T12:29:05+00:00",
+    "url": "https://github.com/dash-project/dash/commit/547dc99e0a47ff842b44b6640d9224142cad727a"
+  },
+  {
+    "sha": "a380fe40831ed1f479076af65e10298475a3f82c",
+    "message": "remove team dealloc functions in move assignment and construction",
+    "author": null,
+    "committer": null,
+    "date": "2019-02-21T15:40:52+00:00",
+    "url": "https://github.com/dash-project/dash/commit/a380fe40831ed1f479076af65e10298475a3f82c"
+  },
+  {
+    "sha": "05b9d122dd9ae0d911b3f2b5a685e9fb70cfd1dd",
+    "message": "Merge pull request #626 from dash-project/bug-teamspec\n\nfixes ambiguous method resize in TeamSpec",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2019-02-12T12:58:44+00:00",
+    "url": "https://github.com/dash-project/dash/commit/05b9d122dd9ae0d911b3f2b5a685e9fb70cfd1dd"
+  },
+  {
+    "sha": "6d059ba1ffa07bedb85d2f5e408d1cbfd5afdfc8",
+    "message": "Merge branch 'development' of https://github.com/dash-project/dash into bug-teamspec",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2019-01-28T10:06:40+00:00",
+    "url": "https://github.com/dash-project/dash/commit/6d059ba1ffa07bedb85d2f5e408d1cbfd5afdfc8"
+  },
+  {
+    "sha": "c17c7d90fa8f984f888ef667221ffbb21d0ac207",
+    "message": "renamed method resize to resize_dim for dimension specific modification (reason: resize was ambiguous)",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2019-01-28T10:06:22+00:00",
+    "url": "https://github.com/dash-project/dash/commit/c17c7d90fa8f984f888ef667221ffbb21d0ac207"
+  },
+  {
+    "sha": "e00d342124223edd627b92b1633e9236245d370e",
+    "message": "fixed wait for a specific region id",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2019-01-17T09:04:26+00:00",
+    "url": "https://github.com/dash-project/dash/commit/e00d342124223edd627b92b1633e9236245d370e"
+  },
+  {
+    "sha": "bbb703202aba2131e52b312a585225bf2b54c1f5",
+    "message": "Merge pull request #621 from dash-project/bug-halo-wrapper\n\nBug halo wrapper",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2019-01-11T15:08:38+00:00",
+    "url": "https://github.com/dash-project/dash/commit/bbb703202aba2131e52b312a585225bf2b54c1f5"
+  },
+  {
+    "sha": "35cbbd357d025a4293ebe9db01b32c33f38b46e7",
+    "message": "Merge branch 'development' of https://github.com/dash-project/dash into bug-halo-wrapper",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2019-01-11T13:51:17+00:00",
+    "url": "https://github.com/dash-project/dash/commit/35cbbd357d025a4293ebe9db01b32c33f38b46e7"
+  },
+  {
+    "sha": "754e2e70294964c0f0bff74739cd14823d25c559",
+    "message": "missed two underscores in front of the variable name",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2019-01-11T13:46:41+00:00",
+    "url": "https://github.com/dash-project/dash/commit/754e2e70294964c0f0bff74739cd14823d25c559"
+  },
+  {
+    "sha": "d50f9eb0341744965144e44ddbf034465d255ef1",
+    "message": "Merge pull request #609 from dash-project/dash-version-gitcommit\n\nAdd information to BenchmarkParams",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2018-12-09T17:47:11+00:00",
+    "url": "https://github.com/dash-project/dash/commit/d50f9eb0341744965144e44ddbf034465d255ef1"
+  },
+  {
+    "sha": "4917face53695fc94433526ab0850f9e0cdd31f7",
+    "message": "Merge branch 'development' into dash-version-gitcommit",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2018-11-29T16:38:35+00:00",
+    "url": "https://github.com/dash-project/dash/commit/4917face53695fc94433526ab0850f9e0cdd31f7"
+  },
+  {
+    "sha": "00f5833d5c86693ef9ec0fcc8b38a240be6cf58e",
+    "message": "Merge pull request #614 from dash-project/bug-minmax-int64t\n\nTest case for bug minmax int64t, Use correct type in minmax function for long",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2018-11-29T16:38:15+00:00",
+    "url": "https://github.com/dash-project/dash/commit/00f5833d5c86693ef9ec0fcc8b38a240be6cf58e"
+  },
+  {
+    "sha": "1753c531ccfa6040d3324b012af707a04c31cb1d",
+    "message": "Use correct type in minmax function for long",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2018-11-28T16:29:09+00:00",
+    "url": "https://github.com/dash-project/dash/commit/1753c531ccfa6040d3324b012af707a04c31cb1d"
+  },
+  {
+    "sha": "74f3faacc8210e6a8e2feddd482b5db36b873d45",
+    "message": "Merge pull request #612 from dash-project/bug-dash-teamfree\n\nFix iteration over deallocators in dash::Team",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2018-11-28T14:01:17+00:00",
+    "url": "https://github.com/dash-project/dash/commit/74f3faacc8210e6a8e2feddd482b5db36b873d45"
+  },
+  {
+    "sha": "9a8a06b306fbe80ac966dce4f427ac26a4bb66af",
+    "message": "test case for issue #613",
+    "author": null,
+    "committer": null,
+    "date": "2018-11-28T13:27:43+00:00",
+    "url": "https://github.com/dash-project/dash/commit/9a8a06b306fbe80ac966dce4f427ac26a4bb66af"
+  },
+  {
+    "sha": "179a04f13b084cc1cc6ed930a9ce1b06f717f156",
+    "message": "Merge branch 'development' into bug-dash-teamfree",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2018-11-27T15:30:41+00:00",
+    "url": "https://github.com/dash-project/dash/commit/179a04f13b084cc1cc6ed930a9ce1b06f717f156"
+  },
+  {
+    "sha": "75ebf24ee3020bec6e47bef59f9f4a4b68d232ad",
+    "message": "test case for issue...",
+    "author": null,
+    "committer": null,
+    "date": "2018-11-27T10:26:53+00:00",
+    "url": "https://github.com/dash-project/dash/commit/75ebf24ee3020bec6e47bef59f9f4a4b68d232ad"
+  },
+  {
+    "sha": "5a09b090b81457ec09192c7afefa21aedb504fd1",
+    "message": "Merge pull request #610 from dash-project/fix-constexpr-icc19\n\nconstexpr compile errors with ICC 2019",
+    "author": null,
+    "committer": "web-flow",
+    "date": "2018-11-27T08:39:55+00:00",
+    "url": "https://github.com/dash-project/dash/commit/5a09b090b81457ec09192c7afefa21aedb504fd1"
+  },
+  {
+    "sha": "238a98c6256012b9f671c626f3d85ef5e10e70dd",
+    "message": "Merge branch 'development' into dash-version-gitcommit",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2018-11-26T21:53:31+00:00",
+    "url": "https://github.com/dash-project/dash/commit/238a98c6256012b9f671c626f3d85ef5e10e70dd"
+  },
+  {
+    "sha": "609413c11277b3b92fbbd132afad9621b5d0a955",
+    "message": "Fix iteration over deallocators in dash::Team",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2018-11-26T20:43:09+00:00",
+    "url": "https://github.com/dash-project/dash/commit/609413c11277b3b92fbbd132afad9621b5d0a955"
+  },
+  {
+    "sha": "c0db8ca0602f8d9ffa2f89660ec707ded42fcfb3",
+    "message": "Merge branch 'development' into fix-constexpr-icc19",
+    "author": null,
+    "committer": "web-flow",
+    "date": "2018-11-26T11:02:37+00:00",
+    "url": "https://github.com/dash-project/dash/commit/c0db8ca0602f8d9ffa2f89660ec707ded42fcfb3"
+  },
+  {
+    "sha": "f8e182f55fd01f8ee805136d2c8144e6f079022f",
+    "message": "Merge pull request #608 from dash-project/dash-v0.4.0-inc\n\nBump DASH release number to 0.4.0",
+    "author": null,
+    "committer": "web-flow",
+    "date": "2018-11-22T15:44:53+00:00",
+    "url": "https://github.com/dash-project/dash/commit/f8e182f55fd01f8ee805136d2c8144e6f079022f"
+  },
+  {
+    "sha": "03dce7bd4bf319fff3fba6efff1e5ebfac079198",
+    "message": "make lambda const",
+    "author": null,
+    "committer": null,
+    "date": "2018-11-22T15:23:33+00:00",
+    "url": "https://github.com/dash-project/dash/commit/03dce7bd4bf319fff3fba6efff1e5ebfac079198"
+  },
+  {
+    "sha": "4d495abe4cd7179deeea4f6e7cb8bbecb60bb2ee",
+    "message": "icc 2019 cannot compile due to constexpr fetures which are not standardized before cpp17",
+    "author": null,
+    "committer": null,
+    "date": "2018-11-21T13:55:51+00:00",
+    "url": "https://github.com/dash-project/dash/commit/4d495abe4cd7179deeea4f6e7cb8bbecb60bb2ee"
+  },
+  {
+    "sha": "460e07a87f4f63242e6e6acb1d7a664feeff66f5",
+    "message": "Adjust version number to 0.4.0 in build*.sh and release.pl",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2018-11-20T18:26:14+00:00",
+    "url": "https://github.com/dash-project/dash/commit/460e07a87f4f63242e6e6acb1d7a664feeff66f5"
+  },
+  {
+    "sha": "0abda3ee347e6349959737dece70a452580dad2d",
+    "message": "Print DART environment variables in BenchmarkParams",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2018-11-20T18:20:25+00:00",
+    "url": "https://github.com/dash-project/dash/commit/0abda3ee347e6349959737dece70a452580dad2d"
+  },
+  {
+    "sha": "0406c5627d073765d650111dbfa654262c296f41",
+    "message": "Do not define DASH_GIT_COMMIT in Version.h unless the git commit is available",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2018-11-20T18:19:51+00:00",
+    "url": "https://github.com/dash-project/dash/commit/0406c5627d073765d650111dbfa654262c296f41"
+  },
+  {
+    "sha": "d29a662680c1ac7333ce7739829d76398e4c3996",
+    "message": "Re-add version to CMake file and generate Version.h from it",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2018-11-19T23:30:37+00:00",
+    "url": "https://github.com/dash-project/dash/commit/d29a662680c1ac7333ce7739829d76398e4c3996"
+  },
+  {
+    "sha": "b30719f701072695a3d752890fd34305d9238a90",
+    "message": "Move specification of DASH version into head file",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2018-11-19T22:03:07+00:00",
+    "url": "https://github.com/dash-project/dash/commit/b30719f701072695a3d752890fd34305d9238a90"
+  },
+  {
+    "sha": "1e8d900221129221a2fab722bd1f99bf0efeb074",
+    "message": "Add compiler version to benchmark output",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2018-11-19T22:02:16+00:00",
+    "url": "https://github.com/dash-project/dash/commit/1e8d900221129221a2fab722bd1f99bf0efeb074"
+  },
+  {
+    "sha": "eb81df5a9fa235f49dc1238276ceb4568f1b62fe",
+    "message": "Parse git commit hash and add it as compiler macro",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2018-11-19T22:01:41+00:00",
+    "url": "https://github.com/dash-project/dash/commit/eb81df5a9fa235f49dc1238276ceb4568f1b62fe"
+  },
+  {
+    "sha": "84a8c94fa217ae82155fca03faaf55a45788aa5c",
+    "message": "Remove unused file dash/internal/Config.in.h",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2018-11-19T22:00:47+00:00",
+    "url": "https://github.com/dash-project/dash/commit/84a8c94fa217ae82155fca03faaf55a45788aa5c"
+  },
+  {
+    "sha": "31d636e5a33686d5030d1c2ae0cd6d997ee89f5c",
+    "message": "Bump DASH release number to 0.4.0",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2018-11-19T18:46:54+00:00",
+    "url": "https://github.com/dash-project/dash/commit/31d636e5a33686d5030d1c2ae0cd6d997ee89f5c"
+  },
+  {
+    "sha": "a807b7de0ba45ba280cd3cf66574ddaba5a9de0a",
+    "message": "Merge pull request #604 from dash-project/dash-v0.3.0-changelog\n\nUpdate changelog in preparation of v0.3.0",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2018-11-09T14:07:50+00:00",
+    "url": "https://github.com/dash-project/dash/commit/a807b7de0ba45ba280cd3cf66574ddaba5a9de0a"
+  },
+  {
+    "sha": "83d3d11056348b4d10c9688d21ac9bb6822ee6c3",
+    "message": "Merge branch 'development' into dash-v0.3.0-changelog",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2018-11-09T00:13:04+00:00",
+    "url": "https://github.com/dash-project/dash/commit/83d3d11056348b4d10c9688d21ac9bb6822ee6c3"
+  },
+  {
+    "sha": "768a3042fb4773a83ef0e800bae01829edd0d3aa",
+    "message": "Merge pull request #605 from dash-project/dash-release0.3.0-prep\n\nLast preparations for 0.3.0",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2018-11-09T00:12:48+00:00",
+    "url": "https://github.com/dash-project/dash/commit/768a3042fb4773a83ef0e800bae01829edd0d3aa"
+  },
+  {
+    "sha": "1b7be01c10c1133863d34357c328f89d5fd9cad3",
+    "message": "Merge branch 'development' into dash-release0.3.0-prep",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2018-11-08T19:31:55+00:00",
+    "url": "https://github.com/dash-project/dash/commit/1b7be01c10c1133863d34357c328f89d5fd9cad3"
+  },
+  {
+    "sha": "6af2fd8c6df83f39020229b881451421c3604575",
+    "message": "Add GoogleTest files to ./release.pl script",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2018-11-08T17:46:30+00:00",
+    "url": "https://github.com/dash-project/dash/commit/6af2fd8c6df83f39020229b881451421c3604575"
+  },
+  {
+    "sha": "c89a86b3a8285094f37c32d4db4d91780e7c1964",
+    "message": "Do not attempt to checkout GoogleTest if no .git files are available",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2018-11-08T17:44:31+00:00",
+    "url": "https://github.com/dash-project/dash/commit/c89a86b3a8285094f37c32d4db4d91780e7c1964"
+  },
+  {
+    "sha": "1a8d47f43e9d8c6e0c83abfef4ccf8e7e0530862",
+    "message": "Exclude -Wformat for non-developer builds",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2018-11-08T17:43:17+00:00",
+    "url": "https://github.com/dash-project/dash/commit/1a8d47f43e9d8c6e0c83abfef4ccf8e7e0530862"
+  },
+  {
+    "sha": "aba546d785b1d204142a0b158d4c50f71000caa2",
+    "message": "Update to manual makefiles",
+    "author": "fuerlinger",
+    "committer": "fuerlinger",
+    "date": "2018-11-08T17:12:14+00:00",
+    "url": "https://github.com/dash-project/dash/commit/aba546d785b1d204142a0b158d4c50f71000caa2"
+  },
+  {
+    "sha": "14d9c6bf293d0b637c1615755336561eb0d13057",
+    "message": "Merge branch 'development' into dash-v0.3.0-changelog",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2018-11-08T15:37:25+00:00",
+    "url": "https://github.com/dash-project/dash/commit/14d9c6bf293d0b637c1615755336561eb0d13057"
+  },
+  {
+    "sha": "5695758aa01912776262f71e5e2c3644fcb2ed8e",
+    "message": "Merge pull request #515 from rkowalewski/feat-memory-spaces\n\nHeterogeneous Memory Spaces",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2018-11-08T15:37:18+00:00",
+    "url": "https://github.com/dash-project/dash/commit/5695758aa01912776262f71e5e2c3644fcb2ed8e"
+  },
+  {
+    "sha": "84afd0b897e0fc99e751b23ae13d0749243bb35f",
+    "message": "fix move assignment and move constructor",
+    "author": null,
+    "committer": null,
+    "date": "2018-11-08T15:10:59+00:00",
+    "url": "https://github.com/dash-project/dash/commit/84afd0b897e0fc99e751b23ae13d0749243bb35f"
+  },
+  {
+    "sha": "06e9e79b4ab38058bb9f167352b5f4a6f2b78b3a",
+    "message": "use correct traits to determine noexcept guarantees",
+    "author": null,
+    "committer": null,
+    "date": "2018-11-08T14:44:00+00:00",
+    "url": "https://github.com/dash-project/dash/commit/06e9e79b4ab38058bb9f167352b5f4a6f2b78b3a"
+  },
+  {
+    "sha": "286f0f9f33323a0794436fac1161dce6a2dd67a2",
+    "message": "make Future noexcept",
+    "author": null,
+    "committer": null,
+    "date": "2018-11-08T14:37:47+00:00",
+    "url": "https://github.com/dash-project/dash/commit/286f0f9f33323a0794436fac1161dce6a2dd67a2"
+  },
+  {
+    "sha": "cbd7924ace3930d65b5515093375bb1a39253429",
+    "message": "Merge branch 'feat-memory-spaces-compiler-warnings' into feat-memory-spaces",
+    "author": null,
+    "committer": null,
+    "date": "2018-11-08T14:19:46+00:00",
+    "url": "https://github.com/dash-project/dash/commit/cbd7924ace3930d65b5515093375bb1a39253429"
+  },
+  {
+    "sha": "fb8b6e7003d6db271df10d20940a9bbd0548a3dc",
+    "message": "Merge remote-tracking branch 'dash/development' into feat-memory-spaces-compiler-warnings",
+    "author": null,
+    "committer": null,
+    "date": "2018-11-08T14:19:30+00:00",
+    "url": "https://github.com/dash-project/dash/commit/fb8b6e7003d6db271df10d20940a9bbd0548a3dc"
+  },
+  {
+    "sha": "77beb0f4e704899e29ff31568bbdab36478e9352",
+    "message": "Merge pull request #600 from dash-project/sup-compiler-warnings\n\nEnable -Wall and -Werror in developer builds",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2018-11-08T14:18:39+00:00",
+    "url": "https://github.com/dash-project/dash/commit/77beb0f4e704899e29ff31568bbdab36478e9352"
+  },
+  {
+    "sha": "b3ea6732aeb15340b478c081a5ab21bafbf330e3",
+    "message": "delete unused file",
+    "author": null,
+    "committer": null,
+    "date": "2018-11-08T14:03:00+00:00",
+    "url": "https://github.com/dash-project/dash/commit/b3ea6732aeb15340b478c081a5ab21bafbf330e3"
+  },
+  {
+    "sha": "a7f051af73efec2dc632fa45a1f5d37956d4770c",
+    "message": "Merge remote-tracking branch 'dash/development' into feat-memory-spaces",
+    "author": null,
+    "committer": null,
+    "date": "2018-11-08T13:57:18+00:00",
+    "url": "https://github.com/dash-project/dash/commit/a7f051af73efec2dc632fa45a1f5d37956d4770c"
+  },
+  {
+    "sha": "37db6dffd035f49e48d384f7b462df27de09968a",
+    "message": "clarify documentation [skip-ci]",
+    "author": null,
+    "committer": null,
+    "date": "2018-11-08T13:53:27+00:00",
+    "url": "https://github.com/dash-project/dash/commit/37db6dffd035f49e48d384f7b462df27de09968a"
+  },
+  {
+    "sha": "d091e61f57eac36840278387b1fc116ec94f3f1c",
+    "message": "Merge branch 'sup-compiler-warnings' into feat-memory-spaces-compiler-warnings",
+    "author": null,
+    "committer": null,
+    "date": "2018-11-08T13:41:47+00:00",
+    "url": "https://github.com/dash-project/dash/commit/d091e61f57eac36840278387b1fc116ec94f3f1c"
+  },
+  {
+    "sha": "3c9939975211ae9bbe0e0605448c7d2e568645c6",
+    "message": "use CMake provided std flag only",
+    "author": null,
+    "committer": null,
+    "date": "2018-11-08T13:05:37+00:00",
+    "url": "https://github.com/dash-project/dash/commit/3c9939975211ae9bbe0e0605448c7d2e568645c6"
+  },
+  {
+    "sha": "7b8a62f819aee6e01180f39d2a9460ee70f89fa3",
+    "message": "Merge branch 'feat-memory-spaces' into feat-memory-spaces-compiler-warnings",
+    "author": null,
+    "committer": null,
+    "date": "2018-11-08T11:49:26+00:00",
+    "url": "https://github.com/dash-project/dash/commit/7b8a62f819aee6e01180f39d2a9460ee70f89fa3"
+  },
+  {
+    "sha": "2eaf64383607d7da90b993fde070726717204135",
+    "message": "Merge branch 'sup-compiler-warnings' into feat-memory-spaces-compiler-warnings",
+    "author": null,
+    "committer": null,
+    "date": "2018-11-08T11:49:13+00:00",
+    "url": "https://github.com/dash-project/dash/commit/2eaf64383607d7da90b993fde070726717204135"
+  },
+  {
+    "sha": "8e3f60fb633f1de136c16e96f4596bb3ac20aa3c",
+    "message": "remove duplicate flags (due to -Wall) and flags which do not exist\nanymore",
+    "author": null,
+    "committer": null,
+    "date": "2018-11-08T09:57:13+00:00",
+    "url": "https://github.com/dash-project/dash/commit/8e3f60fb633f1de136c16e96f4596bb3ac20aa3c"
+  },
+  {
+    "sha": "8cc29061f7591871fbd2a3bb707440d147141e68",
+    "message": "review comments",
+    "author": null,
+    "committer": null,
+    "date": "2018-11-08T08:06:02+00:00",
+    "url": "https://github.com/dash-project/dash/commit/8cc29061f7591871fbd2a3bb707440d147141e68"
+  },
+  {
+    "sha": "4efdce425c6f9f797f02e909fa7964b75d05af8b",
+    "message": "Prevent clang from suggesting braces",
+    "author": "ddiefenthaler",
+    "committer": "ddiefenthaler",
+    "date": "2018-11-08T02:06:38+00:00",
+    "url": "https://github.com/dash-project/dash/commit/4efdce425c6f9f797f02e909fa7964b75d05af8b"
+  },
+  {
+    "sha": "10531306a2b045456b2fea0c3a85c01ef183fe28",
+    "message": "restored indentation",
+    "author": "ddiefenthaler",
+    "committer": "ddiefenthaler",
+    "date": "2018-11-08T01:54:39+00:00",
+    "url": "https://github.com/dash-project/dash/commit/10531306a2b045456b2fea0c3a85c01ef183fe28"
+  },
+  {
+    "sha": "c51b890ba64766b6aeff560b9b150ed3e5b501ef",
+    "message": "Remove pedantic from Werror to allow C99-builds, one more warning-flag removed",
+    "author": "ddiefenthaler",
+    "committer": "ddiefenthaler",
+    "date": "2018-11-08T00:55:49+00:00",
+    "url": "https://github.com/dash-project/dash/commit/c51b890ba64766b6aeff560b9b150ed3e5b501ef"
+  },
+  {
+    "sha": "c058902a1565280f6036f3e6aaf0d81ad2af134f",
+    "message": "restore noexcept guarantee",
+    "author": null,
+    "committer": null,
+    "date": "2018-11-07T17:15:04+00:00",
+    "url": "https://github.com/dash-project/dash/commit/c058902a1565280f6036f3e6aaf0d81ad2af134f"
+  },
+  {
+    "sha": "7804e45cd15f3f01c6071bd109153e9c7b50a50a",
+    "message": "fix clang5 issue with Future",
+    "author": null,
+    "committer": null,
+    "date": "2018-11-07T17:13:45+00:00",
+    "url": "https://github.com/dash-project/dash/commit/7804e45cd15f3f01c6071bd109153e9c7b50a50a"
+  },
+  {
+    "sha": "f31028b51002d949b9a3d387522616935b943935",
+    "message": "fix default branch in switch statement",
+    "author": null,
+    "committer": null,
+    "date": "2018-11-07T16:50:50+00:00",
+    "url": "https://github.com/dash-project/dash/commit/f31028b51002d949b9a3d387522616935b943935"
+  },
+  {
+    "sha": "c97115e3206095ca1b9b00edab9beaf05c69b06f",
+    "message": "reenable intel specific flags",
+    "author": null,
+    "committer": null,
+    "date": "2018-11-07T16:50:36+00:00",
+    "url": "https://github.com/dash-project/dash/commit/c97115e3206095ca1b9b00edab9beaf05c69b06f"
+  },
+  {
+    "sha": "fb176dbf4b7e90997b8108b93f718e338c0c45de",
+    "message": "further simplify compiler flags",
+    "author": null,
+    "committer": null,
+    "date": "2018-11-07T16:29:43+00:00",
+    "url": "https://github.com/dash-project/dash/commit/fb176dbf4b7e90997b8108b93f718e338c0c45de"
+  },
+  {
+    "sha": "420086ea16a9cef1e1deb2382dc6e59c8146db34",
+    "message": "fix narrowing conversion",
+    "author": null,
+    "committer": null,
+    "date": "2018-11-07T15:45:35+00:00",
+    "url": "https://github.com/dash-project/dash/commit/420086ea16a9cef1e1deb2382dc6e59c8146db34"
+  },
+  {
+    "sha": "7ef2b46a8bd2d42ef13f685ad89c9fef22e08c77",
+    "message": "Merge branch 'sup-compiler-warnings' into feat-memory-spaces",
+    "author": null,
+    "committer": null,
+    "date": "2018-11-07T15:43:25+00:00",
+    "url": "https://github.com/dash-project/dash/commit/7ef2b46a8bd2d42ef13f685ad89c9fef22e08c77"
+  },
+  {
+    "sha": "fb79619ba55f400c1d3c0fa14678a3e078fa2905",
+    "message": "remove -Wformat warnings",
+    "author": null,
+    "committer": null,
+    "date": "2018-11-07T07:54:54+00:00",
+    "url": "https://github.com/dash-project/dash/commit/fb79619ba55f400c1d3c0fa14678a3e078fa2905"
+  },
+  {
+    "sha": "c70f64151343c0b53037a78798da9c1d07e0857c",
+    "message": "Merge remote-tracking branch 'dash/development' into sup-compiler-warnings",
+    "author": null,
+    "committer": null,
+    "date": "2018-11-06T16:25:12+00:00",
+    "url": "https://github.com/dash-project/dash/commit/c70f64151343c0b53037a78798da9c1d07e0857c"
+  },
+  {
+    "sha": "92b7d11f8ab1477c94c3bb040f29b8381a1f25ff",
+    "message": "Update to manual makefiles in anticipation of upcoming PR 515 merge",
+    "author": "fuerlinger",
+    "committer": "fuerlinger",
+    "date": "2018-11-06T15:27:43+00:00",
+    "url": "https://github.com/dash-project/dash/commit/92b7d11f8ab1477c94c3bb040f29b8381a1f25ff"
+  },
+  {
+    "sha": "95f228cf6f980f97ee15e9a67401bab2cf853bed",
+    "message": "Update to release script and manual makefiles in anticipation of upcoming PR 515 merge",
+    "author": "fuerlinger",
+    "committer": "fuerlinger",
+    "date": "2018-11-06T14:43:13+00:00",
+    "url": "https://github.com/dash-project/dash/commit/95f228cf6f980f97ee15e9a67401bab2cf853bed"
+  },
+  {
+    "sha": "963322562ac92f86dc2c852724cb2029f79dba52",
+    "message": "move semantics for Future",
+    "author": null,
+    "committer": null,
+    "date": "2018-11-06T14:05:02+00:00",
+    "url": "https://github.com/dash-project/dash/commit/963322562ac92f86dc2c852724cb2029f79dba52"
+  },
+  {
+    "sha": "605738751b096da304b2371035faeb2c0ddef0a7",
+    "message": "revert format errors for gcc",
+    "author": null,
+    "committer": null,
+    "date": "2018-11-06T13:36:39+00:00",
+    "url": "https://github.com/dash-project/dash/commit/605738751b096da304b2371035faeb2c0ddef0a7"
+  },
+  {
+    "sha": "07f903dd5178d630391c880af73d5df8e8d389c5",
+    "message": "Revert \"clang-tidy fixes in DART\"\n\nThis reverts commit 5bd278e88163e941160e8dba001db0a1d5d80633.",
+    "author": null,
+    "committer": null,
+    "date": "2018-11-05T14:21:03+00:00",
+    "url": "https://github.com/dash-project/dash/commit/07f903dd5178d630391c880af73d5df8e8d389c5"
+  },
+  {
+    "sha": "16936c62f3ab4d5296d5ec54d97bf1d0d8c192a1",
+    "message": "clang-tidy performance hints",
+    "author": null,
+    "committer": null,
+    "date": "2018-11-04T12:49:01+00:00",
+    "url": "https://github.com/dash-project/dash/commit/16936c62f3ab4d5296d5ec54d97bf1d0d8c192a1"
+  },
+  {
+    "sha": "519a9ab56484d9254735b77a6c5fe818626d04fc",
+    "message": "clang-tidy cppcoreguidelines",
+    "author": null,
+    "committer": null,
+    "date": "2018-11-04T10:56:04+00:00",
+    "url": "https://github.com/dash-project/dash/commit/519a9ab56484d9254735b77a6c5fe818626d04fc"
+  },
+  {
+    "sha": "9e0fcd0b145d8a955454dd3fd25467fba92cf583",
+    "message": "clang-tidy modernize",
+    "author": null,
+    "committer": null,
+    "date": "2018-11-04T10:44:32+00:00",
+    "url": "https://github.com/dash-project/dash/commit/9e0fcd0b145d8a955454dd3fd25467fba92cf583"
+  },
+  {
+    "sha": "e8a186b59b0036c6c765728fb83862d5ac660289",
+    "message": "clang-tidy fixes in DART",
+    "author": null,
+    "committer": null,
+    "date": "2018-11-03T21:50:06+00:00",
+    "url": "https://github.com/dash-project/dash/commit/e8a186b59b0036c6c765728fb83862d5ac660289"
+  },
+  {
+    "sha": "abbaf3b445306e279939be4726e1980cd5ed9bd4",
+    "message": "Remove always-true check from assert",
+    "author": "devreal",
+    "committer": null,
+    "date": "2018-11-01T13:10:03+00:00",
+    "url": "https://github.com/dash-project/dash/commit/abbaf3b445306e279939be4726e1980cd5ed9bd4"
+  },
+  {
+    "sha": "a47908734de196c67a27382b50d7e338e494fed8",
+    "message": "review comments",
+    "author": null,
+    "committer": null,
+    "date": "2018-10-24T07:33:02+00:00",
+    "url": "https://github.com/dash-project/dash/commit/a47908734de196c67a27382b50d7e338e494fed8"
+  },
+  {
+    "sha": "30dfd1771f1e810b1073745161b343a10cdde452",
+    "message": "enable -Wall and -Werror in developer build",
+    "author": null,
+    "committer": null,
+    "date": "2018-10-23T09:55:01+00:00",
+    "url": "https://github.com/dash-project/dash/commit/30dfd1771f1e810b1073745161b343a10cdde452"
+  },
+  {
+    "sha": "4599f59da814f2b5295a92d0cae7a1fa5320fe2b",
+    "message": "use -Wall and -Werror on ext developer warnings",
+    "author": null,
+    "committer": null,
+    "date": "2018-10-22T20:33:48+00:00",
+    "url": "https://github.com/dash-project/dash/commit/4599f59da814f2b5295a92d0cae7a1fa5320fe2b"
+  },
+  {
+    "sha": "81c06fafe697f6565b92b057a8b91feffe4a070f",
+    "message": "fix test for > 2 processes",
+    "author": null,
+    "committer": null,
+    "date": "2018-11-06T09:34:19+00:00",
+    "url": "https://github.com/dash-project/dash/commit/81c06fafe697f6565b92b057a8b91feffe4a070f"
+  },
+  {
+    "sha": "bc7417f519b77724f791b35fd92547184ca54819",
+    "message": "added a unit test for array of global pointers",
+    "author": null,
+    "committer": null,
+    "date": "2018-11-06T09:20:42+00:00",
+    "url": "https://github.com/dash-project/dash/commit/bc7417f519b77724f791b35fd92547184ca54819"
+  },
+  {
+    "sha": "eadf9a9055949e2029ecbcba51ae5f2fdeba774e",
+    "message": "Update changelog in preparation of v0.3.0",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2018-11-05T15:56:02+00:00",
+    "url": "https://github.com/dash-project/dash/commit/eadf9a9055949e2029ecbcba51ae5f2fdeba774e"
+  },
+  {
+    "sha": "33421495a6654eaee5dd0de2067058626928fdbc",
+    "message": "added a type alias for convenience - review comment",
+    "author": null,
+    "committer": null,
+    "date": "2018-11-04T19:31:25+00:00",
+    "url": "https://github.com/dash-project/dash/commit/33421495a6654eaee5dd0de2067058626928fdbc"
+  },
+  {
+    "sha": "ad52e51f17dfc7cd3233c1da8abd0c08d9f65dd5",
+    "message": "Merge remote-tracking branch 'dash/development' into feat-memory-spaces",
+    "author": null,
+    "committer": null,
+    "date": "2018-11-04T19:17:29+00:00",
+    "url": "https://github.com/dash-project/dash/commit/ad52e51f17dfc7cd3233c1da8abd0c08d9f65dd5"
+  },
+  {
+    "sha": "9787072b9641f5de4aa80b5b87472c39103cc953",
+    "message": "Merge pull request #603 from dash-project/dash-future-valid\n\nAdd dash::Future::valid",
+    "author": null,
+    "committer": "web-flow",
+    "date": "2018-11-04T13:16:05+00:00",
+    "url": "https://github.com/dash-project/dash/commit/9787072b9641f5de4aa80b5b87472c39103cc953"
+  },
+  {
+    "sha": "97c42cb82c0d4c306fa62f5d1caea88722a7dbf5",
+    "message": "fix documentation, review comments",
+    "author": null,
+    "committer": null,
+    "date": "2018-11-03T21:22:20+00:00",
+    "url": "https://github.com/dash-project/dash/commit/97c42cb82c0d4c306fa62f5d1caea88722a7dbf5"
+  },
+  {
+    "sha": "e98cd1500df3102b27ae2756c72df82922a575e1",
+    "message": "cleanup in local allocation policy",
+    "author": null,
+    "committer": null,
+    "date": "2018-11-03T16:15:56+00:00",
+    "url": "https://github.com/dash-project/dash/commit/e98cd1500df3102b27ae2756c72df82922a575e1"
+  },
+  {
+    "sha": "31b7f94df063b080a562d54205d3e26f5753fb4e",
+    "message": "formatting changes",
+    "author": null,
+    "committer": null,
+    "date": "2018-11-03T14:02:47+00:00",
+    "url": "https://github.com/dash-project/dash/commit/31b7f94df063b080a562d54205d3e26f5753fb4e"
+  },
+  {
+    "sha": "e8aaa405af62c76354b2585c6d054c9408f1ab92",
+    "message": "Add test cases for dash::Future",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2018-11-02T16:08:19+00:00",
+    "url": "https://github.com/dash-project/dash/commit/e8aaa405af62c76354b2585c6d054c9408f1ab92"
+  },
+  {
+    "sha": "2178c61154626217e56a50a3d8b12e4871b47817",
+    "message": "Add overload for dash::Future<void>",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2018-11-02T16:08:10+00:00",
+    "url": "https://github.com/dash-project/dash/commit/2178c61154626217e56a50a3d8b12e4871b47817"
+  },
+  {
+    "sha": "e40cb9082c4cf404b212ccdf6998ae6831c1bafa",
+    "message": "Fix dash::Future::test to block if no test function was provided",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2018-11-02T16:08:01+00:00",
+    "url": "https://github.com/dash-project/dash/commit/e40cb9082c4cf404b212ccdf6998ae6831c1bafa"
+  },
+  {
+    "sha": "c7e422f9f9c9e260a027f9e2fd456953cc5304ac",
+    "message": "Add documentation for dash::Future",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2018-11-02T16:07:28+00:00",
+    "url": "https://github.com/dash-project/dash/commit/c7e422f9f9c9e260a027f9e2fd456953cc5304ac"
+  },
+  {
+    "sha": "d6d874957f4b79ba9a3105e79d774b5a21b3b260",
+    "message": "Add dash::Future::valid",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2018-11-02T13:14:10+00:00",
+    "url": "https://github.com/dash-project/dash/commit/d6d874957f4b79ba9a3105e79d774b5a21b3b260"
+  },
+  {
+    "sha": "1c19403749e789ea05a43df865c307a9fe3d5304",
+    "message": "Merge remote-tracking branch 'dash/development' into feat-memory-spaces",
+    "author": null,
+    "committer": null,
+    "date": "2018-11-01T13:54:07+00:00",
+    "url": "https://github.com/dash-project/dash/commit/1c19403749e789ea05a43df865c307a9fe3d5304"
+  },
+  {
+    "sha": "02ad687b676a6389de67207a26fc6e51abca444f",
+    "message": "review comments",
+    "author": null,
+    "committer": null,
+    "date": "2018-10-31T19:21:47+00:00",
+    "url": "https://github.com/dash-project/dash/commit/02ad687b676a6389de67207a26fc6e51abca444f"
+  },
+  {
+    "sha": "b0de246c5e03016d6efc7f8028c2c2fb94490dc5",
+    "message": "conceptual minor changes to improve memory spaces and allocators",
+    "author": null,
+    "committer": null,
+    "date": "2018-10-31T18:21:33+00:00",
+    "url": "https://github.com/dash-project/dash/commit/b0de246c5e03016d6efc7f8028c2c2fb94490dc5"
+  },
+  {
+    "sha": "2b2d266d1d367dc0a3bca9bf9391ec49a09f64f6",
+    "message": "Merge pull request #560 from dash-project/feat-halo\n\nFeat halo",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2018-10-29T13:06:27+00:00",
+    "url": "https://github.com/dash-project/dash/commit/2b2d266d1d367dc0a3bca9bf9391ec49a09f64f6"
+  },
+  {
+    "sha": "65e212c09731f3c3f9a6c17f449e32b597df0d95",
+    "message": "minor changes in global memory tests",
+    "author": null,
+    "committer": null,
+    "date": "2018-10-29T09:28:46+00:00",
+    "url": "https://github.com/dash-project/dash/commit/65e212c09731f3c3f9a6c17f449e32b597df0d95"
+  },
+  {
+    "sha": "ff8e8a4f0c1259a4698c230c9f35390c42c4ba59",
+    "message": "add dash::addressof to obtain a GlobPtr from a GlobRef",
+    "author": null,
+    "committer": null,
+    "date": "2018-10-28T12:40:07+00:00",
+    "url": "https://github.com/dash-project/dash/commit/ff8e8a4f0c1259a4698c230c9f35390c42c4ba59"
+  },
+  {
+    "sha": "767b91ebb836b5f5d42c6fb4e0ed1757f1365cb2",
+    "message": "remove dead code",
+    "author": null,
+    "committer": null,
+    "date": "2018-10-28T11:47:31+00:00",
+    "url": "https://github.com/dash-project/dash/commit/767b91ebb836b5f5d42c6fb4e0ed1757f1365cb2"
+  },
+  {
+    "sha": "10273f62a036728058cd04a7fce6917bd76791f6",
+    "message": "simplify typedefs",
+    "author": null,
+    "committer": null,
+    "date": "2018-10-28T11:42:53+00:00",
+    "url": "https://github.com/dash-project/dash/commit/10273f62a036728058cd04a7fce6917bd76791f6"
+  },
+  {
+    "sha": "f8b2e58bf8b54408678f61ec20d0f805c903144e",
+    "message": "remove native pointer to memory space from GlobPtr",
+    "author": null,
+    "committer": null,
+    "date": "2018-10-28T11:05:46+00:00",
+    "url": "https://github.com/dash-project/dash/commit/f8b2e58bf8b54408678f61ec20d0f805c903144e"
+  },
+  {
+    "sha": "f91bdffd212fe63a957bcdb563ce6e78a8627fa4",
+    "message": "Adapt memory allocation in matrix to new concept",
+    "author": null,
+    "committer": null,
+    "date": "2018-10-27T20:24:29+00:00",
+    "url": "https://github.com/dash-project/dash/commit/f91bdffd212fe63a957bcdb563ce6e78a8627fa4"
+  },
+  {
+    "sha": "e2634a4b95b61aa1bd338cbdb85d873075dbcb74",
+    "message": "RAII for dash::Shared",
+    "author": null,
+    "committer": null,
+    "date": "2018-10-27T16:56:39+00:00",
+    "url": "https://github.com/dash-project/dash/commit/e2634a4b95b61aa1bd338cbdb85d873075dbcb74"
+  },
+  {
+    "sha": "1b9a23b6d4945cd4461968deb4e83be360a6f8d0",
+    "message": "minor changes comments",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2018-10-23T14:08:07+00:00",
+    "url": "https://github.com/dash-project/dash/commit/1b9a23b6d4945cd4461968deb4e83be360a6f8d0"
+  },
+  {
+    "sha": "491850bf7ced40b8f3c61eb836772d6d6808e822",
+    "message": "Merge branch 'development' of https://github.com/dash-project/dash into feat-halo",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2018-10-22T14:04:57+00:00",
+    "url": "https://github.com/dash-project/dash/commit/491850bf7ced40b8f3c61eb836772d6d6808e822"
+  },
+  {
+    "sha": "e9337d7a4c36ec9bfebeacbe265cbcce2473dfc4",
+    "message": "Merge remote-tracking branch 'dash/development' into feat-memory-spaces",
+    "author": null,
+    "committer": null,
+    "date": "2018-10-18T16:34:56+00:00",
+    "url": "https://github.com/dash-project/dash/commit/e9337d7a4c36ec9bfebeacbe265cbcce2473dfc4"
+  },
+  {
+    "sha": "1c755744324a8d8c3ba425fd372f30e2f980252f",
+    "message": "Merge pull request #599 from dash-project/sup-cxx14-593-fix\n\nRemove enforcement of C++11 to enable C++14",
+    "author": "fmoessbauer",
+    "committer": "web-flow",
+    "date": "2018-10-18T14:44:17+00:00",
+    "url": "https://github.com/dash-project/dash/commit/1c755744324a8d8c3ba425fd372f30e2f980252f"
+  },
+  {
+    "sha": "43db9ae2a1fcd82afe81b5187a948d6943b47e9c",
+    "message": "remove enforcement of C++11 to enable C++14",
+    "author": null,
+    "committer": null,
+    "date": "2018-10-18T13:27:39+00:00",
+    "url": "https://github.com/dash-project/dash/commit/43db9ae2a1fcd82afe81b5187a948d6943b47e9c"
+  },
+  {
+    "sha": "f3b8493349d1b6baf2e32cbf2f53624b62de8723",
+    "message": "try if removal of c++11 enforcement solves the problem",
+    "author": null,
+    "committer": null,
+    "date": "2018-10-17T20:00:40+00:00",
+    "url": "https://github.com/dash-project/dash/commit/f3b8493349d1b6baf2e32cbf2f53624b62de8723"
+  },
+  {
+    "sha": "206cf5cb1b986b042f6135c0de0158babe65c6d9",
+    "message": "remove dead code",
+    "author": null,
+    "committer": null,
+    "date": "2018-10-17T14:09:00+00:00",
+    "url": "https://github.com/dash-project/dash/commit/206cf5cb1b986b042f6135c0de0158babe65c6d9"
+  },
+  {
+    "sha": "d5c3956d8634b04ff10286aa37587b03830d874f",
+    "message": "fixing move semantics with memory registry. enhance tests",
+    "author": null,
+    "committer": null,
+    "date": "2018-10-17T13:56:47+00:00",
+    "url": "https://github.com/dash-project/dash/commit/d5c3956d8634b04ff10286aa37587b03830d874f"
+  },
+  {
+    "sha": "8c692cdcea8e34a466d71a11c6f32a22bab17b14",
+    "message": "added is_nothrow_swappable trait (C++17)",
+    "author": null,
+    "committer": null,
+    "date": "2018-10-17T12:29:58+00:00",
+    "url": "https://github.com/dash-project/dash/commit/8c692cdcea8e34a466d71a11c6f32a22bab17b14"
+  },
+  {
+    "sha": "8f4bda26e5c0157be14b2bcd87b335dc9c8616ae",
+    "message": "rename cpp17 namespace to std namespace",
+    "author": null,
+    "committer": null,
+    "date": "2018-10-17T12:29:44+00:00",
+    "url": "https://github.com/dash-project/dash/commit/8f4bda26e5c0157be14b2bcd87b335dc9c8616ae"
+  },
+  {
+    "sha": "6589bf75a08a0587d09848d77002f6417dae659e",
+    "message": "remove c++14 make_unique implementation",
+    "author": null,
+    "committer": null,
+    "date": "2018-10-17T09:44:23+00:00",
+    "url": "https://github.com/dash-project/dash/commit/6589bf75a08a0587d09848d77002f6417dae659e"
+  },
+  {
+    "sha": "e412446158bdb7e6fc73714237e148c335ac57c1",
+    "message": "Merge remote-tracking branch 'dash/development' into feat-memory-spaces",
+    "author": null,
+    "committer": null,
+    "date": "2018-10-17T09:25:21+00:00",
+    "url": "https://github.com/dash-project/dash/commit/e412446158bdb7e6fc73714237e148c335ac57c1"
+  },
+  {
+    "sha": "95af5e19596230f5253f95bc36020e756c66138f",
+    "message": "rename make_unique -> allocate_unique",
+    "author": null,
+    "committer": null,
+    "date": "2018-10-17T09:05:42+00:00",
+    "url": "https://github.com/dash-project/dash/commit/95af5e19596230f5253f95bc36020e756c66138f"
+  },
+  {
+    "sha": "5225ab03e5c02fda612e5c64e97daa98e9e57a84",
+    "message": "use unique_ptr to manage global memory resource in Array",
+    "author": null,
+    "committer": null,
+    "date": "2018-10-17T08:46:45+00:00",
+    "url": "https://github.com/dash-project/dash/commit/5225ab03e5c02fda612e5c64e97daa98e9e57a84"
+  },
+  {
+    "sha": "16da28f9b606eb70bbbd1575d73469e28479aeb4",
+    "message": "Merge pull request #593 from dash-project/dash-bump-c++14\n\nBump C++ standard version C++14",
+    "author": "fmoessbauer",
+    "committer": "web-flow",
+    "date": "2018-10-15T19:39:57+00:00",
+    "url": "https://github.com/dash-project/dash/commit/16da28f9b606eb70bbbd1575d73469e28479aeb4"
+  },
+  {
+    "sha": "5601448e2e467ad63729ded94ccb0b79bd5f11ce",
+    "message": "ci:minimal use papi 5.5.1",
+    "author": "fmoessbauer",
+    "committer": "fmoessbauer",
+    "date": "2018-10-15T19:18:12+00:00",
+    "url": "https://github.com/dash-project/dash/commit/5601448e2e467ad63729ded94ccb0b79bd5f11ce"
+  },
+  {
+    "sha": "d03c4b16e385f6c7cad3d7ce207a8ba14c5d617a",
+    "message": "ci: use gcc-5 in minimal build and latest packaged gcc otherwise",
+    "author": "fmoessbauer",
+    "committer": "fmoessbauer",
+    "date": "2018-10-15T18:39:01+00:00",
+    "url": "https://github.com/dash-project/dash/commit/d03c4b16e385f6c7cad3d7ce207a8ba14c5d617a"
+  },
+  {
+    "sha": "96d3e9727610ff16686a92087819afca72bd0c81",
+    "message": "CI: Use GCC 5 instead of default 4.8",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2018-10-15T14:46:41+00:00",
+    "url": "https://github.com/dash-project/dash/commit/96d3e9727610ff16686a92087819afca72bd0c81"
+  },
+  {
+    "sha": "243f7326f80077247ca89a332e322203a7c41099",
+    "message": "CI: Use g++ instead of c++ in minimal configuration",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2018-10-15T14:20:20+00:00",
+    "url": "https://github.com/dash-project/dash/commit/243f7326f80077247ca89a332e322203a7c41099"
+  },
+  {
+    "sha": "9b8b59eeb32f01bd4274bdff168b24127e404b26",
+    "message": "minor fixes in local memory spaces",
+    "author": null,
+    "committer": null,
+    "date": "2018-10-14T19:55:51+00:00",
+    "url": "https://github.com/dash-project/dash/commit/9b8b59eeb32f01bd4274bdff168b24127e404b26"
+  },
+  {
+    "sha": "d02873eaf84df9f80c7c417d8871c5b76c3f3e04",
+    "message": "Merge branch 'development' into dash-bump-c++14",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2018-10-14T16:12:51+00:00",
+    "url": "https://github.com/dash-project/dash/commit/d02873eaf84df9f80c7c417d8871c5b76c3f3e04"
+  },
+  {
+    "sha": "30680dfbe4fa78286035ba7b8d2c087af92000c3",
+    "message": "fix log error after resolving merge conflict",
+    "author": null,
+    "committer": null,
+    "date": "2018-10-14T06:30:35+00:00",
+    "url": "https://github.com/dash-project/dash/commit/30680dfbe4fa78286035ba7b8d2c087af92000c3"
+  },
+  {
+    "sha": "89da95c62c1a6076d8b51b9c49cb51b783895123",
+    "message": "fix const correctness in dash::copy_async",
+    "author": null,
+    "committer": null,
+    "date": "2018-10-13T13:07:58+00:00",
+    "url": "https://github.com/dash-project/dash/commit/89da95c62c1a6076d8b51b9c49cb51b783895123"
+  },
+  {
+    "sha": "cd6af58b421b50921db272a37ce9ec9015654b85",
+    "message": "Merge remote-tracking branch 'dash/development' into feat-memory-spaces",
+    "author": null,
+    "committer": null,
+    "date": "2018-10-13T12:31:47+00:00",
+    "url": "https://github.com/dash-project/dash/commit/cd6af58b421b50921db272a37ce9ec9015654b85"
+  },
+  {
+    "sha": "8abb5aaa160baa294dbb277a065dc7ffc8301e4c",
+    "message": "implement increment for pointers in noncontig memory",
+    "author": null,
+    "committer": null,
+    "date": "2018-10-12T12:20:30+00:00",
+    "url": "https://github.com/dash-project/dash/commit/8abb5aaa160baa294dbb277a065dc7ffc8301e4c"
+  },
+  {
+    "sha": "0d2412508d21f7187c96ec781715af9ff93a9869",
+    "message": "Merge pull request #594 from dash-project/feat-dash-bcast\n\nAdd dash::bcast",
+    "author": "fmoessbauer",
+    "committer": "web-flow",
+    "date": "2018-10-12T09:46:58+00:00",
+    "url": "https://github.com/dash-project/dash/commit/0d2412508d21f7187c96ec781715af9ff93a9869"
+  },
+  {
+    "sha": "547ae4f1c35e50470f444fc3016c5fd4547eef6c",
+    "message": "Merge branch 'development' into feat-dash-bcast\n\n# Conflicts:\n#\tdash/include/dash/Algorithm.h",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2018-10-12T02:24:45+00:00",
+    "url": "https://github.com/dash-project/dash/commit/547ae4f1c35e50470f444fc3016c5fd4547eef6c"
+  },
+  {
+    "sha": "c9385d940827277dcc1c351ce4a7a4153e435252",
+    "message": "move iteration logic out of GlobPtr",
+    "author": null,
+    "committer": null,
+    "date": "2018-10-11T08:31:27+00:00",
+    "url": "https://github.com/dash-project/dash/commit/c9385d940827277dcc1c351ce4a7a4153e435252"
+  },
+  {
+    "sha": "bfdbeaf5a9218e442643454ef18fcc9148785699",
+    "message": "refactoring to improve readability",
+    "author": null,
+    "committer": null,
+    "date": "2018-10-08T16:21:23+00:00",
+    "url": "https://github.com/dash-project/dash/commit/bfdbeaf5a9218e442643454ef18fcc9148785699"
+  },
+  {
+    "sha": "011949a35ef2727ac5db9c56ffac04e7464c5819",
+    "message": "make dash::distance more efficient, eliminate recursion",
+    "author": null,
+    "committer": null,
+    "date": "2018-10-05T17:06:33+00:00",
+    "url": "https://github.com/dash-project/dash/commit/011949a35ef2727ac5db9c56ffac04e7464c5819"
+  },
+  {
+    "sha": "5c83db7dd69de2107b64cd0b0fed5682beaa3507",
+    "message": "Store GlobStaticMem instances into the MemorySpaceRegistry",
+    "author": null,
+    "committer": null,
+    "date": "2018-10-05T14:23:38+00:00",
+    "url": "https://github.com/dash-project/dash/commit/5c83db7dd69de2107b64cd0b0fed5682beaa3507"
+  },
+  {
+    "sha": "9920f5ffaea865bc7c265841d04916f6e0087d34",
+    "message": "Add IBM XL detection and compiler flags\n\nCMake prior to 3.10 has a bug that prevents it from detecting the xlc\nand xlC compilers. Instead it sees them as Clang.\n\nWe use a macro instead. Also CMake <3 does not have\nCHECK_CXX_SYMBOL_EXISTS so we have to rely on C for both flags.\n\nSee https://gitlab.kitware.com/cmake/cmake/issues/17784",
+    "author": "pascalj",
+    "committer": "pascalj",
+    "date": "2018-10-05T13:06:55+00:00",
+    "url": "https://github.com/dash-project/dash/commit/9920f5ffaea865bc7c265841d04916f6e0087d34"
+  },
+  {
+    "sha": "52fb84d410b9604a1950fbcfa249505571e5c7fb",
+    "message": "hopefully a fix for gcc 4.x in CI",
+    "author": null,
+    "committer": null,
+    "date": "2018-10-05T09:45:23+00:00",
+    "url": "https://github.com/dash-project/dash/commit/52fb84d410b9604a1950fbcfa249505571e5c7fb"
+  },
+  {
+    "sha": "f1fc5c87829f630af4eb590ee2428e7b9de917f7",
+    "message": "remove dash::distance of two raw dart pointers",
+    "author": null,
+    "committer": null,
+    "date": "2018-10-05T09:36:44+00:00",
+    "url": "https://github.com/dash-project/dash/commit/f1fc5c87829f630af4eb590ee2428e7b9de917f7"
+  },
+  {
+    "sha": "d8515f164cc33d8df402ac0289efa386ab50bdf5",
+    "message": "remove GlobConstPtr",
+    "author": null,
+    "committer": null,
+    "date": "2018-10-05T09:34:10+00:00",
+    "url": "https://github.com/dash-project/dash/commit/d8515f164cc33d8df402ac0289efa386ab50bdf5"
+  },
+  {
+    "sha": "80a084af8c12d7ac91eed2e403f1e8e08ae9f804",
+    "message": "remove RawDartPointer as it is useless now",
+    "author": null,
+    "committer": null,
+    "date": "2018-10-05T08:56:13+00:00",
+    "url": "https://github.com/dash-project/dash/commit/80a084af8c12d7ac91eed2e403f1e8e08ae9f804"
+  },
+  {
+    "sha": "1341334063cf27f8556f0038d731fa66efc1c9ac",
+    "message": "introduce a dash::make_unique allocation routine",
+    "author": null,
+    "committer": null,
+    "date": "2018-10-05T08:04:45+00:00",
+    "url": "https://github.com/dash-project/dash/commit/1341334063cf27f8556f0038d731fa66efc1c9ac"
+  },
+  {
+    "sha": "40fb65820755a46d9ccb03999f49d86f0ff4546f",
+    "message": "Const correctness in converting constructor of GlobPtr",
+    "author": null,
+    "committer": null,
+    "date": "2018-10-05T08:04:10+00:00",
+    "url": "https://github.com/dash-project/dash/commit/40fb65820755a46d9ccb03999f49d86f0ff4546f"
+  },
+  {
+    "sha": "b1e4c43550314e16c6175796f8cc78e91547ba24",
+    "message": "add workaround for missing const correctness in Coarray",
+    "author": null,
+    "committer": null,
+    "date": "2018-10-05T07:56:47+00:00",
+    "url": "https://github.com/dash-project/dash/commit/b1e4c43550314e16c6175796f8cc78e91547ba24"
+  },
+  {
+    "sha": "24616940aac9843abeeca086be9c50aa52cdf99a",
+    "message": "Remove SymmetricAllocator",
+    "author": null,
+    "committer": null,
+    "date": "2018-10-05T07:48:34+00:00",
+    "url": "https://github.com/dash-project/dash/commit/24616940aac9843abeeca086be9c50aa52cdf99a"
+  },
+  {
+    "sha": "c8853e1ebbff424903106d522e0005a23b85ac63",
+    "message": "Merge remote-tracking branch 'dash/development' into feat-memory-spaces",
+    "author": null,
+    "committer": null,
+    "date": "2018-10-05T07:10:37+00:00",
+    "url": "https://github.com/dash-project/dash/commit/c8853e1ebbff424903106d522e0005a23b85ac63"
+  },
+  {
+    "sha": "e29dafb11e83ea4da15c3e706387ea9feb0458d6",
+    "message": "use pattern member",
+    "author": null,
+    "committer": null,
+    "date": "2018-10-02T20:05:54+00:00",
+    "url": "https://github.com/dash-project/dash/commit/e29dafb11e83ea4da15c3e706387ea9feb0458d6"
+  },
+  {
+    "sha": "d6370f1ea64259d61394bf6e8a1308b9a9d0c47c",
+    "message": "fix for gcc 4.x",
+    "author": null,
+    "committer": null,
+    "date": "2018-10-02T19:07:51+00:00",
+    "url": "https://github.com/dash-project/dash/commit/d6370f1ea64259d61394bf6e8a1308b9a9d0c47c"
+  },
+  {
+    "sha": "e4c01dce29b46f87023e0a453fab7ca60369a68c",
+    "message": "check for available memory before flush",
+    "author": null,
+    "committer": null,
+    "date": "2018-10-02T11:30:30+00:00",
+    "url": "https://github.com/dash-project/dash/commit/e4c01dce29b46f87023e0a453fab7ca60369a68c"
+  },
+  {
+    "sha": "1a266c0cf21bc12a8cc65c60e1d58823b172cf4a",
+    "message": "use pattern member insted of original pattern reference",
+    "author": null,
+    "committer": null,
+    "date": "2018-10-02T08:55:56+00:00",
+    "url": "https://github.com/dash-project/dash/commit/1a266c0cf21bc12a8cc65c60e1d58823b172cf4a"
+  },
+  {
+    "sha": "f2581c0503c0bdc54c40c691d669b4a5f57022c1",
+    "message": "minor fixes with new memory space model",
+    "author": null,
+    "committer": null,
+    "date": "2018-10-01T09:05:59+00:00",
+    "url": "https://github.com/dash-project/dash/commit/f2581c0503c0bdc54c40c691d669b4a5f57022c1"
+  },
+  {
+    "sha": "73c88c302c39410a004da028d02fbc5e116fa279",
+    "message": "Merge pull request #595 from dash-project/dash-cmake-fies\n\nMinor fixes to DASH CMake files",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2018-10-01T08:09:09+00:00",
+    "url": "https://github.com/dash-project/dash/commit/73c88c302c39410a004da028d02fbc5e116fa279"
+  },
+  {
+    "sha": "80fc1a5ae44cb07749e6d4745fcbfcd968bc44f4",
+    "message": "fix minor bug in matrix local iterator",
+    "author": null,
+    "committer": null,
+    "date": "2018-10-01T07:14:17+00:00",
+    "url": "https://github.com/dash-project/dash/commit/80fc1a5ae44cb07749e6d4745fcbfcd968bc44f4"
+  },
+  {
+    "sha": "2e4cdc65332203a89b53ce1b260227acbd58947e",
+    "message": "ArrayTest can successfully pass; MatrixTest still not",
+    "author": null,
+    "committer": null,
+    "date": "2018-09-30T12:30:12+00:00",
+    "url": "https://github.com/dash-project/dash/commit/2e4cdc65332203a89b53ce1b260227acbd58947e"
+  },
+  {
+    "sha": "94e6d5840e84d75f888157b3fdf9719a4a63f99e",
+    "message": "remove value_type in global memory type",
+    "author": null,
+    "committer": null,
+    "date": "2018-09-30T07:56:41+00:00",
+    "url": "https://github.com/dash-project/dash/commit/94e6d5840e84d75f888157b3fdf9719a4a63f99e"
+  },
+  {
+    "sha": "7e53f06c82417adcd680f2cad5921fd04fe13b00",
+    "message": "Fix setting of pthread flag",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2018-09-28T12:33:57+00:00",
+    "url": "https://github.com/dash-project/dash/commit/7e53f06c82417adcd680f2cad5921fd04fe13b00"
+  },
+  {
+    "sha": "647ac4f59be0c5d6d4788abad6c075d4aa829c27",
+    "message": "Fix CXX ignore flag used for Intel MPI",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2018-09-28T12:31:46+00:00",
+    "url": "https://github.com/dash-project/dash/commit/647ac4f59be0c5d6d4788abad6c075d4aa829c27"
+  },
+  {
+    "sha": "26ceac8f55058ef349dda0103ef80e89ccf98be6",
+    "message": "Merge pull request #574 from dash-project/feat-dart-memallocator\n\nDART non-collective global memory allocator",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2018-09-28T10:10:25+00:00",
+    "url": "https://github.com/dash-project/dash/commit/26ceac8f55058ef349dda0103ef80e89ccf98be6"
+  },
+  {
+    "sha": "1345f16353513a822d5597b9232cee78d201cc7b",
+    "message": "Merge branch 'development' into feat-dart-memallocator",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2018-09-28T08:06:41+00:00",
+    "url": "https://github.com/dash-project/dash/commit/1345f16353513a822d5597b9232cee78d201cc7b"
+  },
+  {
+    "sha": "f15e3786f8105f2c81196e488591a917813493aa",
+    "message": "Merge pull request #591 from dash-project/feat-dash-reduce\n\nRename dash::accumulate -> dash::reduce",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2018-09-28T08:04:12+00:00",
+    "url": "https://github.com/dash-project/dash/commit/f15e3786f8105f2c81196e488591a917813493aa"
+  },
+  {
+    "sha": "36f479b152aa518afca57f967a8dcc797abf1bbb",
+    "message": "Merge branch 'development' into feat-dash-reduce",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2018-09-27T13:12:12+00:00",
+    "url": "https://github.com/dash-project/dash/commit/36f479b152aa518afca57f967a8dcc797abf1bbb"
+  },
+  {
+    "sha": "89aef9b06a2789a0df929e7fc9f5efb0dd384c03",
+    "message": "added a memory space registry to map native pointers <-> segments",
+    "author": null,
+    "committer": null,
+    "date": "2018-09-26T08:27:53+00:00",
+    "url": "https://github.com/dash-project/dash/commit/89aef9b06a2789a0df929e7fc9f5efb0dd384c03"
+  },
+  {
+    "sha": "29f55bd1f0942d676798a782205b994a0d7a4cbc",
+    "message": "memory space deal only with bytes, so no value type anymore",
+    "author": null,
+    "committer": null,
+    "date": "2018-09-26T08:27:37+00:00",
+    "url": "https://github.com/dash-project/dash/commit/29f55bd1f0942d676798a782205b994a0d7a4cbc"
+  },
+  {
+    "sha": "78efc4c7d536010e99cf2c42bd6df5b769bc1065",
+    "message": "removed printing of value in debug messages as arbitrary types might be passed in",
+    "author": "fmoessbauer",
+    "committer": "fmoessbauer",
+    "date": "2018-09-24T16:43:18+00:00",
+    "url": "https://github.com/dash-project/dash/commit/78efc4c7d536010e99cf2c42bd6df5b769bc1065"
+  },
+  {
+    "sha": "5f72878bb50a0526229aa35a72e1c858616bfb5e",
+    "message": "Fix ambiguity in dash::reduce",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2018-09-23T19:26:48+00:00",
+    "url": "https://github.com/dash-project/dash/commit/5f72878bb50a0526229aa35a72e1c858616bfb5e"
+  },
+  {
+    "sha": "cde471212f2350387024710eb7158743d58db415",
+    "message": "Remove default value of init value in dash::reduce",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2018-09-23T15:38:20+00:00",
+    "url": "https://github.com/dash-project/dash/commit/cde471212f2350387024710eb7158743d58db415"
+  },
+  {
+    "sha": "e6eb0713ee2be270191e1fbd9841ab8f7c78381d",
+    "message": "Clarify documentation of dash::reduce as requested by reviews",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2018-09-23T15:38:00+00:00",
+    "url": "https://github.com/dash-project/dash/commit/e6eb0713ee2be270191e1fbd9841ab8f7c78381d"
+  },
+  {
+    "sha": "e3e24193ab8958b4a0c8ea677fcfdfcce2a9094c",
+    "message": "Merge branch 'development' into feat-dash-bcast",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2018-09-23T13:50:32+00:00",
+    "url": "https://github.com/dash-project/dash/commit/e3e24193ab8958b4a0c8ea677fcfdfcce2a9094c"
+  },
+  {
+    "sha": "98460b39f76f53ed5e2f813f77c773b871b659ee",
+    "message": "Merge pull request #592 from dash-project/dash-gitignore-hidden\n\nGit: Ignore all hidden files by default",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2018-09-23T13:48:29+00:00",
+    "url": "https://github.com/dash-project/dash/commit/98460b39f76f53ed5e2f813f77c773b871b659ee"
+  },
+  {
+    "sha": "9101a30596d4788259b57fe49b2e45a5af50add3",
+    "message": "Rename dash::bcast to dash::broadcast",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2018-09-23T13:47:15+00:00",
+    "url": "https://github.com/dash-project/dash/commit/9101a30596d4788259b57fe49b2e45a5af50add3"
+  },
+  {
+    "sha": "316985174ccfb8a534c6a2188ecc0d14ca61bd9a",
+    "message": "Fix includes in Coevent.h to break cyclic includes",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2018-09-23T13:45:56+00:00",
+    "url": "https://github.com/dash-project/dash/commit/316985174ccfb8a534c6a2188ecc0d14ca61bd9a"
+  },
+  {
+    "sha": "f1baad887bda793f78d4129907a758a2d8f9cd08",
+    "message": "Merge remote-tracking branch 'dash/development' into feat-memory-spaces",
+    "author": null,
+    "committer": null,
+    "date": "2018-09-23T09:43:56+00:00",
+    "url": "https://github.com/dash-project/dash/commit/f1baad887bda793f78d4129907a758a2d8f9cd08"
+  },
+  {
+    "sha": "87f80db4d12f1769d8fba878215ddb4b9314a362",
+    "message": "remove dead code",
+    "author": null,
+    "committer": null,
+    "date": "2018-09-23T09:43:32+00:00",
+    "url": "https://github.com/dash-project/dash/commit/87f80db4d12f1769d8fba878215ddb4b9314a362"
+  },
+  {
+    "sha": "973a0558b304b7bf5d39815c0569cfb9749813ff",
+    "message": "Clarify documentation of dash::bcast",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2018-09-22T18:03:45+00:00",
+    "url": "https://github.com/dash-project/dash/commit/973a0558b304b7bf5d39815c0569cfb9749813ff"
+  },
+  {
+    "sha": "50d81f0d77c55a54196a618342b4d481e481d33e",
+    "message": "Add support for CoArrays to dash::bcast",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2018-09-22T18:03:31+00:00",
+    "url": "https://github.com/dash-project/dash/commit/50d81f0d77c55a54196a618342b4d481e481d33e"
+  },
+  {
+    "sha": "69eda27aed684199017674bbfff5aa4a4651a499",
+    "message": "Add files in include/dash/std/*.h to release",
+    "author": "fuerlinger",
+    "committer": "fuerlinger",
+    "date": "2018-09-22T14:08:46+00:00",
+    "url": "https://github.com/dash-project/dash/commit/69eda27aed684199017674bbfff5aa4a4651a499"
+  },
+  {
+    "sha": "1a6e9d04ab6719851a41fefd0b382c03f0211a93",
+    "message": "Merge pull request #570 from rkowalewski/sup-sort-refactor\n\nPerformance efficiency improvements for dash::sort",
+    "author": null,
+    "committer": "web-flow",
+    "date": "2018-09-22T11:40:17+00:00",
+    "url": "https://github.com/dash-project/dash/commit/1a6e9d04ab6719851a41fefd0b382c03f0211a93"
+  },
+  {
+    "sha": "e9a45c33f3a492d89ebbc27a09a84ab1cb493fd1",
+    "message": "Bcast: Clarify that the range has to have the same size on all units",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2018-09-21T21:11:08+00:00",
+    "url": "https://github.com/dash-project/dash/commit/e9a45c33f3a492d89ebbc27a09a84ab1cb493fd1"
+  },
+  {
+    "sha": "fcf05594b5b33860b155c2b1ae42ee84e3cf867b",
+    "message": "Add tests for dash::bcast",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2018-09-21T20:36:00+00:00",
+    "url": "https://github.com/dash-project/dash/commit/fcf05594b5b33860b155c2b1ae42ee84e3cf867b"
+  },
+  {
+    "sha": "1700822159f5509bb7032e244357d5a0b6c5be07",
+    "message": "Add dash::Shared::team() and dash::Shared::owner()",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2018-09-21T20:35:44+00:00",
+    "url": "https://github.com/dash-project/dash/commit/1700822159f5509bb7032e244357d5a0b6c5be07"
+  },
+  {
+    "sha": "9f5313b2df53a5a093651978e159477762811c27",
+    "message": "Add dash::bcast",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2018-09-21T20:35:17+00:00",
+    "url": "https://github.com/dash-project/dash/commit/9f5313b2df53a5a093651978e159477762811c27"
+  },
+  {
+    "sha": "379fc6ec3a1f062e6855bb305fd681a972d0d845",
+    "message": "Fix documentation for dash::reduce",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2018-09-21T20:32:21+00:00",
+    "url": "https://github.com/dash-project/dash/commit/379fc6ec3a1f062e6855bb305fd681a972d0d845"
+  },
+  {
+    "sha": "62fc633c293a507f3182af864bc7de8df58a32e8",
+    "message": "Directly specify return type of dash::reduce",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2018-09-21T15:32:50+00:00",
+    "url": "https://github.com/dash-project/dash/commit/62fc633c293a507f3182af864bc7de8df58a32e8"
+  },
+  {
+    "sha": "eaf86287befc213068f9df5975713c019228f8ed",
+    "message": "Do not throw in the d'tor of dash::Team",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2018-09-21T15:19:06+00:00",
+    "url": "https://github.com/dash-project/dash/commit/eaf86287befc213068f9df5975713c019228f8ed"
+  },
+  {
+    "sha": "4bc7d15bfc638edb1c57cd75ac46b626ac125097",
+    "message": "Bump C++ standard version C++14, adjust minimum compiler versions",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2018-09-21T15:01:32+00:00",
+    "url": "https://github.com/dash-project/dash/commit/4bc7d15bfc638edb1c57cd75ac46b626ac125097"
+  },
+  {
+    "sha": "be75867729f05d647277ac37183587c2243961a4",
+    "message": "Git: Ignore all hidden files by default",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2018-09-21T14:45:53+00:00",
+    "url": "https://github.com/dash-project/dash/commit/be75867729f05d647277ac37183587c2243961a4"
+  },
+  {
+    "sha": "2da72aacf33efb547d17c834d76f389e2e57d722",
+    "message": "Merge branch 'development' into feat-dash-reduce",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2018-09-21T14:41:05+00:00",
+    "url": "https://github.com/dash-project/dash/commit/2da72aacf33efb547d17c834d76f389e2e57d722"
+  },
+  {
+    "sha": "882ec36d8f2e857d6a3fb020a590bb229df8a013",
+    "message": "Rename dash::accumulate -> dash::reduce",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2018-09-21T14:28:38+00:00",
+    "url": "https://github.com/dash-project/dash/commit/882ec36d8f2e857d6a3fb020a590bb229df8a013"
+  },
+  {
+    "sha": "0a87bd66e07bc7b9405cffb7ec2e1ccfbd45d48c",
+    "message": "Merge branch 'development' into feat-dart-memallocator",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2018-09-21T14:24:02+00:00",
+    "url": "https://github.com/dash-project/dash/commit/0a87bd66e07bc7b9405cffb7ec2e1ccfbd45d48c"
+  },
+  {
+    "sha": "20e78b7f4d7b358be2ce22bb89881873269764cf",
+    "message": "check for self assignment in GlobRef",
+    "author": null,
+    "committer": null,
+    "date": "2018-09-21T11:59:00+00:00",
+    "url": "https://github.com/dash-project/dash/commit/20e78b7f4d7b358be2ce22bb89881873269764cf"
+  },
+  {
+    "sha": "531a317ce49078fdc75e99f5597be18956996f3e",
+    "message": "minor changes",
+    "author": null,
+    "committer": null,
+    "date": "2018-09-21T11:58:51+00:00",
+    "url": "https://github.com/dash-project/dash/commit/531a317ce49078fdc75e99f5597be18956996f3e"
+  },
+  {
+    "sha": "8ced77ccbb675b6add28abaf3d5c4e275bfb0b47",
+    "message": "use dash::max_align_t instead of std::max_align_t",
+    "author": null,
+    "committer": null,
+    "date": "2018-09-21T09:43:28+00:00",
+    "url": "https://github.com/dash-project/dash/commit/8ced77ccbb675b6add28abaf3d5c4e275bfb0b47"
+  },
+  {
+    "sha": "169f6fd88f54d0b6c75273d99708ec518c78b25e",
+    "message": "added missing include",
+    "author": null,
+    "committer": null,
+    "date": "2018-09-21T09:35:25+00:00",
+    "url": "https://github.com/dash-project/dash/commit/169f6fd88f54d0b6c75273d99708ec518c78b25e"
+  },
+  {
+    "sha": "6f7470c19b2064d63beb97abe25e6e6ad0909c87",
+    "message": "Merge remote-tracking branch 'dash/development' into feat-memory-spaces",
+    "author": null,
+    "committer": null,
+    "date": "2018-09-21T09:35:18+00:00",
+    "url": "https://github.com/dash-project/dash/commit/6f7470c19b2064d63beb97abe25e6e6ad0909c87"
+  },
+  {
+    "sha": "1ff20e53ecdf5a313cf398ab6d21d62dd37029bb",
+    "message": "check only if DART is initialized",
+    "author": null,
+    "committer": null,
+    "date": "2018-09-21T08:42:26+00:00",
+    "url": "https://github.com/dash-project/dash/commit/1ff20e53ecdf5a313cf398ab6d21d62dd37029bb"
+  },
+  {
+    "sha": "0d13ed4b86c8ea9c6c32d6a02fa6bab1d60efa56",
+    "message": "Merge branch 'development' into sup-sort-refactor",
+    "author": null,
+    "committer": "web-flow",
+    "date": "2018-09-21T08:26:03+00:00",
+    "url": "https://github.com/dash-project/dash/commit/0d13ed4b86c8ea9c6c32d6a02fa6bab1d60efa56"
+  },
+  {
+    "sha": "4f710f9976e02e755a229a418cd6018ebc8e1d9b",
+    "message": "Merge pull request #571 from dash-project/feat-mutex-delayed\n\nDelayed Initialization for dash::Mutex",
+    "author": null,
+    "committer": "web-flow",
+    "date": "2018-09-21T07:50:06+00:00",
+    "url": "https://github.com/dash-project/dash/commit/4f710f9976e02e755a229a418cd6018ebc8e1d9b"
+  },
+  {
+    "sha": "bf9f21daf3033c9b2e5c3a1aaf9b46e7aa7b3d71",
+    "message": "Merge branch 'development' into sup-sort-refactor",
+    "author": null,
+    "committer": "web-flow",
+    "date": "2018-09-21T07:29:55+00:00",
+    "url": "https://github.com/dash-project/dash/commit/bf9f21daf3033c9b2e5c3a1aaf9b46e7aa7b3d71"
+  },
+  {
+    "sha": "7f48d4937ff752f3515ea5c8eca531c32aa1a09a",
+    "message": "Merge branch 'development' into feat-mutex-delayed",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2018-09-21T07:00:23+00:00",
+    "url": "https://github.com/dash-project/dash/commit/7f48d4937ff752f3515ea5c8eca531c32aa1a09a"
+  },
+  {
+    "sha": "d870cc42c4d696fe4d15db36605b6d3a0efa5ae9",
+    "message": "Merge pull request #578 from rkowalewski/feat-shared-delayed\n\nDelayed Initialization for dash::Shared",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2018-09-21T06:59:08+00:00",
+    "url": "https://github.com/dash-project/dash/commit/d870cc42c4d696fe4d15db36605b6d3a0efa5ae9"
+  },
+  {
+    "sha": "5ff2f418ed6d6b6b156128af588f53caa329bfba",
+    "message": "Bring manual makefiles up to date",
+    "author": "fuerlinger",
+    "committer": "fuerlinger",
+    "date": "2018-09-20T12:03:54+00:00",
+    "url": "https://github.com/dash-project/dash/commit/5ff2f418ed6d6b6b156128af588f53caa329bfba"
+  },
+  {
+    "sha": "f4a5cc2b6ff097fe70a8828a36cf33ca4f1d0098",
+    "message": "Merge branch 'development' into feat-shared-delayed",
+    "author": null,
+    "committer": "web-flow",
+    "date": "2018-09-20T11:50:17+00:00",
+    "url": "https://github.com/dash-project/dash/commit/f4a5cc2b6ff097fe70a8828a36cf33ca4f1d0098"
+  },
+  {
+    "sha": "7ce94a2811138ddf2b81d6bdd64407a2430f4b26",
+    "message": "Merge pull request #583 from dash-project/bug-dart_buddy_new-mem-allocation\n\nFix level computation in dart buddy allocator",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2018-09-20T11:49:56+00:00",
+    "url": "https://github.com/dash-project/dash/commit/7ce94a2811138ddf2b81d6bdd64407a2430f4b26"
+  },
+  {
+    "sha": "3e0a00801388f62d2bb5293823b9547f90ade324",
+    "message": "Merge branch 'development' into feat-mutex-delayed",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2018-09-20T11:18:47+00:00",
+    "url": "https://github.com/dash-project/dash/commit/3e0a00801388f62d2bb5293823b9547f90ade324"
+  },
+  {
+    "sha": "2d29af832f68e99ddedf9c59fd2c1bf7e7ad2471",
+    "message": "Merge branch 'development' into bug-dart_buddy_new-mem-allocation",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2018-09-20T11:16:13+00:00",
+    "url": "https://github.com/dash-project/dash/commit/2d29af832f68e99ddedf9c59fd2c1bf7e7ad2471"
+  },
+  {
+    "sha": "5659f47a7b4351132e8e8473fba0603b101ecd04",
+    "message": "review comments regarding documentation",
+    "author": null,
+    "committer": null,
+    "date": "2018-09-20T11:15:39+00:00",
+    "url": "https://github.com/dash-project/dash/commit/5659f47a7b4351132e8e8473fba0603b101ecd04"
+  },
+  {
+    "sha": "c8be4620c876889fff314d223c5d565cdff6517e",
+    "message": "move includes into the cpp14 guard",
+    "author": null,
+    "committer": null,
+    "date": "2018-08-10T14:37:38+00:00",
+    "url": "https://github.com/dash-project/dash/commit/c8be4620c876889fff314d223c5d565cdff6517e"
+  },
+  {
+    "sha": "a7e93e1a1e1fee54552904c853e38f1975e8cdc5",
+    "message": "fix missing documentation",
+    "author": null,
+    "committer": null,
+    "date": "2018-08-10T14:36:56+00:00",
+    "url": "https://github.com/dash-project/dash/commit/a7e93e1a1e1fee54552904c853e38f1975e8cdc5"
+  },
+  {
+    "sha": "a09f2b92dec70f778114a60758eb78d433ab1728",
+    "message": "added unit test for delayed allocation",
+    "author": null,
+    "committer": null,
+    "date": "2018-08-10T14:26:53+00:00",
+    "url": "https://github.com/dash-project/dash/commit/a09f2b92dec70f778114a60758eb78d433ab1728"
+  },
+  {
+    "sha": "70bc0a867d34c01f05bdddcad23ab7054a78e265",
+    "message": "check return value of init",
+    "author": null,
+    "committer": null,
+    "date": "2018-08-03T15:22:08+00:00",
+    "url": "https://github.com/dash-project/dash/commit/70bc0a867d34c01f05bdddcad23ab7054a78e265"
+  },
+  {
+    "sha": "51ae0c6e2e24c6a69f3fbb88e21314f2544f36b7",
+    "message": "use default constructor",
+    "author": null,
+    "committer": null,
+    "date": "2018-08-03T15:11:02+00:00",
+    "url": "https://github.com/dash-project/dash/commit/51ae0c6e2e24c6a69f3fbb88e21314f2544f36b7"
+  },
+  {
+    "sha": "bae87a5013fe398d85986b2a9f0af9bff156c5b4",
+    "message": "check for double initialization",
+    "author": null,
+    "committer": null,
+    "date": "2018-08-03T15:08:30+00:00",
+    "url": "https://github.com/dash-project/dash/commit/bae87a5013fe398d85986b2a9f0af9bff156c5b4"
+  },
+  {
+    "sha": "2ff01e324ea8fa79690d18d60e69ecfc9eb6ea49",
+    "message": "delayed initialized for dash::Shared",
+    "author": null,
+    "committer": null,
+    "date": "2018-08-03T15:01:02+00:00",
+    "url": "https://github.com/dash-project/dash/commit/2ff01e324ea8fa79690d18d60e69ecfc9eb6ea49"
+  },
+  {
+    "sha": "f62aa4b577a9ea5b4b84612ba45705c91b5bc39e",
+    "message": "Merge pull request #590 from dash-project/enh-decl-bn-used\n\nBlockPattern: Remove also the comment before now removed variable",
+    "author": "fmoessbauer",
+    "committer": "web-flow",
+    "date": "2018-09-18T19:47:25+00:00",
+    "url": "https://github.com/dash-project/dash/commit/f62aa4b577a9ea5b4b84612ba45705c91b5bc39e"
+  },
+  {
+    "sha": "918f46cd4d7fcc77e76905caa57de52de68b0356",
+    "message": "BlockPattern: Remove also the comment before now removed variable\n\nSee #584",
+    "author": "bertwesarg",
+    "committer": "web-flow",
+    "date": "2018-09-18T19:11:24+00:00",
+    "url": "https://github.com/dash-project/dash/commit/918f46cd4d7fcc77e76905caa57de52de68b0356"
+  },
+  {
+    "sha": "3cedb7d531c4cf3c21d5a61aa6c1367bbdb2855d",
+    "message": "decoupling GlobPtr and MemorySpace",
+    "author": null,
+    "committer": null,
+    "date": "2018-09-18T19:05:13+00:00",
+    "url": "https://github.com/dash-project/dash/commit/3cedb7d531c4cf3c21d5a61aa6c1367bbdb2855d"
+  },
+  {
+    "sha": "0dd4684752e0cf3a74187916bb5a03b5f2b8e2c8",
+    "message": "Merge remote-tracking branch 'private/feat-shared-delayed' into feat-memory-spaces",
+    "author": null,
+    "committer": null,
+    "date": "2018-09-18T19:04:40+00:00",
+    "url": "https://github.com/dash-project/dash/commit/0dd4684752e0cf3a74187916bb5a03b5f2b8e2c8"
+  },
+  {
+    "sha": "7e31849d7ff05306e91e94ba7450a513cfcabecc",
+    "message": "Merge pull request #589 from dash-project/enh-decl-bn-used\n\nBlockPattern: Remove declared but never referenced variable warnings",
+    "author": "fmoessbauer",
+    "committer": "web-flow",
+    "date": "2018-09-18T11:51:01+00:00",
+    "url": "https://github.com/dash-project/dash/commit/7e31849d7ff05306e91e94ba7450a513cfcabecc"
+  },
+  {
+    "sha": "eddcb081ae798d311a20128514494e8a4d154bad",
+    "message": "fix documentation for GlobStaticMem",
+    "author": null,
+    "committer": null,
+    "date": "2018-09-18T11:33:08+00:00",
+    "url": "https://github.com/dash-project/dash/commit/eddcb081ae798d311a20128514494e8a4d154bad"
+  },
+  {
+    "sha": "c2661f70ed83c84142084c3f621b73b56ff8a5b6",
+    "message": "BlockPattern: Remove declared but never referenced warnings \n\nFixes #584",
+    "author": "bertwesarg",
+    "committer": "web-flow",
+    "date": "2018-09-18T08:00:51+00:00",
+    "url": "https://github.com/dash-project/dash/commit/c2661f70ed83c84142084c3f621b73b56ff8a5b6"
+  },
+  {
+    "sha": "6bc86551bacb02b3fd18d5a807b61b944e5a5cb2",
+    "message": "simplify memory space hierachy",
+    "author": null,
+    "committer": null,
+    "date": "2018-09-17T18:57:23+00:00",
+    "url": "https://github.com/dash-project/dash/commit/6bc86551bacb02b3fd18d5a807b61b944e5a5cb2"
+  },
+  {
+    "sha": "ffc20bbd1e4c9b246f72820acda47bd02526dcab",
+    "message": "replace GlobStaticMem with NeoGlobStaticMem",
+    "author": null,
+    "committer": null,
+    "date": "2018-09-16T21:52:12+00:00",
+    "url": "https://github.com/dash-project/dash/commit/ffc20bbd1e4c9b246f72820acda47bd02526dcab"
+  },
+  {
+    "sha": "6b900ad3c4d6cced41e21eb38fbb8fca30994d32",
+    "message": "separate GlobStaticMem and GlobUnitMem",
+    "author": null,
+    "committer": null,
+    "date": "2018-09-16T15:20:13+00:00",
+    "url": "https://github.com/dash-project/dash/commit/6b900ad3c4d6cced41e21eb38fbb8fca30994d32"
+  },
+  {
+    "sha": "2549e2613f6a9176ad75b040947da2e8f7bc2f23",
+    "message": "Update dart_mem.c\n\nEnable the possibility to allocate more than 2 GiB",
+    "author": "tuxamito",
+    "committer": "web-flow",
+    "date": "2018-09-14T09:39:15+00:00",
+    "url": "https://github.com/dash-project/dash/commit/2549e2613f6a9176ad75b040947da2e8f7bc2f23"
+  },
+  {
+    "sha": "4cd6e180c611f3c111edb2c8ff6d5f5fb8fc47fc",
+    "message": "Update dart_mem.c\n\nImproved the num_level() parameter checks",
+    "author": "tuxamito",
+    "committer": "web-flow",
+    "date": "2018-09-13T11:56:23+00:00",
+    "url": "https://github.com/dash-project/dash/commit/4cd6e180c611f3c111edb2c8ff6d5f5fb8fc47fc"
+  },
+  {
+    "sha": "2dda575ffbd62fe1837769ef0f1d3c965399f28d",
+    "message": "Update dart_mem.c\n\nchanged constant from decial to hex representation",
+    "author": "tuxamito",
+    "committer": "web-flow",
+    "date": "2018-09-13T11:07:42+00:00",
+    "url": "https://github.com/dash-project/dash/commit/2dda575ffbd62fe1837769ef0f1d3c965399f28d"
+  },
+  {
+    "sha": "cd57877d5fea77cd4d8a6616d5e5e3aee2285891",
+    "message": "Update dart_mem.c\n\nNew \"num_level()\" function.  Returns the right type, is deadlock-free, and reduces computation.",
+    "author": "tuxamito",
+    "committer": "web-flow",
+    "date": "2018-09-13T08:56:48+00:00",
+    "url": "https://github.com/dash-project/dash/commit/cd57877d5fea77cd4d8a6616d5e5e3aee2285891"
+  },
+  {
+    "sha": "4285568cc1b31e15cdbe8adb0e78da8c8d2eda4c",
+    "message": "Update dart_initialization.c\n\nForce DART_LOCAL_ALLOC_SIZE literal to be interpreted as unsigned long (otherwise it is a signed integer), avoiding problems when requesting large amounts of memory.",
+    "author": "tuxamito",
+    "committer": "web-flow",
+    "date": "2018-09-13T08:53:11+00:00",
+    "url": "https://github.com/dash-project/dash/commit/4285568cc1b31e15cdbe8adb0e78da8c8d2eda4c"
+  },
+  {
+    "sha": "3361eaafa54bb1f13370f991206db5e18a27f03c",
+    "message": "integrate new memory spaces into dash::Shared",
+    "author": null,
+    "committer": null,
+    "date": "2018-09-13T08:15:25+00:00",
+    "url": "https://github.com/dash-project/dash/commit/3361eaafa54bb1f13370f991206db5e18a27f03c"
+  },
+  {
+    "sha": "bd611e272a347f6e987badd73d7b3a18e7d26b7a",
+    "message": "Merge remote-tracking branch 'dash/development' into feat-memory-spaces",
+    "author": null,
+    "committer": null,
+    "date": "2018-09-12T11:23:13+00:00",
+    "url": "https://github.com/dash-project/dash/commit/bd611e272a347f6e987badd73d7b3a18e7d26b7a"
+  },
+  {
+    "sha": "7cf3e5e538428e5cdf188f92240046dcce7d2582",
+    "message": "Merge pull request #581 from dash-project/bug-hostname\n\nFix processing of hostnames longer/equal DART_LOCALITY_HOST_MAX_SIZE",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2018-09-03T08:26:53+00:00",
+    "url": "https://github.com/dash-project/dash/commit/7cf3e5e538428e5cdf188f92240046dcce7d2582"
+  },
+  {
+    "sha": "b2a6e40569d3f3bec4615bd2cc05ad3e10f91747",
+    "message": "host name size changed to HOST_MAX_SIZE and null-termination byte check",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2018-08-31T08:58:43+00:00",
+    "url": "https://github.com/dash-project/dash/commit/b2a6e40569d3f3bec4615bd2cc05ad3e10f91747"
+  },
+  {
+    "sha": "d34c46f939f438d5123b30c0f4aba53f864adee8",
+    "message": "gethostname: wrong string length",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2018-08-30T09:04:15+00:00",
+    "url": "https://github.com/dash-project/dash/commit/d34c46f939f438d5123b30c0f4aba53f864adee8"
+  },
+  {
+    "sha": "f10975f39cabd9efeedb249cf91cca778bf90f3c",
+    "message": "fixed bug in StencilIterator boundary constructor",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2018-08-28T14:15:19+00:00",
+    "url": "https://github.com/dash-project/dash/commit/f10975f39cabd9efeedb249cf91cca778bf90f3c"
+  },
+  {
+    "sha": "18197026da0cae1328c4694354ebfda6228a75b3",
+    "message": "Merge branch 'development' of https://github.com/dash-project/dash into feat-halo",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2018-08-28T08:20:39+00:00",
+    "url": "https://github.com/dash-project/dash/commit/18197026da0cae1328c4694354ebfda6228a75b3"
+  },
+  {
+    "sha": "b4835b8a349b6b4f919ffa8246d77d512f35fc28",
+    "message": "Merge pull request #580 from dash-project/bug-579-gcc8\n\nfixes issue #579",
+    "author": "fmoessbauer",
+    "committer": "web-flow",
+    "date": "2018-08-28T07:48:52+00:00",
+    "url": "https://github.com/dash-project/dash/commit/b4835b8a349b6b4f919ffa8246d77d512f35fc28"
+  },
+  {
+    "sha": "a09535eb691b1cc4afa4fc3fb6cd9a9df46cbeac",
+    "message": "removed redundant empty template",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2018-08-27T15:00:48+00:00",
+    "url": "https://github.com/dash-project/dash/commit/a09535eb691b1cc4afa4fc3fb6cd9a9df46cbeac"
+  },
+  {
+    "sha": "9571061f7d71827010102d400e47fbc78595d6c7",
+    "message": "fix naming",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2018-08-27T07:37:35+00:00",
+    "url": "https://github.com/dash-project/dash/commit/9571061f7d71827010102d400e47fbc78595d6c7"
+  },
+  {
+    "sha": "e3171156dc3e13943aecb618c7663fd453ecaebc",
+    "message": "Merge branch 'development' of https://github.com/dash-project/dash into feat-halo",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2018-08-24T13:00:01+00:00",
+    "url": "https://github.com/dash-project/dash/commit/e3171156dc3e13943aecb618c7663fd453ecaebc"
+  },
+  {
+    "sha": "b9b5b350869844c9226f0a542d9ca8bd933acbc8",
+    "message": "- bug fix for operator+ and operator- (Stenciliterator)\n- some documentation",
+    "author": "dhinf",
+    "committer": "dhinf",
+    "date": "2018-08-24T12:57:14+00:00",
+    "url": "https://github.com/dash-project/dash/commit/b9b5b350869844c9226f0a542d9ca8bd933acbc8"
+  },
+  {
+    "sha": "245e2a6617968da67a0ce8491ec53ff32016be8e",
+    "message": "Merge branch 'development' into feat-dart-memallocator",
+    "author": "devreal",
+    "committer": "web-flow",
+    "date": "2018-08-24T12:42:53+00:00",
+    "url": "https://github.com/dash-project/dash/commit/245e2a6617968da67a0ce8491ec53ff32016be8e"
+  },
+  {
+    "sha": "70e2aaabdd1b37d6fb293ff8c248ea03fc815886",
+    "message": "Clarify which unit may free memory allocated from the allocator",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2018-08-24T11:48:08+00:00",
+    "url": "https://github.com/dash-project/dash/commit/70e2aaabdd1b37d6fb293ff8c248ea03fc815886"
+  },
+  {
+    "sha": "db3f2656f1a2a7ddb692215735911ce729a2e789",
+    "message": "Add additional test cases for DART allocator",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2018-08-24T11:44:21+00:00",
+    "url": "https://github.com/dash-project/dash/commit/db3f2656f1a2a7ddb692215735911ce729a2e789"
+  },
+  {
+    "sha": "0175997802bbb758209be842682c9349f1bb2b92",
+    "message": "Fix indentation in buddy allocator",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2018-08-24T11:43:40+00:00",
+    "url": "https://github.com/dash-project/dash/commit/0175997802bbb758209be842682c9349f1bb2b92"
+  },
+  {
+    "sha": "92ab6f2a104c99a7818049f0bae67335f9f51e99",
+    "message": "Fix error handling in DART allocator",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2018-08-24T11:43:07+00:00",
+    "url": "https://github.com/dash-project/dash/commit/92ab6f2a104c99a7818049f0bae67335f9f51e99"
+  },
+  {
+    "sha": "4630fb3188d5fda0e24e2b1f9aabff9a659b4bf8",
+    "message": "Refine documentation of dart_allocator_new",
+    "author": "devreal",
+    "committer": "devreal",
+    "date": "2018-08-24T11:42:26+00:00",
+    "url": "https://github.com/dash-project/dash/commit/4630fb3188d5fda0e24e2b1f9aabff9a659b4bf8"
+  },
+  {
+    "sha": "297ac82c1fcabdf577815fd0b6552a33f3d48a2f",
+    "message": "minor change",
+    "author": null,
+    "committer": null,
+    "date": "2018-08-19T09:50:45+00:00",
+    "url": "https://github.com/dash-project/dash/commit/297ac82c1fcabdf577815fd0b6552a33f3d48a2f"
+  },
+  {
+    "sha": "fe7c839cdb9640e72c5366481d7c7ea9d078fb8c",
+    "message": "Merge remote-tracking branch 'dash/development' into feat-memory-spaces",
+    "author": null,
+    "committer": null,
+    "date": "2018-08-16T14:02:21+00:00",
+    "url": "https://github.com/dash-project/dash/commit/fe7c839cdb9640e72c5366481d7c7ea9d078fb8c"
+  },
+  {
+    "sha": "7f1ffff50b2bd9104bd7825603312ef0ec882aab",
+    "message": "added some additional notes and hints",
+    "author": null,
+    "committer": null,
+    "date": "2018-08-15T09:39:30+00:00",
+    "url": "https://github.com/dash-project/dash/commit/7f1ffff50b2bd9104bd7825603312ef0ec882aab"
+  },
+  {
+    "sha": "3f709fe608454e435581e3be3a38d9ad5c959244",
+    "message": "remove unused typedef",
+    "author": null,
+    "committer": null,
+    "date": "2018-08-12T12:37:49+00:00",
+    "url": "https://github.com/dash-project/dash/commit/3f709fe608454e435581e3be3a38d9ad5c959244"
+  },
+  {
+    "sha": "e2001e8ea05e1dfcb4bf6b1eef777f9c17832170",
+    "message": "move includes into the cpp14 guard",
+    "author": null,
+    "committer": null,
+    "date": "2018-08-10T14:37:38+00:00",
+    "url": "https://github.com/dash-project/dash/commit/e2001e8ea05e1dfcb4bf6b1eef777f9c17832170"
+  },
+  {
+    "sha": "553363306876b5ec9250c85a8c2e4dc166fa7174",
+    "message": "fix missing documentation",
+    "author": null,
+    "committer": null,
+    "date": "2018-08-10T14:36:56+00:00",
+    "url": "https://github.com/dash-project/dash/commit/553363306876b5ec9250c85a8c2e4dc166fa7174"
+  },
+  {
+    "sha": "044fcf52e71532ac0cf4a2bfb037b9c72f9aad82",
+    "message": "added unit test for delayed allocation",
+    "author": null,
+    "committer": null,
+    "date": "2018-08-10T14:26:53+00:00",
+    "url": "https://github.com/dash-project/dash/commit/044fcf52e71532ac0cf4a2bfb037b9c72f9aad82"
+  }
+]

@@ -1,0 +1,4002 @@
+[
+  {
+    "sha": "67965e802480ea6a4d5036fb0b3038929187e0f2",
+    "message": "meta(mssql): ensure sequential run to fix flaky test (#18037)",
+    "author": "SippieCup",
+    "committer": "web-flow",
+    "date": "2025-10-22T14:26:52+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/67965e802480ea6a4d5036fb0b3038929187e0f2"
+  },
+  {
+    "sha": "5ed91795fe6641ac20e22360184ccc03fc7d7853",
+    "message": "meta: update dependency eslint-plugin-jsdoc to v61.1.5",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-20T10:35:24+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/5ed91795fe6641ac20e22360184ccc03fc7d7853"
+  },
+  {
+    "sha": "73b88580d210084f7ccac8f80883834cf3928406",
+    "message": "meta: update dependency eslint-plugin-jsdoc to v61 (#18025)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-18T14:26:46+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/73b88580d210084f7ccac8f80883834cf3928406"
+  },
+  {
+    "sha": "d48e164e5001fd68b96779936b31f7c74c4f6a61",
+    "message": "meta: update amannn/action-semantic-pull-request action to v6 (#18022)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-18T06:56:22+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/d48e164e5001fd68b96779936b31f7c74c4f6a61"
+  },
+  {
+    "sha": "3b0291ebc02aa735aa2e2a4212dd101a73a5c784",
+    "message": "meta: update actions/stale action to v10 (#18021)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-17T15:54:46+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/3b0291ebc02aa735aa2e2a4212dd101a73a5c784"
+  },
+  {
+    "sha": "2dc744ee31fe82950bbc2d12077c6b74a506c280",
+    "message": "meta: update actions/setup-node action to v6 (#18020)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-17T07:55:59+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/2dc744ee31fe82950bbc2d12077c6b74a506c280"
+  },
+  {
+    "sha": "3bded6590481f5ed5a5bc3297bd803074be85aec",
+    "message": "meta: update actions/github-script action to v8 (#18019)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-17T07:32:46+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/3bded6590481f5ed5a5bc3297bd803074be85aec"
+  },
+  {
+    "sha": "f930b2ef570754a6f260a413e60bdf7202d7a7de",
+    "message": "meta: update actions/checkout action to v5 (#18018)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-17T06:38:33+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/f930b2ef570754a6f260a413e60bdf7202d7a7de"
+  },
+  {
+    "sha": "fdff229c7d25600971f67162bf0123fdc5940073",
+    "message": "meta: update yarn to v4.10.3",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-16T21:48:00+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/fdff229c7d25600971f67162bf0123fdc5940073"
+  },
+  {
+    "sha": "1cb31177a7091c7c81085cfc2db0dc83b9833111",
+    "message": "meta: update dependency nx to v21.6.5 (#18016)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-16T20:55:13+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/1cb31177a7091c7c81085cfc2db0dc83b9833111"
+  },
+  {
+    "sha": "e7734b412b253737421d94b5fa77859dae42e262",
+    "message": "meta: update dependency node-gyp to v11.5.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-15T17:47:12+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/e7734b412b253737421d94b5fa77859dae42e262"
+  },
+  {
+    "sha": "fa4748d744d5a2b42776f8711edf532c7a9d10e2",
+    "message": "meta: update dependency @oclif/core to ^4.5.6",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-15T15:47:03+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/fa4748d744d5a2b42776f8711edf532c7a9d10e2"
+  },
+  {
+    "sha": "7939e25c1dc66fce9bfe98abd3268f3017fe876a",
+    "message": "meta: update dependency esbuild to v0.25.11",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-15T10:44:13+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/7939e25c1dc66fce9bfe98abd3268f3017fe876a"
+  },
+  {
+    "sha": "42bebfafdea3f3893c29d23e64a043eb77bb02ad",
+    "message": "meta: update dependency zod to ^4.1.12",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-14T20:48:18+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/42bebfafdea3f3893c29d23e64a043eb77bb02ad"
+  },
+  {
+    "sha": "4dd4f9d817b6a713935e6989353dc8cdc973e7cb",
+    "message": "meta: update dependency @inquirer/select to ^4.4.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-14T17:08:16+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/4dd4f9d817b6a713935e6989353dc8cdc973e7cb"
+  },
+  {
+    "sha": "d69dfe769f1b3eb4931c85ab116f0278772de113",
+    "message": "meta: update dependency @inquirer/checkbox to ^4.3.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-14T08:50:41+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/d69dfe769f1b3eb4931c85ab116f0278772de113"
+  },
+  {
+    "sha": "1a63affa48316541a3530a7510001a759c36b7ed",
+    "message": "meta: update dependency @inquirer/input to ^4.2.5",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-14T05:04:37+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/1a63affa48316541a3530a7510001a759c36b7ed"
+  },
+  {
+    "sha": "bf853b58ec4ac2170a871db9abff8fe91e788ffc",
+    "message": "meta: update dependency @inquirer/confirm to ^5.1.19",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-14T02:29:53+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/bf853b58ec4ac2170a871db9abff8fe91e788ffc"
+  },
+  {
+    "sha": "07d9f2192b475c96f2e38772bea9080185d0607f",
+    "message": "meta: update dependency @rushstack/eslint-patch to v1.14.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-13T20:40:17+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/07d9f2192b475c96f2e38772bea9080185d0607f"
+  },
+  {
+    "sha": "4599fd56a34177ea51e9b824a98c64ea1c381a91",
+    "message": "meta: update dependency oclif to v4.22.32 (#18008)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-12T14:07:15+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/4599fd56a34177ea51e9b824a98c64ea1c381a91"
+  },
+  {
+    "sha": "5d88345fdd99103c11683246e58e1bbbbb650910",
+    "message": "meta: update dependency typedoc-plugin-mdn-links to v5.0.10 (#18007)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-12T07:45:02+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/5d88345fdd99103c11683246e58e1bbbbb650910"
+  },
+  {
+    "sha": "224caec05b94b95261761dbf6365bb885df03af6",
+    "message": "meta: update dependency lint-staged to v16.2.4",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-11T18:05:13+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/224caec05b94b95261761dbf6365bb885df03af6"
+  },
+  {
+    "sha": "1befe0a5a9742f419a5e4953fd9c4e6493a50187",
+    "message": "meta: update dependency @oclif/core to ^4.5.5",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-11T12:43:29+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/1befe0a5a9742f419a5e4953fd9c4e6493a50187"
+  },
+  {
+    "sha": "7a264f8e4c173054854291622c703a18a0afe072",
+    "message": "meta: update dependency prettier-plugin-organize-imports to v4.3.0 (#18006)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-11T11:10:58+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/7a264f8e4c173054854291622c703a18a0afe072"
+  },
+  {
+    "sha": "d3ae43abc572ab79851b45539d2b21e1ed13da3c",
+    "message": "meta: update dependency nx to v21.6.4",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-10T16:58:20+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/d3ae43abc572ab79851b45539d2b21e1ed13da3c"
+  },
+  {
+    "sha": "2bd85cdd4f115165dbc58895d6fca1e715a323d8",
+    "message": "meta: update dependency node-gyp to v11.4.2",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-10T14:26:52+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/2bd85cdd4f115165dbc58895d6fca1e715a323d8"
+  },
+  {
+    "sha": "b868cac0facf18fe3333a4270d1663005206c5de",
+    "message": "meta: update sequelize AUTHORS (#17987)\n\nCo-authored-by: SequelizeJS <mail@sequelizejs.com>\nCo-authored-by: Rik Smale <13023439+WikiRik@users.noreply.github.com>",
+    "author": "github-actions[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-10T14:25:36+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/b868cac0facf18fe3333a4270d1663005206c5de"
+  },
+  {
+    "sha": "94578e029703f981e6ee560e61cb5537b4ab58d2",
+    "message": "meta: update dependency lint-staged to v16.2.3",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-10T11:26:36+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/94578e029703f981e6ee560e61cb5537b4ab58d2"
+  },
+  {
+    "sha": "35c6afed1557260cdf19dfbb425957c7dfb279b4",
+    "message": "meta: update dependency cross-env to v10.1.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-10T10:54:04+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/35c6afed1557260cdf19dfbb425957c7dfb279b4"
+  },
+  {
+    "sha": "564ea90f35ee96d30b285464a94db3fc6d373731",
+    "message": "meta: update dependency @rushstack/eslint-patch to v1.13.0 (#18000)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-10T07:32:00+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/564ea90f35ee96d30b285464a94db3fc6d373731"
+  },
+  {
+    "sha": "62226f2eb56d4ebbda42f0df6c5584dddeb7726c",
+    "message": "meta: update actions/github-script action to v7.1.0 (#17999)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-09T17:11:52+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/62226f2eb56d4ebbda42f0df6c5584dddeb7726c"
+  },
+  {
+    "sha": "06a091c92c24a6d0a6c6b60e91cae4a57016e876",
+    "message": "meta: update actions/checkout action to v4.3.0 (#17998)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-09T10:13:36+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/06a091c92c24a6d0a6c6b60e91cae4a57016e876"
+  },
+  {
+    "sha": "cec3b631c192ee18a1ed751944ab4d918d231074",
+    "message": "meta: update dependency typedoc-plugin-mdn-links to v5.0.9",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-09T00:56:47+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/cec3b631c192ee18a1ed751944ab4d918d231074"
+  },
+  {
+    "sha": "23234e9f6ec73d9ce364a706e69db50a633787cb",
+    "message": "meta: update dependency semver to ^7.7.3",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-08T21:15:14+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/23234e9f6ec73d9ce364a706e69db50a633787cb"
+  },
+  {
+    "sha": "598f09b799b9f8f01e7ce14e3e8133374c8db912",
+    "message": "meta: update dependency oclif to v4.22.29",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-08T18:43:11+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/598f09b799b9f8f01e7ce14e3e8133374c8db912"
+  },
+  {
+    "sha": "8ab0a2ea52d8fa04147a045f8bd7261a6ec52e47",
+    "message": "meta: update dependency node to v20.19.5",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-08T14:55:41+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/8ab0a2ea52d8fa04147a045f8bd7261a6ec52e47"
+  },
+  {
+    "sha": "c1a45ff17501e2f48fd6741d57f9d600478796ec",
+    "message": "meta: update dependency mocha to v11.7.4",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-08T10:45:32+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/c1a45ff17501e2f48fd6741d57f9d600478796ec"
+  },
+  {
+    "sha": "4c0883db3c850c9f2193c27b022ea6c9dd79ef7b",
+    "message": "meta: update dependency lerna to v8.2.4 (#17991)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-07T20:46:21+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/4c0883db3c850c9f2193c27b022ea6c9dd79ef7b"
+  },
+  {
+    "sha": "1acfae524bf7e563b19ed8f5363a1c07005ca818",
+    "message": "meta: update dependency debug to ^4.4.3 (#17989)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-05T14:12:30+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/1acfae524bf7e563b19ed8f5363a1c07005ca818"
+  },
+  {
+    "sha": "00e4b9809f93c6e2499e6e8d61ac8e9a1cae24bd",
+    "message": "meta: update dependency dayjs to ^1.11.18 (#17988)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-05T09:09:55+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/00e4b9809f93c6e2499e6e8d61ac8e9a1cae24bd"
+  },
+  {
+    "sha": "09b1ccd4dac9b66ef4845fae7abddbea283e7d49",
+    "message": "meta: update dependency concurrently to v9.2.1",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-04T17:57:56+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/09b1ccd4dac9b66ef4845fae7abddbea283e7d49"
+  },
+  {
+    "sha": "2a3c155b6777311564f8ad6687a6b707a7264255",
+    "message": "meta: update dependency @types/validator to ^13.15.3 (#17985)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-04T16:09:07+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/2a3c155b6777311564f8ad6687a6b707a7264255"
+  },
+  {
+    "sha": "344fdd2a940701264c6680b9f537ee35bffacdb3",
+    "message": "meta: update dependency @types/semver to v7.7.1 (#17984)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-04T11:40:22+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/344fdd2a940701264c6680b9f537ee35bffacdb3"
+  },
+  {
+    "sha": "1f4bdee80bb7ab5a335d11681f0a9ea973277297",
+    "message": "feat: add parameter style (#17560)\n\n\nBREAKING CHANGE: the `bindParam` option has been replaced with `parameterStyle` which defaults to `ParameterStyle.BIND`",
+    "author": "lohart13",
+    "committer": "web-flow",
+    "date": "2025-10-04T09:30:01+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/1f4bdee80bb7ab5a335d11681f0a9ea973277297"
+  },
+  {
+    "sha": "9b9a1d73e33766b0952a60dcbd2d7fe5e17cf944",
+    "message": "meta: update dependency @oclif/test to v4.1.14",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-01T03:09:03+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/9b9a1d73e33766b0952a60dcbd2d7fe5e17cf944"
+  },
+  {
+    "sha": "90a42c14f820a164fad699b15f049c78e98fae3a",
+    "message": "meta: update dependency @oclif/plugin-help to ^6.2.33",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-30T23:39:34+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/90a42c14f820a164fad699b15f049c78e98fae3a"
+  },
+  {
+    "sha": "9da505acff64bf9407aeaca1aca014aae5d04e41",
+    "message": "meta: update dependency @oclif/core to ^4.5.4",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-30T18:14:35+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/9da505acff64bf9407aeaca1aca014aae5d04e41"
+  },
+  {
+    "sha": "eba1ad35b1c58349a7cfdf2dfda15278ca56bdec",
+    "message": "meta: update dependency @inquirer/select to ^4.3.4 (#17982)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-30T16:25:36+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/eba1ad35b1c58349a7cfdf2dfda15278ca56bdec"
+  },
+  {
+    "sha": "3a44a907e06a6bd4b271bc0a6b3405792fbcac25",
+    "message": "meta: update dependency @inquirer/input to ^4.2.4",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-30T05:36:14+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/3a44a907e06a6bd4b271bc0a6b3405792fbcac25"
+  },
+  {
+    "sha": "fffa1d9c177bdb332903c419fe67575e0fb2aa1e",
+    "message": "meta: update dependency @inquirer/confirm to ^5.1.18",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-30T01:02:44+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/fffa1d9c177bdb332903c419fe67575e0fb2aa1e"
+  },
+  {
+    "sha": "22227feed7d550c257ff536f25c4da92a1a893e2",
+    "message": "meta: update dependency @inquirer/checkbox to ^4.2.4",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-29T22:31:17+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/22227feed7d550c257ff536f25c4da92a1a893e2"
+  },
+  {
+    "sha": "8361b56c43d355d70d326ab29fc80b54adf13c41",
+    "message": "meta: update dependency esbuild to v0.25.10 (#17970)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-29T22:30:21+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/8361b56c43d355d70d326ab29fc80b54adf13c41"
+  },
+  {
+    "sha": "ef7d78eb9e0345e2d889d834465819393e00699b",
+    "message": "docs: fix typo in index comment (#17839)",
+    "author": "MMortaga",
+    "committer": "web-flow",
+    "date": "2025-09-29T19:47:57+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/ef7d78eb9e0345e2d889d834465819393e00699b"
+  },
+  {
+    "sha": "9f5a25b5ec8eb487e4fe3e15f959509ddd277de8",
+    "message": "meta: update dependency @inquirer/checkbox to ^4.2.1",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-13T22:36:53+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/9f5a25b5ec8eb487e4fe3e15f959509ddd277de8"
+  },
+  {
+    "sha": "8e638d4f6f6a9126acb5df2d50cee2ec1f1607ae",
+    "message": "meta: update actions/checkout digest to 08eba0b",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-13T19:10:33+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/8e638d4f6f6a9126acb5df2d50cee2ec1f1607ae"
+  },
+  {
+    "sha": "e9979955206405130e07a03e765b00d7b6726400",
+    "message": "meta: update dependency zod to ^4.0.17 (#17969)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-13T19:10:08+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/e9979955206405130e07a03e765b00d7b6726400"
+  },
+  {
+    "sha": "f0375060b3137c170ceb53f278bd06dca75ea5fb",
+    "message": "meta: update dependency zod to ^4.0.16",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-09T01:15:43+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/f0375060b3137c170ceb53f278bd06dca75ea5fb"
+  },
+  {
+    "sha": "af1b3ef8b97698bfebf7c5aa3bc6c0070f9e620e",
+    "message": "meta: update dependency lint-staged to v16.1.5",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-08T17:48:49+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/af1b3ef8b97698bfebf7c5aa3bc6c0070f9e620e"
+  },
+  {
+    "sha": "f9d14895087fb876528bb4121a5e21f37f3a4327",
+    "message": "meta: update actions/download-artifact action to v5 (#17967)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-06T14:43:31+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/f9d14895087fb876528bb4121a5e21f37f3a4327"
+  },
+  {
+    "sha": "a568629cc21825630532610f58ed65654a8b1bb7",
+    "message": "meta: update dependency zod to ^4.0.15",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-06T05:13:18+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/a568629cc21825630532610f58ed65654a8b1bb7"
+  },
+  {
+    "sha": "c1da46d0a971d936aaeec280271bcc5567fa5773",
+    "message": "meta: update dependency oclif to v4.22.6",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-06T00:31:45+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/c1da46d0a971d936aaeec280271bcc5567fa5773"
+  },
+  {
+    "sha": "2636067b2569fafc1a5fef829c3a711b02a58684",
+    "message": "meta: update dependency lint-staged to v16.1.4",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-03T17:52:08+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/2636067b2569fafc1a5fef829c3a711b02a58684"
+  },
+  {
+    "sha": "829e2ceff4a6cc056820f9c418e4387e6567e703",
+    "message": "meta: update sequelize AUTHORS (#17965)\n\nCo-authored-by: SequelizeJS <mail@sequelizejs.com>\nCo-authored-by: Rik Smale <13023439+WikiRik@users.noreply.github.com>",
+    "author": "github-actions[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-03T07:03:39+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/829e2ceff4a6cc056820f9c418e4387e6567e703"
+  },
+  {
+    "sha": "1156d42d6039abfeea23cea32d7c034cd5325347",
+    "message": "meta: update dependency typedoc-plugin-mdn-links to v5.0.7",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-03T02:28:17+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/1156d42d6039abfeea23cea32d7c034cd5325347"
+  },
+  {
+    "sha": "d20fcbbc9d6dd4637d4b0e18f6c702f2f7e19a10",
+    "message": "meta: update dependency nx to v21.3.11",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-01T19:49:01+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/d20fcbbc9d6dd4637d4b0e18f6c702f2f7e19a10"
+  },
+  {
+    "sha": "98d1b0ef7062d98b460cef5390dcfb7863c21f78",
+    "message": "meta: update dependency cross-env to v10 (#17960)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-01T06:38:23+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/98d1b0ef7062d98b460cef5390dcfb7863c21f78"
+  },
+  {
+    "sha": "512b0bfadafabc5623ee3be25e21b2f972f281bf",
+    "message": "meta: update dependency pg-types to ^4.1.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-30T21:30:05+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/512b0bfadafabc5623ee3be25e21b2f972f281bf"
+  },
+  {
+    "sha": "28aeceeb2b29305f7c3eae6f919dab3b88f4a140",
+    "message": "meta: update dependency nx to v21.3.10",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-30T20:16:22+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/28aeceeb2b29305f7c3eae6f919dab3b88f4a140"
+  },
+  {
+    "sha": "54033d9b5fe1342e128523b5c70dc497515fd634",
+    "message": "meta: update dependency prettier-plugin-organize-imports to v4.2.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-30T14:54:08+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/54033d9b5fe1342e128523b5c70dc497515fd634"
+  },
+  {
+    "sha": "e04fa24ae5fd7db30d726938da833ccdf96853dd",
+    "message": "meta: update dependency zod to ^4.0.14",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-30T11:43:26+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/e04fa24ae5fd7db30d726938da833ccdf96853dd"
+  },
+  {
+    "sha": "c3f5b0270e6a06bd31bf4b6d76ab093ff2a594ba",
+    "message": "meta: update dependency node-gyp to v11.3.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-30T05:52:34+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/c3f5b0270e6a06bd31bf4b6d76ab093ff2a594ba"
+  },
+  {
+    "sha": "54c9711ec0ed6cc6930b5aca98dcfadb934ae2b3",
+    "message": "meta: update dependency zod to ^4.0.13",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-30T02:34:51+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/54c9711ec0ed6cc6930b5aca98dcfadb934ae2b3"
+  },
+  {
+    "sha": "e878cc724121aebf0383718d14985e48ba372123",
+    "message": "meta: update dependency mysql2 to ^3.14.3",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-29T20:22:16+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/e878cc724121aebf0383718d14985e48ba372123"
+  },
+  {
+    "sha": "4136f5212166d2925e819c7569b37b334c1b56b1",
+    "message": "meta: update dependency nx to v21 (#17952)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-29T20:21:06+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/4136f5212166d2925e819c7569b37b334c1b56b1"
+  },
+  {
+    "sha": "18812e6cb9946d02e1c80880f386ec136b7eaee5",
+    "message": "meta(cli): use zod v4 with v3 subpath (#17953)",
+    "author": "WikiRik",
+    "committer": "web-flow",
+    "date": "2025-07-29T17:43:10+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/18812e6cb9946d02e1c80880f386ec136b7eaee5"
+  },
+  {
+    "sha": "b792dddbadc3de3a50ff6dcbd205c257b7770a3a",
+    "message": "meta: add basic copilot-instructions (#17950)",
+    "author": "WikiRik",
+    "committer": "web-flow",
+    "date": "2025-07-29T17:14:31+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/b792dddbadc3de3a50ff6dcbd205c257b7770a3a"
+  },
+  {
+    "sha": "5de096aefe86ca8941667ecadd5a91059312a5d9",
+    "message": "fix(postgres): order on column name in showConstraintsQuery (#17760)",
+    "author": "WikiRik",
+    "committer": "web-flow",
+    "date": "2025-07-29T16:51:13+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/5de096aefe86ca8941667ecadd5a91059312a5d9"
+  },
+  {
+    "sha": "3764bb94731b1dd22d71b9ec6d936c63ecf918c8",
+    "message": "meta: add tar files to prettier ignore (#17954)",
+    "author": "WikiRik",
+    "committer": "web-flow",
+    "date": "2025-07-29T16:25:38+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/3764bb94731b1dd22d71b9ec6d936c63ecf918c8"
+  },
+  {
+    "sha": "7e8b159fe8b299d1e9c3f4129b099dfd41b0df51",
+    "message": "meta: update dependency oclif to v4.22.5",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-27T14:48:27+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/7e8b159fe8b299d1e9c3f4129b099dfd41b0df51"
+  },
+  {
+    "sha": "ba9e86f271f765ac0b476fca930b40a5250678f6",
+    "message": "fix(postgres, sqlite3): map conflictFields to column names in Model.upsert (#17211)\n\nCo-authored-by: Murli Prajapati <git@murli.dev>\nCo-authored-by: Rik Smale <13023439+WikiRik@users.noreply.github.com>",
+    "author": "muraliprajapati",
+    "committer": "web-flow",
+    "date": "2025-07-27T09:26:44+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/ba9e86f271f765ac0b476fca930b40a5250678f6"
+  },
+  {
+    "sha": "d9b6cc7c2f9d822e6e6a79cf891ffc759fb12063",
+    "message": "meta: update dependency @oclif/plugin-help to ^6.2.32 (#17951)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-27T07:50:12+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/d9b6cc7c2f9d822e6e6a79cf891ffc759fb12063"
+  },
+  {
+    "sha": "e52ace46b0e65fb892827b6d94cbb48c2c5880fd",
+    "message": "meta: update dependency typedoc-plugin-mdn-links to v5.0.6",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-27T01:40:04+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/e52ace46b0e65fb892827b6d94cbb48c2c5880fd"
+  },
+  {
+    "sha": "0721afa364c88d095766b9f76d13737e23f65107",
+    "message": "meta: update dependency oclif to v4.22.1 (#17949)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-26T21:31:17+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/0721afa364c88d095766b9f76d13737e23f65107"
+  },
+  {
+    "sha": "4a2962b20dc55ae1dff708877bcfe257b62e3292",
+    "message": "meta: update dependency @inquirer/select to ^4.3.1 (#17948)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-26T15:20:02+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/4a2962b20dc55ae1dff708877bcfe257b62e3292"
+  },
+  {
+    "sha": "4103c0c775f3edd055935ae8345a239178bb6942",
+    "message": "meta: update dependency @inquirer/checkbox to ^4.2.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-26T00:47:29+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/4103c0c775f3edd055935ae8345a239178bb6942"
+  },
+  {
+    "sha": "07234ff089a330da4ded675f145211f701437b90",
+    "message": "meta: update mysql docker tag to v8.4.6",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-25T21:40:10+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/07234ff089a330da4ded675f145211f701437b90"
+  },
+  {
+    "sha": "28c1025b2909a55ec790bd965c2da71a4d7d38a7",
+    "message": "meta: update dependency typedoc-plugin-mdn-links to v5.0.5",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-25T19:33:06+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/28c1025b2909a55ec790bd965c2da71a4d7d38a7"
+  },
+  {
+    "sha": "90ecbe411c47f3bc11f089273301dda3520046b5",
+    "message": "meta: update dependency mariadb to ^3.4.5",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-25T01:07:50+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/90ecbe411c47f3bc11f089273301dda3520046b5"
+  },
+  {
+    "sha": "23c0188dd29fc37d68a15b4b5bfe9ecb79c6b553",
+    "message": "meta: update dependency @oclif/core to ^4.5.2",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-24T19:39:22+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/23c0188dd29fc37d68a15b4b5bfe9ecb79c6b553"
+  },
+  {
+    "sha": "7cca1b07c487833410fa80fdf266de33b35314a4",
+    "message": "meta: update dependency @inquirer/input to ^4.2.1 (#17945)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-24T19:31:05+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/7cca1b07c487833410fa80fdf266de33b35314a4"
+  },
+  {
+    "sha": "b09f0130a9c128f5dd52d5c88ff5375e84c938bd",
+    "message": "meta: update dependency @inquirer/confirm to ^5.1.14",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-23T21:30:13+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/b09f0130a9c128f5dd52d5c88ff5375e84c938bd"
+  },
+  {
+    "sha": "fb52663c6dd6fa765889d5f84608fd60795f5e76",
+    "message": "meta: update dependency node to v20.19.4 (#17939)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-23T21:29:40+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/fb52663c6dd6fa765889d5f84608fd60795f5e76"
+  },
+  {
+    "sha": "1a3ca4c23a633ce8232daff6d16c03b87fc89348",
+    "message": "meta: update dependency esbuild to v0.25.8",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-19T20:40:54+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/1a3ca4c23a633ce8232daff6d16c03b87fc89348"
+  },
+  {
+    "sha": "0473ae3418ac4eb1b65f1284afde4775a23a23eb",
+    "message": "meta: update dependency oclif to v4.21.0 (#17934)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-19T18:35:37+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/0473ae3418ac4eb1b65f1284afde4775a23a23eb"
+  },
+  {
+    "sha": "002f6046921b077eb102fcc52a8aed173efd36ce",
+    "message": "meta: update dependency @oclif/core to ^4.5.1",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-14T20:28:18+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/002f6046921b077eb102fcc52a8aed173efd36ce"
+  },
+  {
+    "sha": "552a22a77d2cda933cd441083c762d117a58b032",
+    "message": "meta: update dependency oclif to v4.20.6",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-13T13:24:58+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/552a22a77d2cda933cd441083c762d117a58b032"
+  },
+  {
+    "sha": "a88a32859697062f4fee3c08d5bc8d7885631441",
+    "message": "meta: update dependency @oclif/plugin-help to ^6.2.31 (#17933)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-13T10:43:46+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/a88a32859697062f4fee3c08d5bc8d7885631441"
+  },
+  {
+    "sha": "6251e568636367fa09bb858aee7299e5ed3d7b0c",
+    "message": "meta: update dependency typedoc-plugin-mdn-links to v5.0.4",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-13T02:02:43+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/6251e568636367fa09bb858aee7299e5ed3d7b0c"
+  },
+  {
+    "sha": "31f7d7c0593dde363070745716eb7b005389798e",
+    "message": "meta: update dependency mysql2 to ^3.14.2",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-11T14:46:25+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/31f7d7c0593dde363070745716eb7b005389798e"
+  },
+  {
+    "sha": "1bde33d2355f1c31b7fb893e4c0ea5671b4ba4e8",
+    "message": "meta: update dependency @oclif/core to ^4.5.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-09T17:04:50+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/1bde33d2355f1c31b7fb893e4c0ea5671b4ba4e8"
+  },
+  {
+    "sha": "79756ac7f399f5b88415f3cc6243e1a113af9429",
+    "message": "meta: update dependency zod to ^3.25.76",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-09T11:37:05+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/79756ac7f399f5b88415f3cc6243e1a113af9429"
+  },
+  {
+    "sha": "62aad4a0f84f6ac009f3e4d465ea65072ab8c8a1",
+    "message": "meta: update dependency typedoc-plugin-mdn-links to v5.0.3",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-09T07:01:52+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/62aad4a0f84f6ac009f3e4d465ea65072ab8c8a1"
+  },
+  {
+    "sha": "25468e6495a86f709cc3716bf63d8b35dca1eb03",
+    "message": "meta: update dependency esbuild to v0.25.6",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-09T02:09:53+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/25468e6495a86f709cc3716bf63d8b35dca1eb03"
+  },
+  {
+    "sha": "5246b63e78bc2cb3c155a99d8ba4d920b29c6b14",
+    "message": "meta: update dependency oclif to v4.20.5 (#17925)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-08T21:49:22+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/5246b63e78bc2cb3c155a99d8ba4d920b29c6b14"
+  },
+  {
+    "sha": "c0a38df11d9421d8dd56e3c5fce3b65c266a9622",
+    "message": "meta: update dependency @oclif/plugin-help to ^6.2.30",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-05T13:26:49+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/c0a38df11d9421d8dd56e3c5fce3b65c266a9622"
+  },
+  {
+    "sha": "d178abe678e02f68aef0cef5dcb2c0182ce472c5",
+    "message": "meta: update dependency zod to ^3.25.74 (#17924)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-04T23:06:24+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/d178abe678e02f68aef0cef5dcb2c0182ce472c5"
+  },
+  {
+    "sha": "07d862466b3feb4e096a79f173d2232f219b9a9f",
+    "message": "meta: update dependency @inquirer/input to ^4.2.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-04T14:42:37+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/07d862466b3feb4e096a79f173d2232f219b9a9f"
+  },
+  {
+    "sha": "97e9511b035748104aecd1d00360910fc6074493",
+    "message": "meta: update dependency zod to ^3.25.73",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-04T11:12:50+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/97e9511b035748104aecd1d00360910fc6074493"
+  },
+  {
+    "sha": "d9c56c8813b0ea8a4deec10c724d2a47ca94e19a",
+    "message": "meta: update dependency @oclif/core to ^4.4.1",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-03T20:29:52+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/d9c56c8813b0ea8a4deec10c724d2a47ca94e19a"
+  },
+  {
+    "sha": "afe1e07edfdb0161db976566400626300fb17177",
+    "message": "meta: update dependency @types/lodash to v4.17.20 (#17920)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-02T22:54:46+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/afe1e07edfdb0161db976566400626300fb17177"
+  },
+  {
+    "sha": "72171b52cad2beaaeed7fe0535603935059e6012",
+    "message": "meta: update dependency @inquirer/select to ^4.2.4",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-02T15:14:16+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/72171b52cad2beaaeed7fe0535603935059e6012"
+  },
+  {
+    "sha": "94417d260bf0a4d1574d1958be6abbe77684d9b0",
+    "message": "meta: update dependency @inquirer/confirm to ^5.1.13 (#17917)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-02T09:17:44+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/94417d260bf0a4d1574d1958be6abbe77684d9b0"
+  },
+  {
+    "sha": "f457aa9dfcc87f2847284f483b8b6ff23d878bf3",
+    "message": "meta: update dependency @inquirer/checkbox to ^4.1.9",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-01T19:14:41+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/f457aa9dfcc87f2847284f483b8b6ff23d878bf3"
+  },
+  {
+    "sha": "6854aeef1f8312f65203a5126baa41a929bef3b6",
+    "message": "meta: update dependency lerna to v8.2.3",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-29T22:14:36+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/6854aeef1f8312f65203a5126baa41a929bef3b6"
+  },
+  {
+    "sha": "04aaf742d5e3316f84b42a5169c38db6d61141c4",
+    "message": "meta: update dependency @rushstack/eslint-patch to v1.12.0 (#17912)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-27T10:01:02+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/04aaf742d5e3316f84b42a5169c38db6d61141c4"
+  },
+  {
+    "sha": "a6d27d26ca87a7569e8f41a4536847d10b9122ce",
+    "message": "meta: update dependency @types/lodash to v4.17.19",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-26T02:11:34+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/a6d27d26ca87a7569e8f41a4536847d10b9122ce"
+  },
+  {
+    "sha": "419a9348343f4da0c6c9069a7f2b30adadd6d351",
+    "message": "meta: update dependency mocha to v11.7.1 (#17910)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-25T07:32:30+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/419a9348343f4da0c6c9069a7f2b30adadd6d351"
+  },
+  {
+    "sha": "2c7e7956d1646e0778bb0902e82df8683b613593",
+    "message": "meta: update dependency node to v20.19.3",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-24T16:36:22+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/2c7e7956d1646e0778bb0902e82df8683b613593"
+  },
+  {
+    "sha": "55eaddb52cb9be27c98c614a403c2fb1b8b6e6d0",
+    "message": "meta: update dependency oclif to v4.20.1 (#17906)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-22T18:20:35+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/55eaddb52cb9be27c98c614a403c2fb1b8b6e6d0"
+  },
+  {
+    "sha": "c1fb8f54398d659cbf97e757cee75b6b8ff7b20a",
+    "message": "meta: update dependency concurrently to v9.2.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-22T08:41:37+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/c1fb8f54398d659cbf97e757cee75b6b8ff7b20a"
+  },
+  {
+    "sha": "6b85ee4595bf3a0eae335694b734a550a05a55fa",
+    "message": "meta: update dependency @types/lodash to v4.17.18",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-19T07:42:41+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/6b85ee4595bf3a0eae335694b734a550a05a55fa"
+  },
+  {
+    "sha": "eebe06841b1d4a6194aeddb5cc2483ee1a1fbb87",
+    "message": "meta: update dependency @oclif/core to ^4.4.0 (#17903)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-19T07:41:58+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/eebe06841b1d4a6194aeddb5cc2483ee1a1fbb87"
+  },
+  {
+    "sha": "eb6ef4cc14526473e5b59fa9d92fead06a79f245",
+    "message": "meta: update dependency oclif to v4.19.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-17T08:37:10+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/eb6ef4cc14526473e5b59fa9d92fead06a79f245"
+  },
+  {
+    "sha": "e22c6a33c0913d05cc0b936cd5acc4a713ec48db",
+    "message": "meta: update dependency zod to ^3.25.67 (#17902)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-17T08:36:30+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/e22c6a33c0913d05cc0b936cd5acc4a713ec48db"
+  },
+  {
+    "sha": "6b0c3eb01824c821de6123a4410e428d6b6276fa",
+    "message": "meta: update dependency @types/validator to ^13.15.2",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-16T12:33:13+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/6b0c3eb01824c821de6123a4410e428d6b6276fa"
+  },
+  {
+    "sha": "d529ed2ad8be63da258c74f6d29cf35adc638e58",
+    "message": "meta: update dependency oclif to v4.18.3 (#17900)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-16T01:46:50+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/d529ed2ad8be63da258c74f6d29cf35adc638e58"
+  },
+  {
+    "sha": "5c0a6ae9c7d5e79308dc164ec26caf719b3b1e7b",
+    "message": "meta: update dependency lint-staged to v16.1.2",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-15T14:51:47+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/5c0a6ae9c7d5e79308dc164ec26caf719b3b1e7b"
+  },
+  {
+    "sha": "569e482ea7facf8e2ff0665d2c39a127314105a7",
+    "message": "meta: update dependency lint-staged to v16.1.1",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-15T01:03:30+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/569e482ea7facf8e2ff0665d2c39a127314105a7"
+  },
+  {
+    "sha": "7b08c18b782b52d92310ab0f6cc25a6710c75dbc",
+    "message": "meta: update dependency @oclif/plugin-help to ^6.2.29",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-14T22:03:15+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/7b08c18b782b52d92310ab0f6cc25a6710c75dbc"
+  },
+  {
+    "sha": "18222f032dd0cfe408646808539db1aa39f84eac",
+    "message": "meta: update dependency zod to ^3.25.64 (#17897)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-14T22:02:37+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/18222f032dd0cfe408646808539db1aa39f84eac"
+  },
+  {
+    "sha": "2281d640baadc1a7a337f4624446a9d7c3b8133f",
+    "message": "meta: update dependency mocha to v11.6.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-12T20:56:04+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/2281d640baadc1a7a337f4624446a9d7c3b8133f"
+  },
+  {
+    "sha": "7c94f1ef2b564a932f6d302b5901b33fea4235b1",
+    "message": "meta: update dependency zod to ^3.25.63",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-12T16:12:23+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/7c94f1ef2b564a932f6d302b5901b33fea4235b1"
+  },
+  {
+    "sha": "c9cf294bf80149f8966b9ed109900071b748d9d9",
+    "message": "meta: update icr.io/db2_community/db2 docker tag to v12.1.2.0 (#17895)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-12T11:08:13+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/c9cf294bf80149f8966b9ed109900071b748d9d9"
+  },
+  {
+    "sha": "f420ba080ee205a908438eb892d1479286c5b890",
+    "message": "meta: update dependency zod to ^3.25.62 (#17893)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-12T05:04:37+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/f420ba080ee205a908438eb892d1479286c5b890"
+  },
+  {
+    "sha": "f274135762f5d9432dfb790b134fb6c21f97dc9f",
+    "message": "meta: update dependency oclif to v4.18.1",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-11T19:26:54+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/f274135762f5d9432dfb790b134fb6c21f97dc9f"
+  },
+  {
+    "sha": "247087141ce5dbedc239e0d7636718f3c4391490",
+    "message": "meta: update dependency @oclif/core to ^4.3.3 (#17890)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-11T14:58:27+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/247087141ce5dbedc239e0d7636718f3c4391490"
+  },
+  {
+    "sha": "c33bf4c35e3e0bd7b7e024899a0f051926c5b37c",
+    "message": "meta: update dependency oclif to v4.18.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-05T06:42:15+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/c33bf4c35e3e0bd7b7e024899a0f051926c5b37c"
+  },
+  {
+    "sha": "479d42da2eef33b278496f64f5f8a6c3963d5431",
+    "message": "meta: update yarn to v4.9.2",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-05T01:29:43+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/479d42da2eef33b278496f64f5f8a6c3963d5431"
+  },
+  {
+    "sha": "6ef634363d1df2dd9a86672c165d7f0d6e7f8c7c",
+    "message": "meta: update dependency ibm_db to ^3.3.1",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-04T22:02:00+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/6ef634363d1df2dd9a86672c165d7f0d6e7f8c7c"
+  },
+  {
+    "sha": "c4b68e3c493b7743df4af9d7aefef24ac925aaac",
+    "message": "meta: update dependency zod to ^3.25.51 (#17889)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-04T21:18:33+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/c4b68e3c493b7743df4af9d7aefef24ac925aaac"
+  },
+  {
+    "sha": "0faba97100ba08dce62acf30055cdf8570dc9ffb",
+    "message": "meta: update dependency @oclif/core to ^4.3.1",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-04T06:59:44+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/0faba97100ba08dce62acf30055cdf8570dc9ffb"
+  },
+  {
+    "sha": "79d2e918246fbadf8770a62a41fb3fa558d8666a",
+    "message": "meta: update dependency zod to ^3.25.50 (#17888)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-04T05:27:47+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/79d2e918246fbadf8770a62a41fb3fa558d8666a"
+  },
+  {
+    "sha": "db6c4905433389f934121c1705f3203fb65c79fc",
+    "message": "meta: update mcr.microsoft.com/mssql/server docker tag to v2025 (#17887)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-05-30T20:37:19+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/db6c4905433389f934121c1705f3203fb65c79fc"
+  },
+  {
+    "sha": "ac22c77598396ebf709c94f87649cfd1fe68ea96",
+    "message": "meta: update dependency zod to ^3.25.42",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-05-30T12:27:22+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/ac22c77598396ebf709c94f87649cfd1fe68ea96"
+  },
+  {
+    "sha": "9fb8412e6e1597aed925ea8b679fa287510ce9d5",
+    "message": "meta: update dependency lint-staged to v16.1.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-05-28T13:48:25+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/9fb8412e6e1597aed925ea8b679fa287510ce9d5"
+  },
+  {
+    "sha": "f52599ebc114b49a70d0e12e188d982d1219f5c1",
+    "message": "meta: update dependency validator to ^13.15.15",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-05-28T06:01:44+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/f52599ebc114b49a70d0e12e188d982d1219f5c1"
+  },
+  {
+    "sha": "7391c82a8bfa271da7054012e6f389f93b9ab42a",
+    "message": "meta: update dependency zod to ^3.25.32",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-05-28T02:09:21+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/7391c82a8bfa271da7054012e6f389f93b9ab42a"
+  },
+  {
+    "sha": "c1d4df24308da0e27f19d485b1f59d824fb4c168",
+    "message": "meta: update dependency esbuild to v0.25.5",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-05-27T20:14:57+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/c1d4df24308da0e27f19d485b1f59d824fb4c168"
+  },
+  {
+    "sha": "42d4904c7c00472bf72c93f6cb6f3d4357c4ae80",
+    "message": "meta: update dependency @inquirer/select to ^4.2.3 (#17882)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-05-27T20:14:14+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/42d4904c7c00472bf72c93f6cb6f3d4357c4ae80"
+  },
+  {
+    "sha": "5788a2569f59b8a8b397f2abdf89e7ded6c91358",
+    "message": "meta: update dependency @inquirer/input to ^4.1.12",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-05-27T03:49:52+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/5788a2569f59b8a8b397f2abdf89e7ded6c91358"
+  },
+  {
+    "sha": "457bcede02c608c8193e762316d6b382e98ce858",
+    "message": "meta: update dependency @inquirer/confirm to ^5.1.12",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-05-26T23:24:39+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/457bcede02c608c8193e762316d6b382e98ce858"
+  },
+  {
+    "sha": "1b573dfec59c8b516d095aa1ccc7d6af2e855ccd",
+    "message": "meta: update dependency @inquirer/checkbox to ^4.1.8",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-05-26T19:25:00+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/1b573dfec59c8b516d095aa1ccc7d6af2e855ccd"
+  },
+  {
+    "sha": "05674e341650f8bb028b0e18bcd7f616c7f4739c",
+    "message": "meta: update dependency zod to ^3.25.28 (#17881)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-05-26T19:24:13+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/05674e341650f8bb028b0e18bcd7f616c7f4739c"
+  },
+  {
+    "sha": "7173ad5beabadcf542d2689da8ede1344ceef599",
+    "message": "meta: update dependency snowflake-sdk to ^2.1.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-05-24T22:27:06+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/7173ad5beabadcf542d2689da8ede1344ceef599"
+  },
+  {
+    "sha": "fdcba5d5e521d045e01ebbbee618b2967643d482",
+    "message": "meta: update dependency mocha to v11.5.0 (#17880)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-05-24T20:54:10+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/fdcba5d5e521d045e01ebbbee618b2967643d482"
+  },
+  {
+    "sha": "a9e76cd87172c602db01e7fe8f507d26031439ea",
+    "message": "meta: update dependency @inquirer/select to ^4.2.2",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-05-24T10:19:11+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/a9e76cd87172c602db01e7fe8f507d26031439ea"
+  },
+  {
+    "sha": "98be4da79d86025e058fe0ae17ef1ecede7301c5",
+    "message": "meta: update dependency @inquirer/input to ^4.1.11",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-05-24T05:42:05+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/98be4da79d86025e058fe0ae17ef1ecede7301c5"
+  },
+  {
+    "sha": "a45dbc418828054632f05f9f27ff8165e1066359",
+    "message": "meta: update dependency @inquirer/confirm to ^5.1.11",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-05-24T02:49:50+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/a45dbc418828054632f05f9f27ff8165e1066359"
+  },
+  {
+    "sha": "431b7e16bbb85ae77071596abbf88c946ea726c9",
+    "message": "meta: update dependency @inquirer/checkbox to ^4.1.7",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-05-23T21:44:52+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/431b7e16bbb85ae77071596abbf88c946ea726c9"
+  },
+  {
+    "sha": "25815fb361e7d34547b9ffd58c81d61fb797014a",
+    "message": "meta: update dependency mocha to v11.4.0 (#17879)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-05-23T21:44:08+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/25815fb361e7d34547b9ffd58c81d61fb797014a"
+  },
+  {
+    "sha": "8ebe479e1e676e060b5b040bceeaa5e91d24087b",
+    "message": "meta: update dependency markdownlint-cli to v0.45.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-05-23T02:12:12+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/8ebe479e1e676e060b5b040bceeaa5e91d24087b"
+  },
+  {
+    "sha": "8984e4e5be500b95f3500c9f5ec836912f4ee279",
+    "message": "meta: update dependency nx to v20.8.2",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-05-22T23:12:28+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/8984e4e5be500b95f3500c9f5ec836912f4ee279"
+  },
+  {
+    "sha": "6a95888f791277a73d7cc5eaed0c67777f83dbce",
+    "message": "meta: update dependency @types/validator to ^13.15.1",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-05-22T20:09:56+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/6a95888f791277a73d7cc5eaed0c67777f83dbce"
+  },
+  {
+    "sha": "3ab29ef2bec4d76dc2ec3211d8e25a92a8b31c6a",
+    "message": "meta: update dependency @types/lodash to v4.17.17 (#17878)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-05-22T18:46:25+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/3ab29ef2bec4d76dc2ec3211d8e25a92a8b31c6a"
+  },
+  {
+    "sha": "14f2c239eaa6be0a5fe3432b5c39cdf750bf19c4",
+    "message": "meta: update dependency @oclif/test to v4.1.13 (#17877)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-05-22T06:44:14+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/14f2c239eaa6be0a5fe3432b5c39cdf750bf19c4"
+  },
+  {
+    "sha": "2e68965c8d5117c01c7575375e68e5adbe4ac89e",
+    "message": "meta: update dependency node to v20.19.2 (#17875)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-05-21T14:17:03+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/2e68965c8d5117c01c7575375e68e5adbe4ac89e"
+  },
+  {
+    "sha": "638fb93b7a4cbcc6bbd0ee1b0a478af383093b8d",
+    "message": "meta: update dependency debug to ^4.4.1 (#17872)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-05-14T20:14:10+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/638fb93b7a4cbcc6bbd0ee1b0a478af383093b8d"
+  },
+  {
+    "sha": "763abed4f9c4120df48ddf52f675af475d06f0ce",
+    "message": "meta: update dependency semver to ^7.7.2 (#17870)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-05-14T15:04:48+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/763abed4f9c4120df48ddf52f675af475d06f0ce"
+  },
+  {
+    "sha": "143f81a64dc3f95c7a0a8c38815e557042fa2eea",
+    "message": "meta: update dependency typedoc-plugin-mdn-links to v5.0.2 (#17868)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-05-11T16:06:59+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/143f81a64dc3f95c7a0a8c38815e557042fa2eea"
+  },
+  {
+    "sha": "46fec17a6fffd4bc0d68bbe2a0b4cfd5c8231d15",
+    "message": "meta: update dependency lint-staged to v16 (#17867)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-05-11T10:59:29+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/46fec17a6fffd4bc0d68bbe2a0b4cfd5c8231d15"
+  },
+  {
+    "sha": "c178882e53672df29f44c665744b4d89b254df16",
+    "message": "meta: update dependency @inquirer/select to ^4.2.1",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-05-11T05:38:58+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/c178882e53672df29f44c665744b4d89b254df16"
+  },
+  {
+    "sha": "09edd45c5c44f8ceb0d3c3e4bdd2a07a10aef79b",
+    "message": "meta: update dependency @inquirer/confirm to ^5.1.10 (#17865)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-05-11T05:38:12+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/09edd45c5c44f8ceb0d3c3e4bdd2a07a10aef79b"
+  },
+  {
+    "sha": "77c82d7e5559829e592fddd64832ba8444d64f30",
+    "message": "meta: update dependency @inquirer/input to ^4.1.10",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-05-10T22:34:52+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/77c82d7e5559829e592fddd64832ba8444d64f30"
+  },
+  {
+    "sha": "e6cb53a383336373775085d3c3c02851698d0120",
+    "message": "meta: update dependency @inquirer/checkbox to ^4.1.6",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-05-10T17:54:54+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/e6cb53a383336373775085d3c3c02851698d0120"
+  },
+  {
+    "sha": "322e6753eb34e6ba8d8b2717def9136b8b0fac95",
+    "message": "meta: update dependency lint-staged to v15.5.2 (#17861)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-05-09T20:47:26+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/322e6753eb34e6ba8d8b2717def9136b8b0fac95"
+  },
+  {
+    "sha": "659ba535446a1876b8896df613f31676e2556cc5",
+    "message": "meta: update dependency type-fest to ^4.41.0 (#17863)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-05-09T15:15:33+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/659ba535446a1876b8896df613f31676e2556cc5"
+  },
+  {
+    "sha": "3a392e04656d2cdedbc614e812238f9eb46d587f",
+    "message": "meta: update dependency esbuild to v0.25.4",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-05-06T23:51:50+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/3a392e04656d2cdedbc614e812238f9eb46d587f"
+  },
+  {
+    "sha": "8aac27bb5007df2b8cead23981edfe6882aeee74",
+    "message": "meta: lock file maintenance",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-05-05T06:19:32+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/8aac27bb5007df2b8cead23981edfe6882aeee74"
+  },
+  {
+    "sha": "ffc4fc7cbcce5cff954cd561d32d188b789138e2",
+    "message": "meta: update dependency zod to ^3.24.4",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-05-05T01:23:58+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/ffc4fc7cbcce5cff954cd561d32d188b789138e2"
+  },
+  {
+    "sha": "b6eaec31110d0d99f44b1685069b5540ffc4b660",
+    "message": "meta: update dependency @oclif/plugin-help to ^6.2.28",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-05-03T13:50:15+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/b6eaec31110d0d99f44b1685069b5540ffc4b660"
+  },
+  {
+    "sha": "700de2c3c48208945bdda4544124a60cbd6698e5",
+    "message": "meta: update dependency mocha to v11.2.2",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-05-01T18:29:24+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/700de2c3c48208945bdda4544124a60cbd6698e5"
+  },
+  {
+    "sha": "252122426fa4133b32892f2026ae8858e9a7abb7",
+    "message": "meta: update dependency snowflake-sdk to ^2.0.4 (#17857)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-29T12:51:38+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/252122426fa4133b32892f2026ae8858e9a7abb7"
+  },
+  {
+    "sha": "6c8597cb90dffa8c1973a3726b62375902d7367d",
+    "message": "meta: update dependency @oclif/core to ^4.3.0 (#17855)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-29T08:20:06+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/6c8597cb90dffa8c1973a3726b62375902d7367d"
+  },
+  {
+    "sha": "365ccb7703e5a14ce6379ee27dd66c683e73ca10",
+    "message": "meta: update dependency snowflake-sdk to v2.0.4 [security]",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-28T23:44:08+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/365ccb7703e5a14ce6379ee27dd66c683e73ca10"
+  },
+  {
+    "sha": "e896d722ebe26541ba8307ecca0ab8fea5e203af",
+    "message": "meta: lock file maintenance",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-28T01:53:42+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/e896d722ebe26541ba8307ecca0ab8fea5e203af"
+  },
+  {
+    "sha": "58229cc2dac1b9848bb75b0386c64460092c33fd",
+    "message": "meta: update dependency mysql2 to ^3.14.1 (#17854)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-27T15:28:51+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/58229cc2dac1b9848bb75b0386c64460092c33fd"
+  },
+  {
+    "sha": "6cc39d14e2f59836c5496a81d7e5e2a1d6779dd7",
+    "message": "meta: update dependency type-fest to ^4.40.1",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-26T19:43:28+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/6cc39d14e2f59836c5496a81d7e5e2a1d6779dd7"
+  },
+  {
+    "sha": "9aa8e09e6c77352bc219f63be67e007e54349846",
+    "message": "meta: update dependency pg to ^8.15.6 (#17852)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-26T13:47:06+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/9aa8e09e6c77352bc219f63be67e007e54349846"
+  },
+  {
+    "sha": "e96430b856d4e08ea38f0667ae6c7df31b830832",
+    "message": "meta: update dependency mariadb to ^3.4.2",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-25T22:44:42+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/e96430b856d4e08ea38f0667ae6c7df31b830832"
+  },
+  {
+    "sha": "7a2d9317988d1ac5a80279687e75c35baf373526",
+    "message": "meta: update dependency nx to v20.8.1",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-25T02:44:20+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/7a2d9317988d1ac5a80279687e75c35baf373526"
+  },
+  {
+    "sha": "89ef1df9835bf338ee75888a76ebe0cb83a09728",
+    "message": "meta: update actions/download-artifact action to v4.3.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-24T17:38:48+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/89ef1df9835bf338ee75888a76ebe0cb83a09728"
+  },
+  {
+    "sha": "35c12d058e58b85d13db710d791924b64b39e98b",
+    "message": "meta: update dependency @inquirer/select to ^4.2.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-24T08:30:14+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/35c12d058e58b85d13db710d791924b64b39e98b"
+  },
+  {
+    "sha": "87bfd061f1734d3a0b476295bf0cae6e3e204b22",
+    "message": "meta: update dependency pg to ^8.15.5 (#17850)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-24T07:52:11+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/87bfd061f1734d3a0b476295bf0cae6e3e204b22"
+  },
+  {
+    "sha": "6f3a4444438aedb6ec82d69448a0ca000b305482",
+    "message": "meta: update dependency node to v20.19.1 (#17847)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-24T03:40:40+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/6f3a4444438aedb6ec82d69448a0ca000b305482"
+  },
+  {
+    "sha": "4ac5edd6d2f3b69de107494301d6f47f3470b0ba",
+    "message": "meta: update dependency esbuild to v0.25.3",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-23T19:31:05+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/4ac5edd6d2f3b69de107494301d6f47f3470b0ba"
+  },
+  {
+    "sha": "777ba574b0626898cc66be46563f6ba89267b138",
+    "message": "meta: update dependency oclif to v4.17.46 (#17845)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-21T08:51:07+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/777ba574b0626898cc66be46563f6ba89267b138"
+  },
+  {
+    "sha": "33057cec245b0645949b20a8d9a9b6283812263c",
+    "message": "meta: lock file maintenance",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-21T01:38:24+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/33057cec245b0645949b20a8d9a9b6283812263c"
+  },
+  {
+    "sha": "86ef9b1d984458ea4f3f2f75ddb71ee3d36457e5",
+    "message": "meta: update dependency oclif to v4.17.45 (#17842)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-20T18:46:11+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/86ef9b1d984458ea4f3f2f75ddb71ee3d36457e5"
+  },
+  {
+    "sha": "68a445c361acb89c2593ad3d017c4197c9b93151",
+    "message": "meta: update dependency nx to v20.8.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-17T10:55:16+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/68a445c361acb89c2593ad3d017c4197c9b93151"
+  },
+  {
+    "sha": "7eb52fb6dfe3fa78aa787a593f4e1b21d6fe62b9",
+    "message": "meta: update dependency zod to ^3.24.3 (#17836)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-17T06:21:30+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/7eb52fb6dfe3fa78aa787a593f4e1b21d6fe62b9"
+  },
+  {
+    "sha": "9ecc2b71eb38d46ba82eec2d3ae05767e01faaa2",
+    "message": "meta: update yarn to v4.9.1",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-17T03:22:56+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/9ecc2b71eb38d46ba82eec2d3ae05767e01faaa2"
+  },
+  {
+    "sha": "e4485897b3614e3f4213f39e7e02ae55df694aab",
+    "message": "meta: update dependency type-fest to ^4.40.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-16T22:31:53+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/e4485897b3614e3f4213f39e7e02ae55df694aab"
+  },
+  {
+    "sha": "8b9869c19ed343ed65436eca5c7c1b5cf2140c79",
+    "message": "meta: update dependency @types/validator to ^13.15.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-16T16:43:44+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/8b9869c19ed343ed65436eca5c7c1b5cf2140c79"
+  },
+  {
+    "sha": "2a99430f38ba3792a02b828c1addb3a8cc22ccbe",
+    "message": "meta: update mysql docker tag to v8.4.5 (#17834)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-16T11:26:27+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/2a99430f38ba3792a02b828c1addb3a8cc22ccbe"
+  },
+  {
+    "sha": "202fd75153e4456d27b3efdb064398967e347be2",
+    "message": "meta: lock file maintenance (#17267)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-16T11:06:35+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/202fd75153e4456d27b3efdb064398967e347be2"
+  },
+  {
+    "sha": "b97e0a59c054243366778dee93fa3cb0c804d658",
+    "message": "meta: update dependency @types/pg to ^8.11.13",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-16T01:57:02+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/b97e0a59c054243366778dee93fa3cb0c804d658"
+  },
+  {
+    "sha": "6a77dccb31ff4a5ad0661d39c43ba4c4aae28cc7",
+    "message": "meta: update actions/setup-node action to v4.4.0 (#17831)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-15T22:55:20+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/6a77dccb31ff4a5ad0661d39c43ba4c4aae28cc7"
+  },
+  {
+    "sha": "2a6590352e6f3d31f15bddf54a9a8a9f83312600",
+    "message": "meta: update yarn to v4.9.0 (#17829)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-13T19:06:07+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/2a6590352e6f3d31f15bddf54a9a8a9f83312600"
+  },
+  {
+    "sha": "72b8349408b873b8399e2c3495f3edc625586d68",
+    "message": "meta: update dependency oclif to v4.17.44",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-13T10:37:11+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/72b8349408b873b8399e2c3495f3edc625586d68"
+  },
+  {
+    "sha": "275cdf04b79062217305fecbb6de6d590977a232",
+    "message": "meta: update dependency typescript to v5.8.3 (#17827)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-12T21:37:01+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/275cdf04b79062217305fecbb6de6d590977a232"
+  },
+  {
+    "sha": "29fc246b002e82e8fb1d6c6e2f728e0c900f3205",
+    "message": "meta: update dependency type-fest to ^4.39.1",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-12T10:40:12+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/29fc246b002e82e8fb1d6c6e2f728e0c900f3205"
+  },
+  {
+    "sha": "57f3ac7456205fe386f0d3dabaf849b734bc5be1",
+    "message": "meta: update dependency @types/pg to ^8.11.12 (#17826)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-12T06:47:22+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/57f3ac7456205fe386f0d3dabaf849b734bc5be1"
+  },
+  {
+    "sha": "10094df92e883a071e3f25efc43319aec06b71f3",
+    "message": "meta: update dependency lint-staged to v15.5.1 (#17825)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-11T22:22:48+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/10094df92e883a071e3f25efc43319aec06b71f3"
+  },
+  {
+    "sha": "5aece97f8537f9cd5e34482c3089f123179e36c2",
+    "message": "meta: update dependency oclif to v4.17.43 (#17824)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-11T15:58:14+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/5aece97f8537f9cd5e34482c3089f123179e36c2"
+  },
+  {
+    "sha": "e13efce376d9fef4abcd5e4f6141f50e8b8c75c8",
+    "message": "meta: update dependency lerna to v8.2.2",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-11T05:19:36+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/e13efce376d9fef4abcd5e4f6141f50e8b8c75c8"
+  },
+  {
+    "sha": "7d386bf22d7d0e99ca7fac11305b6ee956b7535b",
+    "message": "fix(db2): update the `ibm_db` module to 3.3.0 (#17737)\n\nCo-authored-by: Rik Smale <13023439+WikiRik@users.noreply.github.com>",
+    "author": "papandreou",
+    "committer": "web-flow",
+    "date": "2025-04-11T05:18:36+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/7d386bf22d7d0e99ca7fac11305b6ee956b7535b"
+  },
+  {
+    "sha": "95f0f1215fdbe7192762731ee2b380e43398555a",
+    "message": "meta: update dependency nx to v20.7.2 (#17823)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-10T22:30:33+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/95f0f1215fdbe7192762731ee2b380e43398555a"
+  },
+  {
+    "sha": "1062fb8e1d4ffec523b1a749c323b2fee4d91c47",
+    "message": "meta: update dependency mariadb to ^3.4.1 (#17822)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-10T08:14:32+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/1062fb8e1d4ffec523b1a749c323b2fee4d91c47"
+  },
+  {
+    "sha": "516175463fb43d4ba6d3ee3e8aba3f643a73bc33",
+    "message": "meta(mssql): temp disable test-mssql-oldest in CI (#17819)",
+    "author": "WikiRik",
+    "committer": "web-flow",
+    "date": "2025-04-10T07:22:36+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/516175463fb43d4ba6d3ee3e8aba3f643a73bc33"
+  },
+  {
+    "sha": "299d659beb032a6c7fcdba610bf8249955324823",
+    "message": "meta: update dependency @inquirer/select to ^4.1.1 (#17821)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-09T23:07:27+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/299d659beb032a6c7fcdba610bf8249955324823"
+  },
+  {
+    "sha": "80e25be24d529a8f613d584861a778b51046695d",
+    "message": "meta: update dependency @inquirer/input to ^4.1.9",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-09T08:07:11+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/80e25be24d529a8f613d584861a778b51046695d"
+  },
+  {
+    "sha": "b86bed2404314aa40be9c0465d84dff8867b7f3a",
+    "message": "meta: update dependency @inquirer/confirm to ^5.1.9",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-09T06:58:41+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/b86bed2404314aa40be9c0465d84dff8867b7f3a"
+  },
+  {
+    "sha": "1df2148888f85f8fc58f9053cb96dac95659aad0",
+    "message": "meta: update dependency @inquirer/checkbox to ^4.1.5",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-09T03:22:59+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/1df2148888f85f8fc58f9053cb96dac95659aad0"
+  },
+  {
+    "sha": "3832106b06ef4f38ef59efe4bf34a613bf82d494",
+    "message": "meta: update dependency node-gyp to v11.2.0 (#17817)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-08T22:00:52+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/3832106b06ef4f38ef59efe4bf34a613bf82d494"
+  },
+  {
+    "sha": "f3c9fa53cb5ec958ff5daf8dd521396e7dfc855d",
+    "message": "meta: update dependency type-fest to ^4.39.0 (#17816)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-01T16:48:14+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/f3c9fa53cb5ec958ff5daf8dd521396e7dfc855d"
+  },
+  {
+    "sha": "e4ceca4b67aa792813c2d863d1e40113ed291021",
+    "message": "meta: update dependency nx to v20.7.0 (#17814)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-01T05:48:19+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/e4ceca4b67aa792813c2d863d1e40113ed291021"
+  },
+  {
+    "sha": "0919b325e6ff5e0621c5e955b2aa0801343da478",
+    "message": "meta: update dependency esbuild to v0.25.2",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-30T18:43:28+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/0919b325e6ff5e0621c5e955b2aa0801343da478"
+  },
+  {
+    "sha": "7c279d7f39ec74ba604f41dd542a4d2a3afd0096",
+    "message": "meta: update yarn to v4.8.1 (#17813)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-30T13:25:21+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/7c279d7f39ec74ba604f41dd542a4d2a3afd0096"
+  },
+  {
+    "sha": "75093d271398a136a13bb21ce2b73f49e17895d8",
+    "message": "meta: update dependency oclif to v4.17.42",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-30T05:46:46+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/75093d271398a136a13bb21ce2b73f49e17895d8"
+  },
+  {
+    "sha": "2cf3fc392d2f4675062149be65b5a0c935f375f4",
+    "message": "meta: update dependency sequelize-pool to ^8.0.1",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-28T16:36:31+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/2cf3fc392d2f4675062149be65b5a0c935f375f4"
+  },
+  {
+    "sha": "852b9849f0e8df24826813c08cd9ce7991cf9c57",
+    "message": "meta: update yarn to v4.8.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-28T11:25:40+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/852b9849f0e8df24826813c08cd9ce7991cf9c57"
+  },
+  {
+    "sha": "c702514f7c22ef2fea91611c70a7a966b18afc20",
+    "message": "meta: update node.js to >=18.20.8",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-27T19:38:20+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/c702514f7c22ef2fea91611c70a7a966b18afc20"
+  },
+  {
+    "sha": "1353e038cbe903db202f6ae36ec4a243df86f72b",
+    "message": "meta: update dependency @types/semver to v7.7.0 (#17811)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-27T16:07:17+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/1353e038cbe903db202f6ae36ec4a243df86f72b"
+  },
+  {
+    "sha": "66f454ef1666b3ae2ca6b18278e4fb48aa414b32",
+    "message": "meta: update dependency nx to v20.6.4 (#17809)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-26T06:06:06+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/66f454ef1666b3ae2ca6b18278e4fb48aa414b32"
+  },
+  {
+    "sha": "8d43dca918ba6c5a8a81f89f6a81d49706e4c94a",
+    "message": "meta: update dependency @types/validator to ^13.12.3",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-25T23:37:56+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/8d43dca918ba6c5a8a81f89f6a81d49706e4c94a"
+  },
+  {
+    "sha": "e4ac49ce07ad503f5fc1d887c4190887d35e13a5",
+    "message": "meta: update dependency validator to ^13.15.0 (#17805)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-25T23:32:38+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/e4ac49ce07ad503f5fc1d887c4190887d35e13a5"
+  },
+  {
+    "sha": "a0c982a18a8245dd6a6dd99a0aa4c2b54b8187e7",
+    "message": "meta: update dependency type-fest to ^4.38.0 (#17804)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-24T17:12:30+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/a0c982a18a8245dd6a6dd99a0aa4c2b54b8187e7"
+  },
+  {
+    "sha": "1cc51afb5365e0596a5c71ce1d98b44867618a7e",
+    "message": "meta: update dependency oclif to v4.17.41",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-24T03:09:59+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/1cc51afb5365e0596a5c71ce1d98b44867618a7e"
+  },
+  {
+    "sha": "edbdbc1b72a08d3a1845bb252f24d7a9847bbf0a",
+    "message": "meta: update sequelize AUTHORS (#17800)\n\nCo-authored-by: SequelizeJS <mail@sequelizejs.com>\nCo-authored-by: Rik Smale <13023439+WikiRik@users.noreply.github.com>",
+    "author": "github-actions[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-23T20:15:24+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/edbdbc1b72a08d3a1845bb252f24d7a9847bbf0a"
+  },
+  {
+    "sha": "1a29228dc95558f5e123479075b4f82d7e4d9080",
+    "message": "meta: update dependency oclif to v4.17.40",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-23T13:54:22+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/1a29228dc95558f5e123479075b4f82d7e4d9080"
+  },
+  {
+    "sha": "52e3c30d2927879ed47cbcf19f55e5cc10ba3771",
+    "message": "v7.0.0-alpha.46",
+    "author": null,
+    "committer": null,
+    "date": "2025-03-22T20:59:48+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/52e3c30d2927879ed47cbcf19f55e5cc10ba3771"
+  },
+  {
+    "sha": "a396673b4edad0d3d3379111a3b1cbf3695d22cc",
+    "message": "feat(core): count grouped rows (#17751)",
+    "author": "seho0808",
+    "committer": "web-flow",
+    "date": "2025-03-22T20:33:03+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/a396673b4edad0d3d3379111a3b1cbf3695d22cc"
+  },
+  {
+    "sha": "20952523881050034003dbcc343875a7693ea21b",
+    "message": "meta: update dependency mysql2 to ^3.14.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-20T05:25:40+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/20952523881050034003dbcc343875a7693ea21b"
+  },
+  {
+    "sha": "73edf499df061e62426912b7c61750467a7ee9f6",
+    "message": "meta: update dependency nx to v20.6.2",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-20T03:32:02+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/73edf499df061e62426912b7c61750467a7ee9f6"
+  },
+  {
+    "sha": "4d2e1e9cf0f329471885e51dbea6661a3a5bdd82",
+    "message": "meta: update actions/upload-artifact action to v4.6.2 (#17794)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-19T21:37:24+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/4d2e1e9cf0f329471885e51dbea6661a3a5bdd82"
+  },
+  {
+    "sha": "387dba088a8de4d96ff2f26fe6edfba72a98e7fc",
+    "message": "meta: update actions/download-artifact action to v4.2.1",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-19T16:08:55+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/387dba088a8de4d96ff2f26fe6edfba72a98e7fc"
+  },
+  {
+    "sha": "b0217ddf421669cb80e1af09fed4b455f994840c",
+    "message": "meta: update actions/download-artifact action to v4.2.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-18T23:24:38+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/b0217ddf421669cb80e1af09fed4b455f994840c"
+  },
+  {
+    "sha": "05f2cca0490db6d8301e9221ad4fb24beda840d6",
+    "message": "meta: update actions/setup-node action to v4.3.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-18T07:12:27+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/05f2cca0490db6d8301e9221ad4fb24beda840d6"
+  },
+  {
+    "sha": "91115cd99baff1eac8aea7820dcc447410c0170b",
+    "message": "meta: update dependency nx to v20.6.1 (#17788)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-18T05:53:14+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/91115cd99baff1eac8aea7820dcc447410c0170b"
+  },
+  {
+    "sha": "51ac9241b5a37a1c26bcf30bc0363d2c87326066",
+    "message": "meta: update dependency pg to ^8.14.1",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-17T17:05:35+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/51ac9241b5a37a1c26bcf30bc0363d2c87326066"
+  },
+  {
+    "sha": "00f362476e790943fdf0c583bfaec50cc5a33a1f",
+    "message": "meta: update dependency @inquirer/select to ^4.1.0 (#17787)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-17T11:03:25+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/00f362476e790943fdf0c583bfaec50cc5a33a1f"
+  },
+  {
+    "sha": "cab05a9f07fe06da792e1f4dcd2d1de98a28e46f",
+    "message": "meta(core): skip Model.upsert integration tests (#17782)",
+    "author": "dazhuangc",
+    "committer": "web-flow",
+    "date": "2025-03-17T10:43:14+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/cab05a9f07fe06da792e1f4dcd2d1de98a28e46f"
+  },
+  {
+    "sha": "26d76ec04410810233606dfc52c9bea2ac95a216",
+    "message": "meta: update sequelize AUTHORS (#17783)\n\nCo-authored-by: SequelizeJS <mail@sequelizejs.com>\nCo-authored-by: Rik Smale <13023439+WikiRik@users.noreply.github.com>",
+    "author": "github-actions[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-16T19:50:53+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/26d76ec04410810233606dfc52c9bea2ac95a216"
+  },
+  {
+    "sha": "7dfce14c76fd76c6b5b178fb27a5d8c6eb403b62",
+    "message": "meta: update dependency oclif to v4.17.37 (#17786)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-16T18:38:26+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/7dfce14c76fd76c6b5b178fb27a5d8c6eb403b62"
+  },
+  {
+    "sha": "124423b3bf06d1947ff5946799a263629d72735d",
+    "message": "meta: update dependency @inquirer/input to ^4.1.8 (#17784)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-16T10:30:06+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/124423b3bf06d1947ff5946799a263629d72735d"
+  },
+  {
+    "sha": "887b1c0e9e4a0e17c1a5c42a2de21ba411608546",
+    "message": "meta: update dependency @inquirer/confirm to ^5.1.8",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-15T22:19:35+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/887b1c0e9e4a0e17c1a5c42a2de21ba411608546"
+  },
+  {
+    "sha": "d8b8378543e84be5e6fe73885a87131caeb1f10a",
+    "message": "meta: update dependency @inquirer/checkbox to ^4.1.4",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-15T17:36:37+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/d8b8378543e84be5e6fe73885a87131caeb1f10a"
+  },
+  {
+    "sha": "7b27688f9450e6a463f9ae308baff1fdc4680ea4",
+    "message": "meta: update dependency @oclif/plugin-help to ^6.2.27",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-15T13:28:34+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/7b27688f9450e6a463f9ae308baff1fdc4680ea4"
+  },
+  {
+    "sha": "2391263eaa09ae8c3fe1ce624b3f696ccfae8501",
+    "message": "fix(cli): remove redundant types export in package.json (#17781)",
+    "author": "lohart13",
+    "committer": "web-flow",
+    "date": "2025-03-15T13:27:45+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/2391263eaa09ae8c3fe1ce624b3f696ccfae8501"
+  },
+  {
+    "sha": "bc3dca8785356e83ac79c3da09a14684298ad8c6",
+    "message": "meta: update dependency nx to v20.6.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-15T01:19:59+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/bc3dca8785356e83ac79c3da09a14684298ad8c6"
+  },
+  {
+    "sha": "89fc0ff0dec093d17cd37d2f0260e404926faeb0",
+    "message": "meta: update dependency snowflake-sdk to ^2.0.3 (#17779)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-14T18:14:07+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/89fc0ff0dec093d17cd37d2f0260e404926faeb0"
+  },
+  {
+    "sha": "c679aa7162e8ed44dba330547ebf24474b079df3",
+    "message": "meta: update dependency node to v20.19.0 (#17776)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-14T07:45:27+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/c679aa7162e8ed44dba330547ebf24474b079df3"
+  },
+  {
+    "sha": "26c01d09843a9b3fee293649040a322f8f6888b1",
+    "message": "meta: update node.js to >=18.20.7",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-13T10:05:14+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/26c01d09843a9b3fee293649040a322f8f6888b1"
+  },
+  {
+    "sha": "ad44aed4c686980e49d6279cf49a7a26d8b893cf",
+    "message": "meta: update dependency lint-staged to v15.5.0 (#17775)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-13T05:35:57+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/ad44aed4c686980e49d6279cf49a7a26d8b893cf"
+  },
+  {
+    "sha": "bd292e34be6dd55a5fe878053075795f46cd334e",
+    "message": "meta: update dependency @oclif/core to ^4.2.10 (#17773)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-12T18:51:12+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/bd292e34be6dd55a5fe878053075795f46cd334e"
+  },
+  {
+    "sha": "90a49b6482bd1b914b23b0dd8cd8aeceee1ee4e2",
+    "message": "meta: update dependency node to v20.18.3 (#17771)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-12T13:13:26+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/90a49b6482bd1b914b23b0dd8cd8aeceee1ee4e2"
+  },
+  {
+    "sha": "5d909aa35e60532f879d12012d1045dcd57f8198",
+    "message": "meta: update dependency pg to ^8.14.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-12T11:56:18+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/5d909aa35e60532f879d12012d1045dcd57f8198"
+  },
+  {
+    "sha": "c8861c509e121ad01f12e7b854981a6fcc55a3b0",
+    "message": "meta: update dependency @rushstack/eslint-patch to v1.11.0 (#17768)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-12T09:30:41+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/c8861c509e121ad01f12e7b854981a6fcc55a3b0"
+  },
+  {
+    "sha": "b941fb37299316e6be56f54a4853d0953e77fd2e",
+    "message": "meta: update dependency esbuild to v0.25.1",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-11T16:22:29+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/b941fb37299316e6be56f54a4853d0953e77fd2e"
+  },
+  {
+    "sha": "bf5c760ba284f261545a10cbc107608a9e895f1a",
+    "message": "meta: bump deps (#17757)\n\nCo-authored-by: Alyx <zoe@ephys.dev>",
+    "author": "WikiRik",
+    "committer": "web-flow",
+    "date": "2025-03-11T16:21:37+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/bf5c760ba284f261545a10cbc107608a9e895f1a"
+  },
+  {
+    "sha": "cb82edefe31b38b61576581f0192278cbfece975",
+    "message": "meta: update dependency @oclif/plugin-help to ^6.2.26 (#17762)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-11T08:34:13+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/cb82edefe31b38b61576581f0192278cbfece975"
+  },
+  {
+    "sha": "ee19a4b239c537df3226e264dc428a630bf8c903",
+    "message": "meta: update dependency @oclif/core to ^3.27.0 (#17761)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-10T10:26:48+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/ee19a4b239c537df3226e264dc428a630bf8c903"
+  },
+  {
+    "sha": "ca629c9fc06cae4ff60cd10ef4778efbd7b49eb7",
+    "message": "meta: update dependency @inquirer/select to ^4.0.10",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-09T18:47:08+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/ca629c9fc06cae4ff60cd10ef4778efbd7b49eb7"
+  },
+  {
+    "sha": "09d6fa940c5b694f6de59c3345ef3f62e5efb31c",
+    "message": "meta: update dependency @inquirer/input to ^4.1.7",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-09T18:11:07+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/09d6fa940c5b694f6de59c3345ef3f62e5efb31c"
+  },
+  {
+    "sha": "68d7d758671e0f80bafd68c6980be9dc818683fd",
+    "message": "fix(core): proper check upsert support in query-interface (#17358)\n\nCo-authored-by: fzn0x <fncolon@pm.me>\nCo-authored-by: ephys <zoe@ephys.dev>\nCo-authored-by: Rik Smale <13023439+WikiRik@users.noreply.github.com>",
+    "author": "sfc-gh-ljagielski",
+    "committer": "web-flow",
+    "date": "2025-03-09T18:10:16+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/68d7d758671e0f80bafd68c6980be9dc818683fd"
+  },
+  {
+    "sha": "4260fe6de76d443f68d54b8da06c7211fa4e3d85",
+    "message": "meta: update dependency @inquirer/confirm to ^5.1.7 (#17759)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-09T17:25:27+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/4260fe6de76d443f68d54b8da06c7211fa4e3d85"
+  },
+  {
+    "sha": "e181508eaf93199fc3c76a59cf1f1d351a5eef70",
+    "message": "meta: update dependency @inquirer/checkbox to ^4.1.3",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-09T15:37:05+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/e181508eaf93199fc3c76a59cf1f1d351a5eef70"
+  },
+  {
+    "sha": "6c5a82dbc82ec45bbe85112c51e1b496f3f7dbaa",
+    "message": "fix: update typescript to v5.8.2 (#17728)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: Alyx <zoe@ephys.dev>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-09T15:36:27+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/6c5a82dbc82ec45bbe85112c51e1b496f3f7dbaa"
+  },
+  {
+    "sha": "dd587cb86a1b636cdc9cc490c9325e2f6e7640a8",
+    "message": "fix(core): fix issues with composite PK in `findByPk` (#17747)\n\nCo-authored-by: sequelize-bot[bot] <163861756+sequelize-bot[bot]@users.noreply.github.com>",
+    "author": "ephys",
+    "committer": "web-flow",
+    "date": "2025-03-09T13:59:25+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/dd587cb86a1b636cdc9cc490c9325e2f6e7640a8"
+  },
+  {
+    "sha": "0726e9e421209ce3ea0b745ac57a7f6b3107b1a4",
+    "message": "meta: remove bug/feature labels from issue templates (#17756)",
+    "author": "ephys",
+    "committer": "web-flow",
+    "date": "2025-03-09T13:17:02+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/0726e9e421209ce3ea0b745ac57a7f6b3107b1a4"
+  },
+  {
+    "sha": "4a882abe4ffc1c13ff2bc473f425456171d33431",
+    "message": "meta: use issue types instead of labels (#17753)",
+    "author": "ephys",
+    "committer": "web-flow",
+    "date": "2025-03-09T12:38:44+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/4a882abe4ffc1c13ff2bc473f425456171d33431"
+  },
+  {
+    "sha": "a4dc3ea4c54b95ae898571cb555a973fe61ebe8c",
+    "message": "meta: optimize renovate's configuration (#17749)",
+    "author": "ephys",
+    "committer": "web-flow",
+    "date": "2025-03-09T11:55:43+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/a4dc3ea4c54b95ae898571cb555a973fe61ebe8c"
+  },
+  {
+    "sha": "d398e55d018adbbb6389f9b945521bd95f8c942c",
+    "message": "meta: update dependency @inquirer/confirm to v5.1.7 (#17748)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-09T02:54:29+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/d398e55d018adbbb6389f9b945521bd95f8c942c"
+  },
+  {
+    "sha": "81c123db623707e068dc634a29efdd8170a3673a",
+    "message": "meta: update dependency esbuild to v0.25.0 [security] (#17712)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: Alyx <zoe@ephys.dev>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-09T02:13:40+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/81c123db623707e068dc634a29efdd8170a3673a"
+  },
+  {
+    "sha": "5586b90e9de4a1a7e364c5b21aa62ed912f722bb",
+    "message": "meta: update dependency mysql2 to v3.13.0 (#17738)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: Alyx <zoe@ephys.dev>\nCo-authored-by: sequelize-bot[bot] <163861756+sequelize-bot[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-08T23:09:40+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/5586b90e9de4a1a7e364c5b21aa62ed912f722bb"
+  },
+  {
+    "sha": "b5c2b2667004b3b27e5634c677507f5593987938",
+    "message": "fix(postgres): update to postgres 17 (#17740)",
+    "author": "WikiRik",
+    "committer": "web-flow",
+    "date": "2025-03-08T22:15:31+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/b5c2b2667004b3b27e5634c677507f5593987938"
+  },
+  {
+    "sha": "fb429cc44a0998831fc122d8e9c14cba4ee97a72",
+    "message": "meta: update dependency @inquirer/input to v4.1.7",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-08T20:55:56+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/fb429cc44a0998831fc122d8e9c14cba4ee97a72"
+  },
+  {
+    "sha": "c43c2708d75535edd0fd78e990884a3e38f2fb0d",
+    "message": "fix(core): fix msg of error thrown when decorating a non-model (#17745)",
+    "author": "ephys",
+    "committer": "web-flow",
+    "date": "2025-03-08T20:54:51+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/c43c2708d75535edd0fd78e990884a3e38f2fb0d"
+  },
+  {
+    "sha": "c07f767c7908dadf4726aeb25339d8ca1b99aedf",
+    "message": "meta: migrate renovate config (#17632)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: Rik Smale <13023439+WikiRik@users.noreply.github.com>\nCo-authored-by: sequelize-bot[bot] <163861756+sequelize-bot[bot]@users.noreply.github.com>\nCo-authored-by: Alyx <zoe@ephys.dev>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-08T20:19:57+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/c07f767c7908dadf4726aeb25339d8ca1b99aedf"
+  },
+  {
+    "sha": "e914861c084ef0ed8f12ca7b59be4965326e9641",
+    "message": "feat(core): add `sql.join` & improve `sql.identifier` (#17744)",
+    "author": "ephys",
+    "committer": "web-flow",
+    "date": "2025-03-08T19:01:28+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/e914861c084ef0ed8f12ca7b59be4965326e9641"
+  },
+  {
+    "sha": "2e2e50cc25be247f6597ddfdcb508563f397d2be",
+    "message": "meta: update dependency @inquirer/checkbox to v4.1.3",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-08T15:34:23+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/2e2e50cc25be247f6597ddfdcb508563f397d2be"
+  },
+  {
+    "sha": "ff884fef7a168c17b3dc7566a8db003f70064ff1",
+    "message": "meta: update dependency prettier to v3.5.3 (#17746)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "ephys",
+    "committer": "web-flow",
+    "date": "2025-03-08T15:33:37+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/ff884fef7a168c17b3dc7566a8db003f70064ff1"
+  },
+  {
+    "sha": "d2d985d32510fe3117580ce9c989cbae6075f18c",
+    "message": "meta: update dependency @inquirer/select to v4.0.10",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-08T12:35:20+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/d2d985d32510fe3117580ce9c989cbae6075f18c"
+  },
+  {
+    "sha": "82e7a4ec664ed3bb765efe78f86a23636ddd1e8e",
+    "message": "meta: update dependency @types/node to v22.13.10",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-08T10:27:55+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/82e7a4ec664ed3bb765efe78f86a23636ddd1e8e"
+  },
+  {
+    "sha": "72a3174afaef3be8d6884c51f12e5840f6818f2c",
+    "message": "meta: update dependency nx to v20.5.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-07T03:15:07+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/72a3174afaef3be8d6884c51f12e5840f6818f2c"
+  },
+  {
+    "sha": "4f02086475fb81ff64fb4068008b2924b2842467",
+    "message": "meta: update dependency postgres-array to v3.0.4",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-06T19:00:29+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/4f02086475fb81ff64fb4068008b2924b2842467"
+  },
+  {
+    "sha": "72af2e8a442cb8f3be1f00e75dfbe3d2f41876d8",
+    "message": "meta: update dependency postgres-array to v3.0.3",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-05T22:00:38+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/72af2e8a442cb8f3be1f00e75dfbe3d2f41876d8"
+  },
+  {
+    "sha": "20387cda4ebc12a9ab8bd0f79675572c35bffd60",
+    "message": "meta: update dependency type-fest to v4.37.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-04T10:16:02+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/20387cda4ebc12a9ab8bd0f79675572c35bffd60"
+  },
+  {
+    "sha": "caa9dc6d1c2b51d19912a1d8102e035e6dc97cca",
+    "message": "meta: update dependency lerna to v8.2.1",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-04T03:18:44+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/caa9dc6d1c2b51d19912a1d8102e035e6dc97cca"
+  },
+  {
+    "sha": "d3fcb219259ad72f9d238560f50dd854c0b81acd",
+    "message": "meta: update dependency @types/node to v22.13.9",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-03T20:39:19+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/d3fcb219259ad72f9d238560f50dd854c0b81acd"
+  },
+  {
+    "sha": "4903194cbb2ab849744f12ab13c8d02155834fa8",
+    "message": "meta: update dependency oclif to v4.17.34",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-02T13:46:33+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/4903194cbb2ab849744f12ab13c8d02155834fa8"
+  },
+  {
+    "sha": "f29938fb3db2cca1e1de4b13d2bb709431e94022",
+    "message": "meta: update dependency snowflake-sdk to v2.0.2 [security] (#17688)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-02T12:42:51+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/f29938fb3db2cca1e1de4b13d2bb709431e94022"
+  },
+  {
+    "sha": "8d014121727861905b4eb56187f92373b44e1e5c",
+    "message": "meta: update sequelize AUTHORS (#17729)\n\nCo-authored-by: SequelizeJS <mail@sequelizejs.com>",
+    "author": "github-actions[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-02T09:19:20+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/8d014121727861905b4eb56187f92373b44e1e5c"
+  },
+  {
+    "sha": "7dc8a0c9a422a1882c6efe34caeb75bde93f0c29",
+    "message": "meta: update dependency oclif to v4.17.33 (#17707)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-02T08:28:39+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/7dc8a0c9a422a1882c6efe34caeb75bde93f0c29"
+  },
+  {
+    "sha": "b6702f7b43de70607520706fc2593d1d325e2fa5",
+    "message": "meta: update dependency ansis to v3.17.0 (#17710)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-02T07:53:37+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/b6702f7b43de70607520706fc2593d1d325e2fa5"
+  },
+  {
+    "sha": "bd6116dd130bbdf07bf7ef34239bc6b0136090be",
+    "message": "meta: update yarn to v4.7.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-01T17:26:46+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/bd6116dd130bbdf07bf7ef34239bc6b0136090be"
+  },
+  {
+    "sha": "91fff5d8ab0388d5c7a796debb1443644ce22640",
+    "message": "meta: update sequelize AUTHORS (#17705)\n\nCo-authored-by: SequelizeJS <mail@sequelizejs.com>\nCo-authored-by: Rik Smale <13023439+WikiRik@users.noreply.github.com>",
+    "author": "github-actions[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-01T17:25:12+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/91fff5d8ab0388d5c7a796debb1443644ce22640"
+  },
+  {
+    "sha": "53ac24a2ef5890bb6b7cf7cd82f21b53070175a0",
+    "message": "meta: update dependency type-fest to v4.36.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-01T15:05:58+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/53ac24a2ef5890bb6b7cf7cd82f21b53070175a0"
+  },
+  {
+    "sha": "1ab61b142e7749837987db3acc17a096403c6646",
+    "message": "meta: update dependency @types/node to v22.13.8",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-01T10:45:41+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/1ab61b142e7749837987db3acc17a096403c6646"
+  },
+  {
+    "sha": "1fb82278d76e5d027df20fc079f40fa7d49f963c",
+    "message": "meta: update dependency @types/lodash to v4.17.16",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-01T05:33:42+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/1fb82278d76e5d027df20fc079f40fa7d49f963c"
+  },
+  {
+    "sha": "c16e249edacf02b5cbce7f6654a2c4e8198f5e90",
+    "message": "meta: update dependency retry-as-promised to v7.1.1",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-01T02:03:53+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/c16e249edacf02b5cbce7f6654a2c4e8198f5e90"
+  },
+  {
+    "sha": "d9185d1822019f5dfb9113439af56c946a481dc8",
+    "message": "meta: update dependency @types/node to v22.13.7",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-02-28T22:51:54+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/d9185d1822019f5dfb9113439af56c946a481dc8"
+  },
+  {
+    "sha": "8cbfa31393cddd1eb5fda7775e0be0cb359eadcb",
+    "message": "meta: update dependency @types/sinon to v17.0.4",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-02-28T18:36:23+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/8cbfa31393cddd1eb5fda7775e0be0cb359eadcb"
+  },
+  {
+    "sha": "07cffbcf4520bd38f7c99a6ae361343252890e8a",
+    "message": "meta: update dependency @types/node to v22.13.5",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-02-28T14:24:04+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/07cffbcf4520bd38f7c99a6ae361343252890e8a"
+  },
+  {
+    "sha": "63ab5666caf24a64e7fc840581a74c08ae00d477",
+    "message": "meta: update dependency @oclif/plugin-help to v6.2.26",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-02-28T08:32:42+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/63ab5666caf24a64e7fc840581a74c08ae00d477"
+  },
+  {
+    "sha": "ef5fecaef750cd2a8e2e1269067961ef8421dee5",
+    "message": "meta: update dependency nx to v20.4.6 (#17721)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-02-28T07:23:50+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/ef5fecaef750cd2a8e2e1269067961ef8421dee5"
+  },
+  {
+    "sha": "89021835e7298eadb8fade5eae06d9eeaf4fbfbc",
+    "message": "meta: update actions/download-artifact action to v4.1.9",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-02-28T03:12:09+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/89021835e7298eadb8fade5eae06d9eeaf4fbfbc"
+  },
+  {
+    "sha": "28bb858d0d9de4326a849f67798289ca1638ebda",
+    "message": "meta: update actions/upload-artifact action to v4.6.1 (#17722)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-02-28T03:11:08+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/28bb858d0d9de4326a849f67798289ca1638ebda"
+  },
+  {
+    "sha": "425d21718af40f86015f6496ea6cf721cc61b981",
+    "message": "fix(postgres): correct existing enum type matching (#17576)",
+    "author": "zinefer",
+    "committer": "web-flow",
+    "date": "2025-02-27T20:51:02+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/425d21718af40f86015f6496ea6cf721cc61b981"
+  },
+  {
+    "sha": "76256c6737c24473585096fb9b8787e6d6b0a728",
+    "message": "meta: update dependency uuid to v11.1.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-02-19T22:57:42+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/76256c6737c24473585096fb9b8787e6d6b0a728"
+  },
+  {
+    "sha": "5720a2de21ab65c65c12d8b208223cac7af3a50a",
+    "message": "meta: update dependency lerna to v8.2.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-02-19T16:38:31+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/5720a2de21ab65c65c12d8b208223cac7af3a50a"
+  },
+  {
+    "sha": "1db38231f025ae4ebc97e47bacb2cce0ec90ead8",
+    "message": "meta: update dependency nx to v20.4.5",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-02-18T21:40:41+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/1db38231f025ae4ebc97e47bacb2cce0ec90ead8"
+  },
+  {
+    "sha": "b87181358952a6af4e186ac3a30e3e714e16820e",
+    "message": "v7.0.0-alpha.45",
+    "author": null,
+    "committer": null,
+    "date": "2025-02-17T13:59:19+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/b87181358952a6af4e186ac3a30e3e714e16820e"
+  },
+  {
+    "sha": "e2188a9c520af506cb6cdf5dcc17bfe58473d63f",
+    "message": "meta: update dependency type-fest to v4.35.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-02-17T07:04:40+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/e2188a9c520af506cb6cdf5dcc17bfe58473d63f"
+  },
+  {
+    "sha": "618279f553ed10a880138b0156f0a205e985e21a",
+    "message": "meta: update dependency @inquirer/select to v4.0.9",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-02-16T09:43:07+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/618279f553ed10a880138b0156f0a205e985e21a"
+  },
+  {
+    "sha": "1fefc3fc4bb28ce56087b16fe950dc2c7d13b870",
+    "message": "meta: update dependency @inquirer/input to v4.1.6",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-02-16T06:50:47+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/1fefc3fc4bb28ce56087b16fe950dc2c7d13b870"
+  },
+  {
+    "sha": "10f4ca09ce51b30e4de001375d3bef7e2e687421",
+    "message": "meta: update dependency @inquirer/checkbox to v4.1.2 (#17717)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-02-16T06:49:24+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/10f4ca09ce51b30e4de001375d3bef7e2e687421"
+  },
+  {
+    "sha": "070fad8a213f7095ebc167fa74edb02483275597",
+    "message": "meta: update dependency @inquirer/confirm to v5.1.6",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-02-15T21:59:46+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/070fad8a213f7095ebc167fa74edb02483275597"
+  },
+  {
+    "sha": "1b617565410edd214624b672a979f2d511e65f22",
+    "message": "fix: update type definition for orderItem to use variadic type (#17714)\n\nCo-authored-by: Andrew Sidhu <sid@foyer.ai>",
+    "author": "SippieCup",
+    "committer": "web-flow",
+    "date": "2025-02-14T13:20:09+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/1b617565410edd214624b672a979f2d511e65f22"
+  },
+  {
+    "sha": "f2ade54ef35851ac489ad84c617aa7945a98d9da",
+    "message": "meta: update dependency nx to v20.4.4",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-02-14T05:49:34+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/f2ade54ef35851ac489ad84c617aa7945a98d9da"
+  },
+  {
+    "sha": "dc85593e984319fd87ebd4588bf817441edb6325",
+    "message": "meta: update dependency @types/node to v22.13.4",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-02-14T03:33:51+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/dc85593e984319fd87ebd4588bf817441edb6325"
+  },
+  {
+    "sha": "1183b6cb39ef373fe41f06206f99681df79fa018",
+    "message": "meta: update dependency pg to v8.13.3",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-02-13T11:00:32+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/1183b6cb39ef373fe41f06206f99681df79fa018"
+  },
+  {
+    "sha": "1a36d3c525da7707c5a315826b7d21ebb719c287",
+    "message": "meta: update dependency @types/node to v22.13.2",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-02-13T07:10:37+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/1a36d3c525da7707c5a315826b7d21ebb719c287"
+  },
+  {
+    "sha": "933762be0ebac77ef3005ba2d4570038b28bd50c",
+    "message": "meta: update dependency nx to v20.4.3",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-02-13T03:49:00+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/933762be0ebac77ef3005ba2d4570038b28bd50c"
+  },
+  {
+    "sha": "38162daa3ae0580fb971eae2b3ec0aea0958ae2a",
+    "message": "fix(core): stop index hints from incorrectly being passed down to associations (#17559)",
+    "author": "minlite",
+    "committer": "web-flow",
+    "date": "2025-02-12T08:21:22+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/38162daa3ae0580fb971eae2b3ec0aea0958ae2a"
+  },
+  {
+    "sha": "0c15d9b88e448785cbfaca959168595df22f1768",
+    "message": "meta: update dependency zod to v3.24.2",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-02-11T23:51:33+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/0c15d9b88e448785cbfaca959168595df22f1768"
+  },
+  {
+    "sha": "f4396eb55eec170f5277a8a91a32851da9420ed2",
+    "message": "meta: update dependency pg to v8.13.2",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-02-11T19:42:43+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/f4396eb55eec170f5277a8a91a32851da9420ed2"
+  },
+  {
+    "sha": "8169b58b232cb00f513281ef2281ccb4f1a037cb",
+    "message": "meta: update dependency node-gyp to v11.1.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-02-10T13:24:30+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/8169b58b232cb00f513281ef2281ccb4f1a037cb"
+  },
+  {
+    "sha": "e54e881900bdf27590052e470d68d20de80c03b5",
+    "message": "meta: update dependency type-fest to v4.34.1",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-02-09T17:16:49+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/e54e881900bdf27590052e470d68d20de80c03b5"
+  },
+  {
+    "sha": "95f6f9d8bf70d3ac88459e502832869aff2fca4c",
+    "message": "meta: update dependency @oclif/plugin-help to v6.2.25",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-02-09T12:43:59+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/95f6f9d8bf70d3ac88459e502832869aff2fca4c"
+  },
+  {
+    "sha": "ee3c7d376ee8dfe4729aa623aad1ab0e1b8d6775",
+    "message": "fix: add call for new maintainers to README (#17700)",
+    "author": "WikiRik",
+    "committer": "web-flow",
+    "date": "2025-02-09T12:42:47+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/ee3c7d376ee8dfe4729aa623aad1ab0e1b8d6775"
+  },
+  {
+    "sha": "be7ecc40d697175975e9690bc8c58ebf93ed791c",
+    "message": "meta: update dependency nx to v20.4.2",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-02-08T01:03:53+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/be7ecc40d697175975e9690bc8c58ebf93ed791c"
+  },
+  {
+    "sha": "e35c0986da645ed7bdbf9fcefe21cff2adbaaf20",
+    "message": "meta: update dependency nx to v20.4.1",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-02-06T17:58:40+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/e35c0986da645ed7bdbf9fcefe21cff2adbaaf20"
+  },
+  {
+    "sha": "cd096729035c1aeaf2f0e7d1a8b14c4b2877b94c",
+    "message": "meta: update icr.io/db2_community/db2 docker tag to v12.1.1.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-02-05T17:54:50+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/cd096729035c1aeaf2f0e7d1a8b14c4b2877b94c"
+  },
+  {
+    "sha": "c92cdf56aae10bb2a6c2f663237a777513ccc666",
+    "message": "meta: update dependency semver to v7.7.1",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-02-04T05:19:32+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/c92cdf56aae10bb2a6c2f663237a777513ccc666"
+  },
+  {
+    "sha": "32307b8da5385a07c1a36c144194aa6ecf9afabd",
+    "message": "meta: update dependency @types/node to v22.13.1",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-02-04T00:32:08+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/32307b8da5385a07c1a36c144194aa6ecf9afabd"
+  },
+  {
+    "sha": "cc87a4a1a81dfb9c2f63d9ebbcaad7f8663fb12d",
+    "message": "meta: update dependency @inquirer/checkbox to v4.1.1 (#17695)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-02-03T14:28:42+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/cc87a4a1a81dfb9c2f63d9ebbcaad7f8663fb12d"
+  },
+  {
+    "sha": "4980878d34a35e566313775c7df863d76af5efb2",
+    "message": "meta: update sequelize AUTHORS (#17693)\n\nCo-authored-by: SequelizeJS <mail@sequelizejs.com>\nCo-authored-by: Rik Smale <13023439+WikiRik@users.noreply.github.com>",
+    "author": "github-actions[bot]",
+    "committer": "web-flow",
+    "date": "2025-02-03T09:07:45+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/4980878d34a35e566313775c7df863d76af5efb2"
+  },
+  {
+    "sha": "519c06f71d429cb9db3de3a6f3a6803c47732870",
+    "message": "meta: update dependency @inquirer/select to v4.0.8",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-02-03T04:34:07+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/519c06f71d429cb9db3de3a6f3a6803c47732870"
+  },
+  {
+    "sha": "1b516d5cb84f132df0435eeb92a0841eb7f00175",
+    "message": "meta: update dependency @inquirer/confirm to v5.1.5 (#17694)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-02-03T04:33:17+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/1b516d5cb84f132df0435eeb92a0841eb7f00175"
+  },
+  {
+    "sha": "c270d706ffb36241ef92c5f7ed004fedecb899d0",
+    "message": "meta: update dependency @inquirer/input to v4.1.5",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-02-02T21:55:44+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/c270d706ffb36241ef92c5f7ed004fedecb899d0"
+  },
+  {
+    "sha": "d672caadbed5f4b4cf3bbd780c8ef95d5119fbc8",
+    "message": "meta: update dependency @types/node to v22.13.0 (#17692)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-02-02T21:54:45+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/d672caadbed5f4b4cf3bbd780c8ef95d5119fbc8"
+  },
+  {
+    "sha": "beb1e51b36e91aa9952218ed988304d541f34f10",
+    "message": "meta: update dependency @oclif/plugin-help to v6.2.24",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-02-02T12:41:08+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/beb1e51b36e91aa9952218ed988304d541f34f10"
+  },
+  {
+    "sha": "afc9c0b1d5e665e84d3f259368d972ced5b4aba1",
+    "message": "feat: findByPk composite key support (#17393)",
+    "author": "wd-alejandroescobedogarcia",
+    "committer": "web-flow",
+    "date": "2025-02-02T12:40:05+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/afc9c0b1d5e665e84d3f259368d972ced5b4aba1"
+  },
+  {
+    "sha": "942b086ee91e37e4870602abf800c4f70e878b3f",
+    "message": "fix(core): Adjust model validator types yet again (#17689)",
+    "author": "martinslota",
+    "committer": "web-flow",
+    "date": "2025-01-31T07:54:51+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/942b086ee91e37e4870602abf800c4f70e878b3f"
+  },
+  {
+    "sha": "351b8095932b6f7c81d4a4bf0564ba9cf1ea774e",
+    "message": "fix(core): Further improve type declaration for model validation functions (#17686)",
+    "author": "martinslota",
+    "committer": "web-flow",
+    "date": "2025-01-30T06:32:53+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/351b8095932b6f7c81d4a4bf0564ba9cf1ea774e"
+  },
+  {
+    "sha": "e594d29296f1399c33908030b90a16dd1fb3771c",
+    "message": "meta: update dependency semver to v7.7.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-01-29T20:52:56+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/e594d29296f1399c33908030b90a16dd1fb3771c"
+  },
+  {
+    "sha": "032b8ee8a7b7b960f1eef0d65083c7e7e1ff16d4",
+    "message": "meta: update dependency @types/node to v22.12.0 (#17685)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-01-29T20:51:52+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/032b8ee8a7b7b960f1eef0d65083c7e7e1ff16d4"
+  },
+  {
+    "sha": "f93ec2a9ff1d3802db1ef773d9cae7c075166338",
+    "message": "meta: update dependency @inquirer/select to v4.0.7",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-01-29T14:24:25+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/f93ec2a9ff1d3802db1ef773d9cae7c075166338"
+  },
+  {
+    "sha": "4521b81d0daa4ee6182f6e2819ee49a7ae612357",
+    "message": "meta: update dependency @inquirer/input to v4.1.4",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-01-29T08:26:42+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/4521b81d0daa4ee6182f6e2819ee49a7ae612357"
+  },
+  {
+    "sha": "7b9b1982de733690c18441e6d58bb07df7ee012d",
+    "message": "meta: update dependency @inquirer/confirm to v5.1.4",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-01-29T05:21:49+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/7b9b1982de733690c18441e6d58bb07df7ee012d"
+  },
+  {
+    "sha": "96c80004fa838a917a5471c9c574fcc6b0ae2fd2",
+    "message": "meta: update dependency @inquirer/checkbox to v4.0.7",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-01-29T00:24:18+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/96c80004fa838a917a5471c9c574fcc6b0ae2fd2"
+  },
+  {
+    "sha": "667f463d23c0795a87de5c2c6e3c88c1da062934",
+    "message": "meta: update dependency @types/lodash to v4.17.15",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-01-28T09:44:50+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/667f463d23c0795a87de5c2c6e3c88c1da062934"
+  },
+  {
+    "sha": "4e2f0b3d5af19c9097ff7a23fd4277e455f5e38a",
+    "message": "meta: update dependency nx to v20.4.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-01-27T20:50:02+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/4e2f0b3d5af19c9097ff7a23fd4277e455f5e38a"
+  },
+  {
+    "sha": "aa6f2322705a98920f590573abd06e5f4c0dd8dc",
+    "message": "meta: update actions/setup-node action to v4.2.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-01-27T07:32:52+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/aa6f2322705a98920f590573abd06e5f4c0dd8dc"
+  },
+  {
+    "sha": "c61532602e3b16564fb9cf4d8a36253975035c4b",
+    "message": "v7.0.0-alpha.44",
+    "author": null,
+    "committer": null,
+    "date": "2025-01-27T07:32:04+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/c61532602e3b16564fb9cf4d8a36253975035c4b"
+  },
+  {
+    "sha": "4491353eaf50067589a7958b28af7572d1c411ff",
+    "message": "feat: replace correlated subquery with EXISTS (#17354)",
+    "author": "dazhuangc",
+    "committer": "web-flow",
+    "date": "2025-01-27T06:21:10+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/4491353eaf50067589a7958b28af7572d1c411ff"
+  },
+  {
+    "sha": "243b21ecb4366118e0bb6cc5d6d22f0481d4e1ed",
+    "message": "meta: update dependency lint-staged to v15.4.3",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-01-26T16:50:16+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/243b21ecb4366118e0bb6cc5d6d22f0481d4e1ed"
+  },
+  {
+    "sha": "709accce45b7e86b59ae38ae435bd0d8bd41d4a4",
+    "message": "meta: update dependency @oclif/plugin-help to v6.2.23",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-01-26T04:22:45+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/709accce45b7e86b59ae38ae435bd0d8bd41d4a4"
+  },
+  {
+    "sha": "742e686d7765dbda627e82f49e649a3d52610b0d",
+    "message": "meta: update dependency markdownlint-cli to v0.44.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-01-25T01:48:16+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/742e686d7765dbda627e82f49e649a3d52610b0d"
+  },
+  {
+    "sha": "bc4e7f91881eb518bc6162b812167e469181d0e7",
+    "message": "meta: update dependency mocha to v11.1.0 (#17681)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-01-24T11:40:02+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/bc4e7f91881eb518bc6162b812167e469181d0e7"
+  },
+  {
+    "sha": "38e77c528133a2edc7a3f83c39ab265ce1b8f18f",
+    "message": "meta: update dependency nx to v20.3.3",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-01-24T05:35:31+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/38e77c528133a2edc7a3f83c39ab265ce1b8f18f"
+  },
+  {
+    "sha": "a64c807298e43f19d9399b6ad0797c8b390fabe2",
+    "message": "meta: update dependency @types/pg to v8.11.11",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-01-24T02:05:37+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/a64c807298e43f19d9399b6ad0797c8b390fabe2"
+  },
+  {
+    "sha": "e8cd7045f3f89881233b7f2250a5ed8659375d1c",
+    "message": "meta: update dependency @types/node to v22.10.10",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-01-23T21:18:44+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/e8cd7045f3f89881233b7f2250a5ed8659375d1c"
+  },
+  {
+    "sha": "b4b000ef87e403314306faf6291e6fbc1e88abd0",
+    "message": "meta: update mysql docker tag to v8.4.4 (#17680)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-01-23T21:18:16+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/b4b000ef87e403314306faf6291e6fbc1e88abd0"
+  },
+  {
+    "sha": "ce32082b67cd7e19143fe11749820c9383812932",
+    "message": "meta: update dependency lint-staged to v15.4.2",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-01-23T13:23:03+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/ce32082b67cd7e19143fe11749820c9383812932"
+  },
+  {
+    "sha": "5b00defd215c5738c5af999907855bf97a68e8a2",
+    "message": "meta: update dependency @types/node to v22.10.9",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-01-23T09:22:05+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/5b00defd215c5738c5af999907855bf97a68e8a2"
+  },
+  {
+    "sha": "615468df14956f12e71543ec5b5aea905095b972",
+    "message": "meta: update actions/stale action to v9.1.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-01-21T05:04:37+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/615468df14956f12e71543ec5b5aea905095b972"
+  },
+  {
+    "sha": "2cb1ccab67c2d60c16b56ac721ef5ea991ed90b5",
+    "message": "meta: update dependency type-fest to v4.33.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-01-20T20:43:24+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/2cb1ccab67c2d60c16b56ac721ef5ea991ed90b5"
+  },
+  {
+    "sha": "f6e6b1c296572e65bd5a2c9ed88155334b1deaa0",
+    "message": "meta: update dependency nx to v20.3.2",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-01-19T13:16:51+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/f6e6b1c296572e65bd5a2c9ed88155334b1deaa0"
+  },
+  {
+    "sha": "ebfde337d3e1377720176661bf3ed086eb5f8bdb",
+    "message": "meta: update dependency @oclif/plugin-help to v6.2.22",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-01-19T08:29:12+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/ebfde337d3e1377720176661bf3ed086eb5f8bdb"
+  },
+  {
+    "sha": "b2baced63f2e2eabb7f7b0ea2f8f3e62e60ad63d",
+    "message": "meta: update dependency lint-staged to v15.4.1",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-01-16T18:10:05+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/b2baced63f2e2eabb7f7b0ea2f8f3e62e60ad63d"
+  },
+  {
+    "sha": "777f82a9c58041ed28dd90a1435b3bae1c7c54fe",
+    "message": "meta: update dependency @types/node to v22.10.7",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-01-16T00:54:44+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/777f82a9c58041ed28dd90a1435b3bae1c7c54fe"
+  },
+  {
+    "sha": "c6c3f774b81d43572069b62f9f6359654d8824e1",
+    "message": "meta: update dependency @types/node to v22.10.6",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-01-15T09:49:23+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/c6c3f774b81d43572069b62f9f6359654d8824e1"
+  },
+  {
+    "sha": "b9a89e2a494f70b799683a2997c5a11bc3b2e3a1",
+    "message": "meta: update dependency @inquirer/input to v4.1.3 (#17675)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-01-15T09:48:47+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/b9a89e2a494f70b799683a2997c5a11bc3b2e3a1"
+  },
+  {
+    "sha": "641bc304fc8a9e2ed564dc6ed06a3fd046e1ca25",
+    "message": "meta: update dependency @inquirer/select to v4.0.6",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-01-15T02:26:23+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/641bc304fc8a9e2ed564dc6ed06a3fd046e1ca25"
+  },
+  {
+    "sha": "466d5b48797eecf46d9d44c43a92d92419f77a7d",
+    "message": "meta: update dependency @inquirer/confirm to v5.1.3",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-01-14T22:09:43+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/466d5b48797eecf46d9d44c43a92d92419f77a7d"
+  },
+  {
+    "sha": "9c748ff91b4a84c7b2baf109e9a712648363f5ff",
+    "message": "meta: update dependency @inquirer/checkbox to v4.0.6",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-01-14T14:29:59+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/9c748ff91b4a84c7b2baf109e9a712648363f5ff"
+  },
+  {
+    "sha": "4cbd411225dcd68c0360fa6787f1f3b45acc5259",
+    "message": "meta: update dependency @inquirer/select to v4.0.5",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-01-12T15:19:09+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/4cbd411225dcd68c0360fa6787f1f3b45acc5259"
+  },
+  {
+    "sha": "4e93406adfc78ea87ab1f04cec190e58f36ca9e4",
+    "message": "meta: update dependency snowflake-sdk to v2 (#17646)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-01-12T15:18:24+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/4e93406adfc78ea87ab1f04cec190e58f36ca9e4"
+  },
+  {
+    "sha": "5774626dd6c09440838d816c5c82438712b6155a",
+    "message": "meta: update dependency type-fest to v4.32.0 (#17670)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-01-12T13:01:28+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/5774626dd6c09440838d816c5c82438712b6155a"
+  },
+  {
+    "sha": "c7596f31e9508a971459432a52d0277934141fc4",
+    "message": "meta: update actions/upload-artifact action to v4.6.0 (#17672)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-01-12T11:21:24+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/c7596f31e9508a971459432a52d0277934141fc4"
+  },
+  {
+    "sha": "d2f9e4b8503c8c3af68f5a14514ec53d87aab864",
+    "message": "meta: update dependency @inquirer/input to v4.1.2",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-01-12T08:05:08+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/d2f9e4b8503c8c3af68f5a14514ec53d87aab864"
+  },
+  {
+    "sha": "bbc649b1a4001f17ffb89b78f6554bc4cadb9a5f",
+    "message": "meta: update dependency uuid to v11.0.5 (#17663)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-01-12T08:04:02+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/bbc649b1a4001f17ffb89b78f6554bc4cadb9a5f"
+  },
+  {
+    "sha": "3b0773fb3205870d034bb3e96b16d78746e4a92a",
+    "message": "meta: update dependency @inquirer/checkbox to v4.0.5 (#17673)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-01-12T06:29:13+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/3b0773fb3205870d034bb3e96b16d78746e4a92a"
+  },
+  {
+    "sha": "455014dbd13d94e58ebcb409f80479a6a1a23a0e",
+    "message": "meta: update dependency @inquirer/confirm to v5.1.2",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-01-11T22:35:19+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/455014dbd13d94e58ebcb409f80479a6a1a23a0e"
+  },
+  {
+    "sha": "1fff1da932bd003494791135b11218f0982d14a8",
+    "message": "meta: update dependency nx to v20.3.1 (#17668)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-01-11T22:34:34+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/1fff1da932bd003494791135b11218f0982d14a8"
+  },
+  {
+    "sha": "e65f95d55870591bed0c759c19031bff9d192562",
+    "message": "meta: update dependency @oclif/plugin-help to v6.2.21",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-01-11T14:29:23+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/e65f95d55870591bed0c759c19031bff9d192562"
+  },
+  {
+    "sha": "0ce7d69e6e7d4c1231d44641eb3b6ceca762c131",
+    "message": "meta: update dependency inflection to v3.0.2",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-01-08T17:27:40+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/0ce7d69e6e7d4c1231d44641eb3b6ceca762c131"
+  },
+  {
+    "sha": "fea0582746ddcc971b99d35dd60f6d1cdb1e67cf",
+    "message": "meta: update dependency @rushstack/eslint-patch to v1.10.5",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-01-08T16:09:46+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/fea0582746ddcc971b99d35dd60f6d1cdb1e67cf"
+  },
+  {
+    "sha": "76bd73a8637506ca24b0c39a1d72bb5f49bd4524",
+    "message": "meta: update dependency inflection to v3.0.1",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-01-06T00:14:56+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/76bd73a8637506ca24b0c39a1d72bb5f49bd4524"
+  },
+  {
+    "sha": "93b1161c22e6ab656211fca82ea76434e0fe4e48",
+    "message": "meta: update dependency @types/node to v22.10.5 (#17662)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-01-06T00:14:16+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/93b1161c22e6ab656211fca82ea76434e0fe4e48"
+  },
+  {
+    "sha": "b4161b775c5c27a8b92ba485f34e34b60f6ac347",
+    "message": "meta: update dependency fast-glob to v3.3.3",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-01-05T18:09:12+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/b4161b775c5c27a8b92ba485f34e34b60f6ac347"
+  },
+  {
+    "sha": "9e435d6adbf3debadf35783e590f19f87a01e035",
+    "message": "meta: update dependency @types/lodash to v4.17.14",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-01-05T16:34:28+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/9e435d6adbf3debadf35783e590f19f87a01e035"
+  },
+  {
+    "sha": "fcccabf568ac254fe29049d3c39e3f8ed0d86e46",
+    "message": "meta: update dependency concurrently to v9.1.2",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-31T04:42:20+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/fcccabf568ac254fe29049d3c39e3f8ed0d86e46"
+  },
+  {
+    "sha": "517d06a3767122d01b197333b61e0e248c05208d",
+    "message": "meta: update yarn to v4.6.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-29T13:35:28+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/517d06a3767122d01b197333b61e0e248c05208d"
+  },
+  {
+    "sha": "3b9cecf0d39f08d33448d5a52be1c1cfa27c9f68",
+    "message": "meta: update dependency lint-staged to v15.3.0 (#17659)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-28T19:13:04+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/3b9cecf0d39f08d33448d5a52be1c1cfa27c9f68"
+  },
+  {
+    "sha": "e322021ce30252761834aa9fa2ff93a9b8b20830",
+    "message": "meta: update dependency concurrently to v9.1.1",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-27T12:20:26+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/e322021ce30252761834aa9fa2ff93a9b8b20830"
+  },
+  {
+    "sha": "e66aa58a94ebdba5fb286f2f1f1ee00e8242cbd2",
+    "message": "meta: update dependency mysql2 to v3.12.0 (#17656)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-26T02:21:35+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/e66aa58a94ebdba5fb286f2f1f1ee00e8242cbd2"
+  },
+  {
+    "sha": "f1b3c13e2aae801c88df3675331aa19fc9d95734",
+    "message": "meta: update dependency type-fest to v4.31.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-25T18:25:36+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/f1b3c13e2aae801c88df3675331aa19fc9d95734"
+  },
+  {
+    "sha": "a93ed6447f15c957845c17cce580eb7c231be242",
+    "message": "meta: update dependency oclif to v4.17.4",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-23T03:13:35+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/a93ed6447f15c957845c17cce580eb7c231be242"
+  },
+  {
+    "sha": "8d8209208320ba97deae6d5230261d7c97a851c8",
+    "message": "meta: update dependency oclif to v4.17.3",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-22T14:18:10+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/8d8209208320ba97deae6d5230261d7c97a851c8"
+  },
+  {
+    "sha": "46612b274f87552e03331e2e015fa2a55d8e99a4",
+    "message": "meta: update dependency oclif to v4.17.2",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-22T06:37:00+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/46612b274f87552e03331e2e015fa2a55d8e99a4"
+  },
+  {
+    "sha": "9aec6c4263bf45f2fe8ef64f9000f89af70ba42e",
+    "message": "meta: update dependency @oclif/plugin-help to v6.2.20",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-21T12:02:34+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/9aec6c4263bf45f2fe8ef64f9000f89af70ba42e"
+  },
+  {
+    "sha": "93f6615ee2ec2386074dc3aa4be1ee10fc038b07",
+    "message": "meta: update dependency @inquirer/select to v4.0.4",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-21T06:44:04+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/93f6615ee2ec2386074dc3aa4be1ee10fc038b07"
+  },
+  {
+    "sha": "0272bd7f4c563c8b5c0cfd906d3ee86ea02d569a",
+    "message": "meta: update dependency @inquirer/confirm to v5.1.1 (#17655)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-21T06:43:22+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/0272bd7f4c563c8b5c0cfd906d3ee86ea02d569a"
+  },
+  {
+    "sha": "8c6874dafa7d40908e031edaddb0b135790bcdbd",
+    "message": "meta: update dependency @inquirer/input to v4.1.1",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-21T01:15:38+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/8c6874dafa7d40908e031edaddb0b135790bcdbd"
+  },
+  {
+    "sha": "ab4465f9fe46c7af191bce3a063f1b893eb42080",
+    "message": "meta: update dependency @inquirer/checkbox to v4.0.4",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-20T22:42:10+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/ab4465f9fe46c7af191bce3a063f1b893eb42080"
+  },
+  {
+    "sha": "f2f3e16b3568c8b321cc6830811d75c34261a642",
+    "message": "meta: update dependency nx to v20.3.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-20T19:30:13+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/f2f3e16b3568c8b321cc6830811d75c34261a642"
+  },
+  {
+    "sha": "b0c77782c5208b8dc7dd86b4a29a5f30489639dd",
+    "message": "fix: remove deprecated tasksRunnerOptions (#17652)",
+    "author": "lohart13",
+    "committer": "web-flow",
+    "date": "2024-12-20T07:17:31+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/b0c77782c5208b8dc7dd86b4a29a5f30489639dd"
+  },
+  {
+    "sha": "8ca1da443f8bc8369aa3b13da3957e30475c8bbd",
+    "message": "meta: update actions/upload-artifact action to v4.5.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-17T22:47:01+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/8ca1da443f8bc8369aa3b13da3957e30475c8bbd"
+  },
+  {
+    "sha": "5f415d36bf4c4f60f2d04702b8467c3148216316",
+    "message": "meta: update dependency oclif to v4.17.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-17T18:34:36+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/5f415d36bf4c4f60f2d04702b8467c3148216316"
+  },
+  {
+    "sha": "b1a4b7b552e14564714dbf0d912bb0dc02361a9b",
+    "message": "meta: update dependency type-fest to v4.30.2",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-16T23:58:05+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/b1a4b7b552e14564714dbf0d912bb0dc02361a9b"
+  },
+  {
+    "sha": "2e9b447ebd5aa9ad001e47cf20ef941b458f3f5a",
+    "message": "meta: update dependency ansis to v3.4.0 (#17649)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-16T09:12:42+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/2e9b447ebd5aa9ad001e47cf20ef941b458f3f5a"
+  },
+  {
+    "sha": "d2dfbd72c66713419fe4a7758fb641c039f3859e",
+    "message": "meta: update dependency oclif to v4.16.5",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-16T03:19:51+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/d2dfbd72c66713419fe4a7758fb641c039f3859e"
+  },
+  {
+    "sha": "9103e888b75223455eb3c4831032a3a794be62de",
+    "message": "meta: update dependency type-fest to v4.30.1 (#17648)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-15T15:10:34+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/9103e888b75223455eb3c4831032a3a794be62de"
+  },
+  {
+    "sha": "4599a0f9ec8f4df704620c41447d540b122acb44",
+    "message": "meta: update dependency oclif to v4.16.4",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-15T09:04:47+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/4599a0f9ec8f4df704620c41447d540b122acb44"
+  },
+  {
+    "sha": "0f2891c6897e12bf9bf56df344aae5b698f58c7d",
+    "message": "meta: update dependency @types/node to v22.10.2",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-11T11:43:17+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/0f2891c6897e12bf9bf56df344aae5b698f58c7d"
+  },
+  {
+    "sha": "1cc002db09e957e8e916c018ef983bf288e93e01",
+    "message": "meta: update sequelize AUTHORS (#17634)\n\nCo-authored-by: SequelizeJS <mail@sequelizejs.com>\nCo-authored-by: Rik Smale <13023439+WikiRik@users.noreply.github.com>",
+    "author": "github-actions[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-11T11:42:03+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/1cc002db09e957e8e916c018ef983bf288e93e01"
+  },
+  {
+    "sha": "9aeb6e7bb49b5a865e795e6282415f5814396659",
+    "message": "meta: update dependency lint-staged to v15.2.11 (#17645)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-11T09:23:38+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/9aeb6e7bb49b5a865e795e6282415f5814396659"
+  },
+  {
+    "sha": "981daaa5ed27a171ee3a7a0b861fa5cdcc002179",
+    "message": "meta: update dependency zod to v3.24.1",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-11T05:14:39+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/981daaa5ed27a171ee3a7a0b861fa5cdcc002179"
+  },
+  {
+    "sha": "6e6ff708296d1c4cea9f60b7956512c5556f2f9d",
+    "message": "meta: update dependency nx to v20.2.2",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-11T02:20:52+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/6e6ff708296d1c4cea9f60b7956512c5556f2f9d"
+  },
+  {
+    "sha": "17765648d3cd2c039b7598e2220234fd4d23230c",
+    "message": "meta: update dependency zod to v3.24.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-10T07:32:32+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/17765648d3cd2c039b7598e2220234fd4d23230c"
+  },
+  {
+    "sha": "897b6c8daac8c101fa3e39d6a0749d1228da43d2",
+    "message": "meta: update dependency oclif to v4.16.2",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-09T17:39:30+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/897b6c8daac8c101fa3e39d6a0749d1228da43d2"
+  },
+  {
+    "sha": "dc4ef2069818649e522f9fcb629baf21b34b2498",
+    "message": "meta: update dependency @oclif/plugin-help to v6.2.19",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-08T06:13:01+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/dc4ef2069818649e522f9fcb629baf21b34b2498"
+  },
+  {
+    "sha": "720ef5c5e611a11556918162069cf513f3aaa97f",
+    "message": "meta: update dependency @inquirer/input to v4.1.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-08T05:16:41+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/720ef5c5e611a11556918162069cf513f3aaa97f"
+  },
+  {
+    "sha": "d99a1147aa1b05e81987a2f9ba520e7dd364ef63",
+    "message": "meta: update dependency @inquirer/confirm to v5.1.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-08T01:22:41+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/d99a1147aa1b05e81987a2f9ba520e7dd364ef63"
+  },
+  {
+    "sha": "b2f15dd5c025efc09cb6d659229f9e1671a0acb3",
+    "message": "meta: update dependency @inquirer/select to v4.0.3",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-07T22:08:18+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/b2f15dd5c025efc09cb6d659229f9e1671a0acb3"
+  },
+  {
+    "sha": "24102bc2efab89136dd19644e82811766fd4d96c",
+    "message": "meta: update dependency @inquirer/checkbox to v4.0.3",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-07T19:47:33+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/24102bc2efab89136dd19644e82811766fd4d96c"
+  },
+  {
+    "sha": "4973f25b0d0f83a8086a2b4b8e29063163de2e9d",
+    "message": "meta: update dependency nx to v20.2.1",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-07T01:32:40+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/4973f25b0d0f83a8086a2b4b8e29063163de2e9d"
+  },
+  {
+    "sha": "11612cc02f1f809d1f4b6671e153cc4afa607525",
+    "message": "meta: update dependency @types/ibm_db to v3 (#17608)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-06T17:23:40+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/11612cc02f1f809d1f4b6671e153cc4afa607525"
+  },
+  {
+    "sha": "5aa6758a874ecbd5df05d7ab4dec05c9e8a51745",
+    "message": "meta: update dependency debug to v4.4.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-06T13:12:30+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/5aa6758a874ecbd5df05d7ab4dec05c9e8a51745"
+  },
+  {
+    "sha": "c6e41b029ba27c6d0b05d26e329bc421ef6e62d3",
+    "message": "meta: update dependency mocha to v11 (#17624)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-06T09:55:12+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/c6e41b029ba27c6d0b05d26e329bc421ef6e62d3"
+  },
+  {
+    "sha": "8089aea3b0035a79791013c44cad624177f208cc",
+    "message": "meta: update dependency nx to v20.2.0 (#17618)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-06T03:19:56+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/8089aea3b0035a79791013c44cad624177f208cc"
+  },
+  {
+    "sha": "c46531016d9ce31aa7f8ea3ed0733d9526fe62bb",
+    "message": "meta: update icr.io/db2_community/db2 docker tag to v12 (#17599)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-05T16:28:32+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/c46531016d9ce31aa7f8ea3ed0733d9526fe62bb"
+  },
+  {
+    "sha": "1bd86ad98a3f0b0402c5be1c3cdd9f3a8727cde7",
+    "message": "meta: update dependency node-gyp to v11 (#17629)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-05T15:03:54+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/1bd86ad98a3f0b0402c5be1c3cdd9f3a8727cde7"
+  },
+  {
+    "sha": "d2e3b6e44f9ed3d85c67f07e76e02c59dc76177a",
+    "message": "fix(snowflake): automatically fetch last inserted row ID when using AUTOINCREMENT pk (#17626)\n\nCo-authored-by: Rik Smale <13023439+WikiRik@users.noreply.github.com>",
+    "author": "pappacena",
+    "committer": "web-flow",
+    "date": "2024-12-04T17:58:07+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/d2e3b6e44f9ed3d85c67f07e76e02c59dc76177a"
+  },
+  {
+    "sha": "5fd9edd160262ba1da320fade00488b05bb4582a",
+    "message": "meta: update dependency type-fest to v4.30.0 (#17622)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-04T14:04:09+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/5fd9edd160262ba1da320fade00488b05bb4582a"
+  },
+  {
+    "sha": "a4d5c88301e2dd600d373e5f9dc3c28cb79dce9e",
+    "message": "meta: update dependency node-gyp to v10.3.1 (#17625)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-03T11:28:59+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/a4d5c88301e2dd600d373e5f9dc3c28cb79dce9e"
+  },
+  {
+    "sha": "3166806834bcaa3e5937200feda4f33d7cb66a86",
+    "message": "meta: update dependency oclif to v4.16.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-02T19:19:16+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/3166806834bcaa3e5937200feda4f33d7cb66a86"
+  },
+  {
+    "sha": "4a1850b68784e656425b1d317671917d61b8791a",
+    "message": "meta: update mariadb docker tag to v11.6.2",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-02T13:07:38+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/4a1850b68784e656425b1d317671917d61b8791a"
+  },
+  {
+    "sha": "37a2d690a754f045ed0e60432c7bcfd96c524b5d",
+    "message": "meta: update dependency markdownlint-cli to v0.43.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-02T09:18:26+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/37a2d690a754f045ed0e60432c7bcfd96c524b5d"
+  },
+  {
+    "sha": "4aaa600994417586abaa06a9ddea7f617cb9c54e",
+    "message": "meta: update dependency @types/node to v22.10.1 (#17610)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-02T09:17:00+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/4aaa600994417586abaa06a9ddea7f617cb9c54e"
+  },
+  {
+    "sha": "52003fc2a4128a9a7f4d0063aa5eabdfb587177a",
+    "message": "meta: update dependency oclif to v4.15.30 (#17606)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-02T06:06:51+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/52003fc2a4128a9a7f4d0063aa5eabdfb587177a"
+  },
+  {
+    "sha": "0aaad2a638994f388cf832ad6a5756d6fe28e86e",
+    "message": "meta: update dependency mysql2 to v3.11.5",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-02T00:07:27+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/0aaad2a638994f388cf832ad6a5756d6fe28e86e"
+  },
+  {
+    "sha": "f8e291931d9c13432b0d0caefb8ee186aaccc735",
+    "message": "meta: update dependency @types/mocha to v10.0.10 (#17613)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-02T00:06:28+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/f8e291931d9c13432b0d0caefb8ee186aaccc735"
+  },
+  {
+    "sha": "ec427b6c156d995052c8d4715d9e513c949d4efa",
+    "message": "meta: update yarn to v4.5.3 (#17615)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-01T21:06:26+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/ec427b6c156d995052c8d4715d9e513c949d4efa"
+  },
+  {
+    "sha": "ed89905438bc745a1423e3ca4394721e48336830",
+    "message": "meta: update dependency nx to v20 (#17619)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-01T19:01:38+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/ed89905438bc745a1423e3ca4394721e48336830"
+  },
+  {
+    "sha": "9c0ab2071fbbc3e6a94d536012226140d944da03",
+    "message": "meta: update dependency husky to v9.1.7",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-11-18T17:39:29+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/9c0ab2071fbbc3e6a94d536012226140d944da03"
+  },
+  {
+    "sha": "a251020edc8486ab2967013552883129c03aa37a",
+    "message": "meta: update dependency lerna to v8.1.9 (#17582)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-11-17T15:43:49+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/a251020edc8486ab2967013552883129c03aa37a"
+  },
+  {
+    "sha": "e366c262edb802a8cde4e379cc1d13ae6485bd9b",
+    "message": "meta: update dependency oclif to v4.15.26",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-11-17T10:06:58+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/e366c262edb802a8cde4e379cc1d13ae6485bd9b"
+  },
+  {
+    "sha": "cb4fd1fe67054141820fe2d3d9f36c774d7b98ba",
+    "message": "meta: update dependency typedoc-plugin-mdn-links to v3.3.8 (#17604)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-11-17T08:21:07+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/cb4fd1fe67054141820fe2d3d9f36c774d7b98ba"
+  },
+  {
+    "sha": "72b94f3067d53b097ef657d30a403aa31c2c20eb",
+    "message": "meta: update dependency @oclif/plugin-help to v6.2.18",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-11-17T04:56:01+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/72b94f3067d53b097ef657d30a403aa31c2c20eb"
+  },
+  {
+    "sha": "9e0b99fe3400d73aac2f0dfba93f4491e8a8ac7d",
+    "message": "meta: update dependency @oclif/plugin-help to v6.2.17 (#17603)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-11-16T16:48:32+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/9e0b99fe3400d73aac2f0dfba93f4491e8a8ac7d"
+  },
+  {
+    "sha": "7f9c1792bfb1ca3dcddf77ed0e0631c1929f764e",
+    "message": "meta: update dependency uuid to v11.0.3",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-11-16T08:32:30+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/7f9c1792bfb1ca3dcddf77ed0e0631c1929f764e"
+  },
+  {
+    "sha": "83706ae4cb130186b91a54f22405785b3fecefa8",
+    "message": "meta: update sequelize AUTHORS (#17591)\n\nCo-authored-by: SequelizeJS <mail@sequelizejs.com>",
+    "author": "github-actions[bot]",
+    "committer": "web-flow",
+    "date": "2024-11-16T08:31:28+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/83706ae4cb130186b91a54f22405785b3fecefa8"
+  },
+  {
+    "sha": "d5c5bfc5ae190228c2ffbd1d7a12bc78358134c6",
+    "message": "meta: update uuid to v11 (#17575)",
+    "author": "WikiRik",
+    "committer": "web-flow",
+    "date": "2024-11-16T07:32:36+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/d5c5bfc5ae190228c2ffbd1d7a12bc78358134c6"
+  },
+  {
+    "sha": "700bccda7264bda64a1d0350935773e528a684ca",
+    "message": "meta: update gr2m/create-or-update-pull-request-action digest to b65137c (#17600)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-11-16T07:10:55+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/700bccda7264bda64a1d0350935773e528a684ca"
+  },
+  {
+    "sha": "5714d175401141f1412eef79f837ddc320a2f1cd",
+    "message": "meta: update dependency nx to v19.8.11",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-11-15T17:00:57+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/5714d175401141f1412eef79f837ddc320a2f1cd"
+  },
+  {
+    "sha": "c66d0052c76b9a1e814ffec3f1d36b035121ae58",
+    "message": "meta: update dependency type-fest to v4.27.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-11-15T07:42:05+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/c66d0052c76b9a1e814ffec3f1d36b035121ae58"
+  },
+  {
+    "sha": "ac4186e709c1b7e37e5430650035941ba2ee61a3",
+    "message": "meta: update dependency oclif to v4.15.24 (#17594)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-11-12T18:28:15+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/ac4186e709c1b7e37e5430650035941ba2ee61a3"
+  },
+  {
+    "sha": "838c6cd43ee6e6b69df0108ed541f03b534512cb",
+    "message": "meta: update dependency @inquirer/select to v4.0.2",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-11-12T09:18:28+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/838c6cd43ee6e6b69df0108ed541f03b534512cb"
+  },
+  {
+    "sha": "b3c0bf6a34a6b1fdfc10d7e2d4d8c10ade6b2f04",
+    "message": "meta: update dependency @inquirer/input to v4.0.2",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-11-12T07:53:07+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/b3c0bf6a34a6b1fdfc10d7e2d4d8c10ade6b2f04"
+  },
+  {
+    "sha": "c773b1c95ff1d8c98c4dad37a94de1b6fd2f0269",
+    "message": "meta: update dependency @inquirer/confirm to v5.0.2 (#17596)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-11-12T07:52:27+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/c773b1c95ff1d8c98c4dad37a94de1b6fd2f0269"
+  },
+  {
+    "sha": "61201d32e73079e2598337afca35c0683eb143ab",
+    "message": "meta: update dependency @inquirer/checkbox to v4.0.2",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-11-11T21:42:10+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/61201d32e73079e2598337afca35c0683eb143ab"
+  },
+  {
+    "sha": "e4338aa49c4b955d6a3137ed47beaa83969505af",
+    "message": "meta: update dependency typedoc-plugin-mdn-links to v3.3.7",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-11-10T01:42:37+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/e4338aa49c4b955d6a3137ed47beaa83969505af"
+  },
+  {
+    "sha": "cdad43e506be1ee58fa7179550e75fe994c7a048",
+    "message": "meta: update dependency snowflake-sdk to v1.15.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-11-07T19:05:56+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/cdad43e506be1ee58fa7179550e75fe994c7a048"
+  },
+  {
+    "sha": "9ccc47248ddf102cf3628b0a392c2932ba777174",
+    "message": "meta: update dependency mysql2 to v3.11.4",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-11-05T19:55:13+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/9ccc47248ddf102cf3628b0a392c2932ba777174"
+  },
+  {
+    "sha": "8ca3cb30c5e4c95e7a2ef21972863c2f236de04b",
+    "message": "meta: update dependency @types/node to v22.9.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-11-05T03:28:08+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/8ca3cb30c5e4c95e7a2ef21972863c2f236de04b"
+  },
+  {
+    "sha": "2a3ac5e30e035a1dcc1cab1ba52a00c6bcc17cee",
+    "message": "meta: update dependency concurrently to v9.1.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-11-04T16:44:39+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/2a3ac5e30e035a1dcc1cab1ba52a00c6bcc17cee"
+  },
+  {
+    "sha": "ee9c4e8631d2766606f1d8b50d660d71cc547321",
+    "message": "meta: update dependency oclif to v4.15.20",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-11-04T07:15:31+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/ee9c4e8631d2766606f1d8b50d660d71cc547321"
+  },
+  {
+    "sha": "db62f0b3900c3d44f9c5a5066294c16e4f9d99f6",
+    "message": "meta: update dependency nx to v19.8.10",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-11-04T02:05:02+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/db62f0b3900c3d44f9c5a5066294c16e4f9d99f6"
+  },
+  {
+    "sha": "b0a8793acade5f1832d3f321f8c1a0a03c24cfc6",
+    "message": "meta: update dependency oclif to v4.15.19",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-11-03T12:32:42+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/b0a8793acade5f1832d3f321f8c1a0a03c24cfc6"
+  },
+  {
+    "sha": "ecd91732a6209909c88f71f48d7a0b5edb0508b9",
+    "message": "meta: update dependency @types/node to v22.8.7",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-11-03T07:37:28+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/ecd91732a6209909c88f71f48d7a0b5edb0508b9"
+  },
+  {
+    "sha": "2b6696a954bcce0a52ddf60ebb325cd31e477484",
+    "message": "meta: update dependency typedoc-plugin-mdn-links to v3.3.6",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-11-03T03:11:37+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/2b6696a954bcce0a52ddf60ebb325cd31e477484"
+  },
+  {
+    "sha": "78fd0ea8dbf46748815d90b24d698908f5169ffd",
+    "message": "fix(core): Improve type declaration for model validation functions (#17586)",
+    "author": "martinslota",
+    "committer": "web-flow",
+    "date": "2024-11-01T13:42:49+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/78fd0ea8dbf46748815d90b24d698908f5169ffd"
+  },
+  {
+    "sha": "1cd6981c38a99a465da7ffd0adf71494dfda9ec8",
+    "message": "docs: correct \"sqlite\" dialect to \"sqlite3\" (#17584)",
+    "author": "Hornwitser",
+    "committer": "web-flow",
+    "date": "2024-11-01T11:49:21+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/1cd6981c38a99a465da7ffd0adf71494dfda9ec8"
+  },
+  {
+    "sha": "e903ae184af86503b58794563ee75b9dd5edec8e",
+    "message": "meta: update dependency nx to v19.8.9",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-10-31T23:10:50+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/e903ae184af86503b58794563ee75b9dd5edec8e"
+  },
+  {
+    "sha": "ef9c2df6904e914270db000ca6eac893a4d63592",
+    "message": "meta: update dependency @types/node to v22 (#17577)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-10-31T20:55:37+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/ef9c2df6904e914270db000ca6eac893a4d63592"
+  },
+  {
+    "sha": "b45000eb5f764871bf18c1a73b2e924ab3ba5f87",
+    "message": "meta: update dependency mocha to v10.8.2",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-10-30T17:42:40+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/b45000eb5f764871bf18c1a73b2e924ab3ba5f87"
+  },
+  {
+    "sha": "50f59bd7dbd581a76817ddd6105c166a53ae869c",
+    "message": "meta: update dependency @types/lodash to v4.17.13 (#17578)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-10-30T09:15:56+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/50f59bd7dbd581a76817ddd6105c166a53ae869c"
+  },
+  {
+    "sha": "04bce6f86ab1074c6f86a5f502d732e781e9764d",
+    "message": "meta: update dependency @types/lodash to v4.17.13",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-10-30T04:15:35+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/04bce6f86ab1074c6f86a5f502d732e781e9764d"
+  },
+  {
+    "sha": "980e776ae43df1f09b625a506dd327a47d55579d",
+    "message": "meta: update dependency mocha to v10.8.1",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-10-29T21:28:45+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/980e776ae43df1f09b625a506dd327a47d55579d"
+  },
+  {
+    "sha": "76b0b61c81ff9c3fba1740bf22650e50aaa62cad",
+    "message": "meta: update dependency @types/node to v20.17.3",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-10-29T20:24:07+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/76b0b61c81ff9c3fba1740bf22650e50aaa62cad"
+  },
+  {
+    "sha": "d104714df7aec9efffe328508d013a31c5d8121b",
+    "message": "meta: update dependency @types/node to v20.17.2",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-10-28T21:45:29+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/d104714df7aec9efffe328508d013a31c5d8121b"
+  },
+  {
+    "sha": "49735131d34bbc707ccf2718f5565036631c6b4f",
+    "message": "meta: update dependency oclif to v4.15.16",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-10-28T03:30:51+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/49735131d34bbc707ccf2718f5565036631c6b4f"
+  },
+  {
+    "sha": "1d17ff44fdd4b8bb25602f64dd195a8128d2b527",
+    "message": "meta: update dependency oclif to v4.15.15",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-10-27T13:18:04+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/1d17ff44fdd4b8bb25602f64dd195a8128d2b527"
+  },
+  {
+    "sha": "a23a6e186e2fcf3529b5277e04356e9271f26cd2",
+    "message": "meta: update dependency oclif to v4.15.14",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-10-27T06:12:56+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/a23a6e186e2fcf3529b5277e04356e9271f26cd2"
+  },
+  {
+    "sha": "850064df6cfb4a757d823af09226e4ade668a124",
+    "message": "meta: update dependency typedoc-plugin-mdn-links to v3.3.5",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-10-27T01:40:21+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/850064df6cfb4a757d823af09226e4ade668a124"
+  },
+  {
+    "sha": "67272fd2793614ee602dd2feb9ce8de6ac70fc84",
+    "message": "meta: update dependency nx to v19.8.8",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2024-10-26T09:14:36+00:00",
+    "url": "https://github.com/sequelize/sequelize/commit/67272fd2793614ee602dd2feb9ce8de6ac70fc84"
+  }
+]

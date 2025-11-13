@@ -1,0 +1,4002 @@
+[
+  {
+    "sha": "cd94c700586b2ab18f0279e6a4cb15c31cf3286c",
+    "message": "Merge pull request #3488 from KVVat/update-for-sdk36-know0017\n\nUpdate MASTG-KNOW-0017.md",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-10-01T22:10:49+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/cd94c700586b2ab18f0279e6a4cb15c31cf3286c"
+  },
+  {
+    "sha": "c40241c2647df05ce30dc4ddd00f36bb9ab89a08",
+    "message": "Fix MD linter error",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-10-01T22:08:13+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/c40241c2647df05ce30dc4ddd00f36bb9ab89a08"
+  },
+  {
+    "sha": "3909c6eabb16ddf054823fbd9aa8dcf6b9c7cf69",
+    "message": "Update MASTG-KNOW-0017.md\n\nChange THREAD_NETWORK_TESTING permission risk from HIGH to LOW.",
+    "author": "KVVat",
+    "committer": "web-flow",
+    "date": "2025-10-01T03:54:20+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/3909c6eabb16ddf054823fbd9aa8dcf6b9c7cf69"
+  },
+  {
+    "sha": "3a733ab6f053a980b39496bd1602a4905d5ed583",
+    "message": "Update MASTG-KNOW-0017.md\n\nAdd the permissions for SDK36",
+    "author": "KVVat",
+    "committer": "web-flow",
+    "date": "2025-09-30T12:59:34+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/3a733ab6f053a980b39496bd1602a4905d5ed583"
+  },
+  {
+    "sha": "60ce1e41704c43ff304215cf8b8a8928f34b4b54",
+    "message": "Merge pull request #3484 from OWASP/cpholguera-patch-5\n\nRevise title and enhance document formatting",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-09-26T08:26:17+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/60ce1e41704c43ff304215cf8b8a8928f34b4b54"
+  },
+  {
+    "sha": "81c7da6d5af50d43d87fc2485a5865545dbbe942",
+    "message": "rm names",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-09-26T08:19:06+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/81c7da6d5af50d43d87fc2485a5865545dbbe942"
+  },
+  {
+    "sha": "d49b30f5cd9f7e66da0f687635d1e5182309f93e",
+    "message": "Revise title and enhance document formatting\n\nUpdated the title and improved formatting in the document. Adjusted references for consistency and clarity.",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-09-26T08:17:05+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/d49b30f5cd9f7e66da0f687635d1e5182309f93e"
+  },
+  {
+    "sha": "e6c74dae92e5275e3e01ddaa1bee4efcf67ed429",
+    "message": "Merge pull request #3483 from OWASP/add-testing-profiles\n\nAdd MAS Testing Profiles documentation and images",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-09-26T08:06:28+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/e6c74dae92e5275e3e01ddaa1bee4efcf67ed429"
+  },
+  {
+    "sha": "84b50719774ac7f5c3519e43e9f65c826a4fe6fd",
+    "message": "Apply suggestions from code review\n\nCo-authored-by: Dionysis Lorentzos <ddl449@gmail.com>",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-09-26T08:04:57+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/84b50719774ac7f5c3519e43e9f65c826a4fe6fd"
+  },
+  {
+    "sha": "c308c5ba24610ac4d0b7e4a21e09843cdee4e81e",
+    "message": "Update image styling in MAS Testing Profiles documentation for improved presentation",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-09-25T18:15:36+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/c308c5ba24610ac4d0b7e4a21e09843cdee4e81e"
+  },
+  {
+    "sha": "ddbe1c2763cbdab89c4dedac2fe44fc351d3b80c",
+    "message": "Fix punctuation and formatting in MAS Testing Profiles documentation",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-09-25T18:14:17+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/ddbe1c2763cbdab89c4dedac2fe44fc351d3b80c"
+  },
+  {
+    "sha": "9bb84b2eedd23ca2bb5d78b303c00dbe86582bef",
+    "message": "Add MAS Testing Profiles documentation and example images",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-09-25T18:12:45+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/9bb84b2eedd23ca2bb5d78b303c00dbe86582bef"
+  },
+  {
+    "sha": "0dd414747bd892ee6449b307145aa1e1d4087be3",
+    "message": "Merge pull request #3482 from Diolor/fix-semgrep-output\n\n[Housekeeping] Align all semgrep commands and their exports",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-09-25T17:24:42+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/0dd414747bd892ee6449b307145aa1e1d4087be3"
+  },
+  {
+    "sha": "295e968a5a4e5bfae318cc4c484922d5f92b7ee3",
+    "message": "Align all semgrep commands and their exports",
+    "author": "Diolor",
+    "committer": "Diolor",
+    "date": "2025-09-25T16:25:03+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/295e968a5a4e5bfae318cc4c484922d5f92b7ee3"
+  },
+  {
+    "sha": "682648c29b9f89dc97af96b040b6e4a6ece970c4",
+    "message": "Merge pull request #3478 from Diolor/fix-punctuation-5\n\nFix punctuation and some grammar mistakes in android folder: TECH 112-140",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-09-24T05:58:01+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/682648c29b9f89dc97af96b040b6e4a6ece970c4"
+  },
+  {
+    "sha": "c2a0d7f8b691346b0e9f54951ca99a85977e5690",
+    "message": "Merge pull request #3477 from Diolor/fix-punctuation-4\n\nFix punctuation and some grammar mistakes in android folder: TECH 37-109",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-09-24T05:57:15+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/c2a0d7f8b691346b0e9f54951ca99a85977e5690"
+  },
+  {
+    "sha": "6ad3913eac60a4b346271a4da97b89fc7ced83a9",
+    "message": "Merge pull request #3476 from Diolor/fix-punctuation-3\n\nFix punctuation and some grammar mistakes in android folder: TECH 25-35",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-09-24T05:55:59+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/6ad3913eac60a4b346271a4da97b89fc7ced83a9"
+  },
+  {
+    "sha": "ed9bd78e0dbf779098f5f765a17924c1ef97c8b8",
+    "message": "Merge branch 'master' into fix-punctuation-3",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-09-24T05:54:56+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/ed9bd78e0dbf779098f5f765a17924c1ef97c8b8"
+  },
+  {
+    "sha": "5118d5178bdaa183cddc0917a45ec1e051d31b8c",
+    "message": "Merge pull request #3475 from Diolor/fix-punctuation-2\n\nFix punctuation and some grammar mistakes in android folder: TECH 11-24",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-09-24T05:54:30+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/5118d5178bdaa183cddc0917a45ec1e051d31b8c"
+  },
+  {
+    "sha": "62c8568b118ae4f4c8b1748690d417f0d2f27aa3",
+    "message": "Merge branch 'master' into fix-punctuation-2",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-09-24T05:53:24+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/62c8568b118ae4f4c8b1748690d417f0d2f27aa3"
+  },
+  {
+    "sha": "206c9d57f300c98967f372bfc5613037d29895a2",
+    "message": "Merge pull request #3474 from Diolor/fix-punctuation-1\n\nFix punctuation and some grammar mistakes in android folder : TECH 1-10",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-09-24T05:52:21+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/206c9d57f300c98967f372bfc5613037d29895a2"
+  },
+  {
+    "sha": "23f5efef0608a3d82e792638daaddf3e49691ba6",
+    "message": "Merge branch 'master' into fix-punctuation-1",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-09-24T05:50:26+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/23f5efef0608a3d82e792638daaddf3e49691ba6"
+  },
+  {
+    "sha": "c94c28e46d030c94e520702d82f86533576108ba",
+    "message": "Merge pull request #3479 from Diolor/housekeeping-adb\n\n[Housekeeping] ADB link to homepage",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-09-24T05:47:21+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/c94c28e46d030c94e520702d82f86533576108ba"
+  },
+  {
+    "sha": "640a55e5e4bd64eb18474d7151bbf64a2c259462",
+    "message": "Merge pull request #3480 from Diolor/fix-dead-zap-link\n\nUpdate Salesforce link for ZAP setup",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-09-24T05:44:05+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/640a55e5e4bd64eb18474d7151bbf64a2c259462"
+  },
+  {
+    "sha": "12267e251af598fba506cb3e2b737640f1c57ebc",
+    "message": "Merge pull request #3481 from Diolor/fix-punctuation-tools\n\nFix various grammar and punctuation mistakes under tools/android",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-09-24T05:40:26+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/12267e251af598fba506cb3e2b737640f1c57ebc"
+  },
+  {
+    "sha": "e91240264615afb4e8f7b67ccdbb6485ace829bf",
+    "message": "Fix various typos in android/tools",
+    "author": "Diolor",
+    "committer": "Diolor",
+    "date": "2025-09-23T12:45:51+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/e91240264615afb4e8f7b67ccdbb6485ace829bf"
+  },
+  {
+    "sha": "758ad43e562880b1c0daaa6b5eef65f2d30fb2e7",
+    "message": "Update Salesforce link for ZAP setup",
+    "author": "Diolor",
+    "committer": "Diolor",
+    "date": "2025-09-23T11:21:12+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/758ad43e562880b1c0daaa6b5eef65f2d30fb2e7"
+  },
+  {
+    "sha": "566117fa4cc791046c15523aeb76588bea05a431",
+    "message": "Fix dead url",
+    "author": "Diolor",
+    "committer": "Diolor",
+    "date": "2025-09-23T11:19:07+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/566117fa4cc791046c15523aeb76588bea05a431"
+  },
+  {
+    "sha": "7b87f4512d4d883d436cf0d3122d7756ef4f750e",
+    "message": "Convert places where \"adb\" is used in the doc with a link to the tool itself",
+    "author": "Diolor",
+    "committer": "Diolor",
+    "date": "2025-09-23T10:39:50+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/7b87f4512d4d883d436cf0d3122d7756ef4f750e"
+  },
+  {
+    "sha": "b937bc7f23e71a53238fb9284d4fde6619b8b801",
+    "message": "Fix punctuation and some grammar mistakes in the android folder / TECH 112-140",
+    "author": "Diolor",
+    "committer": "Diolor",
+    "date": "2025-09-23T09:03:17+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/b937bc7f23e71a53238fb9284d4fde6619b8b801"
+  },
+  {
+    "sha": "68d48db8a098c02d5b7c243aadba376f70ae8f6e",
+    "message": "Fix punctuation and some grammar mistakes in the android folder / TECH 37-109",
+    "author": "Diolor",
+    "committer": "Diolor",
+    "date": "2025-09-23T09:00:56+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/68d48db8a098c02d5b7c243aadba376f70ae8f6e"
+  },
+  {
+    "sha": "ef06c2c21cfdfe3010780c29781e3160f0305a07",
+    "message": "Fix punctuation and some grammar mistakes in android folder / TECH 25-35",
+    "author": "Diolor",
+    "committer": "Diolor",
+    "date": "2025-09-23T08:53:20+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/ef06c2c21cfdfe3010780c29781e3160f0305a07"
+  },
+  {
+    "sha": "59a7519434eed83c091e12bfeb31076aaf485f11",
+    "message": "Fix punctuation and some grammar mistakes in TECH 11-24",
+    "author": "Diolor",
+    "committer": "Diolor",
+    "date": "2025-09-23T08:49:53+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/59a7519434eed83c091e12bfeb31076aaf485f11"
+  },
+  {
+    "sha": "e1ebc5b94d2aaea835591bfa341fabc144095f64",
+    "message": "Fix punctuation and some grammar mistakes in TECH 1-10",
+    "author": "Diolor",
+    "committer": "Diolor",
+    "date": "2025-09-23T08:48:02+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/e1ebc5b94d2aaea835591bfa341fabc144095f64"
+  },
+  {
+    "sha": "98b7a9212881cb2f2094398853aca16e9cf76216",
+    "message": "Merge pull request #3472 from OWASP/fix-demo-0024-id\n\nFix STORAGE demo ID MASTG-DEMO-0024 to MASTG-DEMO-0064",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-09-22T20:13:06+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/98b7a9212881cb2f2094398853aca16e9cf76216"
+  },
+  {
+    "sha": "c816ac53e30662b1a7caca4c0e6b71ec692ff964",
+    "message": "fix demo ID",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-09-22T20:09:11+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/c816ac53e30662b1a7caca4c0e6b71ec692ff964"
+  },
+  {
+    "sha": "cb505f8db2090674792d340ba463cef9b1a34e90",
+    "message": "Merge pull request #3471 from OWASP/add-best-21\n\nEnhance error and exception handling best practices for Android",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-09-22T14:24:09+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/cb505f8db2090674792d340ba463cef9b1a34e90"
+  },
+  {
+    "sha": "badcdbad3bc986d53a59208cebd937cded9bdd32",
+    "message": "Apply suggestions from code review\n\nCo-authored-by: Jeroen Beckers <info@dauntless.be>",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-09-22T13:30:43+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/badcdbad3bc986d53a59208cebd937cded9bdd32"
+  },
+  {
+    "sha": "a329f353aefcf23d4b79c4b0b31a4768209a9b98",
+    "message": "Add best practices for error and exception handling in Android; add detailed guidelines on preventing sensitive information leaks and ensuring secure failure modes.",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-09-20T17:18:52+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/a329f353aefcf23d4b79c4b0b31a4768209a9b98"
+  },
+  {
+    "sha": "56925f25c635864ab35581e6d84dcf23d3c87ed5",
+    "message": "Merge pull request #3423 from OWASP/feature/issue-2957-security-provider-test\n\nPort MASTG-TEST-0023: Testing the Security Provider (android)",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-09-20T09:47:13+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/56925f25c635864ab35581e6d84dcf23d3c87ed5"
+  },
+  {
+    "sha": "91ac74e566d511b6a16bc8f8138602eeacf63cdf",
+    "message": "Remove redundant pass condition from MASTG-TEST-0295 evaluation section",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-09-20T09:45:12+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/91ac74e566d511b6a16bc8f8138602eeacf63cdf"
+  },
+  {
+    "sha": "130fe6a307b2cbe1b7528b33928a7758502a4d5f",
+    "message": "Update best practices for MASTG-TEST-0295 to include MASTG-KNOW-0021",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-09-20T09:43:38+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/130fe6a307b2cbe1b7528b33928a7758502a4d5f"
+  },
+  {
+    "sha": "9dbba5f52f2a956e7fce12ebbc2b7b41797606eb",
+    "message": "add exception handling bp placehoder",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-09-20T09:43:27+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/9dbba5f52f2a956e7fce12ebbc2b7b41797606eb"
+  },
+  {
+    "sha": "cec35d4133ba4266a34e17b2ddc61b85a782afa9",
+    "message": "Add suggestions from code review",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-09-20T09:32:36+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/cec35d4133ba4266a34e17b2ddc61b85a782afa9"
+  },
+  {
+    "sha": "a77ff726f665ff713b58d8428515761420e14f0a",
+    "message": "Merge branch 'master' of https://github.com/OWASP/owasp-mastg into feature/issue-2957-security-provider-test",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-09-20T09:20:36+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/a77ff726f665ff713b58d8428515761420e14f0a"
+  },
+  {
+    "sha": "bd43309527978c5c437190ca3b51648ce4dbbffd",
+    "message": "fix bp id",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-09-20T09:20:32+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/bd43309527978c5c437190ca3b51648ce4dbbffd"
+  },
+  {
+    "sha": "7409d7f0e5e365ca958b001de803fd75b2b770e9",
+    "message": "Merge pull request #3469 from OWASP/add-placeholders\n\nAdd placeholders for best practices, tests, and demos",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-09-20T09:13:54+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/7409d7f0e5e365ca958b001de803fd75b2b770e9"
+  },
+  {
+    "sha": "8174cb43fa589836e9242180a6d63dac4ceaeb3a",
+    "message": "add demo placeholders",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-09-20T09:12:02+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/8174cb43fa589836e9242180a6d63dac4ceaeb3a"
+  },
+  {
+    "sha": "c6c7e4f07065dd176463ab94ce8387a6ab4780fe",
+    "message": "add know placeholders",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-09-20T09:11:06+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/c6c7e4f07065dd176463ab94ce8387a6ab4780fe"
+  },
+  {
+    "sha": "f6f1e5c9b691f61617c13fbd3168b11524135ea3",
+    "message": "add test placeholders",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-09-20T09:09:49+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/f6f1e5c9b691f61617c13fbd3168b11524135ea3"
+  },
+  {
+    "sha": "504b25ec53f8a42e562969ad614274eb324cfbfa",
+    "message": "add bp placeholders",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-09-20T09:05:21+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/504b25ec53f8a42e562969ad614274eb324cfbfa"
+  },
+  {
+    "sha": "fbc6fbe2ae2fcedf873596d4a807a10e476fd812",
+    "message": "Apply suggestions from code review\n\nCo-authored-by: titze <dennis.titze@guardsquare.com>",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-09-20T08:50:38+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/fbc6fbe2ae2fcedf873596d4a807a10e476fd812"
+  },
+  {
+    "sha": "f9c3f7444dc604ab6e3f0e1e7c11a3007b65186f",
+    "message": "Merge pull request #3466 from lucacapacci/patch-1\n\nAdded class-dump dockerized version to MASTG-TOOL-0043",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-09-20T08:42:19+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/f9c3f7444dc604ab6e3f0e1e7c11a3007b65186f"
+  },
+  {
+    "sha": "bda14bc72d5a0db8a93f648a1c96644cd470115d",
+    "message": "Merge branch 'master' into patch-1",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-09-20T08:36:41+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/bda14bc72d5a0db8a93f648a1c96644cd470115d"
+  },
+  {
+    "sha": "e57c66fdbc3390b872a69df10600e52c7d7de4d2",
+    "message": "Update tools/ios/MASTG-TOOL-0043.md",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-09-20T08:36:29+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/e57c66fdbc3390b872a69df10600e52c7d7de4d2"
+  },
+  {
+    "sha": "af479cab0c5af3bee9df9272c6a6687281217236",
+    "message": "Merge pull request #3467 from OWASP/cpholguera-patch-5\n\nAdd MASTG-TOOL-0144 for gitleaks tool",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-09-20T08:32:38+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/af479cab0c5af3bee9df9272c6a6687281217236"
+  },
+  {
+    "sha": "61b98224943b23bac9907587488e749646bbc6b9",
+    "message": "Add MASTG-TOOL-0144 for gitleaks tool\n\nAdd documentation for gitleaks as a secrets scanner",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-09-20T08:31:36+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/61b98224943b23bac9907587488e749646bbc6b9"
+  },
+  {
+    "sha": "74f42f77d6456de7ac898f03f21831363bf3eed2",
+    "message": "Added class-dump dockerized version to MASTG-TOOL-0043",
+    "author": "lucacapacci",
+    "committer": "web-flow",
+    "date": "2025-09-19T23:07:29+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/74f42f77d6456de7ac898f03f21831363bf3eed2"
+  },
+  {
+    "sha": "b38bec8ba759823bdd2177296c8bc552b5672978",
+    "message": "Merge pull request #3465 from OWASP/cpholguera-patch-5\n\nChange class-dump source link to GitHub",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-09-19T17:04:23+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/b38bec8ba759823bdd2177296c8bc552b5672978"
+  },
+  {
+    "sha": "5cc1f6c1baf68df091d726aa736665645fff7fdc",
+    "message": "Change class-dump source link to GitHub\n\nUpdated the source link for class-dump to the GitHub repository.",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-09-19T17:02:50+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/5cc1f6c1baf68df091d726aa736665645fff7fdc"
+  },
+  {
+    "sha": "cc36df27e31d1e584bec92f142592725fdaa1ead",
+    "message": "Merge pull request #3192 from krutarthshukla/master\n\nAdded new vulnerable apps \"BugBazaar\" and \"iBugBazaar\"",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-09-19T07:19:33+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/cc36df27e31d1e584bec92f142592725fdaa1ead"
+  },
+  {
+    "sha": "ffde0bdd9bdfd375d93ddb433bd3134e3977c64d",
+    "message": "Merge branch 'master' into master",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-09-19T07:17:07+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/ffde0bdd9bdfd375d93ddb433bd3134e3977c64d"
+  },
+  {
+    "sha": "7cbccda6ab43128eb1a994b97c599fbffbfd520e",
+    "message": "fix descriptions",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-09-19T07:16:44+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/7cbccda6ab43128eb1a994b97c599fbffbfd520e"
+  },
+  {
+    "sha": "73b7ad8bc8d46f0c54c44a551c5f3244a0e139d0",
+    "message": "fix app IDs",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-09-19T07:08:20+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/73b7ad8bc8d46f0c54c44a551c5f3244a0e139d0"
+  },
+  {
+    "sha": "0d1225ef2b49bf30446e4c174f4b8b850e8539ba",
+    "message": "Merge pull request #3359 from bernhste/DEMO-KeyGenParamSpec\n\nPoC frida.re Base Script",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-09-13T10:39:18+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/0d1225ef2b49bf30446e4c174f4b8b850e8539ba"
+  },
+  {
+    "sha": "5a0c8e58086fb1aea7b96b7f3cb2bcd0fb6b464b",
+    "message": "Update demos/android/MASVS-STORAGE/MASTG-DEMO-0059/hooks.js\r\n\r\nRemoved tailing comma\n\nCo-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>",
+    "author": "bernhste",
+    "committer": "web-flow",
+    "date": "2025-09-09T11:08:55+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/5a0c8e58086fb1aea7b96b7f3cb2bcd0fb6b464b"
+  },
+  {
+    "sha": "f14a3ab776f580cf0e7db28fa1faabdaa17cbb15",
+    "message": "Update demos/android/MASVS-CRYPTO/MASTG-DEMO-0058/hooks.js\r\n\r\nRemoved tailing comma.\n\nCo-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>",
+    "author": "bernhste",
+    "committer": "web-flow",
+    "date": "2025-09-09T11:08:41+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/f14a3ab776f580cf0e7db28fa1faabdaa17cbb15"
+  },
+  {
+    "sha": "0fac32ae376d50e77f6888094ae47d42dd019a1c",
+    "message": "Update utils/frida/android/base_script.js\r\n\r\nUpdated string concatenation for better readability.\n\nCo-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>",
+    "author": "bernhste",
+    "committer": "web-flow",
+    "date": "2025-09-09T11:08:23+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/0fac32ae376d50e77f6888094ae47d42dd019a1c"
+  },
+  {
+    "sha": "1eb66174c65d3600d0a3774da4ca4ecadcb86bcc",
+    "message": "Update utils/frida/android/android_decoder.js\r\n\r\nFixed a bug in the Android cursor decoder, where the position of the cursor was not set to its original position after iterating through the cursor.\n\nCo-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>",
+    "author": "bernhste",
+    "committer": "web-flow",
+    "date": "2025-09-09T11:07:28+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/1eb66174c65d3600d0a3774da4ca4ecadcb86bcc"
+  },
+  {
+    "sha": "664f608e1c42a10e4c87c189cb1b5c233c63725e",
+    "message": "Merge branch 'master' into DEMO-KeyGenParamSpec",
+    "author": "bernhste",
+    "committer": "web-flow",
+    "date": "2025-09-09T11:03:40+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/664f608e1c42a10e4c87c189cb1b5c233c63725e"
+  },
+  {
+    "sha": "dd18493ec15931342534b794ac64da03912fa3bd",
+    "message": "Merge pull request #3459 from OWASP/cpholguera-patch-5\n\nDelete Dockerfile which now lives in OWASP/mas-website",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-09-08T10:03:34+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/dd18493ec15931342534b794ac64da03912fa3bd"
+  },
+  {
+    "sha": "8985df37c62db0c148ad7d45fcfea4f7591e6dd9",
+    "message": "Delete Dockerfile which now lives in OWASP/mas-website",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-09-08T09:21:39+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/8985df37c62db0c148ad7d45fcfea4f7591e6dd9"
+  },
+  {
+    "sha": "5c7c1162bed7950bd15c103c59c493ae0312a805",
+    "message": "Merge pull request #3456 from OWASP/minor-fixes\n\nMinor fixes in frontmatter",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-09-06T07:46:12+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/5c7c1162bed7950bd15c103c59c493ae0312a805"
+  },
+  {
+    "sha": "9a7011d6d708a1894a9b9e30e8bb4acd0974fb44",
+    "message": "fix frontmatter",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-09-06T07:44:31+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/9a7011d6d708a1894a9b9e30e8bb4acd0974fb44"
+  },
+  {
+    "sha": "06a2b6081a5023cf4d2cc99aa3014d49fc1d4883",
+    "message": "add obsidian to gitignore",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-09-06T07:44:20+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/06a2b6081a5023cf4d2cc99aa3014d49fc1d4883"
+  },
+  {
+    "sha": "980ee9786ec3da44a33e382893c1fa93a0f58803",
+    "message": "fix md lint",
+    "author": "bernhste",
+    "committer": "bernhste",
+    "date": "2025-09-01T06:44:47+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/980ee9786ec3da44a33e382893c1fa93a0f58803"
+  },
+  {
+    "sha": "c12806b80c56587bdd0e4fa87d05a8045eed7da4",
+    "message": "added the suggested tests for the sandbox analysis to the shared preferences demo",
+    "author": "bernhste",
+    "committer": "bernhste",
+    "date": "2025-09-01T06:41:50+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/c12806b80c56587bdd0e4fa87d05a8045eed7da4"
+  },
+  {
+    "sha": "863882378a7a9102d3b70dbd65e1ed1f62cf9947",
+    "message": "Update demos/android/MASVS-STORAGE/MASTG-DEMO-0059/hooks.js\n\nCo-authored-by: Carlos Holguera <perezholguera@gmail.com>",
+    "author": "bernhste",
+    "committer": "web-flow",
+    "date": "2025-09-01T06:04:12+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/863882378a7a9102d3b70dbd65e1ed1f62cf9947"
+  },
+  {
+    "sha": "8e1c052ce33a98879a87804fd93ca692ea5e340e",
+    "message": "Merge branch 'OWASP:master' into DEMO-KeyGenParamSpec",
+    "author": "bernhste",
+    "committer": "web-flow",
+    "date": "2025-09-01T05:13:11+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/8e1c052ce33a98879a87804fd93ca692ea5e340e"
+  },
+  {
+    "sha": "d581abcf7dda87f4967c103ea9da0a75920e9f1b",
+    "message": "Merge pull request #3443 from mrjonstrong/patch-1\n\nFix link typo in security testing document",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-08-31T18:26:57+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/d581abcf7dda87f4967c103ea9da0a75920e9f1b"
+  },
+  {
+    "sha": "454d700f8187ee312c34f23c6f55e2a90d7fbbbd",
+    "message": "Fix link typo in security testing document",
+    "author": "mrjonstrong",
+    "committer": "web-flow",
+    "date": "2025-08-31T17:57:33+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/454d700f8187ee312c34f23c6f55e2a90d7fbbbd"
+  },
+  {
+    "sha": "f4a1f54efc22218543e543fc1527682bf91612e5",
+    "message": "Merge branch 'master' into DEMO-KeyGenParamSpec",
+    "author": "bernhste",
+    "committer": "web-flow",
+    "date": "2025-08-31T15:32:33+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/f4a1f54efc22218543e543fc1527682bf91612e5"
+  },
+  {
+    "sha": "9e197c71e079083cc9976e6e90184ad3977c01ab",
+    "message": "Merge pull request #3442 from OWASP/cpholguera-patch-6\n\nUpdate requirements.txt to add new dependencies",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-08-31T15:14:54+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/9e197c71e079083cc9976e6e90184ad3977c01ab"
+  },
+  {
+    "sha": "e62c0ef11312891e8536d34cc654882715d1cc17",
+    "message": "Merge branch 'master' into cpholguera-patch-6",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-08-31T15:12:30+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/e62c0ef11312891e8536d34cc654882715d1cc17"
+  },
+  {
+    "sha": "283971b01be8714fedce012a96a548d97cea430f",
+    "message": "Update requirements.txt to add new dependencies",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-08-31T15:10:00+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/283971b01be8714fedce012a96a548d97cea430f"
+  },
+  {
+    "sha": "f6505ca4c3dab16936725715bb84e4d5af69fb38",
+    "message": "Merge branch 'master' into DEMO-KeyGenParamSpec",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-08-31T15:09:24+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/f6505ca4c3dab16936725715bb84e4d5af69fb38"
+  },
+  {
+    "sha": "15e90054542f0148e57e9fc611ee2109036e404c",
+    "message": "Merge pull request #3441 from OWASP/cpholguera-patch-5\n\nUpdate sources_override_json for pull request builds to consider forks",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-08-31T15:09:07+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/15e90054542f0148e57e9fc611ee2109036e404c"
+  },
+  {
+    "sha": "572a7cdc5a5fbe09b8d00f25b0c8208d1aec053c",
+    "message": "Update sources_override_json for pull request builds from forks",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-08-31T15:05:48+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/572a7cdc5a5fbe09b8d00f25b0c8208d1aec053c"
+  },
+  {
+    "sha": "03dac59c5025098166597d983482a5498c69291d",
+    "message": "Merge branch 'master' into DEMO-KeyGenParamSpec",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-08-31T14:58:52+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/03dac59c5025098166597d983482a5498c69291d"
+  },
+  {
+    "sha": "b3ed1f0f77a3cceed21b6cf52d6b035144815861",
+    "message": "Merge pull request #3440 from OWASP/cpholguera-patch-5\n\nFix sources_override_json format in workflow",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-08-31T14:57:56+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/b3ed1f0f77a3cceed21b6cf52d6b035144815861"
+  },
+  {
+    "sha": "b28dcf8014571b4600f2a3ec83f1326c3b249ac9",
+    "message": "Fix sources_override_json format in workflow",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-08-31T14:54:52+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/b28dcf8014571b4600f2a3ec83f1326c3b249ac9"
+  },
+  {
+    "sha": "9a7030e3dd9ad489091dc6b3810666f191383a33",
+    "message": "Merge pull request #3112 from serek8/issue-2695-fix\n\nPort MASTG-TEST-0010 and MASTG-TEST-0059 (by @guardsquare)",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-08-31T09:39:07+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/9a7030e3dd9ad489091dc6b3810666f191383a33"
+  },
+  {
+    "sha": "edb3a5e66609ee13e502ee8541aca540e3d747b7",
+    "message": "Merge branch 'issue-2695-fix' of https://github.com/serek8/owasp-mstg into pr/serek8/3112",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-08-31T09:37:01+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/edb3a5e66609ee13e502ee8541aca540e3d747b7"
+  },
+  {
+    "sha": "3f1921896f45247b712da6ce719d6b01563c6301",
+    "message": "Update MASTG-BEST-0014 to enhance image display formatting for FLAG_SECURE examples",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-08-31T09:36:57+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/3f1921896f45247b712da6ce719d6b01563c6301"
+  },
+  {
+    "sha": "34ee2a931f29a6f537d45e3b1f1440a393c39e9b",
+    "message": "Apply suggestions from code review\n\nCo-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-08-31T09:24:26+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/34ee2a931f29a6f537d45e3b1f1440a393c39e9b"
+  },
+  {
+    "sha": "e95d039769b06a04e71c1196d0e790ea83e80ffd",
+    "message": "minor fixes",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-08-31T09:23:58+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/e95d039769b06a04e71c1196d0e790ea83e80ffd"
+  },
+  {
+    "sha": "3c762ba7dc106e53f768c8ca9ae7c6fcdb1eb002",
+    "message": "Merge branch 'master' of https://github.com/OWASP/owasp-mastg into pr/serek8/3112",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-08-31T09:14:24+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/3c762ba7dc106e53f768c8ca9ae7c6fcdb1eb002"
+  },
+  {
+    "sha": "0a20bcb740ba8f60786debaefb899e0d268f4551",
+    "message": "Update MASTG-TEST-0289 and MASTG-TEST-0290 wording and type",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-08-31T09:13:52+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/0a20bcb740ba8f60786debaefb899e0d268f4551"
+  },
+  {
+    "sha": "996f3e63d54df67ce6001004bab2b208a735ffce",
+    "message": "fix broken ref",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-08-31T09:07:57+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/996f3e63d54df67ce6001004bab2b208a735ffce"
+  },
+  {
+    "sha": "6b8b292b0c5ab5736b70a4b692e416692c64f4f5",
+    "message": "fix ids",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-08-31T09:06:01+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/6b8b292b0c5ab5736b70a4b692e416692c64f4f5"
+  },
+  {
+    "sha": "760bff20e847832cc11ee807a1a6adea30ed1b16",
+    "message": "fix ids",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-08-31T09:05:15+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/760bff20e847832cc11ee807a1a6adea30ed1b16"
+  },
+  {
+    "sha": "4f9fc3a8896c298684999833a045d1075f3e3daa",
+    "message": "rm demo and test about capture detection",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-08-31T08:47:43+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/4f9fc3a8896c298684999833a045d1075f3e3daa"
+  },
+  {
+    "sha": "31f7ea8f88ca4278f1ea596e6f5baa42f4e3dea0",
+    "message": "revert changes to Check Website Build due to pipeline error",
+    "author": "bernhste",
+    "committer": "bernhste",
+    "date": "2025-08-30T19:49:14+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/31f7ea8f88ca4278f1ea596e6f5baa42f4e3dea0"
+  },
+  {
+    "sha": "044cedad59651a4c61a99af54bb707d752cc403f",
+    "message": "updated Check Website Build\" to also work with PR form forks",
+    "author": "bernhste",
+    "committer": "bernhste",
+    "date": "2025-08-30T19:45:57+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/044cedad59651a4c61a99af54bb707d752cc403f"
+  },
+  {
+    "sha": "1100fc47245c397539f20a6bc97e74d5c03df66b",
+    "message": "fixed a MD file linting issue",
+    "author": "bernhste",
+    "committer": "bernhste",
+    "date": "2025-08-30T18:33:22+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/1100fc47245c397539f20a6bc97e74d5c03df66b"
+  },
+  {
+    "sha": "d653de615900b560cbcf30ba2eb27dab4a32da1a",
+    "message": "Merge branch 'master' into DEMO-KeyGenParamSpec",
+    "author": "bernhste",
+    "committer": "web-flow",
+    "date": "2025-08-30T18:25:36+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/d653de615900b560cbcf30ba2eb27dab4a32da1a"
+  },
+  {
+    "sha": "bc42926206cb5fe368e5c2f4c9c09402e7586058",
+    "message": "Remove best practices references from MASTG-TEST-0288 and MASTG-TEST-0290, add missing profile",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-08-30T17:17:50+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/bc42926206cb5fe368e5c2f4c9c09402e7586058"
+  },
+  {
+    "sha": "41a40104353cec286116e3b61c7e0028cddaeedd",
+    "message": "rm best practices, will be added in a separate PR",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-08-30T17:17:26+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/41a40104353cec286116e3b61c7e0028cddaeedd"
+  },
+  {
+    "sha": "b58ceb3bf0ef0fef8ce9cbf66dee21538f74a93e",
+    "message": "Enhance runtime verification tests for sensitive content exposure by updating type to include 'manual', refining steps for clarity, and improving overview descriptions for both Android and iOS.",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-08-30T09:08:17+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/b58ceb3bf0ef0fef8ce9cbf66dee21538f74a93e"
+  },
+  {
+    "sha": "6247dd2c53bdb892e12d134eb05833c98b537cef",
+    "message": "Add best practices for screenshots",
+    "author": "serek8",
+    "committer": "serek8",
+    "date": "2025-08-26T14:01:39+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/6247dd2c53bdb892e12d134eb05833c98b537cef"
+  },
+  {
+    "sha": "18c0fb16daa6dae5f3f1f7a632a03c29d5d35b0f",
+    "message": "Rename MASTG-APP-0029.md to MASTG-APP-0019.md",
+    "author": "krutarthshukla",
+    "committer": "web-flow",
+    "date": "2025-08-25T12:22:14+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/18c0fb16daa6dae5f3f1f7a632a03c29d5d35b0f"
+  },
+  {
+    "sha": "44800dec969322cd65d19e8b22a14038b5bef490",
+    "message": "Update a link to BEST",
+    "author": "serek8",
+    "committer": "serek8",
+    "date": "2025-08-25T09:23:40+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/44800dec969322cd65d19e8b22a14038b5bef490"
+  },
+  {
+    "sha": "7b25e8871d5327411519957ee404497fb74c3d47",
+    "message": "Move content to Knowledge",
+    "author": "serek8",
+    "committer": "serek8",
+    "date": "2025-08-25T09:19:57+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/7b25e8871d5327411519957ee404497fb74c3d47"
+  },
+  {
+    "sha": "4a5f3d7eec5f47027888119dcce5302315d4c900",
+    "message": "Revise title and content for MASTG-BEST-0014 to enhance clarity on preventing screenshots and screen recording",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-08-24T16:56:26+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/4a5f3d7eec5f47027888119dcce5302315d4c900"
+  },
+  {
+    "sha": "fd80a875bba0903f99913e36350512388786946a",
+    "message": "Refine evaluation criteria for MASTG-TEST-0216 by removing redundant failure condition",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-08-24T16:21:56+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/fd80a875bba0903f99913e36350512388786946a"
+  },
+  {
+    "sha": "40d5a07d1b61136d0449680e7a8e093e489f7326",
+    "message": "Remove unused code in demo",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-08-24T16:20:37+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/40d5a07d1b61136d0449680e7a8e093e489f7326"
+  },
+  {
+    "sha": "adb341f5910a49db5be8942e6dc8ee51ec0cdce0",
+    "message": "Finalize test, demo and rule about FLAG_SECURE implementation for screeenshot prevention on Android",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-08-24T16:18:52+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/adb341f5910a49db5be8942e6dc8ee51ec0cdce0"
+  },
+  {
+    "sha": "c3f2397867f88262feddc3e8e26f04c81388b4c8",
+    "message": "Merge pull request #3438 from OWASP/cpholguera-patch-5\n\n[MASTG-DEMO-0023] Update sample description for broken encryption modes",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-08-24T10:09:16+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/c3f2397867f88262feddc3e8e26f04c81388b4c8"
+  },
+  {
+    "sha": "a30ec0883b94c01fb7c9746e869aaa50495dd8a9",
+    "message": "[MASTG-DEMO-0023] Update sample description for broken encryption modes",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-08-24T10:06:16+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/a30ec0883b94c01fb7c9746e869aaa50495dd8a9"
+  },
+  {
+    "sha": "122a0f674be1a023416151c4c5d405695985d317",
+    "message": "Update apps/ios/MASTG-APP-0029.md\n\nCo-authored-by: pruDhvi <58649792+sk3l10x1ng@users.noreply.github.com>",
+    "author": "krutarthshukla",
+    "committer": "web-flow",
+    "date": "2025-08-23T07:02:12+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/122a0f674be1a023416151c4c5d405695985d317"
+  },
+  {
+    "sha": "d34fb3d1a5baf96092e592b403634b027d08b9c5",
+    "message": "Update apps/ios/MASTG-APP-0029.md\n\nCo-authored-by: pruDhvi <58649792+sk3l10x1ng@users.noreply.github.com>",
+    "author": "krutarthshukla",
+    "committer": "web-flow",
+    "date": "2025-08-23T07:01:57+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/d34fb3d1a5baf96092e592b403634b027d08b9c5"
+  },
+  {
+    "sha": "0eddcdeae28057915334d958cb4ebc0224022adf",
+    "message": "Update apps/android/MASTG-APP-0018.md\n\nCo-authored-by: pruDhvi <58649792+sk3l10x1ng@users.noreply.github.com>",
+    "author": "krutarthshukla",
+    "committer": "web-flow",
+    "date": "2025-08-23T07:01:48+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/0eddcdeae28057915334d958cb4ebc0224022adf"
+  },
+  {
+    "sha": "cfb6b4c0fa538ba94af8b305d2948a05908485b9",
+    "message": "Fix punctuation and TECH reference in MASTG-TEST-0289",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-08-17T07:59:07+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/cfb6b4c0fa538ba94af8b305d2948a05908485b9"
+  },
+  {
+    "sha": "7271ef0f2e98825b6e5cb919b7e9fbacfd6bdec2",
+    "message": "Add profiles to MASTG-TEST-0216",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-08-17T07:58:51+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/7271ef0f2e98825b6e5cb919b7e9fbacfd6bdec2"
+  },
+  {
+    "sha": "536f52d1add2a13ddedffa153d2e2fe921da0635",
+    "message": "Merge pull request #3433 from OWASP/cpholguera-patch-5\n\nUpdate launch.json",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-08-17T07:29:12+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/536f52d1add2a13ddedffa153d2e2fe921da0635"
+  },
+  {
+    "sha": "5d348b391572f18c0b43083f97658ce5cb6a2d5b",
+    "message": "Update launch.json",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-08-17T07:28:18+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/5d348b391572f18c0b43083f97658ce5cb6a2d5b"
+  },
+  {
+    "sha": "0bd4d1acfbe930977c518fd0470c84c0a69e113b",
+    "message": "Relocate android test which was under ios",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-08-16T17:41:10+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/0bd4d1acfbe930977c518fd0470c84c0a69e113b"
+  },
+  {
+    "sha": "6f9ba7af7dc24c9364e3f6b61710753806dd4a17",
+    "message": "Fix image for task switcher with FLAG_SECURE",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-08-16T17:39:30+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/6f9ba7af7dc24c9364e3f6b61710753806dd4a17"
+  },
+  {
+    "sha": "6da01760ec5728f25b4e9378feae117387113315",
+    "message": "Merge branch 'master' into issue-2695-fix",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-08-16T17:26:12+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/6da01760ec5728f25b4e9378feae117387113315"
+  },
+  {
+    "sha": "1946843c6efe749522954da153a1f0ac064cee5b",
+    "message": "Merge pull request #3432 from OWASP/cpholguera-patch-5\n\nFix platform in MASTG-TECH-0139",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-08-16T08:12:06+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/1946843c6efe749522954da153a1f0ac064cee5b"
+  },
+  {
+    "sha": "c61396947cd7066843e3d6d54f22b61ed6b6fd7b",
+    "message": "Remove backgroundTask(.snapshot) from the best practices",
+    "author": "serek8",
+    "committer": "serek8",
+    "date": "2025-08-15T10:55:07+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/c61396947cd7066843e3d6d54f22b61ed6b6fd7b"
+  },
+  {
+    "sha": "14131e009f974606254cd6a665ef2fe7c66f5ff9",
+    "message": "Uppercase the test title",
+    "author": "serek8",
+    "committer": "serek8",
+    "date": "2025-08-15T10:25:40+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/14131e009f974606254cd6a665ef2fe7c66f5ff9"
+  },
+  {
+    "sha": "8dc1906e4557a762644144dee8571bf75897d89c",
+    "message": "Update best practices",
+    "author": "serek8",
+    "committer": "serek8",
+    "date": "2025-08-15T10:21:48+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/8dc1906e4557a762644144dee8571bf75897d89c"
+  },
+  {
+    "sha": "959575c7b58e37a00454a2d98670c9d65b3ae3e6",
+    "message": "Merge branch 'issue-2695-fix' of github.com:serek8/owasp-mstg into issue-2695-fix",
+    "author": "serek8",
+    "committer": "serek8",
+    "date": "2025-08-15T09:56:31+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/959575c7b58e37a00454a2d98670c9d65b3ae3e6"
+  },
+  {
+    "sha": "fefba4652b9100c48aac18bc88810019fd6aeeec",
+    "message": "Move tests to the PLATFORM directory",
+    "author": "serek8",
+    "committer": "serek8",
+    "date": "2025-08-15T09:55:42+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/fefba4652b9100c48aac18bc88810019fd6aeeec"
+  },
+  {
+    "sha": "e8ac2291b811c1cf3fd236eac9d614598996cae2",
+    "message": "Update r2 script for the demo",
+    "author": "serek8",
+    "committer": "serek8",
+    "date": "2025-08-15T09:52:45+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/e8ac2291b811c1cf3fd236eac9d614598996cae2"
+  },
+  {
+    "sha": "67e3f5415b2b43dc8d4808364f8077c5db98e5d3",
+    "message": "Use uppercase for titles",
+    "author": "serek8",
+    "committer": "serek8",
+    "date": "2025-08-15T09:51:55+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/67e3f5415b2b43dc8d4808364f8077c5db98e5d3"
+  },
+  {
+    "sha": "d9aba040c97d21c1cb6d666d2b998057026f6d5a",
+    "message": "Merge branch 'master' of github.com:serek8/owasp-mstg into issue-2695-fix",
+    "author": "serek8",
+    "committer": "serek8",
+    "date": "2025-08-15T09:40:47+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/d9aba040c97d21c1cb6d666d2b998057026f6d5a"
+  },
+  {
+    "sha": "d5ebd516fbb042e0fb83f4e63ab7991abb4b60e4",
+    "message": "Apply suggestions from code review\n\nCo-authored-by: Carlos Holguera <perezholguera@gmail.com>",
+    "author": "serek8",
+    "committer": "web-flow",
+    "date": "2025-08-15T09:36:30+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/d5ebd516fbb042e0fb83f4e63ab7991abb4b60e4"
+  },
+  {
+    "sha": "5db4757bd87acd297b1cb433b470e2d3094243e4",
+    "message": "Merge pull request #3417 from OWASP/port-MASTG-TEST-0040\n\nPort MASTG-TEST-0040: Testing for Debugging Symbols",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-08-15T08:40:04+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/5db4757bd87acd297b1cb433b470e2d3094243e4"
+  },
+  {
+    "sha": "5e34a25afb2db63787cf178be4904414a42a61bb",
+    "message": "Merge branch 'master' into port-MASTG-TEST-0040",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-08-15T08:37:34+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/5e34a25afb2db63787cf178be4904414a42a61bb"
+  },
+  {
+    "sha": "e8b08001dc41372d39f25aa0a9ae9e20745e269a",
+    "message": "fix md lint",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-08-15T08:37:17+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/e8b08001dc41372d39f25aa0a9ae9e20745e269a"
+  },
+  {
+    "sha": "80032edd7e499277839f46988f9e804e64cb081d",
+    "message": "Update references and minor word fixes",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-08-15T08:35:55+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/80032edd7e499277839f46988f9e804e64cb081d"
+  },
+  {
+    "sha": "4b37824ade91c07b4a177cf2a3f05e3e5e1c269f",
+    "message": "merge techs",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-08-15T08:31:10+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/4b37824ade91c07b4a177cf2a3f05e3e5e1c269f"
+  },
+  {
+    "sha": "fe19290fe3885d6492e18a96e9df42bc59711020",
+    "message": "Fix platform in MASTG-TECH-0139",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-08-15T08:24:20+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/fe19290fe3885d6492e18a96e9df42bc59711020"
+  },
+  {
+    "sha": "53a39e03a303a19defdda50258485822bc4d56da",
+    "message": "Merge pull request #3430 from OWASP/cpholguera-patch-5\n\nFix spell-checker.yml",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-08-13T17:39:57+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/53a39e03a303a19defdda50258485822bc4d56da"
+  },
+  {
+    "sha": "dadae6e5ce5cf88dda3c2c183c72cdd33fe74590",
+    "message": "Fix spell-checker.yml",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-08-13T17:38:30+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/dadae6e5ce5cf88dda3c2c183c72cdd33fe74590"
+  },
+  {
+    "sha": "c14524c7903373f7427136f682efd8c2a367b715",
+    "message": "Merge pull request #3429 from OWASP/rm-website\n\nRemove build-website action",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-08-13T17:36:23+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/c14524c7903373f7427136f682efd8c2a367b715"
+  },
+  {
+    "sha": "167a8510e1570eb7d9fb0b96a6e8b9080e1fe2e0",
+    "message": "rm build-website action",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-08-13T17:35:10+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/167a8510e1570eb7d9fb0b96a6e8b9080e1fe2e0"
+  },
+  {
+    "sha": "232dbedaab2c3b050cc8bd2b8dac3371e6b73bc8",
+    "message": "Merge pull request #3427 from OWASP/trigger-web-deploy\n\nRefactor GitHub Actions workflow for direct deployment trigger",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-08-13T17:11:01+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/232dbedaab2c3b050cc8bd2b8dac3371e6b73bc8"
+  },
+  {
+    "sha": "ef6658d80f73ab155d8b1823cf03502d57373d8d",
+    "message": "Refactor GitHub Actions workflow to trigger deployment directly instead of using reusable workflow",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-08-13T17:08:38+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/ef6658d80f73ab155d8b1823cf03502d57373d8d"
+  },
+  {
+    "sha": "568c841a719df05097912a43888b82b31ba0fedf",
+    "message": "Merge pull request #3426 from OWASP/cpholguera-patch-5\n\nExtract MAS Website into its own repo OWASP/mas-website",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-08-13T16:47:16+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/568c841a719df05097912a43888b82b31ba0fedf"
+  },
+  {
+    "sha": "51e5ce7fb36a73bd0ec86f31190cbcdce659c56b",
+    "message": "rm unnecessary files",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-08-13T16:41:24+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/51e5ce7fb36a73bd0ec86f31190cbcdce659c56b"
+  },
+  {
+    "sha": "aaedb0c21711bcf9c264d8cf49eec1328c28b6c5",
+    "message": "rm unnecessary workflow",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-08-13T16:29:41+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/aaedb0c21711bcf9c264d8cf49eec1328c28b6c5"
+  },
+  {
+    "sha": "b0676ea4a5b29fed9c6c88425cdda6da90906bcb",
+    "message": "Update build-website to use the OWASP/mas-website workflow",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-08-13T16:29:25+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/b0676ea4a5b29fed9c6c88425cdda6da90906bcb"
+  },
+  {
+    "sha": "a28fc3d23c931fedb0b004b6f1d8815ccee4a6f9",
+    "message": "rm docs",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-08-12T18:35:47+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/a28fc3d23c931fedb0b004b6f1d8815ccee4a6f9"
+  },
+  {
+    "sha": "b7304b7be0960a94a34671a0e7538f7cffb937c7",
+    "message": "fix error",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-08-12T18:12:36+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/b7304b7be0960a94a34671a0e7538f7cffb937c7"
+  },
+  {
+    "sha": "bf7a443e2759dbec3ecbdd6f2664c0d070f0feb7",
+    "message": "Update check-website-build.yml",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-08-12T18:04:51+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/bf7a443e2759dbec3ecbdd6f2664c0d070f0feb7"
+  },
+  {
+    "sha": "8edf90d1c2377a242170dbb4d085873229523c3e",
+    "message": "Merge pull request #3425 from OWASP/fix-mastg-main-links\n\nUpdate navigation links to use relative paths",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-08-12T12:21:27+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/8edf90d1c2377a242170dbb4d085873229523c3e"
+  },
+  {
+    "sha": "2fdb858d8a999ed88453dee27f46cafa35e97f6e",
+    "message": "Update links in index.md to use relative paths for navigation",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-08-12T12:20:38+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/2fdb858d8a999ed88453dee27f46cafa35e97f6e"
+  },
+  {
+    "sha": "74f2dcb71a9d8401ca61a95733ef1848df9a2de1",
+    "message": "Update title for MASTG-TEST-0295 to clarify focus on GMS Security Provider update",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-08-06T18:42:55+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/74f2dcb71a9d8401ca61a95733ef1848df9a2de1"
+  },
+  {
+    "sha": "2358838d5bc54b2d2afef53e62fd23cefa4af436",
+    "message": "Add Security Provider update best practice and corresponding test case",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-08-06T18:38:48+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/2358838d5bc54b2d2afef53e62fd23cefa4af436"
+  },
+  {
+    "sha": "872caa485049a7035a6f758aaebe9f7a4086a599",
+    "message": "updated output.json",
+    "author": "bernhste",
+    "committer": "bernhste",
+    "date": "2025-08-01T09:01:07+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/872caa485049a7035a6f758aaebe9f7a4086a599"
+  },
+  {
+    "sha": "b033f527d3ab08000dbd76e6601e03dec5d34821",
+    "message": "updated output.json",
+    "author": "bernhste",
+    "committer": "bernhste",
+    "date": "2025-08-01T08:56:39+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/b033f527d3ab08000dbd76e6601e03dec5d34821"
+  },
+  {
+    "sha": "f4c7aae93bf3ce385fa71d97a02c68bd4d4bea2e",
+    "message": "updated DEMO-0058 with additional use cases of ECB keys on current Android versions",
+    "author": "bernhste",
+    "committer": "bernhste",
+    "date": "2025-08-01T08:49:05+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/f4c7aae93bf3ce385fa71d97a02c68bd4d4bea2e"
+  },
+  {
+    "sha": "436b46344ff4e791ffff1ab813b476065f2b613a",
+    "message": "Update demos/android/MASVS-CRYPTO/MASTG-DEMO-0058/hooks.js\r\n\r\nUpdated hook.js to match new demo.\n\nCo-authored-by: Carlos Holguera <perezholguera@gmail.com>",
+    "author": "bernhste",
+    "committer": "web-flow",
+    "date": "2025-08-01T06:33:11+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/436b46344ff4e791ffff1ab813b476065f2b613a"
+  },
+  {
+    "sha": "3dc936df4a0b307523da3549c2ed68d35cffe202",
+    "message": "updated how to use SharedPreferences in secure and insecure ways.",
+    "author": "bernhste",
+    "committer": "bernhste",
+    "date": "2025-07-31T09:48:02+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/3dc936df4a0b307523da3549c2ed68d35cffe202"
+  },
+  {
+    "sha": "fee32621bbbfc5bb8ad9bd2c8a58d5f9b49d37a6",
+    "message": "Move knowledge info to MASTG-KNOW articles to keep TECH minimal.",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-31T08:00:05+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/fee32621bbbfc5bb8ad9bd2c8a58d5f9b49d37a6"
+  },
+  {
+    "sha": "3328d354d1ddee6d0b481c9212db8a74310405f7",
+    "message": "Merge branch 'master' of https://github.com/OWASP/owasp-mastg into port-MASTG-TEST-0040",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-31T07:28:26+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/3328d354d1ddee6d0b481c9212db8a74310405f7"
+  },
+  {
+    "sha": "c3a6e33d62ac747c671ecaa1d34369260c859eb4",
+    "message": "Fix lint issue",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-30T17:25:00+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/c3a6e33d62ac747c671ecaa1d34369260c859eb4"
+  },
+  {
+    "sha": "38fbc935a9b90116a6dec8ca9ca6eadae9a43ef1",
+    "message": "Apply suggestions from code review\n\nCo-authored-by: pancake <pancake@nowsecure.com>",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-30T17:22:05+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/38fbc935a9b90116a6dec8ca9ca6eadae9a43ef1"
+  },
+  {
+    "sha": "5491380270a2350df9ade6be988722d114405dce",
+    "message": "Update demos/android/MASVS-STORAGE/MASTG-DEMO-0059/MastgTest.kt\r\n\r\nDemo streamlined.\n\nCo-authored-by: Carlos Holguera <perezholguera@gmail.com>",
+    "author": "bernhste",
+    "committer": "web-flow",
+    "date": "2025-07-30T10:11:57+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/5491380270a2350df9ade6be988722d114405dce"
+  },
+  {
+    "sha": "b696d050c520577fee68cbfbe5765c2ce56b53f2",
+    "message": "updated evaluation text in demo 0058/0059 for better clarity.",
+    "author": "bernhste",
+    "committer": "bernhste",
+    "date": "2025-07-30T07:44:16+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/b696d050c520577fee68cbfbe5765c2ce56b53f2"
+  },
+  {
+    "sha": "7784bdce80f2b4283f0fdc82eabf4de86b12f188",
+    "message": "Update demos/android/MASVS-STORAGE/MASTG-DEMO-0059/MASTG-DEMO-0059.md\r\n\r\nUsing standard steps in the demo.\n\nCo-authored-by: Carlos Holguera <perezholguera@gmail.com>",
+    "author": "bernhste",
+    "committer": "web-flow",
+    "date": "2025-07-30T07:40:16+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/7784bdce80f2b4283f0fdc82eabf4de86b12f188"
+  },
+  {
+    "sha": "8bb145c5a6aebcad2bc49fe47349395c03431161",
+    "message": "Update demos/android/MASVS-CRYPTO/MASTG-DEMO-0058/MASTG-DEMO-0058.md\r\n\r\nUsing standard steps in the demo.\n\nCo-authored-by: Carlos Holguera <perezholguera@gmail.com>",
+    "author": "bernhste",
+    "committer": "web-flow",
+    "date": "2025-07-30T07:38:30+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/8bb145c5a6aebcad2bc49fe47349395c03431161"
+  },
+  {
+    "sha": "34fe78b1e22324819171d282f78dfcc1ae5136c9",
+    "message": "Update demos/android/MASVS-CRYPTO/MASTG-DEMO-0058/MASTG-DEMO-0058.md\r\n\r\nChanged duplicated paragraph.\n\nCo-authored-by: Carlos Holguera <perezholguera@gmail.com>",
+    "author": "bernhste",
+    "committer": "web-flow",
+    "date": "2025-07-30T07:34:56+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/34fe78b1e22324819171d282f78dfcc1ae5136c9"
+  },
+  {
+    "sha": "4c29d82edacd9ea866f2ac082cd064eba0756f42",
+    "message": "changed the order of the files shown in the steps (hooks.js bevore run.sh)",
+    "author": "bernhste",
+    "committer": "bernhste",
+    "date": "2025-07-30T07:29:19+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/4c29d82edacd9ea866f2ac082cd064eba0756f42"
+  },
+  {
+    "sha": "762b3ad0513ef089a71027cdd214f5d95101a4be",
+    "message": "Update demos/android/MASVS-CRYPTO/MASTG-DEMO-0058/MASTG-DEMO-0058.md\r\n\r\nRemoved ECB in various positions when using KeyGenParameterSpec to simplify the code.\n\nCo-authored-by: Carlos Holguera <perezholguera@gmail.com>",
+    "author": "bernhste",
+    "committer": "web-flow",
+    "date": "2025-07-29T21:26:23+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/762b3ad0513ef089a71027cdd214f5d95101a4be"
+  },
+  {
+    "sha": "de052a06113943bfcdaa90cdd14410850680ad61",
+    "message": "Update demos/android/MASVS-CRYPTO/MASTG-DEMO-0058/MASTG-DEMO-0058.md\n\nCo-authored-by: Carlos Holguera <perezholguera@gmail.com>",
+    "author": "bernhste",
+    "committer": "web-flow",
+    "date": "2025-07-29T21:17:31+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/de052a06113943bfcdaa90cdd14410850680ad61"
+  },
+  {
+    "sha": "5022d75f7bd5c77bb927d5ceb36dd8f04ea5c94f",
+    "message": "JSON evaluation for frida.re script done in evaluat.sh, fixed wrong file type.",
+    "author": "bernhste",
+    "committer": "bernhste",
+    "date": "2025-07-29T14:45:11+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/5022d75f7bd5c77bb927d5ceb36dd8f04ea5c94f"
+  },
+  {
+    "sha": "210cbfae9425888c54e3b534c47070736f76c579",
+    "message": "Merge branch 'OWASP:master' into DEMO-KeyGenParamSpec",
+    "author": "bernhste",
+    "committer": "web-flow",
+    "date": "2025-07-29T14:27:15+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/210cbfae9425888c54e3b534c47070736f76c579"
+  },
+  {
+    "sha": "a495baf846f4aab5e2d3db68eb9c246e2170c004",
+    "message": "refactored the frida files for more clarity, and less folders",
+    "author": "bernhste",
+    "committer": "bernhste",
+    "date": "2025-07-29T13:28:43+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/a495baf846f4aab5e2d3db68eb9c246e2170c004"
+  },
+  {
+    "sha": "10699fbe39806dbf47f8ab433f2b1eb64e38e35e",
+    "message": "Merge pull request #3413 from OWASP/split-knowledge\n\nSplit Android and iOS security knowledge into distinct sections",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-29T10:34:07+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/10699fbe39806dbf47f8ab433f2b1eb64e38e35e"
+  },
+  {
+    "sha": "368d0cae2b6cbcd8454bb5e7c2053aeb81c82bcf",
+    "message": "fix KNOW refs and duplicated entry",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-29T10:20:10+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/368d0cae2b6cbcd8454bb5e7c2053aeb81c82bcf"
+  },
+  {
+    "sha": "291c5c635c119a80c387ca1f05de030cef500b3f",
+    "message": "Remove trailing whitespace from MASTG-KNOW-0014 and MASTG-KNOW-0015 markdown files",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-29T10:03:03+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/291c5c635c119a80c387ca1f05de030cef500b3f"
+  },
+  {
+    "sha": "d4eb2ef1837e226d6b91a43814584350b790b91e",
+    "message": "Add reference to knowledge tag in MASTG-TEST-0200 overview",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-29T09:52:59+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/d4eb2ef1837e226d6b91a43814584350b790b91e"
+  },
+  {
+    "sha": "1c0fbde079305b530864903e8dc155d9d5e1984e",
+    "message": "Update knowledge tag color to a hex value for consistency",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-29T09:52:36+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/1c0fbde079305b530864903e8dc155d9d5e1984e"
+  },
+  {
+    "sha": "e106345a370141b721d1e64950e87ec0daa8b46c",
+    "message": "fix broken links",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-29T09:52:25+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/e106345a370141b721d1e64950e87ec0daa8b46c"
+  },
+  {
+    "sha": "4218303f98334b30b14e8872ea68e27f9b07fa0d",
+    "message": "Merge branch 'OWASP:master' into DEMO-KeyGenParamSpec",
+    "author": "bernhste",
+    "committer": "web-flow",
+    "date": "2025-07-29T08:33:00+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/4218303f98334b30b14e8872ea68e27f9b07fa0d"
+  },
+  {
+    "sha": "cd7f43706d0329527af9b0a702b28ad32dd7e50d",
+    "message": "Add color to knowledge tag",
+    "author": null,
+    "committer": null,
+    "date": "2025-07-28T15:34:09+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/cd7f43706d0329527af9b0a702b28ad32dd7e50d"
+  },
+  {
+    "sha": "56fb5658c36f1af0d92056354b873253599e9095",
+    "message": "Remove debugging statements",
+    "author": null,
+    "committer": null,
+    "date": "2025-07-28T15:33:46+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/56fb5658c36f1af0d92056354b873253599e9095"
+  },
+  {
+    "sha": "af5fdcdab43ce1695cbf8eed2fb12f71d5a4bf0f",
+    "message": "Add knowledge header",
+    "author": null,
+    "committer": null,
+    "date": "2025-07-28T15:29:18+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/af5fdcdab43ce1695cbf8eed2fb12f71d5a4bf0f"
+  },
+  {
+    "sha": "1826872c390c692b41c98df6e81bb41918098486",
+    "message": "Fix knowledge tag",
+    "author": null,
+    "committer": null,
+    "date": "2025-07-28T15:29:08+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/1826872c390c692b41c98df6e81bb41918098486"
+  },
+  {
+    "sha": "f509ea26b3ff5ce6ca12c18a0aed30928a2355b7",
+    "message": "Fix redirects and tags",
+    "author": null,
+    "committer": null,
+    "date": "2025-07-28T15:24:00+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/f509ea26b3ff5ce6ca12c18a0aed30928a2355b7"
+  },
+  {
+    "sha": "0e736f4e8bafb9fc6bedc1cc8dea8afc741fa027",
+    "message": "Update MASTG-TEST-0288.md to clarify steps for obtaining debugging symbols and narrow down test failure conditions",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-26T10:24:19+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/0e736f4e8bafb9fc6bedc1cc8dea8afc741fa027"
+  },
+  {
+    "sha": "03c6ac4b1c2fdf654c163e1e3f828f6ab8ecbd9c",
+    "message": "Remove redundant information about stripped debug symbols and streamline the content in MASTG-TECH-0141.md",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-26T10:14:17+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/03c6ac4b1c2fdf654c163e1e3f828f6ab8ecbd9c"
+  },
+  {
+    "sha": "7fb8c3090ee40f5177e2517fdd9c5a65b3d84bf6",
+    "message": "Refactor MASTG-TECH-0140.md to enhance clarity and structure of debugging information overview",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-26T10:14:10+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/7fb8c3090ee40f5177e2517fdd9c5a65b3d84bf6"
+  },
+  {
+    "sha": "167c32acfcc7f255c869cb6d739585abe3d0d6f7",
+    "message": "Merge branch 'master' of https://github.com/OWASP/owasp-mastg into pr/serek8/3112",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-25T09:28:07+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/167c32acfcc7f255c869cb6d739585abe3d0d6f7"
+  },
+  {
+    "sha": "6b0b7def269cf619643a9c4b2e0aa525368c9ee8",
+    "message": "Merge pull request #3419 from OWASP/port-MASTG-TEST-0031\n\nPort MASTG-TEST-0031: Testing JavaScript Execution in WebViews - Deprecate",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-25T08:24:10+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/6b0b7def269cf619643a9c4b2e0aa525368c9ee8"
+  },
+  {
+    "sha": "cd751041011f67b838c60afeb85b3f8d9c992adb",
+    "message": "Mark JavaScript execution test as deprecated and add deprecation note",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-25T07:32:51+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/cd751041011f67b838c60afeb85b3f8d9c992adb"
+  },
+  {
+    "sha": "0fe5477c21a5c022c9860c61c79b2a41b99f74bb",
+    "message": "Add test for checking debugging symbols in native binaries",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-25T07:07:41+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/0fe5477c21a5c022c9860c61c79b2a41b99f74bb"
+  },
+  {
+    "sha": "2c9091f0ab7b18200532ae4de37b7a7a531cc047",
+    "message": "Update MASTG-TEST-0040.md to mark status as deprecated and add deprecation note",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-25T07:07:31+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/2c9091f0ab7b18200532ae4de37b7a7a531cc047"
+  },
+  {
+    "sha": "d6e53a064c9a11a149e32bd1095bceba3bf156f6",
+    "message": "Add technique for obtaining debugging symbols from native libraries",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-25T07:07:11+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/d6e53a064c9a11a149e32bd1095bceba3bf156f6"
+  },
+  {
+    "sha": "7ce79bb753a585556dd8fbccc20f968ef6b34471",
+    "message": "Add technique for checking debugging information in native libraries",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-25T07:07:04+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/7ce79bb753a585556dd8fbccc20f968ef6b34471"
+  },
+  {
+    "sha": "ac731b030a6bdd6084e9d8fa5663a78751ae3986",
+    "message": "Merge pull request #3415 from OWASP/cpholguera-patch-5\n\nUpdate 0x04b-Mobile-App-Security-Testing.md to remove MASVS levels references",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-24T10:05:07+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/ac731b030a6bdd6084e9d8fa5663a78751ae3986"
+  },
+  {
+    "sha": "21f0db60918bd05087f47a1d4e1e1cf264db2b0a",
+    "message": "fix more MASVS levels refs",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-24T10:03:20+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/21f0db60918bd05087f47a1d4e1e1cf264db2b0a"
+  },
+  {
+    "sha": "beef0662e2a037d9d2ef8198a3f9fea734ea2ace",
+    "message": "Update 0x04b-Mobile-App-Security-Testing.md to remove MASVS levels references",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-24T09:46:17+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/beef0662e2a037d9d2ef8198a3f9fea734ea2ace"
+  },
+  {
+    "sha": "131709012a1756e5e30cc0a84ae2d71f949385ce",
+    "message": "Merge pull request #3414 from nobodynate/master\n\nFixed cross-ref to wrong tool.",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-22T17:48:43+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/131709012a1756e5e30cc0a84ae2d71f949385ce"
+  },
+  {
+    "sha": "b3eb46812c94b9b82ef1bc762e25321c31f14a7c",
+    "message": "Fixed cross ref of wrong tool.",
+    "author": "nobodynate",
+    "committer": "web-flow",
+    "date": "2025-07-22T15:00:39+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/b3eb46812c94b9b82ef1bc762e25321c31f14a7c"
+  },
+  {
+    "sha": "91d0f1bc882786cee75c1436978719fd3ba78581",
+    "message": "Add knowledge section and update related hooks for MASTG",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-22T07:13:17+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/91d0f1bc882786cee75c1436978719fd3ba78581"
+  },
+  {
+    "sha": "6d65db29c8bdd9d634f00fade375d3e02f525733",
+    "message": "Update deprecation notes and metadata for some Android articles",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-22T07:12:20+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/6d65db29c8bdd9d634f00fade375d3e02f525733"
+  },
+  {
+    "sha": "c287857b19fd0e7478429353c8d11e5e9bafd412",
+    "message": "Fix linter issues",
+    "author": "serek8",
+    "committer": "serek8",
+    "date": "2025-07-21T09:38:06+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/c287857b19fd0e7478429353c8d11e5e9bafd412"
+  },
+  {
+    "sha": "a7456275a47c4457772ed6c73344d2be086c6a60",
+    "message": "Remove MASWE-0555 for merge",
+    "author": "serek8",
+    "committer": "serek8",
+    "date": "2025-07-21T09:30:42+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/a7456275a47c4457772ed6c73344d2be086c6a60"
+  },
+  {
+    "sha": "0b341a47dcf78e75ced6c71e42a8f60c23bfd43a",
+    "message": "Add Tests and fix IDs",
+    "author": "serek8",
+    "committer": "serek8",
+    "date": "2025-07-21T09:29:04+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/0b341a47dcf78e75ced6c71e42a8f60c23bfd43a"
+  },
+  {
+    "sha": "25725d2c2bbf6ae8185bb2f44a2f9cbbddcf7f40",
+    "message": "Add Android BEST for preventing screen recording",
+    "author": "serek8",
+    "committer": "serek8",
+    "date": "2025-07-21T09:23:51+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/25725d2c2bbf6ae8185bb2f44a2f9cbbddcf7f40"
+  },
+  {
+    "sha": "9ec12c4415479569cc65dded911e812c108933be",
+    "message": "rename knowledge items",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-21T07:32:15+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/9ec12c4415479569cc65dded911e812c108933be"
+  },
+  {
+    "sha": "53b6fe2624a5116f60fab7ead560a73009db0566",
+    "message": "remove IDs from metadata",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-21T07:09:00+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/53b6fe2624a5116f60fab7ead560a73009db0566"
+  },
+  {
+    "sha": "cc2df3552652c7df785327c8c048072729a3d935",
+    "message": "remove sections from original chapters",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-21T06:42:19+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/cc2df3552652c7df785327c8c048072729a3d935"
+  },
+  {
+    "sha": "976824fed3cf5e3a44e2a1852efd40437d30bd8b",
+    "message": "Merge branch 'master' of https://github.com/OWASP/owasp-mastg into split-knowledge",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-21T06:38:14+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/976824fed3cf5e3a44e2a1852efd40437d30bd8b"
+  },
+  {
+    "sha": "da0d5d667c265e31cc6896063fb877129e4b8975",
+    "message": "Merge pull request #3412 from OWASP/cpholguera-patch-5\n\nUpdate .gitignore to ignore docs/MASVS",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-21T06:38:07+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/da0d5d667c265e31cc6896063fb877129e4b8975"
+  },
+  {
+    "sha": "b9094daced3d87e0c40399aaab935f09258ca39e",
+    "message": "Update .gitignore to ignore docs/MASVS",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-21T06:36:48+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/b9094daced3d87e0c40399aaab935f09258ca39e"
+  },
+  {
+    "sha": "bda177d64c7d6f4ba05a41e7b623f2f763f0e30f",
+    "message": "split ios resilience",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-20T18:45:57+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/bda177d64c7d6f4ba05a41e7b623f2f763f0e30f"
+  },
+  {
+    "sha": "503c479500ee44236189847da78ff1f97da53fd0",
+    "message": "split ios code",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-20T18:44:31+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/503c479500ee44236189847da78ff1f97da53fd0"
+  },
+  {
+    "sha": "572ce9dc4cb8969fa0ec3d64570dbcdacfab2ec7",
+    "message": "split ios platform",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-20T18:42:55+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/572ce9dc4cb8969fa0ec3d64570dbcdacfab2ec7"
+  },
+  {
+    "sha": "969236d22a5e031e796f8fbad530fa06dc482a05",
+    "message": "split ios network",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-20T18:40:09+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/969236d22a5e031e796f8fbad530fa06dc482a05"
+  },
+  {
+    "sha": "f1d20752c438d546a0fdc56e63e7cfe9f0bc0517",
+    "message": "split ios auth",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-20T18:38:49+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/f1d20752c438d546a0fdc56e63e7cfe9f0bc0517"
+  },
+  {
+    "sha": "43a13f98f6c7c8e8c6fc4e7b6988631678369378",
+    "message": "split ios crypto",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-20T18:32:49+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/43a13f98f6c7c8e8c6fc4e7b6988631678369378"
+  },
+  {
+    "sha": "a9d562631624b2c9ef41d6aa39734fdc3b41a37c",
+    "message": "split ios storage",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-20T18:30:30+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/a9d562631624b2c9ef41d6aa39734fdc3b41a37c"
+  },
+  {
+    "sha": "029489869afe0e19a794221fa36b00411aa03e58",
+    "message": "minor fixes",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-20T17:21:45+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/029489869afe0e19a794221fa36b00411aa03e58"
+  },
+  {
+    "sha": "4cdd7ed0adfbd4d582b64d4b526fd4e35ad0b216",
+    "message": "split android resilience",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-20T17:17:36+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/4cdd7ed0adfbd4d582b64d4b526fd4e35ad0b216"
+  },
+  {
+    "sha": "6a62800e347ae1306dc561034b6d9239e3d7b87d",
+    "message": "add privacy",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-20T17:08:09+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/6a62800e347ae1306dc561034b6d9239e3d7b87d"
+  },
+  {
+    "sha": "85a085109ebf9f597e2ca945a14b40cac3b5e9c1",
+    "message": "split android storage",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-20T17:08:00+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/85a085109ebf9f597e2ca945a14b40cac3b5e9c1"
+  },
+  {
+    "sha": "497725bb142ee015970c929f3a1f2bab75698ad0",
+    "message": "split android code",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-20T16:48:23+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/497725bb142ee015970c929f3a1f2bab75698ad0"
+  },
+  {
+    "sha": "45238c972e713fb8588062211eece669f61d8c61",
+    "message": "split android platform",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-20T16:38:24+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/45238c972e713fb8588062211eece669f61d8c61"
+  },
+  {
+    "sha": "4517b2bd180205e5f8216170431f1a513f3cc2e2",
+    "message": "split android network",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-20T16:27:34+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/4517b2bd180205e5f8216170431f1a513f3cc2e2"
+  },
+  {
+    "sha": "3ac1aff7821ee611d74d5a41eb377f1a19bee940",
+    "message": "split android auth",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-20T16:04:47+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/3ac1aff7821ee611d74d5a41eb377f1a19bee940"
+  },
+  {
+    "sha": "f9fecd9fdac5d7aa062a50ca8e23aa48aa7b36bd",
+    "message": "split android crypto",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-20T09:49:23+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/f9fecd9fdac5d7aa062a50ca8e23aa48aa7b36bd"
+  },
+  {
+    "sha": "2baf71a8d26f34bf169bc071967b9a7a9bbd1962",
+    "message": "Merge pull request #3411 from OWASP/fix-advocates-typo\n\nFix small typo in 0x02c-Acknowledgements.md",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-20T09:02:55+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/2baf71a8d26f34bf169bc071967b9a7a9bbd1962"
+  },
+  {
+    "sha": "170c48d26586f68c14577dcc3c4ec9d5cc2ea82f",
+    "message": "Update 0x02c-Acknowledgements.md\n\nSmall grammar/typo",
+    "author": "TheDauntless",
+    "committer": "web-flow",
+    "date": "2025-07-20T08:55:39+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/170c48d26586f68c14577dcc3c4ec9d5cc2ea82f"
+  },
+  {
+    "sha": "53455affd1d2d0d705105fbefd1c70209d9e2aec",
+    "message": "Merge pull request #3409 from OWASP/fix_tables_build\n\nChange plugin order for table generation",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-20T08:35:43+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/53455affd1d2d0d705105fbefd1c70209d9e2aec"
+  },
+  {
+    "sha": "98f82941ee2d9ddf4281923d9cd8004dfe105617",
+    "message": "Change plugin order for table generation",
+    "author": null,
+    "committer": null,
+    "date": "2025-07-20T08:10:02+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/98f82941ee2d9ddf4281923d9cd8004dfe105617"
+  },
+  {
+    "sha": "fafb505325ad2b71d372412a8cd3062097e37245",
+    "message": "Merge pull request #3408 from OWASP/fix-placeholder-locations\n\nCorrect placeholder test and demo location",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-20T08:03:06+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/fafb505325ad2b71d372412a8cd3062097e37245"
+  },
+  {
+    "sha": "7b320d7eab4d44e25e5363ff4f93fb603986e8e7",
+    "message": "correct location",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-20T08:02:05+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/7b320d7eab4d44e25e5363ff4f93fb603986e8e7"
+  },
+  {
+    "sha": "f7154f8bf605a76cc8eefe4f3102761d5d233055",
+    "message": "Merge pull request #3407 from OWASP/add-drafts\n\nAdd placeholder demo and test for storing sensitive data using EncryptedSharedPreferences",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-20T07:49:08+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/f7154f8bf605a76cc8eefe4f3102761d5d233055"
+  },
+  {
+    "sha": "09f03341bb2d4e07038d62bd07b1855931388dd7",
+    "message": "Add demo and test for storing sensitive data using EncryptedSharedPreferences",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-20T07:47:34+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/09f03341bb2d4e07038d62bd07b1855931388dd7"
+  },
+  {
+    "sha": "62a0321bd580b8d74351287ffb61c33e6d5eafab",
+    "message": "Merge pull request #3406 from OWASP/cpholguera-patch-5\n\nFix r2con link talks.yaml",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-19T12:28:31+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/62a0321bd580b8d74351287ffb61c33e6d5eafab"
+  },
+  {
+    "sha": "1c0325520070e657d032e57285d075e0980eb063",
+    "message": "Fix r2con link talks.yaml",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-19T12:23:00+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/1c0325520070e657d032e57285d075e0980eb063"
+  },
+  {
+    "sha": "ec7893741096b93c46956d7372b6a1e15e62b30a",
+    "message": "Merge pull request #3400 from OWASP/remove_restructure_maswe\n\nConvert structure_maswe script to a hook",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-19T10:06:21+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/ec7893741096b93c46956d7372b6a1e15e62b30a"
+  },
+  {
+    "sha": "b229e40b6b9fab89f01a475c08f0b19121c0b231",
+    "message": "Remove bubbles from TEST-IDs in table",
+    "author": null,
+    "committer": null,
+    "date": "2025-07-19T08:34:30+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/b229e40b6b9fab89f01a475c08f0b19121c0b231"
+  },
+  {
+    "sha": "86aa95dd648e3114f79db1748369e61670ef630a",
+    "message": "MASVS tables in hook",
+    "author": null,
+    "committer": null,
+    "date": "2025-07-19T08:25:19+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/86aa95dd648e3114f79db1748369e61670ef630a"
+  },
+  {
+    "sha": "b11458f6c32a3971de06fbea9a145e55fb46362c",
+    "message": "Update hooks",
+    "author": null,
+    "committer": null,
+    "date": "2025-07-18T22:34:54+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/b11458f6c32a3971de06fbea9a145e55fb46362c"
+  },
+  {
+    "sha": "c4a883374cbf9a087832b394a864e4f51ef84b2d",
+    "message": "Fix link",
+    "author": null,
+    "committer": null,
+    "date": "2025-07-18T22:34:28+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/c4a883374cbf9a087832b394a864e4f51ef84b2d"
+  },
+  {
+    "sha": "d052022f20b38d3fcba79de106732bf1f60b58ea",
+    "message": "Merge pull request #3397 from OWASP/update-website-docs\n\nUpdate README to align with other repos and Improve Contribution Docs",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-18T18:34:47+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/d052022f20b38d3fcba79de106732bf1f60b58ea"
+  },
+  {
+    "sha": "40af25215963e6a11af7b064928573d997314dff",
+    "message": "Update docs/contributing/3_PRs_and_Reviews.md\n\nCo-authored-by: Jeroen Beckers <info@dauntless.be>",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-18T18:33:05+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/40af25215963e6a11af7b064928573d997314dff"
+  },
+  {
+    "sha": "053a5f7f762527818f86dc5982299fb34f467554",
+    "message": "fix ID",
+    "author": "serek8",
+    "committer": "serek8",
+    "date": "2025-07-18T15:11:08+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/053a5f7f762527818f86dc5982299fb34f467554"
+  },
+  {
+    "sha": "c9ad2b5aa7a852001a32fec9e1647c92c0744cd8",
+    "message": "Add mitigations",
+    "author": "serek8",
+    "committer": "serek8",
+    "date": "2025-07-18T14:59:00+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/c9ad2b5aa7a852001a32fec9e1647c92c0744cd8"
+  },
+  {
+    "sha": "9d91ca3a19c79c8ef1c319fff9463fe538b56895",
+    "message": "Add a profile",
+    "author": "serek8",
+    "committer": "serek8",
+    "date": "2025-07-18T14:58:36+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/9d91ca3a19c79c8ef1c319fff9463fe538b56895"
+  },
+  {
+    "sha": "c215951f9a5d481af6cfbf06a6f2fb7499e3674f",
+    "message": "Move content to BEST",
+    "author": "serek8",
+    "committer": "serek8",
+    "date": "2025-07-18T14:58:29+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/c215951f9a5d481af6cfbf06a6f2fb7499e3674f"
+  },
+  {
+    "sha": "69696d6a89666094877e0c2fa1a8bfbcce9b7c8f",
+    "message": "Fix linter errors",
+    "author": "serek8",
+    "committer": "serek8",
+    "date": "2025-07-18T14:58:10+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/69696d6a89666094877e0c2fa1a8bfbcce9b7c8f"
+  },
+  {
+    "sha": "3892bcbcb65c4e7fc6a26c82ae22805c4f8d807e",
+    "message": "Merge pull request #3398 from OWASP/cpholguera-patch-5\n\nUpdate Dockerfile with MASWE",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-18T08:31:58+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/3892bcbcb65c4e7fc6a26c82ae22805c4f8d807e"
+  },
+  {
+    "sha": "7287a6ee441cd3b6092f39936af6a8b8f8702838",
+    "message": "Fix regex replacement for MASTG-TEST tags in on_post_page function",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-17T17:34:58+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/7287a6ee441cd3b6092f39936af6a8b8f8702838"
+  },
+  {
+    "sha": "c6aadb839781b8084b48840b6ce44465c8879cfa",
+    "message": "Move structure_maswe.py hook to be the first in mkdocs.yml",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-17T17:21:56+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/c6aadb839781b8084b48840b6ce44465c8879cfa"
+  },
+  {
+    "sha": "9f7f0cb1a60902ac1d716dba0b0248a1ac79bc6f",
+    "message": "Share file replacement functions from structure_mastg.py with structure_maswe.py and remove redundant steps",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-17T17:18:49+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/9f7f0cb1a60902ac1d716dba0b0248a1ac79bc6f"
+  },
+  {
+    "sha": "108640d0be71c7d06337627c9224f232e2900fff",
+    "message": "rename structure hooks",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-17T17:17:28+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/108640d0be71c7d06337627c9224f232e2900fff"
+  },
+  {
+    "sha": "e9633f74b5716fffc86fa58041bb9d7fcb7e51fa",
+    "message": "Remove unused VSCode tasks configuration",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-17T17:16:37+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/e9633f74b5716fffc86fa58041bb9d7fcb7e51fa"
+  },
+  {
+    "sha": "20be34b6b8330debcc51961c7902ad2cc786d235",
+    "message": "rm unused imports and comments",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-17T17:00:28+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/20be34b6b8330debcc51961c7902ad2cc786d235"
+  },
+  {
+    "sha": "7ead5ff03bb3daa23accf047cdfe6d7b908219d0",
+    "message": "Remove lunr js file",
+    "author": null,
+    "committer": null,
+    "date": "2025-07-17T10:33:16+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/7ead5ff03bb3daa23accf047cdfe6d7b908219d0"
+  },
+  {
+    "sha": "53d5efb078c1e7497ca1dec00e2608a74b2e947a",
+    "message": "Remove print line",
+    "author": null,
+    "committer": null,
+    "date": "2025-07-17T10:32:22+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/53d5efb078c1e7497ca1dec00e2608a74b2e947a"
+  },
+  {
+    "sha": "557e7369d1249c329ccc15c168b1569a639fc57d",
+    "message": "Optimize",
+    "author": null,
+    "committer": null,
+    "date": "2025-07-17T10:13:12+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/557e7369d1249c329ccc15c168b1569a639fc57d"
+  },
+  {
+    "sha": "fc0109d28080d9de7c16e8ed8d3d54e721514352",
+    "message": "Fix MASWE tag",
+    "author": null,
+    "committer": null,
+    "date": "2025-07-17T10:10:27+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/fc0109d28080d9de7c16e8ed8d3d54e721514352"
+  },
+  {
+    "sha": "5d5a3043543f435c571a3c68705f4c90a82b58d5",
+    "message": "Fix build chain",
+    "author": null,
+    "committer": null,
+    "date": "2025-07-17T09:53:23+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/5d5a3043543f435c571a3c68705f4c90a82b58d5"
+  },
+  {
+    "sha": "acd4956e68056e79ed53f6ebb040c42aaccba3b5",
+    "message": "Remove from github workflow",
+    "author": null,
+    "committer": null,
+    "date": "2025-07-17T09:39:54+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/acd4956e68056e79ed53f6ebb040c42aaccba3b5"
+  },
+  {
+    "sha": "4d10ef4740aa4db829dc372bc07e918c765b3dec",
+    "message": "Move structure_maswe to hook",
+    "author": null,
+    "committer": null,
+    "date": "2025-07-17T09:38:01+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/4d10ef4740aa4db829dc372bc07e918c765b3dec"
+  },
+  {
+    "sha": "d36f6004db046394ac1d725859c220dd85ad2032",
+    "message": "Merge pull request #3399 from OWASP/add-maswe-deprecation-banner\n\nAdd deprecated banner for MASWE",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-17T06:38:31+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/d36f6004db046394ac1d725859c220dd85ad2032"
+  },
+  {
+    "sha": "c5680694a8143735fe1d4373923a178f55c25e0c",
+    "message": "Add deprecated weakness banner to MASWE documentation",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-17T06:20:08+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/c5680694a8143735fe1d4373923a178f55c25e0c"
+  },
+  {
+    "sha": "c10053c6eca7bd3701de5b185e3ee8a6ff3fd09c",
+    "message": "restore Dockerfile",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-16T08:26:33+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/c10053c6eca7bd3701de5b185e3ee8a6ff3fd09c"
+  },
+  {
+    "sha": "d8bba5a5c0c783a9872b2fb9c756620c46139459",
+    "message": "Update Dockerfile with MASWE",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-16T08:25:58+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/d8bba5a5c0c783a9872b2fb9c756620c46139459"
+  },
+  {
+    "sha": "062d97247ec934a7db523a87cc2ee914a6216229",
+    "message": "Refactor README to improve clarity and add contact information",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-16T08:24:07+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/062d97247ec934a7db523a87cc2ee914a6216229"
+  },
+  {
+    "sha": "9516cdc9a529b9324a7b7411aadee4e3938aaf40",
+    "message": "Update style guide to enhance technical writing recommendations and improve content clarity",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-16T08:22:07+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/9516cdc9a529b9324a7b7411aadee4e3938aaf40"
+  },
+  {
+    "sha": "ae4d9ebe40cd3b76e1707a85bc8cb49d4aa8b57f",
+    "message": "Enhance contribution guidelines by adding sections on discussions, issue creation, and PR reviews",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-16T08:22:01+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/ae4d9ebe40cd3b76e1707a85bc8cb49d4aa8b57f"
+  },
+  {
+    "sha": "debcb267df59055855cdf66b5fb337b103872aaf",
+    "message": "Refactor \"Getting Started\" section to streamline contribution process and update repository references",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-16T08:21:52+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/debcb267df59055855cdf66b5fb337b103872aaf"
+  },
+  {
+    "sha": "baa08f78a5cc55acdbda6a4a95b9b897310faabb",
+    "message": "Update contribution guidelines to include MASWE and streamline the process",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-16T08:21:35+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/baa08f78a5cc55acdbda6a4a95b9b897310faabb"
+  },
+  {
+    "sha": "d4894425d1a401b4ec771516f7dcec32c4516266",
+    "message": "Update README to include MASWE in trusted and advocate sections",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-16T05:54:20+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/d4894425d1a401b4ec771516f7dcec32c4516266"
+  },
+  {
+    "sha": "b212e448a8d2f4996ce34dd0be835c257534365c",
+    "message": "Update Dockerfile and documentation to include MASWE repository",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-16T05:51:42+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/b212e448a8d2f4996ce34dd0be835c257534365c"
+  },
+  {
+    "sha": "2bc6fdc020aba59cafaf5fc56c4b401cf4718ba7",
+    "message": "Merge pull request #3395 from OWASP/rm-maswe-folder\n\nRe-Integrate MASWE from its Dedicated Repo OWASP/maswe",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-15T12:56:11+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/2bc6fdc020aba59cafaf5fc56c4b401cf4718ba7"
+  },
+  {
+    "sha": "8890228a30480263ac13097a463f4f8d8ae9c5cf",
+    "message": "fix broken anchor",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-15T12:48:01+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/8890228a30480263ac13097a463f4f8d8ae9c5cf"
+  },
+  {
+    "sha": "5fd39aba49cbf1301ec7972d1118a93bee993427",
+    "message": "Merge branch 'rm-maswe-folder' of https://github.com/OWASP/owasp-mastg into rm-maswe-folder",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-15T12:25:03+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/5fd39aba49cbf1301ec7972d1118a93bee993427"
+  },
+  {
+    "sha": "be174099a9b787c065eef8650d97d9f02247b354",
+    "message": "Merge branch 'master' of https://github.com/OWASP/owasp-mastg into rm-maswe-folder",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-15T12:24:55+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/be174099a9b787c065eef8650d97d9f02247b354"
+  },
+  {
+    "sha": "06269a8fafd001353f69a6855ae5d32d4d7501db",
+    "message": "Update README.md\n\nCo-authored-by: Carlos Holguera <perezholguera@gmail.com>",
+    "author": "TheDauntless",
+    "committer": "web-flow",
+    "date": "2025-07-15T12:23:51+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/06269a8fafd001353f69a6855ae5d32d4d7501db"
+  },
+  {
+    "sha": "db19beeee4fb7605746625912c77ead3ffc1ec44",
+    "message": "Merge pull request #3361 from OWASP/remove_restructure_sh\n\nRemove restructure bash scripts",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-15T12:16:07+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/db19beeee4fb7605746625912c77ead3ffc1ec44"
+  },
+  {
+    "sha": "6a7e2bb94d9edd29c2e2dae63ccd48a7c3763236",
+    "message": "Activate redirects plugin",
+    "author": "TheDauntless",
+    "committer": "TheDauntless",
+    "date": "2025-07-15T12:02:39+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/6a7e2bb94d9edd29c2e2dae63ccd48a7c3763236"
+  },
+  {
+    "sha": "ba5ccb47d83111bb0c9a84bf5ab36c2e2df69cd7",
+    "message": "Fix auto redirects",
+    "author": "TheDauntless",
+    "committer": "TheDauntless",
+    "date": "2025-07-15T11:57:37+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/ba5ccb47d83111bb0c9a84bf5ab36c2e2df69cd7"
+  },
+  {
+    "sha": "18f00406b8ddd81456fd247fa45bc6461b842f10",
+    "message": "Remove debug print",
+    "author": "TheDauntless",
+    "committer": "TheDauntless",
+    "date": "2025-07-15T11:46:14+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/18f00406b8ddd81456fd247fa45bc6461b842f10"
+  },
+  {
+    "sha": "7e99d67b1bd2b6351f1a5df76b79a43ac876755a",
+    "message": "Add some filtering on structure plugin",
+    "author": "TheDauntless",
+    "committer": "TheDauntless",
+    "date": "2025-07-15T11:43:09+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/7e99d67b1bd2b6351f1a5df76b79a43ac876755a"
+  },
+  {
+    "sha": "57babd738d77d119682bd27a4e7459ab5758bdac",
+    "message": "Update dockerfile",
+    "author": "TheDauntless",
+    "committer": "TheDauntless",
+    "date": "2025-07-15T11:25:02+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/57babd738d77d119682bd27a4e7459ab5758bdac"
+  },
+  {
+    "sha": "4e054d0c8c5abaef7ebff53077e25d660b31f635",
+    "message": "Test logging",
+    "author": "TheDauntless",
+    "committer": "TheDauntless",
+    "date": "2025-07-15T11:07:25+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/4e054d0c8c5abaef7ebff53077e25d660b31f635"
+  },
+  {
+    "sha": "393aa63cb2274c4836015a0ac1d0f68616d4c963",
+    "message": "Remove redirect",
+    "author": "TheDauntless",
+    "committer": "TheDauntless",
+    "date": "2025-07-15T11:07:14+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/393aa63cb2274c4836015a0ac1d0f68616d4c963"
+  },
+  {
+    "sha": "156ee3319ed37674ff1c7878831093755747085f",
+    "message": "Rename repo",
+    "author": "TheDauntless",
+    "committer": "TheDauntless",
+    "date": "2025-07-15T10:22:49+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/156ee3319ed37674ff1c7878831093755747085f"
+  },
+  {
+    "sha": "ce111cf6ef3d77e8e258a9172653b65703017e96",
+    "message": "Update docs/hooks/structure-mastg.py\n\nCo-authored-by: Carlos Holguera <perezholguera@gmail.com>",
+    "author": "TheDauntless",
+    "committer": "web-flow",
+    "date": "2025-07-15T10:20:40+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/ce111cf6ef3d77e8e258a9172653b65703017e96"
+  },
+  {
+    "sha": "1645fd122a41986525b765204a609bf1b750affc",
+    "message": "Update docs/contributing/7_Run_the_Website.md\n\nCo-authored-by: Carlos Holguera <perezholguera@gmail.com>",
+    "author": "TheDauntless",
+    "committer": "web-flow",
+    "date": "2025-07-15T10:19:53+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/1645fd122a41986525b765204a609bf1b750affc"
+  },
+  {
+    "sha": "6a98a5c061a8bc7342aed5d2d50520f08224a843",
+    "message": "Update mkdocs.yml\n\nCo-authored-by: Carlos Holguera <perezholguera@gmail.com>",
+    "author": "TheDauntless",
+    "committer": "web-flow",
+    "date": "2025-07-15T10:18:57+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/6a98a5c061a8bc7342aed5d2d50520f08224a843"
+  },
+  {
+    "sha": "d2eb478f21b9af9c985706d4e3eb60f79e680bc8",
+    "message": "Rename repo",
+    "author": "TheDauntless",
+    "committer": "TheDauntless",
+    "date": "2025-07-15T09:21:37+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/d2eb478f21b9af9c985706d4e3eb60f79e680bc8"
+  },
+  {
+    "sha": "92fbaf325468a4f041b8fc5d77f51504f79d4860",
+    "message": "Fix workflow",
+    "author": "TheDauntless",
+    "committer": "TheDauntless",
+    "date": "2025-07-15T09:17:11+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/92fbaf325468a4f041b8fc5d77f51504f79d4860"
+  },
+  {
+    "sha": "0ba646bc87aeaf48f52f18593b809fcf1fc074f8",
+    "message": "Merge remote-tracking branch 'origin/master' into remove_restructure_sh",
+    "author": "TheDauntless",
+    "committer": "TheDauntless",
+    "date": "2025-07-15T09:15:35+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/0ba646bc87aeaf48f52f18593b809fcf1fc074f8"
+  },
+  {
+    "sha": "eec4e7615de68d99794d5b52f7e499faef2f7051",
+    "message": "Update MASWE to README.md",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-15T08:02:57+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/eec4e7615de68d99794d5b52f7e499faef2f7051"
+  },
+  {
+    "sha": "1cb3e693115fe26e2f5b1902b5816de23bfec1a8",
+    "message": "Remove references to 'weaknesses' folder from duplicate ID checks",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-15T07:48:59+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/1cb3e693115fe26e2f5b1902b5816de23bfec1a8"
+  },
+  {
+    "sha": "b491e4e21da2e7345dd57dd8320c3c9548f43df8",
+    "message": "Update get_edit_url function to include edit_url_maswe for MASWE paths",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-15T07:48:43+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/b491e4e21da2e7345dd57dd8320c3c9548f43df8"
+  },
+  {
+    "sha": "cba095b07ab22dae92550db9eb9ebc24d0b8368a",
+    "message": "Add 'weaknesses' directory to .gitignore",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-15T07:38:23+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/cba095b07ab22dae92550db9eb9ebc24d0b8368a"
+  },
+  {
+    "sha": "d8b6427eb00eaac326999de3ff7ff0d4ae25497f",
+    "message": "Merge branch 'master' of https://github.com/OWASP/owasp-mastg into rm-maswe-folder",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-15T07:29:18+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/d8b6427eb00eaac326999de3ff7ff0d4ae25497f"
+  },
+  {
+    "sha": "5123751545210fc55184393b7e5754da83badbd4",
+    "message": "Merge pull request #3368 from OWASP/tighten-component-ids-matching\n\nFix metadata gathering and path handling in hooks",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-15T07:29:03+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/5123751545210fc55184393b7e5754da83badbd4"
+  },
+  {
+    "sha": "73df0de9310fb1c64038cc0465c089e9e590dd88",
+    "message": "Add clarification",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-15T07:26:08+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/73df0de9310fb1c64038cc0465c089e9e590dd88"
+  },
+  {
+    "sha": "b78b41c0f5fa88635d290eeee64b43ce2f14cbb0",
+    "message": "Merge branch 'master' of https://github.com/OWASP/owasp-mastg into tighten-component-ids-matching",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-15T07:23:22+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/b78b41c0f5fa88635d290eeee64b43ce2f14cbb0"
+  },
+  {
+    "sha": "9cd93e150ebc6a8fd5a4a06c055d3bfe4569607f",
+    "message": "Fix repo names",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-15T07:20:16+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/9cd93e150ebc6a8fd5a4a06c055d3bfe4569607f"
+  },
+  {
+    "sha": "31c028ebe8f6f273a7c0165eb5bfd343028f19d4",
+    "message": "Add structure_maswe.sh script and update workflows to include MASWE integration",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-15T07:19:59+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/31c028ebe8f6f273a7c0165eb5bfd343028f19d4"
+  },
+  {
+    "sha": "67852810bb34766c466c08ffe8a2b80547f38fe8",
+    "message": "remove weaknesses",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-15T07:04:13+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/67852810bb34766c466c08ffe8a2b80547f38fe8"
+  },
+  {
+    "sha": "a2ceedf427fc4d78c7c1af2ad1038dc796f43b92",
+    "message": "Merge pull request #3393 from OWASP/add-jeroen-img\n\nAdd image asset",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-14T13:36:46+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/a2ceedf427fc4d78c7c1af2ad1038dc796f43b92"
+  },
+  {
+    "sha": "a726692dc4d7aea1fab14985bffe6be8e70bcfc2",
+    "message": "Add jeroen.jpg image asset",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-14T13:35:42+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/a726692dc4d7aea1fab14985bffe6be8e70bcfc2"
+  },
+  {
+    "sha": "b0bdf096c10986dc6b26b8ebe521b395133dc777",
+    "message": "Merge pull request #3199 from sydseter/cryptography\n\nUpdate Cryptographic Language (e.g. \"weak\")",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-14T10:04:25+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/b0bdf096c10986dc6b26b8ebe521b395133dc777"
+  },
+  {
+    "sha": "4c00213ca01bf8002fc514453a31d3f347308c7c",
+    "message": "Fix term in MASWE-0052",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-14T10:02:12+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/4c00213ca01bf8002fc514453a31d3f347308c7c"
+  },
+  {
+    "sha": "f00ec8422ed221f067958c5c401bd1d435473457",
+    "message": "update semgrep outputs",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-14T10:02:08+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/f00ec8422ed221f067958c5c401bd1d435473457"
+  },
+  {
+    "sha": "1c3819b6a5b3af15451f2bf22c4e89bf36791609",
+    "message": "Merge branch 'master' of https://github.com/OWASP/owasp-mastg into pr/sydseter/3199-1",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-14T09:30:01+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/1c3819b6a5b3af15451f2bf22c4e89bf36791609"
+  },
+  {
+    "sha": "95746b88d313b4f4a7251d0438c3edc9eab68241",
+    "message": "Merge pull request #3392 from OWASP/cpholguera-patch-5\n\nFix new repo names",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-14T09:23:53+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/95746b88d313b4f4a7251d0438c3edc9eab68241"
+  },
+  {
+    "sha": "2a8ef1a5dffcf2e98310247c3afb55b6f17b85f7",
+    "message": "rm debug step",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-14T09:19:28+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/2a8ef1a5dffcf2e98310247c3afb55b6f17b85f7"
+  },
+  {
+    "sha": "45b120bb435aeb6267b9505ca9527f1fd9bcd0ac",
+    "message": "Add pip freeze step to debug",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-14T09:08:27+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/45b120bb435aeb6267b9505ca9527f1fd9bcd0ac"
+  },
+  {
+    "sha": "f4e6038d38dcc7905e6087dbd4ebd4fe4d6a78b1",
+    "message": "Add pip freeze step to debug",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-14T09:04:24+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/f4e6038d38dcc7905e6087dbd4ebd4fe4d6a78b1"
+  },
+  {
+    "sha": "86bc91bdbc77fd0d3a3ce40577e7b0c642d74bd7",
+    "message": "Add pip freeze step to debug",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-14T09:01:52+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/86bc91bdbc77fd0d3a3ce40577e7b0c642d74bd7"
+  },
+  {
+    "sha": "41099e20b145fbedbf25d2925131122f66eccac4",
+    "message": "rm source activate",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-14T08:51:50+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/41099e20b145fbedbf25d2925131122f66eccac4"
+  },
+  {
+    "sha": "e7790d950903801ec9678025555bca83426bad42",
+    "message": "Activate Python virtual environment before generating MASVS YAML",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-14T08:23:39+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/e7790d950903801ec9678025555bca83426bad42"
+  },
+  {
+    "sha": "54141a55e36a96dcace9c5b51c6a8fb7dc985067",
+    "message": "update masvs repo name everywhere",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-14T08:15:45+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/54141a55e36a96dcace9c5b51c6a8fb7dc985067"
+  },
+  {
+    "sha": "2b2949552b5c276732235da2cb209bd04e0d2c9a",
+    "message": "update masvs repo name everywhere",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-14T08:10:13+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/2b2949552b5c276732235da2cb209bd04e0d2c9a"
+  },
+  {
+    "sha": "bc64a989997a589638ef832a3ece3836437848f9",
+    "message": "update repo name everywhere",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-14T08:08:00+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/bc64a989997a589638ef832a3ece3836437848f9"
+  },
+  {
+    "sha": "1311ed818597eb81ae9984afd4b320d6f4632d3e",
+    "message": "fix lint issue",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-14T08:01:41+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/1311ed818597eb81ae9984afd4b320d6f4632d3e"
+  },
+  {
+    "sha": "c8318a45b85491b2ae2636b46dc67e47e101a0d9",
+    "message": "Enhance guidance on random number generation in mobile apps, emphasizing the importance of using Cryptographically Secure Pseudo-Random Number Generators (CSPRNGs) for security-critical values.",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-14T07:58:48+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/c8318a45b85491b2ae2636b46dc67e47e101a0d9"
+  },
+  {
+    "sha": "1a622cdeb84d29824025a9c01734d946e573806f",
+    "message": "restore section Improper Key Derivation Functions",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-14T07:42:10+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/1a622cdeb84d29824025a9c01734d946e573806f"
+  },
+  {
+    "sha": "0cef21283b3bdc6f04b3908b278b34e4b12ff7cd",
+    "message": "fix rules names",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-14T07:39:14+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/0cef21283b3bdc6f04b3908b278b34e4b12ff7cd"
+  },
+  {
+    "sha": "7438ff586cd113610710e340c3fe452c10a178bf",
+    "message": "Merge branch 'cryptography' of https://github.com/sydseter/owasp-mastg into pr/sydseter/3199-1",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-14T07:30:34+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/7438ff586cd113610710e340c3fe452c10a178bf"
+  },
+  {
+    "sha": "7a802694c9e3e992eb1c21ab8c5ffef49fd7ac52",
+    "message": "Apply suggestions from code review",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-14T07:30:22+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/7a802694c9e3e992eb1c21ab8c5ffef49fd7ac52"
+  },
+  {
+    "sha": "f357e7c8386f97ada64ac7e05ea34a65b5708d50",
+    "message": "Clarify language in MASWE-0027.md regarding PRNG predictability and update terminology for random APIs",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-14T07:29:21+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/f357e7c8386f97ada64ac7e05ea34a65b5708d50"
+  },
+  {
+    "sha": "ab4cee0f079d1e22b82a3fc520f5c1baa91d7cec",
+    "message": "Apply suggestions from code review",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-14T07:27:53+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/ab4cee0f079d1e22b82a3fc520f5c1baa91d7cec"
+  },
+  {
+    "sha": "b21f2e82bf13d42097f372828f8114338be2202a",
+    "message": "Apply suggestions from code review",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-14T07:25:34+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/b21f2e82bf13d42097f372828f8114338be2202a"
+  },
+  {
+    "sha": "f23fda695f4ab2d574cd7c3a9b4b3f556f2c1588",
+    "message": "Update mkdocs.yml - Fix new repo name",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-14T05:24:35+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/f23fda695f4ab2d574cd7c3a9b4b3f556f2c1588"
+  },
+  {
+    "sha": "9815f0b1fb0a2b71a4112f7e471011ba62dd3b7b",
+    "message": "Update .markdownlinkcheck.json",
+    "author": "sydseter",
+    "committer": "web-flow",
+    "date": "2025-07-13T20:54:48+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/9815f0b1fb0a2b71a4112f7e471011ba62dd3b7b"
+  },
+  {
+    "sha": "e245e6624e050c5bdbb13c4721be87164bbacf9d",
+    "message": "Ignore false positive",
+    "author": "sydseter",
+    "committer": "web-flow",
+    "date": "2025-07-13T20:52:30+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/e245e6624e050c5bdbb13c4721be87164bbacf9d"
+  },
+  {
+    "sha": "dcf36f9abb1aa9ec38c19cf8ef134c31ec8e5ffa",
+    "message": "Delete .lycheeignore",
+    "author": "sydseter",
+    "committer": "web-flow",
+    "date": "2025-07-13T20:50:52+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/dcf36f9abb1aa9ec38c19cf8ef134c31ec8e5ffa"
+  },
+  {
+    "sha": "28e48dd01c9c7c32efdd67e8b051b9dd948b166e",
+    "message": "Create .lycheeignore",
+    "author": "sydseter",
+    "committer": "web-flow",
+    "date": "2025-07-13T20:46:21+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/28e48dd01c9c7c32efdd67e8b051b9dd948b166e"
+  },
+  {
+    "sha": "446a76dceccae60e2fb4e7813872fa55073df8b6",
+    "message": "Update Document/0x04g-Testing-Cryptography.md\n\nCo-authored-by: Carlos Holguera <perezholguera@gmail.com>",
+    "author": "sydseter",
+    "committer": "web-flow",
+    "date": "2025-07-13T18:06:29+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/446a76dceccae60e2fb4e7813872fa55073df8b6"
+  },
+  {
+    "sha": "203e04db384d23b3ed5d4fce40282d0a962fb7ff",
+    "message": "Update Document/0x04g-Testing-Cryptography.md\n\nCo-authored-by: Carlos Holguera <perezholguera@gmail.com>",
+    "author": "sydseter",
+    "committer": "web-flow",
+    "date": "2025-07-13T18:06:06+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/203e04db384d23b3ed5d4fce40282d0a962fb7ff"
+  },
+  {
+    "sha": "8e2bbab5f0deece1c25e3a217cd30df0eb0d55ff",
+    "message": "Update Document/0x04g-Testing-Cryptography.md\n\nCo-authored-by: Carlos Holguera <perezholguera@gmail.com>",
+    "author": "sydseter",
+    "committer": "web-flow",
+    "date": "2025-07-13T18:05:24+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/8e2bbab5f0deece1c25e3a217cd30df0eb0d55ff"
+  },
+  {
+    "sha": "1d55c289e7e9d3c9803e36abf1160c64c3b23268",
+    "message": "Update Document/0x04g-Testing-Cryptography.md\n\nCo-authored-by: Carlos Holguera <perezholguera@gmail.com>",
+    "author": "sydseter",
+    "committer": "web-flow",
+    "date": "2025-07-13T18:05:01+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/1d55c289e7e9d3c9803e36abf1160c64c3b23268"
+  },
+  {
+    "sha": "0718d360dd5bc2d30ef70d75527749f7b1c347f1",
+    "message": "Update weaknesses/MASVS-CRYPTO/MASWE-0009.md\n\nCo-authored-by: Carlos Holguera <perezholguera@gmail.com>",
+    "author": "sydseter",
+    "committer": "web-flow",
+    "date": "2025-07-13T18:02:50+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/0718d360dd5bc2d30ef70d75527749f7b1c347f1"
+  },
+  {
+    "sha": "4c8ff30e2ce99316dfa22286cc7cc01b18060a51",
+    "message": "Update weaknesses/MASVS-CRYPTO/MASWE-0009.md\n\nCo-authored-by: Carlos Holguera <perezholguera@gmail.com>",
+    "author": "sydseter",
+    "committer": "web-flow",
+    "date": "2025-07-13T17:59:09+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/4c8ff30e2ce99316dfa22286cc7cc01b18060a51"
+  },
+  {
+    "sha": "43e13ddcc86b157e0b541364b3597d2ba04cf7dd",
+    "message": "Update weaknesses/MASVS-CRYPTO/MASWE-0009.md\n\nCo-authored-by: Carlos Holguera <perezholguera@gmail.com>",
+    "author": "sydseter",
+    "committer": "web-flow",
+    "date": "2025-07-13T17:56:32+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/43e13ddcc86b157e0b541364b3597d2ba04cf7dd"
+  },
+  {
+    "sha": "d00d9f22f95fe5181632ca84bd58ec3d989b2513",
+    "message": "Update weaknesses/MASVS-CRYPTO/MASWE-0009.md\n\nCo-authored-by: Carlos Holguera <perezholguera@gmail.com>",
+    "author": "sydseter",
+    "committer": "web-flow",
+    "date": "2025-07-13T17:55:14+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/d00d9f22f95fe5181632ca84bd58ec3d989b2513"
+  },
+  {
+    "sha": "ddee2d8da5a9252c44e1aa947498b3054cfe96ba",
+    "message": "Update weaknesses/MASVS-CRYPTO/MASWE-0009.md\n\nCo-authored-by: Carlos Holguera <perezholguera@gmail.com>",
+    "author": "sydseter",
+    "committer": "web-flow",
+    "date": "2025-07-13T17:52:59+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/ddee2d8da5a9252c44e1aa947498b3054cfe96ba"
+  },
+  {
+    "sha": "33ac02301bea90a22ee243d88faf509c39a74c87",
+    "message": "Merge pull request #3151 from truerick/MASWE-RESILIENCE\n\nUpdate CWE mapping on MASWE elements of MASVS-RESILIENCE",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-11T11:27:42+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/33ac02301bea90a22ee243d88faf509c39a74c87"
+  },
+  {
+    "sha": "315ef02f017d29430163a64ef1cbb13a9cb877ef",
+    "message": "Merge branch 'master' into MASWE-RESILIENCE",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-11T09:42:20+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/315ef02f017d29430163a64ef1cbb13a9cb877ef"
+  },
+  {
+    "sha": "767d7fe2bfcde7f983f451c5ea6b98c201f20723",
+    "message": "Update MASWE-0095 description to clarify risks associated with leftover debugging logic and hidden settings",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-11T09:39:35+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/767d7fe2bfcde7f983f451c5ea6b98c201f20723"
+  },
+  {
+    "sha": "e9ec2cf4f8c789553cb712a16ae2af812098d188",
+    "message": "Update MASWE-0104 to correct CWE mapping from CWE-353 to CWE-347: Improper Verification of Cryptographic Signature",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-11T09:38:56+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/e9ec2cf4f8c789553cb712a16ae2af812098d188"
+  },
+  {
+    "sha": "21d2154d2786a96efecab2fdc464373586338807",
+    "message": "Update MASWE-0093 and MASWE-0094 about non-production resources that help an attacker better understand the code. Corrected CWE mappings pointing to CWE-497 and CWE-540.",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-11T09:37:45+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/21d2154d2786a96efecab2fdc464373586338807"
+  },
+  {
+    "sha": "95a6f02d364d3b91ff2a51c0fb401c297094bb08",
+    "message": "Update all \"protection mechanism\" related MASWEs to CWE-693",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-11T09:35:19+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/95a6f02d364d3b91ff2a51c0fb401c297094bb08"
+  },
+  {
+    "sha": "e595edb24b50ea85d42d1f5a911cba727d748f81",
+    "message": "Merge pull request #3152 from truerick/MASWE-CODE\n\nUpdate CWE mapping on MASWE elements of MASVS-CODE",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-10T10:48:09+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/e595edb24b50ea85d42d1f5a911cba727d748f81"
+  },
+  {
+    "sha": "366a7610eb05d69522785c8a4c36882d74948d12",
+    "message": "Fix formatting in MASWE-0075",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-10T10:46:10+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/366a7610eb05d69522785c8a4c36882d74948d12"
+  },
+  {
+    "sha": "05632472a5fcd02dc1573d62eafb777d3a07974e",
+    "message": "refine CWE mappings and enhance drafts",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-10T10:45:08+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/05632472a5fcd02dc1573d62eafb777d3a07974e"
+  },
+  {
+    "sha": "0ba946009328bfcdb15be9c4dc6a6b69cbfb86d4",
+    "message": "Merge pull request #3149 from truerick/MASWE-PLATFORM\n\nUpdate CWE mapping on MASWE elements of MASVS-PLATFORM",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-10T09:01:02+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/0ba946009328bfcdb15be9c4dc6a6b69cbfb86d4"
+  },
+  {
+    "sha": "4c3622bb4e4cf83f2124abb3a8ec3ea1dcd7aef6",
+    "message": "Merge branch 'master' into MASWE-PLATFORM",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-10T08:58:53+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/4c3622bb4e4cf83f2124abb3a8ec3ea1dcd7aef6"
+  },
+  {
+    "sha": "a043f26d5ca625686e575a14403fd382626b839b",
+    "message": "Update MASWE-0058, MASWE-0059, MASWE-0060, MASWE-0066, and MASWE-0073 to enhance draft topics and CWE mappings",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-10T08:57:55+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/a043f26d5ca625686e575a14403fd382626b839b"
+  },
+  {
+    "sha": "4d8cde49e897177d6f022449ac58e09f0ee7b3a2",
+    "message": "fix run.sh output redirection for semgrep command",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-10T08:01:08+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/4d8cde49e897177d6f022449ac58e09f0ee7b3a2"
+  },
+  {
+    "sha": "230d5a67639ecce7ad532bf4af3a99ca21bd3d14",
+    "message": "rm glossary which will be added separately",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-10T07:43:15+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/230d5a67639ecce7ad532bf4af3a99ca21bd3d14"
+  },
+  {
+    "sha": "010fa9f6f37ef6bba4497c8fd7de10661a7a684b",
+    "message": "Revert status in MASWE-0025 from draft to placeholder",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-10T07:09:36+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/010fa9f6f37ef6bba4497c8fd7de10661a7a684b"
+  },
+  {
+    "sha": "27283b0f21ac23114420fb9710f40ace5cdd52d8",
+    "message": "Revert status in MASWE-0024 from draft to placeholder",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-10T07:08:14+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/27283b0f21ac23114420fb9710f40ace5cdd52d8"
+  },
+  {
+    "sha": "9e569eed656a1882f0f39da9e520d788b511bf1a",
+    "message": "Revert status in MASWE-0021 from draft to placeholder and rm cwe link which is already in mappings",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-10T07:06:52+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/9e569eed656a1882f0f39da9e520d788b511bf1a"
+  },
+  {
+    "sha": "08989104baf0f657e14b0d04c6106e79a4d25c89",
+    "message": "rm new content that should go into new PRs",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-10T07:02:01+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/08989104baf0f657e14b0d04c6106e79a4d25c89"
+  },
+  {
+    "sha": "6835e48fb2c498d0c946ac28cf9f71f82f782247",
+    "message": "Add screen protection code",
+    "author": "serek8",
+    "committer": "serek8",
+    "date": "2025-07-08T13:00:31+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/6835e48fb2c498d0c946ac28cf9f71f82f782247"
+  },
+  {
+    "sha": "8354a1b2e243ed1ce328b6aba76909a48ab20774",
+    "message": "Add deprecation note",
+    "author": "serek8",
+    "committer": "serek8",
+    "date": "2025-07-08T12:59:35+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/8354a1b2e243ed1ce328b6aba76909a48ab20774"
+  },
+  {
+    "sha": "6308bd287f618a777516ce220207ac11589cbc92",
+    "message": "moved frida.re decoder to /utils",
+    "author": "bernhste",
+    "committer": "bernhste",
+    "date": "2025-07-07T13:46:41+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/6308bd287f618a777516ce220207ac11589cbc92"
+  },
+  {
+    "sha": "b0675eac9556e77c2f89ed3b58287536dcfdc3f2",
+    "message": "Merge branch 'OWASP:master' into DEMO-KeyGenParamSpec",
+    "author": "bernhste",
+    "committer": "web-flow",
+    "date": "2025-07-06T18:21:05+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/b0675eac9556e77c2f89ed3b58287536dcfdc3f2"
+  },
+  {
+    "sha": "901d1b72846bae1d213f832207f2d12b3b5128b6",
+    "message": "Merge pull request #3376 from OWASP/sushi2k-patch-1\n\nUpdate FUNDING.yml",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-06T15:04:59+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/901d1b72846bae1d213f832207f2d12b3b5128b6"
+  },
+  {
+    "sha": "d176900f95aff83192565f835c4bedfa1bfd02f4",
+    "message": "Merge pull request #3377 from OWASP/fix-demo-kt-typo\n\nremove redundant comments",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-06T07:57:07+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/d176900f95aff83192565f835c4bedfa1bfd02f4"
+  },
+  {
+    "sha": "3aad870ede70cf789dfc5162e34bb7f133149bec",
+    "message": "remove redundant comments",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-06T07:55:56+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/3aad870ede70cf789dfc5162e34bb7f133149bec"
+  },
+  {
+    "sha": "d8b100bd0444a83a887ebda3fb16b4d43f4598a3",
+    "message": "Update FUNDING.yml",
+    "author": "sushi2k",
+    "committer": "web-flow",
+    "date": "2025-07-06T07:03:37+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/d8b100bd0444a83a887ebda3fb16b4d43f4598a3"
+  },
+  {
+    "sha": "48127a1250b4f40bd26e6ed062c3a7f9e9535354",
+    "message": "Merge pull request #3372 from OWASP/copilot/fix-3337\n\nAdd badssl.com as MASTG-TOOL-0143 network testing tool",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-05T05:45:49+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/48127a1250b4f40bd26e6ed062c3a7f9e9535354"
+  },
+  {
+    "sha": "880f7d0987baede8ffe4198ae6ca7490cf783d1a",
+    "message": "fix sentence",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-05T05:42:25+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/880f7d0987baede8ffe4198ae6ca7490cf783d1a"
+  },
+  {
+    "sha": "77899180b15addd93bd358d7637f0efd6bc9b85f",
+    "message": "fix mentions",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-05T05:41:03+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/77899180b15addd93bd358d7637f0efd6bc9b85f"
+  },
+  {
+    "sha": "aba5cfb1f5957f1915dad24d7166171b40f1ab01",
+    "message": "Remove @MASTG-TOOL-0143 references from tests and add to demos where badssl.com is actually used\n\nCo-authored-by: cpholguera <29175115+cpholguera@users.noreply.github.com>",
+    "author": "Copilot",
+    "committer": "Copilot",
+    "date": "2025-07-05T05:12:41+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/aba5cfb1f5957f1915dad24d7166171b40f1ab01"
+  },
+  {
+    "sha": "fc4ee0110241643509c251503ab42cb46a26545d",
+    "message": "Add @MASTG-TOOL-0143 references for badssl.com in certificate validation tests\n\nCo-authored-by: cpholguera <29175115+cpholguera@users.noreply.github.com>",
+    "author": "Copilot",
+    "committer": "Copilot",
+    "date": "2025-07-05T04:57:54+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/fc4ee0110241643509c251503ab42cb46a26545d"
+  },
+  {
+    "sha": "5e199ce8d031248c827bf46730f165e46878e0d6",
+    "message": "Add badssl.com as MASTG-TOOL-0143 network testing tool\n\nCo-authored-by: cpholguera <29175115+cpholguera@users.noreply.github.com>",
+    "author": "Copilot",
+    "committer": "Copilot",
+    "date": "2025-07-05T04:25:51+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/5e199ce8d031248c827bf46730f165e46878e0d6"
+  },
+  {
+    "sha": "cf047f2595cc9ec7dbd7daa0aef4203191c11219",
+    "message": "Initial plan",
+    "author": "Copilot",
+    "committer": "Copilot",
+    "date": "2025-07-05T04:14:36+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/cf047f2595cc9ec7dbd7daa0aef4203191c11219"
+  },
+  {
+    "sha": "3638bf6c041bc126a8c1cc4dbbf1f74eac4a3b19",
+    "message": "Update MASWE-0010.md",
+    "author": "sydseter",
+    "committer": "web-flow",
+    "date": "2025-07-04T22:09:41+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/3638bf6c041bc126a8c1cc4dbbf1f74eac4a3b19"
+  },
+  {
+    "sha": "a6efdb74aadd850ec8f8fd85f3d86871f853cf5c",
+    "message": "Update MASWE-0010.md",
+    "author": "sydseter",
+    "committer": "web-flow",
+    "date": "2025-07-04T22:08:37+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/a6efdb74aadd850ec8f8fd85f3d86871f853cf5c"
+  },
+  {
+    "sha": "ee8f342ec54d29d3484eda9491895bdd837baea9",
+    "message": "Update 0x08c-Glossary.md",
+    "author": "sydseter",
+    "committer": "web-flow",
+    "date": "2025-07-04T22:03:14+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/ee8f342ec54d29d3484eda9491895bdd837baea9"
+  },
+  {
+    "sha": "5216fa6ac85df302e5dc6a90c06638fc204e1d61",
+    "message": "Fix markdown issues",
+    "author": "serek8",
+    "committer": "serek8",
+    "date": "2025-07-04T08:50:41+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/5216fa6ac85df302e5dc6a90c06638fc204e1d61"
+  },
+  {
+    "sha": "6aab38cb1baa9789ee825c4259b64790db34610e",
+    "message": "Fix path",
+    "author": "serek8",
+    "committer": "serek8",
+    "date": "2025-07-04T08:39:08+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/6aab38cb1baa9789ee825c4259b64790db34610e"
+  },
+  {
+    "sha": "99d06feb97e278e9c8253c426a5ba1d8c1723c26",
+    "message": "Update MASWE-0078.md\n\nChanged CWE to a more specific one",
+    "author": "truerick",
+    "committer": "web-flow",
+    "date": "2025-07-04T07:09:11+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/99d06feb97e278e9c8253c426a5ba1d8c1723c26"
+  },
+  {
+    "sha": "6aa67c7e337baab2de695f8e5badf72e722c0bfc",
+    "message": "Merge branch 'master' into MASWE-CODE",
+    "author": "truerick",
+    "committer": "web-flow",
+    "date": "2025-07-04T06:21:02+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/6aa67c7e337baab2de695f8e5badf72e722c0bfc"
+  },
+  {
+    "sha": "7c96f209beca8d333815d483124361fb555dbf38",
+    "message": "Add Knowledge",
+    "author": "serek8",
+    "committer": "serek8",
+    "date": "2025-07-03T20:25:52+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/7c96f209beca8d333815d483124361fb555dbf38"
+  },
+  {
+    "sha": "83ae3351aee996d55363935c479f396e1ca90310",
+    "message": "Fix IDs",
+    "author": "serek8",
+    "committer": "serek8",
+    "date": "2025-07-03T20:25:33+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/83ae3351aee996d55363935c479f396e1ca90310"
+  },
+  {
+    "sha": "fddb0267f85a05c01fe14e411b0dc942db739e05",
+    "message": "Merge branch 'master' of github.com:serek8/owasp-mstg into issue-2695-fix",
+    "author": "serek8",
+    "committer": "serek8",
+    "date": "2025-07-03T19:25:43+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/fddb0267f85a05c01fe14e411b0dc942db739e05"
+  },
+  {
+    "sha": "60d30a3929db23b5e8c5579d394820ad129251f2",
+    "message": "Prepare BESTs",
+    "author": "serek8",
+    "committer": "serek8",
+    "date": "2025-07-03T19:19:34+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/60d30a3929db23b5e8c5579d394820ad129251f2"
+  },
+  {
+    "sha": "020ec65a8bf402e4e4488b06f49770eef8857ff7",
+    "message": "Update the weakness",
+    "author": "serek8",
+    "committer": "serek8",
+    "date": "2025-07-03T19:19:12+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/020ec65a8bf402e4e4488b06f49770eef8857ff7"
+  },
+  {
+    "sha": "88187822522191d365b9681ba098e9e7b01b8393",
+    "message": "removed reference to reversed files",
+    "author": "bernhste",
+    "committer": "bernhste",
+    "date": "2025-07-03T14:02:30+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/88187822522191d365b9681ba098e9e7b01b8393"
+  },
+  {
+    "sha": "c0785a2ac663417c8dad88bb306c492d1a0f11c0",
+    "message": "removed reversed code from demos which only use frida.re",
+    "author": "bernhste",
+    "committer": "bernhste",
+    "date": "2025-07-03T13:58:43+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/c0785a2ac663417c8dad88bb306c492d1a0f11c0"
+  },
+  {
+    "sha": "4974b99cdf59f003dc5416522cbd11edcf9e3b6e",
+    "message": "Merge branch 'OWASP:master' into DEMO-KeyGenParamSpec",
+    "author": "bernhste",
+    "committer": "web-flow",
+    "date": "2025-07-03T13:46:51+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/4974b99cdf59f003dc5416522cbd11edcf9e3b6e"
+  },
+  {
+    "sha": "b65ec9b00e72e3dd06be83b8aaba5599ef542b8f",
+    "message": "Add suggestions from the review",
+    "author": "serek8",
+    "committer": "serek8",
+    "date": "2025-07-03T12:08:42+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/b65ec9b00e72e3dd06be83b8aaba5599ef542b8f"
+  },
+  {
+    "sha": "82c8fb90dca4abc1fd266abeeeb036dea5c17a08",
+    "message": "Apply suggestions from code review\n\nCo-authored-by: Carlos Holguera <perezholguera@gmail.com>",
+    "author": "serek8",
+    "committer": "web-flow",
+    "date": "2025-07-02T13:47:36+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/82c8fb90dca4abc1fd266abeeeb036dea5c17a08"
+  },
+  {
+    "sha": "384f6afad00aef1ed6e94bb5ea7d7a64b8ca6ddb",
+    "message": "Fix build",
+    "author": "sydseter",
+    "committer": "sydseter",
+    "date": "2025-07-02T09:43:46+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/384f6afad00aef1ed6e94bb5ea7d7a64b8ca6ddb"
+  },
+  {
+    "sha": "7e2f57fe9a25206288079f4b516ed4440c7df455",
+    "message": "Add more terms to the glossary",
+    "author": "sydseter",
+    "committer": "sydseter",
+    "date": "2025-07-02T09:40:46+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/7e2f57fe9a25206288079f4b516ed4440c7df455"
+  },
+  {
+    "sha": "6f322e9fddaf062c505386d15992b9f6f552e32b",
+    "message": "Merge branch 'cryptography' of https://github.com/sydseter/owasp-mastg into cryptography",
+    "author": "sydseter",
+    "committer": "sydseter",
+    "date": "2025-07-02T09:19:45+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/6f322e9fddaf062c505386d15992b9f6f552e32b"
+  },
+  {
+    "sha": "f3497a852c8d7aac381d275e9dc25c23c050ccc1",
+    "message": "Lint corrections",
+    "author": "sydseter",
+    "committer": "sydseter",
+    "date": "2025-07-02T09:19:13+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/f3497a852c8d7aac381d275e9dc25c23c050ccc1"
+  },
+  {
+    "sha": "cad89819b6d7988a60250f89e4bdb971c523e440",
+    "message": "Update weaknesses/MASVS-CRYPTO/MASWE-0010.md\n\nCo-authored-by: Jeroen Beckers <me.githbub@dauntless.be>",
+    "author": "sydseter",
+    "committer": "web-flow",
+    "date": "2025-07-02T09:16:37+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/cad89819b6d7988a60250f89e4bdb971c523e440"
+  },
+  {
+    "sha": "e675b9c131169e26dae40e540b4be04c389e2e3e",
+    "message": "Simplify language",
+    "author": "sydseter",
+    "committer": "sydseter",
+    "date": "2025-07-02T08:21:08+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/e675b9c131169e26dae40e540b4be04c389e2e3e"
+  },
+  {
+    "sha": "94da712f938e6c9f2770e81fcf088a9f2670e6ce",
+    "message": "Simplify example",
+    "author": "sydseter",
+    "committer": "sydseter",
+    "date": "2025-07-02T08:13:57+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/94da712f938e6c9f2770e81fcf088a9f2670e6ce"
+  },
+  {
+    "sha": "4e60a01ef0ae31735bc5806910d9ef248b22de53",
+    "message": "Merge pull request #3370 from OWASP/dependabot/pip/src/scripts/pillow-11.3.0\n\nBump pillow from 11.2.1 to 11.3.0 in /src/scripts",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-02T07:26:28+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/4e60a01ef0ae31735bc5806910d9ef248b22de53"
+  },
+  {
+    "sha": "e9c5362563319c7b3fb7959809c08a8e08431453",
+    "message": "Add KDF to the glossary",
+    "author": "sydseter",
+    "committer": "sydseter",
+    "date": "2025-07-02T07:26:08+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/e9c5362563319c7b3fb7959809c08a8e08431453"
+  },
+  {
+    "sha": "53d9b2d93fa0ef2ce19aad7d4defa6a44b66cb10",
+    "message": "Removed quotes.",
+    "author": "sydseter",
+    "committer": "sydseter",
+    "date": "2025-07-02T07:23:10+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/53d9b2d93fa0ef2ce19aad7d4defa6a44b66cb10"
+  },
+  {
+    "sha": "0bd1418193e96fbb43e70a7f7ee095d04534f946",
+    "message": "Update demos/android/MASVS-CRYPTO/MASTG-DEMO-0022/MastgTest.kt\n\nCo-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>",
+    "author": "sydseter",
+    "committer": "web-flow",
+    "date": "2025-07-02T07:13:55+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/0bd1418193e96fbb43e70a7f7ee095d04534f946"
+  },
+  {
+    "sha": "10012aee737cd8599433e5b852d3b146e35fa36f",
+    "message": "Update Document/0x08c-Glossary.md\n\nCo-authored-by: Jeroen Beckers <me.githbub@dauntless.be>",
+    "author": "sydseter",
+    "committer": "web-flow",
+    "date": "2025-07-02T07:13:41+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/10012aee737cd8599433e5b852d3b146e35fa36f"
+  },
+  {
+    "sha": "35c2aec372d37c6bfb9b5b622a7eb25255e6c961",
+    "message": "Update Document/0x05d-Testing-Data-Storage.md",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-02T06:33:03+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/35c2aec372d37c6bfb9b5b622a7eb25255e6c961"
+  },
+  {
+    "sha": "65b8dfae3a38aea6e0364c186b6e8fde6d7dee46",
+    "message": "Fix typos and improve clarity in cryptography chapter",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-02T06:32:28+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/65b8dfae3a38aea6e0364c186b6e8fde6d7dee46"
+  },
+  {
+    "sha": "e3d9d8330d70b6c5ce03a227a68f1044d0f9feaf",
+    "message": "Merge branch 'master' of https://github.com/OWASP/owasp-mastg into pr/sydseter/3199",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-02T06:03:57+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/e3d9d8330d70b6c5ce03a227a68f1044d0f9feaf"
+  },
+  {
+    "sha": "dab97dafcfd73019632142067cc423beb9de67e4",
+    "message": "Apply suggestions from code review\n\nCo-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-02T05:58:46+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/dab97dafcfd73019632142067cc423beb9de67e4"
+  },
+  {
+    "sha": "6698e09e08604595cab602287ec14b15dda29a64",
+    "message": "Apply suggestions from code review\n\nCo-authored-by: Jeroen Beckers <me.githbub@dauntless.be>",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-02T05:29:04+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/6698e09e08604595cab602287ec14b15dda29a64"
+  },
+  {
+    "sha": "bbb7183a0d23bd2f68504cc449bcd776f79dcf57",
+    "message": "Apply suggestions from code review\n\nCo-authored-by: Jeroen Beckers <me.githbub@dauntless.be>",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-02T05:26:22+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/bbb7183a0d23bd2f68504cc449bcd776f79dcf57"
+  },
+  {
+    "sha": "c065faf4bf45f35612ba96c69e43131f29470c5b",
+    "message": "Bump pillow from 11.2.1 to 11.3.0 in /src/scripts\n\nBumps [pillow](https://github.com/python-pillow/Pillow) from 11.2.1 to 11.3.0.\n- [Release notes](https://github.com/python-pillow/Pillow/releases)\n- [Changelog](https://github.com/python-pillow/Pillow/blob/main/CHANGES.rst)\n- [Commits](https://github.com/python-pillow/Pillow/compare/11.2.1...11.3.0)\n\n---\nupdated-dependencies:\n- dependency-name: pillow\n  dependency-version: 11.3.0\n  dependency-type: direct:production\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-01T17:48:02+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/c065faf4bf45f35612ba96c69e43131f29470c5b"
+  },
+  {
+    "sha": "c096f9c104d838fef6c963f7418e4bf20c126839",
+    "message": "fix: use os.path.relpath for path handling in gather_metadata function",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-01T11:59:13+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/c096f9c104d838fef6c963f7418e4bf20c126839"
+  },
+  {
+    "sha": "3cc20c9dbf503ad675cd25e412908e4988a1212a",
+    "message": "refactor: replace path manipulation with os.path.basename for improved readability",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-01T11:56:06+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/3cc20c9dbf503ad675cd25e412908e4988a1212a"
+  },
+  {
+    "sha": "0a581b9dbd114337e74f66468bdb531ab4d2289a",
+    "message": "Merge pull request #3366 from OWASP/rm-IGNORE_LAST_COMMIT_DATE\n\nRemove update_git_info.py hook and related environment variable",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-01T11:37:21+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/0a581b9dbd114337e74f66468bdb531ab4d2289a"
+  },
+  {
+    "sha": "f83f73bd9a7a2364c8a833a112aeb30ea77f143d",
+    "message": "fix path and ID matching for metadata gathering and path handling in hooks",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-01T09:53:55+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/f83f73bd9a7a2364c8a833a112aeb30ea77f143d"
+  },
+  {
+    "sha": "15851f6aff798cab952325d2cdd5ac64ba730466",
+    "message": "rm CSS",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-01T09:35:55+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/15851f6aff798cab952325d2cdd5ac64ba730466"
+  },
+  {
+    "sha": "682e4677ea9e57dfae8ac7dfb3c92a67b752e911",
+    "message": "rm HTML",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-01T09:35:49+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/682e4677ea9e57dfae8ac7dfb3c92a67b752e911"
+  },
+  {
+    "sha": "0a46a2a9592ab53a5aa7826cfb81034495972040",
+    "message": "Merge pull request #3367 from OWASP/cpholguera-patch-3\n\nUpdate .gitignore to exclude references.json",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-01T09:14:50+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/0a46a2a9592ab53a5aa7826cfb81034495972040"
+  },
+  {
+    "sha": "ae3f66e3be5d512454d0227857574b3fe2a85e17",
+    "message": "Update .gitignore to exclude references.json",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-01T09:14:12+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/ae3f66e3be5d512454d0227857574b3fe2a85e17"
+  },
+  {
+    "sha": "d691d4ce743b29abecc99694b83afd1caa706377",
+    "message": "remove update_git_info.py hook and related environment variable",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-01T09:05:54+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/d691d4ce743b29abecc99694b83afd1caa706377"
+  },
+  {
+    "sha": "4703049e67d1e6501c44946b8a6d2b0f9863b64c",
+    "message": "fix demo-0059 kotlin file to be the original",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-01T06:23:52+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/4703049e67d1e6501c44946b8a6d2b0f9863b64c"
+  },
+  {
+    "sha": "8a78b1c3e1107e7da6d28bb58fc376c717fed457",
+    "message": "update demo-0059 output to be json",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-01T06:23:12+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/8a78b1c3e1107e7da6d28bb58fc376c717fed457"
+  },
+  {
+    "sha": "cbd5040c45d190ae909534da6a1b1acadf0cd4a3",
+    "message": "update demo-0058 output to be json",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-01T06:14:28+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/cbd5040c45d190ae909534da6a1b1acadf0cd4a3"
+  },
+  {
+    "sha": "ee205215bc87a749a639c99fe51f0427f59d0d91",
+    "message": "Merge pull request #3364 from OWASP/fix-demos-frida-17\n\nFix Demos for Frida 17",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-01T06:07:34+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/ee205215bc87a749a639c99fe51f0427f59d0d91"
+  },
+  {
+    "sha": "b6e070feea0f6f6330abedb62a89771c4f94fbd1",
+    "message": "fix output",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-01T06:05:39+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/b6e070feea0f6f6330abedb62a89771c4f94fbd1"
+  },
+  {
+    "sha": "dfe45f2ad8a8081d35a1cb5c004d96f28339f5aa",
+    "message": "fix: update demo-0044 frida script and output for frida 17",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-01T06:02:40+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/dfe45f2ad8a8081d35a1cb5c004d96f28339f5aa"
+  },
+  {
+    "sha": "25244c31b58f482fa6fa7566ef1cf3ef60d3a785",
+    "message": "fix: update demo-0002 frida script and output for frida 17",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-07-01T05:55:27+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/25244c31b58f482fa6fa7566ef1cf3ef60d3a785"
+  },
+  {
+    "sha": "d9b74ae2c455ef88717bdad9201e8ae7beabcaa7",
+    "message": "fix: change output file extension from .txt to .json in run.sh",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-07-01T05:36:43+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/d9b74ae2c455ef88717bdad9201e8ae7beabcaa7"
+  },
+  {
+    "sha": "1297b51276ce80cc617d74e591ab8f8ca7677ac2",
+    "message": "Merge branch 'remove_restructure_sh' of github.com:OWASP/owasp-mastg into remove_restructure_sh",
+    "author": "TheDauntless",
+    "committer": "TheDauntless",
+    "date": "2025-06-30T11:16:13+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/1297b51276ce80cc617d74e591ab8f8ca7677ac2"
+  },
+  {
+    "sha": "e0fcbe3f2433a95d7ad4424205097b22b8e9880a",
+    "message": "Restructure build pipeline",
+    "author": "TheDauntless",
+    "committer": "TheDauntless",
+    "date": "2025-06-30T11:16:05+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/e0fcbe3f2433a95d7ad4424205097b22b8e9880a"
+  },
+  {
+    "sha": "71c0e72d0f9a3f4d70c9706da3e0f5dffb78e247",
+    "message": "Update redirects",
+    "author": "TheDauntless",
+    "committer": "TheDauntless",
+    "date": "2025-06-30T11:13:50+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/71c0e72d0f9a3f4d70c9706da3e0f5dffb78e247"
+  },
+  {
+    "sha": "130d423bd9531b9d661e13350493ad9b73cf1c68",
+    "message": "troubleshoot",
+    "author": "TheDauntless",
+    "committer": "TheDauntless",
+    "date": "2025-06-30T10:42:09+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/130d423bd9531b9d661e13350493ad9b73cf1c68"
+  },
+  {
+    "sha": "7ef1869b767535e47161b418c813d1f29667aa78",
+    "message": "troubleshoot",
+    "author": "TheDauntless",
+    "committer": "TheDauntless",
+    "date": "2025-06-30T10:39:26+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/7ef1869b767535e47161b418c813d1f29667aa78"
+  },
+  {
+    "sha": "ade56f594aa07efa24912df80d94a5c05c126630",
+    "message": "troubleshoot",
+    "author": "TheDauntless",
+    "committer": "TheDauntless",
+    "date": "2025-06-30T10:37:54+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/ade56f594aa07efa24912df80d94a5c05c126630"
+  },
+  {
+    "sha": "95046819adb555fecfa536019b4e409a0d372173",
+    "message": "Refactor",
+    "author": "TheDauntless",
+    "committer": "TheDauntless",
+    "date": "2025-06-30T10:35:23+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/95046819adb555fecfa536019b4e409a0d372173"
+  },
+  {
+    "sha": "9947119da8fd46ce8c11eec9b21a88dc29e5672d",
+    "message": "Fix checklist generation",
+    "author": "TheDauntless",
+    "committer": "TheDauntless",
+    "date": "2025-06-30T10:29:32+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/9947119da8fd46ce8c11eec9b21a88dc29e5672d"
+  },
+  {
+    "sha": "003a6a17731b804555032d7e8c9ad3908e1d99cc",
+    "message": "Add combine script again",
+    "author": "TheDauntless",
+    "committer": "TheDauntless",
+    "date": "2025-06-30T10:12:10+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/003a6a17731b804555032d7e8c9ad3908e1d99cc"
+  },
+  {
+    "sha": "528abde99ed895b872eec394ad297219603a4561",
+    "message": "Merge pull request #3362 from OWASP/cpholguera-patch-3\n\nUpdate MASTG-TOOL-0031 for Frida 17 Breaking Changes",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-06-30T10:05:40+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/528abde99ed895b872eec394ad297219603a4561"
+  },
+  {
+    "sha": "55a7c609db5b52a44cd7e47347237819fa3378f6",
+    "message": "Remove python call",
+    "author": "TheDauntless",
+    "committer": "TheDauntless",
+    "date": "2025-06-30T10:05:39+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/55a7c609db5b52a44cd7e47347237819fa3378f6"
+  },
+  {
+    "sha": "ab270141c468562d78fe82badf2896c259c699e5",
+    "message": "Include plugins",
+    "author": "TheDauntless",
+    "committer": "TheDauntless",
+    "date": "2025-06-30T10:02:45+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/ab270141c468562d78fe82badf2896c259c699e5"
+  },
+  {
+    "sha": "80b35cbf1203bbb91ca7e42db1297a5a2840a910",
+    "message": "More refactoring to plugins",
+    "author": "TheDauntless",
+    "committer": "TheDauntless",
+    "date": "2025-06-30T10:02:24+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/80b35cbf1203bbb91ca7e42db1297a5a2840a910"
+  },
+  {
+    "sha": "f7f2e60687380daf3fb103420ab9c5650a46d799",
+    "message": "Update tools/generic/MASTG-TOOL-0031.md",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-06-30T10:01:37+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/f7f2e60687380daf3fb103420ab9c5650a46d799"
+  },
+  {
+    "sha": "1d395b4054110c388c2619ec8669fe166473eea0",
+    "message": "Update tools/generic/MASTG-TOOL-0031.md",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-06-30T09:59:47+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/1d395b4054110c388c2619ec8669fe166473eea0"
+  },
+  {
+    "sha": "0c8e34a844bb413da09b6d9add97fb5ebf35d2b7",
+    "message": "Apply suggestions from code review\n\nCo-authored-by: Jeroen Beckers <info@dauntless.be>",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-06-30T09:58:48+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/0c8e34a844bb413da09b6d9add97fb5ebf35d2b7"
+  },
+  {
+    "sha": "ef06871894c333f0d470600db657d8e7d592dc1a",
+    "message": "Fix typo",
+    "author": "TheDauntless",
+    "committer": "TheDauntless",
+    "date": "2025-06-30T09:25:36+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/ef06871894c333f0d470600db657d8e7d592dc1a"
+  },
+  {
+    "sha": "09e8f227c0b1461fc06ca82ff27cfb6bc485d0e6",
+    "message": "Remove restructure from workflow files",
+    "author": "TheDauntless",
+    "committer": "TheDauntless",
+    "date": "2025-06-30T09:24:09+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/09e8f227c0b1461fc06ca82ff27cfb6bc485d0e6"
+  },
+  {
+    "sha": "ede7bee6407dc3ea8b6e5fd40ab7e7414cf35297",
+    "message": "Fix Docker file",
+    "author": "TheDauntless",
+    "committer": "TheDauntless",
+    "date": "2025-06-30T09:21:04+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/ede7bee6407dc3ea8b6e5fd40ab7e7414cf35297"
+  },
+  {
+    "sha": "f21b064e2d2a5e63ef0112512e946c608ce692b4",
+    "message": "wip",
+    "author": "TheDauntless",
+    "committer": "TheDauntless",
+    "date": "2025-06-29T19:16:48+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/f21b064e2d2a5e63ef0112512e946c608ce692b4"
+  },
+  {
+    "sha": "28499365140f886ac5189e1ef54c76a1b01f4949",
+    "message": "Merge pull request #3363 from OWASP/update-MASTG-DEMO-0027\n\nUpdate MASTG-DEMO-0027 frida script to lookup flags and result",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-06-29T09:17:10+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/28499365140f886ac5189e1ef54c76a1b01f4949"
+  },
+  {
+    "sha": "a4a5afeaf4111d246df07ec15b76f7b39d989f7a",
+    "message": "rename flags to authenticators to match API",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-06-29T08:36:03+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/a4a5afeaf4111d246df07ec15b76f7b39d989f7a"
+  },
+  {
+    "sha": "24419d8d0c6af9b9b7abaf9f1d599084aa74ad0d",
+    "message": "Update frida script to lookup flags and result",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-06-29T08:28:53+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/24419d8d0c6af9b9b7abaf9f1d599084aa74ad0d"
+  },
+  {
+    "sha": "41d68dfbd304968ae449bb7a9eec60b99792d20b",
+    "message": "Update MASTG-TOOL-0031 for Frida 17 Breaking Changes",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-06-28T08:49:28+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/41d68dfbd304968ae449bb7a9eec60b99792d20b"
+  },
+  {
+    "sha": "813a3f1a01595955281d8a964e005a0e90a75eb4",
+    "message": "Update error msg",
+    "author": "TheDauntless",
+    "committer": "TheDauntless",
+    "date": "2025-06-27T09:56:12+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/813a3f1a01595955281d8a964e005a0e90a75eb4"
+  },
+  {
+    "sha": "3117b6c8320ecfa5ca51f5ce54bc87e7c4ce7c98",
+    "message": "Update documentation",
+    "author": "TheDauntless",
+    "committer": "TheDauntless",
+    "date": "2025-06-27T09:53:11+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/3117b6c8320ecfa5ca51f5ce54bc87e7c4ce7c98"
+  },
+  {
+    "sha": "ca6251ad3fd9c11cb25c2e9c74a266771f156f67",
+    "message": "feat: add maxFrames parameter to registerHook for stack trace control",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-06-27T09:42:33+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/ca6251ad3fd9c11cb25c2e9c74a266771f156f67"
+  },
+  {
+    "sha": "ec02607cb87df05a4a3428a7dc5f81fe831b3b12",
+    "message": "Remove structure_masvs/mastg",
+    "author": "TheDauntless",
+    "committer": "TheDauntless",
+    "date": "2025-06-27T09:21:20+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/ec02607cb87df05a4a3428a7dc5f81fe831b3b12"
+  },
+  {
+    "sha": "09c89d4d9d4cbe986f1ed8e9b9f9b2e370f69e8f",
+    "message": "refactor: improve formatting and add missing semicolons in registerHook",
+    "author": "cpholguera",
+    "committer": "cpholguera",
+    "date": "2025-06-27T09:03:39+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/09c89d4d9d4cbe986f1ed8e9b9f9b2e370f69e8f"
+  },
+  {
+    "sha": "652453a9e839e01006b59608583223fb6a2480bf",
+    "message": "Add restructure hook",
+    "author": "TheDauntless",
+    "committer": "TheDauntless",
+    "date": "2025-06-27T08:13:37+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/652453a9e839e01006b59608583223fb6a2480bf"
+  },
+  {
+    "sha": "d14290c9ceee22d97696ef26bddad10dd933c62c",
+    "message": "Add hok",
+    "author": "TheDauntless",
+    "committer": "TheDauntless",
+    "date": "2025-06-27T07:49:17+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/d14290c9ceee22d97696ef26bddad10dd933c62c"
+  },
+  {
+    "sha": "81cf1454dfdf0b850cb36a9aee0c7ee96dab97d3",
+    "message": "Merge pull request #3360 from OWASP/Move-last-edited\n\nMove Last Updated to bottom right",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-06-27T05:09:41+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/81cf1454dfdf0b850cb36a9aee0c7ee96dab97d3"
+  },
+  {
+    "sha": "10e8ad393a11997144bdd39a5c8fd4672471f27a",
+    "message": "Move last edited to bottom right",
+    "author": null,
+    "committer": null,
+    "date": "2025-06-26T22:15:50+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/10e8ad393a11997144bdd39a5c8fd4672471f27a"
+  },
+  {
+    "sha": "19467086c51197eda34b248005db02a87c47ba6a",
+    "message": "changed demo to be compatible with the MAS Android base app from the repository.",
+    "author": "bernhste",
+    "committer": "bernhste",
+    "date": "2025-06-26T19:34:27+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/19467086c51197eda34b248005db02a87c47ba6a"
+  },
+  {
+    "sha": "85f8a207c291261c68e899787f59f751e605cf9b",
+    "message": "Merge pull request #3346 from OWASP/static_analysis\n\nUpdate MASTG-TECH-0017, MASTG-TECH-0023 and MASTG-TOOL-0018",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-06-26T16:00:39+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/85f8a207c291261c68e899787f59f751e605cf9b"
+  },
+  {
+    "sha": "8b75a3b6f8086ec298aa930614b22010a788a76b",
+    "message": "Update tools/android/MASTG-TOOL-0018.md",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-06-26T15:56:38+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/8b75a3b6f8086ec298aa930614b22010a788a76b"
+  },
+  {
+    "sha": "4120adc89959dc50d5137d7200790911e47b0185",
+    "message": "Added DEMO-0059",
+    "author": "bernhste",
+    "committer": "bernhste",
+    "date": "2025-06-26T15:55:23+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/4120adc89959dc50d5137d7200790911e47b0185"
+  },
+  {
+    "sha": "8a0034c710e18965e86ffbb4df48a99709335899",
+    "message": "Merge pull request #3354 from OWASP/remove_cydia\n\nDeprecate MASTG-TOOL-0046 (Cycript), MASTG-TOOL-0047 (Cydia), MASTG-TOOL-0023 (RootCloak) and Add MASTG-TOOL-0142 (Choicy), MASTG-TOOL-0141 (IOSSecuritySuite), MASTG-TOOL-0139 (ElleKit), MASTG-TOOL-0138 (ipainstaller), MASTG-TOOL-0137 (GlobalWebInspect), MASTG-TOOL-0140 (frida-multiple-unpinning)",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-06-26T15:53:51+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/8a0034c710e18965e86ffbb4df48a99709335899"
+  },
+  {
+    "sha": "66fc100ce2d23c5a39805dd08dc42ddcc4252bb4",
+    "message": "Update techniques/ios/MASTG-TECH-0139.md",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-06-26T15:47:29+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/66fc100ce2d23c5a39805dd08dc42ddcc4252bb4"
+  },
+  {
+    "sha": "14db321ce29d251770ef1c90c9df98090ef5bed3",
+    "message": "Update techniques/ios/MASTG-TECH-0139.md\n\nCo-authored-by: Carlos Holguera <perezholguera@gmail.com>",
+    "author": "TheDauntless",
+    "committer": "web-flow",
+    "date": "2025-06-26T14:17:42+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/14db321ce29d251770ef1c90c9df98090ef5bed3"
+  },
+  {
+    "sha": "a35835e5797e45b374a46b61b8cc67c3c181d5c3",
+    "message": "Update techniques/ios/MASTG-TECH-0139.md\n\nCo-authored-by: Carlos Holguera <perezholguera@gmail.com>",
+    "author": "TheDauntless",
+    "committer": "web-flow",
+    "date": "2025-06-26T14:17:34+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/a35835e5797e45b374a46b61b8cc67c3c181d5c3"
+  },
+  {
+    "sha": "91c0dc10624bc99a5becd97de9fa49ce2092f9d2",
+    "message": "Update Document/0x06h-Testing-Platform-Interaction.md\n\nCo-authored-by: Carlos Holguera <perezholguera@gmail.com>",
+    "author": "TheDauntless",
+    "committer": "web-flow",
+    "date": "2025-06-26T14:15:20+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/91c0dc10624bc99a5becd97de9fa49ce2092f9d2"
+  },
+  {
+    "sha": "935a9b219f3a4c834cce6e682a9c92aede14d274",
+    "message": "Merge branch 'master' into static_analysis",
+    "author": "TheDauntless",
+    "committer": "web-flow",
+    "date": "2025-06-26T14:12:43+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/935a9b219f3a4c834cce6e682a9c92aede14d274"
+  },
+  {
+    "sha": "807259aae0558d4eba4b81a66070c7f5b75b3fea",
+    "message": "Update feedback",
+    "author": "TheDauntless",
+    "committer": "TheDauntless",
+    "date": "2025-06-26T14:07:00+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/807259aae0558d4eba4b81a66070c7f5b75b3fea"
+  },
+  {
+    "sha": "2acc017cd6ee1f7b4ae9e1022c930d101178833b",
+    "message": "added previously removed output.txt",
+    "author": "bernhste",
+    "committer": "bernhste",
+    "date": "2025-06-26T13:50:32+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/2acc017cd6ee1f7b4ae9e1022c930d101178833b"
+  },
+  {
+    "sha": "246fdf92ddd4552efbc15efcaa3788d8642af8fb",
+    "message": "clean up after frida.re run, clearer description in DEMO code",
+    "author": "bernhste",
+    "committer": "bernhste",
+    "date": "2025-06-26T13:49:31+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/246fdf92ddd4552efbc15efcaa3788d8642af8fb"
+  },
+  {
+    "sha": "4d1d2b07518aea25050002e2c8e638a96eecf58b",
+    "message": "added frida.re base script and DEMO-0058 which uses this script",
+    "author": "bernhste",
+    "committer": "bernhste",
+    "date": "2025-06-26T13:24:12+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/4d1d2b07518aea25050002e2c8e638a96eecf58b"
+  },
+  {
+    "sha": "40112e7d14a91cd9b05e6ebdbfb3b6f49cdd6b6c",
+    "message": "Split webview into technique",
+    "author": "TheDauntless",
+    "committer": "TheDauntless",
+    "date": "2025-06-25T06:08:02+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/40112e7d14a91cd9b05e6ebdbfb3b6f49cdd6b6c"
+  },
+  {
+    "sha": "c9ff5bb12eb395ecb8cad674ec7cf73f8604d953",
+    "message": "Merge branch 'remove_cydia' of github.com:OWASP/owasp-mastg into remove_cydia",
+    "author": "TheDauntless",
+    "committer": "TheDauntless",
+    "date": "2025-06-24T12:18:45+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/c9ff5bb12eb395ecb8cad674ec7cf73f8604d953"
+  },
+  {
+    "sha": "766f3e3814b79c5ffb59595ebee4297356bb4653",
+    "message": "Cycript",
+    "author": "TheDauntless",
+    "committer": "TheDauntless",
+    "date": "2025-06-24T12:18:35+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/766f3e3814b79c5ffb59595ebee4297356bb4653"
+  },
+  {
+    "sha": "8a6efadf0b53dde56a6b68f19f9fd0aa46e9c1d2",
+    "message": "Apply suggestions from code review\n\nCo-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-06-24T12:03:13+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/8a6efadf0b53dde56a6b68f19f9fd0aa46e9c1d2"
+  },
+  {
+    "sha": "e6180eeec802c6428e46eba2826891bab8ad4a0b",
+    "message": "Update tools/ios/MASTG-TOOL-0047.md",
+    "author": "cpholguera",
+    "committer": "web-flow",
+    "date": "2025-06-24T09:04:11+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/e6180eeec802c6428e46eba2826891bab8ad4a0b"
+  },
+  {
+    "sha": "59770b780f9945798e621fce8cf5f75d9b61fba6",
+    "message": "Update docs/hooks/maswe-beta-banner.py\n\nCo-authored-by: Carlos Holguera <perezholguera@gmail.com>",
+    "author": "TheDauntless",
+    "committer": "web-flow",
+    "date": "2025-06-24T09:01:36+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/59770b780f9945798e621fce8cf5f75d9b61fba6"
+  },
+  {
+    "sha": "d960baa49dee2b1e178ca96f3f8640da2ec346ba",
+    "message": "Update tools/ios/MASTG-TOOL-0039.md\n\nCo-authored-by: Carlos Holguera <perezholguera@gmail.com>",
+    "author": "TheDauntless",
+    "committer": "web-flow",
+    "date": "2025-06-24T09:01:12+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/d960baa49dee2b1e178ca96f3f8640da2ec346ba"
+  },
+  {
+    "sha": "908d03d24035d059910a055395e7d83ec4363dc2",
+    "message": "Update techniques/android/MASTG-TECH-0017.md\n\nCo-authored-by: Carlos Holguera <perezholguera@gmail.com>",
+    "author": "TheDauntless",
+    "committer": "web-flow",
+    "date": "2025-06-24T08:55:28+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/908d03d24035d059910a055395e7d83ec4363dc2"
+  },
+  {
+    "sha": "747eae957ca73f90a4fd99a2767c056bfe4b8727",
+    "message": "Update techniques/android/MASTG-TECH-0017.md\n\nCo-authored-by: Carlos Holguera <perezholguera@gmail.com>",
+    "author": "TheDauntless",
+    "committer": "web-flow",
+    "date": "2025-06-24T08:54:56+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/747eae957ca73f90a4fd99a2767c056bfe4b8727"
+  },
+  {
+    "sha": "3fa05259771c42264a8da1b3ae2668d1c90e6896",
+    "message": "typo",
+    "author": "TheDauntless",
+    "committer": "TheDauntless",
+    "date": "2025-06-24T08:33:51+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/3fa05259771c42264a8da1b3ae2668d1c90e6896"
+  },
+  {
+    "sha": "7daae7eebc0fe6f400687dbc48624da50884674c",
+    "message": "Fix linting",
+    "author": "TheDauntless",
+    "committer": "TheDauntless",
+    "date": "2025-06-24T08:32:13+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/7daae7eebc0fe6f400687dbc48624da50884674c"
+  },
+  {
+    "sha": "a910955a80f472a5d7b580553658a7b907a57278",
+    "message": "Implement feedback",
+    "author": "TheDauntless",
+    "committer": "TheDauntless",
+    "date": "2025-06-24T08:26:34+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/a910955a80f472a5d7b580553658a7b907a57278"
+  },
+  {
+    "sha": "75ab7b909b76096e50326a1f03c4b07cf0a6392e",
+    "message": "Merge master",
+    "author": "TheDauntless",
+    "committer": "TheDauntless",
+    "date": "2025-06-24T08:09:56+00:00",
+    "url": "https://github.com/OWASP/mastg/commit/75ab7b909b76096e50326a1f03c4b07cf0a6392e"
+  }
+]

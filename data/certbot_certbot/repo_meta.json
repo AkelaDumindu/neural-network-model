@@ -1,0 +1,11 @@
+{
+  "full_name": "certbot/certbot",
+  "description": "Certbot is EFF's tool to obtain certs from Let's Encrypt and (optionally) auto-enable HTTPS on your server.  It can also act as a client for any other CA that uses the ACME protocol.",
+  "language": "Python",
+  "created_at": "2014-11-12T02:52:20+00:00",
+  "updated_at": "2025-10-22T03:00:14+00:00",
+  "stargazers": 32542,
+  "forks": 3465,
+  "url": "https://github.com/certbot/certbot",
+  "organization": "certbot"
+}

@@ -1,0 +1,450 @@
+[
+  {
+    "sha": "dcba3cb2e2827b402d2701e7e1c7d9fed8a20ef1",
+    "message": "import packaging to be compatible with setuptools==70.0.0 (#449)\n\n* import packaging to be compatible with setuptools==70.0.0\r\n\r\n* importing the version module\r\n\r\n---------\r\n\r\nCo-authored-by: Jamie <Jamie@Alexandras-MacBook-Pro.local>\r\nCo-authored-by: Jong Wook Kim <jongwook@nyu.edu>",
+    "author": "JamieMartin",
+    "committer": "web-flow",
+    "date": "2024-06-04T19:47:22+00:00",
+    "url": "https://github.com/openai/CLIP/commit/dcba3cb2e2827b402d2701e7e1c7d9fed8a20ef1"
+  },
+  {
+    "sha": "a1d071733d7111c9c014f024669f959182114e33",
+    "message": "Fix torch._C.Node attribute access (#372)\n\nAttribute access with subscripting would previously work\r\ndue to patching in https://github.com/pytorch/pytorch/pull/82511\r\nbut this has been removed.\r\n\r\nThis commit uses the fix proposed in https://github.com/pytorch/pytorch/pull/82628\r\nto define a helper method to call the appropriate access method.",
+    "author": "jamt9000",
+    "committer": "web-flow",
+    "date": "2023-07-08T09:26:30+00:00",
+    "url": "https://github.com/openai/CLIP/commit/a1d071733d7111c9c014f024669f959182114e33"
+  },
+  {
+    "sha": "a9b1bf5920416aaeaec965c25dd9e8f98c864f16",
+    "message": "Update README.md (#326)",
+    "author": "jongwook",
+    "committer": "web-flow",
+    "date": "2023-02-20T19:49:43+00:00",
+    "url": "https://github.com/openai/CLIP/commit/a9b1bf5920416aaeaec965c25dd9e8f98c864f16"
+  },
+  {
+    "sha": "3702849800aa56e2223035bccd1c6ef91c704ca8",
+    "message": "np.float is removed in numpy 1.24 (#315)",
+    "author": "harrywang",
+    "committer": "web-flow",
+    "date": "2023-01-20T19:31:18+00:00",
+    "url": "https://github.com/openai/CLIP/commit/3702849800aa56e2223035bccd1c6ef91c704ca8"
+  },
+  {
+    "sha": "d50d76daa670286dd6cacf3bcd80b5e4823fc8e1",
+    "message": "Removed another unused f-string (#276)",
+    "author": "sarveshwar-s",
+    "committer": "web-flow",
+    "date": "2022-07-27T19:42:37+00:00",
+    "url": "https://github.com/openai/CLIP/commit/d50d76daa670286dd6cacf3bcd80b5e4823fc8e1"
+  },
+  {
+    "sha": "c5478aac7b9e007a2659d36b57ebe148849e542a",
+    "message": "Removed unused f-string (#273)",
+    "author": "sarveshwar-s",
+    "committer": "web-flow",
+    "date": "2022-07-27T07:30:08+00:00",
+    "url": "https://github.com/openai/CLIP/commit/c5478aac7b9e007a2659d36b57ebe148849e542a"
+  },
+  {
+    "sha": "f69a9bc217f6df9213628848b3f9b0b6fc542401",
+    "message": "Remove inefficient computation from `AttentionPool2d` Module (#271)\n\n* fix inefficient attention computation\r\n\r\n* remove erroneous formatting\r\n\r\n* simplified flatten\r\n\r\nCo-authored-by: Jong Wook Kim <jongwook@nyu.edu>",
+    "author": "jenkspt",
+    "committer": "web-flow",
+    "date": "2022-07-21T20:04:35+00:00",
+    "url": "https://github.com/openai/CLIP/commit/f69a9bc217f6df9213628848b3f9b0b6fc542401"
+  },
+  {
+    "sha": "4d120f3ec35b30bd0f992f5d8af2d793aad98d2a",
+    "message": "Add PyTorch Hub configuration file (#259)",
+    "author": "johnsutor",
+    "committer": "web-flow",
+    "date": "2022-07-14T12:40:02+00:00",
+    "url": "https://github.com/openai/CLIP/commit/4d120f3ec35b30bd0f992f5d8af2d793aad98d2a"
+  },
+  {
+    "sha": "b46f5ac7587d2e1862f8b7b1573179d80dcdd620",
+    "message": "Don't reuse nn.ReLU modules (#239)",
+    "author": "ProGamerGov",
+    "committer": "web-flow",
+    "date": "2022-05-01T21:31:46+00:00",
+    "url": "https://github.com/openai/CLIP/commit/b46f5ac7587d2e1862f8b7b1573179d80dcdd620"
+  },
+  {
+    "sha": "b4ae44927b78d0093b556e3ce43cbdcff422017a",
+    "message": "ViT-L/14@336px (#234)",
+    "author": "jongwook",
+    "committer": "web-flow",
+    "date": "2022-04-21T23:45:46+00:00",
+    "url": "https://github.com/openai/CLIP/commit/b4ae44927b78d0093b556e3ce43cbdcff422017a"
+  },
+  {
+    "sha": "e58d49454c92986a1d2a6a48add2333bbfbeaf51",
+    "message": "use pkg_resources for PyTorch version checks in notebooks (#191)\n\n* use pkg_resources for PyTorch version checks in notebooks\r\n\r\n* remove version checking in notebook code cell\r\n\r\nCo-authored-by: Jong Wook Kim <jongwook@nyu.edu>",
+    "author": "neverix",
+    "committer": "web-flow",
+    "date": "2022-04-10T21:08:16+00:00",
+    "url": "https://github.com/openai/CLIP/commit/e58d49454c92986a1d2a6a48add2333bbfbeaf51"
+  },
+  {
+    "sha": "3482bb6ed319f70542094d1ed224c0db0b88c3a5",
+    "message": "fix utf8 username on windows (#227)",
+    "author": "liuxingbaoyu",
+    "committer": "web-flow",
+    "date": "2022-04-10T21:07:46+00:00",
+    "url": "https://github.com/openai/CLIP/commit/3482bb6ed319f70542094d1ed224c0db0b88c3a5"
+  },
+  {
+    "sha": "c0065a27ad170a67d9572f693292b594982ab9b2",
+    "message": "Update README.md",
+    "author": "jongwook",
+    "committer": "web-flow",
+    "date": "2022-04-10T20:39:41+00:00",
+    "url": "https://github.com/openai/CLIP/commit/c0065a27ad170a67d9572f693292b594982ab9b2"
+  },
+  {
+    "sha": "7ef63f265bc1d167c19088f3272259fc69014308",
+    "message": "Patch clip model for ONNX compatibility (#219)\n\n* Patch clip model for ONNX compatibility\r\n\r\nChanges to use INT32 for tokenization, since ONNX doesn't yet support ArgMax(INT64)\r\nUse explicit dimension for norm\r\n\r\n* Add compatibility fix for torch 1.7",
+    "author": "chajath",
+    "committer": "web-flow",
+    "date": "2022-04-10T20:35:32+00:00",
+    "url": "https://github.com/openai/CLIP/commit/7ef63f265bc1d167c19088f3272259fc69014308"
+  },
+  {
+    "sha": "40f5484c1c74edd83cb9cf687c6ab92b28d8b656",
+    "message": "update torch versions in workflow",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2022-01-26T01:23:09+00:00",
+    "url": "https://github.com/openai/CLIP/commit/40f5484c1c74edd83cb9cf687c6ab92b28d8b656"
+  },
+  {
+    "sha": "67fc250eb6aa84ef9ad19a020e3f8eb4e698feb4",
+    "message": "add RN50x64 and ViT-L/14 models",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2022-01-26T01:04:00+00:00",
+    "url": "https://github.com/openai/CLIP/commit/67fc250eb6aa84ef9ad19a020e3f8eb4e698feb4"
+  },
+  {
+    "sha": "573315e83f07b53a61ff5098757e8fc885f1703e",
+    "message": "use `pkg_resources` for PyTorch version comparison (#176)\n\nuse `pkg_resources` from `setuptools` to parse version strings, it is required by Pytorch >= 0.4.1 anyway",
+    "author": "jiahuei",
+    "committer": "web-flow",
+    "date": "2021-11-09T06:57:26+00:00",
+    "url": "https://github.com/openai/CLIP/commit/573315e83f07b53a61ff5098757e8fc885f1703e"
+  },
+  {
+    "sha": "1a8b4b28997910a35757e1cd55b8ce3d26e44d3c",
+    "message": "Fix PyTorch version check for nightly builds (#173)",
+    "author": "jiahuei",
+    "committer": "web-flow",
+    "date": "2021-11-05T05:17:26+00:00",
+    "url": "https://github.com/openai/CLIP/commit/1a8b4b28997910a35757e1cd55b8ce3d26e44d3c"
+  },
+  {
+    "sha": "2867559c5fe0b02a2d3167aeacd333b3c4276847",
+    "message": "Fix PyTorch version check (#160)\n\n* Fix PyTorch version check\r\n\r\n* Fix suggestion\r\n\r\nCo-authored-by: Jong Wook Kim <jongwook@openai.com>",
+    "author": "bryant1410",
+    "committer": "web-flow",
+    "date": "2021-11-04T21:32:10+00:00",
+    "url": "https://github.com/openai/CLIP/commit/2867559c5fe0b02a2d3167aeacd333b3c4276847"
+  },
+  {
+    "sha": "c7ba4f390785bf19620f685f96b215563ba00e35",
+    "message": "Add 1.10.0 in tests",
+    "author": "jongwook",
+    "committer": "web-flow",
+    "date": "2021-11-04T21:20:40+00:00",
+    "url": "https://github.com/openai/CLIP/commit/c7ba4f390785bf19620f685f96b215563ba00e35"
+  },
+  {
+    "sha": "e184f608c5d5e58165682f7c332c3a8b4c1545f2",
+    "message": "Full list of Kinetics700 (Fix #158)",
+    "author": "jongwook",
+    "committer": "web-flow",
+    "date": "2021-10-19T05:40:06+00:00",
+    "url": "https://github.com/openai/CLIP/commit/e184f608c5d5e58165682f7c332c3a8b4c1545f2"
+  },
+  {
+    "sha": "04f4dc2ca1ed0acc9893bd1a3b526a7e02c4bb10",
+    "message": "fix prompts format",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2021-09-24T04:57:32+00:00",
+    "url": "https://github.com/openai/CLIP/commit/04f4dc2ca1ed0acc9893bd1a3b526a7e02c4bb10"
+  },
+  {
+    "sha": "4496d72f25565ab2aadd771c18aacda0d44fb3dd",
+    "message": "fix eurosat templates",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2021-09-24T03:21:49+00:00",
+    "url": "https://github.com/openai/CLIP/commit/4496d72f25565ab2aadd771c18aacda0d44fb3dd"
+  },
+  {
+    "sha": "7df882c55542c81d154eba5be0e41c00d3108e68",
+    "message": "add prompt data",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2021-09-24T03:06:39+00:00",
+    "url": "https://github.com/openai/CLIP/commit/7df882c55542c81d154eba5be0e41c00d3108e68"
+  },
+  {
+    "sha": "efe8cbbdf3e594999706558de021de55e04cab5f",
+    "message": "added Country211 and Rendered SST2 dataset info",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2021-09-24T01:56:48+00:00",
+    "url": "https://github.com/openai/CLIP/commit/efe8cbbdf3e594999706558de021de55e04cab5f"
+  },
+  {
+    "sha": "c13005fd422b20dcd11774e9fff46370887218e4",
+    "message": "In Compose, replace lambda function with named function (#151)\n\nThis prevents the following error on Windows (when using\r\na multi-process DataLoader, for example):\r\n\r\nAttributeError: Can't pickle local object '_transform.<locals>.<lambda>'",
+    "author": "janluke",
+    "committer": "web-flow",
+    "date": "2021-09-24T01:42:20+00:00",
+    "url": "https://github.com/openai/CLIP/commit/c13005fd422b20dcd11774e9fff46370887218e4"
+  },
+  {
+    "sha": "3b473b0e682c091a9e53623eebc1ca1657385717",
+    "message": "Reduce half of similarity muls after encoding (#140)\n\n(cAB)^T = c B^T A^T\r\nSaves half of the similarity products in the CLIP model.py after the visual/text encoding stages",
+    "author": "or-toledano",
+    "committer": "web-flow",
+    "date": "2021-08-29T09:15:03+00:00",
+    "url": "https://github.com/openai/CLIP/commit/3b473b0e682c091a9e53623eebc1ca1657385717"
+  },
+  {
+    "sha": "539cdcbd488bdc1fb29192c2355e1295657aee49",
+    "message": "launch tests on push and PR to main (#145)",
+    "author": "jongwook",
+    "committer": "web-flow",
+    "date": "2021-08-29T09:08:37+00:00",
+    "url": "https://github.com/openai/CLIP/commit/539cdcbd488bdc1fb29192c2355e1295657aee49"
+  },
+  {
+    "sha": "fa56f2525191a013533338f137aab59ac36d8c26",
+    "message": "add test.yml (#139)",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2021-08-12T10:24:27+00:00",
+    "url": "https://github.com/openai/CLIP/commit/fa56f2525191a013533338f137aab59ac36d8c26"
+  },
+  {
+    "sha": "fcab8b6eb92af684e7ff0a904464be7b99b49b88",
+    "message": "Update Prompt_Engineering_for_ImageNet.ipynb (#137)\n\n* Can specify root directory when loading model\r\n\r\n* specifying download_root instead\r\n\r\n* Update Prompt_Engineering_for_ImageNet.ipynb\r\n\r\nFix bug caused by changing default to jit=False with handling the case jit=True as well\r\n\r\n* Reduce size of diff\r\n\r\n* Reduce size of diff #2\r\n\r\n* Reduce size of diff #3\r\n\r\n* updated Interacting_with_CLIP.ipynb\r\n\r\n* update Prompt_Engineering_for_ImageNet.ipynb\r\n\r\nCo-authored-by: kcosta42 <kcosta@student.42.fr>\r\nCo-authored-by: Jong Wook Kim <jongwook@openai.com>",
+    "author": "or-toledano",
+    "committer": "web-flow",
+    "date": "2021-08-09T08:29:38+00:00",
+    "url": "https://github.com/openai/CLIP/commit/fcab8b6eb92af684e7ff0a904464be7b99b49b88"
+  },
+  {
+    "sha": "22fde59cbe493282dd40a5337f9458003e1c224b",
+    "message": "Can specify root directory when loading model (#136)\n\n* Can specify root directory when loading model\r\n\r\n* specifying download_root instead\r\n\r\nCo-authored-by: Jong Wook Kim <jongwook@openai.com>",
+    "author": "kcosta42",
+    "committer": "web-flow",
+    "date": "2021-08-09T06:43:22+00:00",
+    "url": "https://github.com/openai/CLIP/commit/22fde59cbe493282dd40a5337f9458003e1c224b"
+  },
+  {
+    "sha": "ff339871f3f6d975ec1aa449baae74339e992a40",
+    "message": "Use tqdm with 1024 instead of 1000 unit scale (#131)",
+    "author": "bryant1410",
+    "committer": "web-flow",
+    "date": "2021-08-09T06:20:38+00:00",
+    "url": "https://github.com/openai/CLIP/commit/ff339871f3f6d975ec1aa449baae74339e992a40"
+  },
+  {
+    "sha": "8cad3a736a833bc4c9b4dd34ef12b52ec0e68856",
+    "message": "Update README.md",
+    "author": "jongwook",
+    "committer": "web-flow",
+    "date": "2021-07-20T11:02:06+00:00",
+    "url": "https://github.com/openai/CLIP/commit/8cad3a736a833bc4c9b4dd34ef12b52ec0e68856"
+  },
+  {
+    "sha": "dff9d15305e92141462bd1aec8479994ab91f16a",
+    "message": "add ViT-B/16 and RN50x16 models",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2021-07-19T11:46:29+00:00",
+    "url": "https://github.com/openai/CLIP/commit/dff9d15305e92141462bd1aec8479994ab91f16a"
+  },
+  {
+    "sha": "ea41722f9fe6bb81189f41ab6c306e77e930c2af",
+    "message": "Rename VisualTransformer -> VisionTransformer (#97)\n\nFixes #94",
+    "author": "haofanwang",
+    "committer": "web-flow",
+    "date": "2021-07-19T03:41:49+00:00",
+    "url": "https://github.com/openai/CLIP/commit/ea41722f9fe6bb81189f41ab6c306e77e930c2af"
+  },
+  {
+    "sha": "504cf9e49102691b2f6be3941722a8ca1d65ef94",
+    "message": "test fix",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2021-07-19T03:28:30+00:00",
+    "url": "https://github.com/openai/CLIP/commit/504cf9e49102691b2f6be3941722a8ca1d65ef94"
+  },
+  {
+    "sha": "a2737ac2644f46bb0a9785e4ddd3ad61aec3d468",
+    "message": "Add truncate option to tokenize (#126)\n\n* Add truncate_text option to tokenize\r\n\r\nThis makes it possible to run tokenize on texts that are longer than the number of tokens\r\nthat fit the context length without having to try to guess how to cut in number of \r\ncharacters beforehand\r\n\r\n* add doc, rename to just \"truncate\", use eot_token\r\n\r\nCo-authored-by: Jong Wook Kim <jongwook@openai.com>",
+    "author": "rom1504",
+    "committer": "web-flow",
+    "date": "2021-07-19T03:17:40+00:00",
+    "url": "https://github.com/openai/CLIP/commit/a2737ac2644f46bb0a9785e4ddd3ad61aec3d468"
+  },
+  {
+    "sha": "db20393f4affd4158528bd868478e516ebed0944",
+    "message": "Using non-JIT by default; compat fix with 1.8+",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2021-07-19T01:45:21+00:00",
+    "url": "https://github.com/openai/CLIP/commit/db20393f4affd4158528bd868478e516ebed0944"
+  },
+  {
+    "sha": "cfcffb90e69f37bf2ff1e988237a0fbe41f33c04",
+    "message": "add YFCC100M subset information\n\n(#50)",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2021-04-11T09:29:52+00:00",
+    "url": "https://github.com/openai/CLIP/commit/cfcffb90e69f37bf2ff1e988237a0fbe41f33c04"
+  },
+  {
+    "sha": "8a665a683d791ed3491fedadcb3c91878f9eb78d",
+    "message": "fixed model loading issue (#66)",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2021-03-23T07:05:17+00:00",
+    "url": "https://github.com/openai/CLIP/commit/8a665a683d791ed3491fedadcb3c91878f9eb78d"
+  },
+  {
+    "sha": "290ac5cb1558745e56ea8cbcfcf8a9b8ba37182c",
+    "message": "Correctly initializing the logit scale parameter\n\nadding numpy import",
+    "author": "jongwook",
+    "committer": "web-flow",
+    "date": "2021-03-23T02:09:57+00:00",
+    "url": "https://github.com/openai/CLIP/commit/290ac5cb1558745e56ea8cbcfcf8a9b8ba37182c"
+  },
+  {
+    "sha": "43c953e23150ee1734ce8ca644dc93cfce3bd478",
+    "message": "Correctly initializing the logit scale parameter\n\ncf. #46",
+    "author": "jongwook",
+    "committer": "web-flow",
+    "date": "2021-03-22T22:07:08+00:00",
+    "url": "https://github.com/openai/CLIP/commit/43c953e23150ee1734ce8ca644dc93cfce3bd478"
+  },
+  {
+    "sha": "beba48f35392a73c6c47ae67ddffced81ad1916d",
+    "message": "Update models URIs in notebook (#52)",
+    "author": "syvb",
+    "committer": "web-flow",
+    "date": "2021-03-08T02:58:54+00:00",
+    "url": "https://github.com/openai/CLIP/commit/beba48f35392a73c6c47ae67ddffced81ad1916d"
+  },
+  {
+    "sha": "fd6c1443c2810c207fc6ea0cea10db6abf86e25d",
+    "message": "add RN101 and RN50x4; update paper URL and model card",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2021-03-04T17:30:39+00:00",
+    "url": "https://github.com/openai/CLIP/commit/fd6c1443c2810c207fc6ea0cea10db6abf86e25d"
+  },
+  {
+    "sha": "4c0275784d6d9da97ca1f47eaaee31de1867da91",
+    "message": "Load model from path (#41)\n\n* Load model from path\r\n\r\n* showing download progress in \"MiB\"\r\n\r\n* clip.load() now can take a file path\r\n\r\nCo-authored-by: Jong Wook Kim <jongwook@openai.com>",
+    "author": "sebastianberns",
+    "committer": "web-flow",
+    "date": "2021-02-16T11:19:42+00:00",
+    "url": "https://github.com/openai/CLIP/commit/4c0275784d6d9da97ca1f47eaaee31de1867da91"
+  },
+  {
+    "sha": "8f6deb52a1a8c2a20b60cf4ae8880fa2cfbc0f9c",
+    "message": "showing download progress in \"MiB\"",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2021-02-16T03:00:33+00:00",
+    "url": "https://github.com/openai/CLIP/commit/8f6deb52a1a8c2a20b60cf4ae8880fa2cfbc0f9c"
+  },
+  {
+    "sha": "e5347713f46ab8121aa81e610a68ea1d263b91b7",
+    "message": "add prompt engineering notebook",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2021-01-30T07:49:32+00:00",
+    "url": "https://github.com/openai/CLIP/commit/e5347713f46ab8121aa81e610a68ea1d263b91b7"
+  },
+  {
+    "sha": "d1cf43d17e10ed2e5553e41def6f2748ec389dec",
+    "message": "using compatible version specifier in requirements.txt",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2021-01-29T21:33:56+00:00",
+    "url": "https://github.com/openai/CLIP/commit/d1cf43d17e10ed2e5553e41def6f2748ec389dec"
+  },
+  {
+    "sha": "c42a8e3c9ef848b9afd08aa7eca543107a7a47e4",
+    "message": "added parameter initialization (fixes #15)",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2021-01-29T18:26:10+00:00",
+    "url": "https://github.com/openai/CLIP/commit/c42a8e3c9ef848b9afd08aa7eca543107a7a47e4"
+  },
+  {
+    "sha": "4a443c18a49cd06fb5fc9da2897018c5decc8b4f",
+    "message": "updated README.md to include pip install command",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2021-01-29T18:09:59+00:00",
+    "url": "https://github.com/openai/CLIP/commit/4a443c18a49cd06fb5fc9da2897018c5decc8b4f"
+  },
+  {
+    "sha": "3bee28119e6b28e75b82b811b87b56935314e6a5",
+    "message": "Make the repo installable as a package (#26)",
+    "author": "boba-and-beer",
+    "committer": "web-flow",
+    "date": "2021-01-29T18:05:01+00:00",
+    "url": "https://github.com/openai/CLIP/commit/3bee28119e6b28e75b82b811b87b56935314e6a5"
+  },
+  {
+    "sha": "578a1d3e2e8840ec7b9e825797780e44d904a669",
+    "message": "moved the notebook to subfolder",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2021-01-29T15:22:03+00:00",
+    "url": "https://github.com/openai/CLIP/commit/578a1d3e2e8840ec7b9e825797780e44d904a669"
+  },
+  {
+    "sha": "6bc0bd88737ac3b28a5b3288fdd13b7a6cd94b22",
+    "message": "added RN50 checkpoint and non-JIT model implementation",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2021-01-12T23:35:50+00:00",
+    "url": "https://github.com/openai/CLIP/commit/6bc0bd88737ac3b28a5b3288fdd13b7a6cd94b22"
+  },
+  {
+    "sha": "ebd0e35aac063855694a1e6d2f6b2181acb7af0b",
+    "message": "correctly tokenizing SOT/EOT tokens (fixes #8)",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2021-01-08T17:55:09+00:00",
+    "url": "https://github.com/openai/CLIP/commit/ebd0e35aac063855694a1e6d2f6b2181acb7af0b"
+  },
+  {
+    "sha": "c89e0c16de96ad24dca82f77de244317613cd679",
+    "message": "Update the paper URL",
+    "author": "jongwook",
+    "committer": "web-flow",
+    "date": "2021-01-06T19:38:27+00:00",
+    "url": "https://github.com/openai/CLIP/commit/c89e0c16de96ad24dca82f77de244317613cd679"
+  },
+  {
+    "sha": "b1c4b6be5871f1b94359ba55901627f29ecc9ae9",
+    "message": "initial commit",
+    "author": "jongwook",
+    "committer": "jongwook",
+    "date": "2020-12-17T16:55:12+00:00",
+    "url": "https://github.com/openai/CLIP/commit/b1c4b6be5871f1b94359ba55901627f29ecc9ae9"
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "full_name": "openai/CLIP",
+  "description": "CLIP (Contrastive Language-Image Pretraining),  Predict the most relevant text snippet given an image",
+  "language": "Jupyter Notebook",
+  "created_at": "2020-12-16T11:24:42+00:00",
+  "updated_at": "2025-10-23T00:55:21+00:00",
+  "stargazers": 31181,
+  "forks": 3799,
+  "url": "https://github.com/openai/CLIP",
+  "organization": "openai"
+}

@@ -1,0 +1,4002 @@
+[
+  {
+    "sha": "c1740cd6bed16b9b5caf857f73b7eca0d3d7ff8a",
+    "message": "Release fetch-proxy@0.6.0, file-storage@0.10.0, form-data-parser@0.12.0, lazy-file@3.6.0, node-fetch-server@0.11.0, tar-parser@0.5.0\n\n- fetch-proxy: 0.5.0 -> 0.6.0\n- file-storage: 0.9.0 -> 0.10.0\n- form-data-parser: 0.11.0 -> 0.12.0\n- lazy-file: 3.5.0 -> 3.6.0\n- node-fetch-server: 0.10.0 -> 0.11.0\n- tar-parser: 0.4.0 -> 0.5.0",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-22T16:52:00+00:00",
+    "url": "https://github.com/remix-run/remix/commit/c1740cd6bed16b9b5caf857f73b7eca0d3d7ff8a"
+  },
+  {
+    "sha": "f22d5759656548129f2b2077598e598f2a7f7816",
+    "message": "Release headers@0.14.0, multipart-parser@0.12.0\n\n- headers: 0.13.0 -> 0.14.0\n- multipart-parser: 0.11.0 -> 0.12.0",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-22T16:46:23+00:00",
+    "url": "https://github.com/remix-run/remix/commit/f22d5759656548129f2b2077598e598f2a7f7816"
+  },
+  {
+    "sha": "7126a60f404dc4b4e15003ede81e9de0b36647dc",
+    "message": "Update tag-release script to accomodate more than one release at once",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-22T16:44:40+00:00",
+    "url": "https://github.com/remix-run/remix/commit/7126a60f404dc4b4e15003ede81e9de0b36647dc"
+  },
+  {
+    "sha": "e7bf34784f90b220917175a0d595ec333c58e764",
+    "message": "Use actual request as arg to raceRequestAbort",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-22T05:21:04+00:00",
+    "url": "https://github.com/remix-run/remix/commit/e7bf34784f90b220917175a0d595ec333c58e764"
+  },
+  {
+    "sha": "f97ade2bc28c112fbc07cd7b8c866a0f197bb12c",
+    "message": "Add support for request.signal in fetch-router",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-22T00:12:58+00:00",
+    "url": "https://github.com/remix-run/remix/commit/f97ade2bc28c112fbc07cd7b8c866a0f197bb12c"
+  },
+  {
+    "sha": "fe91a3872519728b9300f4aa38b5d9171630ffc4",
+    "message": "Provide empty context.formData when parseFormData: false",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-21T23:05:26+00:00",
+    "url": "https://github.com/remix-run/remix/commit/fe91a3872519728b9300f4aa38b5d9171630ffc4"
+  },
+  {
+    "sha": "e760af5802fb67e318cf7c5357b252e2bd337e41",
+    "message": "fix(fetch-router): make `Router`'s `fetch` spec-compliant (#10774)",
+    "author": "MichaelDeBoey",
+    "committer": "web-flow",
+    "date": "2025-10-21T23:15:31+00:00",
+    "url": "https://github.com/remix-run/remix/commit/e760af5802fb67e318cf7c5357b252e2bd337e41"
+  },
+  {
+    "sha": "0b6d4fa5c5419f3f5ce759991fd0efdd5e075b53",
+    "message": "Shorten up some types",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-21T22:35:01+00:00",
+    "url": "https://github.com/remix-run/remix/commit/0b6d4fa5c5419f3f5ce759991fd0efdd5e075b53"
+  },
+  {
+    "sha": "23650befe4468a610cc7563e5f1ab3634345ad08",
+    "message": "Update pnpm",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-21T22:34:54+00:00",
+    "url": "https://github.com/remix-run/remix/commit/23650befe4468a610cc7563e5f1ab3634345ad08"
+  },
+  {
+    "sha": "195b572b50c6917859c9513f9f01d36c04cd623e",
+    "message": "chore: enable shell emulator in pnpm workspace (#10776)",
+    "author": "mcansh",
+    "committer": "web-flow",
+    "date": "2025-10-20T19:03:22+00:00",
+    "url": "https://github.com/remix-run/remix/commit/195b572b50c6917859c9513f9f01d36c04cd623e"
+  },
+  {
+    "sha": "f3f912b030577a192a1a943dc30d2bdcd38b7a04",
+    "message": "docs(fetch-router): update readme blog example (#10778)",
+    "author": "jimniels",
+    "committer": "web-flow",
+    "date": "2025-10-20T18:59:42+00:00",
+    "url": "https://github.com/remix-run/remix/commit/f3f912b030577a192a1a943dc30d2bdcd38b7a04"
+  },
+  {
+    "sha": "90d4fb75dfc14e70d12a903019aaab189b922ff7",
+    "message": "Update README",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-13T23:29:10+00:00",
+    "url": "https://github.com/remix-run/remix/commit/90d4fb75dfc14e70d12a903019aaab189b922ff7"
+  },
+  {
+    "sha": "b7ef822baabad85254e43c3c97b54c1a9a3837f2",
+    "message": "Remove CommonJS builds",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-11T20:47:48+00:00",
+    "url": "https://github.com/remix-run/remix/commit/b7ef822baabad85254e43c3c97b54c1a9a3837f2"
+  },
+  {
+    "sha": "8f7c4b73b6578fc3d4bf825af885e71d86111f25",
+    "message": "Add AGENTS.md",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-11T20:44:02+00:00",
+    "url": "https://github.com/remix-run/remix/commit/8f7c4b73b6578fc3d4bf825af885e71d86111f25"
+  },
+  {
+    "sha": "1ade4ce8f8cf80704e00f10c2e75c651ea9b7ee7",
+    "message": "Swap RequestContext.headers to being a SuperHeaders object (#10771)",
+    "author": "ibuildthecloud",
+    "committer": "web-flow",
+    "date": "2025-10-11T15:54:45+00:00",
+    "url": "https://github.com/remix-run/remix/commit/1ade4ce8f8cf80704e00f10c2e75c651ea9b7ee7"
+  },
+  {
+    "sha": "8b557a421fe1aebaf7cb9903f96f20895bb7dd99",
+    "message": "Release fetch-router@0.6.0",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-10T03:45:23+00:00",
+    "url": "https://github.com/remix-run/remix/commit/8b557a421fe1aebaf7cb9903f96f20895bb7dd99"
+  },
+  {
+    "sha": "205ccc5cb81c93a59c184f92ddb486579ccf5a6c",
+    "message": "Fix failing bookstore demo tests",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-10T03:44:09+00:00",
+    "url": "https://github.com/remix-run/remix/commit/205ccc5cb81c93a59c184f92ddb486579ccf5a6c"
+  },
+  {
+    "sha": "6b101dfa72d5b1891379cffec74b02f761aa9da9",
+    "message": "Fix type error in demo",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-10T03:37:40+00:00",
+    "url": "https://github.com/remix-run/remix/commit/6b101dfa72d5b1891379cffec74b02f761aa9da9"
+  },
+  {
+    "sha": "dbc445c05bd8ac1dbfc13aef45d06616a0aef201",
+    "message": "Fix type error",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-10T01:53:14+00:00",
+    "url": "https://github.com/remix-run/remix/commit/dbc445c05bd8ac1dbfc13aef45d06616a0aef201"
+  },
+  {
+    "sha": "e01824cb69485f7c74469091c9ac4f3df0551dc7",
+    "message": "Update pnpm",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-10T01:52:58+00:00",
+    "url": "https://github.com/remix-run/remix/commit/e01824cb69485f7c74469091c9ac4f3df0551dc7"
+  },
+  {
+    "sha": "5a67b76c066fff65208c7ed8033618506beb4586",
+    "message": "More demo updates",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-10T01:52:38+00:00",
+    "url": "https://github.com/remix-run/remix/commit/5a67b76c066fff65208c7ed8033618506beb4586"
+  },
+  {
+    "sha": "3b42776bd6251916428887a1cf5b4c905746a521",
+    "message": "Update demo",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-09T23:19:37+00:00",
+    "url": "https://github.com/remix-run/remix/commit/3b42776bd6251916428887a1cf5b4c905746a521"
+  },
+  {
+    "sha": "c2ab670aca82f3616cd43cbf2a942bcd65915b04",
+    "message": "Load BookCard in a Frame",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-09T16:42:38+00:00",
+    "url": "https://github.com/remix-run/remix/commit/c2ab670aca82f3616cd43cbf2a942bcd65915b04"
+  },
+  {
+    "sha": "7a8fbc26a04f75863aa340547a3a7942feb68db2",
+    "message": "Create reusable product card component",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-09T16:18:50+00:00",
+    "url": "https://github.com/remix-run/remix/commit/7a8fbc26a04f75863aa340547a3a7942feb68db2"
+  },
+  {
+    "sha": "015457ba1de21e08cb9c3400a848106e9a9cc737",
+    "message": "Add assets build and route handler",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-09T15:59:20+00:00",
+    "url": "https://github.com/remix-run/remix/commit/015457ba1de21e08cb9c3400a848106e9a9cc737"
+  },
+  {
+    "sha": "5b87a5962ed84c560afa7feb737ef5382e079d05",
+    "message": "Add match() to Route",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-09T03:08:05+00:00",
+    "url": "https://github.com/remix-run/remix/commit/5b87a5962ed84c560afa7feb737ef5382e079d05"
+  },
+  {
+    "sha": "2f06c8dd7bd0a5901da748904873e950b0d05a20",
+    "message": "Resources new must come before show",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-07T03:15:04+00:00",
+    "url": "https://github.com/remix-run/remix/commit/2f06c8dd7bd0a5901da748904873e950b0d05a20"
+  },
+  {
+    "sha": "7d47600a3ae907eeac3622c16d8078d8bb5bffa8",
+    "message": "Fix some types in bookstore demo",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-06T23:52:49+00:00",
+    "url": "https://github.com/remix-run/remix/commit/7d47600a3ae907eeac3622c16d8078d8bb5bffa8"
+  },
+  {
+    "sha": "3a94f07dc41267e6ea0a36ded6972f985e8b0c9f",
+    "message": "Export InferRouteHandler and InferRequestHandler",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-06T23:26:56+00:00",
+    "url": "https://github.com/remix-run/remix/commit/3a94f07dc41267e6ea0a36ded6972f985e8b0c9f"
+  },
+  {
+    "sha": "2ff1af69411d848e467a8b8e30c048535cd8ef76",
+    "message": "Update doc comment",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-06T21:33:11+00:00",
+    "url": "https://github.com/remix-run/remix/commit/2ff1af69411d848e467a8b8e30c048535cd8ef76"
+  },
+  {
+    "sha": "128e86d2ace809f5b88a88ad1d18a86f7e03f414",
+    "message": "Make context.formData type-safe\n\ncontext.formData is now always available in non-GET/HEAD route handlers.",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-06T20:45:44+00:00",
+    "url": "https://github.com/remix-run/remix/commit/128e86d2ace809f5b88a88ad1d18a86f7e03f414"
+  },
+  {
+    "sha": "e4dc744e1d62942ac164b614b6521c72d62b9139",
+    "message": "Update bookstore demo",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-06T05:23:27+00:00",
+    "url": "https://github.com/remix-run/remix/commit/e4dc744e1d62942ac164b614b6521c72d62b9139"
+  },
+  {
+    "sha": "2ad366c8573b1d338f9f79b45968d2ab895fdda6",
+    "message": "Rename type-utils file",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-06T04:58:18+00:00",
+    "url": "https://github.com/remix-run/remix/commit/2ad366c8573b1d338f9f79b45968d2ab895fdda6"
+  },
+  {
+    "sha": "45daa0773b488b1a717c9cf93f7495b0045d1063",
+    "message": "Add tsx for nodejs testing extension",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-06T04:54:11+00:00",
+    "url": "https://github.com/remix-run/remix/commit/45daa0773b488b1a717c9cf93f7495b0045d1063"
+  },
+  {
+    "sha": "306aff772caf66b30fa2552c1b31eab9aefd80e0",
+    "message": "Update bookstore demo",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-06T04:53:57+00:00",
+    "url": "https://github.com/remix-run/remix/commit/306aff772caf66b30fa2552c1b31eab9aefd80e0"
+  },
+  {
+    "sha": "e620cc720693205f5a5df7baa84c74f57acd1d5c",
+    "message": "Rename submitMethod => formMethod",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-06T04:50:00+00:00",
+    "url": "https://github.com/remix-run/remix/commit/e620cc720693205f5a5df7baa84c74f57acd1d5c"
+  },
+  {
+    "sha": "e7de13cef06d7d1c1dadaa7b3f4a00a1c71cd678",
+    "message": "Re-export FormDataParseError",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-06T04:34:06+00:00",
+    "url": "https://github.com/remix-run/remix/commit/e7de13cef06d7d1c1dadaa7b3f4a00a1c71cd678"
+  },
+  {
+    "sha": "144fe09f355553b855440fd998688e3ab2341dc3",
+    "message": "Rename routeNames => names",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-06T04:32:42+00:00",
+    "url": "https://github.com/remix-run/remix/commit/144fe09f355553b855440fd998688e3ab2341dc3"
+  },
+  {
+    "sha": "a13704089544903db29bc95b640c3d056c74097e",
+    "message": "Integrate form data parsing into router\n\nAlso, support for method override and file uploads",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-06T04:30:24+00:00",
+    "url": "https://github.com/remix-run/remix/commit/a13704089544903db29bc95b640c3d056c74097e"
+  },
+  {
+    "sha": "9e27cecc489fc4f315091173818e769128525c05",
+    "message": "Optimize TrieMatcher performance based on find-my-way analysis\n\nAnalyzed find-my-way's implementation and applied key optimizations:\n\n1. Static-only fast path - Skip full traversal for purely static routes\n   - 52% improvement on 100 patterns (0.61ms → 0.30ms)\n\n2. Plain objects for static children - Replace Map with Record\n   - V8 optimizes plain object property access better via inline caching\n   - 9% improvement on 1000 patterns (0.33ms → 0.30ms)\n\n3. Numeric dedup keys - Use bitwise operations instead of string concat\n   - ((nodeId << 16) | segmentIndex) for common case\n   - 10% improvement on traversal\n\n4. Reduce object spreading - Direct object creation in hot paths\n   - #createMatchState helper to avoid spreading overhead\n\n5. Single pattern optimization - Fast path for nodes with one pattern\n   - Skip loop overhead when only one pattern present\n\n6. JIT-compiled prefix matcher infrastructure\n   - #compilePrefixMatcher using new Function() for character code checks\n   - Infrastructure in place for future optimizations\n\nPerformance improvements:\n- 100 patterns: 52% faster (0.61ms → 0.30ms)\n- 1000 patterns: 6% faster (0.33ms → 0.31ms)\n- Gap vs find-my-way: 2.4x → 2.38x slower (acceptable given features)\n\nAll tests passing. No breaking changes. Features preserved:\n- matchAll() exhaustive matching\n- Full URL matching (protocol, hostname, port)\n- Query string constraints\n- Type safety",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-05T19:37:04+00:00",
+    "url": "https://github.com/remix-run/remix/commit/9e27cecc489fc4f315091173818e769128525c05"
+  },
+  {
+    "sha": "42d80875eafab3a2e55deeae0701be0237643244",
+    "message": "More robust route-pattern benchmark",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-05T18:53:28+00:00",
+    "url": "https://github.com/remix-run/remix/commit/42d80875eafab3a2e55deeae0701be0237643244"
+  },
+  {
+    "sha": "ca2b8d5a0797637703f09f486691e27f48509edc",
+    "message": "Update tsconfigs",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-05T09:11:18+00:00",
+    "url": "https://github.com/remix-run/remix/commit/ca2b8d5a0797637703f09f486691e27f48509edc"
+  },
+  {
+    "sha": "527dbee618607e4bf50fb2fc0f7843654f10efff",
+    "message": "Fix typecheck",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-05T08:55:54+00:00",
+    "url": "https://github.com/remix-run/remix/commit/527dbee618607e4bf50fb2fc0f7843654f10efff"
+  },
+  {
+    "sha": "d41c6dd87823c33458b47bc99c1298b0a184f2a0",
+    "message": "Use tsx for nodejs.testing extension",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-05T08:48:08+00:00",
+    "url": "https://github.com/remix-run/remix/commit/d41c6dd87823c33458b47bc99c1298b0a184f2a0"
+  },
+  {
+    "sha": "b9bfba9c746286540f92914650052fbbfd722271",
+    "message": "Add file uploads to demo",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-05T08:47:53+00:00",
+    "url": "https://github.com/remix-run/remix/commit/b9bfba9c746286540f92914650052fbbfd722271"
+  },
+  {
+    "sha": "e8d2ef2b574d4ac9355f7a29d9828745d4bd55e3",
+    "message": "Fix nested per-route middleware bug",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-05T07:58:56+00:00",
+    "url": "https://github.com/remix-run/remix/commit/e8d2ef2b574d4ac9355f7a29d9828745d4bd55e3"
+  },
+  {
+    "sha": "92760e44fedc3e3ed745b4a60e718144b75c3bdd",
+    "message": "Add some missing router tests",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-05T07:36:17+00:00",
+    "url": "https://github.com/remix-run/remix/commit/92760e44fedc3e3ed745b4a60e718144b75c3bdd"
+  },
+  {
+    "sha": "3614b7a5ef34a8a15afb7da2e826ea0e6d9d41ff",
+    "message": "Add some missing assertions",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-05T07:21:39+00:00",
+    "url": "https://github.com/remix-run/remix/commit/3614b7a5ef34a8a15afb7da2e826ea0e6d9d41ff"
+  },
+  {
+    "sha": "cc0a0af3158c7dd5f2d27b90333af6784a0cb608",
+    "message": "Add a test",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-05T07:08:27+00:00",
+    "url": "https://github.com/remix-run/remix/commit/cc0a0af3158c7dd5f2d27b90333af6784a0cb608"
+  },
+  {
+    "sha": "9cec575ced7490c965290617da53f15eeb5553cc",
+    "message": "Fix import",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-05T06:45:13+00:00",
+    "url": "https://github.com/remix-run/remix/commit/9cec575ced7490c965290617da53f15eeb5553cc"
+  },
+  {
+    "sha": "aff72703e606e28c863acfedbdd540281d170c79",
+    "message": "Run tests before publishing",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-05T06:45:05+00:00",
+    "url": "https://github.com/remix-run/remix/commit/aff72703e606e28c863acfedbdd540281d170c79"
+  },
+  {
+    "sha": "fa949c798d1b236fe19a4e31765395734aac7a39",
+    "message": "Release fetch-router@0.5.0",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-05T06:26:45+00:00",
+    "url": "https://github.com/remix-run/remix/commit/fa949c798d1b236fe19a4e31765395734aac7a39"
+  },
+  {
+    "sha": "42408733264c9e580e63f0e4e8925d4259d13d93",
+    "message": "Release form-data-parser@0.11.0",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-05T06:26:32+00:00",
+    "url": "https://github.com/remix-run/remix/commit/42408733264c9e580e63f0e4e8925d4259d13d93"
+  },
+  {
+    "sha": "dfae1fa2157b25ba4356e92bd4a417c86758c6eb",
+    "message": "Fix typo in CHANGELOG",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-05T06:26:14+00:00",
+    "url": "https://github.com/remix-run/remix/commit/dfae1fa2157b25ba4356e92bd4a417c86758c6eb"
+  },
+  {
+    "sha": "94d07d04a2c10a630faa12199d34671575c63c98",
+    "message": "Remove half-finished demo",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-05T06:23:05+00:00",
+    "url": "https://github.com/remix-run/remix/commit/94d07d04a2c10a630faa12199d34671575c63c98"
+  },
+  {
+    "sha": "8d89bee1e0c218fc916835b7ca30d92a064388b7",
+    "message": "Simplify some routes",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-05T06:21:49+00:00",
+    "url": "https://github.com/remix-run/remix/commit/8d89bee1e0c218fc916835b7ca30d92a064388b7"
+  },
+  {
+    "sha": "181b54604119338be9b74fcf95e39f917e3b1577",
+    "message": "Add concatMiddleware helper internally",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-05T06:20:50+00:00",
+    "url": "https://github.com/remix-run/remix/commit/181b54604119338be9b74fcf95e39f917e3b1577"
+  },
+  {
+    "sha": "ad770ec6c1e8d58b26e83c944312387f1558790b",
+    "message": "Add formData() middleware",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-05T06:10:11+00:00",
+    "url": "https://github.com/remix-run/remix/commit/ad770ec6c1e8d58b26e83c944312387f1558790b"
+  },
+  {
+    "sha": "9222ca2623abdfb843821c11b746f48a79345ede",
+    "message": "Add storage.has(key) API",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-05T06:03:22+00:00",
+    "url": "https://github.com/remix-run/remix/commit/9222ca2623abdfb843821c11b746f48a79345ede"
+  },
+  {
+    "sha": "f5bc5a568c4a85be120de1a05a00ba1994e0fdd0",
+    "message": "Add next(moreContext) API",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-05T06:00:50+00:00",
+    "url": "https://github.com/remix-run/remix/commit/f5bc5a568c4a85be120de1a05a00ba1994e0fdd0"
+  },
+  {
+    "sha": "c58bf02ada25c459dd23a2118776a5e509740a13",
+    "message": "Make options optional in parseFormData()",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-05T05:53:29+00:00",
+    "url": "https://github.com/remix-run/remix/commit/c58bf02ada25c459dd23a2118776a5e509740a13"
+  },
+  {
+    "sha": "4c42c2563bd617807903c695216c14aac4f90d85",
+    "message": "Add /logger-middleware export for logger middleware\n\nAlso, refactor some internals",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-05T01:38:57+00:00",
+    "url": "https://github.com/remix-run/remix/commit/4c42c2563bd617807903c695216c14aac4f90d85"
+  },
+  {
+    "sha": "65eee82d3c719ef87a8ca0af6749c638ccb59bb3",
+    "message": "Use redirect helper for all redirects",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-05T00:32:39+00:00",
+    "url": "https://github.com/remix-run/remix/commit/65eee82d3c719ef87a8ca0af6749c638ccb59bb3"
+  },
+  {
+    "sha": "080959e33b414ae784b0228db53cbbb23d9fcf0f",
+    "message": "Rename demo from remix-books => bookstore",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-04T08:37:04+00:00",
+    "url": "https://github.com/remix-run/remix/commit/080959e33b414ae784b0228db53cbbb23d9fcf0f"
+  },
+  {
+    "sha": "0f8b48255bddec3d6af8a7244a76726f2bba3c65",
+    "message": "Use routes directly for redirects",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-04T08:34:27+00:00",
+    "url": "https://github.com/remix-run/remix/commit/0f8b48255bddec3d6af8a7244a76726f2bba3c65"
+  },
+  {
+    "sha": "f1da964f0ad7d6e36f9903099675c59652d1309f",
+    "message": "More work on demo",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-04T07:54:03+00:00",
+    "url": "https://github.com/remix-run/remix/commit/f1da964f0ad7d6e36f9903099675c59652d1309f"
+  },
+  {
+    "sha": "1f077914573d2435edd3dd9d4325bcb89549c4c5",
+    "message": "Use inline middleware in route handlers",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-04T06:49:31+00:00",
+    "url": "https://github.com/remix-run/remix/commit/1f077914573d2435edd3dd9d4325bcb89549c4c5"
+  },
+  {
+    "sha": "a5eff1cc61364fc888ad9c4a0be705199e71316e",
+    "message": "More work on the bookstore",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-03T22:28:02+00:00",
+    "url": "https://github.com/remix-run/remix/commit/a5eff1cc61364fc888ad9c4a0be705199e71316e"
+  },
+  {
+    "sha": "a33c5868f015a831c85a32dc243c00175aac19dc",
+    "message": "Move search route into marketing routes",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-03T08:43:55+00:00",
+    "url": "https://github.com/remix-run/remix/commit/a33c5868f015a831c85a32dc243c00175aac19dc"
+  },
+  {
+    "sha": "bbf7b52dead5c49f73a385211b5177cf73f74fa3",
+    "message": "Move routes around",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-03T08:39:39+00:00",
+    "url": "https://github.com/remix-run/remix/commit/bbf7b52dead5c49f73a385211b5177cf73f74fa3"
+  },
+  {
+    "sha": "8b21deadf4ee9e72889be01eae3e0af2cb4af230",
+    "message": "More work on remix-books demo",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-03T08:25:35+00:00",
+    "url": "https://github.com/remix-run/remix/commit/8b21deadf4ee9e72889be01eae3e0af2cb4af230"
+  },
+  {
+    "sha": "e1d2d92882b350e494b62372b6f6f084378dbd71",
+    "message": "Add remix-books demo",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-03T07:46:14+00:00",
+    "url": "https://github.com/remix-run/remix/commit/e1d2d92882b350e494b62372b6f6f084378dbd71"
+  },
+  {
+    "sha": "c166e94e48d8bb7c4109c6242f5ada29c92e37ec",
+    "message": "Initial commit of demo for Remix Jam",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-02T18:46:06+00:00",
+    "url": "https://github.com/remix-run/remix/commit/c166e94e48d8bb7c4109c6242f5ada29c92e37ec"
+  },
+  {
+    "sha": "dcaa2940a537242e6316429f0484ab57940b6a9e",
+    "message": "Add json and redirect helpers",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-04T08:34:50+00:00",
+    "url": "https://github.com/remix-run/remix/commit/dcaa2940a537242e6316429f0484ab57940b6a9e"
+  },
+  {
+    "sha": "f95454b12a3f7b3e3ea5a867b09b72ce898586cc",
+    "message": "Add json() and redirect() helpers",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-04T07:55:12+00:00",
+    "url": "https://github.com/remix-run/remix/commit/f95454b12a3f7b3e3ea5a867b09b72ce898586cc"
+  },
+  {
+    "sha": "1d0bf16626cd61e4adcf427a6bc93eeb4956e80f",
+    "message": "Release fetch-router@0.4.0",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-04T07:21:10+00:00",
+    "url": "https://github.com/remix-run/remix/commit/1d0bf16626cd61e4adcf427a6bc93eeb4956e80f"
+  },
+  {
+    "sha": "e912ce20b3b5b02686a5cde5184c7289a35d2f8c",
+    "message": "Release node-fetch-server@0.10.0",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-04T07:20:59+00:00",
+    "url": "https://github.com/remix-run/remix/commit/e912ce20b3b5b02686a5cde5184c7289a35d2f8c"
+  },
+  {
+    "sha": "d569b2672e72e92aac063be3cdc85aca9ad8e05d",
+    "message": "Update CHANGELOG",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-04T07:20:50+00:00",
+    "url": "https://github.com/remix-run/remix/commit/d569b2672e72e92aac063be3cdc85aca9ad8e05d"
+  },
+  {
+    "sha": "fb8ecfcab36cb4bef22c11aa5b3dc07986d6032b",
+    "message": "Release headers@0.13.0",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-04T07:16:53+00:00",
+    "url": "https://github.com/remix-run/remix/commit/fb8ecfcab36cb4bef22c11aa5b3dc07986d6032b"
+  },
+  {
+    "sha": "4335172295ee82927393ba00f5d136a3cc8df155",
+    "message": "Release route-pattern@0.14.0",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-04T07:16:02+00:00",
+    "url": "https://github.com/remix-run/remix/commit/4335172295ee82927393ba00f5d136a3cc8df155"
+  },
+  {
+    "sha": "4254c6c21b70857291e26b9ed72befff24a36695",
+    "message": "Add formAction helper\n\nAlso, add routeNames option for resources",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-04T06:54:23+00:00",
+    "url": "https://github.com/remix-run/remix/commit/4254c6c21b70857291e26b9ed72befff24a36695"
+  },
+  {
+    "sha": "cb2137df4296968a00ed678e07b88b05e09d201b",
+    "message": "Add inline middleware",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-04T00:44:06+00:00",
+    "url": "https://github.com/remix-run/remix/commit/cb2137df4296968a00ed678e07b88b05e09d201b"
+  },
+  {
+    "sha": "96b433a9819b514f808d5ae074ec64ef4ad9facd",
+    "message": "Remove dedenting tests",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-04T00:35:12+00:00",
+    "url": "https://github.com/remix-run/remix/commit/96b433a9819b514f808d5ae074ec64ef4ad9facd"
+  },
+  {
+    "sha": "29451c283fc1c3db10b471860483256ff2d8d93b",
+    "message": "Add formAction helper",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-03T22:42:07+00:00",
+    "url": "https://github.com/remix-run/remix/commit/29451c283fc1c3db10b471860483256ff2d8d93b"
+  },
+  {
+    "sha": "c8eb9fb1488af1dab327513e97161ce11cbfad7c",
+    "message": "Add route shorthand for createRoutes",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-03T22:33:13+00:00",
+    "url": "https://github.com/remix-run/remix/commit/c8eb9fb1488af1dab327513e97161ce11cbfad7c"
+  },
+  {
+    "sha": "01c035567d953541ce29537e799adbbd8975408f",
+    "message": "Fix createResource bug, it should not have a param in the URL",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-03T22:32:20+00:00",
+    "url": "https://github.com/remix-run/remix/commit/01c035567d953541ce29537e799adbbd8975408f"
+  },
+  {
+    "sha": "98e7d0f5461ead122b838c425134848473fb9f76",
+    "message": "Export RouteHandler(s) types",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-03T08:27:06+00:00",
+    "url": "https://github.com/remix-run/remix/commit/98e7d0f5461ead122b838c425134848473fb9f76"
+  },
+  {
+    "sha": "fdfc841ac74975ed4a9a9a4221569f1d561091c9",
+    "message": "Small variable naming tweaks",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-03T05:33:57+00:00",
+    "url": "https://github.com/remix-run/remix/commit/fdfc841ac74975ed4a9a9a4221569f1d561091c9"
+  },
+  {
+    "sha": "e1c860ad96cad7871fc58d66d3a41b9a2345f582",
+    "message": "Release fetch-router@0.3.0",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-03T04:33:18+00:00",
+    "url": "https://github.com/remix-run/remix/commit/e1c860ad96cad7871fc58d66d3a41b9a2345f582"
+  },
+  {
+    "sha": "511133734411499ff8301be6819aeceb03fe6b01",
+    "message": "Small tweak",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-03T04:32:59+00:00",
+    "url": "https://github.com/remix-run/remix/commit/511133734411499ff8301be6819aeceb03fe6b01"
+  },
+  {
+    "sha": "2c4a730a52bd5841216e15022550adb38ec62dea",
+    "message": "Allow Route objects in http-specific routing methods",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-03T03:51:00+00:00",
+    "url": "https://github.com/remix-run/remix/commit/2c4a730a52bd5841216e15022550adb38ec62dea"
+  },
+  {
+    "sha": "d00cd09adfbb4386113f396f533d61677b3f967e",
+    "message": "Add resources example to README",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-03T01:04:01+00:00",
+    "url": "https://github.com/remix-run/remix/commit/d00cd09adfbb4386113f396f533d61677b3f967e"
+  },
+  {
+    "sha": "631bfe2b725d60b1b71cd16d21ef88f95b58d8d5",
+    "message": "Add resources to the router",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-03T00:59:10+00:00",
+    "url": "https://github.com/remix-run/remix/commit/631bfe2b725d60b1b71cd16d21ef88f95b58d8d5"
+  },
+  {
+    "sha": "90df7864a206c169f86c48c2649e70a9e3c2e733",
+    "message": "Add router.map()",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-02T23:41:31+00:00",
+    "url": "https://github.com/remix-run/remix/commit/90df7864a206c169f86c48c2649e70a9e3c2e733"
+  },
+  {
+    "sha": "ccd1149ca6b00f07dd42efc4e0fb704aa510a6d7",
+    "message": "Release fetch-router@0.2.0",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-02T16:30:02+00:00",
+    "url": "https://github.com/remix-run/remix/commit/ccd1149ca6b00f07dd42efc4e0fb704aa510a6d7"
+  },
+  {
+    "sha": "5adbe3744c0abc39875186cfda62002dda0e97f9",
+    "message": "Small changes to README",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-02T16:29:49+00:00",
+    "url": "https://github.com/remix-run/remix/commit/5adbe3744c0abc39875186cfda62002dda0e97f9"
+  },
+  {
+    "sha": "131f4e52cc55a8362cfd3f83908c1684f1aac07b",
+    "message": "Add test for matching when a mounted router is a miss",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-02T07:48:56+00:00",
+    "url": "https://github.com/remix-run/remix/commit/131f4e52cc55a8362cfd3f83908c1684f1aac07b"
+  },
+  {
+    "sha": "cb62cf4365ffce97d8906abcd69e7e9b6c4a8454",
+    "message": "Fix typecheck errors",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-02T07:04:47+00:00",
+    "url": "https://github.com/remix-run/remix/commit/cb62cf4365ffce97d8906abcd69e7e9b6c4a8454"
+  },
+  {
+    "sha": "bd27c1971ad9b3bba667a890b545f76a6ca5cbcb",
+    "message": "Expose router.route() as public API",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-02T06:58:14+00:00",
+    "url": "https://github.com/remix-run/remix/commit/bd27c1971ad9b3bba667a890b545f76a6ca5cbcb"
+  },
+  {
+    "sha": "842d5e89360f03193b35c8c34f26c5c4ae381eca",
+    "message": "10% improvement in type benchmarks",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-02T06:57:14+00:00",
+    "url": "https://github.com/remix-run/remix/commit/842d5e89360f03193b35c8c34f26c5c4ae381eca"
+  },
+  {
+    "sha": "9a50c4671852bd6b512dc819d8a569cc1c3d5951",
+    "message": "More work on benchmarks",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-02T06:39:05+00:00",
+    "url": "https://github.com/remix-run/remix/commit/9a50c4671852bd6b512dc819d8a569cc1c3d5951"
+  },
+  {
+    "sha": "aa97f101fb2f1cc2a2152a70b0a7764b9c88a41b",
+    "message": "Add Params type benchmark",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-02T05:53:14+00:00",
+    "url": "https://github.com/remix-run/remix/commit/aa97f101fb2f1cc2a2152a70b0a7764b9c88a41b"
+  },
+  {
+    "sha": "37e1a06396043d4ed24517d611bb726fe5ad8e04",
+    "message": "Small type optimizations",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-02T05:17:05+00:00",
+    "url": "https://github.com/remix-run/remix/commit/37e1a06396043d4ed24517d611bb726fe5ad8e04"
+  },
+  {
+    "sha": "0785abf6b957c0695ef8470fee2bd745b3871258",
+    "message": "Update benchmarks",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-02T05:12:58+00:00",
+    "url": "https://github.com/remix-run/remix/commit/0785abf6b957c0695ef8470fee2bd745b3871258"
+  },
+  {
+    "sha": "f2cb1c3a12dd9efb11534743b42e04d966887cea",
+    "message": "Make Variant type non-distributive",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-02T05:02:28+00:00",
+    "url": "https://github.com/remix-run/remix/commit/f2cb1c3a12dd9efb11534743b42e04d966887cea"
+  },
+  {
+    "sha": "29f8c5ffa581e10de19e6670f61d098c14c4c93a",
+    "message": "Small type perf improvements",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-02T04:57:35+00:00",
+    "url": "https://github.com/remix-run/remix/commit/29f8c5ffa581e10de19e6670f61d098c14c4c93a"
+  },
+  {
+    "sha": "d4c3ac622528a73e702b73cafa4d0d77350c399e",
+    "message": "Fix Join type when joining with root pathname",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-02T04:34:21+00:00",
+    "url": "https://github.com/remix-run/remix/commit/d4c3ac622528a73e702b73cafa4d0d77350c399e"
+  },
+  {
+    "sha": "938dc28bd2d2a7f52fca4c64660fc31ed229f2ef",
+    "message": "Add router.mount()",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-01T23:41:59+00:00",
+    "url": "https://github.com/remix-run/remix/commit/938dc28bd2d2a7f52fca4c64660fc31ed229f2ef"
+  },
+  {
+    "sha": "2bc06a1af16ac5fbea5b9559ee76d6726ac6a5cf",
+    "message": "Release fetch-router@0.1.0",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-01T19:19:43+00:00",
+    "url": "https://github.com/remix-run/remix/commit/2bc06a1af16ac5fbea5b9559ee76d6726ac6a5cf"
+  },
+  {
+    "sha": "97b417ed23bc377dc017a373acb29e3e063fd1e5",
+    "message": "Prep for release",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-01T19:19:31+00:00",
+    "url": "https://github.com/remix-run/remix/commit/97b417ed23bc377dc017a373acb29e3e063fd1e5"
+  },
+  {
+    "sha": "130eb6ea4e937a607368110ea204f05cd9475d39",
+    "message": "New router, looks a lot like Express",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-01T19:17:14+00:00",
+    "url": "https://github.com/remix-run/remix/commit/130eb6ea4e937a607368110ea204f05cd9475d39"
+  },
+  {
+    "sha": "f874de01c6e4a14fd60e8da65636365010dc25bb",
+    "message": "Code size reduction and optimizations",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-01T06:58:22+00:00",
+    "url": "https://github.com/remix-run/remix/commit/f874de01c6e4a14fd60e8da65636365010dc25bb"
+  },
+  {
+    "sha": "664a74818bd711c1bd4a3b22152edc28a405f000",
+    "message": "Add Matcher interface and TrieMatcher for servers",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-01T06:42:49+00:00",
+    "url": "https://github.com/remix-run/remix/commit/664a74818bd711c1bd4a3b22152edc28a405f000"
+  },
+  {
+    "sha": "a6af3e6b0992dc99ddd7ddefebd1d17f146c886d",
+    "message": "More thorough tests for search constraints parsing",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-01T00:55:34+00:00",
+    "url": "https://github.com/remix-run/remix/commit/a6af3e6b0992dc99ddd7ddefebd1d17f146c886d"
+  },
+  {
+    "sha": "4b132246138df95b5db255bb165b59d43e2c63e1",
+    "message": "Support using a RoutePattern as base arg to resources",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-10-01T00:29:25+00:00",
+    "url": "https://github.com/remix-run/remix/commit/4b132246138df95b5db255bb165b59d43e2c63e1"
+  },
+  {
+    "sha": "62508f4716eb1db6e4e0aba1d36b8aeb5507635b",
+    "message": "Fix doc example",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-30T22:22:01+00:00",
+    "url": "https://github.com/remix-run/remix/commit/62508f4716eb1db6e4e0aba1d36b8aeb5507635b"
+  },
+  {
+    "sha": "de03b6518aca4b55910ffe75d2e7dc311b2b5de4",
+    "message": "Eliminate base option from resources",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-30T22:09:22+00:00",
+    "url": "https://github.com/remix-run/remix/commit/de03b6518aca4b55910ffe75d2e7dc311b2b5de4"
+  },
+  {
+    "sha": "796aa79a0c9bf81b526904cfe923c39525d49682",
+    "message": "Permit route handles as values in a map",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-30T21:51:05+00:00",
+    "url": "https://github.com/remix-run/remix/commit/796aa79a0c9bf81b526904cfe923c39525d49682"
+  },
+  {
+    "sha": "11492557373fc42cce26cd2170bb27c0bdc8ac30",
+    "message": "Add createRoute",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-30T04:45:29+00:00",
+    "url": "https://github.com/remix-run/remix/commit/11492557373fc42cce26cd2170bb27c0bdc8ac30"
+  },
+  {
+    "sha": "efd9f12fcb13d2c489c8394202f6ed6ee96b416e",
+    "message": "Change createRouter signature\n\nAlso, update README",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-30T04:42:20+00:00",
+    "url": "https://github.com/remix-run/remix/commit/efd9f12fcb13d2c489c8394202f6ed6ee96b416e"
+  },
+  {
+    "sha": "02e7035bc2cb2c4d0807d9c92124f89942386495",
+    "message": "Rename examples => demos",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-30T00:08:52+00:00",
+    "url": "https://github.com/remix-run/remix/commit/02e7035bc2cb2c4d0807d9c92124f89942386495"
+  },
+  {
+    "sha": "8108aedcc0bacc089fd561d1740b37b0b045127f",
+    "message": "Fix typechecks across repo",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-30T00:00:17+00:00",
+    "url": "https://github.com/remix-run/remix/commit/8108aedcc0bacc089fd561d1740b37b0b045127f"
+  },
+  {
+    "sha": "e050f996ba24c6eab49d6a0a4026cecdfae0a15b",
+    "message": "Drop support for TS < 5.7",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-29T23:49:26+00:00",
+    "url": "https://github.com/remix-run/remix/commit/e050f996ba24c6eab49d6a0a4026cecdfae0a15b"
+  },
+  {
+    "sha": "8c91caa2b6e7d970b609bc2204e19bb05734c8a6",
+    "message": "Update bookstore demo",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-29T23:36:31+00:00",
+    "url": "https://github.com/remix-run/remix/commit/8c91caa2b6e7d970b609bc2204e19bb05734c8a6"
+  },
+  {
+    "sha": "7273b5f84fe7726b55d34ae0f14c0c6bd76543a1",
+    "message": "Update esbuild and package.json scripts",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-29T23:36:07+00:00",
+    "url": "https://github.com/remix-run/remix/commit/7273b5f84fe7726b55d34ae0f14c0c6bd76543a1"
+  },
+  {
+    "sha": "341181ef39cd7e6babaff0c4a8fd3b6574258309",
+    "message": "Ensure all tests run the same",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-29T23:16:34+00:00",
+    "url": "https://github.com/remix-run/remix/commit/341181ef39cd7e6babaff0c4a8fd3b6574258309"
+  },
+  {
+    "sha": "f6066e7b1a5ba2660e2f175797ac49506d858e81",
+    "message": "Each route has only one method",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-29T23:15:57+00:00",
+    "url": "https://github.com/remix-run/remix/commit/f6066e7b1a5ba2660e2f175797ac49506d858e81"
+  },
+  {
+    "sha": "97ba8f76173a161b9b03e4a4211defce28b281f8",
+    "message": "Release route-pattern@0.13.0",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-29T19:56:35+00:00",
+    "url": "https://github.com/remix-run/remix/commit/97ba8f76173a161b9b03e4a4211defce28b281f8"
+  },
+  {
+    "sha": "49168b67b9c2fbcfe9de49ffb585f7af8f641508",
+    "message": "Add bookstore demo",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-29T19:56:19+00:00",
+    "url": "https://github.com/remix-run/remix/commit/49168b67b9c2fbcfe9de49ffb585f7af8f641508"
+  },
+  {
+    "sha": "10eb64cffbcebd759aeaa350ebe556e28c6d0d00",
+    "message": "Remove createRoutes and related types\n\nAlso, compile patterns as needed",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-29T19:43:41+00:00",
+    "url": "https://github.com/remix-run/remix/commit/10eb64cffbcebd759aeaa350ebe556e28c6d0d00"
+  },
+  {
+    "sha": "9ffb0cd0ae3a4a08e637fb6214bec1e89c2dbe04",
+    "message": "Resources produce a RouteMap",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-29T05:57:32+00:00",
+    "url": "https://github.com/remix-run/remix/commit/9ffb0cd0ae3a4a08e637fb6214bec1e89c2dbe04"
+  },
+  {
+    "sha": "a7e29dc7d1b84a2625552f9fc08e8a39b0cafbfb",
+    "message": "Update test coverage",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-28T01:47:06+00:00",
+    "url": "https://github.com/remix-run/remix/commit/a7e29dc7d1b84a2625552f9fc08e8a39b0cafbfb"
+  },
+  {
+    "sha": "9afe28f3cad73500596d865ecf71b6c00f5c5543",
+    "message": "Router rewrite, add request method to routes",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-27T23:57:36+00:00",
+    "url": "https://github.com/remix-run/remix/commit/9afe28f3cad73500596d865ecf71b6c00f5c5543"
+  },
+  {
+    "sha": "792c696df0c6bf3682c5c616b434e8755f5aa7ff",
+    "message": "Add type-safety to route.href() args",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-27T07:55:21+00:00",
+    "url": "https://github.com/remix-run/remix/commit/792c696df0c6bf3682c5c616b434e8755f5aa7ff"
+  },
+  {
+    "sha": "5545fb1a2bbc48dbea752a11b9a5c6f673a877c2",
+    "message": "wip",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-27T07:39:05+00:00",
+    "url": "https://github.com/remix-run/remix/commit/5545fb1a2bbc48dbea752a11b9a5c6f673a877c2"
+  },
+  {
+    "sha": "f63fa99132b0f78226336baa0005d038a6511672",
+    "message": "wip",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-27T00:17:16+00:00",
+    "url": "https://github.com/remix-run/remix/commit/f63fa99132b0f78226336baa0005d038a6511672"
+  },
+  {
+    "sha": "5e40e0c5516978f679ce565768e113ab24e92697",
+    "message": "Add resources",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-26T17:38:43+00:00",
+    "url": "https://github.com/remix-run/remix/commit/5e40e0c5516978f679ce565768e113ab24e92697"
+  },
+  {
+    "sha": "324b7a9d234b846eaedb4ca61e6a69fbaeb7b160",
+    "message": "Fix type error",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-26T17:24:15+00:00",
+    "url": "https://github.com/remix-run/remix/commit/324b7a9d234b846eaedb4ca61e6a69fbaeb7b160"
+  },
+  {
+    "sha": "97def9d76f2e5bd5594b15621e5a51cee8c81704",
+    "message": "Add some Route generics",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-26T02:37:33+00:00",
+    "url": "https://github.com/remix-run/remix/commit/97def9d76f2e5bd5594b15621e5a51cee8c81704"
+  },
+  {
+    "sha": "da8812a0e896af4e38be0979173aee689f589e5a",
+    "message": "Fix import path",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-26T01:11:07+00:00",
+    "url": "https://github.com/remix-run/remix/commit/da8812a0e896af4e38be0979173aee689f589e5a"
+  },
+  {
+    "sha": "4e30bb5e41039cc33d92266df5a2363455f3cb05",
+    "message": "Small code cleanup",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-26T00:11:27+00:00",
+    "url": "https://github.com/remix-run/remix/commit/4e30bb5e41039cc33d92266df5a2363455f3cb05"
+  },
+  {
+    "sha": "bc1cfeafc6eb8d8f114ea5add1ecf88869fc4c06",
+    "message": "Update README",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-25T23:24:25+00:00",
+    "url": "https://github.com/remix-run/remix/commit/bc1cfeafc6eb8d8f114ea5add1ecf88869fc4c06"
+  },
+  {
+    "sha": "ba8cf9849126a8001509739b5acd6c89be1a593b",
+    "message": "Support uppercase HTTP methods on shorthand route handlers",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-25T23:20:32+00:00",
+    "url": "https://github.com/remix-run/remix/commit/ba8cf9849126a8001509739b5acd6c89be1a593b"
+  },
+  {
+    "sha": "9b570504c7e46ba979988f49743b2b0e6ac92841",
+    "message": "Tweak comments",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-25T22:25:48+00:00",
+    "url": "https://github.com/remix-run/remix/commit/9b570504c7e46ba979988f49743b2b0e6ac92841"
+  },
+  {
+    "sha": "1888f31759a406166ca49317bb8ca066027e0d2a",
+    "message": "Some code cleanup",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-25T18:36:13+00:00",
+    "url": "https://github.com/remix-run/remix/commit/1888f31759a406166ca49317bb8ca066027e0d2a"
+  },
+  {
+    "sha": "720548da677ab478cdbc8952174f633a3f8834d9",
+    "message": "Remove import condition",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-25T18:35:55+00:00",
+    "url": "https://github.com/remix-run/remix/commit/720548da677ab478cdbc8952174f633a3f8834d9"
+  },
+  {
+    "sha": "3ff6a18a55cc07e78a298260f30cdc0dfb88c265",
+    "message": "Reuse core Simplify type",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-25T18:31:56+00:00",
+    "url": "https://github.com/remix-run/remix/commit/3ff6a18a55cc07e78a298260f30cdc0dfb88c265"
+  },
+  {
+    "sha": "82bc3bbc124d10b14da6331805a6d0a08297136a",
+    "message": "Remove overloads on router.addRoutes()",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-25T18:09:00+00:00",
+    "url": "https://github.com/remix-run/remix/commit/82bc3bbc124d10b14da6331805a6d0a08297136a"
+  },
+  {
+    "sha": "7b1fb79d72cf58cd31373bedc277504969496bc8",
+    "message": "Update README",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-25T18:07:18+00:00",
+    "url": "https://github.com/remix-run/remix/commit/7b1fb79d72cf58cd31373bedc277504969496bc8"
+  },
+  {
+    "sha": "049a12034bc6f3e753d2cbbdcf4e9ed363ac4af6",
+    "message": "Fixup changelog",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-25T17:15:46+00:00",
+    "url": "https://github.com/remix-run/remix/commit/049a12034bc6f3e753d2cbbdcf4e9ed363ac4af6"
+  },
+  {
+    "sha": "e9c40daef23c3daa04c8a51a290b75c9517ca442",
+    "message": "Release route-pattern@0.12.0",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-25T17:11:23+00:00",
+    "url": "https://github.com/remix-run/remix/commit/e9c40daef23c3daa04c8a51a290b75c9517ca442"
+  },
+  {
+    "sha": "57fc1f61c371e5fdd7d05644c7ed4ff295bc8eda",
+    "message": "Fix route-pattern package version",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-25T17:11:13+00:00",
+    "url": "https://github.com/remix-run/remix/commit/57fc1f61c371e5fdd7d05644c7ed4ff295bc8eda"
+  },
+  {
+    "sha": "a21909aa7ce2d597b81d25861b35112c9479128d",
+    "message": "Remove cjs build from build script",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-25T16:59:03+00:00",
+    "url": "https://github.com/remix-run/remix/commit/a21909aa7ce2d597b81d25861b35112c9479128d"
+  },
+  {
+    "sha": "22480e9ebec94764167cce68f6a75b8a07f7acd8",
+    "message": "Remove unused import",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-25T16:36:46+00:00",
+    "url": "https://github.com/remix-run/remix/commit/22480e9ebec94764167cce68f6a75b8a07f7acd8"
+  },
+  {
+    "sha": "0c3ccde248bd2fc287fbf678c403110344d8ac6f",
+    "message": "Fixup CHANGELOG",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-25T16:34:16+00:00",
+    "url": "https://github.com/remix-run/remix/commit/0c3ccde248bd2fc287fbf678c403110344d8ac6f"
+  },
+  {
+    "sha": "b7881fd5cd30c78c325f9ac2ab8df3c487583eb1",
+    "message": "Some code cleanup",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-25T14:43:35+00:00",
+    "url": "https://github.com/remix-run/remix/commit/b7881fd5cd30c78c325f9ac2ab8df3c487583eb1"
+  },
+  {
+    "sha": "4e62f19965b4aac98644d5491e13699e16266b53",
+    "message": "Describe Middleware/route handlers in terms of data reqs",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-25T05:59:56+00:00",
+    "url": "https://github.com/remix-run/remix/commit/4e62f19965b4aac98644d5491e13699e16266b53"
+  },
+  {
+    "sha": "081b0c9bde4369eafea274c89adeb882b7968029",
+    "message": "Eliminate extra function",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-25T05:23:17+00:00",
+    "url": "https://github.com/remix-run/remix/commit/081b0c9bde4369eafea274c89adeb882b7968029"
+  },
+  {
+    "sha": "bc7a62400ab7f4952fbfdb627a9c055b937f0b5e",
+    "message": "Remove CJS build from route-pattern",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-25T05:17:57+00:00",
+    "url": "https://github.com/remix-run/remix/commit/bc7a62400ab7f4952fbfdb627a9c055b937f0b5e"
+  },
+  {
+    "sha": "b4eb7f5c8d8b4f9789ce17708edae71e5f6c4240",
+    "message": "Remove \"trailing wildcards\" support",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-25T05:12:46+00:00",
+    "url": "https://github.com/remix-run/remix/commit/b4eb7f5c8d8b4f9789ce17708edae71e5f6c4240"
+  },
+  {
+    "sha": "fb83d1039e7c6ca8c8a8e19d14bec6706498f76d",
+    "message": "Add pattern.href(...args) for URL generation",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-25T04:23:55+00:00",
+    "url": "https://github.com/remix-run/remix/commit/fb83d1039e7c6ca8c8a8e19d14bec6706498f76d"
+  },
+  {
+    "sha": "9ef6cdd4e82e79d5122e222dc10c011df46ba058",
+    "message": "Removed options from createHrefBuilder\n\nAlso, clean up join + stringify",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-25T04:04:42+00:00",
+    "url": "https://github.com/remix-run/remix/commit/9ef6cdd4e82e79d5122e222dc10c011df46ba058"
+  },
+  {
+    "sha": "a15ab7f5b5802d066db7641b21f0009a7f2bb5fb",
+    "message": "Remove enum support",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-24T22:32:40+00:00",
+    "url": "https://github.com/remix-run/remix/commit/a15ab7f5b5802d066db7641b21f0009a7f2bb5fb"
+  },
+  {
+    "sha": "1b8f78afcd7f500ec2f6e883cd1e12dff6e4aece",
+    "message": "Test createHandlers directly",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-24T22:24:17+00:00",
+    "url": "https://github.com/remix-run/remix/commit/1b8f78afcd7f500ec2f6e883cd1e12dff6e4aece"
+  },
+  {
+    "sha": "6d7f78321f07d67acaa5e2de8ab3479e383c8453",
+    "message": "Small changes",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-24T22:23:12+00:00",
+    "url": "https://github.com/remix-run/remix/commit/6d7f78321f07d67acaa5e2de8ab3479e383c8453"
+  },
+  {
+    "sha": "26a59819d0267c8b5429e2cacebe4ba0d1464847",
+    "message": "Make middleware 2nd arg to createRouter/createHandlers",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-24T18:34:34+00:00",
+    "url": "https://github.com/remix-run/remix/commit/26a59819d0267c8b5429e2cacebe4ba0d1464847"
+  },
+  {
+    "sha": "7e81f6a6f7ee98f22b858d1aa591ea4230ea8234",
+    "message": "Remove outdated spec doc",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-24T18:06:40+00:00",
+    "url": "https://github.com/remix-run/remix/commit/7e81f6a6f7ee98f22b858d1aa591ea4230ea8234"
+  },
+  {
+    "sha": "f334aeef12fc65e93cc8c6dff2505f2a99db859d",
+    "message": "Small test tweak",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-24T17:51:44+00:00",
+    "url": "https://github.com/remix-run/remix/commit/f334aeef12fc65e93cc8c6dff2505f2a99db859d"
+  },
+  {
+    "sha": "b6d7d9e7cf9ee8da05b653d6dfd3fc952b50a880",
+    "message": "Move route-schema into route-pattern package\n\nAlso, rename AppContext to AppStorage",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-24T17:47:54+00:00",
+    "url": "https://github.com/remix-run/remix/commit/b6d7d9e7cf9ee8da05b653d6dfd3fc952b50a880"
+  },
+  {
+    "sha": "d6bd4d9ea3d3156c536e00f3e8473c81782f0f3e",
+    "message": "Update CHANGELOG",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-24T15:45:41+00:00",
+    "url": "https://github.com/remix-run/remix/commit/d6bd4d9ea3d3156c536e00f3e8473c81782f0f3e"
+  },
+  {
+    "sha": "a63e3ae056f4633ccdb2e1db9fd00539de5b876d",
+    "message": "Small tweaks",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-24T15:40:40+00:00",
+    "url": "https://github.com/remix-run/remix/commit/a63e3ae056f4633ccdb2e1db9fd00539de5b876d"
+  },
+  {
+    "sha": "517ff59f2f8d5d77bb752adb3cb77180df0077ae",
+    "message": "Use string source instead of RegExp",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-24T15:40:33+00:00",
+    "url": "https://github.com/remix-run/remix/commit/517ff59f2f8d5d77bb752adb3cb77180df0077ae"
+  },
+  {
+    "sha": "65463d5acfa5c9000482a1dba6ca4b5992fe98e1",
+    "message": "Add RouteMap functionality to route-pattern",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-24T15:22:08+00:00",
+    "url": "https://github.com/remix-run/remix/commit/65463d5acfa5c9000482a1dba6ca4b5992fe98e1"
+  },
+  {
+    "sha": "2b673dcaa313fcdb41284f51fa1a4b0423285324",
+    "message": "Add logger middleware",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-23T18:49:58+00:00",
+    "url": "https://github.com/remix-run/remix/commit/2b673dcaa313fcdb41284f51fa1a4b0423285324"
+  },
+  {
+    "sha": "1f4489bac3e4d994df2f6e7ad7762624b06e2116",
+    "message": "Remove CJS build from router",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-23T18:23:32+00:00",
+    "url": "https://github.com/remix-run/remix/commit/1f4489bac3e4d994df2f6e7ad7762624b06e2116"
+  },
+  {
+    "sha": "132e5c2f441e8ddd65e17b4d198cf1da1dfca59d",
+    "message": "First working commit of router",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-23T18:19:56+00:00",
+    "url": "https://github.com/remix-run/remix/commit/132e5c2f441e8ddd65e17b4d198cf1da1dfca59d"
+  },
+  {
+    "sha": "654fe9d77da66b76090fa01d5c215afec45ca04a",
+    "message": "Update pnpm version",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-23T01:30:36+00:00",
+    "url": "https://github.com/remix-run/remix/commit/654fe9d77da66b76090fa01d5c215afec45ca04a"
+  },
+  {
+    "sha": "67b0c673d2dcc76dd3f21ba6cda8d37c97d5bada",
+    "message": "Remove route-builder and pluralization stuff\n\nDefine routes using plain JS objects",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-20T20:41:39+00:00",
+    "url": "https://github.com/remix-run/remix/commit/67b0c673d2dcc76dd3f21ba6cda8d37c97d5bada"
+  },
+  {
+    "sha": "4800cd9041ea3aa0ba1695e06c2bb353e15f342b",
+    "message": "wip",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-19T07:35:41+00:00",
+    "url": "https://github.com/remix-run/remix/commit/4800cd9041ea3aa0ba1695e06c2bb353e15f342b"
+  },
+  {
+    "sha": "ee4626f7507f0d6b137d85dffa7b80c444231ba1",
+    "message": "wip",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-18T19:50:28+00:00",
+    "url": "https://github.com/remix-run/remix/commit/ee4626f7507f0d6b137d85dffa7b80c444231ba1"
+  },
+  {
+    "sha": "8a1173069eb5c70c2a6375db1b74d635c90fe814",
+    "message": "wip",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-18T00:31:47+00:00",
+    "url": "https://github.com/remix-run/remix/commit/8a1173069eb5c70c2a6375db1b74d635c90fe814"
+  },
+  {
+    "sha": "693533acc4ff2afd1764ece2726ae63281894a5a",
+    "message": "Initial commit of fetch-router",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-08-20T18:33:29+00:00",
+    "url": "https://github.com/remix-run/remix/commit/693533acc4ff2afd1764ece2726ae63281894a5a"
+  },
+  {
+    "sha": "57aa161372d40d8a526176bdd8a4ab913d90cb1b",
+    "message": "Change event listeners to 'once'. (#10757)",
+    "author": "jacob-ebey",
+    "committer": "web-flow",
+    "date": "2025-09-24T17:53:34+00:00",
+    "url": "https://github.com/remix-run/remix/commit/57aa161372d40d8a526176bdd8a4ab913d90cb1b"
+  },
+  {
+    "sha": "d458139b415b8357fc13ee5848a491095ab2e74a",
+    "message": "Refactor some internals, tighten up parse + join types\n\njoin() and Join now operate on token arrays directly instead of strings",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-23T01:24:01+00:00",
+    "url": "https://github.com/remix-run/remix/commit/d458139b415b8357fc13ee5848a491095ab2e74a"
+  },
+  {
+    "sha": "f1e47a1b60f894d28cb0c79457137e599f1b9685",
+    "message": "Some code cleanup",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-22T16:43:08+00:00",
+    "url": "https://github.com/remix-run/remix/commit/f1e47a1b60f894d28cb0c79457137e599f1b9685"
+  },
+  {
+    "sha": "4e016d69c96442f7d35421a50bc9d6c946badcbe",
+    "message": "Finer-grained parsing using separator tokens",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-21T05:35:21+00:00",
+    "url": "https://github.com/remix-run/remix/commit/4e016d69c96442f7d35421a50bc9d6c946badcbe"
+  },
+  {
+    "sha": "1d1df90802c05bb96f7b310c4541e8ddfdfc6e2d",
+    "message": "Small perf optimization",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-20T23:29:09+00:00",
+    "url": "https://github.com/remix-run/remix/commit/1d1df90802c05bb96f7b310c4541e8ddfdfc6e2d"
+  },
+  {
+    "sha": "fbc16e5823d858de1b16924008963ca7ae74e417",
+    "message": "Trailing wildcard makes preceeding slash optional",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-20T23:16:42+00:00",
+    "url": "https://github.com/remix-run/remix/commit/fbc16e5823d858de1b16924008963ca7ae74e417"
+  },
+  {
+    "sha": "accb80466dc91ea2742fb506a93b2dfbf1feab26",
+    "message": "More efficient parse",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-20T22:23:34+00:00",
+    "url": "https://github.com/remix-run/remix/commit/accb80466dc91ea2742fb506a93b2dfbf1feab26"
+  },
+  {
+    "sha": "9dcd01d224f2536600b9303fd55130fccbdb0fe9",
+    "message": "Small tweaks",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-20T21:01:21+00:00",
+    "url": "https://github.com/remix-run/remix/commit/9dcd01d224f2536600b9303fd55130fccbdb0fe9"
+  },
+  {
+    "sha": "14112039662d83c05cc7d9d619bb0d976a0b3527",
+    "message": "Remove HrefBuilderArgs from public API surface",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-20T20:48:31+00:00",
+    "url": "https://github.com/remix-run/remix/commit/14112039662d83c05cc7d9d619bb0d976a0b3527"
+  },
+  {
+    "sha": "cab3b685af2bcaac8d8d2aa3b865ce66373b2044",
+    "message": "Cleanup and simplify some internal types",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-19T07:30:09+00:00",
+    "url": "https://github.com/remix-run/remix/commit/cab3b685af2bcaac8d8d2aa3b865ce66373b2044"
+  },
+  {
+    "sha": "7e4c022cec5b311205334aeb8bfe6c3fa6c8e879",
+    "message": "Simplify HrefBuilder type\n\nAlso, expose helpers that make it easier to create custom href builders",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-19T06:39:41+00:00",
+    "url": "https://github.com/remix-run/remix/commit/7e4c022cec5b311205334aeb8bfe6c3fa6c8e879"
+  },
+  {
+    "sha": "18862e4d16989427df7a5791e0e16cbba31fa689",
+    "message": "Export Join from main index",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-18T00:40:56+00:00",
+    "url": "https://github.com/remix-run/remix/commit/18862e4d16989427df7a5791e0e16cbba31fa689"
+  },
+  {
+    "sha": "48dca93c898ff28f40dd2eb31ac3f1f3ec814b2c",
+    "message": "Fix minor issue when joining base paths without leading slash",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-18T00:40:46+00:00",
+    "url": "https://github.com/remix-run/remix/commit/48dca93c898ff28f40dd2eb31ac3f1f3ec814b2c"
+  },
+  {
+    "sha": "35f34932bef2e5afefedb3ca6282aa7b195c9d6e",
+    "message": "Remove errantly committed file",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-17T21:19:13+00:00",
+    "url": "https://github.com/remix-run/remix/commit/35f34932bef2e5afefedb3ca6282aa7b195c9d6e"
+  },
+  {
+    "sha": "250b729f89c24432107b8347ad2a99e92fe0f466",
+    "message": "Remove errant comment",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-17T19:51:52+00:00",
+    "url": "https://github.com/remix-run/remix/commit/250b729f89c24432107b8347ad2a99e92fe0f466"
+  },
+  {
+    "sha": "da4cb8c477dcbbe01fdb3db75aebf3ce5358d130",
+    "message": "Update workflow to checkout v2 tag",
+    "author": "brophdawg11",
+    "committer": "brophdawg11",
+    "date": "2025-09-17T19:29:43+00:00",
+    "url": "https://github.com/remix-run/remix/commit/da4cb8c477dcbbe01fdb3db75aebf3ce5358d130"
+  },
+  {
+    "sha": "f318862694761aec44f08ef9df7287805e577b7d",
+    "message": "Change publish command to pnpm publish-ci",
+    "author": "brophdawg11",
+    "committer": "web-flow",
+    "date": "2025-09-17T18:43:05+00:00",
+    "url": "https://github.com/remix-run/remix/commit/f318862694761aec44f08ef9df7287805e577b7d"
+  },
+  {
+    "sha": "9313340db75d934df6df6d256771ad4f4b1bc223",
+    "message": "Add github workflow for v2 publishes (#10749)",
+    "author": "brophdawg11",
+    "committer": "web-flow",
+    "date": "2025-09-17T18:30:31+00:00",
+    "url": "https://github.com/remix-run/remix/commit/9313340db75d934df6df6d256771ad4f4b1bc223"
+  },
+  {
+    "sha": "a25111e6fcb171a17394f1802d80022369bef953",
+    "message": "More types cleanup",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-17T17:46:35+00:00",
+    "url": "https://github.com/remix-run/remix/commit/a25111e6fcb171a17394f1802d80022369bef953"
+  },
+  {
+    "sha": "c2442ddb953ad863b690acd12e7a1e6669d682da",
+    "message": "Some types cleanup",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-17T17:43:47+00:00",
+    "url": "https://github.com/remix-run/remix/commit/c2442ddb953ad863b690acd12e7a1e6669d682da"
+  },
+  {
+    "sha": "1600c5211f90dd39bc8b366a2331c5030b115fd9",
+    "message": "Rename resolve => join\n\nAlso, add pattern.join(base, options) and use that instead of `base` option in the constructor.",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-17T17:29:26+00:00",
+    "url": "https://github.com/remix-run/remix/commit/1600c5211f90dd39bc8b366a2331c5030b115fd9"
+  },
+  {
+    "sha": "488d3b19947bad6ce35271c1b9869fa803435104",
+    "message": "Remove base as second arg to RoutePattern\n\nIt must always be passed in options",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-17T15:05:58+00:00",
+    "url": "https://github.com/remix-run/remix/commit/488d3b19947bad6ce35271c1b9869fa803435104"
+  },
+  {
+    "sha": "d3d02371d6bcf716f3f160ff12bb4f81ad49e511",
+    "message": "Fix base + input inference",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-17T14:49:06+00:00",
+    "url": "https://github.com/remix-run/remix/commit/d3d02371d6bcf716f3f160ff12bb4f81ad49e511"
+  },
+  {
+    "sha": "e76956c9db10c6b07c7c2cef0ecd55cf7054aab4",
+    "message": "Add \"base\" option to RoutePattern\n\nThis allows a RoutePattern to be built *relative to another pattern*",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-17T04:59:31+00:00",
+    "url": "https://github.com/remix-run/remix/commit/e76956c9db10c6b07c7c2cef0ecd55cf7054aab4"
+  },
+  {
+    "sha": "a12ca79564f4f9e1630ff30db19c789106390eb1",
+    "message": "Bump pnpm version",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-17T05:35:23+00:00",
+    "url": "https://github.com/remix-run/remix/commit/a12ca79564f4f9e1630ff30db19c789106390eb1"
+  },
+  {
+    "sha": "45c3c8ddd39abd844038a65dcdc2ad76af5c906a",
+    "message": "Give parse() result a consistent object shape\n\nAlso, add tests to ensure Parse type matches parse() implementation",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-17T05:30:37+00:00",
+    "url": "https://github.com/remix-run/remix/commit/45c3c8ddd39abd844038a65dcdc2ad76af5c906a"
+  },
+  {
+    "sha": "768ff1c537674440fca2e7816a65f6e27096c12b",
+    "message": "Give split() result a consistent object shape\n\nAlso, more stringent tests for Split type to make it match split() result exactly.",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-17T05:01:29+00:00",
+    "url": "https://github.com/remix-run/remix/commit/768ff1c537674440fca2e7816a65f6e27096c12b"
+  },
+  {
+    "sha": "bd960924881aa8120b026ad642f5865050b20192",
+    "message": "Release node-fetch-server@0.9.0",
+    "author": "brophdawg11",
+    "committer": "brophdawg11",
+    "date": "2025-09-16T19:32:27+00:00",
+    "url": "https://github.com/remix-run/remix/commit/bd960924881aa8120b026ad642f5865050b20192"
+  },
+  {
+    "sha": "2fdd64712fcdf9a89ffd4e46a2851a1cd336e875",
+    "message": "route-pattern: type testing utilities (#10751)",
+    "author": "pcattori",
+    "committer": "web-flow",
+    "date": "2025-09-15T19:23:07+00:00",
+    "url": "https://github.com/remix-run/remix/commit/2fdd64712fcdf9a89ffd4e46a2851a1cd336e875"
+  },
+  {
+    "sha": "8d52f6d0a6509744140800841d018f9f1f01581e",
+    "message": "route-pattern: colocate types with their corresponding runtime code (#10750)",
+    "author": "pcattori",
+    "committer": "web-flow",
+    "date": "2025-09-15T19:01:20+00:00",
+    "url": "https://github.com/remix-run/remix/commit/8d52f6d0a6509744140800841d018f9f1f01581e"
+  },
+  {
+    "sha": "07cfbb85b6ae28214cb4229307a121e7816317c2",
+    "message": "route-pattern: fix `Parse` type distribution (#10747)",
+    "author": "pcattori",
+    "committer": "web-flow",
+    "date": "2025-09-12T17:27:25+00:00",
+    "url": "https://github.com/remix-run/remix/commit/07cfbb85b6ae28214cb4229307a121e7816317c2"
+  },
+  {
+    "sha": "6fd7174ee3cd2ef73aeff129cb7c3e500f69345a",
+    "message": "route-pattern: benchmark `Parse` type (#10746)",
+    "author": "pcattori",
+    "committer": "web-flow",
+    "date": "2025-09-12T17:20:34+00:00",
+    "url": "https://github.com/remix-run/remix/commit/6fd7174ee3cd2ef73aeff129cb7c3e500f69345a"
+  },
+  {
+    "sha": "ad32588b316283280ae82b86e62b2f884013eafc",
+    "message": "feat(node-fetch-server): support `statusText` in HTTP/1 responses (#10745)",
+    "author": "brophdawg11",
+    "committer": "web-flow",
+    "date": "2025-09-12T16:05:32+00:00",
+    "url": "https://github.com/remix-run/remix/commit/ad32588b316283280ae82b86e62b2f884013eafc"
+  },
+  {
+    "sha": "7bd344c2cd0bcebef22e172324e5aecb56c542da",
+    "message": "Fix typecheck",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-12T15:59:45+00:00",
+    "url": "https://github.com/remix-run/remix/commit/7bd344c2cd0bcebef22e172324e5aecb56c542da"
+  },
+  {
+    "sha": "027735fdf78babbe6255deb0646b4bb5a88f84bd",
+    "message": "Expose RouteMatch as public API",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-12T00:25:16+00:00",
+    "url": "https://github.com/remix-run/remix/commit/027735fdf78babbe6255deb0646b4bb5a88f84bd"
+  },
+  {
+    "sha": "883a1ccc0e086a73ba9195ebcd9b9589eab7c259",
+    "message": "Release node-fetch-server@0.8.1",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-11T23:03:24+00:00",
+    "url": "https://github.com/remix-run/remix/commit/883a1ccc0e086a73ba9195ebcd9b9589eab7c259"
+  },
+  {
+    "sha": "59fa981a0bca0bfeb7fe049ec8e7705a3a1d21ce",
+    "message": "Add tests for #10726",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-11T22:59:44+00:00",
+    "url": "https://github.com/remix-run/remix/commit/59fa981a0bca0bfeb7fe049ec8e7705a3a1d21ce"
+  },
+  {
+    "sha": "97ada28fe5131dd5d48b947bee90b7063ae527df",
+    "message": "Fix type errors",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-11T22:50:59+00:00",
+    "url": "https://github.com/remix-run/remix/commit/97ada28fe5131dd5d48b947bee90b7063ae527df"
+  },
+  {
+    "sha": "8a23f5f551bb5edea492b7e452eaedf7dd2fddfc",
+    "message": "fix(node-fetch-server): fix logic for aborting requests (#10726)",
+    "author": "MichaelDeBoey",
+    "committer": "web-flow",
+    "date": "2025-09-11T22:41:53+00:00",
+    "url": "https://github.com/remix-run/remix/commit/8a23f5f551bb5edea492b7e452eaedf7dd2fddfc"
+  },
+  {
+    "sha": "2e779246e24bd7ad203113eee6fb7a3da5dd0b24",
+    "message": "docs(*): fix GitHub links to point to main branch (#10731)",
+    "author": "machour",
+    "committer": "web-flow",
+    "date": "2025-09-11T22:40:34+00:00",
+    "url": "https://github.com/remix-run/remix/commit/2e779246e24bd7ad203113eee6fb7a3da5dd0b24"
+  },
+  {
+    "sha": "3973880277f78c87928657f09d33426eebfe0d04",
+    "message": "Small tweaks",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-11T22:39:28+00:00",
+    "url": "https://github.com/remix-run/remix/commit/3973880277f78c87928657f09d33426eebfe0d04"
+  },
+  {
+    "sha": "83a2ac979ba86f7aee744437a2f748ef0129f023",
+    "message": "Release route-pattern@0.11.0",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-11T22:07:42+00:00",
+    "url": "https://github.com/remix-run/remix/commit/83a2ac979ba86f7aee744437a2f748ef0129f023"
+  },
+  {
+    "sha": "453508667c59694f379f9c77f83907cbc1893576",
+    "message": "Remove CLAUDE.md",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-11T21:29:55+00:00",
+    "url": "https://github.com/remix-run/remix/commit/453508667c59694f379f9c77f83907cbc1893576"
+  },
+  {
+    "sha": "c6e22dc5465a23a4f52221f21ffee15c3a8f1264",
+    "message": "Allow RoutePattern directly in href()",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-11T16:53:58+00:00",
+    "url": "https://github.com/remix-run/remix/commit/c6e22dc5465a23a4f52221f21ffee15c3a8f1264"
+  },
+  {
+    "sha": "678736017577d23d27b4a90f23a7654b55f894f9",
+    "message": "Rename Node => Token, NodeList => TokenList",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-11T16:42:08+00:00",
+    "url": "https://github.com/remix-run/remix/commit/678736017577d23d27b4a90f23a7654b55f894f9"
+  },
+  {
+    "sha": "1e6d015cd0103e1e317c416caa7e76e11f5ea422",
+    "message": "Accept RoutePattern as generic in createHrefBuilder",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-10T23:53:42+00:00",
+    "url": "https://github.com/remix-run/remix/commit/1e6d015cd0103e1e317c416caa7e76e11f5ea422"
+  },
+  {
+    "sha": "f2356f72977c7c82ed20d78c6d406abb312b05a3",
+    "message": "Simplify inline type declaration",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-04T16:33:01+00:00",
+    "url": "https://github.com/remix-run/remix/commit/f2356f72977c7c82ed20d78c6d406abb312b05a3"
+  },
+  {
+    "sha": "eb7a333d93658fd3015c46d6cd96aed91c4b1700",
+    "message": "Remove unneeded export",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-04T16:31:02+00:00",
+    "url": "https://github.com/remix-run/remix/commit/eb7a333d93658fd3015c46d6cd96aed91c4b1700"
+  },
+  {
+    "sha": "164cabb41e09cdcf386ccb2f0a489e4e998e2e8d",
+    "message": "Release route-pattern@0.10.0",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-04T16:25:07+00:00",
+    "url": "https://github.com/remix-run/remix/commit/164cabb41e09cdcf386ccb2f0a489e4e998e2e8d"
+  },
+  {
+    "sha": "c9cecc6bb68ad684be08d9ecdf393ddbda86706d",
+    "message": "Fix search matching",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-04T16:22:35+00:00",
+    "url": "https://github.com/remix-run/remix/commit/c9cecc6bb68ad684be08d9ecdf393ddbda86706d"
+  },
+  {
+    "sha": "32a76c185c6fdf0d445c4fe5410413588dd051f0",
+    "message": "Small tweaks",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-04T15:01:04+00:00",
+    "url": "https://github.com/remix-run/remix/commit/32a76c185c6fdf0d445c4fe5410413588dd051f0"
+  },
+  {
+    "sha": "6a586f8e2c077213d226b0a41b9b34c478da222b",
+    "message": "Add match.url",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-04T14:51:56+00:00",
+    "url": "https://github.com/remix-run/remix/commit/6a586f8e2c077213d226b0a41b9b34c478da222b"
+  },
+  {
+    "sha": "f3bf9a79f3e2803cabbcb4d48207d8299ad2ab57",
+    "message": "Update decision doc",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-04T14:38:31+00:00",
+    "url": "https://github.com/remix-run/remix/commit/f3bf9a79f3e2803cabbcb4d48207d8299ad2ab57"
+  },
+  {
+    "sha": "701b76fd01766b0215d2ad40be015d2b8eda5bec",
+    "message": "Release route-pattern@0.9.1",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-04T13:16:00+00:00",
+    "url": "https://github.com/remix-run/remix/commit/701b76fd01766b0215d2ad40be015d2b8eda5bec"
+  },
+  {
+    "sha": "4e3dcb2f4bbed94bdd27fa2bac1ab72e23f04a5b",
+    "message": "Fix a bunch of bugs",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-04T13:13:12+00:00",
+    "url": "https://github.com/remix-run/remix/commit/4e3dcb2f4bbed94bdd27fa2bac1ab72e23f04a5b"
+  },
+  {
+    "sha": "32ac7ce7478f6d76d7be5cdf07d3a8e8a6953b97",
+    "message": "Release route-pattern@0.9.0",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-03T23:03:50+00:00",
+    "url": "https://github.com/remix-run/remix/commit/32ac7ce7478f6d76d7be5cdf07d3a8e8a6953b97"
+  },
+  {
+    "sha": "ed3dd5484886789bdd03f3f23c01fbae507e5198",
+    "message": "Update README",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-03T23:02:14+00:00",
+    "url": "https://github.com/remix-run/remix/commit/ed3dd5484886789bdd03f3f23c01fbae507e5198"
+  },
+  {
+    "sha": "b173b1afe8a4af86166b73fb5cb47ac9dd0de08b",
+    "message": "Internal clean up on route-pattern",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-03T22:54:14+00:00",
+    "url": "https://github.com/remix-run/remix/commit/b173b1afe8a4af86166b73fb5cb47ac9dd0de08b"
+  },
+  {
+    "sha": "4df0ed7cf45dc2f72dbb4faaf30f5c9a94da861c",
+    "message": "Update links",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-03T14:30:39+00:00",
+    "url": "https://github.com/remix-run/remix/commit/4df0ed7cf45dc2f72dbb4faaf30f5c9a94da861c"
+  },
+  {
+    "sha": "37eff825b1575de2e8906020aa2cd205e12daf04",
+    "message": "Update route-pattern docs",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-03T14:29:41+00:00",
+    "url": "https://github.com/remix-run/remix/commit/37eff825b1575de2e8906020aa2cd205e12daf04"
+  },
+  {
+    "sha": "9714c09797f5639bbe34014a0d9795f52fbb1d58",
+    "message": "Add search string to Match interface",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-03T14:28:52+00:00",
+    "url": "https://github.com/remix-run/remix/commit/9714c09797f5639bbe34014a0d9795f52fbb1d58"
+  },
+  {
+    "sha": "813203344c7c203484bd19a0851670a4b01e7835",
+    "message": "Small correction in decision doc",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-03T05:35:25+00:00",
+    "url": "https://github.com/remix-run/remix/commit/813203344c7c203484bd19a0851670a4b01e7835"
+  },
+  {
+    "sha": "10d1036f80711e97d4840c5c1fa2b5e73678a16d",
+    "message": "Small tweak to CHANGELOG",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-03T05:33:12+00:00",
+    "url": "https://github.com/remix-run/remix/commit/10d1036f80711e97d4840c5c1fa2b5e73678a16d"
+  },
+  {
+    "sha": "64ba833ffa1bc66f36e531749254f0010aaa6f8e",
+    "message": "Add RoutePattern vs URLPattern decision doc stub",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-03T05:28:57+00:00",
+    "url": "https://github.com/remix-run/remix/commit/64ba833ffa1bc66f36e531749254f0010aaa6f8e"
+  },
+  {
+    "sha": "b9e841a5704473241149bbcff12afa3d4a4ed477",
+    "message": "Add wildcard matching tests",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-03T05:28:39+00:00",
+    "url": "https://github.com/remix-run/remix/commit/b9e841a5704473241149bbcff12afa3d4a4ed477"
+  },
+  {
+    "sha": "ec299435a2691f385d4f65b272321956580f9aa9",
+    "message": "Allow supplying default protocol with a trailing colon in createHrefBuilder()",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-03T04:46:46+00:00",
+    "url": "https://github.com/remix-run/remix/commit/ec299435a2691f385d4f65b272321956580f9aa9"
+  },
+  {
+    "sha": "893ace04e9bb417925820ccec6a9057325f01663",
+    "message": "Remove .claude dir",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-03T04:38:11+00:00",
+    "url": "https://github.com/remix-run/remix/commit/893ace04e9bb417925820ccec6a9057325f01663"
+  },
+  {
+    "sha": "6832fb7832033bdde287c67ac6579b716ae33116",
+    "message": "Tighten up match.params types with optionals",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-03T04:34:17+00:00",
+    "url": "https://github.com/remix-run/remix/commit/6832fb7832033bdde287c67ac6579b716ae33116"
+  },
+  {
+    "sha": "47c295ed68ce38c4189cd180668ad0cc15415dd0",
+    "message": "Add ignoreCase option to RoutePattern",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-03T04:21:14+00:00",
+    "url": "https://github.com/remix-run/remix/commit/47c295ed68ce38c4189cd180668ad0cc15415dd0"
+  },
+  {
+    "sha": "d190072068157126ea46c51b0e943ac808abe2d0",
+    "message": "Release route-pattern@0.8.0",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-03T03:08:04+00:00",
+    "url": "https://github.com/remix-run/remix/commit/d190072068157126ea46c51b0e943ac808abe2d0"
+  },
+  {
+    "sha": "635eafe463aafe1d8bae2556b37c3ba5b90e4bc9",
+    "message": "Type level refinements in href()\n\nAlso:\n- accept optionals/enums in href()\n- accept non-string param values in href()\n- omit optionals with missing/undefined params",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-03T03:05:27+00:00",
+    "url": "https://github.com/remix-run/remix/commit/635eafe463aafe1d8bae2556b37c3ba5b90e4bc9"
+  },
+  {
+    "sha": "574901ca2cc47469b10d0572a83da985a9f8ac15",
+    "message": "route-pattern: refactor `Params` to use `PartNode` types",
+    "author": "pcattori",
+    "committer": "pcattori",
+    "date": "2025-09-02T15:53:38+00:00",
+    "url": "https://github.com/remix-run/remix/commit/574901ca2cc47469b10d0572a83da985a9f8ac15"
+  },
+  {
+    "sha": "07b1fa9ac6a07b521ae17e3ae901280e7b17ef83",
+    "message": "route-pattern: `Variant<string>` should be `string`",
+    "author": "pcattori",
+    "committer": "pcattori",
+    "date": "2025-09-02T15:31:37+00:00",
+    "url": "https://github.com/remix-run/remix/commit/07b1fa9ac6a07b521ae17e3ae901280e7b17ef83"
+  },
+  {
+    "sha": "52278cf57dc9e6a4eb458165d7d9e4c17ada0f77",
+    "message": "route-pattern: key-optional `Params`",
+    "author": "pcattori",
+    "committer": "pcattori",
+    "date": "2025-09-02T15:20:52+00:00",
+    "url": "https://github.com/remix-run/remix/commit/52278cf57dc9e6a4eb458165d7d9e4c17ada0f77"
+  },
+  {
+    "sha": "3b827550e70ef3a2e795819d5dfe9c684bc34477",
+    "message": "route-pattern: replace obsolete `Param` type with new `Params` type",
+    "author": "pcattori",
+    "committer": "pcattori",
+    "date": "2025-09-02T15:12:48+00:00",
+    "url": "https://github.com/remix-run/remix/commit/3b827550e70ef3a2e795819d5dfe9c684bc34477"
+  },
+  {
+    "sha": "03e6bb3f411f1ff518474a98c528147ecf183552",
+    "message": "Release route-pattern@0.7.0",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-01T16:51:02+00:00",
+    "url": "https://github.com/remix-run/remix/commit/03e6bb3f411f1ff518474a98c528147ecf183552"
+  },
+  {
+    "sha": "50bfaef0cc35f9580db87bf54ae70f88dc04711a",
+    "message": "Style tweaks",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-01T16:50:33+00:00",
+    "url": "https://github.com/remix-run/remix/commit/50bfaef0cc35f9580db87bf54ae70f88dc04711a"
+  },
+  {
+    "sha": "a80250a96c0c4b0117b9b5c2ca08c2feb35f1d22",
+    "message": "Fix using unnamed wildcards in `href()`",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-01T16:47:08+00:00",
+    "url": "https://github.com/remix-run/remix/commit/a80250a96c0c4b0117b9b5c2ca08c2feb35f1d22"
+  },
+  {
+    "sha": "2557254acc8ed8bf790c282d80ec1d5dc9301e77",
+    "message": "Add support for nested optionals",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-01T05:42:58+00:00",
+    "url": "https://github.com/remix-run/remix/commit/2557254acc8ed8bf790c282d80ec1d5dc9301e77"
+  },
+  {
+    "sha": "6f5790ba1f7715c900f72b8d28f7273cbcad1c99",
+    "message": "Small optimization for matching search params",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-01T04:51:09+00:00",
+    "url": "https://github.com/remix-run/remix/commit/6f5790ba1f7715c900f72b8d28f7273cbcad1c99"
+  },
+  {
+    "sha": "1d95c1c569fae8f58ff0252d7132a9f98bef68ea",
+    "message": "Unroll parse tests into individual test cases",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-01T01:13:24+00:00",
+    "url": "https://github.com/remix-run/remix/commit/1d95c1c569fae8f58ff0252d7132a9f98bef68ea"
+  },
+  {
+    "sha": "2d87c009261e01a8f016dfe716f4511628a7e26d",
+    "message": "Type-safe pattern.match().params",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-09-01T00:50:57+00:00",
+    "url": "https://github.com/remix-run/remix/commit/2d87c009261e01a8f016dfe716f4511628a7e26d"
+  },
+  {
+    "sha": "549ce3b15a9df88c8ec77b70391242b5908b2157",
+    "message": "Eliminate duplicate Ast type",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-08-31T23:53:27+00:00",
+    "url": "https://github.com/remix-run/remix/commit/549ce3b15a9df88c8ec77b70391242b5908b2157"
+  },
+  {
+    "sha": "7a518bc79a1e02773e0ed6d0c4642168d4519863",
+    "message": "route-pattern: separate `variant` module",
+    "author": "pcattori",
+    "committer": "pcattori",
+    "date": "2025-08-31T18:38:00+00:00",
+    "url": "https://github.com/remix-run/remix/commit/7a518bc79a1e02773e0ed6d0c4642168d4519863"
+  },
+  {
+    "sha": "8158b8860c41cb43e98d23a76b849278c346e508",
+    "message": "route-pattern: simplify type access for `Variable` name",
+    "author": "pcattori",
+    "committer": "pcattori",
+    "date": "2025-08-31T18:30:45+00:00",
+    "url": "https://github.com/remix-run/remix/commit/8158b8860c41cb43e98d23a76b849278c346e508"
+  },
+  {
+    "sha": "7d3869872decda019db509bd999f533c3412d61a",
+    "message": "route-pattern: restructure and reformat type tests",
+    "author": "pcattori",
+    "committer": "pcattori",
+    "date": "2025-08-29T19:06:53+00:00",
+    "url": "https://github.com/remix-run/remix/commit/7d3869872decda019db509bd999f533c3412d61a"
+  },
+  {
+    "sha": "2cf69cc1f83d25fa69793947244bd393e38817c8",
+    "message": "route-pattern: shared `Assert` & `IsEqual` for type testing",
+    "author": "pcattori",
+    "committer": "pcattori",
+    "date": "2025-08-29T18:56:23+00:00",
+    "url": "https://github.com/remix-run/remix/commit/2cf69cc1f83d25fa69793947244bd393e38817c8"
+  },
+  {
+    "sha": "a25f26be1e82f88705c578bdf3b44d080f44da41",
+    "message": "route-pattern: simplify `SplitHost`",
+    "author": "pcattori",
+    "committer": "pcattori",
+    "date": "2025-08-29T18:51:22+00:00",
+    "url": "https://github.com/remix-run/remix/commit/a25f26be1e82f88705c578bdf3b44d080f44da41"
+  },
+  {
+    "sha": "57d2d4fb05238c0898b6455adb4b5adad89b8df2",
+    "message": "route-pattern: format types",
+    "author": "pcattori",
+    "committer": "pcattori",
+    "date": "2025-08-29T17:19:36+00:00",
+    "url": "https://github.com/remix-run/remix/commit/57d2d4fb05238c0898b6455adb4b5adad89b8df2"
+  },
+  {
+    "sha": "dcba9988a5265ec6ff1d48a4b734d44442977009",
+    "message": "route-pattern: simplify `IsDigit`",
+    "author": "pcattori",
+    "committer": "pcattori",
+    "date": "2025-08-31T18:26:22+00:00",
+    "url": "https://github.com/remix-run/remix/commit/dcba9988a5265ec6ff1d48a4b734d44442977009"
+  },
+  {
+    "sha": "34e3cab5c898b8880b7df96aa366865ff41e96f5",
+    "message": "route-pattern: disambiguate parsed part (\"part\") from parsed pattern (\"ast\")",
+    "author": "pcattori",
+    "committer": "pcattori",
+    "date": "2025-08-29T17:04:37+00:00",
+    "url": "https://github.com/remix-run/remix/commit/34e3cab5c898b8880b7df96aa366865ff41e96f5"
+  },
+  {
+    "sha": "cf733e462b7611f8ee0b9ee8f95715b2d239163f",
+    "message": "route-pattern: consolidate access to `Part` node types into `PartNode`",
+    "author": "pcattori",
+    "committer": "pcattori",
+    "date": "2025-08-29T17:02:05+00:00",
+    "url": "https://github.com/remix-run/remix/commit/cf733e462b7611f8ee0b9ee8f95715b2d239163f"
+  },
+  {
+    "sha": "5b9872cfc41cce0778b051ecfd3777c694832104",
+    "message": "route-pattern: `PartParams` includes `*` for unnamed wildcards",
+    "author": "pcattori",
+    "committer": "pcattori",
+    "date": "2025-08-29T16:39:26+00:00",
+    "url": "https://github.com/remix-run/remix/commit/5b9872cfc41cce0778b051ecfd3777c694832104"
+  },
+  {
+    "sha": "11464dd8e19d37ff5e075d65dd084b6758510715",
+    "message": "Type improvements for href()",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-08-29T04:05:04+00:00",
+    "url": "https://github.com/remix-run/remix/commit/11464dd8e19d37ff5e075d65dd084b6758510715"
+  },
+  {
+    "sha": "e950fd7a79ce9d2c9b95a94421023d1fc85f5df5",
+    "message": "Release route-pattern@0.6.0",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-08-29T00:45:23+00:00",
+    "url": "https://github.com/remix-run/remix/commit/e950fd7a79ce9d2c9b95a94421023d1fc85f5df5"
+  },
+  {
+    "sha": "17aa84a7c6ddced3bd994119d035b37d96fceb78",
+    "message": "Update CHANGELOG",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-08-29T00:45:06+00:00",
+    "url": "https://github.com/remix-run/remix/commit/17aa84a7c6ddced3bd994119d035b37d96fceb78"
+  },
+  {
+    "sha": "14157bb6ad5d63ba22b6e6ae57da19d0338f45bd",
+    "message": "Add support for duplicate variable names, right-most shows up in params",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-08-29T00:40:45+00:00",
+    "url": "https://github.com/remix-run/remix/commit/14157bb6ad5d63ba22b6e6ae57da19d0338f45bd"
+  },
+  {
+    "sha": "6bc578fb2436ed2614c86e8f53a9a2cb07feb407",
+    "message": "route-pattern: `currentNodes` as a getter",
+    "author": "pcattori",
+    "committer": "pcattori",
+    "date": "2025-08-28T18:43:05+00:00",
+    "url": "https://github.com/remix-run/remix/commit/6bc578fb2436ed2614c86e8f53a9a2cb07feb407"
+  },
+  {
+    "sha": "4155f647855115be98e407887ff8296ad3dc1b60",
+    "message": "route-pattern: rename `partType` to `partName`",
+    "author": "pcattori",
+    "committer": "pcattori",
+    "date": "2025-08-28T18:40:15+00:00",
+    "url": "https://github.com/remix-run/remix/commit/4155f647855115be98e407887ff8296ad3dc1b60"
+  },
+  {
+    "sha": "574dd034c83d5d394734137826fa733f9e92b1bc",
+    "message": "route-pattern: rename 'ast' to 'part' when refering to a `Part`",
+    "author": "pcattori",
+    "committer": "pcattori",
+    "date": "2025-08-28T18:37:45+00:00",
+    "url": "https://github.com/remix-run/remix/commit/574dd034c83d5d394734137826fa733f9e92b1bc"
+  },
+  {
+    "sha": "2514c5749513f6155847b7084caa53793ad6219a",
+    "message": "route-pattern: non-optional `partType`",
+    "author": "pcattori",
+    "committer": "pcattori",
+    "date": "2025-08-28T18:36:38+00:00",
+    "url": "https://github.com/remix-run/remix/commit/2514c5749513f6155847b7084caa53793ad6219a"
+  },
+  {
+    "sha": "f8fc39be861519fa4d9bd3198fe6c044defb1aee",
+    "message": "add route-pattern to top-level README (#10725)",
+    "author": "pcattori",
+    "committer": "web-flow",
+    "date": "2025-08-27T16:02:28+00:00",
+    "url": "https://github.com/remix-run/remix/commit/f8fc39be861519fa4d9bd3198fe6c044defb1aee"
+  },
+  {
+    "sha": "5dbcb7b58481b66bd768f7d80ad6a7da1a5a51f9",
+    "message": "Update GitHub workflows",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-08-27T01:15:53+00:00",
+    "url": "https://github.com/remix-run/remix/commit/5dbcb7b58481b66bd768f7d80ad6a7da1a5a51f9"
+  },
+  {
+    "sha": "a08e3fc0f82b2ecf25a2cb20db1a501513ae5257",
+    "message": "Throw when required params are missing",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-08-25T18:03:51+00:00",
+    "url": "https://github.com/remix-run/remix/commit/a08e3fc0f82b2ecf25a2cb20db1a501513ae5257"
+  },
+  {
+    "sha": "b9612b5809fe1e58a1a396c79fef7d2d147dfad7",
+    "message": "Add multi-segment test for unnamed wildcard matching",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-08-25T17:52:39+00:00",
+    "url": "https://github.com/remix-run/remix/commit/b9612b5809fe1e58a1a396c79fef7d2d147dfad7"
+  },
+  {
+    "sha": "e5131c08ed2fb79531b1c5f609fad93cd05f89e3",
+    "message": "Add tests for overwriting pattern search params",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-08-25T17:51:50+00:00",
+    "url": "https://github.com/remix-run/remix/commit/e5131c08ed2fb79531b1c5f609fad93cd05f89e3"
+  },
+  {
+    "sha": "d668210ca2d077bb806cf9c3cdd5bddfe752a77c",
+    "message": "Add ParseError and detailed error reporting",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-08-25T16:42:03+00:00",
+    "url": "https://github.com/remix-run/remix/commit/d668210ca2d077bb806cf9c3cdd5bddfe752a77c"
+  },
+  {
+    "sha": "4230d1aad85315573ccc01e2a60169b81f38d8a9",
+    "message": "Cleanup unused imports, extraneous types",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-08-25T15:30:14+00:00",
+    "url": "https://github.com/remix-run/remix/commit/4230d1aad85315573ccc01e2a60169b81f38d8a9"
+  },
+  {
+    "sha": "fbb0ea70e1109259b3713b3dc97124eb0d6b4e75",
+    "message": "Minor simplifications",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-08-22T02:50:31+00:00",
+    "url": "https://github.com/remix-run/remix/commit/fbb0ea70e1109259b3713b3dc97124eb0d6b4e75"
+  },
+  {
+    "sha": "7c388960e31995c67978555043cfee22eb985e70",
+    "message": "Update README",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-08-22T02:33:20+00:00",
+    "url": "https://github.com/remix-run/remix/commit/7c388960e31995c67978555043cfee22eb985e70"
+  },
+  {
+    "sha": "90dc151acafbf79ced8bbf7e0c9955b3103226c4",
+    "message": "Allow optionals and enums in href sources",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-08-22T02:33:14+00:00",
+    "url": "https://github.com/remix-run/remix/commit/90dc151acafbf79ced8bbf7e0c9955b3103226c4"
+  },
+  {
+    "sha": "0482ecb1ce43a376db4a1613cd53cd932359f6d8",
+    "message": "Remove extraneous empty lines",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-08-22T01:19:52+00:00",
+    "url": "https://github.com/remix-run/remix/commit/0482ecb1ce43a376db4a1613cd53cd932359f6d8"
+  },
+  {
+    "sha": "d70d46bea4de40323e7cd31aaa7ee6633178c31b",
+    "message": "Add support for unnamed wildcards",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-08-22T01:18:47+00:00",
+    "url": "https://github.com/remix-run/remix/commit/d70d46bea4de40323e7cd31aaa7ee6633178c31b"
+  },
+  {
+    "sha": "63d3266946d7c86da4b6c1e3eedab55ced04769a",
+    "message": "Rename defaultHostname => host in href()\n\nAlso, add RoutePattern.prototype.test()",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-08-21T18:46:17+00:00",
+    "url": "https://github.com/remix-run/remix/commit/63d3266946d7c86da4b6c1e3eedab55ced04769a"
+  },
+  {
+    "sha": "4c78b060e738f4b3b31d6e918d4115ff8aa42ecc",
+    "message": "Add support for matching URL port",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-08-21T18:38:27+00:00",
+    "url": "https://github.com/remix-run/remix/commit/4c78b060e738f4b3b31d6e918d4115ff8aa42ecc"
+  },
+  {
+    "sha": "439827d699246342cf3eef7dff0ade8884bf8928",
+    "message": "Require names for all variables/wildcards",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-08-21T17:52:28+00:00",
+    "url": "https://github.com/remix-run/remix/commit/439827d699246342cf3eef7dff0ade8884bf8928"
+  },
+  {
+    "sha": "c6e6f6d70eb54a69d56cbb360155238359ca09af",
+    "message": "Small perf improvements",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-08-21T16:07:28+00:00",
+    "url": "https://github.com/remix-run/remix/commit/c6e6f6d70eb54a69d56cbb360155238359ca09af"
+  },
+  {
+    "sha": "1f31de8911b98423913cdff23e91f3d15f1133ac",
+    "message": "Update test descriptions",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-08-21T15:23:09+00:00",
+    "url": "https://github.com/remix-run/remix/commit/1f31de8911b98423913cdff23e91f3d15f1133ac"
+  },
+  {
+    "sha": "6d65dd268682cfada7c126821e054cc3f523ca84",
+    "message": "Add SearchParams support to href()",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-08-21T15:19:35+00:00",
+    "url": "https://github.com/remix-run/remix/commit/6d65dd268682cfada7c126821e054cc3f523ca84"
+  },
+  {
+    "sha": "5ede332224dd48661ad7754ea68112b9356a6293",
+    "message": "Rename glob => wildcard",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-08-21T14:33:17+00:00",
+    "url": "https://github.com/remix-run/remix/commit/5ede332224dd48661ad7754ea68112b9356a6293"
+  },
+  {
+    "sha": "4497705463cca4f543cd6f4e26cdb54934c38228",
+    "message": "Rename Param => Variable",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-08-21T00:53:01+00:00",
+    "url": "https://github.com/remix-run/remix/commit/4497705463cca4f543cd6f4e26cdb54934c38228"
+  },
+  {
+    "sha": "77cb6db388e9eb89233b8d7e646b910f6b43f831",
+    "message": "Add defaultProtocol/defaultHostname options to createHrefBuilder",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-08-21T00:19:30+00:00",
+    "url": "https://github.com/remix-run/remix/commit/77cb6db388e9eb89233b8d7e646b910f6b43f831"
+  },
+  {
+    "sha": "239c7f351d73e97b84f2970baf9222ab9a66f8ba",
+    "message": "Small updates to route-pattern README",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-08-20T23:08:43+00:00",
+    "url": "https://github.com/remix-run/remix/commit/239c7f351d73e97b84f2970baf9222ab9a66f8ba"
+  },
+  {
+    "sha": "2693818f967bd7bc0b79f1e2e110a62ae2681263",
+    "message": "Rename createHref => createHrefBuilder\n\nAlso, export HrefBuilder type",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-08-20T23:08:17+00:00",
+    "url": "https://github.com/remix-run/remix/commit/2693818f967bd7bc0b79f1e2e110a62ae2681263"
+  },
+  {
+    "sha": "a3154e013aeb91889bf96b5b869480d124a629e4",
+    "message": "Add RoutePattern.prototype.toString()\n\nAlso, don't use \"strict\" in assertion method names.",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-08-20T23:06:21+00:00",
+    "url": "https://github.com/remix-run/remix/commit/a3154e013aeb91889bf96b5b869480d124a629e4"
+  },
+  {
+    "sha": "ea9b7d557e1ddd3b9636649022e3ab4b64d90a92",
+    "message": "Disallow using TS accessibility modifiers",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-08-20T18:39:18+00:00",
+    "url": "https://github.com/remix-run/remix/commit/ea9b7d557e1ddd3b9636649022e3ab4b64d90a92"
+  },
+  {
+    "sha": "85856c042838e826c5c4f5301a7502b9e4c1ab45",
+    "message": "Fix lint errors",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-08-20T18:16:21+00:00",
+    "url": "https://github.com/remix-run/remix/commit/85856c042838e826c5c4f5301a7502b9e4c1ab45"
+  },
+  {
+    "sha": "8460e3ba5f741f3d62827f48473ab0f1ea83efbc",
+    "message": "Add ESLint",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-08-20T18:12:03+00:00",
+    "url": "https://github.com/remix-run/remix/commit/8460e3ba5f741f3d62827f48473ab0f1ea83efbc"
+  },
+  {
+    "sha": "475dd46e73d526129d8a063e1ea4b0742557fb79",
+    "message": "Ran Prettier",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-08-20T16:17:58+00:00",
+    "url": "https://github.com/remix-run/remix/commit/475dd46e73d526129d8a063e1ea4b0742557fb79"
+  },
+  {
+    "sha": "76a65a22c92120ad711948f5958a28ef1db4defb",
+    "message": "Update pnpm",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-08-15T01:39:42+00:00",
+    "url": "https://github.com/remix-run/remix/commit/76a65a22c92120ad711948f5958a28ef1db4defb"
+  },
+  {
+    "sha": "0dc2dcd0c2d3d64b8388aca7466ed14c63ee4c29",
+    "message": "export Params helper so handlers can also infer params",
+    "author": "ryanflorence",
+    "committer": "ryanflorence",
+    "date": "2025-08-12T15:02:54+00:00",
+    "url": "https://github.com/remix-run/remix/commit/0dc2dcd0c2d3d64b8388aca7466ed14c63ee4c29"
+  },
+  {
+    "sha": "6d6cd6b24dc4f247ef16a34c526186ad8c157b0e",
+    "message": "route-pattern: v0.5 (#10710)",
+    "author": "pcattori",
+    "committer": "web-flow",
+    "date": "2025-08-01T17:06:18+00:00",
+    "url": "https://github.com/remix-run/remix/commit/6d6cd6b24dc4f247ef16a34c526186ad8c157b0e"
+  },
+  {
+    "sha": "09df8660969e9b0ed688e073983a9a1984bb0b2c",
+    "message": "typecheck in ci (#10709)",
+    "author": "pcattori",
+    "committer": "web-flow",
+    "date": "2025-08-01T16:38:16+00:00",
+    "url": "https://github.com/remix-run/remix/commit/09df8660969e9b0ed688e073983a9a1984bb0b2c"
+  },
+  {
+    "sha": "5b4de7904c6bb3c2159acbe13708fdbf539d69db",
+    "message": "typecheck (#10707)",
+    "author": "pcattori",
+    "committer": "web-flow",
+    "date": "2025-08-01T16:29:54+00:00",
+    "url": "https://github.com/remix-run/remix/commit/5b4de7904c6bb3c2159acbe13708fdbf539d69db"
+  },
+  {
+    "sha": "c2ccb5d46a0d3a334ee4d7dd7fe834697b7dd17d",
+    "message": "route-pattern: href (#10706)",
+    "author": "pcattori",
+    "committer": "web-flow",
+    "date": "2025-08-01T15:29:31+00:00",
+    "url": "https://github.com/remix-run/remix/commit/c2ccb5d46a0d3a334ee4d7dd7fe834697b7dd17d"
+  },
+  {
+    "sha": "0952dd14f585be3769fcff8ad3cefaf5697a8f74",
+    "message": "Do not remove local claude settings file in clean script",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-07-27T16:34:23+00:00",
+    "url": "https://github.com/remix-run/remix/commit/0952dd14f585be3769fcff8ad3cefaf5697a8f74"
+  },
+  {
+    "sha": "df8f7ebf9d916132e1a5a3a16e2ce344219feb0c",
+    "message": "Add .claude dir",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-07-27T16:19:06+00:00",
+    "url": "https://github.com/remix-run/remix/commit/df8f7ebf9d916132e1a5a3a16e2ce344219feb0c"
+  },
+  {
+    "sha": "c02891ddc76c0e662ac3cd0fbeeaedfe7ef06fe9",
+    "message": "More specific .gitignore",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-07-27T16:10:48+00:00",
+    "url": "https://github.com/remix-run/remix/commit/c02891ddc76c0e662ac3cd0fbeeaedfe7ef06fe9"
+  },
+  {
+    "sha": "97bb6de699b51ea2c2b4c1dbe48ab12bcf4d4463",
+    "message": "Rename . entry points to index.ts",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-07-27T16:10:24+00:00",
+    "url": "https://github.com/remix-run/remix/commit/97bb6de699b51ea2c2b4c1dbe48ab12bcf4d4463"
+  },
+  {
+    "sha": "44f346af2356d9fb92fce6292460743c956ad96a",
+    "message": "Simplify package exports",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-07-26T19:16:58+00:00",
+    "url": "https://github.com/remix-run/remix/commit/44f346af2356d9fb92fce6292460743c956ad96a"
+  },
+  {
+    "sha": "56580a731e815e3cfc4766872b0388856dd817b1",
+    "message": "Release file-storage@0.9.0",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-07-25T00:53:33+00:00",
+    "url": "https://github.com/remix-run/remix/commit/56580a731e815e3cfc4766872b0388856dd817b1"
+  },
+  {
+    "sha": "b9e685c53c7164d6ae28a0d7552b0a706cdd07ee",
+    "message": "Update CLAUDE.md",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-07-25T00:53:17+00:00",
+    "url": "https://github.com/remix-run/remix/commit/b9e685c53c7164d6ae28a0d7552b0a706cdd07ee"
+  },
+  {
+    "sha": "7244b7c8b9c6fd13b6befec30f92803f3c7ffbe0",
+    "message": "Remove empty hash directories",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-07-25T00:53:08+00:00",
+    "url": "https://github.com/remix-run/remix/commit/7244b7c8b9c6fd13b6befec30f92803f3c7ffbe0"
+  },
+  {
+    "sha": "96cce4a0e4820efa84a577e9900acfa88ef0c72a",
+    "message": "Remove note about installing multipart-parser from JSR",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-07-24T22:26:04+00:00",
+    "url": "https://github.com/remix-run/remix/commit/96cce4a0e4820efa84a577e9900acfa88ef0c72a"
+  },
+  {
+    "sha": "36afd686d63a2f72adc2221524da7aa60b029b9b",
+    "message": "Release form-data-parser@0.10.1",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-07-24T22:09:09+00:00",
+    "url": "https://github.com/remix-run/remix/commit/36afd686d63a2f72adc2221524da7aa60b029b9b"
+  },
+  {
+    "sha": "817fef0927585c9f68a1349deb2c0805f59944fd",
+    "message": "Update multipart-parser dep in form-data-parser",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-07-24T22:08:52+00:00",
+    "url": "https://github.com/remix-run/remix/commit/817fef0927585c9f68a1349deb2c0805f59944fd"
+  },
+  {
+    "sha": "51fcb653252b48d47c32b0959d245a0400b818ac",
+    "message": "Update view-changes script",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-07-24T21:59:55+00:00",
+    "url": "https://github.com/remix-run/remix/commit/51fcb653252b48d47c32b0959d245a0400b818ac"
+  },
+  {
+    "sha": "9c8adacc01cdeb4cc88d035d46f0637cbfb87fdc",
+    "message": "Update README",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-07-24T21:45:14+00:00",
+    "url": "https://github.com/remix-run/remix/commit/9c8adacc01cdeb4cc88d035d46f0637cbfb87fdc"
+  },
+  {
+    "sha": "5f1ad7170ca5f8cf7a9299cc75c14cbc05c0ff02",
+    "message": "Update README",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-07-24T21:43:41+00:00",
+    "url": "https://github.com/remix-run/remix/commit/5f1ad7170ca5f8cf7a9299cc75c14cbc05c0ff02"
+  },
+  {
+    "sha": "7094b61ef71d58b4845ca3396e188b9973ed602e",
+    "message": "Release route-pattern@0.4.0",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-07-24T19:50:09+00:00",
+    "url": "https://github.com/remix-run/remix/commit/7094b61ef71d58b4845ca3396e188b9973ed602e"
+  },
+  {
+    "sha": "2fc2917af60d4a811ded359f5ac0ca1e6227bc7a",
+    "message": "Release multipart-parser@0.11.0",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-07-24T19:49:27+00:00",
+    "url": "https://github.com/remix-run/remix/commit/2fc2917af60d4a811ded359f5ac0ca1e6227bc7a"
+  },
+  {
+    "sha": "cb7c53c1b24507fc3eec82db947f167163459f7a",
+    "message": "Release tar-parser@0.4.0",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-07-24T19:48:48+00:00",
+    "url": "https://github.com/remix-run/remix/commit/cb7c53c1b24507fc3eec82db947f167163459f7a"
+  },
+  {
+    "sha": "f4c9c6702def75bcea00e30883b18086ae331463",
+    "message": "Release form-data-parser@0.10.0",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-07-24T19:48:29+00:00",
+    "url": "https://github.com/remix-run/remix/commit/f4c9c6702def75bcea00e30883b18086ae331463"
+  },
+  {
+    "sha": "c9786d06c7743224b1b16ebd466d13497e772315",
+    "message": "Release node-fetch-server@0.8.0",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-07-24T19:47:59+00:00",
+    "url": "https://github.com/remix-run/remix/commit/c9786d06c7743224b1b16ebd466d13497e772315"
+  },
+  {
+    "sha": "4b8e576db10c1ebfab24fe73d957e87df296bf45",
+    "message": "Release fetch-proxy@0.5.0",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-07-24T19:27:48+00:00",
+    "url": "https://github.com/remix-run/remix/commit/4b8e576db10c1ebfab24fe73d957e87df296bf45"
+  },
+  {
+    "sha": "f7aab6a752022df5f26ab53173c2595a012a607d",
+    "message": "Fix fetch-proxy request method forwarding\n\nAlso, forward additional properties from existing request objects.",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-07-24T19:26:26+00:00",
+    "url": "https://github.com/remix-run/remix/commit/f7aab6a752022df5f26ab53173c2595a012a607d"
+  },
+  {
+    "sha": "71ba59f44545741fcb248876cf059c15729fe3d3",
+    "message": "Add view-changes script",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-07-24T18:20:52+00:00",
+    "url": "https://github.com/remix-run/remix/commit/71ba59f44545741fcb248876cf059c15729fe3d3"
+  },
+  {
+    "sha": "c08c8ded5eba6ff64b65609ea7c93a338d2ab650",
+    "message": "Release file-storage@0.8.0",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-07-21T20:32:02+00:00",
+    "url": "https://github.com/remix-run/remix/commit/c08c8ded5eba6ff64b65609ea7c93a338d2ab650"
+  },
+  {
+    "sha": "20fe7220353b27ea6d8a4e320b62005c6ceff458",
+    "message": "Release lazy-file@3.5.0",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-07-21T20:31:07+00:00",
+    "url": "https://github.com/remix-run/remix/commit/20fe7220353b27ea6d8a4e320b62005c6ceff458"
+  },
+  {
+    "sha": "29a118723f858234c9eeca58491eb54efdcc6b19",
+    "message": "Update GitHub releases URL",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-07-18T20:33:34+00:00",
+    "url": "https://github.com/remix-run/remix/commit/29a118723f858234c9eeca58491eb54efdcc6b19"
+  },
+  {
+    "sha": "a5419cd1aa27930758c9b39c4df7e1d44f42276b",
+    "message": "Release headers@0.12.0",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-07-18T20:12:49+00:00",
+    "url": "https://github.com/remix-run/remix/commit/a5419cd1aa27930758c9b39c4df7e1d44f42276b"
+  },
+  {
+    "sha": "d7e2947ed071c826f5167ce442ac0868c9bdccba",
+    "message": "Update publish script to use tag pointing at HEAD",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-07-18T20:30:25+00:00",
+    "url": "https://github.com/remix-run/remix/commit/d7e2947ed071c826f5167ce442ac0868c9bdccba"
+  },
+  {
+    "sha": "eb88c521712d42c6e8073190b670c80274aa9ae1",
+    "message": "Update CLAUDE.md",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-07-18T20:12:23+00:00",
+    "url": "https://github.com/remix-run/remix/commit/eb88c521712d42c6e8073190b670c80274aa9ae1"
+  },
+  {
+    "sha": "8b64d95c5609f284faf05102b6e5d8833d54a45d",
+    "message": "Do not remove .env file in clean script",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-07-18T20:05:56+00:00",
+    "url": "https://github.com/remix-run/remix/commit/8b64d95c5609f284faf05102b6e5d8833d54a45d"
+  },
+  {
+    "sha": "25c98efb7ac6d81c51096a046bb4879dbcb956f5",
+    "message": "Rename workflow file",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-07-18T19:52:23+00:00",
+    "url": "https://github.com/remix-run/remix/commit/25c98efb7ac6d81c51096a046bb4879dbcb956f5"
+  },
+  {
+    "sha": "10611644b765ae1261e9b21901b83db7db725cc6",
+    "message": "Rename all packages from @mjackson scope to @remix-run\n\nAlso, remove support for publishing to JSR for now. We can always add it back later.",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-07-18T19:49:42+00:00",
+    "url": "https://github.com/remix-run/remix/commit/10611644b765ae1261e9b21901b83db7db725cc6"
+  },
+  {
+    "sha": "c260e935c2213b9b240ef413208f8a404c4a9f2b",
+    "message": "Run v3 publish workflow manually for now",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-07-17T21:53:23+00:00",
+    "url": "https://github.com/remix-run/remix/commit/c260e935c2213b9b240ef413208f8a404c4a9f2b"
+  },
+  {
+    "sha": "1ee0369261a201885ea247f16829bcbc680ca857",
+    "message": "Merge pull request #10685 from remix-run/migration-dest\n\nremix-the-web -> v3",
+    "author": "mjackson",
+    "committer": "web-flow",
+    "date": "2025-07-17T21:31:45+00:00",
+    "url": "https://github.com/remix-run/remix/commit/1ee0369261a201885ea247f16829bcbc680ca857"
+  },
+  {
+    "sha": "dfbff40d8af047fe5053cf8e95e0f1aa54c840e2",
+    "message": "Merge remote-tracking branch 'rtw/migration-src' into migration-dest",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-07-17T19:41:56+00:00",
+    "url": "https://github.com/remix-run/remix/commit/dfbff40d8af047fe5053cf8e95e0f1aa54c840e2"
+  },
+  {
+    "sha": "1be738d4cf6003e664dd2054d8889e7c843fcc63",
+    "message": "Remove last of v2 files",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-07-17T19:25:58+00:00",
+    "url": "https://github.com/remix-run/remix/commit/1be738d4cf6003e664dd2054d8889e7c843fcc63"
+  },
+  {
+    "sha": "c22f56a5359f9dbe5e228d54611a56ae475996b9",
+    "message": "Merge pull request #80 from mjackson/route-pattern/search-params\n\nroute-pattern: add matching for search params",
+    "author": "pcattori",
+    "committer": "web-flow",
+    "date": "2025-07-16T17:42:36+00:00",
+    "url": "https://github.com/remix-run/remix/commit/c22f56a5359f9dbe5e228d54611a56ae475996b9"
+  },
+  {
+    "sha": "b4d4ff5fddd6eb83fd1a66547749b5f1a1b0d62a",
+    "message": "add matching for search params",
+    "author": "pcattori",
+    "committer": "pcattori",
+    "date": "2025-07-16T17:40:20+00:00",
+    "url": "https://github.com/remix-run/remix/commit/b4d4ff5fddd6eb83fd1a66547749b5f1a1b0d62a"
+  },
+  {
+    "sha": "181a7670798848d28ad5b19cc76f396a67fe3e0c",
+    "message": "Formatting tweaks",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-07-15T14:51:36+00:00",
+    "url": "https://github.com/remix-run/remix/commit/181a7670798848d28ad5b19cc76f396a67fe3e0c"
+  },
+  {
+    "sha": "949dd239f82ee10ee10a1666e1a49f54896cfd86",
+    "message": "Handle backpressure correctly in response stream\n\nFixes #76",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-07-15T14:21:56+00:00",
+    "url": "https://github.com/remix-run/remix/commit/949dd239f82ee10ee10a1666e1a49f54896cfd86"
+  },
+  {
+    "sha": "2d5932deead28b717e083d503ae4fef831f6eade",
+    "message": "Initial CLAUDE.md",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-07-15T14:28:37+00:00",
+    "url": "https://github.com/remix-run/remix/commit/2d5932deead28b717e083d503ae4fef831f6eade"
+  },
+  {
+    "sha": "07779da80b2aa0d75e81a36c71b378b649a06dba",
+    "message": "Ensure reader.releaseLock() is always called when finished reading a stream",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-07-15T14:28:16+00:00",
+    "url": "https://github.com/remix-run/remix/commit/07779da80b2aa0d75e81a36c71b378b649a06dba"
+  },
+  {
+    "sha": "f2e02ce3ca3ceb39f6b3f0ad908a882a21090a27",
+    "message": "Revert \"Remove readStream() helper\"\n\nThis reverts commit 7611f2f97148c405e73723dbcab15c9df3295531.",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-07-15T14:23:19+00:00",
+    "url": "https://github.com/remix-run/remix/commit/f2e02ce3ca3ceb39f6b3f0ad908a882a21090a27"
+  },
+  {
+    "sha": "4914bee464b67a3dd8cf3b0cd6fb2d4d4872ee0f",
+    "message": "Merge pull request #79 from mjackson/pedro/route-pattern\n\nRoute pattern rewrite + enums",
+    "author": "pcattori",
+    "committer": "web-flow",
+    "date": "2025-07-14T19:48:41+00:00",
+    "url": "https://github.com/remix-run/remix/commit/4914bee464b67a3dd8cf3b0cd6fb2d4d4872ee0f"
+  },
+  {
+    "sha": "1fa56efb14fb946efcb0b304d58ba6056b26416c",
+    "message": "bump version",
+    "author": "pcattori",
+    "committer": "pcattori",
+    "date": "2025-07-14T19:47:15+00:00",
+    "url": "https://github.com/remix-run/remix/commit/1fa56efb14fb946efcb0b304d58ba6056b26416c"
+  },
+  {
+    "sha": "afecd92c9bf65788c5afaff5e2ce986b7798b976",
+    "message": "new api: `RoutePattern`",
+    "author": "pcattori",
+    "committer": "pcattori",
+    "date": "2025-07-14T18:48:24+00:00",
+    "url": "https://github.com/remix-run/remix/commit/afecd92c9bf65788c5afaff5e2ce986b7798b976"
+  },
+  {
+    "sha": "67050d192afbbc6d2487a080167aa8dedf4b10a8",
+    "message": "remove \"matcher\" api",
+    "author": "pcattori",
+    "committer": "pcattori",
+    "date": "2025-07-14T18:45:22+00:00",
+    "url": "https://github.com/remix-run/remix/commit/67050d192afbbc6d2487a080167aa8dedf4b10a8"
+  },
+  {
+    "sha": "f0c69a0f2d157d75db086c4d47922b5e49c874f6",
+    "message": "enums",
+    "author": "pcattori",
+    "committer": "pcattori",
+    "date": "2025-07-14T18:45:04+00:00",
+    "url": "https://github.com/remix-run/remix/commit/f0c69a0f2d157d75db086c4d47922b5e49c874f6"
+  },
+  {
+    "sha": "1053eb66cb398d7310743394ec8d5439b72ae6bd",
+    "message": "Fix node-fetch-server build",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-07-14T19:19:32+00:00",
+    "url": "https://github.com/remix-run/remix/commit/1053eb66cb398d7310743394ec8d5439b72ae6bd"
+  },
+  {
+    "sha": "7611f2f97148c405e73723dbcab15c9df3295531",
+    "message": "Remove readStream() helper",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-07-11T22:27:16+00:00",
+    "url": "https://github.com/remix-run/remix/commit/7611f2f97148c405e73723dbcab15c9df3295531"
+  },
+  {
+    "sha": "3f9ea7e5c2adf5a3e735ee0d7aeba71502e978da",
+    "message": "Release fetch-proxy@0.4.0",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-07-11T21:10:44+00:00",
+    "url": "https://github.com/remix-run/remix/commit/3f9ea7e5c2adf5a3e735ee0d7aeba71502e978da"
+  },
+  {
+    "sha": "5dac8ac462ab455273f5a79caf143cd4b1b2d45d",
+    "message": "Add redirect support to fetch-proxy\n\nFixes #38\nCloses #69",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-07-11T21:06:30+00:00",
+    "url": "https://github.com/remix-run/remix/commit/5dac8ac462ab455273f5a79caf143cd4b1b2d45d"
+  },
+  {
+    "sha": "5fc1f3aaad06351e035c013426ee8f953087726c",
+    "message": "Update pnpm",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-07-11T20:20:38+00:00",
+    "url": "https://github.com/remix-run/remix/commit/5fc1f3aaad06351e035c013426ee8f953087726c"
+  },
+  {
+    "sha": "abc844501d5b4e606c9f01f69229a9d8efa3dbb2",
+    "message": "route-pattern README",
+    "author": "pcattori",
+    "committer": "pcattori",
+    "date": "2025-07-10T19:04:59+00:00",
+    "url": "https://github.com/remix-run/remix/commit/abc844501d5b4e606c9f01f69229a9d8efa3dbb2"
+  },
+  {
+    "sha": "17ad143be5595f4b35f15b700f082730505bf83c",
+    "message": "Merge pull request #73 from mjackson/route-pattern\n\nRoute pattern package",
+    "author": "pcattori",
+    "committer": "web-flow",
+    "date": "2025-06-25T17:55:21+00:00",
+    "url": "https://github.com/remix-run/remix/commit/17ad143be5595f4b35f15b700f082730505bf83c"
+  },
+  {
+    "sha": "1a2b1a57ee36134f450a7cfd5c69dc1c1d3edc18",
+    "message": "fix build",
+    "author": "pcattori",
+    "committer": "pcattori",
+    "date": "2025-06-25T17:53:53+00:00",
+    "url": "https://github.com/remix-run/remix/commit/1a2b1a57ee36134f450a7cfd5c69dc1c1d3edc18"
+  },
+  {
+    "sha": "d18526f602e736b6587780791b5481d1cdd524fd",
+    "message": "flatten files",
+    "author": "pcattori",
+    "committer": "pcattori",
+    "date": "2025-06-25T17:48:45+00:00",
+    "url": "https://github.com/remix-run/remix/commit/d18526f602e736b6587780791b5481d1cdd524fd"
+  },
+  {
+    "sha": "befc5322e5b78328b2c991084649c1c6c70f6e10",
+    "message": "match constraints",
+    "author": "pcattori",
+    "committer": "pcattori",
+    "date": "2025-06-25T17:32:11+00:00",
+    "url": "https://github.com/remix-run/remix/commit/befc5322e5b78328b2c991084649c1c6c70f6e10"
+  },
+  {
+    "sha": "6d3063742a3d4f4656b635ef85362b1db4761310",
+    "message": "prep for 0.1",
+    "author": "pcattori",
+    "committer": "pcattori",
+    "date": "2025-06-25T16:58:34+00:00",
+    "url": "https://github.com/remix-run/remix/commit/6d3063742a3d4f4656b635ef85362b1db4761310"
+  },
+  {
+    "sha": "1929de928334d7616726a05f5772629841b860d7",
+    "message": "match!",
+    "author": "pcattori",
+    "committer": "pcattori",
+    "date": "2025-06-23T15:47:04+00:00",
+    "url": "https://github.com/remix-run/remix/commit/1929de928334d7616726a05f5772629841b860d7"
+  },
+  {
+    "sha": "96a02d5c14185b011c46f06bcb89ccd9bfca2dff",
+    "message": "wip",
+    "author": "pcattori",
+    "committer": "pcattori",
+    "date": "2025-06-23T01:52:44+00:00",
+    "url": "https://github.com/remix-run/remix/commit/96a02d5c14185b011c46f06bcb89ccd9bfca2dff"
+  },
+  {
+    "sha": "a5b5d4e26d85845c01cb092b32477610e07d1ca7",
+    "message": "better route pattern parts section",
+    "author": "pcattori",
+    "committer": "pcattori",
+    "date": "2025-06-18T14:29:11+00:00",
+    "url": "https://github.com/remix-run/remix/commit/a5b5d4e26d85845c01cb092b32477610e07d1ca7"
+  },
+  {
+    "sha": "1fed29d0894f361c36367c325eb53b7f1a1328c4",
+    "message": "route pattern parts section",
+    "author": "pcattori",
+    "committer": "pcattori",
+    "date": "2025-06-18T14:09:12+00:00",
+    "url": "https://github.com/remix-run/remix/commit/1fed29d0894f361c36367c325eb53b7f1a1328c4"
+  },
+  {
+    "sha": "c85cb240f20cb92f1aeeb8ac5e00ffcd57de02ae",
+    "message": "wildcards",
+    "author": "pcattori",
+    "committer": "pcattori",
+    "date": "2025-06-17T21:52:22+00:00",
+    "url": "https://github.com/remix-run/remix/commit/c85cb240f20cb92f1aeeb8ac5e00ffcd57de02ae"
+  },
+  {
+    "sha": "0b876d343608cd21ce2443fa6b6748a2f210c93f",
+    "message": "wip",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-06-17T16:00:05+00:00",
+    "url": "https://github.com/remix-run/remix/commit/0b876d343608cd21ce2443fa6b6748a2f210c93f"
+  },
+  {
+    "sha": "8f15fa6c370a9b67041d7327d9eba220250b0f20",
+    "message": "split",
+    "author": "pcattori",
+    "committer": "pcattori",
+    "date": "2025-06-15T15:56:02+00:00",
+    "url": "https://github.com/remix-run/remix/commit/8f15fa6c370a9b67041d7327d9eba220250b0f20"
+  },
+  {
+    "sha": "2bd0c5b3dbae1fc6dbedb2795efee1b45e931947",
+    "message": "package setup",
+    "author": "pcattori",
+    "committer": "pcattori",
+    "date": "2025-06-15T14:15:54+00:00",
+    "url": "https://github.com/remix-run/remix/commit/2bd0c5b3dbae1fc6dbedb2795efee1b45e931947"
+  },
+  {
+    "sha": "7e976883dc179285edf3d0a5caa1d851fe19cbcd",
+    "message": "initial spec",
+    "author": "pcattori",
+    "committer": "pcattori",
+    "date": "2025-06-10T17:32:18+00:00",
+    "url": "https://github.com/remix-run/remix/commit/7e976883dc179285edf3d0a5caa1d851fe19cbcd"
+  },
+  {
+    "sha": "9adc7aefb78b155cf515d64e412ea1369f09cfa6",
+    "message": "Remove .claude dir",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-06-13T23:21:50+00:00",
+    "url": "https://github.com/remix-run/remix/commit/9adc7aefb78b155cf515d64e412ea1369f09cfa6"
+  },
+  {
+    "sha": "07ed8a14d2d14047870bc53a9454b952a0daec03",
+    "message": "Update benchmarks",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-06-13T19:30:30+00:00",
+    "url": "https://github.com/remix-run/remix/commit/07ed8a14d2d14047870bc53a9454b952a0daec03"
+  },
+  {
+    "sha": "d44cba9c04004aacd0f1e24a7af1971b9ceee674",
+    "message": "Release form-data-parser@0.9.1",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-06-13T19:23:45+00:00",
+    "url": "https://github.com/remix-run/remix/commit/d44cba9c04004aacd0f1e24a7af1971b9ceee674"
+  },
+  {
+    "sha": "f7ecdf1e7a56116be2b471b654e0c0a99f1ba576",
+    "message": "Release multipart-parser@0.10.1",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-06-13T19:23:30+00:00",
+    "url": "https://github.com/remix-run/remix/commit/f7ecdf1e7a56116be2b471b654e0c0a99f1ba576"
+  },
+  {
+    "sha": "8cbee591183c3b73a7810767ecf11f764422a47e",
+    "message": "Add doc comments, style tweaks",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-06-13T19:23:02+00:00",
+    "url": "https://github.com/remix-run/remix/commit/8cbee591183c3b73a7810767ecf11f764422a47e"
+  },
+  {
+    "sha": "d78f8079711ab5331d5c734e42268cd4f93ba45b",
+    "message": "Update README",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-06-13T19:22:32+00:00",
+    "url": "https://github.com/remix-run/remix/commit/d78f8079711ab5331d5c734e42268cd4f93ba45b"
+  },
+  {
+    "sha": "15ff40bd9d8d8a951ae368df43d92c6f7dc5f272",
+    "message": "Properly export all error classes from form-data-parser",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-06-13T19:15:42+00:00",
+    "url": "https://github.com/remix-run/remix/commit/15ff40bd9d8d8a951ae368df43d92c6f7dc5f272"
+  },
+  {
+    "sha": "496dcb0a6f089de963e3255ea6d1304613454bc0",
+    "message": "Release form-data-parser@0.9.0",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-06-13T18:02:14+00:00",
+    "url": "https://github.com/remix-run/remix/commit/496dcb0a6f089de963e3255ea6d1304613454bc0"
+  },
+  {
+    "sha": "f2934c63a2e71bbcd3473f633196e7d7e577603e",
+    "message": "README tweaks",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-06-13T18:00:55+00:00",
+    "url": "https://github.com/remix-run/remix/commit/f2934c63a2e71bbcd3473f633196e7d7e577603e"
+  },
+  {
+    "sha": "7216ab2b064960f2b0ec90015fd9d8802d68f786",
+    "message": "Ignore test files in src directories on publish",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-06-13T17:58:12+00:00",
+    "url": "https://github.com/remix-run/remix/commit/7216ab2b064960f2b0ec90015fd9d8802d68f786"
+  },
+  {
+    "sha": "c5cf5a00527fd6e6038cc2512b58bd7f976a6ae7",
+    "message": "Release multipart-parser@0.10.0",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-06-13T17:32:03+00:00",
+    "url": "https://github.com/remix-run/remix/commit/c5cf5a00527fd6e6038cc2512b58bd7f976a6ae7"
+  },
+  {
+    "sha": "7efabb66a65a81f42fb8e86655f27d725346e8b9",
+    "message": "README tweaks",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-06-13T17:31:47+00:00",
+    "url": "https://github.com/remix-run/remix/commit/7efabb66a65a81f42fb8e86655f27d725346e8b9"
+  },
+  {
+    "sha": "cc62fdcdba270206e8455b8338b0ae0d4925a895",
+    "message": "Fix failing tests",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-06-13T17:27:02+00:00",
+    "url": "https://github.com/remix-run/remix/commit/cc62fdcdba270206e8455b8338b0ae0d4925a895"
+  },
+  {
+    "sha": "dd4675aa28bf933bffbe356d341f616bd6b47241",
+    "message": "Add doc comments on parsing options",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-06-13T17:18:57+00:00",
+    "url": "https://github.com/remix-run/remix/commit/dd4675aa28bf933bffbe356d341f616bd6b47241"
+  },
+  {
+    "sha": "39a24fa060b5e92aa9d6d8dda2bc4853a42cab9b",
+    "message": "Add maxFiles option to parseFormData",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-06-13T17:18:26+00:00",
+    "url": "https://github.com/remix-run/remix/commit/39a24fa060b5e92aa9d6d8dda2bc4853a42cab9b"
+  },
+  {
+    "sha": "de6569e5ba6406ac37cdd86e82f1bd960299bc7f",
+    "message": "Release lock properly when reading stream errors",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-06-13T07:05:21+00:00",
+    "url": "https://github.com/remix-run/remix/commit/de6569e5ba6406ac37cdd86e82f1bd960299bc7f"
+  },
+  {
+    "sha": "35c6ced85e51a84c9593aeb695c45e34dcabc5bc",
+    "message": "Remove AGENTS.md",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-06-13T06:54:42+00:00",
+    "url": "https://github.com/remix-run/remix/commit/35c6ced85e51a84c9593aeb695c45e34dcabc5bc"
+  },
+  {
+    "sha": "c74d3f3808ee58617311334fd628a7f10f791552",
+    "message": "Approve sharp build",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-06-13T06:54:10+00:00",
+    "url": "https://github.com/remix-run/remix/commit/c74d3f3808ee58617311334fd628a7f10f791552"
+  },
+  {
+    "sha": "59fbc3c158dccce4d198f342b71784295beece85",
+    "message": "No need for --experimental-strip-types on Node 24",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-06-13T06:34:28+00:00",
+    "url": "https://github.com/remix-run/remix/commit/59fbc3c158dccce4d198f342b71784295beece85"
+  },
+  {
+    "sha": "1e4e9f500cbc2ac52feebeb92400a55ac5fb6556",
+    "message": "Update form-data-parser to latest multipart-parser\n\nThis also improves the FileUpload interface.",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-06-13T06:31:13+00:00",
+    "url": "https://github.com/remix-run/remix/commit/1e4e9f500cbc2ac52feebeb92400a55ac5fb6556"
+  },
+  {
+    "sha": "d84b03d756cfb8071b1705dbf3b449af43614b1c",
+    "message": "Rebuild multipart parser on generators",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-06-13T05:15:51+00:00",
+    "url": "https://github.com/remix-run/remix/commit/d84b03d756cfb8071b1705dbf3b449af43614b1c"
+  },
+  {
+    "sha": "9c356a948c7f67dea7d0e06d6cc32d30e9e4c6d0",
+    "message": "Remove old tsup config files",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-06-11T18:41:43+00:00",
+    "url": "https://github.com/remix-run/remix/commit/9c356a948c7f67dea7d0e06d6cc32d30e9e4c6d0"
+  },
+  {
+    "sha": "3d09d1dfe8832b843113b02c84b6c5661c1ec9be",
+    "message": "Release fetch-proxy@0.3.0",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-06-10T23:37:11+00:00",
+    "url": "https://github.com/remix-run/remix/commit/3d09d1dfe8832b843113b02c84b6c5661c1ec9be"
+  },
+  {
+    "sha": "49920ad32438e2f91175430bbb71d07c751355c0",
+    "message": "Prep fetch-proxy for release",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-06-10T23:36:57+00:00",
+    "url": "https://github.com/remix-run/remix/commit/49920ad32438e2f91175430bbb71d07c751355c0"
+  },
+  {
+    "sha": "cfb55f57b0c30701d172c46b979906e9dd71e6e0",
+    "message": "Release file-storage@0.7.0",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-06-10T23:32:41+00:00",
+    "url": "https://github.com/remix-run/remix/commit/cfb55f57b0c30701d172c46b979906e9dd71e6e0"
+  },
+  {
+    "sha": "fac73ba54ded7c03f13eee1fe235db6827afd87b",
+    "message": "Prep file-storage for release",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-06-10T23:32:14+00:00",
+    "url": "https://github.com/remix-run/remix/commit/fac73ba54ded7c03f13eee1fe235db6827afd87b"
+  },
+  {
+    "sha": "caa04bb6b3bd8ad5c52716ef8cc8b85a935c420b",
+    "message": "Release lazy-file@3.4.0",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-06-10T23:05:00+00:00",
+    "url": "https://github.com/remix-run/remix/commit/caa04bb6b3bd8ad5c52716ef8cc8b85a935c420b"
+  },
+  {
+    "sha": "734028932c0a4b54c2e902275dfa8f0bf21f9275",
+    "message": "Prep lazy-file for release",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-06-10T23:04:42+00:00",
+    "url": "https://github.com/remix-run/remix/commit/734028932c0a4b54c2e902275dfa8f0bf21f9275"
+  },
+  {
+    "sha": "a389e5e12f1f3212f39fff65debb0ceeea0ffc3e",
+    "message": "Release form-data-parser@0.8.0",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-06-10T22:55:33+00:00",
+    "url": "https://github.com/remix-run/remix/commit/a389e5e12f1f3212f39fff65debb0ceeea0ffc3e"
+  },
+  {
+    "sha": "705b44de7d53ffe0c478e94f7c2317584158ff64",
+    "message": "Prep form-data-parser for release",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-06-10T22:55:21+00:00",
+    "url": "https://github.com/remix-run/remix/commit/705b44de7d53ffe0c478e94f7c2317584158ff64"
+  },
+  {
+    "sha": "1b170b8547a9fbbce4aa2fdf6cae10f40c632018",
+    "message": "Release multipart-parser@0.9.0",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-06-10T22:49:00+00:00",
+    "url": "https://github.com/remix-run/remix/commit/1b170b8547a9fbbce4aa2fdf6cae10f40c632018"
+  },
+  {
+    "sha": "ddbb25dd1e31fc422865b63f6d973fe0ff84e475",
+    "message": "Prep multipart parser for release",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-06-10T22:48:39+00:00",
+    "url": "https://github.com/remix-run/remix/commit/ddbb25dd1e31fc422865b63f6d973fe0ff84e475"
+  },
+  {
+    "sha": "d682a8cd319e964607d3a2e8438933a74e67d663",
+    "message": "Update node-fetch-server README",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-06-06T15:01:08+00:00",
+    "url": "https://github.com/remix-run/remix/commit/d682a8cd319e964607d3a2e8438933a74e67d663"
+  },
+  {
+    "sha": "c303f7c954ba12abac850735ef6457514fa5ceb1",
+    "message": "Update README",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-06-06T02:58:38+00:00",
+    "url": "https://github.com/remix-run/remix/commit/c303f7c954ba12abac850735ef6457514fa5ceb1"
+  },
+  {
+    "sha": "1c2477f442539ec77c5876c8f73b9cc46230937c",
+    "message": "Release tar-parser@0.3.0",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-06-06T01:00:07+00:00",
+    "url": "https://github.com/remix-run/remix/commit/1c2477f442539ec77c5876c8f73b9cc46230937c"
+  },
+  {
+    "sha": "a20833a51c3930d351bfd6ba45ba9f03c944c895",
+    "message": "Prepare tar-parser for release",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-06-06T00:59:56+00:00",
+    "url": "https://github.com/remix-run/remix/commit/a20833a51c3930d351bfd6ba45ba9f03c944c895"
+  },
+  {
+    "sha": "ce07e64b0a3338e9071b78f5ccf53b3a07198bec",
+    "message": "Release headers@0.11.1",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-06-06T00:44:35+00:00",
+    "url": "https://github.com/remix-run/remix/commit/ce07e64b0a3338e9071b78f5ccf53b3a07198bec"
+  },
+  {
+    "sha": "a5824891386e67d8b54b36d97fd1216d83cb6127",
+    "message": "Update CHANGELOG",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-06-06T00:44:29+00:00",
+    "url": "https://github.com/remix-run/remix/commit/a5824891386e67d8b54b36d97fd1216d83cb6127"
+  },
+  {
+    "sha": "2b8807b326d561cedf61f5c2466d1f8e8a0e6d03",
+    "message": "Release node-fetch-server@0.7.0",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-06-06T00:42:33+00:00",
+    "url": "https://github.com/remix-run/remix/commit/2b8807b326d561cedf61f5c2466d1f8e8a0e6d03"
+  },
+  {
+    "sha": "33d73ca6e2b2bd4fbafb02153378ad8237733b5b",
+    "message": "Tweak some headers build settings",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-06-06T00:41:48+00:00",
+    "url": "https://github.com/remix-run/remix/commit/33d73ca6e2b2bd4fbafb02153378ad8237733b5b"
+  },
+  {
+    "sha": "7da05b1d2152289e5a77476a0323d709503e5c44",
+    "message": "Build node-fetch-server using esbuild",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-06-06T00:41:02+00:00",
+    "url": "https://github.com/remix-run/remix/commit/7da05b1d2152289e5a77476a0323d709503e5c44"
+  },
+  {
+    "sha": "b8cc8b6cfd3860cf57d6524d50cf50b910eda0af",
+    "message": "Release headers@0.11.0",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-06-06T00:00:13+00:00",
+    "url": "https://github.com/remix-run/remix/commit/b8cc8b6cfd3860cf57d6524d50cf50b910eda0af"
+  },
+  {
+    "sha": "c2e3377d72d23157d54c5e295b4af5a1c75a8bb5",
+    "message": "Update CHANGELOG",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-06-06T00:00:03+00:00",
+    "url": "https://github.com/remix-run/remix/commit/c2e3377d72d23157d54c5e295b4af5a1c75a8bb5"
+  },
+  {
+    "sha": "306dcb08287d63d419375db87dfa5ceb68c4b97c",
+    "message": "Add build script",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-05-21T00:17:58+00:00",
+    "url": "https://github.com/remix-run/remix/commit/306dcb08287d63d419375db87dfa5ceb68c4b97c"
+  },
+  {
+    "sha": "3e2216d4a7d310267d3f23aaa408bb34ce7574b6",
+    "message": "Remove nvmrc and .vscode dir",
+    "author": "brophdawg11",
+    "committer": "brophdawg11",
+    "date": "2025-05-30T15:10:18+00:00",
+    "url": "https://github.com/remix-run/remix/commit/3e2216d4a7d310267d3f23aaa408bb34ce7574b6"
+  },
+  {
+    "sha": "2ac7a09000240a993f1993ab1b2d07e63831adcd",
+    "message": "Remove v2 code",
+    "author": "brophdawg11",
+    "committer": "brophdawg11",
+    "date": "2025-05-30T14:45:36+00:00",
+    "url": "https://github.com/remix-run/remix/commit/2ac7a09000240a993f1993ab1b2d07e63831adcd"
+  },
+  {
+    "sha": "2f1e040eb80cc9b096ab44478f9752b190ddca9c",
+    "message": "Update script to be able to close v2 prs as well",
+    "author": "brophdawg11",
+    "committer": "brophdawg11",
+    "date": "2025-05-26T14:47:40+00:00",
+    "url": "https://github.com/remix-run/remix/commit/2f1e040eb80cc9b096ab44478f9752b190ddca9c"
+  },
+  {
+    "sha": "949dd8dbd8ac3ee00441063cdd7870ec7dc1ffce",
+    "message": "docs(README): fix typo (#10631)",
+    "author": "pawelblaszczyk5",
+    "committer": "brophdawg11",
+    "date": "2025-05-22T22:07:35+00:00",
+    "url": "https://github.com/remix-run/remix/commit/949dd8dbd8ac3ee00441063cdd7870ec7dc1ffce"
+  },
+  {
+    "sha": "f6d0011c3db4e0b3e0c163a8c7d2c07e594446b0",
+    "message": "Add v2 maintenance mode warning (#10630)",
+    "author": "brophdawg11",
+    "committer": "brophdawg11",
+    "date": "2025-05-21T19:12:32+00:00",
+    "url": "https://github.com/remix-run/remix/commit/f6d0011c3db4e0b3e0c163a8c7d2c07e594446b0"
+  },
+  {
+    "sha": "f8da620bb1fecd4a99df69c4444e4b96c237d298",
+    "message": "Update README and contributing guidelines",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-05-21T00:13:53+00:00",
+    "url": "https://github.com/remix-run/remix/commit/f8da620bb1fecd4a99df69c4444e4b96c237d298"
+  },
+  {
+    "sha": "fd57ac19c9d744a8d02d9c4bbfcbdc7ee23fd577",
+    "message": "Build headers with esbuild",
+    "author": "mjackson",
+    "committer": "mjackson",
+    "date": "2025-05-21T00:05:06+00:00",
+    "url": "https://github.com/remix-run/remix/commit/fd57ac19c9d744a8d02d9c4bbfcbdc7ee23fd577"
+  },
+  {
+    "sha": "dd28f63e5f0cc6f6dc0769a7ae64683688a32629",
+    "message": "Merge branch 'release-next' into dev",
+    "author": "brophdawg11",
+    "committer": "brophdawg11",
+    "date": "2025-05-19T19:22:19+00:00",
+    "url": "https://github.com/remix-run/remix/commit/dd28f63e5f0cc6f6dc0769a7ae64683688a32629"
+  },
+  {
+    "sha": "45df312b5f3e2371b8b82cd60aa92397f0bc919e",
+    "message": "chore: Update version for release (#10628)\n\nCo-authored-by: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>\nCo-authored-by: Matt Brophy <matt@brophy.org>",
+    "author": "github-actions[bot]",
+    "committer": "web-flow",
+    "date": "2025-05-19T19:22:02+00:00",
+    "url": "https://github.com/remix-run/remix/commit/45df312b5f3e2371b8b82cd60aa92397f0bc919e"
+  },
+  {
+    "sha": "76d3f64b1ee42f09c65647e2467dbff64591e089",
+    "message": "Exit prerelease mode",
+    "author": "brophdawg11",
+    "committer": "brophdawg11",
+    "date": "2025-05-19T19:18:20+00:00",
+    "url": "https://github.com/remix-run/remix/commit/76d3f64b1ee42f09c65647e2467dbff64591e089"
+  },
+  {
+    "sha": "0e22b8d48fb0d9e5135df1dbb6049ce662e37da6",
+    "message": "Draft release notes",
+    "author": "brophdawg11",
+    "committer": "brophdawg11",
+    "date": "2025-05-19T18:32:04+00:00",
+    "url": "https://github.com/remix-run/remix/commit/0e22b8d48fb0d9e5135df1dbb6049ce662e37da6"
+  },
+  {
+    "sha": "f90aa1ff8abd6ef2858ee2063c5de3863fde2fb5",
+    "message": "chore: Update version for release (pre) (#10627)\n\nCo-authored-by: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>",
+    "author": "github-actions[bot]",
+    "committer": "web-flow",
+    "date": "2025-05-19T18:30:04+00:00",
+    "url": "https://github.com/remix-run/remix/commit/f90aa1ff8abd6ef2858ee2063c5de3863fde2fb5"
+  },
+  {
+    "sha": "3009d2570828bdd5100aa3773da72cca61b67ff5",
+    "message": "Enter prerelease mode",
+    "author": "brophdawg11",
+    "committer": "brophdawg11",
+    "date": "2025-05-19T18:28:50+00:00",
+    "url": "https://github.com/remix-run/remix/commit/3009d2570828bdd5100aa3773da72cca61b67ff5"
+  },
+  {
+    "sha": "1c72c8c251e8f71ba5e6c52b5ddc5f412d3e916e",
+    "message": "Merge branch 'main' into release-next",
+    "author": "brophdawg11",
+    "committer": "brophdawg11",
+    "date": "2025-05-19T18:28:48+00:00",
+    "url": "https://github.com/remix-run/remix/commit/1c72c8c251e8f71ba5e6c52b5ddc5f412d3e916e"
+  },
+  {
+    "sha": "1eaf8d3268228060578aeb8ec4369b9175dc3c4e",
+    "message": "Github action to help close stale v2 issues (#10626)",
+    "author": "brophdawg11",
+    "committer": "web-flow",
+    "date": "2025-05-19T18:22:37+00:00",
+    "url": "https://github.com/remix-run/remix/commit/1eaf8d3268228060578aeb8ec4369b9175dc3c4e"
+  },
+  {
+    "sha": "55c38073bc45c43eb10ee06ce66716ad4daf2606",
+    "message": "Add workflow for stale v2 issues",
+    "author": "brophdawg11",
+    "committer": "brophdawg11",
+    "date": "2025-05-19T15:47:30+00:00",
+    "url": "https://github.com/remix-run/remix/commit/55c38073bc45c43eb10ee06ce66716ad4daf2606"
+  },
+  {
+    "sha": "d7be326bc71e3e8f060c68292c9770bb3d554207",
+    "message": "fix(dev): update `vite-node` (#10611)",
+    "author": "MichaelDeBoey",
+    "committer": "web-flow",
+    "date": "2025-05-12T15:06:57+00:00",
+    "url": "https://github.com/remix-run/remix/commit/d7be326bc71e3e8f060c68292c9770bb3d554207"
+  },
+  {
+    "sha": "f0df6374e3229182109b5fa34611f74181a9dfb7",
+    "message": "Merge branch 'release-next' into dev",
+    "author": "brophdawg11",
+    "committer": "brophdawg11",
+    "date": "2025-05-08T15:33:07+00:00",
+    "url": "https://github.com/remix-run/remix/commit/f0df6374e3229182109b5fa34611f74181a9dfb7"
+  },
+  {
+    "sha": "9b4137fef2a3d74e24c57e801347fc2f5de73e64",
+    "message": "Merge branch 'release-next'",
+    "author": "brophdawg11",
+    "committer": "brophdawg11",
+    "date": "2025-05-08T15:33:04+00:00",
+    "url": "https://github.com/remix-run/remix/commit/9b4137fef2a3d74e24c57e801347fc2f5de73e64"
+  },
+  {
+    "sha": "ed9b19b5c148e0b08361b68f699ed3ebd4eca996",
+    "message": "chore: Update version for release (#10610)\n\nCo-authored-by: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>\nCo-authored-by: Matt Brophy <matt@brophy.org>",
+    "author": "github-actions[bot]",
+    "committer": "web-flow",
+    "date": "2025-05-08T15:32:23+00:00",
+    "url": "https://github.com/remix-run/remix/commit/ed9b19b5c148e0b08361b68f699ed3ebd4eca996"
+  },
+  {
+    "sha": "897e362e4465e0196650e8cb0ee1048941d69ca1",
+    "message": "Exit prerelease mode",
+    "author": "brophdawg11",
+    "committer": "brophdawg11",
+    "date": "2025-05-08T15:29:04+00:00",
+    "url": "https://github.com/remix-run/remix/commit/897e362e4465e0196650e8cb0ee1048941d69ca1"
+  },
+  {
+    "sha": "0e6f4712dd332beb6aa804f36c6f04336d5b7c7f",
+    "message": "Draft release notes",
+    "author": "brophdawg11",
+    "committer": "brophdawg11",
+    "date": "2025-05-08T15:28:10+00:00",
+    "url": "https://github.com/remix-run/remix/commit/0e6f4712dd332beb6aa804f36c6f04336d5b7c7f"
+  },
+  {
+    "sha": "6231bad730ebd88b702f9f16fc6310f60365ebbe",
+    "message": "chore: Update version for release (pre) (#10609)\n\nCo-authored-by: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>",
+    "author": "github-actions[bot]",
+    "committer": "web-flow",
+    "date": "2025-05-08T15:24:10+00:00",
+    "url": "https://github.com/remix-run/remix/commit/6231bad730ebd88b702f9f16fc6310f60365ebbe"
+  },
+  {
+    "sha": "1a383224491e5b495ea0bb8f5e4492cccca93ce7",
+    "message": "Enter prerelease mode",
+    "author": "brophdawg11",
+    "committer": "brophdawg11",
+    "date": "2025-05-08T15:17:37+00:00",
+    "url": "https://github.com/remix-run/remix/commit/1a383224491e5b495ea0bb8f5e4492cccca93ce7"
+  },
+  {
+    "sha": "bbade81495d8eae2c3e4939fafbbc9826dc16842",
+    "message": "Merge branch 'main' into release-next",
+    "author": "brophdawg11",
+    "committer": "brophdawg11",
+    "date": "2025-05-08T15:17:36+00:00",
+    "url": "https://github.com/remix-run/remix/commit/bbade81495d8eae2c3e4939fafbbc9826dc16842"
+  },
+  {
+    "sha": "61ff09252897295fe7edf9939a0e018547833687",
+    "message": "chore: format",
+    "author": "remix-run-bot",
+    "committer": "remix-run-bot",
+    "date": "2025-05-08T14:14:10+00:00",
+    "url": "https://github.com/remix-run/remix/commit/61ff09252897295fe7edf9939a0e018547833687"
+  },
+  {
+    "sha": "20a1078697bd30e2c261b4b8e1ee099df35d08ba",
+    "message": "docs(hooks/use-fetcher): add notice about index routes in `load` section (#7765)\n\nCo-authored-by: Rachael McQuater <rachael.mcquater@atomicobject.com>\nCo-authored-by: Michaël De Boey <info@michaeldeboey.be>",
+    "author": "rachaelmcq",
+    "committer": "web-flow",
+    "date": "2025-05-08T14:12:45+00:00",
+    "url": "https://github.com/remix-run/remix/commit/20a1078697bd30e2c261b4b8e1ee099df35d08ba"
+  },
+  {
+    "sha": "2f26deb4820da99a033fb66f7dc6de912eef4b54",
+    "message": "docs(utils/sessions): improve docs (#7247)\n\nCo-authored-by: Michaël De Boey <info@michaeldeboey.be>",
+    "author": "aaronadamsCA",
+    "committer": "web-flow",
+    "date": "2025-05-08T14:12:21+00:00",
+    "url": "https://github.com/remix-run/remix/commit/2f26deb4820da99a033fb66f7dc6de912eef4b54"
+  },
+  {
+    "sha": "bfe1b17f4269cd2b1dde64be842c28d34ccf87d8",
+    "message": "docs(guides/mdx): mention including `highlight.js` css file (#4571)\n\nCo-authored-by: Mehdi Achour <machour@gmail.com>\nCo-authored-by: Michaël De Boey <info@michaeldeboey.be>",
+    "author": "dwjohnston",
+    "committer": "web-flow",
+    "date": "2025-05-08T14:08:51+00:00",
+    "url": "https://github.com/remix-run/remix/commit/bfe1b17f4269cd2b1dde64be842c28d34ccf87d8"
+  },
+  {
+    "sha": "ab6a6f0927c06e53fc1030a02ab7b14e073e0d23",
+    "message": "chore: format",
+    "author": "remix-run-bot",
+    "committer": "remix-run-bot",
+    "date": "2025-05-08T14:08:35+00:00",
+    "url": "https://github.com/remix-run/remix/commit/ab6a6f0927c06e53fc1030a02ab7b14e073e0d23"
+  },
+  {
+    "sha": "c63e131bf771fecc96b306a3774280cfd2898370",
+    "message": "docs(start/tutorial): remove unnecessary `useEffect` (#9561)\n\nCo-authored-by: Michaël De Boey <info@michaeldeboey.be>",
+    "author": "nathggns",
+    "committer": "web-flow",
+    "date": "2025-05-08T14:07:02+00:00",
+    "url": "https://github.com/remix-run/remix/commit/c63e131bf771fecc96b306a3774280cfd2898370"
+  },
+  {
+    "sha": "94aba39b4800eb5fa6af013d90cd893883196035",
+    "message": "docs(start/quickstart): add future Vite compatibility (#9667)",
+    "author": "ezekeal",
+    "committer": "web-flow",
+    "date": "2025-05-08T14:05:56+00:00",
+    "url": "https://github.com/remix-run/remix/commit/94aba39b4800eb5fa6af013d90cd893883196035"
+  },
+  {
+    "sha": "ee29df6fbef4264f5b961420813e2a47a1498419",
+    "message": "docs(hooks/use-revalidator): update code example (#9992)\n\nCo-authored-by: Matt Brophy <matt@brophy.org>",
+    "author": "jacobparis",
+    "committer": "web-flow",
+    "date": "2025-05-08T14:05:07+00:00",
+    "url": "https://github.com/remix-run/remix/commit/ee29df6fbef4264f5b961420813e2a47a1498419"
+  },
+  {
+    "sha": "2be8bc79be4b629a014ed67afb48e2e2d9d450fa",
+    "message": "docs(guides/gotchas): remove `typeof window` gotcha (#10225)\n\nCo-authored-by: Matt Brophy <matt@brophy.org>",
+    "author": "avindra",
+    "committer": "web-flow",
+    "date": "2025-05-08T14:01:08+00:00",
+    "url": "https://github.com/remix-run/remix/commit/2be8bc79be4b629a014ed67afb48e2e2d9d450fa"
+  },
+  {
+    "sha": "60af470410575e059140add780b2fb96d55b327a",
+    "message": "chore: deduplicate pnpm-lock.yaml",
+    "author": "github-actions[bot]",
+    "committer": "github-actions[bot]",
+    "date": "2025-05-08T13:48:03+00:00",
+    "url": "https://github.com/remix-run/remix/commit/60af470410575e059140add780b2fb96d55b327a"
+  },
+  {
+    "sha": "94b1d15deb17a6b39eb9fb2f4badbead536a0b90",
+    "message": "chore: upgrade turbo-stream to 2.4.1 (#9973)\n\nCo-authored-by: Michaël De Boey <info@michaeldeboey.be>",
+    "author": "jacob-ebey",
+    "committer": "web-flow",
+    "date": "2025-05-08T13:47:11+00:00",
+    "url": "https://github.com/remix-run/remix/commit/94b1d15deb17a6b39eb9fb2f4badbead536a0b90"
+  },
+  {
+    "sha": "2b93f7f3b4a8085e6419a8594cdf4a73cf45c666",
+    "message": "Update quickstart to install react@18/express@4",
+    "author": "brophdawg11",
+    "committer": "brophdawg11",
+    "date": "2025-05-06T14:10:39+00:00",
+    "url": "https://github.com/remix-run/remix/commit/2b93f7f3b4a8085e6419a8594cdf4a73cf45c666"
+  },
+  {
+    "sha": "deb502a6d5758a4ea0b8c1dada6363fa8dfe09c8",
+    "message": "fix(remix-serve): remove redundant `@remix-run/node/install` import (#10306)",
+    "author": "kt3k",
+    "committer": "web-flow",
+    "date": "2025-05-02T14:53:29+00:00",
+    "url": "https://github.com/remix-run/remix/commit/deb502a6d5758a4ea0b8c1dada6363fa8dfe09c8"
+  },
+  {
+    "sha": "b05ab644a06b9321f6c36852a030018d65b3f4f2",
+    "message": "chore: format",
+    "author": "remix-run-bot",
+    "committer": "remix-run-bot",
+    "date": "2025-05-01T20:27:18+00:00",
+    "url": "https://github.com/remix-run/remix/commit/b05ab644a06b9321f6c36852a030018d65b3f4f2"
+  },
+  {
+    "sha": "d58edcc37b8b7409619644497f15359343b5ba1b",
+    "message": "docs(tutorial): remove `json` references (#10583)",
+    "author": "masious",
+    "committer": "web-flow",
+    "date": "2025-05-01T20:26:02+00:00",
+    "url": "https://github.com/remix-run/remix/commit/d58edcc37b8b7409619644497f15359343b5ba1b"
+  },
+  {
+    "sha": "d9f19ab39cf7ab98d75d143ffa4e31a9bf4b6c18",
+    "message": "Fix window error in PrefetchPageLinks during SSR in Single Fetch (#10601)",
+    "author": "brophdawg11",
+    "committer": "web-flow",
+    "date": "2025-04-29T15:33:42+00:00",
+    "url": "https://github.com/remix-run/remix/commit/d9f19ab39cf7ab98d75d143ffa4e31a9bf4b6c18"
+  },
+  {
+    "sha": "d458dc4cac6e336e3bf2e9cc48d129f644a7e9af",
+    "message": "Merge branch 'release-next' into dev",
+    "author": "brophdawg11",
+    "committer": "brophdawg11",
+    "date": "2025-04-09T14:08:39+00:00",
+    "url": "https://github.com/remix-run/remix/commit/d458dc4cac6e336e3bf2e9cc48d129f644a7e9af"
+  },
+  {
+    "sha": "412f9182d6dc30ebeba3f7f1b1a93d9c3e8242be",
+    "message": "Merge branch 'release-next'",
+    "author": "brophdawg11",
+    "committer": "brophdawg11",
+    "date": "2025-04-09T14:08:28+00:00",
+    "url": "https://github.com/remix-run/remix/commit/412f9182d6dc30ebeba3f7f1b1a93d9c3e8242be"
+  },
+  {
+    "sha": "55be11616fb39ae29ce0e56a53ec280200af3374",
+    "message": "chore: Update version for release (#10577)\n\nCo-authored-by: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>\nCo-authored-by: Matt Brophy <matt@brophy.org>",
+    "author": "github-actions[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-09T14:07:52+00:00",
+    "url": "https://github.com/remix-run/remix/commit/55be11616fb39ae29ce0e56a53ec280200af3374"
+  },
+  {
+    "sha": "f333fef0b6fd5d45f7ad58dc92c2c2e89cf363f9",
+    "message": "Exit prerelease mode",
+    "author": "brophdawg11",
+    "committer": "brophdawg11",
+    "date": "2025-04-09T14:04:21+00:00",
+    "url": "https://github.com/remix-run/remix/commit/f333fef0b6fd5d45f7ad58dc92c2c2e89cf363f9"
+  },
+  {
+    "sha": "d58e98d8d905cf88776f012c92560dcb8945d8e4",
+    "message": "Draft release notes",
+    "author": "brophdawg11",
+    "committer": "brophdawg11",
+    "date": "2025-04-07T19:47:17+00:00",
+    "url": "https://github.com/remix-run/remix/commit/d58e98d8d905cf88776f012c92560dcb8945d8e4"
+  },
+  {
+    "sha": "a03d5c160d7509e0c1adc92fd8fdbdcafbe51c9d",
+    "message": "chore: Update version for release (pre) (#10573)\n\nCo-authored-by: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>",
+    "author": "github-actions[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-07T19:45:55+00:00",
+    "url": "https://github.com/remix-run/remix/commit/a03d5c160d7509e0c1adc92fd8fdbdcafbe51c9d"
+  },
+  {
+    "sha": "ca8561f4cd30d91def460803181a2286381373de",
+    "message": "Enter prerelease mode",
+    "author": "brophdawg11",
+    "committer": "brophdawg11",
+    "date": "2025-04-07T19:27:25+00:00",
+    "url": "https://github.com/remix-run/remix/commit/ca8561f4cd30d91def460803181a2286381373de"
+  },
+  {
+    "sha": "116aa7a00f112535205849a40f498ed692396603",
+    "message": "Merge branch 'main' into release-next",
+    "author": "brophdawg11",
+    "committer": "brophdawg11",
+    "date": "2025-04-07T19:27:10+00:00",
+    "url": "https://github.com/remix-run/remix/commit/116aa7a00f112535205849a40f498ed692396603"
+  },
+  {
+    "sha": "070ab7676be7d53591b282655ea2e3f26ff657ae",
+    "message": "chore: bump `undici` (#10562)",
+    "author": "brophdawg11",
+    "committer": "web-flow",
+    "date": "2025-04-07T19:24:16+00:00",
+    "url": "https://github.com/remix-run/remix/commit/070ab7676be7d53591b282655ea2e3f26ff657ae"
+  },
+  {
+    "sha": "6ad1f21ae63964221e57b609a57b36f6e8a81e7d",
+    "message": "chore: format",
+    "author": "remix-run-bot",
+    "committer": "remix-run-bot",
+    "date": "2025-03-31T16:16:39+00:00",
+    "url": "https://github.com/remix-run/remix/commit/6ad1f21ae63964221e57b609a57b36f6e8a81e7d"
+  },
+  {
+    "sha": "c6ddc773907bb738bbd92033f43c99424f13f030",
+    "message": "chore: format",
+    "author": "remix-run-bot",
+    "committer": "remix-run-bot",
+    "date": "2025-03-31T16:15:01+00:00",
+    "url": "https://github.com/remix-run/remix/commit/c6ddc773907bb738bbd92033f43c99424f13f030"
+  },
+  {
+    "sha": "fae7b1696ef3b6fd9c2e2c48141c0d66d2941dd1",
+    "message": "Merge branch 'release-next' into dev",
+    "author": "brophdawg11",
+    "committer": "brophdawg11",
+    "date": "2025-03-31T16:12:57+00:00",
+    "url": "https://github.com/remix-run/remix/commit/fae7b1696ef3b6fd9c2e2c48141c0d66d2941dd1"
+  },
+  {
+    "sha": "cb5244dc8ee0e2c0c7a7f9dc584f671875dd9b74",
+    "message": "Merge branch 'release-next'",
+    "author": "brophdawg11",
+    "committer": "brophdawg11",
+    "date": "2025-03-31T16:11:41+00:00",
+    "url": "https://github.com/remix-run/remix/commit/cb5244dc8ee0e2c0c7a7f9dc584f671875dd9b74"
+  },
+  {
+    "sha": "5cd2821e60aae1bd2b956f52bdcef5ca363978de",
+    "message": "chore: Update version for release (#10561)\n\nCo-authored-by: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>\nCo-authored-by: Matt Brophy <matt@brophy.org>",
+    "author": "github-actions[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-31T16:05:29+00:00",
+    "url": "https://github.com/remix-run/remix/commit/5cd2821e60aae1bd2b956f52bdcef5ca363978de"
+  },
+  {
+    "sha": "ddf4eefa56a953367e0ac74ed35abac9e5ae375c",
+    "message": "add info about \"data\" method to json deprecation annotation (#10483)\n\nCo-authored-by: Matt Brophy <matt@brophy.org>",
+    "author": "WillSmithTE",
+    "committer": "web-flow",
+    "date": "2025-03-31T15:56:53+00:00",
+    "url": "https://github.com/remix-run/remix/commit/ddf4eefa56a953367e0ac74ed35abac9e5ae375c"
+  },
+  {
+    "sha": "03d8dd74efd3cc05cdfc7162f794d88314186bff",
+    "message": "Exit prerelease mode",
+    "author": "brophdawg11",
+    "committer": "brophdawg11",
+    "date": "2025-03-31T15:31:15+00:00",
+    "url": "https://github.com/remix-run/remix/commit/03d8dd74efd3cc05cdfc7162f794d88314186bff"
+  },
+  {
+    "sha": "f1e3c023a40225d4e1d0828cda9e2b0936e8c145",
+    "message": "Draft release notes",
+    "author": "brophdawg11",
+    "committer": "brophdawg11",
+    "date": "2025-03-31T15:30:58+00:00",
+    "url": "https://github.com/remix-run/remix/commit/f1e3c023a40225d4e1d0828cda9e2b0936e8c145"
+  },
+  {
+    "sha": "f946b92fd5126187aee50f36f58bdc6bfe119379",
+    "message": "chore: Update version for release (pre) (#10560)\n\nCo-authored-by: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>",
+    "author": "github-actions[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-31T15:28:42+00:00",
+    "url": "https://github.com/remix-run/remix/commit/f946b92fd5126187aee50f36f58bdc6bfe119379"
+  },
+  {
+    "sha": "779df0865aa1c3fc76df526a37faaa24a7ca8b8b",
+    "message": "chore: format",
+    "author": "remix-run-bot",
+    "committer": "remix-run-bot",
+    "date": "2025-03-31T15:26:36+00:00",
+    "url": "https://github.com/remix-run/remix/commit/779df0865aa1c3fc76df526a37faaa24a7ca8b8b"
+  },
+  {
+    "sha": "9273493fd747dd0e50f9d4496b7b590e7c5da0ad",
+    "message": "Enter prerelease mode",
+    "author": "brophdawg11",
+    "committer": "brophdawg11",
+    "date": "2025-03-31T15:26:12+00:00",
+    "url": "https://github.com/remix-run/remix/commit/9273493fd747dd0e50f9d4496b7b590e7c5da0ad"
+  },
+  {
+    "sha": "40f99d0722cabb3d66b89cc1a7dd6abbba125c6d",
+    "message": "Merge branch 'main' into release-next",
+    "author": "brophdawg11",
+    "committer": "brophdawg11",
+    "date": "2025-03-31T15:25:57+00:00",
+    "url": "https://github.com/remix-run/remix/commit/40f99d0722cabb3d66b89cc1a7dd6abbba125c6d"
+  },
+  {
+    "sha": "9096d86b55849da5df95c29cb800b987b006f9b5",
+    "message": "Bumps cookie dependency to fix GHSA-pxg6-pf52-xh8x (#10547)\n\nCo-authored-by: Matt Brophy <matt@brophy.org>",
+    "author": "AndreSilva1993",
+    "committer": "web-flow",
+    "date": "2025-03-31T15:25:05+00:00",
+    "url": "https://github.com/remix-run/remix/commit/9096d86b55849da5df95c29cb800b987b006f9b5"
+  },
+  {
+    "sha": "249e34ffdf6671dbeb019f3b05441ee5c94ec090",
+    "message": "Merge branch 'release-next' into dev",
+    "author": "brophdawg11",
+    "committer": "brophdawg11",
+    "date": "2025-03-28T21:00:42+00:00",
+    "url": "https://github.com/remix-run/remix/commit/249e34ffdf6671dbeb019f3b05441ee5c94ec090"
+  },
+  {
+    "sha": "f1733fabe31849f8e750369c846270f1aab60405",
+    "message": "Merge branch 'release-next'",
+    "author": "brophdawg11",
+    "committer": "brophdawg11",
+    "date": "2025-03-28T21:00:29+00:00",
+    "url": "https://github.com/remix-run/remix/commit/f1733fabe31849f8e750369c846270f1aab60405"
+  },
+  {
+    "sha": "c9c1da1b10a7582b7e4647fcbec1de9210e775f0",
+    "message": "chore: Update version for release (#10556)\n\nCo-authored-by: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>",
+    "author": "github-actions[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-28T20:59:24+00:00",
+    "url": "https://github.com/remix-run/remix/commit/c9c1da1b10a7582b7e4647fcbec1de9210e775f0"
+  },
+  {
+    "sha": "5f309c7b4a1cfa4b11ead67182c29b4d16752ebc",
+    "message": "Exit prerelease mode",
+    "author": "brophdawg11",
+    "committer": "brophdawg11",
+    "date": "2025-03-28T20:55:32+00:00",
+    "url": "https://github.com/remix-run/remix/commit/5f309c7b4a1cfa4b11ead67182c29b4d16752ebc"
+  },
+  {
+    "sha": "373b31e15251667a114104046d23066ff958bb74",
+    "message": "Update release notes",
+    "author": "brophdawg11",
+    "committer": "brophdawg11",
+    "date": "2025-03-28T20:54:47+00:00",
+    "url": "https://github.com/remix-run/remix/commit/373b31e15251667a114104046d23066ff958bb74"
+  },
+  {
+    "sha": "0236c4c4e7ac7e0dad830e2a1d041d3df7730756",
+    "message": "updage changelog",
+    "author": "jacob-ebey",
+    "committer": "jacob-ebey",
+    "date": "2025-03-26T23:46:23+00:00",
+    "url": "https://github.com/remix-run/remix/commit/0236c4c4e7ac7e0dad830e2a1d041d3df7730756"
+  },
+  {
+    "sha": "8e9668b805cedc93dca0cee96c8d031f0bb192af",
+    "message": "Draft release notes",
+    "author": "brophdawg11",
+    "committer": "brophdawg11",
+    "date": "2025-03-26T23:22:47+00:00",
+    "url": "https://github.com/remix-run/remix/commit/8e9668b805cedc93dca0cee96c8d031f0bb192af"
+  },
+  {
+    "sha": "0d7fd9b7e06f3605794e99a59cd128f494b25eb2",
+    "message": "chore: Update version for release (pre) (#10554)\n\nCo-authored-by: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>",
+    "author": "github-actions[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-26T23:21:04+00:00",
+    "url": "https://github.com/remix-run/remix/commit/0d7fd9b7e06f3605794e99a59cd128f494b25eb2"
+  },
+  {
+    "sha": "fbf53b87b2090af0f172ad571fd00d3edb3d26f8",
+    "message": "Enter prerelease mode",
+    "author": "brophdawg11",
+    "committer": "brophdawg11",
+    "date": "2025-03-26T23:19:22+00:00",
+    "url": "https://github.com/remix-run/remix/commit/fbf53b87b2090af0f172ad571fd00d3edb3d26f8"
+  }
+]

@@ -1,0 +1,890 @@
+[
+  {
+    "sha": "eedf5716ce1268e56f0a50264a88cafad334ac61",
+    "message": "Merge pull request #1027 from iuliaturc-google/master\n\nAdd links to 24 smaller BERT models.",
+    "author": "jacobdevlin-google",
+    "committer": "web-flow",
+    "date": "2020-03-11T15:19:54+00:00",
+    "url": "https://github.com/google-research/bert/commit/eedf5716ce1268e56f0a50264a88cafad334ac61"
+  },
+  {
+    "sha": "8028c0459485299fa1ae6692b2300922a3fa2bad",
+    "message": "Add links to 24 smaller BERT models.",
+    "author": "iuliaturc-google",
+    "committer": "web-flow",
+    "date": "2020-03-11T15:02:42+00:00",
+    "url": "https://github.com/google-research/bert/commit/8028c0459485299fa1ae6692b2300922a3fa2bad"
+  },
+  {
+    "sha": "cc7051dc592802f501e8a6f71f8fb3cf9de95dc9",
+    "message": "Updating XNLI paths",
+    "author": "jacobdevlin-google",
+    "committer": "jacobdevlin-google",
+    "date": "2019-10-17T19:45:31+00:00",
+    "url": "https://github.com/google-research/bert/commit/cc7051dc592802f501e8a6f71f8fb3cf9de95dc9"
+  },
+  {
+    "sha": "88a817c37f788702a363ff935fd173b6dc6ac0d6",
+    "message": "Merge pull request #764 from google-research/slavpetrov-patch-1\n\nUpdate multilingual.md to correct Wikipedia size size correlation comment.",
+    "author": "slavpetrov",
+    "committer": "web-flow",
+    "date": "2019-07-16T01:40:48+00:00",
+    "url": "https://github.com/google-research/bert/commit/88a817c37f788702a363ff935fd173b6dc6ac0d6"
+  },
+  {
+    "sha": "67a4537b8197feb22df524d05f8676930e14ff45",
+    "message": "Update multilingual.md\n\nCorrect Wikipedia size correlation comment.",
+    "author": "slavpetrov",
+    "committer": "web-flow",
+    "date": "2019-07-16T01:32:06+00:00",
+    "url": "https://github.com/google-research/bert/commit/67a4537b8197feb22df524d05f8676930e14ff45"
+  },
+  {
+    "sha": "0fce551b55caabcfba52c61e18f34b541aef186a",
+    "message": "Adding Whole Word Masking",
+    "author": "jacobdevlin-google",
+    "committer": "jacobdevlin-google",
+    "date": "2019-05-31T19:56:44+00:00",
+    "url": "https://github.com/google-research/bert/commit/0fce551b55caabcfba52c61e18f34b541aef186a"
+  },
+  {
+    "sha": "d66a146741588fb208450bde15aa7db143baaa69",
+    "message": "(1) Updating TF Hub classifier (2) Updating tokenizer to support emojis",
+    "author": "jacobdevlin-google",
+    "committer": "jacobdevlin-google",
+    "date": "2019-03-28T16:29:59+00:00",
+    "url": "https://github.com/google-research/bert/commit/d66a146741588fb208450bde15aa7db143baaa69"
+  },
+  {
+    "sha": "7c1a4bfb61cdd456c0d1887fd67d9bf3b19321fc",
+    "message": "Replace the usage of FLAGS.bert_hub_module_handle with function argument to faciliate code reuse in colabs.",
+    "author": "jacobdevlin-google",
+    "committer": "jacobdevlin-google",
+    "date": "2019-03-20T17:47:30+00:00",
+    "url": "https://github.com/google-research/bert/commit/7c1a4bfb61cdd456c0d1887fd67d9bf3b19321fc"
+  },
+  {
+    "sha": "ffbda2a1aafe530525212d13194cc84d92ed0313",
+    "message": "Merge pull request #431 from dalequark/colab-tfhub\n\nChanged colab link",
+    "author": "jacobdevlin-google",
+    "committer": "web-flow",
+    "date": "2019-02-12T22:17:23+00:00",
+    "url": "https://github.com/google-research/bert/commit/ffbda2a1aafe530525212d13194cc84d92ed0313"
+  },
+  {
+    "sha": "3084a3908c486085cbbabfc68f0a16febeaaa59f",
+    "message": "Changed colab link\n\nFixed the colab notebook link.",
+    "author": "dalequark",
+    "committer": "web-flow",
+    "date": "2019-02-12T22:09:10+00:00",
+    "url": "https://github.com/google-research/bert/commit/3084a3908c486085cbbabfc68f0a16febeaaa59f"
+  },
+  {
+    "sha": "0a0ea64a3ac1f43ed27d75278b9578708f9febcf",
+    "message": "Merge pull request #430 from dalequark/colab-tfhub\n\nAdded bert tfhub example on colab",
+    "author": "jacobdevlin-google",
+    "committer": "web-flow",
+    "date": "2019-02-12T22:06:08+00:00",
+    "url": "https://github.com/google-research/bert/commit/0a0ea64a3ac1f43ed27d75278b9578708f9febcf"
+  },
+  {
+    "sha": "46ec4d8d8f1a35fc5bf9cd5568f6db6e4ee0ca37",
+    "message": "Update README.md\n\nAdded colab link in the readme",
+    "author": "dalequark",
+    "committer": "dalequark",
+    "date": "2019-02-12T21:42:37+00:00",
+    "url": "https://github.com/google-research/bert/commit/46ec4d8d8f1a35fc5bf9cd5568f6db6e4ee0ca37"
+  },
+  {
+    "sha": "55cb665e4016bdf9b0e98efed09ecbb5a1d8f70d",
+    "message": "Ready-to-run colab tutorial on using BERT with tf hub on GPUS",
+    "author": "dalequark",
+    "committer": "dalequark",
+    "date": "2019-02-12T21:30:36+00:00",
+    "url": "https://github.com/google-research/bert/commit/55cb665e4016bdf9b0e98efed09ecbb5a1d8f70d"
+  },
+  {
+    "sha": "bee6030e31e42a9394ac567da170a89a98d2062f",
+    "message": "Adding TF Hub support",
+    "author": "jacobdevlin-google",
+    "committer": "jacobdevlin-google",
+    "date": "2019-02-07T21:16:36+00:00",
+    "url": "https://github.com/google-research/bert/commit/bee6030e31e42a9394ac567da170a89a98d2062f"
+  },
+  {
+    "sha": "f39e881b169b9d53bea03d2d341b31707a6c052b",
+    "message": "Padding examples for TPU eval/predictions and checking case match",
+    "author": "jacobdevlin-google",
+    "committer": "jacobdevlin-google",
+    "date": "2018-12-18T23:52:39+00:00",
+    "url": "https://github.com/google-research/bert/commit/f39e881b169b9d53bea03d2d341b31707a6c052b"
+  },
+  {
+    "sha": "b8ba348c4e91f886d0cd8724fd9f2a4edf382101",
+    "message": "Merge pull request #266 from msramalho/patch-1\n\nTokenization code simplification",
+    "author": "jacobdevlin-google",
+    "committer": "web-flow",
+    "date": "2018-12-18T18:40:44+00:00",
+    "url": "https://github.com/google-research/bert/commit/b8ba348c4e91f886d0cd8724fd9f2a4edf382101"
+  },
+  {
+    "sha": "c74caa32955485050ce0d0f79043052648e01ffc",
+    "message": "Merge pull request #214 from hsm207/patch-1\n\nFix  BERT acronym to be consistent with paper",
+    "author": "jacobdevlin-google",
+    "committer": "web-flow",
+    "date": "2018-12-18T18:36:05+00:00",
+    "url": "https://github.com/google-research/bert/commit/c74caa32955485050ce0d0f79043052648e01ffc"
+  },
+  {
+    "sha": "95beaf3935129a4aebed61b5eb4afeb19cceb642",
+    "message": "Merge pull request #209 from leoxzhao/typofix\n\nFixed some typos in comments.",
+    "author": "jacobdevlin-google",
+    "committer": "web-flow",
+    "date": "2018-12-18T18:34:51+00:00",
+    "url": "https://github.com/google-research/bert/commit/95beaf3935129a4aebed61b5eb4afeb19cceb642"
+  },
+  {
+    "sha": "7f51d420e5bb33b3e89db962f588b074dffbf118",
+    "message": "Merge pull request #270 from ywkim/typo\n\nFix typo in optimization.py",
+    "author": "jacobdevlin-google",
+    "committer": "web-flow",
+    "date": "2018-12-18T18:29:23+00:00",
+    "url": "https://github.com/google-research/bert/commit/7f51d420e5bb33b3e89db962f588b074dffbf118"
+  },
+  {
+    "sha": "85f453a6ebbb1354f5a54d15fcee779e2acdfb63",
+    "message": "Merge pull request #252 from tianxin1860/master\n\nfix typo",
+    "author": "jacobdevlin-google",
+    "committer": "web-flow",
+    "date": "2018-12-18T18:29:11+00:00",
+    "url": "https://github.com/google-research/bert/commit/85f453a6ebbb1354f5a54d15fcee779e2acdfb63"
+  },
+  {
+    "sha": "4be9723cf0d95d02fa2182a0dec0e68bad7ed99f",
+    "message": "Merge pull request #274 from soloice/master\n\nFIX: Python3 compatibility.",
+    "author": "jacobdevlin-google",
+    "committer": "web-flow",
+    "date": "2018-12-18T18:25:07+00:00",
+    "url": "https://github.com/google-research/bert/commit/4be9723cf0d95d02fa2182a0dec0e68bad7ed99f"
+  },
+  {
+    "sha": "094e9de02dcc9ba782ac4702d08f54eb0e64e84e",
+    "message": "FIX: Python3 compatibility.",
+    "author": "soloice",
+    "committer": "soloice",
+    "date": "2018-12-15T17:50:37+00:00",
+    "url": "https://github.com/google-research/bert/commit/094e9de02dcc9ba782ac4702d08f54eb0e64e84e"
+  },
+  {
+    "sha": "933848ac2786a918209861d7eadf108530288ce6",
+    "message": "Fix typo in optimization.py",
+    "author": "ywkim",
+    "committer": "ywkim",
+    "date": "2018-12-14T22:47:32+00:00",
+    "url": "https://github.com/google-research/bert/commit/933848ac2786a918209861d7eadf108530288ce6"
+  },
+  {
+    "sha": "284945c2ea518cb7d83b2d8023ea3acec630f238",
+    "message": "Tokenization code simplification",
+    "author": "msramalho",
+    "committer": "web-flow",
+    "date": "2018-12-13T15:15:33+00:00",
+    "url": "https://github.com/google-research/bert/commit/284945c2ea518cb7d83b2d8023ea3acec630f238"
+  },
+  {
+    "sha": "738b648a4519e589997e88b78eb41dfdae5aaa68",
+    "message": "fix typo",
+    "author": "tianxin1860",
+    "committer": "tianxin1860",
+    "date": "2018-12-11T09:26:53+00:00",
+    "url": "https://github.com/google-research/bert/commit/738b648a4519e589997e88b78eb41dfdae5aaa68"
+  },
+  {
+    "sha": "0bf3c6e4f5c719df5c0088870fa596f41b7267ea",
+    "message": "Fix  BERT acronym to be consistent with paper",
+    "author": "hsm207",
+    "committer": "web-flow",
+    "date": "2018-12-02T05:46:16+00:00",
+    "url": "https://github.com/google-research/bert/commit/0bf3c6e4f5c719df5c0088870fa596f41b7267ea"
+  },
+  {
+    "sha": "00bea233aa32def2620b640cfcc7e9082cc980bc",
+    "message": "Fixed some typos in comments.",
+    "author": null,
+    "committer": null,
+    "date": "2018-12-01T04:12:41+00:00",
+    "url": "https://github.com/google-research/bert/commit/00bea233aa32def2620b640cfcc7e9082cc980bc"
+  },
+  {
+    "sha": "4a47cc2da23dcb4ab1bf5c08085910b6fd94a4cf",
+    "message": "Merge pull request #170 from imcaspar/patch-1\n\nFix typo in README.md",
+    "author": "jacobdevlin-google",
+    "committer": "web-flow",
+    "date": "2018-11-28T01:26:49+00:00",
+    "url": "https://github.com/google-research/bert/commit/4a47cc2da23dcb4ab1bf5c08085910b6fd94a4cf"
+  },
+  {
+    "sha": "d45261273d2dc27e0d25b1cf9e3adb312545a236",
+    "message": "Putting nampledtuple in global scope",
+    "author": "jacobdevlin-google",
+    "committer": "jacobdevlin-google",
+    "date": "2018-11-28T01:22:44+00:00",
+    "url": "https://github.com/google-research/bert/commit/d45261273d2dc27e0d25b1cf9e3adb312545a236"
+  },
+  {
+    "sha": "ad88ff1b140d5695c5c7233543c62f489dd8cec3",
+    "message": "Fix typo in README.md",
+    "author": "imcaspar",
+    "committer": "web-flow",
+    "date": "2018-11-26T03:43:01+00:00",
+    "url": "https://github.com/google-research/bert/commit/ad88ff1b140d5695c5c7233543c62f489dd8cec3"
+  },
+  {
+    "sha": "68d50765f613bb24a8884cb579a50ee3b2c48471",
+    "message": "Adding BERT-Large cased",
+    "author": "jacobdevlin-google",
+    "committer": "jacobdevlin-google",
+    "date": "2018-11-25T00:52:26+00:00",
+    "url": "https://github.com/google-research/bert/commit/68d50765f613bb24a8884cb579a50ee3b2c48471"
+  },
+  {
+    "sha": "32ac4763a58a050c7853b36458eeb34544b4f64d",
+    "message": "Merge pull request #167 from eric-haibin-lin/patch-2\n\nFix typo",
+    "author": "jacobdevlin-google",
+    "committer": "web-flow",
+    "date": "2018-11-24T03:11:17+00:00",
+    "url": "https://github.com/google-research/bert/commit/32ac4763a58a050c7853b36458eeb34544b4f64d"
+  },
+  {
+    "sha": "a9ba4b8d7704c1ae18d1b28c56c0430d41407eb1",
+    "message": "Clarifying readme about Chinese space tokenization",
+    "author": "jacobdevlin-google",
+    "committer": "jacobdevlin-google",
+    "date": "2018-11-24T01:11:27+00:00",
+    "url": "https://github.com/google-research/bert/commit/a9ba4b8d7704c1ae18d1b28c56c0430d41407eb1"
+  },
+  {
+    "sha": "332a68723c34062b8f58e5fec3e430db4563320a",
+    "message": "Adding new multilingual model",
+    "author": "jacobdevlin-google",
+    "committer": "jacobdevlin-google",
+    "date": "2018-11-24T01:02:39+00:00",
+    "url": "https://github.com/google-research/bert/commit/332a68723c34062b8f58e5fec3e430db4563320a"
+  },
+  {
+    "sha": "f76bd0f72402121a8ab6d5742d1a92213deae741",
+    "message": "Fix typo",
+    "author": "eric-haibin-lin",
+    "committer": "web-flow",
+    "date": "2018-11-24T00:20:48+00:00",
+    "url": "https://github.com/google-research/bert/commit/f76bd0f72402121a8ab6d5742d1a92213deae741"
+  },
+  {
+    "sha": "1cd50d7aa7d26638e05eb5b8a282b30cc92c6eb6",
+    "message": "Updating formatting",
+    "author": "jacobdevlin-google",
+    "committer": "jacobdevlin-google",
+    "date": "2018-11-24T00:18:08+00:00",
+    "url": "https://github.com/google-research/bert/commit/1cd50d7aa7d26638e05eb5b8a282b30cc92c6eb6"
+  },
+  {
+    "sha": "216d92a89eb3f896b3a2b22c3f453fdea1a3b75d",
+    "message": "Merge pull request #158 from zhaoyongke/master\n\nFix squad 2.0 dev data link",
+    "author": "jacobdevlin-google",
+    "committer": "web-flow",
+    "date": "2018-11-21T23:11:02+00:00",
+    "url": "https://github.com/google-research/bert/commit/216d92a89eb3f896b3a2b22c3f453fdea1a3b75d"
+  },
+  {
+    "sha": "b32ebca969e99f3cd0b2f1d59cd1adf2d883b14a",
+    "message": "Fix squad 2.0 dev data link",
+    "author": "zhaoyongke",
+    "committer": "zhaoyongke",
+    "date": "2018-11-21T16:29:44+00:00",
+    "url": "https://github.com/google-research/bert/commit/b32ebca969e99f3cd0b2f1d59cd1adf2d883b14a"
+  },
+  {
+    "sha": "4d4e26dc24bf78d849104e646dba422e3adba458",
+    "message": "Merge pull request #137 from JasonJPu/master\n\nFix squad 2.0 command to use 2.0 train and dev files",
+    "author": "jacobdevlin-google",
+    "committer": "web-flow",
+    "date": "2018-11-16T19:29:55+00:00",
+    "url": "https://github.com/google-research/bert/commit/4d4e26dc24bf78d849104e646dba422e3adba458"
+  },
+  {
+    "sha": "d9ec1447d45e91ab8906211c770f801dee28dfa6",
+    "message": "Fix squad 2.0 command",
+    "author": "JasonJPu",
+    "committer": "JasonJPu",
+    "date": "2018-11-16T19:21:31+00:00",
+    "url": "https://github.com/google-research/bert/commit/d9ec1447d45e91ab8906211c770f801dee28dfa6"
+  },
+  {
+    "sha": "c8757ce50b5fda15f17cf5010ca8ed95c8c45ba1",
+    "message": "Merge pull request #132 from pengli09/fix-boundary-checking-bug\n\nfix boundary checking bug",
+    "author": "jacobdevlin-google",
+    "committer": "web-flow",
+    "date": "2018-11-16T16:35:54+00:00",
+    "url": "https://github.com/google-research/bert/commit/c8757ce50b5fda15f17cf5010ca8ed95c8c45ba1"
+  },
+  {
+    "sha": "7bebe59c8b4b2583ff8b3662cb9f1cd73f163a77",
+    "message": "fix boundary checking bug",
+    "author": "pengli09",
+    "committer": "pengli09",
+    "date": "2018-11-16T12:10:01+00:00",
+    "url": "https://github.com/google-research/bert/commit/7bebe59c8b4b2583ff8b3662cb9f1cd73f163a77"
+  },
+  {
+    "sha": "60454702590a6c69bd45c5d4258c7e17b8a3e1da",
+    "message": "Adding SQuAD 2.0 support",
+    "author": "jacobdevlin-google",
+    "committer": "jacobdevlin-google",
+    "date": "2018-11-15T23:39:59+00:00",
+    "url": "https://github.com/google-research/bert/commit/60454702590a6c69bd45c5d4258c7e17b8a3e1da"
+  },
+  {
+    "sha": "9d81f96d6b9f9fb6aa97c2298e1e77cfe5899e09",
+    "message": "Merge pull request #120 from qwfy/master\n\nDefine initialized_variable_names even if init_checkpoint is None",
+    "author": "jacobdevlin-google",
+    "committer": "web-flow",
+    "date": "2018-11-14T17:33:02+00:00",
+    "url": "https://github.com/google-research/bert/commit/9d81f96d6b9f9fb6aa97c2298e1e77cfe5899e09"
+  },
+  {
+    "sha": "075828de113360001f9368c7ca95984fa3c5c6f2",
+    "message": "Define initialized_variable_names even if init_checkpoint is None",
+    "author": "qwfy",
+    "committer": "qwfy",
+    "date": "2018-11-14T07:40:40+00:00",
+    "url": "https://github.com/google-research/bert/commit/075828de113360001f9368c7ca95984fa3c5c6f2"
+  },
+  {
+    "sha": "35deae77e6b6c668cc8050853d16b4046193cbf0",
+    "message": "Merge pull request #93 from artemisart/fix-test\n\nfix tokenization_test",
+    "author": "jacobdevlin-google",
+    "committer": "web-flow",
+    "date": "2018-11-09T22:32:35+00:00",
+    "url": "https://github.com/google-research/bert/commit/35deae77e6b6c668cc8050853d16b4046193cbf0"
+  },
+  {
+    "sha": "ff7d05aff5c81682fdc8afd6fc5ce6a43fd5c57f",
+    "message": "fix test",
+    "author": null,
+    "committer": null,
+    "date": "2018-11-09T16:11:03+00:00",
+    "url": "https://github.com/google-research/bert/commit/ff7d05aff5c81682fdc8afd6fc5ce6a43fd5c57f"
+  },
+  {
+    "sha": "3c67c1de0b3b5e0c9e43e7cd8653f05ec2f844ce",
+    "message": "Running through pyformat to meet Google code standards",
+    "author": "jacobdevlin-google",
+    "committer": "jacobdevlin-google",
+    "date": "2018-11-09T16:00:41+00:00",
+    "url": "https://github.com/google-research/bert/commit/3c67c1de0b3b5e0c9e43e7cd8653f05ec2f844ce"
+  },
+  {
+    "sha": "aefad127db7dbd8c1bb1b47aa6d530912fbb442f",
+    "message": "Merge pull request #79 from BogdanDidenko/backward_convert\n\nAdd method for converting ids to tokens.",
+    "author": "jacobdevlin-google",
+    "committer": "web-flow",
+    "date": "2018-11-09T15:24:46+00:00",
+    "url": "https://github.com/google-research/bert/commit/aefad127db7dbd8c1bb1b47aa6d530912fbb442f"
+  },
+  {
+    "sha": "2d7a34b6a30c2603174884a49882ed881f8a608f",
+    "message": "return API method \"convert_tokens_to_ids(vocab, tokens)\" and add  \"convert_ids_to_tokens(inv_vocab, ids)\"",
+    "author": "BogdanDidenko",
+    "committer": "BogdanDidenko",
+    "date": "2018-11-09T09:39:11+00:00",
+    "url": "https://github.com/google-research/bert/commit/2d7a34b6a30c2603174884a49882ed881f8a608f"
+  },
+  {
+    "sha": "870e56f203f53d19235c1bc94814ecfea1af9975",
+    "message": "Fixing comment",
+    "author": "jacobdevlin-google",
+    "committer": "jacobdevlin-google",
+    "date": "2018-11-08T00:06:27+00:00",
+    "url": "https://github.com/google-research/bert/commit/870e56f203f53d19235c1bc94814ecfea1af9975"
+  },
+  {
+    "sha": "1da14bd918c3c94b1a50958b42de470ad39428f3",
+    "message": "Fixing bug introducing in classification",
+    "author": "jacobdevlin-google",
+    "committer": "jacobdevlin-google",
+    "date": "2018-11-08T00:04:32+00:00",
+    "url": "https://github.com/google-research/bert/commit/1da14bd918c3c94b1a50958b42de470ad39428f3"
+  },
+  {
+    "sha": "ea8737bdd9dd24c0260910b8d8f5a0fb5789fa34",
+    "message": "Add method for converting ids to tokens.",
+    "author": "BogdanDidenko",
+    "committer": "BogdanDidenko",
+    "date": "2018-11-07T21:41:34+00:00",
+    "url": "https://github.com/google-research/bert/commit/ea8737bdd9dd24c0260910b8d8f5a0fb5789fa34"
+  },
+  {
+    "sha": "803d02590a62e861020b482ed878aec928f67fad",
+    "message": "Update README to clarify feature extraction",
+    "author": "jacobdevlin-google",
+    "committer": "jacobdevlin-google",
+    "date": "2018-11-07T20:16:25+00:00",
+    "url": "https://github.com/google-research/bert/commit/803d02590a62e861020b482ed878aec928f67fad"
+  },
+  {
+    "sha": "32e04fedd6e2e55b0fbd0120eadd20fa908a9c28",
+    "message": "Merge pull request #68 from cbockman/patch-1\n\nfix to model variable scope",
+    "author": "jacobdevlin-google",
+    "committer": "web-flow",
+    "date": "2018-11-07T18:51:03+00:00",
+    "url": "https://github.com/google-research/bert/commit/32e04fedd6e2e55b0fbd0120eadd20fa908a9c28"
+  },
+  {
+    "sha": "b47db614538fe22f122470de21af9dd2da7993e7",
+    "message": "Updating chainer FAQ",
+    "author": "jacobdevlin-google",
+    "committer": "jacobdevlin-google",
+    "date": "2018-11-07T18:49:50+00:00",
+    "url": "https://github.com/google-research/bert/commit/b47db614538fe22f122470de21af9dd2da7993e7"
+  },
+  {
+    "sha": "8fbff635d3fc860f1adac343148d60fdfdd96833",
+    "message": "Fixing CoLA predict mode",
+    "author": "jacobdevlin-google",
+    "committer": "jacobdevlin-google",
+    "date": "2018-11-07T18:40:40+00:00",
+    "url": "https://github.com/google-research/bert/commit/8fbff635d3fc860f1adac343148d60fdfdd96833"
+  },
+  {
+    "sha": "2930b5f5222b3193ae32428def4a4429d0c23912",
+    "message": "Merge pull request #76 from zrcahyx/master\n\nfix label_map key error in function `convert_single_example` in `run_classifier.py` when doing prediction",
+    "author": "jacobdevlin-google",
+    "committer": "web-flow",
+    "date": "2018-11-07T18:33:46+00:00",
+    "url": "https://github.com/google-research/bert/commit/2930b5f5222b3193ae32428def4a4429d0c23912"
+  },
+  {
+    "sha": "a6fbc50983f5e318480601631e534edfd0072377",
+    "message": "Fixing python2 logging for extract_features.py",
+    "author": "jacobdevlin-google",
+    "committer": "jacobdevlin-google",
+    "date": "2018-11-07T18:30:56+00:00",
+    "url": "https://github.com/google-research/bert/commit/a6fbc50983f5e318480601631e534edfd0072377"
+  },
+  {
+    "sha": "08509ea5f5bf67fe6793a5322a195d951efc6de0",
+    "message": "fix predict example label map error",
+    "author": null,
+    "committer": null,
+    "date": "2018-11-07T08:31:49+00:00",
+    "url": "https://github.com/google-research/bert/commit/08509ea5f5bf67fe6793a5322a195d951efc6de0"
+  },
+  {
+    "sha": "a21d4848ec33eca7d53dd68710f04c4a4cc4be50",
+    "message": "Merge pull request #69 from aijunbai/fix\n\nfixed predict mode APIs miss-usages",
+    "author": "jacobdevlin-google",
+    "committer": "web-flow",
+    "date": "2018-11-07T00:12:08+00:00",
+    "url": "https://github.com/google-research/bert/commit/a21d4848ec33eca7d53dd68710f04c4a4cc4be50"
+  },
+  {
+    "sha": "ee24fa50e3ad271ca6c38945956808cdf3e6e5b3",
+    "message": "fixed predict mode APIs miss-usages",
+    "author": "aijunbai",
+    "committer": "aijunbai",
+    "date": "2018-11-07T00:00:23+00:00",
+    "url": "https://github.com/google-research/bert/commit/ee24fa50e3ad271ca6c38945956808cdf3e6e5b3"
+  },
+  {
+    "sha": "b545f6f280614121df85556c54782badf3007cfa",
+    "message": "Update modeling.py",
+    "author": "cbockman",
+    "committer": "web-flow",
+    "date": "2018-11-06T22:28:49+00:00",
+    "url": "https://github.com/google-research/bert/commit/b545f6f280614121df85556c54782badf3007cfa"
+  },
+  {
+    "sha": "a22de7ec24ba873f699e989533122f36b4f6f693",
+    "message": "fix to model variable scope",
+    "author": "cbockman",
+    "committer": "web-flow",
+    "date": "2018-11-06T22:25:42+00:00",
+    "url": "https://github.com/google-research/bert/commit/a22de7ec24ba873f699e989533122f36b4f6f693"
+  },
+  {
+    "sha": "b443ca91c6d1b3766f1b21e3ecf83303aa144c84",
+    "message": "Merge pull request #56 from abhishekraok/support_predictor\n\nAdd predictor for fine tuned classifier",
+    "author": "jacobdevlin-google",
+    "committer": "web-flow",
+    "date": "2018-11-06T20:53:26+00:00",
+    "url": "https://github.com/google-research/bert/commit/b443ca91c6d1b3766f1b21e3ecf83303aa144c84"
+  },
+  {
+    "sha": "98268e3f232089c0a6ee607a6e2f31c32372380b",
+    "message": "Rename inference mode inputs from predict to test",
+    "author": null,
+    "committer": null,
+    "date": "2018-11-06T18:47:05+00:00",
+    "url": "https://github.com/google-research/bert/commit/98268e3f232089c0a6ee607a6e2f31c32372380b"
+  },
+  {
+    "sha": "99baaf7405e5a3b504e7bdf0e0e19d3ab5980a75",
+    "message": "Fixing typo filed -> file",
+    "author": "jacobdevlin-google",
+    "committer": "jacobdevlin-google",
+    "date": "2018-11-06T18:43:12+00:00",
+    "url": "https://github.com/google-research/bert/commit/99baaf7405e5a3b504e7bdf0e0e19d3ab5980a75"
+  },
+  {
+    "sha": "41d6111d343d8108815786adb6cae594dbc6380a",
+    "message": "Match indentation of the project",
+    "author": null,
+    "committer": null,
+    "date": "2018-11-05T22:19:21+00:00",
+    "url": "https://github.com/google-research/bert/commit/41d6111d343d8108815786adb6cae594dbc6380a"
+  },
+  {
+    "sha": "9126c8b8b565a62beeb5063a9c223aeee5b59f05",
+    "message": "Fix comments and remove unused variable",
+    "author": null,
+    "committer": null,
+    "date": "2018-11-05T22:16:59+00:00",
+    "url": "https://github.com/google-research/bert/commit/9126c8b8b565a62beeb5063a9c223aeee5b59f05"
+  },
+  {
+    "sha": "970f9340ad8fba3df4ceaab6c19864768217de6f",
+    "message": "Fix function keyword for EstimatorSpec",
+    "author": null,
+    "committer": null,
+    "date": "2018-11-05T22:11:46+00:00",
+    "url": "https://github.com/google-research/bert/commit/970f9340ad8fba3df4ceaab6c19864768217de6f"
+  },
+  {
+    "sha": "0c1b415757ab4b09f4c1009eef06ed242b4b0297",
+    "message": "Merge branch 'support_predictor' of https://github.com/abhishekraok/bert into support_predictor",
+    "author": null,
+    "committer": null,
+    "date": "2018-11-05T21:35:39+00:00",
+    "url": "https://github.com/google-research/bert/commit/0c1b415757ab4b09f4c1009eef06ed242b4b0297"
+  },
+  {
+    "sha": "1724840c624a8693c754e902ca0c72722cc96f40",
+    "message": "Change predict output to tsv",
+    "author": null,
+    "committer": null,
+    "date": "2018-11-05T21:35:31+00:00",
+    "url": "https://github.com/google-research/bert/commit/1724840c624a8693c754e902ca0c72722cc96f40"
+  },
+  {
+    "sha": "5e10be4cd23468946a66aba31ef0e2ef77b21331",
+    "message": "Add info about predict mode",
+    "author": "abhishekraok",
+    "committer": "web-flow",
+    "date": "2018-11-05T21:34:49+00:00",
+    "url": "https://github.com/google-research/bert/commit/5e10be4cd23468946a66aba31ef0e2ef77b21331"
+  },
+  {
+    "sha": "e13c1f3459cc254f7abbabfc5a286a3304d573e4",
+    "message": "Fixing typo in function name and updating README",
+    "author": "jacobdevlin-google",
+    "committer": "jacobdevlin-google",
+    "date": "2018-11-05T20:19:16+00:00",
+    "url": "https://github.com/google-research/bert/commit/e13c1f3459cc254f7abbabfc5a286a3304d573e4"
+  },
+  {
+    "sha": "2f82f216478e8b90de2040f02a18d5501c79d34e",
+    "message": "Merge pull request #52 from rodgzilla/typo_correction\n\ntypo correction.",
+    "author": "jacobdevlin-google",
+    "committer": "web-flow",
+    "date": "2018-11-05T19:19:05+00:00",
+    "url": "https://github.com/google-research/bert/commit/2f82f216478e8b90de2040f02a18d5501c79d34e"
+  },
+  {
+    "sha": "6901202b62890187beb78696463081d65d9b1a3c",
+    "message": "Add get_predict_examples functions to data processors",
+    "author": null,
+    "committer": null,
+    "date": "2018-11-05T18:52:59+00:00",
+    "url": "https://github.com/google-research/bert/commit/6901202b62890187beb78696463081d65d9b1a3c"
+  },
+  {
+    "sha": "c472857e31caad33c8c98f0ae8a2af142caf9889",
+    "message": "Add prediction function",
+    "author": null,
+    "committer": null,
+    "date": "2018-11-05T17:56:32+00:00",
+    "url": "https://github.com/google-research/bert/commit/c472857e31caad33c8c98f0ae8a2af142caf9889"
+  },
+  {
+    "sha": "ee6155110f170c1d31e09ed46a4e468a7680f063",
+    "message": "Updating run_classifier.py to be backwards compatible",
+    "author": "jacobdevlin-google",
+    "committer": "jacobdevlin-google",
+    "date": "2018-11-05T17:47:37+00:00",
+    "url": "https://github.com/google-research/bert/commit/ee6155110f170c1d31e09ed46a4e468a7680f063"
+  },
+  {
+    "sha": "e6b57e13388594c1db02cf8a6ccea0237e10298c",
+    "message": "Merge branch 'master' of https://github.com/abhishekraok/bert",
+    "author": null,
+    "committer": null,
+    "date": "2018-11-05T17:28:53+00:00",
+    "url": "https://github.com/google-research/bert/commit/e6b57e13388594c1db02cf8a6ccea0237e10298c"
+  },
+  {
+    "sha": "f10ab0b9fee8aa524d23a02af9a830c0636f6041",
+    "message": "typo correction.",
+    "author": "rodgzilla",
+    "committer": "rodgzilla",
+    "date": "2018-11-05T14:35:02+00:00",
+    "url": "https://github.com/google-research/bert/commit/f10ab0b9fee8aa524d23a02af9a830c0636f6041"
+  },
+  {
+    "sha": "bd515960d8f1db4f8a819356af25ad4d82627bd2",
+    "message": "Clarifying multilingual README",
+    "author": "jacobdevlin-google",
+    "committer": "jacobdevlin-google",
+    "date": "2018-11-05T01:56:28+00:00",
+    "url": "https://github.com/google-research/bert/commit/bd515960d8f1db4f8a819356af25ad4d82627bd2"
+  },
+  {
+    "sha": "c175dd0e655bc227f6fe02ac87ef7d78f33ce678",
+    "message": "Fixing typo",
+    "author": "jacobdevlin-google",
+    "committer": "jacobdevlin-google",
+    "date": "2018-11-04T23:24:18+00:00",
+    "url": "https://github.com/google-research/bert/commit/c175dd0e655bc227f6fe02ac87ef7d78f33ce678"
+  },
+  {
+    "sha": "66a81a655f3aa463b269c284331f492471322abf",
+    "message": "Fixing multilingual table",
+    "author": "jacobdevlin-google",
+    "committer": "jacobdevlin-google",
+    "date": "2018-11-04T20:58:26+00:00",
+    "url": "https://github.com/google-research/bert/commit/66a81a655f3aa463b269c284331f492471322abf"
+  },
+  {
+    "sha": "f18bd94b8fee9bda3c293e0932d100add35b780c",
+    "message": "Adding support for multilingual models",
+    "author": "jacobdevlin-google",
+    "committer": "jacobdevlin-google",
+    "date": "2018-11-04T20:48:46+00:00",
+    "url": "https://github.com/google-research/bert/commit/f18bd94b8fee9bda3c293e0932d100add35b780c"
+  },
+  {
+    "sha": "a4dc5daf72568628f27d1d920db976ace50d3a8d",
+    "message": "Improving run_squad.py flag validation",
+    "author": "jacobdevlin-google",
+    "committer": "jacobdevlin-google",
+    "date": "2018-11-02T22:51:56+00:00",
+    "url": "https://github.com/google-research/bert/commit/a4dc5daf72568628f27d1d920db976ace50d3a8d"
+  },
+  {
+    "sha": "04f9e5d15d85f85a8deff9f53442b8a54abab5ea",
+    "message": "Merge pull request #1 from google-research/master\n\nMerge changes from original",
+    "author": "abhishekraok",
+    "committer": "web-flow",
+    "date": "2018-11-02T22:50:52+00:00",
+    "url": "https://github.com/google-research/bert/commit/04f9e5d15d85f85a8deff9f53442b8a54abab5ea"
+  },
+  {
+    "sha": "4e2e06ab43509fe752cc4ee936e7c2ebecca7ba1",
+    "message": "Fixing formatting with pyformat",
+    "author": "jacobdevlin-google",
+    "committer": "jacobdevlin-google",
+    "date": "2018-11-02T21:04:04+00:00",
+    "url": "https://github.com/google-research/bert/commit/4e2e06ab43509fe752cc4ee936e7c2ebecca7ba1"
+  },
+  {
+    "sha": "507e7df645cbdcbf8d47d06945985ad6513a4b4c",
+    "message": "Merge pull request #37 from artemisart/master\n\ncomments: fix the alignement of type_ids",
+    "author": "jacobdevlin-google",
+    "committer": "web-flow",
+    "date": "2018-11-02T16:58:32+00:00",
+    "url": "https://github.com/google-research/bert/commit/507e7df645cbdcbf8d47d06945985ad6513a4b4c"
+  },
+  {
+    "sha": "1c7653c2a67eee044a97e0ff634c22ba951e3104",
+    "message": "Merge pull request #36 from 0xflotus/patch-1\n\nfixed usable",
+    "author": "jacobdevlin-google",
+    "committer": "web-flow",
+    "date": "2018-11-02T16:58:22+00:00",
+    "url": "https://github.com/google-research/bert/commit/1c7653c2a67eee044a97e0ff634c22ba951e3104"
+  },
+  {
+    "sha": "b9836fc9ee017da7551d904c57a314bae1f445c2",
+    "message": "comments: fix the alignement of type_ids\nIt seems the [] on CLS and SEP were added after and the masking was not\nrealigned",
+    "author": null,
+    "committer": null,
+    "date": "2018-11-02T14:59:11+00:00",
+    "url": "https://github.com/google-research/bert/commit/b9836fc9ee017da7551d904c57a314bae1f445c2"
+  },
+  {
+    "sha": "098b8cb2a4c1120603b90f787cb64615cf73a67a",
+    "message": "fixed usable",
+    "author": "0xflotus",
+    "committer": "web-flow",
+    "date": "2018-11-02T08:18:57+00:00",
+    "url": "https://github.com/google-research/bert/commit/098b8cb2a4c1120603b90f787cb64615cf73a67a"
+  },
+  {
+    "sha": "0bd5fb68307bd625cd3f9f0f205c6dd42b54a833",
+    "message": "Merge pull request #31 from georgefeng/master\n\nfix typo",
+    "author": "jacobdevlin-google",
+    "committer": "web-flow",
+    "date": "2018-11-02T04:26:59+00:00",
+    "url": "https://github.com/google-research/bert/commit/0bd5fb68307bd625cd3f9f0f205c6dd42b54a833"
+  },
+  {
+    "sha": "d58b1585d940f3415d56be30afb434dfc080893c",
+    "message": "fix typo",
+    "author": "georgefeng",
+    "committer": "georgefeng",
+    "date": "2018-11-02T04:20:58+00:00",
+    "url": "https://github.com/google-research/bert/commit/d58b1585d940f3415d56be30afb434dfc080893c"
+  },
+  {
+    "sha": "39ed6c58960f038a02b09a72853a08648304baea",
+    "message": "Merge pull request #25 from eric-haibin-lin/patch-1\n\nMinor documentation fix",
+    "author": "jacobdevlin-google",
+    "committer": "web-flow",
+    "date": "2018-11-02T04:17:57+00:00",
+    "url": "https://github.com/google-research/bert/commit/39ed6c58960f038a02b09a72853a08648304baea"
+  },
+  {
+    "sha": "4cf3d02cf5090a9ad432b3f051f5cf68d334dd17",
+    "message": "Update modeling.py",
+    "author": "eric-haibin-lin",
+    "committer": "web-flow",
+    "date": "2018-11-02T00:15:19+00:00",
+    "url": "https://github.com/google-research/bert/commit/4cf3d02cf5090a9ad432b3f051f5cf68d334dd17"
+  },
+  {
+    "sha": "9c8798fba12fea56d7cbaabe813284379472ad46",
+    "message": "Merge pull request #19 from craigcitro/hostname\n\nFix the colab hostname in README.md.",
+    "author": "jacobdevlin-google",
+    "committer": "web-flow",
+    "date": "2018-11-01T13:20:50+00:00",
+    "url": "https://github.com/google-research/bert/commit/9c8798fba12fea56d7cbaabe813284379472ad46"
+  },
+  {
+    "sha": "f2fe83abc475af5eb8c9cd6cffeaa866a5a6d17d",
+    "message": "Fix the colab hostname in README.md.\n\nExternal references should all be to colab.research.",
+    "author": "craigcitro",
+    "committer": "craigcitro",
+    "date": "2018-11-01T07:07:55+00:00",
+    "url": "https://github.com/google-research/bert/commit/f2fe83abc475af5eb8c9cd6cffeaa866a5a6d17d"
+  },
+  {
+    "sha": "a08ff75940797323e1d636e3d2781c3e6dd15ead",
+    "message": "Fix SQuAD hyperparams and improve README",
+    "author": "jacobdevlin-google",
+    "committer": "jacobdevlin-google",
+    "date": "2018-11-01T03:04:46+00:00",
+    "url": "https://github.com/google-research/bert/commit/a08ff75940797323e1d636e3d2781c3e6dd15ead"
+  },
+  {
+    "sha": "fce885483ca05ada58462ef2931f7206796d9f76",
+    "message": "Merge pull request #14 from ming-wei-chang/patch-1\n\nFix typos.",
+    "author": "jacobdevlin-google",
+    "committer": "web-flow",
+    "date": "2018-11-01T01:56:02+00:00",
+    "url": "https://github.com/google-research/bert/commit/fce885483ca05ada58462ef2931f7206796d9f76"
+  },
+  {
+    "sha": "beefe9c3fc4aadce3f7d670252e3654ee931b223",
+    "message": "Fix typos.",
+    "author": null,
+    "committer": "web-flow",
+    "date": "2018-11-01T01:49:44+00:00",
+    "url": "https://github.com/google-research/bert/commit/beefe9c3fc4aadce3f7d670252e3654ee931b223"
+  },
+  {
+    "sha": "2ad77b595d01b7e863ec227393cff21482d89cb4",
+    "message": "Updating run_squad.py to reduce CPU memory usage\n\nThe current version reads the entire train file into memory and then\nloads it with Dataset.from_tensor_slices. This can result in very large\nallocations which can either OOM or cause a bad_alloc. To avoid this,\nthe new version now writes a TFRecord file to the `output_dir`.",
+    "author": "jacobdevlin-google",
+    "committer": "jacobdevlin-google",
+    "date": "2018-11-01T01:32:37+00:00",
+    "url": "https://github.com/google-research/bert/commit/2ad77b595d01b7e863ec227393cff21482d89cb4"
+  },
+  {
+    "sha": "ea44c15625fe513d18e4e6cdc99bf6f71923212e",
+    "message": "Updating requirements.txt to make it only 1.11.0",
+    "author": "jacobdevlin-google",
+    "committer": "jacobdevlin-google",
+    "date": "2018-10-31T22:50:14+00:00",
+    "url": "https://github.com/google-research/bert/commit/ea44c15625fe513d18e4e6cdc99bf6f71923212e"
+  },
+  {
+    "sha": "54e2155ce1470668298c666192f61e1bf985c8dc",
+    "message": "Updating documentation and adding requirements.txt",
+    "author": "jacobdevlin-google",
+    "committer": "jacobdevlin-google",
+    "date": "2018-10-31T22:34:06+00:00",
+    "url": "https://github.com/google-research/bert/commit/54e2155ce1470668298c666192f61e1bf985c8dc"
+  },
+  {
+    "sha": "6d6e691788489713613a7611c9557a3daab2d6ad",
+    "message": "Merge pull request #10 from ammarasmro/patch-1\n\nFix (are -> care) typo in README.md",
+    "author": "jacobdevlin-google",
+    "committer": "web-flow",
+    "date": "2018-10-31T21:09:03+00:00",
+    "url": "https://github.com/google-research/bert/commit/6d6e691788489713613a7611c9557a3daab2d6ad"
+  },
+  {
+    "sha": "57f9528306506805e5142dab905c9cdb254106eb",
+    "message": "Fix (are -> care) typo in README.md",
+    "author": "ammarasmro",
+    "committer": "web-flow",
+    "date": "2018-10-31T20:49:48+00:00",
+    "url": "https://github.com/google-research/bert/commit/57f9528306506805e5142dab905c9cdb254106eb"
+  },
+  {
+    "sha": "aff0e6a736f79be5a5b9d03c37a0f76d9b7fa477",
+    "message": "Merge pull request #7 from stefan-it/typo-fixes\n\nMinor typo fixes",
+    "author": "jacobdevlin-google",
+    "committer": "web-flow",
+    "date": "2018-10-31T17:08:59+00:00",
+    "url": "https://github.com/google-research/bert/commit/aff0e6a736f79be5a5b9d03c37a0f76d9b7fa477"
+  },
+  {
+    "sha": "d8014ef72e7a418057cde655b6e07fa0a538f85f",
+    "message": "tree-wide: minor typo fixes",
+    "author": "stefan-it",
+    "committer": "stefan-it",
+    "date": "2018-10-31T17:04:12+00:00",
+    "url": "https://github.com/google-research/bert/commit/d8014ef72e7a418057cde655b6e07fa0a538f85f"
+  },
+  {
+    "sha": "d45d0fb36d932b603dcdfbb149daabd63db10d24",
+    "message": "Merge pull request #6 from cbockman/patch-1\n\nminor README spelling",
+    "author": "jacobdevlin-google",
+    "committer": "web-flow",
+    "date": "2018-10-31T16:06:34+00:00",
+    "url": "https://github.com/google-research/bert/commit/d45d0fb36d932b603dcdfbb149daabd63db10d24"
+  },
+  {
+    "sha": "bed1f856bc943e01a94bf4c07172e71b71cf509a",
+    "message": "minor README spelling\n\npreemptable -> preemtible",
+    "author": "cbockman",
+    "committer": "web-flow",
+    "date": "2018-10-31T16:04:25+00:00",
+    "url": "https://github.com/google-research/bert/commit/bed1f856bc943e01a94bf4c07172e71b71cf509a"
+  },
+  {
+    "sha": "fe354751d7de010f60d362ae8d9343849ec39456",
+    "message": "Initial BERT release",
+    "author": "jacobdevlin-google",
+    "committer": "jacobdevlin-google",
+    "date": "2018-10-31T15:19:12+00:00",
+    "url": "https://github.com/google-research/bert/commit/fe354751d7de010f60d362ae8d9343849ec39456"
+  },
+  {
+    "sha": "f7c3e8c001c184d3db5ef1ecadd3443276433421",
+    "message": "Adding placeholder README.md file",
+    "author": "jacobdevlin-google",
+    "committer": "jacobdevlin-google",
+    "date": "2018-10-25T23:04:53+00:00",
+    "url": "https://github.com/google-research/bert/commit/f7c3e8c001c184d3db5ef1ecadd3443276433421"
+  }
+]

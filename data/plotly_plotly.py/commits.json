@@ -1,0 +1,4002 @@
+[
+  {
+    "sha": "9c18a8b65691b8406876c0b6f4733755528adbe5",
+    "message": "Merge pull request #5358 from ajlien/update-hexbin-map-no-mapbox\n\ncreate_hexbin_mapbox uses *_map chart types instead of *_mapbox",
+    "author": "emilykl",
+    "committer": "web-flow",
+    "date": "2025-10-22T18:58:42+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/9c18a8b65691b8406876c0b6f4733755528adbe5"
+  },
+  {
+    "sha": "9773b5facabe0eb3abe92e8cb85e7c00c49bf42e",
+    "message": "Removed Mapbox-related content from hexbin examples",
+    "author": "ajlien",
+    "committer": "ajlien",
+    "date": "2025-10-22T18:49:04+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/9773b5facabe0eb3abe92e8cb85e7c00c49bf42e"
+  },
+  {
+    "sha": "4d8fbc4bf4d95b392f46c79a7157eddaa17b04e7",
+    "message": "Updated figure factory init",
+    "author": "ajlien",
+    "committer": "ajlien",
+    "date": "2025-10-22T18:47:08+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/4d8fbc4bf4d95b392f46c79a7157eddaa17b04e7"
+  },
+  {
+    "sha": "ebb6209a90e3c7482e4cef28db8a4b696f1e4d4f",
+    "message": "Merge branch 'update-hexbin-map-no-mapbox' of github.com:ajlien/plotly.py into update-hexbin-map-no-mapbox",
+    "author": "ajlien",
+    "committer": "ajlien",
+    "date": "2025-10-22T03:27:47+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/ebb6209a90e3c7482e4cef28db8a4b696f1e4d4f"
+  },
+  {
+    "sha": "dd3bd892a961af8be352c149fb9ab60d0becac6e",
+    "message": "More ruff formatting",
+    "author": "ajlien",
+    "committer": "ajlien",
+    "date": "2025-10-22T03:27:30+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/dd3bd892a961af8be352c149fb9ab60d0becac6e"
+  },
+  {
+    "sha": "5b388112b23af77d4717c6e4725b0b0f4279b562",
+    "message": "Merge branch 'main' into update-hexbin-map-no-mapbox",
+    "author": "ajlien",
+    "committer": "web-flow",
+    "date": "2025-10-22T03:15:08+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/5b388112b23af77d4717c6e4725b0b0f4279b562"
+  },
+  {
+    "sha": "bd178f62d4de56e614111670b05d095df2d20f80",
+    "message": "Ruff formatting",
+    "author": "ajlien",
+    "committer": "ajlien",
+    "date": "2025-10-22T03:14:45+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/bd178f62d4de56e614111670b05d095df2d20f80"
+  },
+  {
+    "sha": "cd2d4ada0d192792f83217ff530aeb135f3d9759",
+    "message": "Renamed create_hexbin_mapbox to create_hexbin_map",
+    "author": "ajlien",
+    "committer": "ajlien",
+    "date": "2025-10-22T03:08:57+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/cd2d4ada0d192792f83217ff530aeb135f3d9759"
+  },
+  {
+    "sha": "3da153f4893c1f38a03c52665dcd45edcc9c6cb8",
+    "message": "Merge pull request #5372 from plotly/release-instructions-cleanup\n\nLowercase plotly.py and plotly.js in RELEASE.md (follow-up to #5364)",
+    "author": "emilykl",
+    "committer": "web-flow",
+    "date": "2025-10-09T17:39:01+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/3da153f4893c1f38a03c52665dcd45edcc9c6cb8"
+  },
+  {
+    "sha": "2651b21fa62a81a7e614587b8d72464fc1f62279",
+    "message": "lowercase plotly.py and plotly.js",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-10-09T16:07:26+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/2651b21fa62a81a7e614587b8d72464fc1f62279"
+  },
+  {
+    "sha": "bf29422f7425abd71170ccc00304bb7404467394",
+    "message": "Merge pull request #5364 from plotly/release-instructions-cleanup\n\nUpdate release instructions",
+    "author": "emilykl",
+    "committer": "web-flow",
+    "date": "2025-10-03T19:12:17+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/bf29422f7425abd71170ccc00304bb7404467394"
+  },
+  {
+    "sha": "ea6398ee1788ebd654c6e7c7123a6eb44167ce0b",
+    "message": "review comments",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-10-03T18:45:49+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/ea6398ee1788ebd654c6e7c7123a6eb44167ce0b"
+  },
+  {
+    "sha": "10c3321cf5ac5d1fd498c30241642366eeba04ec",
+    "message": "Update RELEASE.md",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-10-02T16:12:31+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/10c3321cf5ac5d1fd498c30241642366eeba04ec"
+  },
+  {
+    "sha": "7cb8cdb3b82a5a93f660a957c13a1ccd9bc70d2a",
+    "message": "Merge pull request #5363 from plotly/release-v6.3.1\n\nVersion changes for v6.3.1",
+    "author": "emilykl",
+    "committer": "web-flow",
+    "date": "2025-10-02T15:53:55+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/7cb8cdb3b82a5a93f660a957c13a1ccd9bc70d2a"
+  },
+  {
+    "sha": "ecb00fe74a09c93d49bef0cbd86f600f066494e9",
+    "message": "update uv lockfile",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-10-02T15:09:04+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/ecb00fe74a09c93d49bef0cbd86f600f066494e9"
+  },
+  {
+    "sha": "4e96a4369dcf89a895af95898ea92cc4bcacfe78",
+    "message": "version changes for v6.3.1",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-10-02T14:50:32+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/4e96a4369dcf89a895af95898ea92cc4bcacfe78"
+  },
+  {
+    "sha": "a0de8c9bdfcf7a2c2462087a585b7e762ca21c51",
+    "message": "Merge pull request #5361 from plotly/matplotlib-import-fix\n\nFix matplotlib import (pt.2)",
+    "author": "emilykl",
+    "committer": "web-flow",
+    "date": "2025-10-01T22:12:45+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/a0de8c9bdfcf7a2c2462087a585b7e762ca21c51"
+  },
+  {
+    "sha": "832b46c77da10c203348a953f04e4c047ec083ef",
+    "message": "Merge branch 'main' into matplotlib-import-fix",
+    "author": "emilykl",
+    "committer": "web-flow",
+    "date": "2025-10-01T22:00:12+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/832b46c77da10c203348a953f04e4c047ec083ef"
+  },
+  {
+    "sha": "b258862b0f41ac12e087a65b4370c1675b956dc6",
+    "message": "Merge pull request #5180 from gmjw/secondary-y-shared\n\nAllow `shared_yaxes` to work with secondary axes",
+    "author": "emilykl",
+    "committer": "web-flow",
+    "date": "2025-10-01T21:54:53+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/b258862b0f41ac12e087a65b4370c1675b956dc6"
+  },
+  {
+    "sha": "2c5e2b61873a8cf92ed8473b98801ab099878dda",
+    "message": "fix matplotlib import",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-10-01T21:39:51+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/2c5e2b61873a8cf92ed8473b98801ab099878dda"
+  },
+  {
+    "sha": "610b7ee6bebf47d6f902f0393f2ca75557a7683e",
+    "message": "Merge branch 'main' into secondary-y-shared",
+    "author": "emilykl",
+    "committer": "web-flow",
+    "date": "2025-10-01T21:34:48+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/610b7ee6bebf47d6f902f0393f2ca75557a7683e"
+  },
+  {
+    "sha": "fbbc9d68f9987afaeb7abce9f550b6f0ed660513",
+    "message": "Merge pull request #5322 from mgorny/plt-import\n\nFix broken import in `mplexporter` tests",
+    "author": "emilykl",
+    "committer": "web-flow",
+    "date": "2025-10-01T21:03:50+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/fbbc9d68f9987afaeb7abce9f550b6f0ed660513"
+  },
+  {
+    "sha": "d2af541c362c16a4ca6525322149940e88b03ccd",
+    "message": "Merge pull request #5258 from plotly/fix-default-renderer-when-ipython-installed\n\nFix issue with default renderer when `ipython` is installed",
+    "author": "emilykl",
+    "committer": "web-flow",
+    "date": "2025-10-01T20:51:14+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/d2af541c362c16a4ca6525322149940e88b03ccd"
+  },
+  {
+    "sha": "ead0c767797879fb978743377b67541be98ea8f1",
+    "message": "Merge branch 'main' into plt-import",
+    "author": "emilykl",
+    "committer": "web-flow",
+    "date": "2025-10-01T20:50:41+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/ead0c767797879fb978743377b67541be98ea8f1"
+  },
+  {
+    "sha": "565a92c8a92af53ed0fdd53c0080b8519cff94cf",
+    "message": "Merge branch 'main' into update-hexbin-map-no-mapbox",
+    "author": "emilykl",
+    "committer": "web-flow",
+    "date": "2025-10-01T20:47:56+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/565a92c8a92af53ed0fdd53c0080b8519cff94cf"
+  },
+  {
+    "sha": "aa4c0882c5b7bd319d06dcd96a1408c947447eaa",
+    "message": "Merge pull request #5312 from robertoffmoura/rm/use-native-legend\n\nUse native legends when converting from matplotlib",
+    "author": "emilykl",
+    "committer": "web-flow",
+    "date": "2025-10-01T20:17:56+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/aa4c0882c5b7bd319d06dcd96a1408c947447eaa"
+  },
+  {
+    "sha": "d9ba65c458d64a435e126a15108be65f858d92fe",
+    "message": "Merge branch 'main' into plt-import",
+    "author": "emilykl",
+    "committer": "web-flow",
+    "date": "2025-10-01T20:17:16+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/d9ba65c458d64a435e126a15108be65f858d92fe"
+  },
+  {
+    "sha": "98d7e8bb1037bd4a002a4b69eff4ae051c739139",
+    "message": "Merge branch 'main' into rm/use-native-legend",
+    "author": "emilykl",
+    "committer": "web-flow",
+    "date": "2025-10-01T20:07:53+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/98d7e8bb1037bd4a002a4b69eff4ae051c739139"
+  },
+  {
+    "sha": "75ae9d38c79c4b664d7f4e806b0eb9315abd6b74",
+    "message": "Merge branch 'main' into fix-default-renderer-when-ipython-installed",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-10-01T18:24:43+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/75ae9d38c79c4b664d7f4e806b0eb9315abd6b74"
+  },
+  {
+    "sha": "380eefa041afdc18ca36d278174bef787c18d023",
+    "message": "Merge pull request #5315 from Lexachoc/patch-0\n\nfix a typo in `_ternary_contour.py`",
+    "author": "emilykl",
+    "committer": "web-flow",
+    "date": "2025-10-01T17:26:25+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/380eefa041afdc18ca36d278174bef787c18d023"
+  },
+  {
+    "sha": "d462ac64185fe588cca6564cb6aecf0be781ca9f",
+    "message": "Merge pull request #5357 from plotly/update-plotlyjs-v3.1.1\n\nUpdate plotly.js to version 3.1.1",
+    "author": "emilykl",
+    "committer": "web-flow",
+    "date": "2025-10-01T17:19:57+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/d462ac64185fe588cca6564cb6aecf0be781ca9f"
+  },
+  {
+    "sha": "ae5f7ae84bcb7f046875b7ac296026cad6395057",
+    "message": "Merge branch 'main' into update-plotlyjs-v3.1.1",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-10-01T17:08:53+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/ae5f7ae84bcb7f046875b7ac296026cad6395057"
+  },
+  {
+    "sha": "6c582774254529034a2f4a64c2aa4c18e057b03d",
+    "message": "Merge pull request #5359 from plotly/changes-for-main\n\nAdd recent docs changes to main",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-10-01T17:07:31+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/6c582774254529034a2f4a64c2aa4c18e057b03d"
+  },
+  {
+    "sha": "8cff5855978f24e195aeb6e74810042cd039d3fe",
+    "message": "Merge branch 'main' into changes-for-main",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-10-01T16:58:55+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/8cff5855978f24e195aeb6e74810042cd039d3fe"
+  },
+  {
+    "sha": "675a8e77af01a24f0a44ad89f74ddf7c55a73267",
+    "message": "format",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-10-01T16:40:12+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/675a8e77af01a24f0a44ad89f74ddf7c55a73267"
+  },
+  {
+    "sha": "ceaa943d38e7310a7ba04928690fe5f25fb0900a",
+    "message": "add npm ls step in check-js-build",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-10-01T16:37:03+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/ceaa943d38e7310a7ba04928690fe5f25fb0900a"
+  },
+  {
+    "sha": "1275e01d290f004e7a11fa45b8bc956daf03723b",
+    "message": "update labextension files because they are different than CI for some reason",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-10-01T16:36:47+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/1275e01d290f004e7a11fa45b8bc956daf03723b"
+  },
+  {
+    "sha": "b9a271d2d3012eadd4ed9d1b800573845093fe3f",
+    "message": "Updated create_hexbin_mapbox docstring",
+    "author": "ajlien",
+    "committer": "ajlien",
+    "date": "2025-10-01T16:27:08+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/b9a271d2d3012eadd4ed9d1b800573845093fe3f"
+  },
+  {
+    "sha": "7c589f8852ed58bbc53cec4049614dc0d686a04e",
+    "message": "Refactored create_hexbin_mapbox to use *_map chart types instead of *_mapbox",
+    "author": "ajlien",
+    "committer": "ajlien",
+    "date": "2025-10-01T16:21:08+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/7c589f8852ed58bbc53cec4049614dc0d686a04e"
+  },
+  {
+    "sha": "094e7703cc0fb15ef237258da75a85bbe85bf9f7",
+    "message": "print help when no command supplied to commands.py",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-10-01T15:33:28+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/094e7703cc0fb15ef237258da75a85bbe85bf9f7"
+  },
+  {
+    "sha": "58cb13a13dd885ea3336966a054c01d99d4a54b7",
+    "message": "update FigureWidget and JupyterLab extension bundles",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-10-01T15:33:13+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/58cb13a13dd885ea3336966a054c01d99d4a54b7"
+  },
+  {
+    "sha": "7e5b564e812e5657a81c101f067eb81a0e9dc549",
+    "message": "update plotly.js to version 3.1.1",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-10-01T15:26:06+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/7e5b564e812e5657a81c101f067eb81a0e9dc549"
+  },
+  {
+    "sha": "2d6771fb02fdd70cd7ec24f84e044da449c07ca2",
+    "message": "Merge pull request #5274 from plotly/marthacryan-patch-1\n\nUpdate CONTRIBUTING.md to include jupyter lab local development instr…",
+    "author": "marthacryan",
+    "committer": "web-flow",
+    "date": "2025-09-29T20:12:45+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/2d6771fb02fdd70cd7ec24f84e044da449c07ca2"
+  },
+  {
+    "sha": "65e3b397757bcea3e376ffee65576556a4f3e285",
+    "message": "Merge branch 'main' into marthacryan-patch-1",
+    "author": "marthacryan",
+    "committer": "web-flow",
+    "date": "2025-09-29T19:39:14+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/65e3b397757bcea3e376ffee65576556a4f3e285"
+  },
+  {
+    "sha": "2d36a863fb532a329ff79ab1f2a2c565dadc94e5",
+    "message": "Merge pull request #5344 from plotly/add-maki\n\nAdd maki symbols list",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-09-15T14:11:49+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/2d36a863fb532a329ff79ab1f2a2c565dadc94e5"
+  },
+  {
+    "sha": "60276e2adc6bbfc850ddc64ad9cda726d37f6158",
+    "message": "Merge branch 'doc-prod' into add-maki",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-09-12T15:13:22+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/60276e2adc6bbfc850ddc64ad9cda726d37f6158"
+  },
+  {
+    "sha": "2c49b577010bfecd25233bce4f6cf32a96ed1492",
+    "message": "Merge pull request #5345 from plotly/fix-broken-docs-build\n\nUpdate links breaking docs build",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-09-12T15:13:11+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/2c49b577010bfecd25233bce4f6cf32a96ed1492"
+  },
+  {
+    "sha": "6da56690138d8d9d82f9f5dc77c87bfe0d017ca7",
+    "message": "update links",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-09-12T14:41:23+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/6da56690138d8d9d82f9f5dc77c87bfe0d017ca7"
+  },
+  {
+    "sha": "d1414e1a1387ea8d0d7e97348f463fa890cd8b9e",
+    "message": "Add list of supported values",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-09-10T17:47:57+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/d1414e1a1387ea8d0d7e97348f463fa890cd8b9e"
+  },
+  {
+    "sha": "7e84f199c487caacfe1fc5ca9f86ed15dd0b2bb7",
+    "message": "Merge pull request #5302 from plotly/fix-docs\n\nAdd missing imports and variable definitions",
+    "author": "gvwilson",
+    "committer": "web-flow",
+    "date": "2025-08-27T16:33:07+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/7e84f199c487caacfe1fc5ca9f86ed15dd0b2bb7"
+  },
+  {
+    "sha": "f27f38f303d25fd47bd4c4c619c0a07ac7aaa0f1",
+    "message": "Merge pull request #5303 from plotly/add-missing-imports\n\nAdd missing imports and variable definitions (for main)",
+    "author": "gvwilson",
+    "committer": "web-flow",
+    "date": "2025-08-27T16:32:51+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/f27f38f303d25fd47bd4c4c619c0a07ac7aaa0f1"
+  },
+  {
+    "sha": "e693deb6c88d8bb886a6c5d1a67081ec729c5d43",
+    "message": "Merge pull request #5331 from plotly/Coding-with-Adam-patch-1\n\nUpdate CITATION.cff",
+    "author": "Coding-with-Adam",
+    "committer": "web-flow",
+    "date": "2025-08-21T13:55:13+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/e693deb6c88d8bb886a6c5d1a67081ec729c5d43"
+  },
+  {
+    "sha": "7639653dbbcd8659c8ee8b6454c3b2ef325e8367",
+    "message": "Merge pull request #5325 from geopozo/andrew/better-kaleido-defaults\n\nCopy width/height calculating logic from kaleido",
+    "author": "emilykl",
+    "committer": "web-flow",
+    "date": "2025-08-19T14:08:55+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/7639653dbbcd8659c8ee8b6454c3b2ef325e8367"
+  },
+  {
+    "sha": "34e6c0e0e1675e8e2adf17074bff5a58d6ff77a8",
+    "message": "Update CITATION.cff\n\nupdate Plotly.py version and date",
+    "author": "Coding-with-Adam",
+    "committer": "web-flow",
+    "date": "2025-08-19T12:29:55+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/34e6c0e0e1675e8e2adf17074bff5a58d6ff77a8"
+  },
+  {
+    "sha": "c249e95ac963cc25a5c723e4618cf80c9b6382fb",
+    "message": "Pull off ruff format.",
+    "author": "ayjayt",
+    "committer": "ayjayt",
+    "date": "2025-08-18T20:10:13+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/c249e95ac963cc25a5c723e4618cf80c9b6382fb"
+  },
+  {
+    "sha": "e17895e35a8ef0cd2d6645615f4c564a10e8c960",
+    "message": "Use pio defaults to check test defaults",
+    "author": "ayjayt",
+    "committer": "ayjayt",
+    "date": "2025-08-18T20:07:58+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/e17895e35a8ef0cd2d6645615f4c564a10e8c960"
+  },
+  {
+    "sha": "c589d1c5bb0fb3ea07149016581b2c4040168c55",
+    "message": "Move test_kaleido helper fns to top of file",
+    "author": "ayjayt",
+    "committer": "ayjayt",
+    "date": "2025-08-18T20:01:59+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/c589d1c5bb0fb3ea07149016581b2c4040168c55"
+  },
+  {
+    "sha": "20035c6aee66f8e1f845ec72dd869d46ada1e354",
+    "message": "Fix variable access.",
+    "author": "ayjayt",
+    "committer": "ayjayt",
+    "date": "2025-08-14T20:41:39+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/20035c6aee66f8e1f845ec72dd869d46ada1e354"
+  },
+  {
+    "sha": "1b962ecaf602a42c922673ccc1e0781386a9bc1d",
+    "message": "Fix test formatting.",
+    "author": "ayjayt",
+    "committer": "ayjayt",
+    "date": "2025-08-14T20:34:26+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/1b962ecaf602a42c922673ccc1e0781386a9bc1d"
+  },
+  {
+    "sha": "f1e76078ce4d87a5690c0b770cc71f6137b302b8",
+    "message": "Add some width/height testing.",
+    "author": "ayjayt",
+    "committer": "ayjayt",
+    "date": "2025-08-14T20:30:52+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/f1e76078ce4d87a5690c0b770cc71f6137b302b8"
+  },
+  {
+    "sha": "bcdccf4bcac57d0d4919be9d1a2f0f737191d62a",
+    "message": "Format with ruff.",
+    "author": "ayjayt",
+    "committer": "ayjayt",
+    "date": "2025-08-14T20:01:28+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/bcdccf4bcac57d0d4919be9d1a2f0f737191d62a"
+  },
+  {
+    "sha": "8036084fb4dc881edd311054845fc8c531be8550",
+    "message": "Add proper defaults to dict .get() x2\n\nCo-authored-by: Emily KL <4672118+emilykl@users.noreply.github.com>",
+    "author": "ayjayt",
+    "committer": "web-flow",
+    "date": "2025-08-14T20:00:35+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/8036084fb4dc881edd311054845fc8c531be8550"
+  },
+  {
+    "sha": "e8049a2e303f0fc14a0e93122b3bb6b48c628ba1",
+    "message": "Add proper defaults to dict .get()\n\nCo-authored-by: Emily KL <4672118+emilykl@users.noreply.github.com>",
+    "author": "ayjayt",
+    "committer": "web-flow",
+    "date": "2025-08-14T20:00:14+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/e8049a2e303f0fc14a0e93122b3bb6b48c628ba1"
+  },
+  {
+    "sha": "df823b47795d1321d2acd94b864c22c2fb948bdb",
+    "message": "Copy width/height calculating logic from kaleido",
+    "author": "ayjayt",
+    "committer": "ayjayt",
+    "date": "2025-08-13T21:10:49+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/df823b47795d1321d2acd94b864c22c2fb948bdb"
+  },
+  {
+    "sha": "622428a4f3f5831dc2d32a74743265fe7dc1f9d6",
+    "message": "Fix broken import in `mplexporter` tests\n\nFixes #5253\n\nSigned-off-by: Michał Górny <mgorny@gentoo.org>",
+    "author": "mgorny",
+    "committer": "mgorny",
+    "date": "2025-08-13T07:55:23+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/622428a4f3f5831dc2d32a74743265fe7dc1f9d6"
+  },
+  {
+    "sha": "3d36c65614b45b2b0de3ee56a22059ca86336ebb",
+    "message": "Merge pull request #5320 from plotly/cam/update-docs-to-plotly.py-6.3.0\n\nUpdate docs to plotly.py 6.3.0",
+    "author": "camdecoster",
+    "committer": "web-flow",
+    "date": "2025-08-12T21:01:16+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/3d36c65614b45b2b0de3ee56a22059ca86336ebb"
+  },
+  {
+    "sha": "3acb62872676bb0cdc7f90a988e9cff5bb0e91ff",
+    "message": "Update docs to plotly.py 6.3.0",
+    "author": "camdecoster",
+    "committer": "camdecoster",
+    "date": "2025-08-12T20:45:18+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/3acb62872676bb0cdc7f90a988e9cff5bb0e91ff"
+  },
+  {
+    "sha": "c94d6af659da66a0b24313e2fdd6b83d342cb54d",
+    "message": "Merge pull request #5269 from plotly/docs-update-next-release\n\nAdd docs updates for Plotly.py v6.3",
+    "author": "camdecoster",
+    "committer": "web-flow",
+    "date": "2025-08-12T20:36:02+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/c94d6af659da66a0b24313e2fdd6b83d342cb54d"
+  },
+  {
+    "sha": "c7a38b6c6890df4ab0537841917ffafe514c009f",
+    "message": "Merge remote-tracking branch 'origin/main' into docs-update-next-release",
+    "author": "camdecoster",
+    "committer": "camdecoster",
+    "date": "2025-08-12T20:27:03+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/c7a38b6c6890df4ab0537841917ffafe514c009f"
+  },
+  {
+    "sha": "1f2e4bcb7d2ba461ac76a206d58a2d17f4ff36c0",
+    "message": "Merge pull request #5319 from plotly/release-6.3.0\n\nVersion changes for v6.3.0",
+    "author": "camdecoster",
+    "committer": "web-flow",
+    "date": "2025-08-12T20:22:49+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/1f2e4bcb7d2ba461ac76a206d58a2d17f4ff36c0"
+  },
+  {
+    "sha": "53572f6532876fde279abfa63a47c056dc485540",
+    "message": "Update uv lock file",
+    "author": "camdecoster",
+    "committer": "camdecoster",
+    "date": "2025-08-12T20:00:26+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/53572f6532876fde279abfa63a47c056dc485540"
+  },
+  {
+    "sha": "3b5a65f1431eb2b17957af05b41ebc031d894d68",
+    "message": "version changes for v6.3.0",
+    "author": "camdecoster",
+    "committer": "camdecoster",
+    "date": "2025-08-12T19:52:55+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/3b5a65f1431eb2b17957af05b41ebc031d894d68"
+  },
+  {
+    "sha": "6b7565b594a0640f4181f4d1a027c1235f8eff7c",
+    "message": "Merge pull request #5318 from plotly/update-plotlyjs-3.1.0\n\nUpgrade plotly.js to 3.1.0",
+    "author": "emilykl",
+    "committer": "web-flow",
+    "date": "2025-08-12T19:26:45+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/6b7565b594a0640f4181f4d1a027c1235f8eff7c"
+  },
+  {
+    "sha": "c2225b79f337bb4ae42268d50fb2d77c1ccd684f",
+    "message": "add DeprecationWarning for upcoming change in locationmode 'country names'",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-08-12T17:27:52+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/c2225b79f337bb4ae42268d50fb2d77c1ccd684f"
+  },
+  {
+    "sha": "deef7a3345e42374ef16d181beb3922d38631343",
+    "message": "update plotly/labextension",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-08-12T15:44:31+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/deef7a3345e42374ef16d181beb3922d38631343"
+  },
+  {
+    "sha": "64d5be92a9f8344fd8fee2e31cd3e43132644ed8",
+    "message": "Run ruff format",
+    "author": "robertoffmoura",
+    "committer": "robertoffmoura",
+    "date": "2025-08-12T08:46:14+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/64d5be92a9f8344fd8fee2e31cd3e43132644ed8"
+  },
+  {
+    "sha": "1528322ae7e9f554446a4854b1d72ddb4861e504",
+    "message": "Use native legends when converting from matplotlib",
+    "author": "robertoffmoura",
+    "committer": "robertoffmoura",
+    "date": "2025-08-08T15:32:24+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/1528322ae7e9f554446a4854b1d72ddb4861e504"
+  },
+  {
+    "sha": "0589b229076c3c75ad40fa3875f276e1e5e7dfe8",
+    "message": "upgrade plotly.js to 3.1.0",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-08-11T21:12:11+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/0589b229076c3c75ad40fa3875f276e1e5e7dfe8"
+  },
+  {
+    "sha": "776cf208c7468cb0c9e2ccad132b8a3aa15053e6",
+    "message": "fix interp_mode typo",
+    "author": "Lexachoc",
+    "committer": "web-flow",
+    "date": "2025-08-11T15:44:37+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/776cf208c7468cb0c9e2ccad132b8a3aa15053e6"
+  },
+  {
+    "sha": "052efc91edfacb9052c386d2495abbc350efef90",
+    "message": "Update doc/python/choropleth-maps.md\n\nCo-authored-by: Cameron DeCoster <cameron.decoster@gmail.com>",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-08-06T21:20:18+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/052efc91edfacb9052c386d2495abbc350efef90"
+  },
+  {
+    "sha": "c72d9a1c38e39a10e3c550629f8aec4e92211a8f",
+    "message": "Update doc/python/map-configuration.md\n\nCo-authored-by: Cameron DeCoster <cameron.decoster@gmail.com>",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-08-06T21:20:08+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/c72d9a1c38e39a10e3c550629f8aec4e92211a8f"
+  },
+  {
+    "sha": "a03c3deef287f952e6ba646ad7f1a5a2ed66aed6",
+    "message": "Update legend.md",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-08-06T17:12:15+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/a03c3deef287f952e6ba646ad7f1a5a2ed66aed6"
+  },
+  {
+    "sha": "7ae46941179e81bc2b1ad4d053e446191dbb3e10",
+    "message": "Merge branch 'docs-update-next-release' of https://github.com/plotly/plotly.py into docs-update-next-release",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-08-06T17:02:22+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/7ae46941179e81bc2b1ad4d053e446191dbb3e10"
+  },
+  {
+    "sha": "16e454a9e3a73b0881dd4f72f121448870aa5902",
+    "message": "Make small updates",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-08-06T17:00:59+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/16e454a9e3a73b0881dd4f72f121448870aa5902"
+  },
+  {
+    "sha": "d4d9a3cc6a7dafd0b5d5b2e399d30148000ff8d4",
+    "message": "Update doc/python/map-configuration.md\n\nCo-authored-by: Emily KL <4672118+emilykl@users.noreply.github.com>",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-08-06T16:44:57+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/d4d9a3cc6a7dafd0b5d5b2e399d30148000ff8d4"
+  },
+  {
+    "sha": "cd57c4125109fcbac0b2bc99f60a65295fbffa56",
+    "message": "Update doc/python/map-configuration.md\n\nCo-authored-by: Emily KL <4672118+emilykl@users.noreply.github.com>",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-08-06T16:44:42+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/cd57c4125109fcbac0b2bc99f60a65295fbffa56"
+  },
+  {
+    "sha": "377db50142431dbf9da348c481f929b4a63bc757",
+    "message": "Update doc/python/map-configuration.md\n\nCo-authored-by: Emily KL <4672118+emilykl@users.noreply.github.com>",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-08-06T16:44:10+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/377db50142431dbf9da348c481f929b4a63bc757"
+  },
+  {
+    "sha": "ce6ae1bb7d8839d476664403cab87f1969a9b0c8",
+    "message": "Update doc/python/choropleth-maps.md\n\nCo-authored-by: Emily KL <4672118+emilykl@users.noreply.github.com>",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-08-06T16:34:55+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/ce6ae1bb7d8839d476664403cab87f1969a9b0c8"
+  },
+  {
+    "sha": "3d9ea840d1f78bbc90af434bd2258e4520ea2c7d",
+    "message": "Merge branch 'main' into docs-update-next-release",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-08-05T19:33:00+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/3d9ea840d1f78bbc90af434bd2258e4520ea2c7d"
+  },
+  {
+    "sha": "75af4407c1174024e35a27d2adbbee5c8c70cf5e",
+    "message": "fix wording",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-08-05T19:14:07+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/75af4407c1174024e35a27d2adbbee5c8c70cf5e"
+  },
+  {
+    "sha": "3ecefefa7d8288d94d2e93ea4de4fcaafd942f5d",
+    "message": "add map updates",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-08-05T19:05:19+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/3ecefefa7d8288d94d2e93ea4de4fcaafd942f5d"
+  },
+  {
+    "sha": "694b0366419228b05b67ee6f34ee2d1c53734360",
+    "message": "Merge pull request #5308 from plotly/update-doc-string\n\nAdd note on version compatibility",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-08-04T17:22:53+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/694b0366419228b05b67ee6f34ee2d1c53734360"
+  },
+  {
+    "sha": "480a1aff40c631fdd34df16e50beb75debdce60b",
+    "message": "Merge pull request #5287 from jdbeel/update-external-renderer-default\n\nfix: Resolve issue causing extraneous `engine` deprecation warnings",
+    "author": "emilykl",
+    "committer": "web-flow",
+    "date": "2025-08-01T18:48:24+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/480a1aff40c631fdd34df16e50beb75debdce60b"
+  },
+  {
+    "sha": "c07de25a169eb36bc895755be1cfcb79fcada21f",
+    "message": "Merge branch 'main' into update-external-renderer-default",
+    "author": "emilykl",
+    "committer": "web-flow",
+    "date": "2025-08-01T18:11:19+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/c07de25a169eb36bc895755be1cfcb79fcada21f"
+  },
+  {
+    "sha": "9f4b774e783c9eea70fcc9631a18d107ea3fe845",
+    "message": "Update _json.py",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-08-01T17:46:44+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/9f4b774e783c9eea70fcc9631a18d107ea3fe845"
+  },
+  {
+    "sha": "6056b20ac2a777e1c8de23df72db4a23faf71cfa",
+    "message": "Merge pull request #5299 from plotly/fix-local-commands\n\nfix: add missing arguments to commands.py",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-07-30T17:40:44+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/6056b20ac2a777e1c8de23df72db4a23faf71cfa"
+  },
+  {
+    "sha": "cf6f44a3e629133c5b4b32adfc267f1413f77019",
+    "message": "Merge branch 'fix-local-commands' of https://github.com/plotly/plotly.py into fix-local-commands",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-07-30T17:07:59+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/cf6f44a3e629133c5b4b32adfc267f1413f77019"
+  },
+  {
+    "sha": "15ccb6bdaa93c2fccb9938c82e760982d48d92a4",
+    "message": "format code",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-07-30T17:07:49+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/15ccb6bdaa93c2fccb9938c82e760982d48d92a4"
+  },
+  {
+    "sha": "372b0144c7981f5d1691f37e247fe39378cd315a",
+    "message": "Merge pull request #5306 from plotly/6.2.1-updates\n\nAdd get-chrome function to doc",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-07-30T17:00:56+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/372b0144c7981f5d1691f37e247fe39378cd315a"
+  },
+  {
+    "sha": "2f6d1c7a9e7b2818753538c3ba30741a8efcf952",
+    "message": "Merge branch 'main' into fix-local-commands",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-07-30T16:38:19+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/2f6d1c7a9e7b2818753538c3ba30741a8efcf952"
+  },
+  {
+    "sha": "7d389506f9511f878cd58f8fdc35e0e823c06582",
+    "message": "Update static-image-export.md",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-07-30T14:50:35+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/7d389506f9511f878cd58f8fdc35e0e823c06582"
+  },
+  {
+    "sha": "be40936ef650e0e60417a21c105d4fd42c0d6f1a",
+    "message": "Merge pull request #5305 from plotly/merge-doc-prod-to-main\n\nMerge recent changes on doc prod to main",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-07-30T14:42:30+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/be40936ef650e0e60417a21c105d4fd42c0d6f1a"
+  },
+  {
+    "sha": "92acbc5db5ed8a7e182d7676a3ca26c0bd26652d",
+    "message": "Merge pull request #5304 from plotly/LiamConnors-patch-4\n\nAdd plotly.io.get_chrome to changelog",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-07-29T21:39:50+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/92acbc5db5ed8a7e182d7676a3ca26c0bd26652d"
+  },
+  {
+    "sha": "e37fe62dc6e0ed1c367d4149f4a442a6ddd28f97",
+    "message": "Add plotly.io.get_chrome to changelog",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-07-29T19:36:50+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/e37fe62dc6e0ed1c367d4149f4a442a6ddd28f97"
+  },
+  {
+    "sha": "24a50152af58f019e4dd3e15c7f78e383936a3ac",
+    "message": "Merge pull request #5301 from plotly/LiamConnors-patch-3\n\nAdd changelog entry for update to Plotly.js version",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-07-29T19:28:09+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/24a50152af58f019e4dd3e15c7f78e383936a3ac"
+  },
+  {
+    "sha": "1e54e0cf6d610391e45733548af5bdf98c84bdb0",
+    "message": "add missing imports and variable definitions",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-07-29T19:18:15+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/1e54e0cf6d610391e45733548af5bdf98c84bdb0"
+  },
+  {
+    "sha": "36b21ab6bf132a7824aded390d67d0ff6bd6f35b",
+    "message": "add missing imports and variable definitions",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-07-29T19:18:15+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/36b21ab6bf132a7824aded390d67d0ff6bd6f35b"
+  },
+  {
+    "sha": "efc86ac1dbea30bb49941683f2f4e5215dd6faec",
+    "message": "Add changelog entry for update to Plotly.js version",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-07-29T18:20:50+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/efc86ac1dbea30bb49941683f2f4e5215dd6faec"
+  },
+  {
+    "sha": "60a377c9a674b47a1df3fb06966c318b5c975d85",
+    "message": "Make small formatting changes",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-07-29T16:41:54+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/60a377c9a674b47a1df3fb06966c318b5c975d85"
+  },
+  {
+    "sha": "2ecd080e490b295256a7854040cd10da1ccee5fe",
+    "message": "Add unifiedhovertitle example",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-07-29T16:41:36+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/2ecd080e490b295256a7854040cd10da1ccee5fe"
+  },
+  {
+    "sha": "f19bbf887acd12a27ec5bde320a70bef2dc87eda",
+    "message": "Add Minor Log Labels example",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-07-29T15:24:37+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/f19bbf887acd12a27ec5bde320a70bef2dc87eda"
+  },
+  {
+    "sha": "d9ec8166126c77008a230519b1b4aa2a46b1c39b",
+    "message": "Add modebar button disable example",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-07-29T15:15:52+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/d9ec8166126c77008a230519b1b4aa2a46b1c39b"
+  },
+  {
+    "sha": "ce9bc04ae059e96633852f87d494f95fd52e8418",
+    "message": "fix: add missing arguments to commands.py",
+    "author": "gvwilson",
+    "committer": "gvwilson",
+    "date": "2025-07-29T12:41:25+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/ce9bc04ae059e96633852f87d494f95fd52e8418"
+  },
+  {
+    "sha": "72fb5cda9cfd453952fafb65894c5d29ae7251fc",
+    "message": "Merge branch 'main' into docs-update-next-release",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-07-28T19:19:36+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/72fb5cda9cfd453952fafb65894c5d29ae7251fc"
+  },
+  {
+    "sha": "51fb8b3ff655be5d95e5f47545191e0cf8353d71",
+    "message": "Merge pull request #5296 from plotly/upgrade-plotlyjs\n\nUpgrade to plotly.js to 3.0.3",
+    "author": "marthacryan",
+    "committer": "web-flow",
+    "date": "2025-07-25T21:40:51+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/51fb8b3ff655be5d95e5f47545191e0cf8353d71"
+  },
+  {
+    "sha": "702c0eda227d752ff3c1dd69a7ccdd26ecd3c81a",
+    "message": "Merge branch 'upgrade-plotlyjs' of github.com:plotly/plotly.py into upgrade-plotlyjs",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-07-25T16:26:36+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/702c0eda227d752ff3c1dd69a7ccdd26ecd3c81a"
+  },
+  {
+    "sha": "8ea895eadb5c5d213f7b8eda660869992fc91923",
+    "message": "Update to CI-built labextension directory",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-07-25T16:25:58+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/8ea895eadb5c5d213f7b8eda660869992fc91923"
+  },
+  {
+    "sha": "dfb541fff3a7262055547006174429edd5c3b3c1",
+    "message": "Merge branch 'main' into upgrade-plotlyjs",
+    "author": "marthacryan",
+    "committer": "web-flow",
+    "date": "2025-07-25T16:07:55+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/dfb541fff3a7262055547006174429edd5c3b3c1"
+  },
+  {
+    "sha": "24f42d230abed8ecd67eabb5b4f85c426168d0a8",
+    "message": "Revert extra changes to plot-schema",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-07-24T20:55:44+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/24f42d230abed8ecd67eabb5b4f85c426168d0a8"
+  },
+  {
+    "sha": "afe768fcbc2583d933b55336135b3238f385b8a1",
+    "message": "Override small formatting changes to plot-schema.json",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-07-24T20:53:29+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/afe768fcbc2583d933b55336135b3238f385b8a1"
+  },
+  {
+    "sha": "78c2a7b0eb20cfe8579349b1eb080ed4ea5e46de",
+    "message": "Upgrade to plotly.js to 3.0.3",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-07-24T17:23:39+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/78c2a7b0eb20cfe8579349b1eb080ed4ea5e46de"
+  },
+  {
+    "sha": "e71759b36c80999bdd2cf1b275120430c8967072",
+    "message": "Upgrade to plotly.js to 3.0.2",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-07-23T18:38:55+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/e71759b36c80999bdd2cf1b275120430c8967072"
+  },
+  {
+    "sha": "6952aad9609c58f199b53a694d6093e21ceef103",
+    "message": "Merge pull request #5284 from plotly/LiamConnors-patch-3\n\nUpdate figurewidget.md",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-07-21T15:38:10+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/6952aad9609c58f199b53a694d6093e21ceef103"
+  },
+  {
+    "sha": "4a94f1b49c74703ec8063a6a7d944228c40a5103",
+    "message": "Update external image renderer engine defaults",
+    "author": "jdbeel",
+    "committer": "jdbeel",
+    "date": "2025-07-21T14:41:30+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/4a94f1b49c74703ec8063a6a7d944228c40a5103"
+  },
+  {
+    "sha": "db0feeac2077c6083b3f6dcb51de180a5e1b9ff0",
+    "message": "Merge branch 'main' into secondary-y-shared",
+    "author": "gmjw",
+    "committer": "web-flow",
+    "date": "2025-07-19T09:35:23+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/db0feeac2077c6083b3f6dcb51de180a5e1b9ff0"
+  },
+  {
+    "sha": "a83c6b4bedc3b6a036b57520eae3913a7dd780b3",
+    "message": "ruff",
+    "author": "gmjw",
+    "committer": "gmjw",
+    "date": "2025-07-19T09:24:53+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/a83c6b4bedc3b6a036b57520eae3913a7dd780b3"
+  },
+  {
+    "sha": "42aea2083b2e804f9c3b0a1af99153149af56f15",
+    "message": "linewidth",
+    "author": "gmjw",
+    "committer": "gmjw",
+    "date": "2025-07-19T09:22:59+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/42aea2083b2e804f9c3b0a1af99153149af56f15"
+  },
+  {
+    "sha": "99e7e3f3d500b06c6111db12c341a9c265080854",
+    "message": "feedback",
+    "author": "gmjw",
+    "committer": "gmjw",
+    "date": "2025-07-19T09:20:20+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/99e7e3f3d500b06c6111db12c341a9c265080854"
+  },
+  {
+    "sha": "c2a34e87911251a7ffec1623c14bdd42fe286bc8",
+    "message": "Update CONTRIBUTING.md",
+    "author": "marthacryan",
+    "committer": "web-flow",
+    "date": "2025-07-18T19:27:30+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/c2a34e87911251a7ffec1623c14bdd42fe286bc8"
+  },
+  {
+    "sha": "a2a3d65360abc23cf3d9d8ebd6be8cbc6a77ad0f",
+    "message": "Update CONTRIBUTING.md",
+    "author": "marthacryan",
+    "committer": "web-flow",
+    "date": "2025-07-18T19:24:47+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/a2a3d65360abc23cf3d9d8ebd6be8cbc6a77ad0f"
+  },
+  {
+    "sha": "ec4b6cdedfedd9a04532af5672ffaec32ec17cb4",
+    "message": "Update figurewidget.md",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-07-17T20:28:00+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/ec4b6cdedfedd9a04532af5672ffaec32ec17cb4"
+  },
+  {
+    "sha": "4cd70adb576433db0f64a7c8883f199f4b6dc62a",
+    "message": "Merge pull request #5282 from plotly/5272-add-plotly-io-get-chrome\n\nExpose `plotly.io.get_chrome()`",
+    "author": "emilykl",
+    "committer": "web-flow",
+    "date": "2025-07-16T19:53:08+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/4cd70adb576433db0f64a7c8883f199f4b6dc62a"
+  },
+  {
+    "sha": "a0baca39b5788b8a15115b6323e1ef9acbce941c",
+    "message": "fix test",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-07-16T19:32:47+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/a0baca39b5788b8a15115b6323e1ef9acbce941c"
+  },
+  {
+    "sha": "f667bc4ce1929aca754b3a8b791184db8c76ac6e",
+    "message": "add test to make sure plotly.io.get_chrome() is exposed",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-07-16T19:02:55+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/f667bc4ce1929aca754b3a8b791184db8c76ac6e"
+  },
+  {
+    "sha": "5d6246b851a35198657d49d00fd992368b2a6f2e",
+    "message": "expose plotly.io.get_chrome()",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-07-16T19:02:11+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/5d6246b851a35198657d49d00fd992368b2a6f2e"
+  },
+  {
+    "sha": "27b8e6d5d0bfc3b2bcb5b13c3a23c1c3392703bf",
+    "message": "Update CONTRIBUTING.md to include jupyter lab local development instructions",
+    "author": "marthacryan",
+    "committer": "web-flow",
+    "date": "2025-07-10T00:47:53+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/27b8e6d5d0bfc3b2bcb5b13c3a23c1c3392703bf"
+  },
+  {
+    "sha": "7c2b5a62c2157445257ba9fa5f2c05fe293327fd",
+    "message": "Merge pull request #5273 from plotly/fix-command\n\nFix command for installing chrome",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-07-08T20:24:23+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/7c2b5a62c2157445257ba9fa5f2c05fe293327fd"
+  },
+  {
+    "sha": "73e4588bbdbbd036d4a1aaf4c2910a8898b34957",
+    "message": "Merge pull request #5270 from plotly/plotly-js-info\n\nAdd how to set plotly.js",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-07-08T20:11:15+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/73e4588bbdbbd036d4a1aaf4c2910a8898b34957"
+  },
+  {
+    "sha": "faa1ee3f72e3e932b8d1e59cf3b828d342f71c20",
+    "message": "Update static-image-export.md",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-07-08T20:08:13+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/faa1ee3f72e3e932b8d1e59cf3b828d342f71c20"
+  },
+  {
+    "sha": "dc31ccd05b95ea37040ce371a5938c403c8c6f0a",
+    "message": "Update static-image-export.md",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-07-08T19:40:01+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/dc31ccd05b95ea37040ce371a5938c403c8c6f0a"
+  },
+  {
+    "sha": "6d39a52f9f518f7ce4b0e6996085dd320ccc5ad8",
+    "message": "Merge pull request #5271 from rl-utility-man/patch-19\n\ncorrected an incorrect description entry",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-07-08T14:37:23+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/6d39a52f9f518f7ce4b0e6996085dd320ccc5ad8"
+  },
+  {
+    "sha": "6d864c42d91e2c625fbf1ea6d7dbddeecc7f51ef",
+    "message": "Merge pull request #5265 from ryan-williams/patch-1\n\nFix `height` docstr copypasta",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-07-08T14:35:47+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/6d864c42d91e2c625fbf1ea6d7dbddeecc7f51ef"
+  },
+  {
+    "sha": "857440198a431097952e767ce05ceaf667b6e80c",
+    "message": "corrected an incorrect description entry",
+    "author": "rl-utility-man",
+    "committer": "web-flow",
+    "date": "2025-07-08T03:22:23+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/857440198a431097952e767ce05ceaf667b6e80c"
+  },
+  {
+    "sha": "b8dfc841e900de6c949a23bf1a879dd9bbd63580",
+    "message": "Merge pull request #5149 from rl-utility-man/swarm-plot\n\nadd swarm plot to the scatter documentation",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-07-07T18:15:26+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/b8dfc841e900de6c949a23bf1a879dd9bbd63580"
+  },
+  {
+    "sha": "c6cb0f592282e1ce257cc12d734015ac8a03755f",
+    "message": "Update static-image-export.md",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-07-07T18:10:02+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/c6cb0f592282e1ce257cc12d734015ac8a03755f"
+  },
+  {
+    "sha": "ec640bd0d53b73c8cb2fcdb0eaead5aed332391f",
+    "message": "add max height example",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-07-07T17:46:49+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/ec640bd0d53b73c8cb2fcdb0eaead5aed332391f"
+  },
+  {
+    "sha": "34655294e4e26bf287b8d9412353acd2ee86c99b",
+    "message": "add pattern path example",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-07-07T17:09:38+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/34655294e4e26bf287b8d9412353acd2ee86c99b"
+  },
+  {
+    "sha": "4911830f675818061cc03493ba75341c828e268e",
+    "message": "Add zero line layer example",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-07-07T16:13:37+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/4911830f675818061cc03493ba75341c828e268e"
+  },
+  {
+    "sha": "003ef78cf3e12c4d09b8925ec13522252225710f",
+    "message": "Fix `height` docstr copypasta",
+    "author": "ryan-williams",
+    "committer": "web-flow",
+    "date": "2025-07-05T16:28:57+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/003ef78cf3e12c4d09b8925ec13522252225710f"
+  },
+  {
+    "sha": "d1c1b85a39acf2a5ddcbf87fd119134cccf74b89",
+    "message": "Merge branch 'doc-prod' into swarm-plot",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-07-03T21:28:48+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/d1c1b85a39acf2a5ddcbf87fd119134cccf74b89"
+  },
+  {
+    "sha": "f141978a84d934bdef872292f2bd04224f7c7cd7",
+    "message": "add test to ensure default renderer is 'browser'",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-06-30T20:07:32+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/f141978a84d934bdef872292f2bd04224f7c7cd7"
+  },
+  {
+    "sha": "d21f904735c802b9dc1900a81b290ff3700a05fa",
+    "message": "re-add ipython.get_ipython() check in _renderers.py",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-06-30T19:57:09+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/d21f904735c802b9dc1900a81b290ff3700a05fa"
+  },
+  {
+    "sha": "558016facc14df12895996754030bc292c179e54",
+    "message": "Merge pull request #5255 from rl-utility-man/patch-18\n\nbug fix to annotation example:  restoring an accidently deleted figure creation line",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-06-30T16:49:27+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/558016facc14df12895996754030bc292c179e54"
+  },
+  {
+    "sha": "aff4e976b6721eeb3c123a62676d993bfd0fef7a",
+    "message": "restoring an accidently deleted figure creation line",
+    "author": "rl-utility-man",
+    "committer": "web-flow",
+    "date": "2025-06-27T13:35:42+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/aff4e976b6721eeb3c123a62676d993bfd0fef7a"
+  },
+  {
+    "sha": "f4d8464cf4f1acece7286a442db52cfea374dd59",
+    "message": "Merge pull request #5252 from plotly/merge-docs-to-make-live\n\nMerge main to doc-prod and make docs changes live",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-06-26T19:19:42+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/f4d8464cf4f1acece7286a442db52cfea374dd59"
+  },
+  {
+    "sha": "ae85438086c325a32d91604ae00893f85f125cdc",
+    "message": "Merge pull request #5251 from plotly/update-plotly-version\n\nUpdate docs to plotly 6.2.0",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-06-26T19:02:49+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/ae85438086c325a32d91604ae00893f85f125cdc"
+  },
+  {
+    "sha": "5cf3121aa384651fb01ea4d5257719a7bd1ebcbc",
+    "message": "update to plotly 6.2.0",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-06-26T18:51:11+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/5cf3121aa384651fb01ea4d5257719a7bd1ebcbc"
+  },
+  {
+    "sha": "8df00b14ca9b7780707eb7c15b8c8e3ea8aaf108",
+    "message": "Merge pull request #5243 from plotly/doc-prod-to-main\n\nMerge doc prod changes to main",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-06-26T18:50:16+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/8df00b14ca9b7780707eb7c15b8c8e3ea8aaf108"
+  },
+  {
+    "sha": "8e663afbf2491abe489219b7c5895a8836976468",
+    "message": "Merge branch 'main' into doc-prod-to-main",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-06-26T18:31:10+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/8e663afbf2491abe489219b7c5895a8836976468"
+  },
+  {
+    "sha": "389158a566b14d9bf7fb7808970a7b03b30f1fcf",
+    "message": "Merge pull request #5250 from plotly/acepace_chore_fix_deprecation\n\nAcepace chore fix deprecation",
+    "author": "gvwilson",
+    "committer": "web-flow",
+    "date": "2025-06-26T17:55:04+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/389158a566b14d9bf7fb7808970a7b03b30f1fcf"
+  },
+  {
+    "sha": "4355e676d8d99037b78dd7f31bbdd68ada0efe11",
+    "message": "Merge remote-tracking branch 'acepace/acepace_chore_fix_deprecation' into acepace_chore_fix_deprecation",
+    "author": "gvwilson",
+    "committer": "gvwilson",
+    "date": "2025-06-26T17:40:11+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/4355e676d8d99037b78dd7f31bbdd68ada0efe11"
+  },
+  {
+    "sha": "cafbdc50d5d87a314ac150fbde691f0225a15aca",
+    "message": "Merge pull request #5237 from plotly/release-6.2.0\n\nVersion updates for 6.2.0",
+    "author": "emilykl",
+    "committer": "web-flow",
+    "date": "2025-06-26T16:22:13+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/cafbdc50d5d87a314ac150fbde691f0225a15aca"
+  },
+  {
+    "sha": "7fd2702bb6738537114c336fd6b23973076eb608",
+    "message": "Merge branch 'main' into secondary-y-shared",
+    "author": "gvwilson",
+    "committer": "web-flow",
+    "date": "2025-06-26T15:46:12+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/7fd2702bb6738537114c336fd6b23973076eb608"
+  },
+  {
+    "sha": "2287b27169d7b7b52656f9e305aa40eb4a3b5448",
+    "message": "Merge pull request #4958 from rl-utility-man/master\n\nAdd Pictogram Bar Chart Tested and  Improvements",
+    "author": "gvwilson",
+    "committer": "web-flow",
+    "date": "2025-06-26T15:45:55+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/2287b27169d7b7b52656f9e305aa40eb4a3b5448"
+  },
+  {
+    "sha": "58a75111e2975155c98673ce78b04fb94c9ce283",
+    "message": "Merge branch 'main' into master",
+    "author": "gvwilson",
+    "committer": "web-flow",
+    "date": "2025-06-26T15:22:04+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/58a75111e2975155c98673ce78b04fb94c9ce283"
+  },
+  {
+    "sha": "12be40788fcaba7e83d9315a7817dea4a4aace95",
+    "message": "update changelog",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-06-26T14:58:21+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/12be40788fcaba7e83d9315a7817dea4a4aace95"
+  },
+  {
+    "sha": "8c6acc23497d698f226a18bd603589d0b643669a",
+    "message": "Merge branch 'main' into release-6.2.0",
+    "author": "emilykl",
+    "committer": "web-flow",
+    "date": "2025-06-25T18:47:33+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/8c6acc23497d698f226a18bd603589d0b643669a"
+  },
+  {
+    "sha": "abe7595f4304d7b5be373e1cc5fedd31a21a623c",
+    "message": "update changelog",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-06-25T18:36:03+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/abe7595f4304d7b5be373e1cc5fedd31a21a623c"
+  },
+  {
+    "sha": "3ab4eb47a6a4bf7ac67a4aba709834f2a510d81e",
+    "message": "Merge pull request #5242 from plotly/LiamConnors-patch-3\n\nChange run_server to run",
+    "author": "gvwilson",
+    "committer": "web-flow",
+    "date": "2025-06-25T12:25:17+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/3ab4eb47a6a4bf7ac67a4aba709834f2a510d81e"
+  },
+  {
+    "sha": "c1a195850f90000a39547bded5f67d714af6f25c",
+    "message": "add back ruff changes",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-06-20T18:28:56+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/c1a195850f90000a39547bded5f67d714af6f25c"
+  },
+  {
+    "sha": "46de34941629b564fa6b143ce66ed259a461ef7c",
+    "message": "Merge branch 'main' into doc-prod-to-main",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-06-20T18:26:53+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/46de34941629b564fa6b143ce66ed259a461ef7c"
+  },
+  {
+    "sha": "75ebf6ad1fa6bb31f727a16ea9b0d4991b808900",
+    "message": "Update what_about_dash.md",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-06-20T18:10:12+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/75ebf6ad1fa6bb31f727a16ea9b0d4991b808900"
+  },
+  {
+    "sha": "2f7e95de15637f758d921c4638e3149445ef1c51",
+    "message": "Merge pull request #5240 from plotly/add-kaleido-info\n\nAdd kaleido docs for v1",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-06-20T17:59:45+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/2f7e95de15637f758d921c4638e3149445ef1c51"
+  },
+  {
+    "sha": "de43923e745cbc535dee73a9445b06cf767a2c85",
+    "message": "Update requirements.txt",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-06-20T17:24:54+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/de43923e745cbc535dee73a9445b06cf767a2c85"
+  },
+  {
+    "sha": "ba8bcad0bbaa82cf323d76de50b92b91b4d75cf9",
+    "message": "Update conf.py",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-06-20T17:02:33+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/ba8bcad0bbaa82cf323d76de50b92b91b4d75cf9"
+  },
+  {
+    "sha": "214c35b7b6c6e40f805bc951a724cfc0aebb679b",
+    "message": "Update requirements.txt",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-06-20T16:54:16+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/214c35b7b6c6e40f805bc951a724cfc0aebb679b"
+  },
+  {
+    "sha": "9fe747b8f56b1bf716bcb1c96002e4018c2eb1e1",
+    "message": "add kaleido v1 page",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-06-20T16:51:36+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/9fe747b8f56b1bf716bcb1c96002e4018c2eb1e1"
+  },
+  {
+    "sha": "e7586e3f6d9aa99ba50b6bc707ea1db7803cc305",
+    "message": "bump version to 6.2.0",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-06-19T21:14:01+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/e7586e3f6d9aa99ba50b6bc707ea1db7803cc305"
+  },
+  {
+    "sha": "6096ba4ad219e33530c942a0625e47f533dc080c",
+    "message": "update changelog",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-06-19T21:13:01+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/6096ba4ad219e33530c942a0625e47f533dc080c"
+  },
+  {
+    "sha": "f2a9d601b406f56791e80a0ab6c41d68c26f6875",
+    "message": "Merge pull request #5236 from plotly/re-enable-kaleido-deprecations\n\nRe-enable kaleido deprecations",
+    "author": "emilykl",
+    "committer": "web-flow",
+    "date": "2025-06-19T21:02:59+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/f2a9d601b406f56791e80a0ab6c41d68c26f6875"
+  },
+  {
+    "sha": "8b1e87896831c65df17b5dcafac2d078262c880a",
+    "message": "update changelog",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-06-19T20:49:57+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/8b1e87896831c65df17b5dcafac2d078262c880a"
+  },
+  {
+    "sha": "2159db5bf117e1aaf51488ca423aa79f5a20d74c",
+    "message": "bump kaleido version specified in extras",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-06-19T20:39:28+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/2159db5bf117e1aaf51488ca423aa79f5a20d74c"
+  },
+  {
+    "sha": "8534a249303a352f76349b35529518e5b86dfecb",
+    "message": "re-enable deprecation warnings",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-06-19T20:38:13+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/8534a249303a352f76349b35529518e5b86dfecb"
+  },
+  {
+    "sha": "f512eb81feed3dc801016f3e645ac2cd838d6a1f",
+    "message": "Revert \"update docstrings\" commit which removed deprecation language\n\nThis reverts commit 467c1354bf77bfd28e7c6fd36604c1c29a4a1586.",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-06-19T20:24:36+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/f512eb81feed3dc801016f3e645ac2cd838d6a1f"
+  },
+  {
+    "sha": "0f9141b64415efe0a8b7011d4dc48df22a7212c8",
+    "message": "Merge pull request #5235 from plotly/merge-doc-prod-changes-to-main\n\nMerge recent doc prod changes to main",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-06-19T17:58:55+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/0f9141b64415efe0a8b7011d4dc48df22a7212c8"
+  },
+  {
+    "sha": "a09b2defc74d295ba527027aa58cb58cf7c86084",
+    "message": "Merge branch 'main' into merge-doc-prod-changes-to-main",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-06-19T17:48:08+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/a09b2defc74d295ba527027aa58cb58cf7c86084"
+  },
+  {
+    "sha": "fbb65c8a06a130834319d1231b28017a1ea3b060",
+    "message": "Merge pull request #5218 from plotly/switch-to-ruff\n\nswitch to ruff",
+    "author": "gvwilson",
+    "committer": "web-flow",
+    "date": "2025-06-19T12:41:39+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/fbb65c8a06a130834319d1231b28017a1ea3b060"
+  },
+  {
+    "sha": "0db85558475a2901ea3c45ec258e086175b23e95",
+    "message": "fix: minor updates based on feedback from @EmilyKL",
+    "author": "gvwilson",
+    "committer": "gvwilson",
+    "date": "2025-06-13T13:49:50+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/0db85558475a2901ea3c45ec258e086175b23e95"
+  },
+  {
+    "sha": "d293a45e8e995484d49ebd82ae03907ad7ff2d77",
+    "message": "Merge pull request #5175 from rl-utility-man/patch-14\n\nreplace rgb codes with CSS colors including plotly recommended colors",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-06-18T19:03:12+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/d293a45e8e995484d49ebd82ae03907ad7ff2d77"
+  },
+  {
+    "sha": "4926e0a0cdafb7c4ef88b46fcb34494e0e7d0ccf",
+    "message": "Merge branch 'doc-prod' into patch-14",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-06-18T18:53:07+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/4926e0a0cdafb7c4ef88b46fcb34494e0e7d0ccf"
+  },
+  {
+    "sha": "12cd7a662449c62c222d8ed5f3a6221fc34c409c",
+    "message": "merging recent changes from main",
+    "author": "gvwilson",
+    "committer": "gvwilson",
+    "date": "2025-06-13T13:32:33+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/12cd7a662449c62c222d8ed5f3a6221fc34c409c"
+  },
+  {
+    "sha": "4a1a814a00710cc51130edf9a6d44e3f9ae5593b",
+    "message": "fix: corrections based on code review from @EmilyKL\n\n- Run `ruff format --check .` instead of `ruff format .` in Circle CI.\n- Use `base_type is list` instead of `base_type == list`.\n- Remove commented-out lines of code.\n- Remove unnecessary parentheses around some strings.\n- Be more consistent about (re-)naming test functions that had duplicated names.\n- Use `noqa: F401` to suppress `ruff check` complaint about unused import.",
+    "author": "gvwilson",
+    "committer": "gvwilson",
+    "date": "2025-06-13T12:55:00+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/4a1a814a00710cc51130edf9a6d44e3f9ae5593b"
+  },
+  {
+    "sha": "eb95abc4d52a9c3ed231c5509ee9cc12804d1107",
+    "message": "feat: convert to uv and ruff\n\n-   Remove `requires-optional.txt` and `test_requirements/*` (no longer used).\n-   Convert `commands.py` to use `argparse` instead of hand-rolled.\n-   Rationalize imports in `codegen/__init__.py` (all at top level).\n-   Divide dependencies in `pyproject.toml` into core and optional.\n-   Update `pyproject.toml` to install `inflect` and `requests`.\n-   Modify `uv.lock` file.\n-   Modify code reformatting in `codegen/__init__.py` to use `ruff` instead of `black`.\n-   Add new function to use `ruff` to reformat existing code (run `python commands.py format`).\n-   Add new function to use `ruff` to check code (run `python commands.py lint`).\n-   Regenerate code and reformat using `ruff`\n-   Replace uses of `uv pip` with `uv sync` in `.circleci/config.yml`.\n-   Clean up several hundred complaints from `ruff` about unused variables and imports.\n-   Clean up cases in `tests/**/*.py` where the same function name was used for several tests\n    (which meant that only the last one defined was actually run).\n\nNote: `uv.lock` reflects `dev_optional`, i.e., pins *all* dependencies.",
+    "author": "gvwilson",
+    "committer": "gvwilson",
+    "date": "2025-06-10T17:33:14+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/eb95abc4d52a9c3ed231c5509ee9cc12804d1107"
+  },
+  {
+    "sha": "1ec864bbed58ee2834a879d323ade4b53bfde364",
+    "message": "Merge pull request #5165 from ddworken/add-sri-hash-to-cdn\n\nAdd SRI (Subresource Integrity) hash to CDN script tags",
+    "author": "gvwilson",
+    "committer": "web-flow",
+    "date": "2025-06-11T14:12:11+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/1ec864bbed58ee2834a879d323ade4b53bfde364"
+  },
+  {
+    "sha": "7a99cd787663e58d9b433e4b4f5ed56c7ba88edd",
+    "message": "Fix formatting",
+    "author": "ddworken",
+    "committer": "ddworken",
+    "date": "2025-06-10T18:50:39+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/7a99cd787663e58d9b433e4b4f5ed56c7ba88edd"
+  },
+  {
+    "sha": "4ed9889764ea1c2267d7ca964e234fe02888088b",
+    "message": "Merge branch 'main' into add-sri-hash-to-cdn",
+    "author": "ddworken",
+    "committer": "ddworken",
+    "date": "2025-06-10T18:49:32+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/4ed9889764ea1c2267d7ca964e234fe02888088b"
+  },
+  {
+    "sha": "c08e20312f54cac2abb0aec1a6598c28c5129892",
+    "message": "Clean up",
+    "author": "ddworken",
+    "committer": "ddworken",
+    "date": "2025-06-10T18:41:40+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/c08e20312f54cac2abb0aec1a6598c28c5129892"
+  },
+  {
+    "sha": "9dc08a1a25c26809b7f95a593148d43b37c23b11",
+    "message": "Merge pull request #5214 from plotly/refactor-validators\n\nrefactor validators to remove duplicate files",
+    "author": "gvwilson",
+    "committer": "web-flow",
+    "date": "2025-06-10T15:31:37+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/9dc08a1a25c26809b7f95a593148d43b37c23b11"
+  },
+  {
+    "sha": "37c387e5200b77673a2834962d0786b1a2abc25e",
+    "message": "fix path to _validators.json",
+    "author": "emilykl",
+    "committer": "web-flow",
+    "date": "2025-06-10T15:20:33+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/37c387e5200b77673a2834962d0786b1a2abc25e"
+  },
+  {
+    "sha": "513337ccb66c7727d0929fdd5da3a9a3063b2ef4",
+    "message": "fix: address code review issues\n\n-   fix black exclude parameter in pyproject.toml to properly exclude ONLY directories\n-   reintroduce py38 in codegen/__init__.py\n-   remove commented-out lines\n-   add plotly/validators/_validators.json to pyproject.toml\n-   regenerate code",
+    "author": "emilykl",
+    "committer": "gvwilson",
+    "date": "2025-06-04T23:34:41+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/513337ccb66c7727d0929fdd5da3a9a3063b2ef4"
+  },
+  {
+    "sha": "81a6e9c6d1037b778f608406042b896e805731bb",
+    "message": "adding introductory text.",
+    "author": "rl-utility-man",
+    "committer": "web-flow",
+    "date": "2025-06-10T01:05:27+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/81a6e9c6d1037b778f608406042b896e805731bb"
+  },
+  {
+    "sha": "bd10f207b5c6fce173aae5fbbd2bdd0eb7a68e2d",
+    "message": "cyan-> dark slate blue; conditional coloring of text on bars to -> ghostwhite",
+    "author": "rl-utility-man",
+    "committer": "web-flow",
+    "date": "2025-06-09T21:10:32+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/bd10f207b5c6fce173aae5fbbd2bdd0eb7a68e2d"
+  },
+  {
+    "sha": "4f977c2bcb9f0b50855aa58957dcb6fe6bc56c69",
+    "message": "Merge pull request #5223 from rl-utility-man/patch-16\n\nadded Python decorator to the markdown",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-06-09T14:54:03+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/4f977c2bcb9f0b50855aa58957dcb6fe6bc56c69"
+  },
+  {
+    "sha": "c754a260309bfe0ec9579c3e4f94debd2880bf12",
+    "message": "added Python decorator to the markdown",
+    "author": "rl-utility-man",
+    "committer": "web-flow",
+    "date": "2025-06-07T23:12:28+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/c754a260309bfe0ec9579c3e4f94debd2880bf12"
+  },
+  {
+    "sha": "d1da3e65c3391bcda4ced4cba4bcf9a0e5870c44",
+    "message": "Merge branch 'main' into add-sri-hash-to-cdn",
+    "author": "ddworken",
+    "committer": "web-flow",
+    "date": "2025-06-06T16:56:31+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/d1da3e65c3391bcda4ced4cba4bcf9a0e5870c44"
+  },
+  {
+    "sha": "945c000f077764205d334d24c8fb115b6e5bb647",
+    "message": "Merge pull request #5217 from plotly/update-readme-can-be-viewed\n\nUpdate info about viewing Plotly charts in README",
+    "author": "emilykl",
+    "committer": "web-flow",
+    "date": "2025-06-06T16:07:23+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/945c000f077764205d334d24c8fb115b6e5bb647"
+  },
+  {
+    "sha": "36345ce7b7fdde12be521a6f09b66bfc3adb26bf",
+    "message": "fixed minor bugs and improved comments.",
+    "author": "rl-utility-man",
+    "committer": "web-flow",
+    "date": "2025-06-05T16:45:20+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/36345ce7b7fdde12be521a6f09b66bfc3adb26bf"
+  },
+  {
+    "sha": "a76b656acd8c6db54673235ed2a489c2dd305d52",
+    "message": "Merge pull request #5216 from plotly/fix-black-exclude\n\nFix `black` `exclude` parameter in `pyproject.toml`",
+    "author": "gvwilson",
+    "committer": "web-flow",
+    "date": "2025-06-05T12:14:24+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/a76b656acd8c6db54673235ed2a489c2dd305d52"
+  },
+  {
+    "sha": "fbbae167aa48b9bc049f14c8889e90fd1be86f80",
+    "message": "Update bar-charts.md",
+    "author": "rl-utility-man",
+    "committer": "web-flow",
+    "date": "2025-06-05T02:56:00+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/fbbae167aa48b9bc049f14c8889e90fd1be86f80"
+  },
+  {
+    "sha": "595172c0ad6c3bdb88649e8126b51fc105130833",
+    "message": "added lots of comments; adjusted layout",
+    "author": "rl-utility-man",
+    "committer": "web-flow",
+    "date": "2025-06-05T02:54:31+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/595172c0ad6c3bdb88649e8126b51fc105130833"
+  },
+  {
+    "sha": "c0f6fb1f6a65bbc4d50b79020886e98a24a3bc70",
+    "message": "Update README.md",
+    "author": "emilykl",
+    "committer": "web-flow",
+    "date": "2025-06-05T00:08:39+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/c0f6fb1f6a65bbc4d50b79020886e98a24a3bc70"
+  },
+  {
+    "sha": "66e9b05ac240dbbff91e09eeafbcc9590c9ecc97",
+    "message": "fix black exclude parameter in pyproject.toml to properly exclude ONLY directories",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-06-04T23:34:41+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/66e9b05ac240dbbff91e09eeafbcc9590c9ecc97"
+  },
+  {
+    "sha": "0184bd400702c9bb7d5ea4d5f0ef07c171c3b05a",
+    "message": "feat: regenerating validators with all recent changes\n\n| File      | Before (bytes) | After (bytes) |\n| --------- | -------------: | ------------: |\n| `.whl`    |       16265568 |       9447645 |\n| `.tar.gz` |        7666222 |       6615305 |",
+    "author": "gvwilson",
+    "committer": "gvwilson",
+    "date": "2025-06-04T13:16:18+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/0184bd400702c9bb7d5ea4d5f0ef07c171c3b05a"
+  },
+  {
+    "sha": "f8daca48ee8c67b8549d0c5ff6c2205cb41ba35b",
+    "message": "black formatting",
+    "author": "bmaranville",
+    "committer": "gvwilson",
+    "date": "2025-05-09T14:11:12+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/f8daca48ee8c67b8549d0c5ff6c2205cb41ba35b"
+  },
+  {
+    "sha": "03d85de49c026ea486019e5e8f38ae9f570d6954",
+    "message": "use ValidatorCache for generated Layout validators",
+    "author": "bmaranville",
+    "committer": "gvwilson",
+    "date": "2025-05-09T13:48:30+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/03d85de49c026ea486019e5e8f38ae9f570d6954"
+  },
+  {
+    "sha": "1b99411077ddc809052f96f894139110c9369aca",
+    "message": "cleanup",
+    "author": "bmaranville",
+    "committer": "gvwilson",
+    "date": "2025-05-09T13:48:00+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/1b99411077ddc809052f96f894139110c9369aca"
+  },
+  {
+    "sha": "6be6f2897963d145d914bd77eff2beb907586f76",
+    "message": "revert this file - it is auto-generated",
+    "author": "bmaranville",
+    "committer": "gvwilson",
+    "date": "2025-05-09T13:47:13+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/6be6f2897963d145d914bd77eff2beb907586f76"
+  },
+  {
+    "sha": "6f777ef8f5361e628c247ce498989bc743744bd1",
+    "message": "black formatting",
+    "author": "bmaranville",
+    "committer": "gvwilson",
+    "date": "2025-05-09T13:34:31+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/6f777ef8f5361e628c247ce498989bc743744bd1"
+  },
+  {
+    "sha": "cb4c504e8a34455b5a36945402451e39f9c35790",
+    "message": "black formatting",
+    "author": "bmaranville",
+    "committer": "gvwilson",
+    "date": "2025-05-09T13:33:37+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/cb4c504e8a34455b5a36945402451e39f9c35790"
+  },
+  {
+    "sha": "c62f6cbe33868ef12e445dab77e9a7c2e3d56b78",
+    "message": "cleanup",
+    "author": "bmaranville",
+    "committer": "gvwilson",
+    "date": "2025-05-09T13:32:09+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/c62f6cbe33868ef12e445dab77e9a7c2e3d56b78"
+  },
+  {
+    "sha": "245476782531801899dd7a597bb5826b7ac87784",
+    "message": "update documentation example to use validator from ValidatorCache",
+    "author": "bmaranville",
+    "committer": "gvwilson",
+    "date": "2025-05-08T20:25:15+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/245476782531801899dd7a597bb5826b7ac87784"
+  },
+  {
+    "sha": "ba8ec102812a592c89ea8fd4cf99a947e6a54626",
+    "message": "use heatmap colorscale validator",
+    "author": "bmaranville",
+    "committer": "gvwilson",
+    "date": "2025-05-08T20:12:46+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/ba8ec102812a592c89ea8fd4cf99a947e6a54626"
+  },
+  {
+    "sha": "0e913eb577284b5a658f0b71bf2d584f498d484d",
+    "message": "DataValidator is an instance already, and is not callable",
+    "author": "bmaranville",
+    "committer": "gvwilson",
+    "date": "2025-05-08T19:55:40+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/0e913eb577284b5a658f0b71bf2d584f498d484d"
+  },
+  {
+    "sha": "7baa252ab95130f92cc7cb2be85c3d6ec49cca8d",
+    "message": "update validator params store",
+    "author": "bmaranville",
+    "committer": "gvwilson",
+    "date": "2025-05-08T19:43:14+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/7baa252ab95130f92cc7cb2be85c3d6ec49cca8d"
+  },
+  {
+    "sha": "fdaf441029ed395084b866a7b90b905cb93f504e",
+    "message": "use a copy of the DataValidator in BaseFigure, with local set_uid attribute value",
+    "author": "bmaranville",
+    "committer": "gvwilson",
+    "date": "2025-05-08T19:39:59+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/fdaf441029ed395084b866a7b90b905cb93f504e"
+  },
+  {
+    "sha": "6bd2bb3669477ac4bc19a0523d100697c4ba38f2",
+    "message": "add DataValidator to autogenerated instances provided by ValidatorCache, and cleanup",
+    "author": "bmaranville",
+    "committer": "gvwilson",
+    "date": "2025-05-08T19:37:58+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/6bd2bb3669477ac4bc19a0523d100697c4ba38f2"
+  },
+  {
+    "sha": "5d1ccdbc76cc9cdd79900a4f936bdd0befc308a0",
+    "message": "add DataValidator to autogenerated instances provided by ValidatorCache, and cleanup",
+    "author": "bmaranville",
+    "committer": "gvwilson",
+    "date": "2025-05-08T19:37:17+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/5d1ccdbc76cc9cdd79900a4f936bdd0befc308a0"
+  },
+  {
+    "sha": "2507be9b9441d98c610408fa501811fa87ae39f3",
+    "message": "add DataValidator to autogenerated instances provided by ValidatorCache, and cleanup",
+    "author": "bmaranville",
+    "committer": "gvwilson",
+    "date": "2025-05-08T19:37:06+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/2507be9b9441d98c610408fa501811fa87ae39f3"
+  },
+  {
+    "sha": "44f7a4edb29addb290a1ddbce06a0ec9417d2644",
+    "message": "allow overlaying args on derived classes",
+    "author": "bmaranville",
+    "committer": "gvwilson",
+    "date": "2025-05-08T14:56:00+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/44f7a4edb29addb290a1ddbce06a0ec9417d2644"
+  },
+  {
+    "sha": "58ab3e163665a297b85af1d5b8d1886d9ee96a23",
+    "message": "use template validator from ValidatorCache",
+    "author": "bmaranville",
+    "committer": "gvwilson",
+    "date": "2025-05-08T14:55:35+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/58ab3e163665a297b85af1d5b8d1886d9ee96a23"
+  },
+  {
+    "sha": "6d905e737316b97bcecdc587c3bfb5b00f558eac",
+    "message": "use validators from ValidatorCache",
+    "author": "bmaranville",
+    "committer": "gvwilson",
+    "date": "2025-05-08T14:55:11+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/6d905e737316b97bcecdc587c3bfb5b00f558eac"
+  },
+  {
+    "sha": "771f9187fead0b348893dd3d78bb2a99b41d24b8",
+    "message": "trace validator should be instance not class of DataValidator",
+    "author": "bmaranville",
+    "committer": "gvwilson",
+    "date": "2025-05-08T04:35:11+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/771f9187fead0b348893dd3d78bb2a99b41d24b8"
+  },
+  {
+    "sha": "af43f6882f9fbec816af303f8233cd4af109ae6a",
+    "message": "use DataValidator from ValidatorCache",
+    "author": "bmaranville",
+    "committer": "gvwilson",
+    "date": "2025-05-08T04:32:40+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/af43f6882f9fbec816af303f8233cd4af109ae6a"
+  },
+  {
+    "sha": "665595dad3a48444262b0a9ef740123003e8bfba",
+    "message": "use validators from ValidatorCache",
+    "author": "bmaranville",
+    "committer": "gvwilson",
+    "date": "2025-05-08T04:30:23+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/665595dad3a48444262b0a9ef740123003e8bfba"
+  },
+  {
+    "sha": "3fd1cfda7f34c79106c766339d98b41d090ff902",
+    "message": "use validators from ValidatorCache",
+    "author": "bmaranville",
+    "committer": "gvwilson",
+    "date": "2025-05-08T04:29:10+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/3fd1cfda7f34c79106c766339d98b41d090ff902"
+  },
+  {
+    "sha": "930509f3da559ee7b5a844ed6191ac8845428c1b",
+    "message": "generate validator class instances from json data",
+    "author": "bmaranville",
+    "committer": "gvwilson",
+    "date": "2025-05-08T04:28:08+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/930509f3da559ee7b5a844ed6191ac8845428c1b"
+  },
+  {
+    "sha": "1f911b6eecbef4138b7b8fd38e68afb285cfc1ff",
+    "message": "write single json instead of python files",
+    "author": "bmaranville",
+    "committer": "gvwilson",
+    "date": "2025-05-08T04:27:25+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/1f911b6eecbef4138b7b8fd38e68afb285cfc1ff"
+  },
+  {
+    "sha": "2cf19ff1533b4ffb6a22783f1fe4504e9059e3b8",
+    "message": "removing old generated validators",
+    "author": "bmaranville",
+    "committer": "gvwilson",
+    "date": "2025-05-08T04:26:18+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/2cf19ff1533b4ffb6a22783f1fe4504e9059e3b8"
+  },
+  {
+    "sha": "0089b4dbe253a1cce4e077903b4249c65d55a433",
+    "message": "Merge pull request #5212 from akshayka/aka/docs-readme-marimo\n\ndocs: mention support for marimo notebooks in README",
+    "author": "gvwilson",
+    "committer": "web-flow",
+    "date": "2025-06-04T12:37:43+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/0089b4dbe253a1cce4e077903b4249c65d55a433"
+  },
+  {
+    "sha": "7fa86a6f16113341e44f90d84e5d5eb68b599d21",
+    "message": "Update line-and-scatter.md",
+    "author": "rl-utility-man",
+    "committer": "web-flow",
+    "date": "2025-06-04T02:55:34+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/7fa86a6f16113341e44f90d84e5d5eb68b599d21"
+  },
+  {
+    "sha": "83d158a475b7859f5d345875a1a6190a1eebcbd5",
+    "message": "update header\n\nCo-authored-by: Liam Connors <connorsl@tcd.ie>",
+    "author": "rl-utility-man",
+    "committer": "web-flow",
+    "date": "2025-06-04T02:48:01+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/83d158a475b7859f5d345875a1a6190a1eebcbd5"
+  },
+  {
+    "sha": "6d27e9f18b765c10e9b5f1a468c3fec90dc89611",
+    "message": "Update line-and-scatter.md",
+    "author": "rl-utility-man",
+    "committer": "web-flow",
+    "date": "2025-06-04T02:47:44+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/6d27e9f18b765c10e9b5f1a468c3fec90dc89611"
+  },
+  {
+    "sha": "123c6b93d1ae385c57ba8e64d194ed4b1341beaa",
+    "message": "deleted stray comment",
+    "author": "rl-utility-man",
+    "committer": "web-flow",
+    "date": "2025-06-03T23:17:52+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/123c6b93d1ae385c57ba8e64d194ed4b1341beaa"
+  },
+  {
+    "sha": "3afcd45692335c79c3f8ae42458600f6ea47c67e",
+    "message": "Merge pull request #5207 from plotly/support-setting-plotlyjs-path\n\nSupport setting plotly.js path for Kaleido v1 image export",
+    "author": "emilykl",
+    "committer": "web-flow",
+    "date": "2025-06-03T22:38:58+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/3afcd45692335c79c3f8ae42458600f6ea47c67e"
+  },
+  {
+    "sha": "fdab92c470b5ac1a210619ecba4ae54d480131a2",
+    "message": "bump kaleido rc version in pyproject.toml and test_requirements",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-06-03T22:23:21+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/fdab92c470b5ac1a210619ecba4ae54d480131a2"
+  },
+  {
+    "sha": "82535ce7a421a0bbd82fef42dd23bd93797c0ce1",
+    "message": "Merge pull request #4995 from SimaRaha/patch-1\n\nAdding a horizontal bar small multiples example",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-06-03T19:09:05+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/82535ce7a421a0bbd82fef42dd23bd93797c0ce1"
+  },
+  {
+    "sha": "174e9c530fdf32079741d2300c501dd6f01a2e73",
+    "message": "Merge branch 'doc-prod' into patch-1",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-06-03T19:02:40+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/174e9c530fdf32079741d2300c501dd6f01a2e73"
+  },
+  {
+    "sha": "09c99d341c37c435c26782dd01d27cf773e9b0fc",
+    "message": "Merge pull request #5201 from rl-utility-man/patch-15\n\nswitched from hex codes to CSS colors",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-06-03T19:02:03+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/09c99d341c37c435c26782dd01d27cf773e9b0fc"
+  },
+  {
+    "sha": "f14a9d28aca0757dbe8fcf6df911ffb1e9c20c4c",
+    "message": "Merge branch 'doc-prod' into patch-1",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-06-03T18:57:22+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/f14a9d28aca0757dbe8fcf6df911ffb1e9c20c4c"
+  },
+  {
+    "sha": "85bd8efbf0c9e5864791a906630f8e43aaa9eac8",
+    "message": "moved the revised code into bar-charts.md from the notebook",
+    "author": "rl-utility-man",
+    "committer": "web-flow",
+    "date": "2025-06-03T17:53:19+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/85bd8efbf0c9e5864791a906630f8e43aaa9eac8"
+  },
+  {
+    "sha": "0770689278e7f34fc5e1f7690f1418c97177d6c5",
+    "message": "Delete plotly-universities-1.ipynb",
+    "author": "rl-utility-man",
+    "committer": "web-flow",
+    "date": "2025-06-03T17:28:23+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/0770689278e7f34fc5e1f7690f1418c97177d6c5"
+  },
+  {
+    "sha": "2e66fb08f7ef6f36ac044139f7467d788bce85c0",
+    "message": "add actual image generation step in test",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-06-03T14:51:03+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/2e66fb08f7ef6f36ac044139f7467d788bce85c0"
+  },
+  {
+    "sha": "bdf8f05e5b15b3d74c3a2e2710d5b1bc4b67ddd5",
+    "message": "format",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-06-02T20:30:31+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/bdf8f05e5b15b3d74c3a2e2710d5b1bc4b67ddd5"
+  },
+  {
+    "sha": "f0aba766c59dbb51a4ce802033e66361a77f3dcd",
+    "message": "improve pio.defaults test",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-06-02T20:17:06+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/f0aba766c59dbb51a4ce802033e66361a77f3dcd"
+  },
+  {
+    "sha": "6280578c15790fa36c7cdc87f0e2cea8be5d5de0",
+    "message": "docs: mention support for marimo notebooks in README\n\nmarimo notebooks make plotly figures reactive\nwith little effort, so it may be worth a mention.",
+    "author": "akshayka",
+    "committer": "akshayka",
+    "date": "2025-05-31T15:42:31+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/6280578c15790fa36c7cdc87f0e2cea8be5d5de0"
+  },
+  {
+    "sha": "6837831639e7d773c2d46e30c4bd0f1ed93d732c",
+    "message": "support setting plotly.js path",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-05-27T22:35:52+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/6837831639e7d773c2d46e30c4bd0f1ed93d732c"
+  },
+  {
+    "sha": "1d6d3bc99edef16b57c4bfc11c36f11608633f11",
+    "message": "Merge pull request #5205 from plotly/release-6.1.2\n\nVersion updates for v6.1.2",
+    "author": "emilykl",
+    "committer": "web-flow",
+    "date": "2025-05-27T20:17:55+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/1d6d3bc99edef16b57c4bfc11c36f11608633f11"
+  },
+  {
+    "sha": "3f5cbda2781fd9966711ebc6830c8f81f1b21b57",
+    "message": "version updates for v6.1.2",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-05-27T19:14:49+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/3f5cbda2781fd9966711ebc6830c8f81f1b21b57"
+  },
+  {
+    "sha": "6edfa8ae92e3ce321103634048942c68770536cf",
+    "message": "Merge pull request #5202 from plotly/update-kaleido-doc\n\nChange deprecation version",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-05-27T18:41:35+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/6edfa8ae92e3ce321103634048942c68770536cf"
+  },
+  {
+    "sha": "7bc7ce53fcdcb6a18541dfb7bce79382ba590a52",
+    "message": "Merge pull request #5199 from plotly/fix-5186-type-checking-renegerate-code\n\nFix 5186 type checking renegerate code",
+    "author": "gvwilson",
+    "committer": "web-flow",
+    "date": "2025-05-27T16:27:05+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/7bc7ce53fcdcb6a18541dfb7bce79382ba590a52"
+  },
+  {
+    "sha": "2611205e705bf07cd5d838e587f5fe6273f7761c",
+    "message": "feat: reformatting code with black",
+    "author": "gvwilson",
+    "committer": "gvwilson",
+    "date": "2025-05-27T16:10:09+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/2611205e705bf07cd5d838e587f5fe6273f7761c"
+  },
+  {
+    "sha": "305ab9b2b2095c2020a179e51ff2a4675c9a36d8",
+    "message": "change deprecation version",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-05-26T15:08:06+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/305ab9b2b2095c2020a179e51ff2a4675c9a36d8"
+  },
+  {
+    "sha": "44907a34d10fe8f9240a1b0fed413ade90ae8041",
+    "message": "feat: restore type checking support in generated code\n\n-   Restore code removed in #4978.\n-   Add `test_path.png` to `.gitignore`.\n-   Closes #5186.",
+    "author": "gvwilson",
+    "committer": "gvwilson",
+    "date": "2025-05-25T12:47:13+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/44907a34d10fe8f9240a1b0fed413ade90ae8041"
+  },
+  {
+    "sha": "86514e107d46f234ff051e1f38535c250a5a0491",
+    "message": "feat: restore type checking portion of code generation\n\n-   Restore code removed in #4978.\n-   (Partially) closes #5186.\n-   Remove unneeded imports of `sys`.",
+    "author": "gvwilson",
+    "committer": "gvwilson",
+    "date": "2025-05-22T18:47:17+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/86514e107d46f234ff051e1f38535c250a5a0491"
+  },
+  {
+    "sha": "4de735732d4c3164d5f900b7886f21cded64f845",
+    "message": "switched from hex codes to CSS colors",
+    "author": "rl-utility-man",
+    "committer": "web-flow",
+    "date": "2025-05-25T01:33:30+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/4de735732d4c3164d5f900b7886f21cded64f845"
+  },
+  {
+    "sha": "a5c3a86a7c68437b1a9f7bf28de22e075eed5ae7",
+    "message": "Merge pull request #5192 from plotly/fix-docstring\n\nChange docstring to not break on hyphens",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-05-22T13:31:09+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/a5c3a86a7c68437b1a9f7bf28de22e075eed5ae7"
+  },
+  {
+    "sha": "c044f1e32304c5ac8b7e0b7fd63fefd533824b52",
+    "message": "Merge pull request #5194 from plotly/release-6.1.1\n\nVersion bump for 6.1.1",
+    "author": "emilykl",
+    "committer": "web-flow",
+    "date": "2025-05-20T19:06:21+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/c044f1e32304c5ac8b7e0b7fd63fefd533824b52"
+  },
+  {
+    "sha": "17466877578987af9201a10afe3a354dd4217652",
+    "message": "update pyproject.toml and changelog for 6.1.1",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-05-20T18:52:15+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/17466877578987af9201a10afe3a354dd4217652"
+  },
+  {
+    "sha": "b7ee03dffa4f9f1293b2b2339210781ce4255f4f",
+    "message": "Merge pull request #5193 from plotly/fix-5187\n\nFix issue breaking `fig.write_image()`",
+    "author": "emilykl",
+    "committer": "web-flow",
+    "date": "2025-05-20T18:40:15+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/b7ee03dffa4f9f1293b2b2339210781ce4255f4f"
+  },
+  {
+    "sha": "6c257931c8a88a534a75a68b0ad571115244fb28",
+    "message": "add test to prevent regression",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-05-20T18:15:55+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/6c257931c8a88a534a75a68b0ad571115244fb28"
+  },
+  {
+    "sha": "7250704776c730b66e283e7dbe394d0254327b18",
+    "message": "fix indentation",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-05-20T17:44:13+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/7250704776c730b66e283e7dbe394d0254327b18"
+  },
+  {
+    "sha": "cb22826d74a5340762d6000974366f6fb2642bb3",
+    "message": "Change docstring to not break on hyphens",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-05-20T15:31:03+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/cb22826d74a5340762d6000974366f6fb2642bb3"
+  },
+  {
+    "sha": "c3b7ce1e9bcdeab225745d68ed6f760eb41598e3",
+    "message": "Apply suggestions from code review\n\nCo-authored-by: Liam Connors <connorsl@tcd.ie>",
+    "author": "rl-utility-man",
+    "committer": "web-flow",
+    "date": "2025-05-16T17:24:30+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/c3b7ce1e9bcdeab225745d68ed6f760eb41598e3"
+  },
+  {
+    "sha": "1b7efe20a77d4863199063ec96aad03c62e8cc29",
+    "message": "Merge branch 'patch-1' of github.com:haydenflinner/plotly.py into prevent-swallowing",
+    "author": "gvwilson",
+    "committer": "gvwilson",
+    "date": "2025-05-16T14:34:15+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/1b7efe20a77d4863199063ec96aad03c62e8cc29"
+  },
+  {
+    "sha": "a06de16e1da4202fa43205bda362506618f86a25",
+    "message": "Merge pull request #5150 from afeld/patch-3\n\nElaborate on difference between Plotly Express and Graph Objects functions",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-05-16T13:50:43+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/a06de16e1da4202fa43205bda362506618f86a25"
+  },
+  {
+    "sha": "64a440dc0f155ac2d4f90780005ccb94318e1dd6",
+    "message": "Merge branch 'doc-prod' into patch-3",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-05-15T22:08:58+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/64a440dc0f155ac2d4f90780005ccb94318e1dd6"
+  },
+  {
+    "sha": "1462f3f403006edb4044493a96b405e9a9ed0c0a",
+    "message": "Merge pull request #5185 from plotly/release-6.1.0\n\nversion bump 6.1.0",
+    "author": "emilykl",
+    "committer": "web-flow",
+    "date": "2025-05-15T14:22:22+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/1462f3f403006edb4044493a96b405e9a9ed0c0a"
+  },
+  {
+    "sha": "5af8a6c7bafe5918dd0bb92374d882fb45a2fb9b",
+    "message": "Update CHANGELOG.md",
+    "author": "emilykl",
+    "committer": "web-flow",
+    "date": "2025-05-15T13:59:32+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/5af8a6c7bafe5918dd0bb92374d882fb45a2fb9b"
+  },
+  {
+    "sha": "545efef4842e11817bfa8e8ca18273aef4c01320",
+    "message": "version bump 6.1.0",
+    "author": "emilykl",
+    "committer": "web-flow",
+    "date": "2025-05-15T13:56:47+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/545efef4842e11817bfa8e8ca18273aef4c01320"
+  },
+  {
+    "sha": "dcc607c1b34f4aebfbfbe23d37eefa363ebd12c6",
+    "message": "black",
+    "author": null,
+    "committer": null,
+    "date": "2025-05-12T21:46:32+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/dcc607c1b34f4aebfbfbe23d37eefa363ebd12c6"
+  },
+  {
+    "sha": "948bc382157402c3cdd0e8036726884444c9dad3",
+    "message": "black",
+    "author": null,
+    "committer": null,
+    "date": "2025-05-12T21:45:29+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/948bc382157402c3cdd0e8036726884444c9dad3"
+  },
+  {
+    "sha": "8f0ac4726aff7733c943ca7830a9ba4bac4cab1a",
+    "message": "Add test",
+    "author": null,
+    "committer": null,
+    "date": "2025-05-12T21:36:40+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/8f0ac4726aff7733c943ca7830a9ba4bac4cab1a"
+  },
+  {
+    "sha": "fd64e0012fb2d6c2531d01504b8ac31fa3e7166d",
+    "message": "Fix sharing of secondary y-axis",
+    "author": null,
+    "committer": null,
+    "date": "2025-05-12T20:12:56+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/fd64e0012fb2d6c2531d01504b8ac31fa3e7166d"
+  },
+  {
+    "sha": "34adb55282c1c4e5c086a1ec53a8ca8f300417c3",
+    "message": "Merge pull request #5177 from plotly/remove-kaleido-deprecation-warnings\n\nDisable Kaleido deprecation warnings",
+    "author": "emilykl",
+    "committer": "web-flow",
+    "date": "2025-05-12T19:04:08+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/34adb55282c1c4e5c086a1ec53a8ca8f300417c3"
+  },
+  {
+    "sha": "61bb76cf481815004c58e4d1e24e9e17437d92a0",
+    "message": "format",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-05-09T22:25:02+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/61bb76cf481815004c58e4d1e24e9e17437d92a0"
+  },
+  {
+    "sha": "467c1354bf77bfd28e7c6fd36604c1c29a4a1586",
+    "message": "update docstrings",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-05-09T22:17:28+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/467c1354bf77bfd28e7c6fd36604c1c29a4a1586"
+  },
+  {
+    "sha": "b91887b06173e7cc888d09fa0f969da44582e218",
+    "message": "disable kaleido and orca deprecation warnings",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-05-09T22:17:14+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/b91887b06173e7cc888d09fa0f969da44582e218"
+  },
+  {
+    "sha": "b12a4e26fef632100b96bbc172b2798ba1a8ace4",
+    "message": "replace rgb codes with CSS colors including plotly recommended colors",
+    "author": "rl-utility-man",
+    "committer": "web-flow",
+    "date": "2025-05-09T19:46:45+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/b12a4e26fef632100b96bbc172b2798ba1a8ace4"
+  },
+  {
+    "sha": "3185ed3791d205ccb1b7cee14d7347381c9ec333",
+    "message": "Calculate hash in tests dynamically to avoid future breakage",
+    "author": "ddworken",
+    "committer": "ddworken",
+    "date": "2025-05-09T18:48:27+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/3185ed3791d205ccb1b7cee14d7347381c9ec333"
+  },
+  {
+    "sha": "058eed2ce45008d7d247fb19af4d16302a67d040",
+    "message": "Merge pull request #5171 from plotly/updates-for-main\n\nMerge recent docs changes back to main",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-05-08T23:19:49+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/058eed2ce45008d7d247fb19af4d16302a67d040"
+  },
+  {
+    "sha": "04203fab4f7b52f13d28386fa412e265de80a671",
+    "message": "Merge branch 'updates-for-main' of https://github.com/plotly/plotly.py into updates-for-main",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-05-07T20:48:23+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/04203fab4f7b52f13d28386fa412e265de80a671"
+  },
+  {
+    "sha": "36110464c1ab40242f582dc4f0c429f48b4ae355",
+    "message": "Update supported-colors.md",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-05-07T20:48:18+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/36110464c1ab40242f582dc4f0c429f48b4ae355"
+  },
+  {
+    "sha": "0e20fff45b96ab862a9a90f77d786841c5c1e9ef",
+    "message": "Merge branch 'main' into updates-for-main",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-05-07T20:40:18+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/0e20fff45b96ab862a9a90f77d786841c5c1e9ef"
+  },
+  {
+    "sha": "f70d8bf59b492da13c9b7cbf7201ed0f7cf9893a",
+    "message": "Merge pull request #5111 from plotly/kaleido-docs-updates\n\nKaleido docs updates for v1",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-05-07T20:04:15+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/f70d8bf59b492da13c9b7cbf7201ed0f7cf9893a"
+  },
+  {
+    "sha": "0026a091319a822d6ecbbc24a322e70ec7d02ee3",
+    "message": "Merge pull request #5170 from plotly/LiamConnors-patch-3\n\nFix incorrect link",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-05-07T18:40:56+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/0026a091319a822d6ecbbc24a322e70ec7d02ee3"
+  },
+  {
+    "sha": "e6d859ae7878fd715f6f6607ffcc2d7a63ee2f5f",
+    "message": "Fix incorrect link",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-05-07T18:22:02+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/e6d859ae7878fd715f6f6607ffcc2d7a63ee2f5f"
+  },
+  {
+    "sha": "d3ba372d9f45181aacd917538ef8c611050e70b8",
+    "message": "Merge branch 'main' into kaleido-docs-updates",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-05-06T20:29:01+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/d3ba372d9f45181aacd917538ef8c611050e70b8"
+  },
+  {
+    "sha": "815d975f58df2c94988b28a0f54a3c9ef4dfbdd8",
+    "message": "Merge pull request #5164 from plotly/docstring-updates\n\nKaleido doc string updates",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-05-06T20:28:46+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/815d975f58df2c94988b28a0f54a3c9ef4dfbdd8"
+  },
+  {
+    "sha": "2f66bf107744d089987c50eba709792ff1b139be",
+    "message": "Update plotly/io/_kaleido.py\n\nCo-authored-by: Emily KL <4672118+emilykl@users.noreply.github.com>",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-05-06T19:51:48+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/2f66bf107744d089987c50eba709792ff1b139be"
+  },
+  {
+    "sha": "5469864eafbaa73eff467ba732e3a949ae589807",
+    "message": "maintain collision avoidance while arranging points in c-curves",
+    "author": "rl-utility-man",
+    "committer": "web-flow",
+    "date": "2025-05-04T03:25:20+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/5469864eafbaa73eff467ba732e3a949ae589807"
+  },
+  {
+    "sha": "1e4d6b947d5787e7f514573f2d6b3018fdef2b28",
+    "message": "replaced a work around with a bug fix.",
+    "author": "rl-utility-man",
+    "committer": "web-flow",
+    "date": "2025-05-03T00:06:12+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/1e4d6b947d5787e7f514573f2d6b3018fdef2b28"
+  },
+  {
+    "sha": "3aa6d25e0e03d424193be4a0ac1229d53d47632b",
+    "message": "Revert .gitignore changes\n\nRemoved the claude settings entry from .gitignore\n\n🤖 Generated with [Claude Code](https://claude.ai/code)\n\nCo-Authored-By: Claude <noreply@anthropic.com>",
+    "author": "ddworken",
+    "committer": "ddworken",
+    "date": "2025-05-02T20:39:53+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/3aa6d25e0e03d424193be4a0ac1229d53d47632b"
+  },
+  {
+    "sha": "ed01db99d07bbf59dc5c79ab25b1d5a34e08bf3f",
+    "message": "Merge branch 'main' into add-sri-hash-to-cdn",
+    "author": "ddworken",
+    "committer": "web-flow",
+    "date": "2025-05-02T20:38:40+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/ed01db99d07bbf59dc5c79ab25b1d5a34e08bf3f"
+  },
+  {
+    "sha": "87a4e8f1d7523d42c695adb8dc67687b099ccea9",
+    "message": "Apply formatting fixes from linter\n\n- Fix formatting in test_html.py\n- Fix formatting in test_offline.py\n- Fix formatting in _html.py\n\n🤖 Generated with [Claude Code](https://claude.ai/code)\n\nCo-Authored-By: Claude <noreply@anthropic.com>",
+    "author": "ddworken",
+    "committer": "ddworken",
+    "date": "2025-05-02T20:26:15+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/87a4e8f1d7523d42c695adb8dc67687b099ccea9"
+  },
+  {
+    "sha": "912733dc5911d3dbf1fbdaaab9b7e0661af5cedf",
+    "message": "Fix whitespace issue in test_renderers.py\n\nAdjust whitespace after script tag to match actual output and fix CI failures.\n\n🤖 Generated with [Claude Code](https://claude.ai/code)\n\nCo-Authored-By: Claude <noreply@anthropic.com>",
+    "author": "ddworken",
+    "committer": "ddworken",
+    "date": "2025-05-02T20:18:34+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/912733dc5911d3dbf1fbdaaab9b7e0661af5cedf"
+  },
+  {
+    "sha": "e4aadf2648dfd50860a94a37c17d097fbe4cdf7c",
+    "message": "Fix CI test in test_renderers.py to include integrity and crossorigin attributes\n\nUpdate test template to match actual output which now includes SRI integrity\nattribute and crossorigin attribute for CDN script tags.\n\n🤖 Generated with [Claude Code](https://claude.ai/code)\n\nCo-Authored-By: Claude <noreply@anthropic.com>",
+    "author": "ddworken",
+    "committer": "ddworken",
+    "date": "2025-05-02T20:09:15+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/e4aadf2648dfd50860a94a37c17d097fbe4cdf7c"
+  },
+  {
+    "sha": "0c9e4dfb26ed3cb66cb3dd63903980d02b830925",
+    "message": "Add CHANGELOG entry for SRI hash support",
+    "author": "ddworken",
+    "committer": "ddworken",
+    "date": "2025-05-02T19:48:33+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/0c9e4dfb26ed3cb66cb3dd63903980d02b830925"
+  },
+  {
+    "sha": "196527908749d553d8f03b08b107d14f0470a1df",
+    "message": "Merge pull request #5161 from plotly/release-6.1.0rc0\n\nRelease 6.1.0rc0",
+    "author": "emilykl",
+    "committer": "web-flow",
+    "date": "2025-05-02T19:10:41+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/196527908749d553d8f03b08b107d14f0470a1df"
+  },
+  {
+    "sha": "d0d449e45110c030269269c62895836e92982c94",
+    "message": "Add SRI (Subresource Integrity) hash to CDN script tags\n\nWhen include_plotlyjs='cdn', the generated HTML now includes an integrity\nattribute with a SHA256 hash of the bundled plotly.js content. This provides\nenhanced security by ensuring the browser verifies the integrity of the\nCDN-served file.\n\n- Added _generate_sri_hash() function to create SHA256 hashes\n- Modified CDN script tag generation to include integrity and crossorigin attributes\n- Added comprehensive tests to verify SRI functionality\n- Updated existing tests to account for new script tag format",
+    "author": "ddworken",
+    "committer": "ddworken",
+    "date": "2025-05-02T18:27:03+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/d0d449e45110c030269269c62895836e92982c94"
+  },
+  {
+    "sha": "70984fba203296d9fd5066629931e8a37ce68bcc",
+    "message": "Update _kaleido.py",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-05-02T15:24:50+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/70984fba203296d9fd5066629931e8a37ce68bcc"
+  },
+  {
+    "sha": "9be1a49c88064aeda557d3e8ee6990970a4482db",
+    "message": "Update static-image-generation-migration.md",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-05-01T19:53:40+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/9be1a49c88064aeda557d3e8ee6990970a4482db"
+  },
+  {
+    "sha": "2cc67f338cfd011f41d85b62c6e2f3004b145dcf",
+    "message": "Update getting-started.md",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-05-01T19:13:08+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/2cc67f338cfd011f41d85b62c6e2f3004b145dcf"
+  },
+  {
+    "sha": "ba8ab3920759830b862d4f1de53c3101fd356f3b",
+    "message": "Update static-image-export.md",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-05-01T19:11:27+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/ba8ab3920759830b862d4f1de53c3101fd356f3b"
+  },
+  {
+    "sha": "b8253c41420cf01c181a1323d8cce753b8f429ad",
+    "message": "Update static-image-generation-migration.md",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-05-01T19:09:53+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/b8253c41420cf01c181a1323d8cce753b8f429ad"
+  },
+  {
+    "sha": "8e623394094318ddcc7ee32c9934058fb4080ec6",
+    "message": "Update static-image-export.md",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-05-01T19:06:07+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/8e623394094318ddcc7ee32c9934058fb4080ec6"
+  },
+  {
+    "sha": "a27e2a94ea38988665f8e9e5b0232b66608bf6f2",
+    "message": "Update static-image-export.md",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-05-01T18:18:48+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/a27e2a94ea38988665f8e9e5b0232b66608bf6f2"
+  },
+  {
+    "sha": "78313f0a858e83bfe352f2e56ed704da49085702",
+    "message": "version updates for 6.1.0rc0",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-04-30T22:26:56+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/78313f0a858e83bfe352f2e56ed704da49085702"
+  },
+  {
+    "sha": "4b5d9439dbe364ba9764cb5712d16059443ed2ef",
+    "message": "change references to 'master' branch to 'main'",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-04-30T22:26:36+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/4b5d9439dbe364ba9764cb5712d16059443ed2ef"
+  },
+  {
+    "sha": "41d72f03ef0be1eb4de1d4c548a04d8fc56c8e53",
+    "message": "Update doc/python/static-image-export.md\n\nCo-authored-by: Emily KL <4672118+emilykl@users.noreply.github.com>",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-04-30T19:57:01+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/41d72f03ef0be1eb4de1d4c548a04d8fc56c8e53"
+  },
+  {
+    "sha": "ff6206688c899306989b480e6b4e70e7a9c4dc28",
+    "message": "Update doc/python/static-image-export.md\n\nCo-authored-by: Emily KL <4672118+emilykl@users.noreply.github.com>",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-04-30T19:49:50+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/ff6206688c899306989b480e6b4e70e7a9c4dc28"
+  },
+  {
+    "sha": "0284d5ebe51410798be38a5739bf95552d711493",
+    "message": "Update doc/python/static-image-export.md\n\nCo-authored-by: Emily KL <4672118+emilykl@users.noreply.github.com>",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-04-30T19:48:46+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/0284d5ebe51410798be38a5739bf95552d711493"
+  },
+  {
+    "sha": "9fb73a17531f8f290a6bc7e92a4af1594b340bf3",
+    "message": "Update doc/python/static-image-generation-migration.md\n\nCo-authored-by: Emily KL <4672118+emilykl@users.noreply.github.com>",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-04-30T19:48:22+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/9fb73a17531f8f290a6bc7e92a4af1594b340bf3"
+  },
+  {
+    "sha": "e753b7b4120265e7485829b79ed9f1e8a0983cd3",
+    "message": "Update doc/python/static-image-generation-migration.md\n\nCo-authored-by: Emily KL <4672118+emilykl@users.noreply.github.com>",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-04-30T19:48:09+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/e753b7b4120265e7485829b79ed9f1e8a0983cd3"
+  },
+  {
+    "sha": "b42185e07af17c4c2088c4b8f0336d6eeca0087d",
+    "message": "Update doc/python/static-image-generation-migration.md\n\nCo-authored-by: Emily KL <4672118+emilykl@users.noreply.github.com>",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-04-30T19:44:18+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/b42185e07af17c4c2088c4b8f0336d6eeca0087d"
+  },
+  {
+    "sha": "2eeac47d9a0037021be394eac72ed4105529d4a9",
+    "message": "Update doc/python/static-image-export.md\n\nCo-authored-by: Emily KL <4672118+emilykl@users.noreply.github.com>",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-04-30T19:43:28+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/2eeac47d9a0037021be394eac72ed4105529d4a9"
+  },
+  {
+    "sha": "63229fc1ca718ea32c93496a75f1d6667f561d8f",
+    "message": "Update doc/python/static-image-export.md\n\nCo-authored-by: Emily KL <4672118+emilykl@users.noreply.github.com>",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-04-30T19:42:31+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/63229fc1ca718ea32c93496a75f1d6667f561d8f"
+  },
+  {
+    "sha": "fc13f1d8fd9edc712f374c204cea1a2a5b1d5b89",
+    "message": "Update doc/python/static-image-generation-migration.md\n\nCo-authored-by: Emily KL <4672118+emilykl@users.noreply.github.com>",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-04-30T19:42:14+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/fc13f1d8fd9edc712f374c204cea1a2a5b1d5b89"
+  },
+  {
+    "sha": "8a8b052ec9775d4774266c0a121cf97f174ea479",
+    "message": "Update doc/python/static-image-export.md\n\nCo-authored-by: Emily KL <4672118+emilykl@users.noreply.github.com>",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-04-30T19:39:34+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/8a8b052ec9775d4774266c0a121cf97f174ea479"
+  },
+  {
+    "sha": "b9816bd6370adb10442ed0d30c9665731e3defc1",
+    "message": "Merge branch 'kaleido-docs-updates' of https://github.com/plotly/plotly.py into kaleido-docs-updates",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-04-30T19:36:44+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/b9816bd6370adb10442ed0d30c9665731e3defc1"
+  },
+  {
+    "sha": "551eaa68db5a6a66cd674eceaac20b8adec884f5",
+    "message": "update install commands",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-04-30T19:35:39+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/551eaa68db5a6a66cd674eceaac20b8adec884f5"
+  },
+  {
+    "sha": "9f9262bdc6cd55958a94a501581d8741d1a0d204",
+    "message": "Update doc/python/static-image-generation-migration.md",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-04-30T19:31:47+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/9f9262bdc6cd55958a94a501581d8741d1a0d204"
+  },
+  {
+    "sha": "a2697d573de97334681cac5c665c9b767fbbb1bc",
+    "message": "Merge pull request #5160 from plotly/update-kaleido-version-rc13\n\nBump kaleido version to rc13 in pyproject.toml and CI",
+    "author": "emilykl",
+    "committer": "web-flow",
+    "date": "2025-04-30T19:01:08+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/a2697d573de97334681cac5c665c9b767fbbb1bc"
+  },
+  {
+    "sha": "3182d49b6a4b135d77e7d9e691a555383fff358e",
+    "message": "Merge pull request #5159 from plotly/update-symbols\n\nUpdate symbols section",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-04-30T17:56:24+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/3182d49b6a4b135d77e7d9e691a555383fff358e"
+  },
+  {
+    "sha": "753f2fc77a6816675e5c1fcf5d07cd4eeb0ffaf5",
+    "message": "bump kaleido version to rc13 in pyproject.toml and CI",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-04-30T17:53:38+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/753f2fc77a6816675e5c1fcf5d07cd4eeb0ffaf5"
+  },
+  {
+    "sha": "e5acbd90938feca1e5d39bb084be98f2211a8870",
+    "message": "Update tile-scatter-maps.md",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-04-30T16:41:31+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/e5acbd90938feca1e5d39bb084be98f2211a8870"
+  },
+  {
+    "sha": "7cafb628c6339be4bec16cebf191f0e44efaebb8",
+    "message": "tweaking of Plotly Express vs. Graph Objects wording\n\nCo-authored-by: Emily KL <4672118+emilykl@users.noreply.github.com>",
+    "author": "afeld",
+    "committer": "web-flow",
+    "date": "2025-04-30T02:21:53+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/7cafb628c6339be4bec16cebf191f0e44efaebb8"
+  },
+  {
+    "sha": "28217764147c7bde56cc110e3242bd0adbd02b8d",
+    "message": "Merge branch 'main' into kaleido-docs-updates",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-04-29T20:49:02+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/28217764147c7bde56cc110e3242bd0adbd02b8d"
+  },
+  {
+    "sha": "077a3563d6d98e0380f5c09b17e2a90c4206b5a1",
+    "message": "Add note on browsers",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-04-29T20:31:18+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/077a3563d6d98e0380f5c09b17e2a90c4206b5a1"
+  },
+  {
+    "sha": "fded494bd078112dae3d9ae3e423d134227191e5",
+    "message": "Merge branch 'kaleido-docs-updates' of https://github.com/plotly/plotly.py into kaleido-docs-updates",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-04-29T19:39:09+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/fded494bd078112dae3d9ae3e423d134227191e5"
+  },
+  {
+    "sha": "7702233078f4d5bc6b546bf8bc56bc039b497015",
+    "message": "Merge pull request #5062 from plotly/upgrade-kaleido\n\nSupport Kaleido v1 in Plotly.py",
+    "author": "emilykl",
+    "committer": "web-flow",
+    "date": "2025-04-29T19:18:54+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/7702233078f4d5bc6b546bf8bc56bc039b497015"
+  },
+  {
+    "sha": "0c1b1c11ed4777e2596456dde79e465a77e21ec4",
+    "message": "format",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-04-29T15:23:51+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/0c1b1c11ed4777e2596456dde79e465a77e21ec4"
+  },
+  {
+    "sha": "0413341047c171eb8364a3ee277f783ae4d8119c",
+    "message": "format",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-04-29T15:14:22+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/0413341047c171eb8364a3ee277f783ae4d8119c"
+  },
+  {
+    "sha": "651eafda7a53ded83fadf089918a93efff131929",
+    "message": "print exe path after installing Chrome",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-04-29T15:00:51+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/651eafda7a53ded83fadf089918a93efff131929"
+  },
+  {
+    "sha": "0799bf564a88587f63edecdd333a3272b3f3ba41",
+    "message": "merge main",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-04-28T21:57:53+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/0799bf564a88587f63edecdd333a3272b3f3ba41"
+  },
+  {
+    "sha": "9b09504bc7265d1c90c69c44089341bf692746ee",
+    "message": "Merge branch 'main' into kaleido-docs-updates",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-04-28T21:56:04+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/9b09504bc7265d1c90c69c44089341bf692746ee"
+  },
+  {
+    "sha": "691fce657506fbe961216f3a41af6e08019a648f",
+    "message": "format",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-04-28T21:55:28+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/691fce657506fbe961216f3a41af6e08019a648f"
+  },
+  {
+    "sha": "2b45f479dfb627e87c05c87335c033856e7fddd0",
+    "message": "add --path argument for plotly_get_chrome command",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-04-28T21:50:49+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/2b45f479dfb627e87c05c87335c033856e7fddd0"
+  },
+  {
+    "sha": "564aa51228859ce1d8493a387c7c43ba1da8751c",
+    "message": "clean up deprecation messages, fix bug with passing mathjax",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-04-28T20:52:08+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/564aa51228859ce1d8493a387c7c43ba1da8751c"
+  },
+  {
+    "sha": "ab3fbbd04faebe398bf6b88ff1f75057a377c653",
+    "message": "Merge pull request #5154 from plotly/fix-script-tag\n\nFix script tag for notebook renderers",
+    "author": "marthacryan",
+    "committer": "web-flow",
+    "date": "2025-04-25T23:50:02+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/ab3fbbd04faebe398bf6b88ff1f75057a377c653"
+  },
+  {
+    "sha": "e1725dd06c103bced4ecbfa6a0922069e319e3ea",
+    "message": "Fix script tag for notebook renderers",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-25T21:02:15+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/e1725dd06c103bced4ecbfa6a0922069e319e3ea"
+  },
+  {
+    "sha": "aca1620fa8decd6cf4fae0b4e4669078cec11d53",
+    "message": "update kaleido rc version for tests",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-04-24T20:45:56+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/aca1620fa8decd6cf4fae0b4e4669078cec11d53"
+  },
+  {
+    "sha": "f736f4cf5842326b41641d0cbe2b40403264a03f",
+    "message": "remove 'import choreographer' and fix SyntaxWarning",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-04-24T20:43:44+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/f736f4cf5842326b41641d0cbe2b40403264a03f"
+  },
+  {
+    "sha": "96bb17a4f43ff0ce3d824717d9a128898cd6ef37",
+    "message": "fix a few bugs with setting topojson default",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-04-24T20:17:37+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/96bb17a4f43ff0ce3d824717d9a128898cd6ef37"
+  },
+  {
+    "sha": "30cc77826c0be7ea831cb12d7f4af270f7edcc28",
+    "message": "Update doc/python/static-image-generation-migration.md",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-04-23T15:01:53+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/30cc77826c0be7ea831cb12d7f4af270f7edcc28"
+  },
+  {
+    "sha": "6ba54f3eb4fa21bc79735ba0da73f0755a3662a8",
+    "message": "Update static-image-export.md",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-04-23T14:54:39+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/6ba54f3eb4fa21bc79735ba0da73f0755a3662a8"
+  },
+  {
+    "sha": "84c7f4a476f03217071025a1504764fb53891445",
+    "message": "Elaborate on difference between Plotly Express and Graph Objects functions",
+    "author": "afeld",
+    "committer": "afeld",
+    "date": "2025-04-22T15:38:14+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/84c7f4a476f03217071025a1504764fb53891445"
+  },
+  {
+    "sha": "627c0e94706a02ff19247c19f6fdf8baf8c7ff11",
+    "message": "Merge pull request #5147 from plotly/fix-test-pypi-release\n\nAdd back key for release github actions",
+    "author": "marthacryan",
+    "committer": "web-flow",
+    "date": "2025-04-22T14:27:42+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/627c0e94706a02ff19247c19f6fdf8baf8c7ff11"
+  },
+  {
+    "sha": "9c859a527724005e9659d1e669202d5c9dc07696",
+    "message": "Merge pull request #5148 from rl-utility-man/patch-12\n\nApplying changes that #4994 made to \"main\" to \"doc-prod\"",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-04-22T13:57:50+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/9c859a527724005e9659d1e669202d5c9dc07696"
+  },
+  {
+    "sha": "15b758055fbce230628e74120a0847cccc4f26d1",
+    "message": "collision avoidance",
+    "author": "rl-utility-man",
+    "committer": "web-flow",
+    "date": "2025-04-21T04:25:55+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/15b758055fbce230628e74120a0847cccc4f26d1"
+  },
+  {
+    "sha": "e563804f06e89aa9a62ecf615e68313ce62954c0",
+    "message": "ending with fig.show()",
+    "author": "rl-utility-man",
+    "committer": "web-flow",
+    "date": "2025-04-20T03:26:05+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/e563804f06e89aa9a62ecf615e68313ce62954c0"
+  },
+  {
+    "sha": "9fa8326d7725e1835249ed6fec9c441ae9c66083",
+    "message": "add swarm plot to the scatter documentation\n\nThis is inspired by #5087",
+    "author": "rl-utility-man",
+    "committer": "web-flow",
+    "date": "2025-04-20T03:21:19+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/9fa8326d7725e1835249ed6fec9c441ae9c66083"
+  },
+  {
+    "sha": "5a9b1fb256890e837c241c52ff1cd88c9d2108b3",
+    "message": "Applying changes that #4994 made to \"main\" to \"doc-prod\"",
+    "author": "rl-utility-man",
+    "committer": "web-flow",
+    "date": "2025-04-18T18:26:23+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/5a9b1fb256890e837c241c52ff1cd88c9d2108b3"
+  },
+  {
+    "sha": "9b7e69c3e4a064e24d270fa66f2751abe914dd6a",
+    "message": "Add back key for release github actions",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-17T19:24:30+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/9b7e69c3e4a064e24d270fa66f2751abe914dd6a"
+  },
+  {
+    "sha": "549b457e9a49c37b281b59ac851bda39fa266a8e",
+    "message": "Merge pull request #5146 from plotly/fix-test-pypi-release\n\nFix test pypi release",
+    "author": "marthacryan",
+    "committer": "web-flow",
+    "date": "2025-04-17T14:28:29+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/549b457e9a49c37b281b59ac851bda39fa266a8e"
+  },
+  {
+    "sha": "fada8e8864cf06e6fd7985a415f6d6ce8c04648b",
+    "message": "Fix test pypi release",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-17T14:15:58+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/fada8e8864cf06e6fd7985a415f6d6ce8c04648b"
+  },
+  {
+    "sha": "88fcb7db251076ea0c46d96a790f7f2485acc3ba",
+    "message": "Merge pull request #4994 from SimaRaha/patch-2\n\nadding a diverging bar example to the horizontal bar documentation",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-04-17T14:00:30+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/88fcb7db251076ea0c46d96a790f7f2485acc3ba"
+  },
+  {
+    "sha": "529771d1da44578ccb754fca48d0243847cd6892",
+    "message": "Merge pull request #4978 from plotly/codegen2\n\nfeat: modifying code generation to reduce bundle size",
+    "author": "gvwilson",
+    "committer": "web-flow",
+    "date": "2025-04-17T13:54:22+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/529771d1da44578ccb754fca48d0243847cd6892"
+  },
+  {
+    "sha": "db82ee4cc0adcff688ccf33c2fb425d6b08ae79e",
+    "message": "fix: satisfying black formatting",
+    "author": "gvwilson",
+    "committer": "gvwilson",
+    "date": "2025-04-17T13:48:59+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/db82ee4cc0adcff688ccf33c2fb425d6b08ae79e"
+  },
+  {
+    "sha": "a7f581061a40aca4bb09d676b8caa8edbad5831b",
+    "message": "feat: rebuilding after merging main",
+    "author": "gvwilson",
+    "committer": "gvwilson",
+    "date": "2025-04-17T13:14:01+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/a7f581061a40aca4bb09d676b8caa8edbad5831b"
+  },
+  {
+    "sha": "0fc297ebcdf721ac97f08d312aa0bcc064cd1c9d",
+    "message": "Merge branch 'main' into codegen2",
+    "author": "gvwilson",
+    "committer": "gvwilson",
+    "date": "2025-04-17T13:03:27+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/0fc297ebcdf721ac97f08d312aa0bcc064cd1c9d"
+  },
+  {
+    "sha": "97c418fb1b5b8dba6b54d4cd5644cc6972f9eb90",
+    "message": "feat: adding https://plotly.com/python/css-colors/ URL for colors.",
+    "author": "gvwilson",
+    "committer": "gvwilson",
+    "date": "2025-04-16T17:54:16+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/97c418fb1b5b8dba6b54d4cd5644cc6972f9eb90"
+  },
+  {
+    "sha": "80d473edabe370b11860739599cd56b8639d388c",
+    "message": "Merge pull request #5137 from plotly/add-colors\n\nAdd supported CSS colors page",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-04-16T16:09:35+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/80d473edabe370b11860739599cd56b8639d388c"
+  },
+  {
+    "sha": "4dded6cf462aa6565f5cf9697de5e46bdb8aa63a",
+    "message": "Merge pull request #5096 from plotly/notebook-connected-default\n\nAdd back the mime renderer JL extension",
+    "author": "marthacryan",
+    "committer": "web-flow",
+    "date": "2025-04-16T15:44:31+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/4dded6cf462aa6565f5cf9697de5e46bdb8aa63a"
+  },
+  {
+    "sha": "60735fe4fd85280beb93821b18af023f1be4d2be",
+    "message": "Update build files",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-15T20:35:30+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/60735fe4fd85280beb93821b18af023f1be4d2be"
+  },
+  {
+    "sha": "3ac4224799173dcbbdd1bbfc0ee3ee5f6a2f5168",
+    "message": "Update version to match plotly.py version",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-15T20:04:25+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/3ac4224799173dcbbdd1bbfc0ee3ee5f6a2f5168"
+  },
+  {
+    "sha": "8f3227e73128079376252aa95a6a72508edbf8c2",
+    "message": "remove extraneous persist_credentials flag",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-15T19:12:14+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/8f3227e73128079376252aa95a6a72508edbf8c2"
+  },
+  {
+    "sha": "ce867a1a224e05c7097ca03bd9f4735cce66d80e",
+    "message": "Update node version in github actions",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-15T19:11:42+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/ce867a1a224e05c7097ca03bd9f4735cce66d80e"
+  },
+  {
+    "sha": "35506f34898e21b26aac361ab9cdaf023682476f",
+    "message": "remove check for changes in js folder to avoid missing CI failures",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-15T19:10:30+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/35506f34898e21b26aac361ab9cdaf023682476f"
+  },
+  {
+    "sha": "a4b0c42b81d16dbd404b0696010f448e05738efd",
+    "message": "Merge pull request #5144 from plotly/js-contributing-md-updates\n\nUpdate CONTRIBUTING.md",
+    "author": "marthacryan",
+    "committer": "web-flow",
+    "date": "2025-04-15T19:06:19+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/a4b0c42b81d16dbd404b0696010f448e05738efd"
+  },
+  {
+    "sha": "15ea2d75cafccd681ef6415d4729ac8e5aac25b1",
+    "message": "Update .github/workflows/check-js-build.yml\n\nCo-authored-by: Emily KL <4672118+emilykl@users.noreply.github.com>",
+    "author": "marthacryan",
+    "committer": "web-flow",
+    "date": "2025-04-15T19:04:33+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/15ea2d75cafccd681ef6415d4729ac8e5aac25b1"
+  },
+  {
+    "sha": "2e9a2964b64f12ff571018d8f81a31cb9ee3d89d",
+    "message": "Update CONTRIBUTING.md",
+    "author": "emilykl",
+    "committer": "web-flow",
+    "date": "2025-04-15T18:57:38+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/2e9a2964b64f12ff571018d8f81a31cb9ee3d89d"
+  },
+  {
+    "sha": "5baedf30e8a52cf89866d03121c6e47f338632a6",
+    "message": "Update name of CI step",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-15T18:18:38+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/5baedf30e8a52cf89866d03121c6e47f338632a6"
+  },
+  {
+    "sha": "f3a4278bbea0ffada4eaa9d6462525ee742feea2",
+    "message": "Update logic for deciding whether js has changed",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-15T18:11:53+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/f3a4278bbea0ffada4eaa9d6462525ee742feea2"
+  },
+  {
+    "sha": "9e097ecee9811fd5bfeeda6614b2c66b9b915ac5",
+    "message": "Update CONTRIBUTING.md\n\nCo-authored-by: Emily KL <4672118+emilykl@users.noreply.github.com>",
+    "author": "marthacryan",
+    "committer": "web-flow",
+    "date": "2025-04-15T18:11:06+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/9e097ecee9811fd5bfeeda6614b2c66b9b915ac5"
+  },
+  {
+    "sha": "2dbb09c8a7993b67829e202f737e3ee8928d0b00",
+    "message": "Remove extraneous or true",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-15T17:42:45+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/2dbb09c8a7993b67829e202f737e3ee8928d0b00"
+  },
+  {
+    "sha": "48c510ca020fbb8b5c50578280f087566044552a",
+    "message": "Add back npm build to full release build",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-15T17:39:46+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/48c510ca020fbb8b5c50578280f087566044552a"
+  },
+  {
+    "sha": "ce161d90bedc856e83b43170b05b8f09a5970cd4",
+    "message": "Update CONTRIBUTING.md",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-15T17:35:34+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/ce161d90bedc856e83b43170b05b8f09a5970cd4"
+  },
+  {
+    "sha": "d10fd16180632ebbd649082fc5177b01f7d40db4",
+    "message": "Update labextension source",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-15T17:11:03+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/d10fd16180632ebbd649082fc5177b01f7d40db4"
+  },
+  {
+    "sha": "d7157f602e396aad4f5548fbab798ad6df845bb9",
+    "message": "Fix artifact upload",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-15T17:06:12+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/d7157f602e396aad4f5548fbab798ad6df845bb9"
+  },
+  {
+    "sha": "4fdca555c8f14b42bd6220df65cfc844bcecaaea",
+    "message": "Dummy js commit",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-15T17:00:52+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/4fdca555c8f14b42bd6220df65cfc844bcecaaea"
+  },
+  {
+    "sha": "585cf4a174f1201ee2624267961fc169b9d47180",
+    "message": "fix syntax error",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-15T16:59:46+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/585cf4a174f1201ee2624267961fc169b9d47180"
+  },
+  {
+    "sha": "cd26c8fdffb990a6741d69a562dc7ddb5acb0fa8",
+    "message": "Use github actions instead of circleci for checking js build files",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-15T16:54:15+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/cd26c8fdffb990a6741d69a562dc7ddb5acb0fa8"
+  },
+  {
+    "sha": "c99073627719ddc818fe01c2d223f451dfa02f53",
+    "message": "format",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-04-15T16:15:43+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/c99073627719ddc818fe01c2d223f451dfa02f53"
+  },
+  {
+    "sha": "53d486a843eddf70f518ec3fde9c9e6c0043885d",
+    "message": "add mathjax and topojson config options",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-04-15T15:16:10+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/53d486a843eddf70f518ec3fde9c9e6c0043885d"
+  },
+  {
+    "sha": "f9188351f4a1a544ca21963af563a9deb1ac9bd5",
+    "message": "Dummy commit to check CI",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-14T22:25:47+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/f9188351f4a1a544ca21963af563a9deb1ac9bd5"
+  },
+  {
+    "sha": "ce27281c2711931891d814f3f44dcf1484e04881",
+    "message": "Add artifact upload when ci finds differences between build and src",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-14T22:25:28+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/ce27281c2711931891d814f3f44dcf1484e04881"
+  },
+  {
+    "sha": "f7df6a8c1641e4c1632bfeca8bfa395efd37173b",
+    "message": "update diff method",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-14T21:15:46+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/f7df6a8c1641e4c1632bfeca8bfa395efd37173b"
+  },
+  {
+    "sha": "720ada58fb71bf59fa85d5d7a7680f229abe0c29",
+    "message": "add and fix type hints",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-04-14T21:11:13+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/720ada58fb71bf59fa85d5d7a7680f229abe0c29"
+  },
+  {
+    "sha": "a56c55a0a2537c4c1da04114d70f3ce536bfe35c",
+    "message": "update diff method",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-14T21:07:03+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/a56c55a0a2537c4c1da04114d70f3ce536bfe35c"
+  },
+  {
+    "sha": "ab922bf53145ac22f67487b6c97a02a66dfc0766",
+    "message": "Add debugging print statements",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-14T20:56:33+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/ab922bf53145ac22f67487b6c97a02a66dfc0766"
+  },
+  {
+    "sha": "b9e5f7ad7309020fced366436215a6c381bcc298",
+    "message": "Merge branch 'main' into upgrade-kaleido",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-04-14T20:49:59+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/b9e5f7ad7309020fced366436215a6c381bcc298"
+  },
+  {
+    "sha": "e26d9daa6a0b6800a8f75904d2b8caa807b4ab59",
+    "message": "Update ignore pattern",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-14T20:42:13+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/e26d9daa6a0b6800a8f75904d2b8caa807b4ab59"
+  },
+  {
+    "sha": "ad5703104928a2f4de6c7a7da04f4f01406591f9",
+    "message": "update kaleido tests",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-04-14T20:39:13+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/ad5703104928a2f4de6c7a7da04f4f01406591f9"
+  },
+  {
+    "sha": "aac9c203d5172b9f88c8c2ef0d63a7dbccd8d3cf",
+    "message": "refactor write_images() to use kaleido.write_fig_from_object_sync()",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-04-14T20:38:08+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/aac9c203d5172b9f88c8c2ef0d63a7dbccd8d3cf"
+  },
+  {
+    "sha": "0df9265887906f8ee04a0a1e1818acc0774813b9",
+    "message": "Add special handling for package.json",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-14T20:37:07+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/0df9265887906f8ee04a0a1e1818acc0774813b9"
+  },
+  {
+    "sha": "024325ead18ee19f956c66e1579f3077e87db280",
+    "message": "Add debugging statements to the diff checker",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-14T20:20:10+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/024325ead18ee19f956c66e1579f3077e87db280"
+  },
+  {
+    "sha": "daac60edca5eb19ba93f549211f6598fd7d068fd",
+    "message": "Try different approach to only running on changes to js/",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-14T20:12:25+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/daac60edca5eb19ba93f549211f6598fd7d068fd"
+  },
+  {
+    "sha": "f167e6fa6062b53cfd8b0f9b5fd121a3f68a8667",
+    "message": "Attempt running CI",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-14T18:42:57+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/f167e6fa6062b53cfd8b0f9b5fd121a3f68a8667"
+  },
+  {
+    "sha": "87c526002e498d4ed8a8c96c849f951abcb4bc54",
+    "message": "Update diff and only run CI when there are changes in the js directory",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-14T18:41:35+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/87c526002e498d4ed8a8c96c849f951abcb4bc54"
+  },
+  {
+    "sha": "e7a4bb74a3624015ccad1819d3a96b554cab6a45",
+    "message": "Merge pull request #5140 from rl-utility-man/patch-11\n\ncorrected a label from Canada to Oceania",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-04-14T15:07:30+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/e7a4bb74a3624015ccad1819d3a96b554cab6a45"
+  },
+  {
+    "sha": "be3b500df1197b7c12c6575009205a1bd2cc2e80",
+    "message": "Update horizontal-bar-charts.md",
+    "author": "rl-utility-man",
+    "committer": "web-flow",
+    "date": "2025-04-14T14:02:35+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/be3b500df1197b7c12c6575009205a1bd2cc2e80"
+  },
+  {
+    "sha": "692842f9b4383589e87865f36fb290d31e2c39ce",
+    "message": "refactor write_images to use kaleido write_fig function (WIP)",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-04-14T13:05:13+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/692842f9b4383589e87865f36fb290d31e2c39ce"
+  },
+  {
+    "sha": "fe12aec3bfcd3407d91e78806315be43c835ca1e",
+    "message": "remove to_images function",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-04-13T22:35:11+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/fe12aec3bfcd3407d91e78806315be43c835ca1e"
+  },
+  {
+    "sha": "0f61cc3d0eb6171d54929f3e7f76f3492bbaea12",
+    "message": "remove to_images tests",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-04-13T22:33:03+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/0f61cc3d0eb6171d54929f3e7f76f3492bbaea12"
+  },
+  {
+    "sha": "2c649d2fd3ec8a19bed79ead56db4a2452fcc1d2",
+    "message": "corrected a label from Canada to Oceania\n\nAddressing issue #5129",
+    "author": "rl-utility-man",
+    "committer": "web-flow",
+    "date": "2025-04-12T02:12:21+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/2c649d2fd3ec8a19bed79ead56db4a2452fcc1d2"
+  },
+  {
+    "sha": "afc511a686c8367611ccced8cd9211ea05914742",
+    "message": "Remove extra call to check js build job",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-11T23:31:47+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/afc511a686c8367611ccced8cd9211ea05914742"
+  },
+  {
+    "sha": "54cc73f7205e82beedf43c1f87ff880d9c2667c9",
+    "message": "Use tmp to compare the build files before and after build",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-11T23:31:01+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/54cc73f7205e82beedf43c1f87ff880d9c2667c9"
+  },
+  {
+    "sha": "a7cf8e152c5d8b24394cebfd839487b4f51d7c4c",
+    "message": "Commit built widget js",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-11T23:22:06+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/a7cf8e152c5d8b24394cebfd839487b4f51d7c4c"
+  },
+  {
+    "sha": "56433a717da2d3a83fe088995e7c4e9034286b50",
+    "message": "Add jupyter to env before running npm run build",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-11T23:02:45+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/56433a717da2d3a83fe088995e7c4e9034286b50"
+  },
+  {
+    "sha": "5d0aa9cabad93d63d7c0a8ac5e30051facde5b47",
+    "message": "Make js uncommitted files check its own job",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-11T23:00:42+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/5d0aa9cabad93d63d7c0a8ac5e30051facde5b47"
+  },
+  {
+    "sha": "b4cd36cb476153db726ad8322005334cc8e3e5b1",
+    "message": "Make js uncommitted files check its own job",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-11T23:00:20+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/b4cd36cb476153db726ad8322005334cc8e3e5b1"
+  },
+  {
+    "sha": "f51b3dc422e5e18f0bb248af941cc99518315c70",
+    "message": "Add build file",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-11T22:55:06+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/f51b3dc422e5e18f0bb248af941cc99518315c70"
+  },
+  {
+    "sha": "525425823cd4cf382f8761165217d4420cd1ee71",
+    "message": "Add build step to check for js build changes in CI",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-11T22:31:24+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/525425823cd4cf382f8761165217d4420cd1ee71"
+  },
+  {
+    "sha": "cbfddad7e7780f119d8ebfa83420e048a242df8e",
+    "message": "Add CI to check for changes to js build files",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-11T21:33:14+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/cbfddad7e7780f119d8ebfa83420e048a242df8e"
+  },
+  {
+    "sha": "b8cc069559ab1ae8217ae57a946fde56ca188472",
+    "message": "Update build files included in output",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-11T21:22:27+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/b8cc069559ab1ae8217ae57a946fde56ca188472"
+  },
+  {
+    "sha": "4bcbd304c21bf482225a69ac767e313b40cc4457",
+    "message": "Black",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-11T21:21:23+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/4bcbd304c21bf482225a69ac767e313b40cc4457"
+  },
+  {
+    "sha": "1db6c819efcc0759c9a563ca966806987b84d326",
+    "message": "Add js build to CI",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-11T20:32:26+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/1db6c819efcc0759c9a563ca966806987b84d326"
+  },
+  {
+    "sha": "1260612f00cb69490939750f2dc6317960a8be19",
+    "message": "Update node root path in commands.py",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-11T20:30:19+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/1260612f00cb69490939750f2dc6317960a8be19"
+  },
+  {
+    "sha": "0859aef980c9cbdce805a47440942ab465ea7f95",
+    "message": "Merge branch 'main' of github.com:plotly/plotly.py into notebook-connected-default",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-11T20:23:07+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/0859aef980c9cbdce805a47440942ab465ea7f95"
+  },
+  {
+    "sha": "3a6f3ee217721b84d7b12354934756bc0e6bb767",
+    "message": "Revert changes to requirements",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-11T20:23:02+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/3a6f3ee217721b84d7b12354934756bc0e6bb767"
+  },
+  {
+    "sha": "62721e90236b66c3d2b4b32b4dbccaf572b98a33",
+    "message": "Add js build to dev build",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-11T20:22:25+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/62721e90236b66c3d2b4b32b4dbccaf572b98a33"
+  },
+  {
+    "sha": "e3afcf7f89a534cf460e3a94aced0ce4f6372e68",
+    "message": "Add version into package",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-11T20:20:50+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/e3afcf7f89a534cf460e3a94aced0ce4f6372e68"
+  },
+  {
+    "sha": "c67cadac0ed78ee00e1d91c0815e7bf1360baeab",
+    "message": "Add metadata about jupyterlab extension",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-11T20:16:00+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/c67cadac0ed78ee00e1d91c0815e7bf1360baeab"
+  },
+  {
+    "sha": "b827f02795f2a874b434b8989afb4ae321b38425",
+    "message": "Update path of js output",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-11T20:09:32+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/b827f02795f2a874b434b8989afb4ae321b38425"
+  },
+  {
+    "sha": "ca54548709c3ffd39c94f00581e0f693809add1b",
+    "message": "Update js access to use new filepaths",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-11T20:06:31+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/ca54548709c3ffd39c94f00581e0f693809add1b"
+  },
+  {
+    "sha": "18f70acc5e2d9c62a2138ffebbab4d8941a52991",
+    "message": "AUpdate file structure and make package include jupyterlab files",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-11T20:04:15+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/18f70acc5e2d9c62a2138ffebbab4d8941a52991"
+  },
+  {
+    "sha": "c8b38f41c504e142139f1146caa9ec934e9b5164",
+    "message": "Update doc/python/supported-colors.md",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-04-10T18:54:54+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/c8b38f41c504e142139f1146caa9ec934e9b5164"
+  },
+  {
+    "sha": "79a0e0e8c596bdcf719086f61166442c72f65853",
+    "message": "Update doc/python/supported-colors.md",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-04-10T18:53:36+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/79a0e0e8c596bdcf719086f61166442c72f65853"
+  },
+  {
+    "sha": "3d262d71c80f303d3a7cab779998f2f64bcfb363",
+    "message": "Merge pull request #5135 from plotly/update-return-type\n\nFix return type",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-04-10T14:28:52+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/3d262d71c80f303d3a7cab779998f2f64bcfb363"
+  },
+  {
+    "sha": "a07705a02ad7506fe63a4ab90421fe3743bd8d3b",
+    "message": "Update supported-colors.md",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-04-09T19:49:09+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/a07705a02ad7506fe63a4ab90421fe3743bd8d3b"
+  },
+  {
+    "sha": "7a4ffa402d7ea74685dcccb3a0fa27f0ecbb6134",
+    "message": "Update supported-colors.md",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-04-09T19:12:21+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/7a4ffa402d7ea74685dcccb3a0fa27f0ecbb6134"
+  },
+  {
+    "sha": "8b166bdc7b1e8cbd06120dbe76ea8e8079c1db22",
+    "message": "Update supported-colors.md",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-04-09T19:06:46+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/8b166bdc7b1e8cbd06120dbe76ea8e8079c1db22"
+  },
+  {
+    "sha": "5040be6e230420e59e813fd07c1d440117c4b2f3",
+    "message": "Update supported-colors.md",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-04-09T19:02:14+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/5040be6e230420e59e813fd07c1d440117c4b2f3"
+  },
+  {
+    "sha": "7a230fb6184cca857be15600ad5ce47034485609",
+    "message": "Create supported-colors.md",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-04-09T18:45:00+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/7a230fb6184cca857be15600ad5ce47034485609"
+  },
+  {
+    "sha": "26c82aaae813e47bbcf719660f5eb39cb06e17bc",
+    "message": "Merge pull request #5134 from plotly/update-default-print-grid\n\nUpdate print_grid default",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-04-09T15:48:45+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/26c82aaae813e47bbcf719660f5eb39cb06e17bc"
+  },
+  {
+    "sha": "efc4316faba5d65fbe8e3d47f65d545b0b2178c0",
+    "message": "Moved language from #4984 per suggestion of @LiamConnors",
+    "author": "rl-utility-man",
+    "committer": "web-flow",
+    "date": "2025-04-09T01:25:53+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/efc4316faba5d65fbe8e3d47f65d545b0b2178c0"
+  },
+  {
+    "sha": "9256014fe6e8552b6448493798ddc439189afa99",
+    "message": "Merge pull request #5122 from williamstein/patch-1\n\nfix a typo in the documentation of show",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-04-08T20:26:55+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/9256014fe6e8552b6448493798ddc439189afa99"
+  },
+  {
+    "sha": "d69844ff7232be618cf4fc38a2e454c2986d672e",
+    "message": "feat: incorporating feedback from @emilykl\n\n- Add caveat to the top of every machine-generated file to warn people\n  not to edit them.\n- Make name of initial value property setter more readable.\n- Run black formatting with multiple Python versions.",
+    "author": "gvwilson",
+    "committer": "gvwilson",
+    "date": "2025-04-08T17:12:47+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/d69844ff7232be618cf4fc38a2e454c2986d672e"
+  },
+  {
+    "sha": "151f5446e418b8de244978172ae72f8d0bc52f04",
+    "message": "fix return type",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-04-08T15:51:02+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/151f5446e418b8de244978172ae72f8d0bc52f04"
+  },
+  {
+    "sha": "1647279f1907eb616c05d71b173ea50b762e4390",
+    "message": "Update print_grid default",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-04-08T15:39:50+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/1647279f1907eb616c05d71b173ea50b762e4390"
+  },
+  {
+    "sha": "b6d86a7700e0dcc0ac98c463bb56768aceaae91b",
+    "message": "Merge pull request #5126 from plotly/remove-append-trace\n\nRemove deprecated append_trace",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-04-08T14:23:37+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/b6d86a7700e0dcc0ac98c463bb56768aceaae91b"
+  },
+  {
+    "sha": "de7f742c3eedf8be198668276debb0d9053cb2f7",
+    "message": "Merge branch 'main' into patch-2",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-04-08T14:11:21+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/de7f742c3eedf8be198668276debb0d9053cb2f7"
+  },
+  {
+    "sha": "7d62668628cb7476ef87f718e8e2d93311e040c0",
+    "message": "Merge pull request #5125 from plotly/remove-deprecated-param\n\nRemove deprecated append_trace",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-04-08T14:09:13+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/7d62668628cb7476ef87f718e8e2d93311e040c0"
+  },
+  {
+    "sha": "7d8f8ada31df056e3ab0ef867ddb9d55fb07d51e",
+    "message": "Merge branch 'main' into remove-append-trace",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-04-08T14:08:09+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/7d8f8ada31df056e3ab0ef867ddb9d55fb07d51e"
+  },
+  {
+    "sha": "062809c0b882ac7630ecd312aab307082a665c3c",
+    "message": "Merge pull request #5133 from plotly/changelog-not-change-log\n\nMake changelog title \"Changelog\" instead of \"Change Log\"",
+    "author": "gvwilson",
+    "committer": "web-flow",
+    "date": "2025-04-08T13:06:51+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/062809c0b882ac7630ecd312aab307082a665c3c"
+  },
+  {
+    "sha": "918073369a3b62818fab2fa9934a59bcf256f9c7",
+    "message": "Update CHANGELOG.md",
+    "author": "emilykl",
+    "committer": "web-flow",
+    "date": "2025-04-07T19:36:59+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/918073369a3b62818fab2fa9934a59bcf256f9c7"
+  },
+  {
+    "sha": "533f504e81693fa19ad1af396c5e527920bfd2b3",
+    "message": "Merge pull request #5132 from plotly/remove-create-choropleth-test\n\nRemove failing `ff.create_choropleth` test",
+    "author": "emilykl",
+    "committer": "web-flow",
+    "date": "2025-04-07T19:12:07+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/533f504e81693fa19ad1af396c5e527920bfd2b3"
+  },
+  {
+    "sha": "0fb1f6766d01ec9cd1b9a841f8d3a5c5dfbf2421",
+    "message": "remove ff.create_choropleth test",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-04-07T18:27:42+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/0fb1f6766d01ec9cd1b9a841f8d3a5c5dfbf2421"
+  },
+  {
+    "sha": "4a2f699ac00f3a846eb9aa92a41f0ffd2fd4101e",
+    "message": "Make default renderer in jupyterlab/notebook plotly_mimetype",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-07T17:44:09+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/4a2f699ac00f3a846eb9aa92a41f0ffd2fd4101e"
+  },
+  {
+    "sha": "0ee60e7c59f68eb13d48ac7732ce6279e8533ad5",
+    "message": "Pin shapely version in test requirements",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-04T23:20:13+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/0ee60e7c59f68eb13d48ac7732ce6279e8533ad5"
+  },
+  {
+    "sha": "8f32ac58a1c88871d5af16c4edfadf23290feba4",
+    "message": "Update test for slightly different value",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-04T22:56:06+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/8f32ac58a1c88871d5af16c4edfadf23290feba4"
+  },
+  {
+    "sha": "61df8d7a35bc5f6c6260d02ca09cbf1d3462e6d4",
+    "message": "Update test for slightly different value",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-04T21:12:09+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/61df8d7a35bc5f6c6260d02ca09cbf1d3462e6d4"
+  },
+  {
+    "sha": "00a794b384799bdc03650404676b159fade82b42",
+    "message": "Merge branch 'main' of github.com:plotly/plotly.py into notebook-connected-default",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-04T21:04:56+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/00a794b384799bdc03650404676b159fade82b42"
+  },
+  {
+    "sha": "847b87c28350caeaec5c2062caac48567a8ced8b",
+    "message": "Make extension compatible with jupyterlab 3 and 4",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-04-04T20:57:25+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/847b87c28350caeaec5c2062caac48567a8ced8b"
+  },
+  {
+    "sha": "267fd7cd92494c62328ffa9e2dc251ac5a1960ee",
+    "message": "update docstring",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-04-03T17:12:17+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/267fd7cd92494c62328ffa9e2dc251ac5a1960ee"
+  },
+  {
+    "sha": "efda7d81413642bc0cf6a2d605be8db78555eedd",
+    "message": "remove deprecated append_trace",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-04-03T17:01:20+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/efda7d81413642bc0cf6a2d605be8db78555eedd"
+  },
+  {
+    "sha": "f8cdf9501e4c2d4117e22f34532127958f5e272d",
+    "message": "Remove deprecated append_trace from docs",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-04-03T16:59:59+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/f8cdf9501e4c2d4117e22f34532127958f5e272d"
+  },
+  {
+    "sha": "a50bc3ef34fd697adb64104ac5aaa9b7b7fea12a",
+    "message": "remove deprecated append_trace",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-04-03T17:01:20+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/a50bc3ef34fd697adb64104ac5aaa9b7b7fea12a"
+  },
+  {
+    "sha": "591f6a930c6927da65c9bfdcb1e00013e6705bd0",
+    "message": "Remove deprecated append_trace from docs",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-04-03T16:59:59+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/591f6a930c6927da65c9bfdcb1e00013e6705bd0"
+  },
+  {
+    "sha": "07fd630a507ad0d9d899e6b10a05091a538138bb",
+    "message": "Merge branch 'kaleido-docs-updates' of https://github.com/plotly/plotly.py into kaleido-docs-updates",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-04-03T16:28:13+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/07fd630a507ad0d9d899e6b10a05091a538138bb"
+  },
+  {
+    "sha": "7b8061b08abab14b30a8777d12223b7b8221773d",
+    "message": "Update static-image-generation-migration.md",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-04-03T16:28:11+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/7b8061b08abab14b30a8777d12223b7b8221773d"
+  },
+  {
+    "sha": "c290b5f80cf663f7ab85c1ea9de64020bebabe9d",
+    "message": "Update doc/python/static-image-export.md\n\nCo-authored-by: Emily KL <4672118+emilykl@users.noreply.github.com>",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-04-02T19:41:55+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/c290b5f80cf663f7ab85c1ea9de64020bebabe9d"
+  },
+  {
+    "sha": "9ad552e124787a33adb719e5c2ebb2385507d31b",
+    "message": "Update doc/python/static-image-export.md\n\nCo-authored-by: Emily KL <4672118+emilykl@users.noreply.github.com>",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-04-02T14:30:34+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/9ad552e124787a33adb719e5c2ebb2385507d31b"
+  },
+  {
+    "sha": "bbac70b154052b391d754c0a9c533a0e83927b54",
+    "message": "Update doc/python/static-image-export.md\n\nCo-authored-by: Emily KL <4672118+emilykl@users.noreply.github.com>",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-04-02T14:30:14+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/bbac70b154052b391d754c0a9c533a0e83927b54"
+  },
+  {
+    "sha": "10e8f207d3c0853c1033418faad1ddbca9d47c87",
+    "message": "Update doc/python/static-image-export.md\n\nCo-authored-by: Emily KL <4672118+emilykl@users.noreply.github.com>",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-04-02T14:29:40+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/10e8f207d3c0853c1033418faad1ddbca9d47c87"
+  },
+  {
+    "sha": "f5ac772e293a13791fbad94736219ffed1477b43",
+    "message": "Update doc/python/static-image-export.md\n\nCo-authored-by: Emily KL <4672118+emilykl@users.noreply.github.com>",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-04-02T14:29:29+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/f5ac772e293a13791fbad94736219ffed1477b43"
+  },
+  {
+    "sha": "ca40863e1fa02c548ce8973e4b07aa9f33908621",
+    "message": "fix a typo in the documentation of show\n\nThe docs for the height parameter said that it sets the width.",
+    "author": "williamstein",
+    "committer": "web-flow",
+    "date": "2025-04-01T20:51:24+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/ca40863e1fa02c548ce8973e4b07aa9f33908621"
+  },
+  {
+    "sha": "f8cad81eb1a0fc2f07c2ef1ed2231b214e0dd089",
+    "message": "Merge branch 'kaleido-docs-updates' of https://github.com/plotly/plotly.py into kaleido-docs-updates",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-04-01T19:40:02+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/f8cad81eb1a0fc2f07c2ef1ed2231b214e0dd089"
+  },
+  {
+    "sha": "0b79a1702138ee05bfe33056192a7cc066482a2a",
+    "message": "Update static-image-generation-migration.md",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-04-01T19:39:54+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/0b79a1702138ee05bfe33056192a7cc066482a2a"
+  },
+  {
+    "sha": "e45d56ecdc6c56979c56f21cf019a1f71200edf5",
+    "message": "Merge branch 'main' into kaleido-docs-updates",
+    "author": "LiamConnors",
+    "committer": "web-flow",
+    "date": "2025-04-01T19:38:33+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/e45d56ecdc6c56979c56f21cf019a1f71200edf5"
+  },
+  {
+    "sha": "e8149ae19e4c63db49fee6b06593433e46c79fdd",
+    "message": "Small updates",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-04-01T19:27:17+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/e8149ae19e4c63db49fee6b06593433e46c79fdd"
+  },
+  {
+    "sha": "28e7e197e9db2c917eded8e073620261817a7c28",
+    "message": "Update static-image-export.md",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-04-01T16:03:10+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/28e7e197e9db2c917eded8e073620261817a7c28"
+  },
+  {
+    "sha": "9855b6afc0bd599a64c5a1460c622a41d1ecba4b",
+    "message": "remove orca section",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-04-01T15:59:43+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/9855b6afc0bd599a64c5a1460c622a41d1ecba4b"
+  },
+  {
+    "sha": "a67ec5420868262498ba270856059a61355a86aa",
+    "message": "removing extra sentence\n\nCo-authored-by: Liam Connors <connorsl@tcd.ie>",
+    "author": "rl-utility-man",
+    "committer": "web-flow",
+    "date": "2025-03-31T19:16:09+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/a67ec5420868262498ba270856059a61355a86aa"
+  },
+  {
+    "sha": "ebece08ff414f8487bb8e9aeabf713fc584864a9",
+    "message": "Update doc/python/horizontal-bar-charts.md\r\n\r\nadding python decorator\n\nCo-authored-by: Liam Connors <connorsl@tcd.ie>",
+    "author": "rl-utility-man",
+    "committer": "web-flow",
+    "date": "2025-03-31T19:15:50+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/ebece08ff414f8487bb8e9aeabf713fc584864a9"
+  },
+  {
+    "sha": "b4af0d52cfb3ebbbcfb7d902a3cf3f78cfd29629",
+    "message": "Merge pull request #5121 from plotly/release-6.1.0b0\n\nRelease 6.1.0b0",
+    "author": "emilykl",
+    "committer": "web-flow",
+    "date": "2025-03-31T19:00:03+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/b4af0d52cfb3ebbbcfb7d902a3cf3f78cfd29629"
+  },
+  {
+    "sha": "2cbd63cae6ba960b4d718e9a7f0975081c720dfc",
+    "message": "Update migration guide for Kaleido",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-03-31T18:53:24+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/2cbd63cae6ba960b4d718e9a7f0975081c720dfc"
+  },
+  {
+    "sha": "54985b81f0134093a2ff564539d7f67d7c5d030e",
+    "message": "update pyproject.toml for 6.1.0b0",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-03-31T18:30:20+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/54985b81f0134093a2ff564539d7f67d7c5d030e"
+  },
+  {
+    "sha": "bcd40f303391ac3ba928509fd50521a946c2a8ad",
+    "message": "update changelog for 6.1.0b0",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-03-31T18:29:52+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/bcd40f303391ac3ba928509fd50521a946c2a8ad"
+  },
+  {
+    "sha": "c01cb8a5adcafbf1c627c21c648757cab4d8a9bc",
+    "message": "add missing changelog entries",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-03-31T18:28:14+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/c01cb8a5adcafbf1c627c21c648757cab4d8a9bc"
+  },
+  {
+    "sha": "3281d992909297c4105e86240c151ebbdb18e2b9",
+    "message": "Update static-image-export.md",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-03-31T17:57:52+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/3281d992909297c4105e86240c151ebbdb18e2b9"
+  },
+  {
+    "sha": "b56d5ec40d35b0911be3fe0e54172c8dc4874db3",
+    "message": "Merge branch 'upgrade-kaleido' of https://github.com/plotly/plotly.py into upgrade-kaleido",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-03-31T17:38:24+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/b56d5ec40d35b0911be3fe0e54172c8dc4874db3"
+  },
+  {
+    "sha": "c92a1eea384fe5f87d9c1ec7f682b9440ec614f7",
+    "message": "small updates to deprecation warning text",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-03-31T17:38:17+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/c92a1eea384fe5f87d9c1ec7f682b9440ec614f7"
+  },
+  {
+    "sha": "611e2e4c5b9bcd5813c283a5cca42a578f79b12b",
+    "message": "Merge branch 'main' into upgrade-kaleido",
+    "author": "emilykl",
+    "committer": "web-flow",
+    "date": "2025-03-31T16:45:07+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/611e2e4c5b9bcd5813c283a5cca42a578f79b12b"
+  },
+  {
+    "sha": "ef5f520907ababc086fc22ab9fdfd157544cfa80",
+    "message": "fix deprecation warnings",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-03-31T16:28:21+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/ef5f520907ababc086fc22ab9fdfd157544cfa80"
+  },
+  {
+    "sha": "02b31f0cd48c9180a1ff4329c4d46c7bd0cb61bf",
+    "message": "Update link",
+    "author": "LiamConnors",
+    "committer": "LiamConnors",
+    "date": "2025-03-31T16:14:41+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/02b31f0cd48c9180a1ff4329c4d46c7bd0cb61bf"
+  },
+  {
+    "sha": "b3e8d365299b6ea1f008ea44dfcca5d6a5d70be5",
+    "message": "add [kaleido] install extra to pyproject.toml to help with installing compatible kaleido version",
+    "author": "emilykl",
+    "committer": "emilykl",
+    "date": "2025-03-31T15:22:36+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/b3e8d365299b6ea1f008ea44dfcca5d6a5d70be5"
+  },
+  {
+    "sha": "681d80ed3351889c2731a9761018194d7798c6ce",
+    "message": "Merge pull request #5112 from plotly/double-plotlyjs\n\nFix issue of plotly.js being embedded twice in notebook",
+    "author": "marthacryan",
+    "committer": "web-flow",
+    "date": "2025-03-28T21:17:50+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/681d80ed3351889c2731a9761018194d7798c6ce"
+  },
+  {
+    "sha": "5ced43eff0239070b3b6ea9e8d21e8e3f0191641",
+    "message": "Fix filepath in docs ci",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-03-28T17:56:49+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/5ced43eff0239070b3b6ea9e8d21e8e3f0191641"
+  },
+  {
+    "sha": "af46e25ac8a942d21d94ceb09d5ac26dc6c61ef9",
+    "message": "Change pin so that jupyterlab is >= 4",
+    "author": "marthacryan",
+    "committer": "marthacryan",
+    "date": "2025-03-28T17:49:35+00:00",
+    "url": "https://github.com/plotly/plotly.py/commit/af46e25ac8a942d21d94ceb09d5ac26dc6c61ef9"
+  }
+]

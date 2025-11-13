@@ -1,0 +1,576 @@
+[
+  {
+    "number": 101912,
+    "title": "Configure Sentry integration with PagerDuty using API",
+    "body": "### Problem Statement\n\nI want to configure an existing PagerDuty integration in Sentry to add a new integration key for the service using the REST API.\n\nThis feature is essential for providing standardized observability workflows, and creating integrations for hundreds of services manually is not viable.\n\n### Solution Brainstorm\n\nSupport team pointed me to a previous request, which was closed as won't do: https://github.com/getsentry/sentry/issues/99917\nI understand the manual step in the UI would be hard to implement in the API as it is. It creates the integration in PagerDuty for me. I wanted to take a different approach, create integration in PD using their API, and then provide the integration key to Sentry. Then there's no need to authenticate with PD on the Sentry side, reducing the complexity.\n\n### Product Area\n\nSettings - Integrations",
+    "text": "Configure Sentry integration with PagerDuty using API ### Problem Statement\n\nI want to configure an existing PagerDuty integration in Sentry to add a new integration key for the service using the REST API.\n\nThis feature is essential for providing standardized observability workflows, and creating integrations for hundreds of services manually is not viable.\n\n### Solution Brainstorm\n\nSupport team pointed me to a previous request, which was closed as won't do: https://github.com/getsentry/sentry/issues/99917\nI understand the manual step in the UI would be hard to implement in the API as it is. It creates the integration in PagerDuty for me. I wanted to take a different approach, create integration in PD using their API, and then provide the integration key to Sentry. Then there's no need to authenticate with PD on the Sentry side, reducing the complexity.\n\n### Product Area\n\nSettings - Integrations",
+    "labels": [
+      "Product Area: Settings - Integrations",
+      "Waiting for: Product Owner"
+    ],
+    "state": "open",
+    "created_at": "2025-10-22T08:03:09+00:00",
+    "closed_at": null,
+    "assignee": null,
+    "assignees": [],
+    "comments": 2,
+    "url": "https://github.com/getsentry/sentry/issues/101912"
+  },
+  {
+    "number": 101875,
+    "title": "Allow parent spans to display logs from all child spans within the trace hierarchy",
+    "body": "### Problem Statement\n\nCurrently, when viewing a span in the trace view, the Logs panel only shows entries emitted directly within that span (trace.parent_span_id = span ID). Logs from nested or child spans do not appear in the parent’s Logs panel, making it difficult to view a complete picture of activity for an endpoint or transaction with multiple sub-operations.\n\n### Solution Brainstorm\n\nWhen a user selects a parent span, automatically include logs from all descendant spans in the Logs panel.\nTo make this clear:\n- Visually differentiate direct vs. inherited logs.\n- Optionally include a toggle (“Show logs from child spans”).\n\n### Product Area\n\nExplore",
+    "text": "Allow parent spans to display logs from all child spans within the trace hierarchy ### Problem Statement\n\nCurrently, when viewing a span in the trace view, the Logs panel only shows entries emitted directly within that span (trace.parent_span_id = span ID). Logs from nested or child spans do not appear in the parent’s Logs panel, making it difficult to view a complete picture of activity for an endpoint or transaction with multiple sub-operations.\n\n### Solution Brainstorm\n\nWhen a user selects a parent span, automatically include logs from all descendant spans in the Logs panel.\nTo make this clear:\n- Visually differentiate direct vs. inherited logs.\n- Optionally include a toggle (“Show logs from child spans”).\n\n### Product Area\n\nExplore",
+    "labels": [
+      "Waiting for: Support"
+    ],
+    "state": "open",
+    "created_at": "2025-10-21T18:44:32+00:00",
+    "closed_at": null,
+    "assignee": null,
+    "assignees": [],
+    "comments": 2,
+    "url": "https://github.com/getsentry/sentry/issues/101875"
+  },
+  {
+    "number": 101864,
+    "title": "Deleting public integration does not remove its slug",
+    "body": "### Environment\n\nSaaS (https://sentry.io/)\n\n### Steps to Reproduce\n\n- create a public integration with any name\n- delete it\n- try to create it again with the same name\n\n### Expected Result\n\nif its delete it should become available again\n\n### Actual Result\n\n<img width=\"1351\" height=\"229\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/b127ebc4-8795-4be5-8c4f-aa9d049b8173\" />\n\n### Product Area\n\nSettings - Developer Settings\n\n### Link\n\n_No response_\n\n### DSN\n\n_No response_\n\n### Version\n\n_No response_",
+    "text": "Deleting public integration does not remove its slug ### Environment\n\nSaaS (https://sentry.io/)\n\n### Steps to Reproduce\n\n- create a public integration with any name\n- delete it\n- try to create it again with the same name\n\n### Expected Result\n\nif its delete it should become available again\n\n### Actual Result\n\n<img width=\"1351\" height=\"229\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/b127ebc4-8795-4be5-8c4f-aa9d049b8173\" />\n\n### Product Area\n\nSettings - Developer Settings\n\n### Link\n\n_No response_\n\n### DSN\n\n_No response_\n\n### Version\n\n_No response_",
+    "labels": [
+      "Product Area: Settings - Integrations",
+      "Waiting for: Product Owner"
+    ],
+    "state": "open",
+    "created_at": "2025-10-21T17:03:07+00:00",
+    "closed_at": null,
+    "assignee": null,
+    "assignees": [],
+    "comments": 2,
+    "url": "https://github.com/getsentry/sentry/issues/101864"
+  },
+  {
+    "number": 101854,
+    "title": "Show actual error message when saving alert rule fails",
+    "body": "### Problem Statement\n\nWhen creating an issue alert rule, if there’s a configuration issue - for example, the ID of the Slack channel [doesn't match with the name](https://sentry.zendesk.com/hc/en-us/articles/25166885265947-Why-can-t-I-change-the-Slack-channel-in-my-alert-rule) - the UI only displays a generic “An error occurred” banner when clicking Save.\n\nHowever, the actual cause (e.g., “Slack: Received channel name {{ channel }} does not match inputted channel name {{ channel }}”) is displayed much higher on the page, requiring the user to scroll up to notice it. This makes it easy to miss the real reason for failure and creates unnecessary confusion.\n\n\n### Solution Brainstorm\n\n_No response_\n\n### Product Area\n\nUnknown",
+    "text": "Show actual error message when saving alert rule fails ### Problem Statement\n\nWhen creating an issue alert rule, if there’s a configuration issue - for example, the ID of the Slack channel [doesn't match with the name](https://sentry.zendesk.com/hc/en-us/articles/25166885265947-Why-can-t-I-change-the-Slack-channel-in-my-alert-rule) - the UI only displays a generic “An error occurred” banner when clicking Save.\n\nHowever, the actual cause (e.g., “Slack: Received channel name {{ channel }} does not match inputted channel name {{ channel }}”) is displayed much higher on the page, requiring the user to scroll up to notice it. This makes it easy to miss the real reason for failure and creates unnecessary confusion.\n\n\n### Solution Brainstorm\n\n_No response_\n\n### Product Area\n\nUnknown",
+    "labels": [
+      "Product Area: Alerts"
+    ],
+    "state": "open",
+    "created_at": "2025-10-21T14:47:14+00:00",
+    "closed_at": null,
+    "assignee": null,
+    "assignees": [],
+    "comments": 3,
+    "url": "https://github.com/getsentry/sentry/issues/101854"
+  },
+  {
+    "number": 101851,
+    "title": "Auto-refresh for logs turns off after a short while due to some unspecified error",
+    "body": "### Environment\n\nSaaS (https://sentry.io/)\n\n### Steps to Reproduce\n\n- Go to Explore-Logs and select a period, filter on some text string that gives just a few log entries. I used 24H period and a filter that captured a single log event in that time.\n- Enable auto-refresh.\n- Open the browser Developer Tools on Network tab. Clear it.\n- Note what logs you see.\n- Wait 5-10 minutes.\n\n### Expected Result\n\nThe auto-refresh continues to be active.\n\n\n### Actual Result\n\nThe auto-refresh switch turns off.  It has a hoverable message saying \"Auto-refresh was disabled due to an error fetching logs\"\nThe logs list is empty.\nThe Network tab in DevTools shows no obvious errors (status > 400 or similar).\n\nThis is on Chrome for Windows. It has been happening all day, very \"reliably\".\n\n### Product Area\n\nExplore\n\n### Link\n\n_No response_\n\n### DSN\n\nhttps://898f4675a355bc60e649045af6055299@o4507384124801024.ingest.us.sentry.io/4507384132009984\n\n### Version\n\n_No response_",
+    "text": "Auto-refresh for logs turns off after a short while due to some unspecified error ### Environment\n\nSaaS (https://sentry.io/)\n\n### Steps to Reproduce\n\n- Go to Explore-Logs and select a period, filter on some text string that gives just a few log entries. I used 24H period and a filter that captured a single log event in that time.\n- Enable auto-refresh.\n- Open the browser Developer Tools on Network tab. Clear it.\n- Note what logs you see.\n- Wait 5-10 minutes.\n\n### Expected Result\n\nThe auto-refresh continues to be active.\n\n\n### Actual Result\n\nThe auto-refresh switch turns off.  It has a hoverable message saying \"Auto-refresh was disabled due to an error fetching logs\"\nThe logs list is empty.\nThe Network tab in DevTools shows no obvious errors (status > 400 or similar).\n\nThis is on Chrome for Windows. It has been happening all day, very \"reliably\".\n\n### Product Area\n\nExplore\n\n### Link\n\n_No response_\n\n### DSN\n\nhttps://898f4675a355bc60e649045af6055299@o4507384124801024.ingest.us.sentry.io/4507384132009984\n\n### Version\n\n_No response_",
+    "labels": [
+      "Waiting for: Support",
+      "Bug"
+    ],
+    "state": "open",
+    "created_at": "2025-10-21T12:01:26+00:00",
+    "closed_at": null,
+    "assignee": null,
+    "assignees": [],
+    "comments": 2,
+    "url": "https://github.com/getsentry/sentry/issues/101851"
+  },
+  {
+    "number": 101850,
+    "title": "Unable to download large PDB files",
+    "body": "### Environment\n\nSaaS (https://sentry.io/)\n\n### Steps to Reproduce\n\nMake sure that a PDB file of ~1.5 GB is uploaded in your project's debug files, then try to download it through the web UI.\n\n### Expected Result\n\nThe download is successful.\n\n### Actual Result\n\nThe download fails with a connection reset on the host side. Pausing the download every 500MB seems to help as a temporary workaround.\n\nMore details in the internal Linear issue.\n\n### Product Area\n\nProcessing\n\n### Link\n\n_No response_\n\n### DSN\n\n_No response_\n\n### Version\n\n_No response_",
+    "text": "Unable to download large PDB files ### Environment\n\nSaaS (https://sentry.io/)\n\n### Steps to Reproduce\n\nMake sure that a PDB file of ~1.5 GB is uploaded in your project's debug files, then try to download it through the web UI.\n\n### Expected Result\n\nThe download is successful.\n\n### Actual Result\n\nThe download fails with a connection reset on the host side. Pausing the download every 500MB seems to help as a temporary workaround.\n\nMore details in the internal Linear issue.\n\n### Product Area\n\nProcessing\n\n### Link\n\n_No response_\n\n### DSN\n\n_No response_\n\n### Version\n\n_No response_",
+    "labels": [
+      "Product Area: Processing"
+    ],
+    "state": "open",
+    "created_at": "2025-10-21T08:31:08+00:00",
+    "closed_at": null,
+    "assignee": null,
+    "assignees": [],
+    "comments": 4,
+    "url": "https://github.com/getsentry/sentry/issues/101850"
+  },
+  {
+    "number": 101846,
+    "title": "[Logs] Export link via email leading to 404",
+    "body": "### Problem Statement\n\nThe export link in the email for logs leads to a '404' page with no clickable elements. Small subsets are able to be exported directly from the browser - it's just the 'emailed' export (for big exports) that doesn't work.\n\n<img width=\"1326\" height=\"482\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/1dfc043d-9f75-4e1e-9fee-9b57556b282c\" />\n\n### Solution Brainstorm\n\n_No response_\n\n### Product Area\n\nOther",
+    "text": "[Logs] Export link via email leading to 404 ### Problem Statement\n\nThe export link in the email for logs leads to a '404' page with no clickable elements. Small subsets are able to be exported directly from the browser - it's just the 'emailed' export (for big exports) that doesn't work.\n\n<img width=\"1326\" height=\"482\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/1dfc043d-9f75-4e1e-9fee-9b57556b282c\" />\n\n### Solution Brainstorm\n\n_No response_\n\n### Product Area\n\nOther",
+    "labels": [
+      "Product Area: Other",
+      "Waiting for: Product Owner",
+      "Bug"
+    ],
+    "state": "open",
+    "created_at": "2025-10-21T06:03:26+00:00",
+    "closed_at": null,
+    "assignee": null,
+    "assignees": [],
+    "comments": 4,
+    "url": "https://github.com/getsentry/sentry/issues/101846"
+  },
+  {
+    "number": 101821,
+    "title": "Improve merging issues workflow",
+    "body": "### Problem Statement\n\nIn order to merge issues, I often must create a query which provides all the desired issues in the list, select them, and then hit merge.  I often already have the pages open for two (or more) issues that I'd like to merge and do not want to have to go through this additional step of making a query to access a merge button.\n\nI would like to merge issues quickly from the issue page, or better yet, not have to merge them in the first place.\n\nExamples of unmerged very similar issues which we might want to do this on.  Note they might get merged if you aren't looking at this right away.\n\nThese two have one frame different near the top of the trace, identical error messages:\nhttps://dropbox.sentry.io/issues/6944663040\nhttps://dropbox.sentry.io/issues/6944663016\n\nThese two are similar for most of the stack but differ at the bottom, identical error messages:\nhttps://dropbox.sentry.io/issues/6304034136\nhttps://dropbox.sentry.io/issues/6957059426\n\n### Solution Brainstorm\n\n1. Allow pasting a link or slug for another issue and give me a merge button.\n2. Make similar issues more useful.  I literally never see similar issues provide useful suggestions anymore.  It's extremely often that similar issues returns no results.  Any tickets with similar/identical error messages should be showing up there.  Any tickets with only minor differences in stack trace, or which have identical top X number of frames should definitely be in there.\n3. Improve auto-grouping to automatically merge groups of nearly identical issues.  Right now we generally find this does not work very well at least in the Dropbox iOS project.\n\nI think ideally all three of these things could improve this flow.\n\n### Product Area\n\nIssues",
+    "text": "Improve merging issues workflow ### Problem Statement\n\nIn order to merge issues, I often must create a query which provides all the desired issues in the list, select them, and then hit merge.  I often already have the pages open for two (or more) issues that I'd like to merge and do not want to have to go through this additional step of making a query to access a merge button.\n\nI would like to merge issues quickly from the issue page, or better yet, not have to merge them in the first place.\n\nExamples of unmerged very similar issues which we might want to do this on.  Note they might get merged if you aren't looking at this right away.\n\nThese two have one frame different near the top of the trace, identical error messages:\nhttps://dropbox.sentry.io/issues/6944663040\nhttps://dropbox.sentry.io/issues/6944663016\n\nThese two are similar for most of the stack but differ at the bottom, identical error messages:\nhttps://dropbox.sentry.io/issues/6304034136\nhttps://dropbox.sentry.io/issues/6957059426\n\n### Solution Brainstorm\n\n1. Allow pasting a link or slug for another issue and give me a merge button.\n2. Make similar issues more useful.  I literally never see similar issues provide useful suggestions anymore.  It's extremely often that similar issues returns no results.  Any tickets with similar/identical error messages should be showing up there.  Any tickets with only minor differences in stack trace, or which have identical top X number of frames should definitely be in there.\n3. Improve auto-grouping to automatically merge groups of nearly identical issues.  Right now we generally find this does not work very well at least in the Dropbox iOS project.\n\nI think ideally all three of these things could improve this flow.\n\n### Product Area\n\nIssues",
+    "labels": [
+      "Product Area: Issues",
+      "Improvement",
+      "Issues > Grouping"
+    ],
+    "state": "open",
+    "created_at": "2025-10-20T20:12:44+00:00",
+    "closed_at": null,
+    "assignee": null,
+    "assignees": [],
+    "comments": 4,
+    "url": "https://github.com/getsentry/sentry/issues/101821"
+  },
+  {
+    "number": 101808,
+    "title": "Setting within the Sentry UI to Globally Disable Performance Monitoring",
+    "body": "### Problem Statement\n\nCurrently it is only possible to disable Performance Monitoring per project through the SDK config, see [related help article](https://sentry.zendesk.com/hc/en-us/articles/22720369975707-Can-I-globally-enable-or-disable-tracing). This is difficult to do for some users as they have dozens of projects which requires a lot of work when it comes to disabling/reenabling Performance Monitoring.\n\n### Solution Brainstorm\n\nHave a functionality within the Sentry UI Organization-wide settings that allows for global disabling/re-enabling of performance monitoring.\n\nRelated to internal ticket number [#165086](https://sentry.zendesk.com/agent/tickets/165086) see ticket for further context\n\n### Product Area\n\nPerformance",
+    "text": "Setting within the Sentry UI to Globally Disable Performance Monitoring ### Problem Statement\n\nCurrently it is only possible to disable Performance Monitoring per project through the SDK config, see [related help article](https://sentry.zendesk.com/hc/en-us/articles/22720369975707-Can-I-globally-enable-or-disable-tracing). This is difficult to do for some users as they have dozens of projects which requires a lot of work when it comes to disabling/reenabling Performance Monitoring.\n\n### Solution Brainstorm\n\nHave a functionality within the Sentry UI Organization-wide settings that allows for global disabling/re-enabling of performance monitoring.\n\nRelated to internal ticket number [#165086](https://sentry.zendesk.com/agent/tickets/165086) see ticket for further context\n\n### Product Area\n\nPerformance",
+    "labels": [
+      "Product Area: Performance",
+      "Waiting for: Product Owner"
+    ],
+    "state": "open",
+    "created_at": "2025-10-20T17:38:12+00:00",
+    "closed_at": null,
+    "assignee": null,
+    "assignees": [],
+    "comments": 3,
+    "url": "https://github.com/getsentry/sentry/issues/101808"
+  },
+  {
+    "number": 101797,
+    "title": "Alerts - Issue alerts should have an autocomplete or tag/metadata search",
+    "body": "### Problem Statement\n\nCurrently you can select Issue attributes or Issue Tags or Issue metadata but none of these values are known while creating the alerts. This makes it really difficult to get the right fields, find any values. Either the automatic ones or custom ones.\nBasically it's very error sensitive.\n\n<img width=\"1074\" height=\"269\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/30d7a30a-e1af-4756-ba52-b47395b6dc27\" />\n\n### Solution Brainstorm\n\nWe have a really nice selection overview on the Issues page, hoping we could use it as well in alerts for instance. \n\n<img width=\"527\" height=\"518\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/6a88019b-8b56-43f5-a3bd-24e836ae1ef6\" />\n\n### Product Area\n\nAlerts",
+    "text": "Alerts - Issue alerts should have an autocomplete or tag/metadata search ### Problem Statement\n\nCurrently you can select Issue attributes or Issue Tags or Issue metadata but none of these values are known while creating the alerts. This makes it really difficult to get the right fields, find any values. Either the automatic ones or custom ones.\nBasically it's very error sensitive.\n\n<img width=\"1074\" height=\"269\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/30d7a30a-e1af-4756-ba52-b47395b6dc27\" />\n\n### Solution Brainstorm\n\nWe have a really nice selection overview on the Issues page, hoping we could use it as well in alerts for instance. \n\n<img width=\"527\" height=\"518\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/6a88019b-8b56-43f5-a3bd-24e836ae1ef6\" />\n\n### Product Area\n\nAlerts",
+    "labels": [
+      "Product Area: Alerts"
+    ],
+    "state": "open",
+    "created_at": "2025-10-20T14:53:05+00:00",
+    "closed_at": null,
+    "assignee": null,
+    "assignees": [],
+    "comments": 4,
+    "url": "https://github.com/getsentry/sentry/issues/101797"
+  },
+  {
+    "number": 101794,
+    "title": "Existing users with 2FA enabled are stuck in loop when accepting organization invite.",
+    "body": "### Environment\n\nSaaS (https://sentry.io/)\n\n### Steps to Reproduce\n\n1. An invitation is sent to a user with 2FA enabled to join a Sentry organization.\n2. While not being logged into Sentry, accept the invite through the email\n3. Choose to join with an existing Sentry account\n4. Sign in with the credentials of your existing user account \n\n### Expected Result\n\nThe user logs in and has successfully joined the new org.\n\n### Actual Result\n\nThe user is looped back to the log in page, and they are not a part of the new org.\n\nFor now, as a workaround, users can contact support to request the removal of their authenticator. \nOnce 2FA is removed, they should use an incognito window to accept the invitation to join the new organization.\n\n### Product Area\n\nSign In\n\n### Link\n\n_No response_\n\n### DSN\n\n_No response_\n\n### Version\n\n_No response_",
+    "text": "Existing users with 2FA enabled are stuck in loop when accepting organization invite. ### Environment\n\nSaaS (https://sentry.io/)\n\n### Steps to Reproduce\n\n1. An invitation is sent to a user with 2FA enabled to join a Sentry organization.\n2. While not being logged into Sentry, accept the invite through the email\n3. Choose to join with an existing Sentry account\n4. Sign in with the credentials of your existing user account \n\n### Expected Result\n\nThe user logs in and has successfully joined the new org.\n\n### Actual Result\n\nThe user is looped back to the log in page, and they are not a part of the new org.\n\nFor now, as a workaround, users can contact support to request the removal of their authenticator. \nOnce 2FA is removed, they should use an incognito window to accept the invitation to join the new organization.\n\n### Product Area\n\nSign In\n\n### Link\n\n_No response_\n\n### DSN\n\n_No response_\n\n### Version\n\n_No response_",
+    "labels": [
+      "Product Area: Sign In",
+      "Bug"
+    ],
+    "state": "open",
+    "created_at": "2025-10-20T13:17:55+00:00",
+    "closed_at": null,
+    "assignee": null,
+    "assignees": [],
+    "comments": 5,
+    "url": "https://github.com/getsentry/sentry/issues/101794"
+  },
+  {
+    "number": 101788,
+    "title": "Remove manual scope handling with ThreadPoolExecutor",
+    "body": "Now we merged https://github.com/getsentry/sentry-python/pull/4770 in the Python SDK, code like the snippet below can be simplified. The SDK now automatically forks the relevant scopes when a function is submitted to the executor. \n\nhttps://github.com/getsentry/sentry/blob/dab07bbef177ec45a663635161d8119cf245130e/src/sentry/utils/snuba.py#L1179-L1195",
+    "text": "Remove manual scope handling with ThreadPoolExecutor Now we merged https://github.com/getsentry/sentry-python/pull/4770 in the Python SDK, code like the snippet below can be simplified. The SDK now automatically forks the relevant scopes when a function is submitted to the executor. \n\nhttps://github.com/getsentry/sentry/blob/dab07bbef177ec45a663635161d8119cf245130e/src/sentry/utils/snuba.py#L1179-L1195",
+    "labels": [],
+    "state": "open",
+    "created_at": "2025-10-20T08:28:14+00:00",
+    "closed_at": null,
+    "assignee": "alexander-alderman-webb",
+    "assignees": [
+      "alexander-alderman-webb"
+    ],
+    "comments": 1,
+    "url": "https://github.com/getsentry/sentry/issues/101788"
+  },
+  {
+    "number": 101775,
+    "title": "Feature Flag Support for Posthog",
+    "body": "### Problem Statement\n\nHello, can feature flag support be added for Posthog feature flags?\n\n### Solution Brainstorm\n\nFeature Flag support for Post hog.\n\n### Product Area\n\nUnknown",
+    "text": "Feature Flag Support for Posthog ### Problem Statement\n\nHello, can feature flag support be added for Posthog feature flags?\n\n### Solution Brainstorm\n\nFeature Flag support for Post hog.\n\n### Product Area\n\nUnknown",
+    "labels": [
+      "Waiting for: Support"
+    ],
+    "state": "open",
+    "created_at": "2025-10-19T18:27:20+00:00",
+    "closed_at": null,
+    "assignee": null,
+    "assignees": [],
+    "comments": 2,
+    "url": "https://github.com/getsentry/sentry/issues/101775"
+  },
+  {
+    "number": 101772,
+    "title": "GitHub Integration Problem",
+    "body": "### Environment\n\nSaaS (https://sentry.io/)\n\n### Steps to Reproduce\n\nI'm trying to add GitHub integration for a source code repository.\n\nI've done \"Add Installation\" , \"Add new Organization\", \"Configure\", \"Select the Organization\" and there I selected a specific repository. \n\nThen I clicked \"Request access\". (I have admin rights on the target repo but I'm not an organization owner)\n\nNow,, access has been granted by the owner  (it now longer shjows \"Request sent\" but \"Configure\", where I could change the access (like adding additional report - what I don't want or need).\n\nThe GitHub app is successfully installed in the repo:\n\n<img width=\"794\" height=\"547\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/67c3f242-d0c5-45bd-8c93-484377c0fe9b\" />\n\nAnd, here seems to be a dead end. \n\n### Expected Result\n\nI have one repository from a different organization in the list, but the new one does not show up here:\n\n<img width=\"1064\" height=\"264\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/6727e685-ea76-4f63-8feb-4c8cfc3359af\" />\n\n### Actual Result\n\nHow can I get the repository added to the \"Configuration\" now?\n\nIt feels like there would be a button missing to add a configuration to the list after authorizing?\n\n### Product Area\n\nSettings - Integrations\n\n### Link\n\n_No response_\n\n### DSN\n\n_No response_\n\n### Version\n\n_No response_",
+    "text": "GitHub Integration Problem ### Environment\n\nSaaS (https://sentry.io/)\n\n### Steps to Reproduce\n\nI'm trying to add GitHub integration for a source code repository.\n\nI've done \"Add Installation\" , \"Add new Organization\", \"Configure\", \"Select the Organization\" and there I selected a specific repository. \n\nThen I clicked \"Request access\". (I have admin rights on the target repo but I'm not an organization owner)\n\nNow,, access has been granted by the owner  (it now longer shjows \"Request sent\" but \"Configure\", where I could change the access (like adding additional report - what I don't want or need).\n\nThe GitHub app is successfully installed in the repo:\n\n<img width=\"794\" height=\"547\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/67c3f242-d0c5-45bd-8c93-484377c0fe9b\" />\n\nAnd, here seems to be a dead end. \n\n### Expected Result\n\nI have one repository from a different organization in the list, but the new one does not show up here:\n\n<img width=\"1064\" height=\"264\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/6727e685-ea76-4f63-8feb-4c8cfc3359af\" />\n\n### Actual Result\n\nHow can I get the repository added to the \"Configuration\" now?\n\nIt feels like there would be a button missing to add a configuration to the list after authorizing?\n\n### Product Area\n\nSettings - Integrations\n\n### Link\n\n_No response_\n\n### DSN\n\n_No response_\n\n### Version\n\n_No response_",
+    "labels": [
+      "Product Area: Settings - Integrations",
+      "Waiting for: Product Owner"
+    ],
+    "state": "open",
+    "created_at": "2025-10-18T06:06:39+00:00",
+    "closed_at": null,
+    "assignee": null,
+    "assignees": [],
+    "comments": 2,
+    "url": "https://github.com/getsentry/sentry/issues/101772"
+  },
+  {
+    "number": 101662,
+    "title": "Sentry integration not yet compatible with TanStack Start RC",
+    "body": "### Problem Statement\n\nIt seems that the registerGlobalMiddleware export no longer exists in the TanStack Start RC, which causes the generated Sentry setup code to fail.\n\n## Environment:\n\t•\tTanStack Start RC (latest as of October 2025)\n\t•\tSentry integration from the project setup wizard\n\n## Expected Behavior:\nThe generated Sentry integration should be compatible with the current TanStack Start RC API.\n\n## Actual Behavior:\nTypeScript error due to outdated Sentry setup code referencing a removed API (registerGlobalMiddleware).\n\n\n### Solution Brainstorm\n\n_No response_\n\n### Product Area\n\nSettings - Integrations",
+    "text": "Sentry integration not yet compatible with TanStack Start RC ### Problem Statement\n\nIt seems that the registerGlobalMiddleware export no longer exists in the TanStack Start RC, which causes the generated Sentry setup code to fail.\n\n## Environment:\n\t•\tTanStack Start RC (latest as of October 2025)\n\t•\tSentry integration from the project setup wizard\n\n## Expected Behavior:\nThe generated Sentry integration should be compatible with the current TanStack Start RC API.\n\n## Actual Behavior:\nTypeScript error due to outdated Sentry setup code referencing a removed API (registerGlobalMiddleware).\n\n\n### Solution Brainstorm\n\n_No response_\n\n### Product Area\n\nSettings - Integrations",
+    "labels": [
+      "Product Area: Settings - Integrations",
+      "Waiting for: Product Owner"
+    ],
+    "state": "open",
+    "created_at": "2025-10-17T07:06:23+00:00",
+    "closed_at": null,
+    "assignee": null,
+    "assignees": [],
+    "comments": 2,
+    "url": "https://github.com/getsentry/sentry/issues/101662"
+  },
+  {
+    "number": 101631,
+    "title": "Azure DevOps Integration Install Stuck on \"Needs admin approval\"",
+    "body": "### Environment\n\nSaaS (https://sentry.io/)\n\n### Steps to Reproduce\n\nFollow the install steps outlined in https://docs.sentry.io/organization/integrations/source-code-mgmt/azure-devops/#install. Having done all of the below before installing:\n\n- Sentry organization owner permissions\n- User in the Project Collections Administrators\n- Enabled third-party application access via OAuth\n\n### Expected Result\n\nSuccessful install\n\n### Actual Result\n\nInstall stops at \"Needs admin approval\"\n\n### Product Area\n\nSettings - Integrations\n\n### Link\n\n_No response_\n\n### DSN\n\n_No response_\n\n### Version\n\n_No response_",
+    "text": "Azure DevOps Integration Install Stuck on \"Needs admin approval\" ### Environment\n\nSaaS (https://sentry.io/)\n\n### Steps to Reproduce\n\nFollow the install steps outlined in https://docs.sentry.io/organization/integrations/source-code-mgmt/azure-devops/#install. Having done all of the below before installing:\n\n- Sentry organization owner permissions\n- User in the Project Collections Administrators\n- Enabled third-party application access via OAuth\n\n### Expected Result\n\nSuccessful install\n\n### Actual Result\n\nInstall stops at \"Needs admin approval\"\n\n### Product Area\n\nSettings - Integrations\n\n### Link\n\n_No response_\n\n### DSN\n\n_No response_\n\n### Version\n\n_No response_",
+    "labels": [
+      "Product Area: Settings - Integrations",
+      "Waiting for: Product Owner",
+      "Bug"
+    ],
+    "state": "open",
+    "created_at": "2025-10-16T20:37:57+00:00",
+    "closed_at": null,
+    "assignee": null,
+    "assignees": [],
+    "comments": 4,
+    "url": "https://github.com/getsentry/sentry/issues/101631"
+  },
+  {
+    "number": 101599,
+    "title": "Scalingo Log Drain Support for Sentry Logging",
+    "body": "You can now send structured logs to Sentry! See the docs [here](https://docs.sentry.io/product/explore/logs).\n\nThis issue tracks support log drains from Scalingo. If you're interested in Scalingo support, please react to this issue and leave a comment about your use case. That will help us prioritize this accordingly.\n\nref https://doc.scalingo.com/platform/app/log-drain\n",
+    "text": "Scalingo Log Drain Support for Sentry Logging You can now send structured logs to Sentry! See the docs [here](https://docs.sentry.io/product/explore/logs).\n\nThis issue tracks support log drains from Scalingo. If you're interested in Scalingo support, please react to this issue and leave a comment about your use case. That will help us prioritize this accordingly.\n\nref https://doc.scalingo.com/platform/app/log-drain\n",
+    "labels": [
+      "Explore > Logs",
+      "Feature"
+    ],
+    "state": "open",
+    "created_at": "2025-10-16T14:04:12+00:00",
+    "closed_at": null,
+    "assignee": null,
+    "assignees": [],
+    "comments": 2,
+    "url": "https://github.com/getsentry/sentry/issues/101599"
+  },
+  {
+    "number": 101595,
+    "title": "Ability to select a different tenant in the Azure DevOps Integration.",
+    "body": "### Problem Statement\n\nI cannot add the Azure DevOps Integration for the organization I want to connect to as it is linked to a different tenant.\n\nThe connector is only listing the ADO orgs I have in my primary\\home tenant.\n\n### Solution Brainstorm\n\n_No response_\n\n### Product Area\n\nUnknown",
+    "text": "Ability to select a different tenant in the Azure DevOps Integration. ### Problem Statement\n\nI cannot add the Azure DevOps Integration for the organization I want to connect to as it is linked to a different tenant.\n\nThe connector is only listing the ADO orgs I have in my primary\\home tenant.\n\n### Solution Brainstorm\n\n_No response_\n\n### Product Area\n\nUnknown",
+    "labels": [
+      "Product Area: Settings - Integrations",
+      "Waiting for: Product Owner"
+    ],
+    "state": "open",
+    "created_at": "2025-10-16T13:12:27+00:00",
+    "closed_at": null,
+    "assignee": null,
+    "assignees": [],
+    "comments": 2,
+    "url": "https://github.com/getsentry/sentry/issues/101595"
+  },
+  {
+    "number": 101594,
+    "title": "Whats the plan to migrate away for Bitnami Charts ?",
+    "body": "### Environment\n\nSaaS (https://sentry.io/)\n\n### What are you trying to accomplish?\n\nHi,\n\nAs we are aware of the latest Bitnami changes, whats the migrate away plan from Bitnami ? I did read several articles but there was no conclusive decision.\n\nKindly assist.\n\n### How are you getting stuck?\n\nCannot afford to pay for licenses\n\n### Where in the product are you?\n\nSettings - Security & Privacy\n\n### Link\n\n_No response_\n\n### DSN\n\n_No response_\n\n### Version\n\n_No response_",
+    "text": "Whats the plan to migrate away for Bitnami Charts ? ### Environment\n\nSaaS (https://sentry.io/)\n\n### What are you trying to accomplish?\n\nHi,\n\nAs we are aware of the latest Bitnami changes, whats the migrate away plan from Bitnami ? I did read several articles but there was no conclusive decision.\n\nKindly assist.\n\n### How are you getting stuck?\n\nCannot afford to pay for licenses\n\n### Where in the product are you?\n\nSettings - Security & Privacy\n\n### Link\n\n_No response_\n\n### DSN\n\n_No response_\n\n### Version\n\n_No response_",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2025-10-16T12:59:40+00:00",
+    "closed_at": "2025-10-20T08:06:37+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 4,
+    "url": "https://github.com/getsentry/sentry/issues/101594"
+  },
+  {
+    "number": 101587,
+    "title": "Team plans cannot export Traces data",
+    "body": "### Environment\n\nSaaS (https://sentry.io/)\n\n### Steps to Reproduce\n\n1. Using a Sentry Organization on a team plan, go to Explore > Traces\n2. Make sure that the view is populated with span samples\n3. Click \"Export\"\n\n### Expected Result\n\nThe export works normally.\n\n### Actual Result\n\nClicking on the email received for the export leads to a 404. This does not happen for Business Plans.\n\nIf this isn't meant to work for Team Plans in the first place, the button should be grayed out.\n\nVideo reproduction from my test org provided in the internal Linear issue.\n\n### Product Area\n\nExplore\n\n### Link\n\n_No response_\n\n### DSN\n\n_No response_\n\n### Version\n\n_No response_",
+    "text": "Team plans cannot export Traces data ### Environment\n\nSaaS (https://sentry.io/)\n\n### Steps to Reproduce\n\n1. Using a Sentry Organization on a team plan, go to Explore > Traces\n2. Make sure that the view is populated with span samples\n3. Click \"Export\"\n\n### Expected Result\n\nThe export works normally.\n\n### Actual Result\n\nClicking on the email received for the export leads to a 404. This does not happen for Business Plans.\n\nIf this isn't meant to work for Team Plans in the first place, the button should be grayed out.\n\nVideo reproduction from my test org provided in the internal Linear issue.\n\n### Product Area\n\nExplore\n\n### Link\n\n_No response_\n\n### DSN\n\n_No response_\n\n### Version\n\n_No response_",
+    "labels": [
+      "Product Area: Explore",
+      "Bug"
+    ],
+    "state": "closed",
+    "created_at": "2025-10-16T11:40:11+00:00",
+    "closed_at": "2025-10-17T17:16:38+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 5,
+    "url": "https://github.com/getsentry/sentry/issues/101587"
+  },
+  {
+    "number": 101586,
+    "title": "Unable to enable metrics-based alerting feature flags.",
+    "body": "### Environment\n\nself-hosted (https://develop.sentry.dev/self-hosted/)\n\n### Steps to Reproduce\n\nI have a sentry deployment running in our self hosted kubernetes cluster, provisioned using the sentry-kubernetes helm chart (sentry version : 25.3.0) The setup is working fine overall.\n\nI am now attempting to configure metrics-based alerts, and from the documentation and UI behavior, it appears this requires the feature flag organizations:metrics-enhanced-alerts to be enabled.\n\nTo enable these, I added the following lines to the helm chart configuration:\n\n```\nSENTRY_FEATURES['organizations:metrics-enhanced-alerts'] = True\nSENTRY_FEATURES['organizations:metrics'] = True\n```\n\nAfter redeploying, these features still do not appear to be active 🙁 they do not show up correctly in the UI, and when checked via the sentry shell, both return False when evaluated through features.has().\n\n```\nType \"help\", \"copyright\", \"credits\" or \"license\" for more information.\n(InteractiveConsole)\n>>> from sentry import features\n>>> print(features.has('organizations:metrics-enhanced-alerts', None))\nFalse\n>>> print(features.has('organizations:metrics', None))\nFalse\n```\n\nAt the same time, I have also enabled the following other feature flags in a similar manner:\n\n```\nSENTRY_FEATURES['organizations:performance-trace-explorer'] = True\nSENTRY_FEATURES['organizations:performance-trace-details'] = True\n```\n\nBoth of these work correctly as expected, they show as True in sentry shell and function properly in the UI.\n\n```\n>>> from sentry import features\n>>> print(features.has('organizations:performance-trace-details', None)) \nTrue\n>>> print(features.has('organizations:performance-trace-explorer', None)) \nTrue\n```\n\nThis makes me wonder if the metric alert features are not part of the OSS (self-hosted) build and instead are restricted to the Enterprise / SaaS edition.\n\nCould you please clarify whether these features are intentionally disabled in the open-source version, or if there is any additional configuration required to make them functional in self-hosted deployments? Thanks!\n\n### Expected Result\n\nAfter enabling:\n\n```\nSENTRY_FEATURES['organizations:metrics'] = True\nSENTRY_FEATURES['organizations:metrics-enhanced-alerts'] = True\n```\n\nmetrics-based alerting should become available; i.e., the Metric Alerts option visible in the UI and both features return True in sentry shell.\n\n### Actual Result\n\n```\nType \"help\", \"copyright\", \"credits\" or \"license\" for more information.\n(InteractiveConsole)\n>>> from sentry import features\n>>> print(features.has('organizations:metrics-enhanced-alerts', None))\nFalse\n>>> print(features.has('organizations:metrics', None))\nFalse\n```\n\n\n### Product Area\n\nAlerts\n\n### Link\n\n_No response_\n\n### DSN\n\n_No response_\n\n### Version\n\n25.3.0",
+    "text": "Unable to enable metrics-based alerting feature flags. ### Environment\n\nself-hosted (https://develop.sentry.dev/self-hosted/)\n\n### Steps to Reproduce\n\nI have a sentry deployment running in our self hosted kubernetes cluster, provisioned using the sentry-kubernetes helm chart (sentry version : 25.3.0) The setup is working fine overall.\n\nI am now attempting to configure metrics-based alerts, and from the documentation and UI behavior, it appears this requires the feature flag organizations:metrics-enhanced-alerts to be enabled.\n\nTo enable these, I added the following lines to the helm chart configuration:\n\n```\nSENTRY_FEATURES['organizations:metrics-enhanced-alerts'] = True\nSENTRY_FEATURES['organizations:metrics'] = True\n```\n\nAfter redeploying, these features still do not appear to be active 🙁 they do not show up correctly in the UI, and when checked via the sentry shell, both return False when evaluated through features.has().\n\n```\nType \"help\", \"copyright\", \"credits\" or \"license\" for more information.\n(InteractiveConsole)\n>>> from sentry import features\n>>> print(features.has('organizations:metrics-enhanced-alerts', None))\nFalse\n>>> print(features.has('organizations:metrics', None))\nFalse\n```\n\nAt the same time, I have also enabled the following other feature flags in a similar manner:\n\n```\nSENTRY_FEATURES['organizations:performance-trace-explorer'] = True\nSENTRY_FEATURES['organizations:performance-trace-details'] = True\n```\n\nBoth of these work correctly as expected, they show as True in sentry shell and function properly in the UI.\n\n```\n>>> from sentry import features\n>>> print(features.has('organizations:performance-trace-details', None)) \nTrue\n>>> print(features.has('organizations:performance-trace-explorer', None)) \nTrue\n```\n\nThis makes me wonder if the metric alert features are not part of the OSS (self-hosted) build and instead are restricted to the Enterprise / SaaS edition.\n\nCould you please clarify whether these features are intentionally disabled in the open-source version, or if there is any additional configuration required to make them functional in self-hosted deployments? Thanks!\n\n### Expected Result\n\nAfter enabling:\n\n```\nSENTRY_FEATURES['organizations:metrics'] = True\nSENTRY_FEATURES['organizations:metrics-enhanced-alerts'] = True\n```\n\nmetrics-based alerting should become available; i.e., the Metric Alerts option visible in the UI and both features return True in sentry shell.\n\n### Actual Result\n\n```\nType \"help\", \"copyright\", \"credits\" or \"license\" for more information.\n(InteractiveConsole)\n>>> from sentry import features\n>>> print(features.has('organizations:metrics-enhanced-alerts', None))\nFalse\n>>> print(features.has('organizations:metrics', None))\nFalse\n```\n\n\n### Product Area\n\nAlerts\n\n### Link\n\n_No response_\n\n### DSN\n\n_No response_\n\n### Version\n\n25.3.0",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2025-10-16T11:11:14+00:00",
+    "closed_at": "2025-10-17T18:38:32+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 3,
+    "url": "https://github.com/getsentry/sentry/issues/101586"
+  },
+  {
+    "number": 101582,
+    "title": "Add option to delete logs",
+    "body": "### Problem Statement\n\nIt is currently not possible to delete logs from Sentry, either individually or in bulk. \n\n### Solution Brainstorm\n\nAdd the option to delete logs to the UI.\n\nThe workaround at the moment, in extreme cases, is to delete the entire project in Sentry.\n\n### Product Area\n\nSettings",
+    "text": "Add option to delete logs ### Problem Statement\n\nIt is currently not possible to delete logs from Sentry, either individually or in bulk. \n\n### Solution Brainstorm\n\nAdd the option to delete logs to the UI.\n\nThe workaround at the moment, in extreme cases, is to delete the entire project in Sentry.\n\n### Product Area\n\nSettings",
+    "labels": [
+      "Product Area: Explore"
+    ],
+    "state": "open",
+    "created_at": "2025-10-16T09:41:59+00:00",
+    "closed_at": null,
+    "assignee": null,
+    "assignees": [],
+    "comments": 4,
+    "url": "https://github.com/getsentry/sentry/issues/101582"
+  },
+  {
+    "number": 101581,
+    "title": "Alerts on Number of Errors does not work",
+    "body": "Hi,\n\nOur sentry version is 25.8.0. When We try to define an alert on Number of Errors, even the conditions are met(for testing we have set very basic level) , it does not trigger any alert. What possible reason may cause this? Does anyone faced same or similar case? \n\nKind regards.\n\n<img width=\"1210\" height=\"626\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/2bf3e95b-7532-412f-9764-6fba52fb1580\" />\n<img width=\"1211\" height=\"235\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/11095789-1ca0-48dc-9240-1984063a20f1\" />",
+    "text": "Alerts on Number of Errors does not work Hi,\n\nOur sentry version is 25.8.0. When We try to define an alert on Number of Errors, even the conditions are met(for testing we have set very basic level) , it does not trigger any alert. What possible reason may cause this? Does anyone faced same or similar case? \n\nKind regards.\n\n<img width=\"1210\" height=\"626\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/2bf3e95b-7532-412f-9764-6fba52fb1580\" />\n<img width=\"1211\" height=\"235\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/11095789-1ca0-48dc-9240-1984063a20f1\" />",
+    "labels": [
+      "Product Area: Alerts",
+      "Bug"
+    ],
+    "state": "open",
+    "created_at": "2025-10-16T09:36:51+00:00",
+    "closed_at": null,
+    "assignee": null,
+    "assignees": [],
+    "comments": 3,
+    "url": "https://github.com/getsentry/sentry/issues/101581"
+  },
+  {
+    "number": 101578,
+    "title": "Hide \"view more events\" on legacy plans like mm1 or small plan",
+    "body": "### Problem Statement\n\nLegacy plans like \"Small plan\" do not have access to \"view more events\" inside issue details.\n\n### Solution Brainstorm\n\nHide \"view more events\" section from issue details if missing discover-basic feature.\n\n### Product Area\n\nIssues",
+    "text": "Hide \"view more events\" on legacy plans like mm1 or small plan ### Problem Statement\n\nLegacy plans like \"Small plan\" do not have access to \"view more events\" inside issue details.\n\n### Solution Brainstorm\n\nHide \"view more events\" section from issue details if missing discover-basic feature.\n\n### Product Area\n\nIssues",
+    "labels": [
+      "Product Area: Issues",
+      "Bug",
+      "Issues > Details"
+    ],
+    "state": "open",
+    "created_at": "2025-10-16T00:47:27+00:00",
+    "closed_at": null,
+    "assignee": null,
+    "assignees": [],
+    "comments": 5,
+    "url": "https://github.com/getsentry/sentry/issues/101578"
+  },
+  {
+    "number": 101528,
+    "title": "Flaky test: test_apply_new_fingerprinting_rules",
+    "body": "## Flaky Test Detected\n\n**Test:** `tests/sentry/tasks/test_reprocessing2.py::test_apply_new_fingerprinting_rules`\n\nStatistics over the last 30 days:\n    * Runs Recorded: 746\n    * Flakes Failed: 1 (0.134048%)\n    * Flakes Retried: 1 (0.134048%)\n\n### Example Flakes:\n\n- https://github.com/getsentry/sentry/actions/runs/18511554815/job/52753434710\n\n\nThis flaky test needs to be addressed. Please choose one:\n\n1.  **Fix the flakiness**. Easier said than done, I know.\n2.  **Delete the test**, if its value is lower than its costs. Only the test\n    owner can decide this.\n3.  **Reassign this issue**.\n    - If there's a better owner for this task, please consider updating\n      CODEOWNERS to help the system work better in future.\n    - If this flakiness is caused by a flaw in the test process _itself_, then\n      team-devinfra may be the best owner.\n\nIf this issue has no movement for two weeks, you may see a PR proposing to\ndelete this flaky test.\n\n---\n\n**See also:**\n[Flaky Test Policy & Responsibilities](https://www.notion.so/sentry/Flaky-Test-Policy-Responsibilities-2078b10e4b5d804a8c53de7dd52d3c43)\n\n<!-- flaky-test-metadata-do-not-remove\n{\"nodeid\": \"tests/sentry/tasks/test_reprocessing2.py::test_apply_new_fingerprinting_rules\"}\n-->\n\n",
+    "text": "Flaky test: test_apply_new_fingerprinting_rules ## Flaky Test Detected\n\n**Test:** `tests/sentry/tasks/test_reprocessing2.py::test_apply_new_fingerprinting_rules`\n\nStatistics over the last 30 days:\n    * Runs Recorded: 746\n    * Flakes Failed: 1 (0.134048%)\n    * Flakes Retried: 1 (0.134048%)\n\n### Example Flakes:\n\n- https://github.com/getsentry/sentry/actions/runs/18511554815/job/52753434710\n\n\nThis flaky test needs to be addressed. Please choose one:\n\n1.  **Fix the flakiness**. Easier said than done, I know.\n2.  **Delete the test**, if its value is lower than its costs. Only the test\n    owner can decide this.\n3.  **Reassign this issue**.\n    - If there's a better owner for this task, please consider updating\n      CODEOWNERS to help the system work better in future.\n    - If this flakiness is caused by a flaw in the test process _itself_, then\n      team-devinfra may be the best owner.\n\nIf this issue has no movement for two weeks, you may see a PR proposing to\ndelete this flaky test.\n\n---\n\n**See also:**\n[Flaky Test Policy & Responsibilities](https://www.notion.so/sentry/Flaky-Test-Policy-Responsibilities-2078b10e4b5d804a8c53de7dd52d3c43)\n\n<!-- flaky-test-metadata-do-not-remove\n{\"nodeid\": \"tests/sentry/tasks/test_reprocessing2.py::test_apply_new_fingerprinting_rules\"}\n-->\n\n",
+    "labels": [
+      "system:flakiness"
+    ],
+    "state": "open",
+    "created_at": "2025-10-15T17:25:01+00:00",
+    "closed_at": null,
+    "assignee": null,
+    "assignees": [],
+    "comments": 1,
+    "url": "https://github.com/getsentry/sentry/issues/101528"
+  },
+  {
+    "number": 101526,
+    "title": "Flaky test: test_max_events",
+    "body": "## Flaky Test Detected\n\n**Test:** `tests/sentry/tasks/test_reprocessing2.py::test_max_events[None-delete]`\n\nStatistics over the last 30 days:\n    * Runs Recorded: 746\n    * Flakes Failed: 1 (0.134048%)\n    * Flakes Retried: 1 (0.134048%)\n\n### Example Flakes:\n\n- https://github.com/getsentry/sentry/actions/runs/18511554815/job/52753434710\n\n\nThis flaky test needs to be addressed. Please choose one:\n\n1.  **Fix the flakiness**. Easier said than done, I know.\n2.  **Delete the test**, if its value is lower than its costs. Only the test\n    owner can decide this.\n3.  **Reassign this issue**.\n    - If there's a better owner for this task, please consider updating\n      CODEOWNERS to help the system work better in future.\n    - If this flakiness is caused by a flaw in the test process _itself_, then\n      team-devinfra may be the best owner.\n\nIf this issue has no movement for two weeks, you may see a PR proposing to\ndelete this flaky test.\n\n---\n\n**See also:**\n[Flaky Test Policy & Responsibilities](https://www.notion.so/sentry/Flaky-Test-Policy-Responsibilities-2078b10e4b5d804a8c53de7dd52d3c43)\n\n<!-- flaky-test-metadata-do-not-remove\n{\"nodeid\": \"tests/sentry/tasks/test_reprocessing2.py::test_max_events[None-delete]\"}\n-->\n\n",
+    "text": "Flaky test: test_max_events ## Flaky Test Detected\n\n**Test:** `tests/sentry/tasks/test_reprocessing2.py::test_max_events[None-delete]`\n\nStatistics over the last 30 days:\n    * Runs Recorded: 746\n    * Flakes Failed: 1 (0.134048%)\n    * Flakes Retried: 1 (0.134048%)\n\n### Example Flakes:\n\n- https://github.com/getsentry/sentry/actions/runs/18511554815/job/52753434710\n\n\nThis flaky test needs to be addressed. Please choose one:\n\n1.  **Fix the flakiness**. Easier said than done, I know.\n2.  **Delete the test**, if its value is lower than its costs. Only the test\n    owner can decide this.\n3.  **Reassign this issue**.\n    - If there's a better owner for this task, please consider updating\n      CODEOWNERS to help the system work better in future.\n    - If this flakiness is caused by a flaw in the test process _itself_, then\n      team-devinfra may be the best owner.\n\nIf this issue has no movement for two weeks, you may see a PR proposing to\ndelete this flaky test.\n\n---\n\n**See also:**\n[Flaky Test Policy & Responsibilities](https://www.notion.so/sentry/Flaky-Test-Policy-Responsibilities-2078b10e4b5d804a8c53de7dd52d3c43)\n\n<!-- flaky-test-metadata-do-not-remove\n{\"nodeid\": \"tests/sentry/tasks/test_reprocessing2.py::test_max_events[None-delete]\"}\n-->\n\n",
+    "labels": [
+      "system:flakiness",
+      "Tests"
+    ],
+    "state": "open",
+    "created_at": "2025-10-15T17:08:34+00:00",
+    "closed_at": null,
+    "assignee": null,
+    "assignees": [],
+    "comments": 1,
+    "url": "https://github.com/getsentry/sentry/issues/101526"
+  },
+  {
+    "number": 101501,
+    "title": "Send a slack notification for new Session Replay with details and AI Summary",
+    "body": "### Problem Statement\n\nOur team relies heavily on Sentry’s Session Replay to review user sessions and gain valuable insights. As our product grows, the number of recorded sessions increases significantly—making it increasingly difficult to identify which sessions warrant deeper investigation. The AI Summary feature has become essential for quickly surfacing the most interesting or relevant sessions.\n\nHowever, the current workflow requires us to manually monitor and sort through sessions in Sentry. Receiving an automated Slack message in a dedicated channel containing the session link, key session details, and the AI Summary would greatly optimize our process. This integration would help the team efficiently focus attention on the sessions that matter most, saving substantial time and improving our overall review workflow.\n\n### Solution Brainstorm\n\n_No response_\n\n### Product Area\n\nReplays",
+    "text": "Send a slack notification for new Session Replay with details and AI Summary ### Problem Statement\n\nOur team relies heavily on Sentry’s Session Replay to review user sessions and gain valuable insights. As our product grows, the number of recorded sessions increases significantly—making it increasingly difficult to identify which sessions warrant deeper investigation. The AI Summary feature has become essential for quickly surfacing the most interesting or relevant sessions.\n\nHowever, the current workflow requires us to manually monitor and sort through sessions in Sentry. Receiving an automated Slack message in a dedicated channel containing the session link, key session details, and the AI Summary would greatly optimize our process. This integration would help the team efficiently focus attention on the sessions that matter most, saving substantial time and improving our overall review workflow.\n\n### Solution Brainstorm\n\n_No response_\n\n### Product Area\n\nReplays",
+    "labels": [
+      "Product Area: Replays",
+      "Waiting for: Community",
+      "Feature"
+    ],
+    "state": "open",
+    "created_at": "2025-10-15T06:59:49+00:00",
+    "closed_at": null,
+    "assignee": null,
+    "assignees": [],
+    "comments": 3,
+    "url": "https://github.com/getsentry/sentry/issues/101501"
+  },
+  {
+    "number": 101500,
+    "title": "Dogfood HTTP request source",
+    "body": "We recently merged https://github.com/getsentry/sentry-python/pull/4902 in the Python SDK but disabled the flag by default.\n\nWe will now dogfood the feature before enabling the flag by default.\n\nThe corresponding UI for handling the new attributes for `http.client` spans has already been merged: https://github.com/getsentry/sentry/pull/101296",
+    "text": "Dogfood HTTP request source We recently merged https://github.com/getsentry/sentry-python/pull/4902 in the Python SDK but disabled the flag by default.\n\nWe will now dogfood the feature before enabling the flag by default.\n\nThe corresponding UI for handling the new attributes for `http.client` spans has already been merged: https://github.com/getsentry/sentry/pull/101296",
+    "labels": [
+      "Component: SDK",
+      "Feature"
+    ],
+    "state": "closed",
+    "created_at": "2025-10-15T06:40:54+00:00",
+    "closed_at": "2025-10-15T11:42:35+00:00",
+    "assignee": "alexander-alderman-webb",
+    "assignees": [
+      "alexander-alderman-webb"
+    ],
+    "comments": 1,
+    "url": "https://github.com/getsentry/sentry/issues/101500"
+  },
+  {
+    "number": 101445,
+    "title": "Add API support to look up Sentry issues by linked Jira issue",
+    "body": "### Problem Statement\n\nReported via [Zendesk ticket](https://sentry.zendesk.com/agent/tickets/164640): Right now, the API only lets you [fetch external issues ](https://docs.sentry.io/api/integration/retrieve-custom-integration-issue-links-for-the-given-sentry-issue/) for a selected Sentry issue, but not the other way around. Currently, there isn't a way to query Sentry issues by a Jira issue ID. It’d be helpful to have an endpoint that returns all Sentry issues linked to a specific Jira ticket.\n\n### Solution Brainstorm\n\n_No response_\n\n### Product Area\n\nSettings - Integrations",
+    "text": "Add API support to look up Sentry issues by linked Jira issue ### Problem Statement\n\nReported via [Zendesk ticket](https://sentry.zendesk.com/agent/tickets/164640): Right now, the API only lets you [fetch external issues ](https://docs.sentry.io/api/integration/retrieve-custom-integration-issue-links-for-the-given-sentry-issue/) for a selected Sentry issue, but not the other way around. Currently, there isn't a way to query Sentry issues by a Jira issue ID. It’d be helpful to have an endpoint that returns all Sentry issues linked to a specific Jira ticket.\n\n### Solution Brainstorm\n\n_No response_\n\n### Product Area\n\nSettings - Integrations",
+    "labels": [
+      "Product Area: Settings - Integrations",
+      "Feature",
+      "Jira"
+    ],
+    "state": "open",
+    "created_at": "2025-10-14T16:58:44+00:00",
+    "closed_at": null,
+    "assignee": null,
+    "assignees": [],
+    "comments": 3,
+    "url": "https://github.com/getsentry/sentry/issues/101445"
+  },
+  {
+    "number": 101431,
+    "title": "Generic “An Error Occurred” Toast when Transferring Projects, underlying Rate Limiting Not Exposed",
+    "body": "### Environment\n\nSaaS (https://sentry.io/)\n\n### Steps to Reproduce\n\n1. Transfer more than three projects between organizations within 3600 seconds (1 hour).\n2. On the fourth transfer (or any subsequent attempt within that window), the transfer fails.\n3. The UI displays a generic toast with the message: “Error transferring ....”.\n4. Open the network inspector in your browser to inspect the failed request.\n5. You’ll see that the real API response indicates a rate limiting error (429).\n\n### Expected Result\n\nThe UI should show a more specific and user-friendly error message (e.g., “You’ve reached the project transfer limit. Please wait before trying again.”) instead of the generic toast.\n\n### Actual Result\n\n<img width=\"433\" height=\"113\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/1eb5ffbe-e19e-4805-8412-e2b451f0f86d\" />\n\n<img width=\"979\" height=\"156\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/c1f67699-45f8-41d2-a874-6647757ac9b7\" />\n\n### Product Area\n\nSettings - Projects\n\n### Link\n\n_No response_\n\n### DSN\n\n_No response_\n\n### Version\n\n_No response_",
+    "text": "Generic “An Error Occurred” Toast when Transferring Projects, underlying Rate Limiting Not Exposed ### Environment\n\nSaaS (https://sentry.io/)\n\n### Steps to Reproduce\n\n1. Transfer more than three projects between organizations within 3600 seconds (1 hour).\n2. On the fourth transfer (or any subsequent attempt within that window), the transfer fails.\n3. The UI displays a generic toast with the message: “Error transferring ....”.\n4. Open the network inspector in your browser to inspect the failed request.\n5. You’ll see that the real API response indicates a rate limiting error (429).\n\n### Expected Result\n\nThe UI should show a more specific and user-friendly error message (e.g., “You’ve reached the project transfer limit. Please wait before trying again.”) instead of the generic toast.\n\n### Actual Result\n\n<img width=\"433\" height=\"113\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/1eb5ffbe-e19e-4805-8412-e2b451f0f86d\" />\n\n<img width=\"979\" height=\"156\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/c1f67699-45f8-41d2-a874-6647757ac9b7\" />\n\n### Product Area\n\nSettings - Projects\n\n### Link\n\n_No response_\n\n### DSN\n\n_No response_\n\n### Version\n\n_No response_",
+    "labels": [
+      "Product Area: Settings - Projects",
+      "Bug"
+    ],
+    "state": "closed",
+    "created_at": "2025-10-14T14:24:44+00:00",
+    "closed_at": "2025-10-21T08:24:33+00:00",
+    "assignee": "obostjancic",
+    "assignees": [
+      "obostjancic"
+    ],
+    "comments": 4,
+    "url": "https://github.com/getsentry/sentry/issues/101431"
+  },
+  {
+    "number": 101427,
+    "title": "Support standard login with optional SSO",
+    "body": "### Problem Statement\n\nI would like to re-request this feature because it's very important to allow password login alongside SSO. Previous [issue](https://github.com/getsentry/sentry/issues/4633) was closed, but in fact [never fixed](https://github.com/getsentry/sentry/pull/16247#issuecomment-633897730).\n\n### Solution Brainstorm\n\n_No response_\n\n### Product Area\n\nSign In",
+    "text": "Support standard login with optional SSO ### Problem Statement\n\nI would like to re-request this feature because it's very important to allow password login alongside SSO. Previous [issue](https://github.com/getsentry/sentry/issues/4633) was closed, but in fact [never fixed](https://github.com/getsentry/sentry/pull/16247#issuecomment-633897730).\n\n### Solution Brainstorm\n\n_No response_\n\n### Product Area\n\nSign In",
+    "labels": [
+      "Product Area: Settings - Auth"
+    ],
+    "state": "open",
+    "created_at": "2025-10-14T13:29:28+00:00",
+    "closed_at": null,
+    "assignee": null,
+    "assignees": [],
+    "comments": 6,
+    "url": "https://github.com/getsentry/sentry/issues/101427"
+  },
+  {
+    "number": 101425,
+    "title": "Uptime page fails to load",
+    "body": "### Environment\n\nSaaS (https://sentry.io/)\n\n### Steps to Reproduce\n\nThe customer's Uptime page fails to load correctly. Instead of rendering the expected content, it displays:\n\n<img width=\"591\" height=\"44\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/74d68f01-c86b-4506-99aa-1fd242572c39\" />\n\n[Error in Sentry](https://sentry.sentry.io/issues/6910752696/events/fb4614ecc7c2449fab20467d7e692ce1/)\n\n### Expected Result\n\nThe page should load\n\n### Actual Result\n\nThe page doesn't currently load.\n\n### Product Area\n\nCrons\n\n### Link\n\n_No response_\n\n### DSN\n\n_No response_\n\n### Version\n\n_No response_",
+    "text": "Uptime page fails to load ### Environment\n\nSaaS (https://sentry.io/)\n\n### Steps to Reproduce\n\nThe customer's Uptime page fails to load correctly. Instead of rendering the expected content, it displays:\n\n<img width=\"591\" height=\"44\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/74d68f01-c86b-4506-99aa-1fd242572c39\" />\n\n[Error in Sentry](https://sentry.sentry.io/issues/6910752696/events/fb4614ecc7c2449fab20467d7e692ce1/)\n\n### Expected Result\n\nThe page should load\n\n### Actual Result\n\nThe page doesn't currently load.\n\n### Product Area\n\nCrons\n\n### Link\n\n_No response_\n\n### DSN\n\n_No response_\n\n### Version\n\n_No response_",
+    "labels": [
+      "Product Area: Crons",
+      "Waiting for: Product Owner",
+      "Bug",
+      "Crons"
+    ],
+    "state": "open",
+    "created_at": "2025-10-14T12:18:47+00:00",
+    "closed_at": null,
+    "assignee": null,
+    "assignees": [],
+    "comments": 3,
+    "url": "https://github.com/getsentry/sentry/issues/101425"
+  },
+  {
+    "number": 101421,
+    "title": "Event not found when opening an event from Performance issue in Discover",
+    "body": "### Environment\n\nSaaS (https://sentry.io/)\n\n### Steps to Reproduce\n\n1. Search for a Performance Issue in Discover using the Issue ID\n2. Open any of the events resulting \n\n### Expected Result\n\nTo open the event in the issue details page.\n\n### Actual Result\n\nEvent not found error.\n[Example search](https://sentry.sentry.io/explore/discover/results/?dataset=issuePlatform&field=title&field=release&field=environment&field=user.display&field=timestamp&interval=1d&name=N%2B1%20Query&project=1&query=issue%3ASENTRY-48NB&queryDataset=error-events&sort=-timestamp&statsPeriod=84d&yAxis=count%28%29&yAxis=count_unique%28user%29)\n[Example link to event](https://sentry.sentry.io/sentry/sentry/events/2a0b99caf7ae4c57a4da91370961d102/?dataset=issuePlatform&field=title&field=release&field=environment&field=user.display&field=timestamp&interval=1d&name=N%2B1%20Query&project=1&query=issue%3ASENTRY-48NB&queryDataset=error-events&referrer=discover-events-table&sort=-timestamp&statsPeriod=84d&yAxis=count%28%29&yAxis=count_unique%28user%29)\n\nThe current workaround to see specific events from the issue is to search for events on the issues page (Open issue -> View more events). \n\n### Product Area\n\nIssues\n\n### Link\n\n_No response_\n\n### DSN\n\n_No response_\n\n### Version\n\n_No response_",
+    "text": "Event not found when opening an event from Performance issue in Discover ### Environment\n\nSaaS (https://sentry.io/)\n\n### Steps to Reproduce\n\n1. Search for a Performance Issue in Discover using the Issue ID\n2. Open any of the events resulting \n\n### Expected Result\n\nTo open the event in the issue details page.\n\n### Actual Result\n\nEvent not found error.\n[Example search](https://sentry.sentry.io/explore/discover/results/?dataset=issuePlatform&field=title&field=release&field=environment&field=user.display&field=timestamp&interval=1d&name=N%2B1%20Query&project=1&query=issue%3ASENTRY-48NB&queryDataset=error-events&sort=-timestamp&statsPeriod=84d&yAxis=count%28%29&yAxis=count_unique%28user%29)\n[Example link to event](https://sentry.sentry.io/sentry/sentry/events/2a0b99caf7ae4c57a4da91370961d102/?dataset=issuePlatform&field=title&field=release&field=environment&field=user.display&field=timestamp&interval=1d&name=N%2B1%20Query&project=1&query=issue%3ASENTRY-48NB&queryDataset=error-events&referrer=discover-events-table&sort=-timestamp&statsPeriod=84d&yAxis=count%28%29&yAxis=count_unique%28user%29)\n\nThe current workaround to see specific events from the issue is to search for events on the issues page (Open issue -> View more events). \n\n### Product Area\n\nIssues\n\n### Link\n\n_No response_\n\n### DSN\n\n_No response_\n\n### Version\n\n_No response_",
+    "labels": [
+      "Product Area: Issues",
+      "Bug"
+    ],
+    "state": "open",
+    "created_at": "2025-10-14T09:05:56+00:00",
+    "closed_at": null,
+    "assignee": null,
+    "assignees": [],
+    "comments": 5,
+    "url": "https://github.com/getsentry/sentry/issues/101421"
+  },
+  {
+    "number": 101415,
+    "title": "Event description not updated when navigating to previous/next event",
+    "body": "### Environment\n\nSaaS (https://sentry.io/)\n\n### Steps to Reproduce\n\nSee https://github.com/getsentry/sentry-dotnet/issues/4610#issuecomment-3399138354 for details.\n\nThe code in that example is .NET but it could be done with any API as long as the resulting events are all grouped together but don't have identical descriptions.\n\nAt that point, the issue/bug is that when you click on an event from the dashboard, the event title is populated with the event name/description of the event you clicked on. \n\nYou can then navigate to previous/subsequent events in the same group and the event details update correctly, but the event name/description in the title do not (they still reflect the event name/description of the first  event that was displayed). This leads to a disconnect between what the user is seeing in the event title and what they are viewing on their screen (and caused the user above to believe there were other more nefarious problems afoot).  \n\n### Expected Result\n\nThe event name/description at the top of the event details should be updated, where necessary, to reflect whatever event is currently being shown in the event details.\n\n### Actual Result\n\nThe event name/description do not get updated when navigating to prior/subsequent events in the group/series.\n\n### Product Area\n\nIssues\n\n### Link\n\n_No response_\n\n### DSN\n\n_No response_\n\n### Version\n\n_No response_",
+    "text": "Event description not updated when navigating to previous/next event ### Environment\n\nSaaS (https://sentry.io/)\n\n### Steps to Reproduce\n\nSee https://github.com/getsentry/sentry-dotnet/issues/4610#issuecomment-3399138354 for details.\n\nThe code in that example is .NET but it could be done with any API as long as the resulting events are all grouped together but don't have identical descriptions.\n\nAt that point, the issue/bug is that when you click on an event from the dashboard, the event title is populated with the event name/description of the event you clicked on. \n\nYou can then navigate to previous/subsequent events in the same group and the event details update correctly, but the event name/description in the title do not (they still reflect the event name/description of the first  event that was displayed). This leads to a disconnect between what the user is seeing in the event title and what they are viewing on their screen (and caused the user above to believe there were other more nefarious problems afoot).  \n\n### Expected Result\n\nThe event name/description at the top of the event details should be updated, where necessary, to reflect whatever event is currently being shown in the event details.\n\n### Actual Result\n\nThe event name/description do not get updated when navigating to prior/subsequent events in the group/series.\n\n### Product Area\n\nIssues\n\n### Link\n\n_No response_\n\n### DSN\n\n_No response_\n\n### Version\n\n_No response_",
+    "labels": [
+      "Product Area: Issues"
+    ],
+    "state": "closed",
+    "created_at": "2025-10-13T21:45:10+00:00",
+    "closed_at": "2025-10-14T20:08:14+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 2,
+    "url": "https://github.com/getsentry/sentry/issues/101415"
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "full_name": "kubernetes/kubernetes",
+  "description": "Production-Grade Container Scheduling and Management",
+  "language": "Go",
+  "created_at": "2014-06-06T22:56:04+00:00",
+  "updated_at": "2025-10-22T11:25:20+00:00",
+  "stargazers": 118141,
+  "forks": 41566,
+  "url": "https://github.com/kubernetes/kubernetes",
+  "organization": "kubernetes"
+}

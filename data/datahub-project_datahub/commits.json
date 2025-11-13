@@ -1,0 +1,4002 @@
+[
+  {
+    "sha": "fd00f04b0f8e95dac55cd5864f40bdb3a4101ee5",
+    "message": "SE-123: added product update resolver (#14980)",
+    "author": "benjiaming",
+    "committer": "web-flow",
+    "date": "2025-10-21T22:18:01+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/fd00f04b0f8e95dac55cd5864f40bdb3a4101ee5"
+  },
+  {
+    "sha": "edcc8bca76f0a4d9b8f27dd3f2665dd4bb727ba0",
+    "message": "feat(elasticsearch-setup): system-update replacement for elasticsearch-setup (#15058)",
+    "author": "david-leifker",
+    "committer": "web-flow",
+    "date": "2025-10-21T20:57:36+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/edcc8bca76f0a4d9b8f27dd3f2665dd4bb727ba0"
+  },
+  {
+    "sha": "2973da553f4796125f62fa0bd512362268e8f388",
+    "message": "feat(sql-setup): system-update replacement for mysql/postgres setup (#15044)",
+    "author": "david-leifker",
+    "committer": "web-flow",
+    "date": "2025-10-21T20:07:52+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/2973da553f4796125f62fa0bd512362268e8f388"
+  },
+  {
+    "sha": "8f21a6c6ce005e2988d0c6d6d7440b50a3df063c",
+    "message": "feat(homepage): add default platforms module on the homepage (#14942)\n\nCo-authored-by: Chris Collins <chriscollins3456@gmail.com>",
+    "author": "purnimagarg1",
+    "committer": "web-flow",
+    "date": "2025-10-21T19:37:58+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/8f21a6c6ce005e2988d0c6d6d7440b50a3df063c"
+  },
+  {
+    "sha": "d0bd2d50e4c9ae42d00bfbf3de8fa159b8af4013",
+    "message": "feat(ui): Show all views in settings (#14971)",
+    "author": "sakethvarma397",
+    "committer": "web-flow",
+    "date": "2025-10-21T14:54:33+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/d0bd2d50e4c9ae42d00bfbf3de8fa159b8af4013"
+  },
+  {
+    "sha": "7628ab3fa4a2e25289b886de3d9201883373745e",
+    "message": "fix(redsfhit): fix closed cursor (#15065)",
+    "author": "sgomezvillamor",
+    "committer": "web-flow",
+    "date": "2025-10-21T14:26:10+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/7628ab3fa4a2e25289b886de3d9201883373745e"
+  },
+  {
+    "sha": "de38fd048e286eac0578aaa4dc4dade7c56b0170",
+    "message": "feat(ui) Add new file upload to S3 extension in the UI (#15061)\n\nCo-authored-by: v-tarasevich-blitz-brain <v.tarasevich@blitz-brain.com>",
+    "author": "chriscollins3456",
+    "committer": "web-flow",
+    "date": "2025-10-21T14:20:43+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/de38fd048e286eac0578aaa4dc4dade7c56b0170"
+  },
+  {
+    "sha": "0b5616208fdb98d610c53d5750c1dfe7c486173f",
+    "message": "docs(ingestion/bigquery): update docs to cover bigquery.tables.getData for use_tables_list_query_v2 parameter (#14728)",
+    "author": "acrylJonny",
+    "committer": "web-flow",
+    "date": "2025-10-21T13:42:41+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/0b5616208fdb98d610c53d5750c1dfe7c486173f"
+  },
+  {
+    "sha": "bca63189fe73b68d2749e99af8ca4ebe41de371e",
+    "message": "ci(label): add username to pr-labeler (#15064)",
+    "author": "yoonhyejin",
+    "committer": "web-flow",
+    "date": "2025-10-21T10:07:08+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/bca63189fe73b68d2749e99af8ca4ebe41de371e"
+  },
+  {
+    "sha": "c436e97e84b3b3cd00bb1526e9b5e1338da83d2b",
+    "message": "fix(ui): Removing unused props and trimming down the graphql objects (#15043)",
+    "author": "sakethvarma397",
+    "committer": "web-flow",
+    "date": "2025-10-21T08:10:05+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/c436e97e84b3b3cd00bb1526e9b5e1338da83d2b"
+  },
+  {
+    "sha": "27fca1c0bfa6f1fbafa1245e694fcdbd7b4c3d10",
+    "message": "feat(ui/platform): Adds env variable to control default skipHighlighting search flag (#15038)",
+    "author": "sakethvarma397",
+    "committer": "web-flow",
+    "date": "2025-10-21T07:47:54+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/27fca1c0bfa6f1fbafa1245e694fcdbd7b4c3d10"
+  },
+  {
+    "sha": "0f63e6d367a5a775bc905101f0f346dbb7ee8155",
+    "message": "chore(redshift): log time taken queries (#15054)",
+    "author": "sgomezvillamor",
+    "committer": "web-flow",
+    "date": "2025-10-21T07:31:38+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/0f63e6d367a5a775bc905101f0f346dbb7ee8155"
+  },
+  {
+    "sha": "22c602dcaf901d1dc6ca96a5bb44d0a4bc2ee956",
+    "message": "feat(ingest/postgres,mysql): Add iam auth support for MySql and Postgresql source (#14899)",
+    "author": "treff7es",
+    "committer": "web-flow",
+    "date": "2025-10-21T06:33:39+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/22c602dcaf901d1dc6ca96a5bb44d0a4bc2ee956"
+  },
+  {
+    "sha": "b4b96ab8f998eec2b74cfe2ca42b432520afc02c",
+    "message": "feat(ui/ingest): unity-catalog => databricks (#14636)",
+    "author": "ligfx",
+    "committer": "web-flow",
+    "date": "2025-10-20T14:49:30+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/b4b96ab8f998eec2b74cfe2ca42b432520afc02c"
+  },
+  {
+    "sha": "33089b4eaa42adecda566112e23cfc445436b92e",
+    "message": "chore(docs): Clarifying listDomains query documentation (#15050)",
+    "author": "skrydal",
+    "committer": "web-flow",
+    "date": "2025-10-20T07:39:12+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/33089b4eaa42adecda566112e23cfc445436b92e"
+  },
+  {
+    "sha": "604e5df446f22ba729186961ae7f32fd785ffe7b",
+    "message": "chore(docker): upgrade OpenSearch from 2.17.0 to 2.19.3 (#15047)\n\nUpgrade local quickstart OpenSearch version to align with production version (2.19).\n\nChanges:\n- docker/profiles/docker-compose.prerequisites.yml: Update default DATAHUB_SEARCH_TAG from 2.17.0 to 2.19.3\n- docker/quickstart/docker-compose.quickstart-profile.yml: Update hardcoded image version from 2.17.0 to 2.19.3\n\nThis brings the local development environment in sync with the production OpenSearch version.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\nCo-Authored-By: Claude <noreply@anthropic.com>",
+    "author": "abedatahub",
+    "committer": "web-flow",
+    "date": "2025-10-19T13:48:11+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/604e5df446f22ba729186961ae7f32fd785ffe7b"
+  },
+  {
+    "sha": "ceafe2083bd548546bd274ee9df69f1c6eeb3666",
+    "message": "fix(security): Update dependencies to address multiple CVEs (addendum) (#15049)",
+    "author": "esteban",
+    "committer": "web-flow",
+    "date": "2025-10-19T02:07:42+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/ceafe2083bd548546bd274ee9df69f1c6eeb3666"
+  },
+  {
+    "sha": "d54dd9642d000486fb993efdb34c3d63cb5e01a9",
+    "message": "fix(security): Update dependencies to address multiple CVEs (#15045)",
+    "author": "esteban",
+    "committer": "web-flow",
+    "date": "2025-10-18T19:02:26+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/d54dd9642d000486fb993efdb34c3d63cb5e01a9"
+  },
+  {
+    "sha": "6fc68b6c6b039ff43b2158f38fb8bc9ce92c25cf",
+    "message": "feat(gms) Add new REST endpoint for retrieving files from S3 (#15048)",
+    "author": "chriscollins3456",
+    "committer": "web-flow",
+    "date": "2025-10-18T02:36:35+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/6fc68b6c6b039ff43b2158f38fb8bc9ce92c25cf"
+  },
+  {
+    "sha": "da4849895a4e7b1283019504384a87006b89b849",
+    "message": "feat(uploadFiles): add endpoint to get presigned upload url (#14943)\n\nCo-authored-by: Chris Collins <chriscollins3456@gmail.com>",
+    "author": "v-tarasevich-blitz-brain",
+    "committer": "web-flow",
+    "date": "2025-10-17T21:47:21+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/da4849895a4e7b1283019504384a87006b89b849"
+  },
+  {
+    "sha": "4650fb6bbae96cf50a3683c753f9b7a8004b5ab0",
+    "message": "fix(collectionModule): fix long entity name (#15033)",
+    "author": "v-tarasevich-blitz-brain",
+    "committer": "web-flow",
+    "date": "2025-10-17T16:53:06+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/4650fb6bbae96cf50a3683c753f9b7a8004b5ab0"
+  },
+  {
+    "sha": "46b5ce0d149f703463087f839866c2b0574b6bd5",
+    "message": "fix(ingestion/mongodb): Fix handling of arrays containing complex structures (#15026)",
+    "author": "skrydal",
+    "committer": "web-flow",
+    "date": "2025-10-17T16:49:05+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/46b5ce0d149f703463087f839866c2b0574b6bd5"
+  },
+  {
+    "sha": "7b454c75596ee3dd51584c6cd309a4f7afe81c67",
+    "message": "fix(mce-consumer): database max connections (#15042)",
+    "author": "david-leifker",
+    "committer": "web-flow",
+    "date": "2025-10-17T15:37:32+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/7b454c75596ee3dd51584c6cd309a4f7afe81c67"
+  },
+  {
+    "sha": "2578fa2b0a5fed42d70d305129a2062cef5c9fa9",
+    "message": "improvement(ui): consolidate all rich text editors to use editor in component library (#15009)\n\nCo-authored-by: Chris Collins <chriscollins3456@gmail.com>",
+    "author": "purnimagarg1",
+    "committer": "web-flow",
+    "date": "2025-10-17T14:36:15+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/2578fa2b0a5fed42d70d305129a2062cef5c9fa9"
+  },
+  {
+    "sha": "abad667d88a0888ef7e3cf591dc333f001cbeaf8",
+    "message": "fix(cypress): fix summaryTab.js (#15017)\n\nCo-authored-by: Chris Collins <chriscollins3456@gmail.com>",
+    "author": "v-tarasevich-blitz-brain",
+    "committer": "web-flow",
+    "date": "2025-10-17T14:34:08+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/abad667d88a0888ef7e3cf591dc333f001cbeaf8"
+  },
+  {
+    "sha": "65d613a99e825a24a53a6c0c53df025bb73d4690",
+    "message": "refactor(test): make python version ==3.11.x (#15035)",
+    "author": "anshbansal",
+    "committer": "web-flow",
+    "date": "2025-10-17T11:16:46+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/65d613a99e825a24a53a6c0c53df025bb73d4690"
+  },
+  {
+    "sha": "74d620fcc37d512588061f5635fdc9739a9f6acb",
+    "message": "chore(deps): bump github/codeql-action from 3 to 4 (#14985)\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-17T08:51:30+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/74d620fcc37d512588061f5635fdc9739a9f6acb"
+  },
+  {
+    "sha": "7b3cb7805ea79160412b7928424ac8611b476736",
+    "message": "chore(deps): bump actions/setup-java from 4 to 5 (#14759)\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-17T08:51:22+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/7b3cb7805ea79160412b7928424ac8611b476736"
+  },
+  {
+    "sha": "6af05ce7650eab6cdb89dc21f3fa38e55b40e3cd",
+    "message": "chore(deps): bump actions/github-script from 7 to 8 (#14761)\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-17T08:51:06+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/6af05ce7650eab6cdb89dc21f3fa38e55b40e3cd"
+  },
+  {
+    "sha": "e48008fa38bd3a94849f369cfef09b4f981ad5a8",
+    "message": "chore(deps): bump actions/labeler from 5 to 6 (#14760)\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-17T08:50:55+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/e48008fa38bd3a94849f369cfef09b4f981ad5a8"
+  },
+  {
+    "sha": "1703f424d210795e1ab265e8ca8c1d932678e9cc",
+    "message": "chore(deps): Upgrade to latest (com.mysql:mysql-connector-j) (#15018)",
+    "author": "relaxedboi",
+    "committer": "web-flow",
+    "date": "2025-10-17T07:38:55+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/1703f424d210795e1ab265e8ca8c1d932678e9cc"
+  },
+  {
+    "sha": "317d1292db82ac8a4c7bac7585289d712317e430",
+    "message": "fix(auth):allow colon in secret password (#15023)",
+    "author": "deepgarg760",
+    "committer": "web-flow",
+    "date": "2025-10-17T02:11:40+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/317d1292db82ac8a4c7bac7585289d712317e430"
+  },
+  {
+    "sha": "b301b134740b1275477f49a55db140abfc02a801",
+    "message": "docs(elasticsearch): add note for shim config (#15030)",
+    "author": "RyanHolstien",
+    "committer": "web-flow",
+    "date": "2025-10-16T19:26:56+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/b301b134740b1275477f49a55db140abfc02a801"
+  },
+  {
+    "sha": "878a55e72391548813b83944590a1aac8377d5f8",
+    "message": "refactor(test): refactor smoke test (#15019)",
+    "author": "anshbansal",
+    "committer": "web-flow",
+    "date": "2025-10-16T19:23:04+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/878a55e72391548813b83944590a1aac8377d5f8"
+  },
+  {
+    "sha": "caad6d5bdcad06bdc21a7959ecc163e82f021aad",
+    "message": "chore(): bump netty (#15027)",
+    "author": "david-leifker",
+    "committer": "web-flow",
+    "date": "2025-10-16T18:15:20+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/caad6d5bdcad06bdc21a7959ecc163e82f021aad"
+  },
+  {
+    "sha": "45dda5e33a9957de003c0cf7a5ec80f59cbd7e22",
+    "message": "feat(cli): add user `add` command (#15011)",
+    "author": "anshbansal",
+    "committer": "web-flow",
+    "date": "2025-10-16T15:06:59+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/45dda5e33a9957de003c0cf7a5ec80f59cbd7e22"
+  },
+  {
+    "sha": "b3d354bf8909e93277ae6275eda55ba6d0314424",
+    "message": "chore: migrate Unity catalog from deprecated SqlParsingBuilder to SqlParsingAggregator and remove SqlParsingBuilder (#15005)",
+    "author": "sgomezvillamor",
+    "committer": "web-flow",
+    "date": "2025-10-16T14:27:23+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/b3d354bf8909e93277ae6275eda55ba6d0314424"
+  },
+  {
+    "sha": "fb895c91e4d1b25f870b653b5940d2daa6a945a3",
+    "message": "doc(dev): update claude md for git worktrees (#15020)",
+    "author": "anshbansal",
+    "committer": "web-flow",
+    "date": "2025-10-16T13:41:22+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/fb895c91e4d1b25f870b653b5940d2daa6a945a3"
+  },
+  {
+    "sha": "6610883fe1c34ee78b189b2b142f8489d899cf58",
+    "message": "refactor(sdk): extract env variables into a single file (#15021)",
+    "author": "anshbansal",
+    "committer": "web-flow",
+    "date": "2025-10-16T13:34:43+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/6610883fe1c34ee78b189b2b142f8489d899cf58"
+  },
+  {
+    "sha": "afc6b138b78bbb98603527447f3171a8f4464c99",
+    "message": "fix(mongo-source): Add failing test for complex topic name parsing (#15002)\n\nCo-authored-by: Winnie <winnie@wrtn.io>",
+    "author": "chaiwon1",
+    "committer": "web-flow",
+    "date": "2025-10-16T13:18:02+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/afc6b138b78bbb98603527447f3171a8f4464c99"
+  },
+  {
+    "sha": "1934ed45e8ec38fdccd64188afd031bb91ec412c",
+    "message": "feat(ingestion): add ability to exclude archived mode reports. (#14978)\n\nCo-authored-by: Tamas Nemeth <treff7es@gmail.com>",
+    "author": "NehaGslab",
+    "committer": "web-flow",
+    "date": "2025-10-16T10:58:58+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/1934ed45e8ec38fdccd64188afd031bb91ec412c"
+  },
+  {
+    "sha": "10c28be20cfa5ac713eac9813575d678557217b6",
+    "message": "fix(test): remove un-necessary test (#15015)",
+    "author": "anshbansal",
+    "committer": "web-flow",
+    "date": "2025-10-16T07:44:43+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/10c28be20cfa5ac713eac9813575d678557217b6"
+  },
+  {
+    "sha": "3b0c34f84d9e75d649824a624c02f84fe114c8c3",
+    "message": "refactor(test): refactor smoke test (#15010)",
+    "author": "anshbansal",
+    "committer": "web-flow",
+    "date": "2025-10-16T05:06:38+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/3b0c34f84d9e75d649824a624c02f84fe114c8c3"
+  },
+  {
+    "sha": "f2321d5df9589f957c07450aef47793d75481697",
+    "message": "fix(externalEvents): fixes timeout issues for external events api (#14979)",
+    "author": "RyanHolstien",
+    "committer": "web-flow",
+    "date": "2025-10-15T19:20:23+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/f2321d5df9589f957c07450aef47793d75481697"
+  },
+  {
+    "sha": "673bed6595b6dade160de8c1f3d35215e71b5467",
+    "message": "test(summaryTab): cypress tests (#14808)",
+    "author": "v-tarasevich-blitz-brain",
+    "committer": "web-flow",
+    "date": "2025-10-15T18:17:18+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/673bed6595b6dade160de8c1f3d35215e71b5467"
+  },
+  {
+    "sha": "f02ef04e6da7c99aceb813f1b5023609933a6bc0",
+    "message": "fix(ingest/teradata):  Fix Teradata lineage URN generation to prevent extra database prefixes (#14715)",
+    "author": "treff7es",
+    "committer": "web-flow",
+    "date": "2025-10-15T10:29:26+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/f02ef04e6da7c99aceb813f1b5023609933a6bc0"
+  },
+  {
+    "sha": "ffd2e761b1a0a1da72bc4cff303790ae6e1ebac1",
+    "message": "fix(doc): Update permissions in redshift quickstart doc (#14909)",
+    "author": "treff7es",
+    "committer": "web-flow",
+    "date": "2025-10-15T09:58:50+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/ffd2e761b1a0a1da72bc4cff303790ae6e1ebac1"
+  },
+  {
+    "sha": "18d3eec8d70cd15a856035f32a6921e1e749b6c8",
+    "message": "feat(ingest/unity): Use sql to extract query history for usage (#14953)",
+    "author": "treff7es",
+    "committer": "web-flow",
+    "date": "2025-10-15T08:46:59+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/18d3eec8d70cd15a856035f32a6921e1e749b6c8"
+  },
+  {
+    "sha": "60f0abb72a7da7a47d063fc1fcc901eec8ad0f4b",
+    "message": "choir(ingestion/sqlparser): Bump sqlglot to v27.27.0 (#15008)",
+    "author": "treff7es",
+    "committer": "web-flow",
+    "date": "2025-10-15T08:46:30+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/60f0abb72a7da7a47d063fc1fcc901eec8ad0f4b"
+  },
+  {
+    "sha": "f9913cd944af2a86210cde21e9b895484d037ffe",
+    "message": "feat(cli): graphql command (#14781)",
+    "author": "shirshanka",
+    "committer": "web-flow",
+    "date": "2025-10-15T04:04:44+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/f9913cd944af2a86210cde21e9b895484d037ffe"
+  },
+  {
+    "sha": "e25a82abe3f12747951e0b12ae38dec0690e9c2e",
+    "message": "fix(ui) Move template editable changes to their own files (#14923)",
+    "author": "chriscollins3456",
+    "committer": "web-flow",
+    "date": "2025-10-14T17:29:05+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/e25a82abe3f12747951e0b12ae38dec0690e9c2e"
+  },
+  {
+    "sha": "559a08c9afa3468c1a2db48da86667a3c9db2e6a",
+    "message": "update tag editing to include name and updated menu (#14884)\n\nCo-authored-by: Anna Everhart <anna.everhart@datahub.com>",
+    "author": "annadoesdesign",
+    "committer": "web-flow",
+    "date": "2025-10-14T16:37:56+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/559a08c9afa3468c1a2db48da86667a3c9db2e6a"
+  },
+  {
+    "sha": "da0d4dd499eea6ef9dc5353b0f151a9702816125",
+    "message": "refactor(test): refactor smoke test (#15003)",
+    "author": "anshbansal",
+    "committer": "web-flow",
+    "date": "2025-10-14T15:45:13+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/da0d4dd499eea6ef9dc5353b0f151a9702816125"
+  },
+  {
+    "sha": "0f71cf0ebfbc33292a80108fd721a0660d5ca042",
+    "message": "chore(iceberg): bump dependency (#15001)",
+    "author": "sgomezvillamor",
+    "committer": "web-flow",
+    "date": "2025-10-14T14:33:31+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/0f71cf0ebfbc33292a80108fd721a0660d5ca042"
+  },
+  {
+    "sha": "c4e104eba2d913c42d64aecbd920df4ef6c147c2",
+    "message": "feat(dataproduct): output ports (#15000)",
+    "author": "sgomezvillamor",
+    "committer": "web-flow",
+    "date": "2025-10-14T13:49:04+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/c4e104eba2d913c42d64aecbd920df4ef6c147c2"
+  },
+  {
+    "sha": "4ce47187298bcf1eafca5c621ccb443ecf3b105f",
+    "message": "fix(ingest/mssql): ODBC connection always needs a database name (#14994)",
+    "author": "ligfx",
+    "committer": "web-flow",
+    "date": "2025-10-14T13:18:07+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/4ce47187298bcf1eafca5c621ccb443ecf3b105f"
+  },
+  {
+    "sha": "6e5b3580d8b7243de96d7dd7616b22276a1f91ce",
+    "message": "fix(python): skip pydantic_core 2.41.3 (#14997)",
+    "author": "sgomezvillamor",
+    "committer": "web-flow",
+    "date": "2025-10-14T10:57:56+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/6e5b3580d8b7243de96d7dd7616b22276a1f91ce"
+  },
+  {
+    "sha": "2b9d250c29c7d671bdd9339c53ce2ea934e97943",
+    "message": "fix(build): add ability to specificy constraints for bundled-venvs (#14999)\n\npydantic v2.41.3 released on oct 7th seems to have uploaded a corrupt whl. pydantic/pydantic-core#1841\nAdding the ability to specify constraints to exclude this and in future, any other package that we may need to skip for bundled_venvs.",
+    "author": "chakru-r",
+    "committer": "web-flow",
+    "date": "2025-10-14T10:43:37+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/2b9d250c29c7d671bdd9339c53ce2ea934e97943"
+  },
+  {
+    "sha": "a85c4ffca8936dd6403477ae2737fa29dd7de5ca",
+    "message": "refactor(test): refactor smoke test (#14998)",
+    "author": "anshbansal",
+    "committer": "web-flow",
+    "date": "2025-10-14T10:22:02+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/a85c4ffca8936dd6403477ae2737fa29dd7de5ca"
+  },
+  {
+    "sha": "d50a06329b4be7f515885ee203ce471888467b6d",
+    "message": "refactor(test): refactor smoke test (#14996)",
+    "author": "anshbansal",
+    "committer": "web-flow",
+    "date": "2025-10-14T08:39:41+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/d50a06329b4be7f515885ee203ce471888467b6d"
+  },
+  {
+    "sha": "7ee40853165c38a19f57925c41330fd46ad27386",
+    "message": "fix(ingest/grafana): filter out invalid input field workunits (#14972)",
+    "author": "anshbansal",
+    "committer": "web-flow",
+    "date": "2025-10-14T08:36:47+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/7ee40853165c38a19f57925c41330fd46ad27386"
+  },
+  {
+    "sha": "5f03c9448493a944e246fc5499e7064c47c2bb6d",
+    "message": "refactor(test): refactor smoke test (#14993)",
+    "author": "anshbansal",
+    "committer": "web-flow",
+    "date": "2025-10-14T06:21:29+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/5f03c9448493a944e246fc5499e7064c47c2bb6d"
+  },
+  {
+    "sha": "7e9b1353ac8f73d57d08c3fd15429566f2d936d8",
+    "message": "fix(ui): Entity text overflow in 'owner of' section (#14934)",
+    "author": "sakethvarma397",
+    "committer": "web-flow",
+    "date": "2025-10-14T01:55:37+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/7e9b1353ac8f73d57d08c3fd15429566f2d936d8"
+  },
+  {
+    "sha": "79eac47ec5aae2ca4120f4a64a3e364e9bfa9ca8",
+    "message": "fix(upsertLink): reorder fields to be consistent with Saas (#14986)",
+    "author": "v-tarasevich-blitz-brain",
+    "committer": "web-flow",
+    "date": "2025-10-13T19:10:56+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/79eac47ec5aae2ca4120f4a64a3e364e9bfa9ca8"
+  },
+  {
+    "sha": "b0581dfe5a753c0761a6f6d243ca344e4d6439ca",
+    "message": "quickstart Reload improvements (#14982)\n\nAdds two tasks reload and reloadEnv which work with any debug quickstart profile. They automatically detect the running profile to restart the correct set of services based on the running profile. The earlier profile specific tasks DebugReload[Env] are no longer needed (but still present, they now just delegate the call to these new tasks.\n\nThis also now handles ReloadEnv correctly for services that support hot-reloading. Some of the python service container names were not consistent across profiles, so this now detects the names based on the prefix as part of the auto-detection of running profile and services.",
+    "author": "chakru-r",
+    "committer": "web-flow",
+    "date": "2025-10-13T15:55:01+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/b0581dfe5a753c0761a6f6d243ca344e4d6439ca"
+  },
+  {
+    "sha": "ed4d3680a914297aad7743c50bded31f23bb37de",
+    "message": "build(actions): optimize docker layer caching for bundled-venvs (#14945)",
+    "author": "chakru-r",
+    "committer": "web-flow",
+    "date": "2025-10-13T15:54:14+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/ed4d3680a914297aad7743c50bded31f23bb37de"
+  },
+  {
+    "sha": "e4184fe251015e48239c603161241c0be7e4f295",
+    "message": "fix(api): add validation entity type for policy creation (#14955)",
+    "author": "anshbansal",
+    "committer": "web-flow",
+    "date": "2025-10-13T15:49:19+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/e4184fe251015e48239c603161241c0be7e4f295"
+  },
+  {
+    "sha": "d7b73b615dbc42eff6bbebbd94e2298853a1a7e2",
+    "message": "refactor(ui) : New great expectation logo (#14983)\n\nCo-authored-by: Deepak Garg <deepak.garg@datahub.com>",
+    "author": "DucNgoQuang",
+    "committer": "web-flow",
+    "date": "2025-10-13T15:37:11+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/d7b73b615dbc42eff6bbebbd94e2298853a1a7e2"
+  },
+  {
+    "sha": "c5cdce2c3da1d17f57a24584fca64de36bb50f65",
+    "message": "fix(upsertLink): remove log (#14984)",
+    "author": "v-tarasevich-blitz-brain",
+    "committer": "web-flow",
+    "date": "2025-10-13T14:54:35+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/c5cdce2c3da1d17f57a24584fca64de36bb50f65"
+  },
+  {
+    "sha": "db4a801f9dcf5988ce4575333db8a762637b4bbd",
+    "message": "fix(ci): only applies to master (#14981)",
+    "author": "david-leifker",
+    "committer": "web-flow",
+    "date": "2025-10-13T14:43:23+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/db4a801f9dcf5988ce4575333db8a762637b4bbd"
+  },
+  {
+    "sha": "9fb82a73adc180a061cc88a59147994d3bc0e3dd",
+    "message": "fix(ingest/deltalake) Deltalake ingestor doesn't delete metadata if the table is deleted.  (#14763)",
+    "author": "alplatonov",
+    "committer": "web-flow",
+    "date": "2025-10-13T13:51:17+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/9fb82a73adc180a061cc88a59147994d3bc0e3dd"
+  },
+  {
+    "sha": "82338628b63afc50c23e0296696428bd44e0205a",
+    "message": "fix(smoke-test):cleanup existing token and add wait (#14988)",
+    "author": "deepgarg760",
+    "committer": "web-flow",
+    "date": "2025-10-13T11:47:07+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/82338628b63afc50c23e0296696428bd44e0205a"
+  },
+  {
+    "sha": "6a167da408fa4d6de14149655e0792d6ef9a90a9",
+    "message": "fix(build): Add --copies flag to Python venv creation for better compatibility (#14120)",
+    "author": "pedro93",
+    "committer": "web-flow",
+    "date": "2025-10-13T11:45:02+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/6a167da408fa4d6de14149655e0792d6ef9a90a9"
+  },
+  {
+    "sha": "c20d2eb49e4b844ec9d619e4b3f84992136f0d5b",
+    "message": "fix(cli): remove pydantic warning (#14987)",
+    "author": "anshbansal",
+    "committer": "web-flow",
+    "date": "2025-10-13T10:27:01+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/c20d2eb49e4b844ec9d619e4b3f84992136f0d5b"
+  },
+  {
+    "sha": "e8c144362edbab968533400f5dfe983465da4c5f",
+    "message": "fix(ingest/dremio): Dremio sql parsing fix (#14974)",
+    "author": "treff7es",
+    "committer": "web-flow",
+    "date": "2025-10-13T09:03:19+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/e8c144362edbab968533400f5dfe983465da4c5f"
+  },
+  {
+    "sha": "b45d606062d23ea2b17404ebde76ee1226e416f0",
+    "message": "fix(authentication): fix PlayCacheSessionStore (#14754)\n\nCo-authored-by: trialiya <trialiya@gmail.com>\nCo-authored-by: Deepak Garg <deepak.garg@datahub.com>",
+    "author": "trialiya",
+    "committer": "web-flow",
+    "date": "2025-10-11T14:29:34+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/b45d606062d23ea2b17404ebde76ee1226e416f0"
+  },
+  {
+    "sha": "ef0b4a71ce77ec1b7ba7ef35ec9854998be6524c",
+    "message": "fix(impact): add missing executor pool (#14976)",
+    "author": "david-leifker",
+    "committer": "web-flow",
+    "date": "2025-10-10T23:28:59+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/ef0b4a71ce77ec1b7ba7ef35ec9854998be6524c"
+  },
+  {
+    "sha": "c5d70914cd703e5d6fbeed3149022fab5040baae",
+    "message": "feat(loadIndices): loadIndices upgrade (#14928)",
+    "author": "david-leifker",
+    "committer": "web-flow",
+    "date": "2025-10-10T14:53:42+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/c5d70914cd703e5d6fbeed3149022fab5040baae"
+  },
+  {
+    "sha": "a3fae8d1e246739d63dee78ea8e54da72b246fbf",
+    "message": "fix(log): do not consider error if not strict (#14977)",
+    "author": "anshbansal",
+    "committer": "web-flow",
+    "date": "2025-10-10T14:30:34+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/a3fae8d1e246739d63dee78ea8e54da72b246fbf"
+  },
+  {
+    "sha": "c94ea28140506bca12481601ca1740e27f27c527",
+    "message": "refactor(policy): Update policy check for get invite token and create invite token (#14941)\n\nCo-authored-by: Deepak Garg <deepak.garg@datahub.com>",
+    "author": "DucNgoQuang",
+    "committer": "web-flow",
+    "date": "2025-10-10T14:25:24+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/c94ea28140506bca12481601ca1740e27f27c527"
+  },
+  {
+    "sha": "7b5680efbcf10e9c3dc6f44df9853d63a6ff13bc",
+    "message": "fix(ingest): serialisation of structured report (#14973)",
+    "author": "anshbansal",
+    "committer": "web-flow",
+    "date": "2025-10-10T13:59:56+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/7b5680efbcf10e9c3dc6f44df9853d63a6ff13bc"
+  },
+  {
+    "sha": "602f40d01d9788ed4d52f5f7b5253aaaad00def2",
+    "message": "fix: change deprecated filename key to path in example recipe (#14950)\n\nCo-authored-by: acryl-hyejin <130044278+acryl-hyejin@users.noreply.github.com>\nCo-authored-by: Hyejin Yoon <0327jane@gmail.com>",
+    "author": "tuliolima",
+    "committer": "web-flow",
+    "date": "2025-10-10T09:26:45+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/602f40d01d9788ed4d52f5f7b5253aaaad00def2"
+  },
+  {
+    "sha": "be7cc44670e99ce146884b8ef5988df7da557066",
+    "message": "fix(ui): Fix overlapping Modals  (#14964)",
+    "author": "sakethvarma397",
+    "committer": "web-flow",
+    "date": "2025-10-10T02:33:24+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/be7cc44670e99ce146884b8ef5988df7da557066"
+  },
+  {
+    "sha": "06aebfe86fb4f1dcfd518e7ce67618c9403d7dab",
+    "message": "fix(ui): Proper url encoding in Impact view filters  (#14963)",
+    "author": "sakethvarma397",
+    "committer": "web-flow",
+    "date": "2025-10-10T02:33:01+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/06aebfe86fb4f1dcfd518e7ce67618c9403d7dab"
+  },
+  {
+    "sha": "e72f76b5364f954a4568c1d734414788baeafc4f",
+    "message": "ci(): metadata-io instance size (#14876)",
+    "author": "david-leifker",
+    "committer": "web-flow",
+    "date": "2025-10-09T23:13:12+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/e72f76b5364f954a4568c1d734414788baeafc4f"
+  },
+  {
+    "sha": "3d210ae34c0a2a90e0d4cf66e953dc953aea045b",
+    "message": "chore(): bump grpc-netty (#14969)",
+    "author": "david-leifker",
+    "committer": "web-flow",
+    "date": "2025-10-09T19:22:45+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/3d210ae34c0a2a90e0d4cf66e953dc953aea045b"
+  },
+  {
+    "sha": "82f1e1d03503f29547833a83ec19e9e317bb1a4d",
+    "message": "doc(smoke test): add some guideline for smoke test (#14967)",
+    "author": "anshbansal",
+    "committer": "web-flow",
+    "date": "2025-10-09T17:20:28+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/82f1e1d03503f29547833a83ec19e9e317bb1a4d"
+  },
+  {
+    "sha": "26685cba6c777458518c1e2ec1116d07c487df2e",
+    "message": "chore(deps): bump tar-fs from 2.1.3 to 2.1.4 in /docs-website (#14875)\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-09T17:12:12+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/26685cba6c777458518c1e2ec1116d07c487df2e"
+  },
+  {
+    "sha": "d98abe877e9dfa9d8877287a9e23e6681fb77fc0",
+    "message": "fix(smoke-test):cleanup existing token and add wait (#14965)",
+    "author": "deepgarg760",
+    "committer": "web-flow",
+    "date": "2025-10-09T14:00:35+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/d98abe877e9dfa9d8877287a9e23e6681fb77fc0"
+  },
+  {
+    "sha": "b23571c16f04b4f230de201f5b88c740aa93254e",
+    "message": "Update release notes for v0.3.14.1-acryl (#14958)\n\nCo-authored-by: Aseem Bansal <asmbansal2@gmail.com>",
+    "author": "gabe-lyons",
+    "committer": "web-flow",
+    "date": "2025-10-09T11:27:59+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/b23571c16f04b4f230de201f5b88c740aa93254e"
+  },
+  {
+    "sha": "4803e9e9b68a687ca841ede772817c45c1f2a487",
+    "message": "fix(fivetran/setup): updated fivetran databricks dependencies (#14962)",
+    "author": "askumar27",
+    "committer": "web-flow",
+    "date": "2025-10-09T08:47:09+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/4803e9e9b68a687ca841ede772817c45c1f2a487"
+  },
+  {
+    "sha": "cfda03cf6f5c6b8a9667d420e815e16af0c6da81",
+    "message": "docs(snowflake): use_queries_v2 + some minor fixes (#14944)",
+    "author": "sgomezvillamor",
+    "committer": "web-flow",
+    "date": "2025-10-09T08:28:14+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/cfda03cf6f5c6b8a9667d420e815e16af0c6da81"
+  },
+  {
+    "sha": "2a4f57791b78ab64fd771c8cd0bb87c9f814b28c",
+    "message": "bugfix(fivetran/unity): move UnityCatalogConnectionConfig import to avoid circular deps with ge_profiler (#14956)",
+    "author": "askumar27",
+    "committer": "web-flow",
+    "date": "2025-10-09T06:45:56+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/2a4f57791b78ab64fd771c8cd0bb87c9f814b28c"
+  },
+  {
+    "sha": "b6ff38d1c3f9a54cb8cf8dadb2ba20d191bb7b24",
+    "message": "bugfix(setup): pin pydantic version due to incompatibility with pyiceberg (#14959)",
+    "author": "askumar27",
+    "committer": "web-flow",
+    "date": "2025-10-09T05:55:31+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/b6ff38d1c3f9a54cb8cf8dadb2ba20d191bb7b24"
+  },
+  {
+    "sha": "0a0fcef04712ab9cc29987596afa6ea22ac9884f",
+    "message": "fix(protobuf): skip MESSAGE-type options in PropertyVisitor (#14957)\n\nDataHub protobuf metadata type annotations only apply to primitive extension types, not MESSAGE types (see https://docs.datahub.com/docs/metadata-integration/java/datahub-protobuf). Previously, PropertyVisitor incorrectly attempted to process MESSAGE-type options, causing issues with user test cases.\n\nThis change removes MESSAGE-type handling from PropertyVisitor. Additionally refactored ProtobufExtensionUtil.filterByDataHubType() for readability by replacing nested stream chains with explicit loops and extracting a matchesDataHubType() helper method.\n\n🤖 Generated with Claude Code\n\nCo-Authored-By: Claude noreply@anthropic.com",
+    "author": "abedatahub",
+    "committer": "web-flow",
+    "date": "2025-10-08T23:19:30+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/0a0fcef04712ab9cc29987596afa6ea22ac9884f"
+  },
+  {
+    "sha": "3caa7815407e354eea5a698b7833fa763705f99b",
+    "message": "chore: add 'askumar27' to PR labeler configuration (#14949)",
+    "author": "sgomezvillamor",
+    "committer": "web-flow",
+    "date": "2025-10-08T15:39:56+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/3caa7815407e354eea5a698b7833fa763705f99b"
+  },
+  {
+    "sha": "5cdb7e25945a70618c7f7310b904cc87c667c06d",
+    "message": "docs(ingestion): Updating breaking changes for LookML and Looker sources (#14947)",
+    "author": "askumar27",
+    "committer": "web-flow",
+    "date": "2025-10-08T15:33:38+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/5cdb7e25945a70618c7f7310b904cc87c667c06d"
+  },
+  {
+    "sha": "9992722e63fc2ba1186f6fefbde11d1fb880cefe",
+    "message": "feat(structuredProperties): refresh structured properties on update (#14910)",
+    "author": "v-tarasevich-blitz-brain",
+    "committer": "web-flow",
+    "date": "2025-10-08T15:30:21+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/9992722e63fc2ba1186f6fefbde11d1fb880cefe"
+  },
+  {
+    "sha": "00323843425ffa1a92947f05c58edb0cbd49daca",
+    "message": "test(customLinks): add integration tests (#275) (#14835)",
+    "author": "v-tarasevich-blitz-brain",
+    "committer": "web-flow",
+    "date": "2025-10-08T15:11:20+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/00323843425ffa1a92947f05c58edb0cbd49daca"
+  },
+  {
+    "sha": "9e69b3f8818ae722b9efa26dc9accb5ee566f62d",
+    "message": "test(cypress/statsTabV2): add cypress tests (#13495)\n\nCo-authored-by: Victor Tarasevich <v.tarasevitch@invento.by>",
+    "author": "v-tarasevich-blitz-brain",
+    "committer": "web-flow",
+    "date": "2025-10-08T15:09:41+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/9e69b3f8818ae722b9efa26dc9accb5ee566f62d"
+  },
+  {
+    "sha": "136e4dc0d4a7c1f6840e2242446d70fb1bad5785",
+    "message": "test(ingestion): add cypress tests for redesigned ingestion flow (#14844)",
+    "author": "purnimagarg1",
+    "committer": "web-flow",
+    "date": "2025-10-08T15:07:46+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/136e4dc0d4a7c1f6840e2242446d70fb1bad5785"
+  },
+  {
+    "sha": "b7b4f1c9a57d8b24533fbb65bb672cedc85caebb",
+    "message": "feat(uplodaFiles): add feature flag (#14951)",
+    "author": "v-tarasevich-blitz-brain",
+    "committer": "web-flow",
+    "date": "2025-10-08T15:05:34+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/b7b4f1c9a57d8b24533fbb65bb672cedc85caebb"
+  },
+  {
+    "sha": "d14ccdf57cb6801ec712e01b1ae6ad2a2506f7bc",
+    "message": "feat(analytics) Support google tag tracking only with ID supplied (#14946)",
+    "author": "chriscollins3456",
+    "committer": "web-flow",
+    "date": "2025-10-07T19:52:51+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/d14ccdf57cb6801ec712e01b1ae6ad2a2506f7bc"
+  },
+  {
+    "sha": "91b17a7f5bff506c71cbf10556a6e6b0b1c728a0",
+    "message": "feat(customLinks): add upsert link endpoint (#291) (#14854)\n\nCo-authored-by: Chris Collins <chriscollins3456@gmail.com>",
+    "author": "v-tarasevich-blitz-brain",
+    "committer": "web-flow",
+    "date": "2025-10-07T18:35:09+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/91b17a7f5bff506c71cbf10556a6e6b0b1c728a0"
+  },
+  {
+    "sha": "61ab5a8a17a9d5c790e34c27303c3a286fb70791",
+    "message": "fix(ui/LineChart): adjust scaling of the line chart for the data with a small difference (#14836)",
+    "author": "v-tarasevich-blitz-brain",
+    "committer": "web-flow",
+    "date": "2025-10-07T18:33:51+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/61ab5a8a17a9d5c790e34c27303c3a286fb70791"
+  },
+  {
+    "sha": "86e5c13f2954263429b02e764849071d7cf4a60c",
+    "message": "test(customLinks): add cypress tests (#274) (#14834)",
+    "author": "v-tarasevich-blitz-brain",
+    "committer": "web-flow",
+    "date": "2025-10-07T18:27:33+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/86e5c13f2954263429b02e764849071d7cf4a60c"
+  },
+  {
+    "sha": "f2d338022618d3b53e68c4673cda02164581fe01",
+    "message": "improvement(summary-tab): hide current property in replace dropdown of property header (#14842)",
+    "author": "purnimagarg1",
+    "committer": "web-flow",
+    "date": "2025-10-07T18:18:12+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/f2d338022618d3b53e68c4673cda02164581fe01"
+  },
+  {
+    "sha": "d87f46d686640a7d19e135013ec7649b548680f7",
+    "message": "fix(entity controller) Fix case sensitivity in entity controller (#14902)\n\nCo-authored-by: jjia <jjia@netflix.com>",
+    "author": "zhixuanjia",
+    "committer": "web-flow",
+    "date": "2025-10-07T16:07:40+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/d87f46d686640a7d19e135013ec7649b548680f7"
+  },
+  {
+    "sha": "9c22a4ae6222b5868505a8a421bcba27caea5f33",
+    "message": "fix(web): embedded search list responsiveness (#14913)",
+    "author": "jayacryl",
+    "committer": "web-flow",
+    "date": "2025-10-07T14:56:42+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/9c22a4ae6222b5868505a8a421bcba27caea5f33"
+  },
+  {
+    "sha": "5d28c2fd145cc3806d8f2af54f87e28d07e44db6",
+    "message": "fix(smoke-tests): smoke test fixes for postgres profile (#14940)",
+    "author": "chakru-r",
+    "committer": "web-flow",
+    "date": "2025-10-07T14:43:56+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/5d28c2fd145cc3806d8f2af54f87e28d07e44db6"
+  },
+  {
+    "sha": "c092e912237a658a0a98176e206680655e13b3fe",
+    "message": "feat(ui/ingest): add source errors, warnings (#14939)",
+    "author": "anshbansal",
+    "committer": "web-flow",
+    "date": "2025-10-07T09:11:45+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/c092e912237a658a0a98176e206680655e13b3fe"
+  },
+  {
+    "sha": "335290dfeca18270317caada92157aacbfea282c",
+    "message": "feat: RelationshipChangeEvent model + attribution action graph + kafka msk iam (all from SaaS) (#14938)",
+    "author": "sgomezvillamor",
+    "committer": "web-flow",
+    "date": "2025-10-07T09:10:05+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/335290dfeca18270317caada92157aacbfea282c"
+  },
+  {
+    "sha": "5d007f04c4e1f723706e898b0caf43777c1bf2c5",
+    "message": "fix(build): fix \"grep: invalid option -- P\" error in quickstart (#14916)",
+    "author": "petemango",
+    "committer": "web-flow",
+    "date": "2025-10-07T02:47:08+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/5d007f04c4e1f723706e898b0caf43777c1bf2c5"
+  },
+  {
+    "sha": "3eac7fab5b4ade258f887606ef134c16ba7221f6",
+    "message": "feat(search): implement multi-client search engine shim for ES8 support (#14904)\n\nCo-authored-by: Esteban Gutierrez <esteban.gutierrez@acryl.io>",
+    "author": "RyanHolstien",
+    "committer": "web-flow",
+    "date": "2025-10-06T18:40:00+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/3eac7fab5b4ade258f887606ef134c16ba7221f6"
+  },
+  {
+    "sha": "e847b58472d889ee71b5101658c4b9748db2263a",
+    "message": "feat(ingest): ensure payload size constraints for queryProperties, querySubjects and upstreamLineage aspects (#14919)\n\nCo-authored-by: Claude <noreply@anthropic.com>",
+    "author": "sgomezvillamor",
+    "committer": "web-flow",
+    "date": "2025-10-06T18:10:59+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/e847b58472d889ee71b5101658c4b9748db2263a"
+  },
+  {
+    "sha": "40b51ac2da4f84dddc65fac2a538d1486b18bd02",
+    "message": "feat(ingestion): Added Databricks support to Fivetran source (#14897)",
+    "author": "askumar27",
+    "committer": "web-flow",
+    "date": "2025-10-06T17:06:37+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/40b51ac2da4f84dddc65fac2a538d1486b18bd02"
+  },
+  {
+    "sha": "a043d15193f6d1ee99ec572309f7f78c18fc5c2c",
+    "message": "docs: fix datajob docs inline code format (#14933)",
+    "author": "yoonhyejin",
+    "committer": "web-flow",
+    "date": "2025-10-06T15:21:13+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/a043d15193f6d1ee99ec572309f7f78c18fc5c2c"
+  },
+  {
+    "sha": "0613f8d471a727f89248188275ffe4608f5f4d8c",
+    "message": "feat(quickstart): bump min docker req and add validation (#14927)",
+    "author": "deepgarg760",
+    "committer": "web-flow",
+    "date": "2025-10-06T10:05:46+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/0613f8d471a727f89248188275ffe4608f5f4d8c"
+  },
+  {
+    "sha": "eea46700f60ee5292344b5e4b70ed301340d2d2a",
+    "message": "chore(doc): Fix json schema generation after pydantic v2 move (#14926)",
+    "author": "skrydal",
+    "committer": "web-flow",
+    "date": "2025-10-04T13:32:45+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/eea46700f60ee5292344b5e4b70ed301340d2d2a"
+  },
+  {
+    "sha": "2d7c009b81a44652170aba75e74cc8435f57daac",
+    "message": "docs(release-notes): disclaimers for 0.3.14 (#14812)",
+    "author": "jayacryl",
+    "committer": "web-flow",
+    "date": "2025-10-03T20:10:44+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/2d7c009b81a44652170aba75e74cc8435f57daac"
+  },
+  {
+    "sha": "b4d6877746ad3e05cfd2c59fff31e098bfa8424e",
+    "message": "tests(structuredProperties): add cypress tests (#14888)",
+    "author": "v-tarasevich-blitz-brain",
+    "committer": "web-flow",
+    "date": "2025-10-03T18:55:56+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/b4d6877746ad3e05cfd2c59fff31e098bfa8424e"
+  },
+  {
+    "sha": "d0e0e20cff7e41bae8b17a0cbdb1be3a17f06403",
+    "message": "fix(ui) Fix re-expanding entity name after sidebar opens/closes (#14925)",
+    "author": "chriscollins3456",
+    "committer": "web-flow",
+    "date": "2025-10-03T18:00:56+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/d0e0e20cff7e41bae8b17a0cbdb1be3a17f06403"
+  },
+  {
+    "sha": "37c9ed8564ef61aaae8b16afdff7e62ea15172c0",
+    "message": "feat(structuredProperties): add option to hide properties with empty values (#14872)",
+    "author": "v-tarasevich-blitz-brain",
+    "committer": "web-flow",
+    "date": "2025-10-03T17:04:47+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/37c9ed8564ef61aaae8b16afdff7e62ea15172c0"
+  },
+  {
+    "sha": "e58061c81dcd919955745cc2cc2174e1127da82a",
+    "message": "feat(structuredProperties): add new property to hide properties with emty value (#14870)",
+    "author": "v-tarasevich-blitz-brain",
+    "committer": "web-flow",
+    "date": "2025-10-03T16:28:37+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/e58061c81dcd919955745cc2cc2174e1127da82a"
+  },
+  {
+    "sha": "6cf03160ba2379da6b311b88d075f472c183fc44",
+    "message": "test(searchBarAutocomplete): add cypress tests (#13333)\n\nCo-authored-by: Victor Tarasevich <v.tarasevitch@invento.by>",
+    "author": "v-tarasevich-blitz-brain",
+    "committer": "web-flow",
+    "date": "2025-10-03T16:20:52+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/6cf03160ba2379da6b311b88d075f472c183fc44"
+  },
+  {
+    "sha": "e244fc56ee9739ddc64be2e0b2239a991281728d",
+    "message": "fix(ci): bump metadata-ingestion runner (#14924)",
+    "author": "david-leifker",
+    "committer": "web-flow",
+    "date": "2025-10-03T16:10:25+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/e244fc56ee9739ddc64be2e0b2239a991281728d"
+  },
+  {
+    "sha": "c7ea813a6ec74423d6eca413ecf859bc48c21700",
+    "message": "ci(reviewers): add petemango to pr-labeller (#14922)",
+    "author": "petemango",
+    "committer": "web-flow",
+    "date": "2025-10-03T15:37:43+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/c7ea813a6ec74423d6eca413ecf859bc48c21700"
+  },
+  {
+    "sha": "c88a4a5a48e526daebf85af3fdf9cb02fd0f89d1",
+    "message": "config(gms): enable some features by default (#14889)",
+    "author": "anshbansal",
+    "committer": "web-flow",
+    "date": "2025-10-03T15:01:23+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/c88a4a5a48e526daebf85af3fdf9cb02fd0f89d1"
+  },
+  {
+    "sha": "1d0e3778a5a9359f36edec714236bac6b4753b5b",
+    "message": "fix(ingest/grafana): add exception handling (#14921)",
+    "author": "anshbansal",
+    "committer": "web-flow",
+    "date": "2025-10-03T15:00:59+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/1d0e3778a5a9359f36edec714236bac6b4753b5b"
+  },
+  {
+    "sha": "cecb91b6152d25d0723276af6232e59af05f6423",
+    "message": "feat(ingest): add high level stage for ingestion (#14862)",
+    "author": "anshbansal",
+    "committer": "web-flow",
+    "date": "2025-10-03T12:59:04+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/cecb91b6152d25d0723276af6232e59af05f6423"
+  },
+  {
+    "sha": "78d258383fbccb603763ec75b2eeacfe3bb2ffaf",
+    "message": "fix(ingest/snowflake): Skip sql parsing if all the features disable in config where it is needed (#14908)",
+    "author": "treff7es",
+    "committer": "web-flow",
+    "date": "2025-10-03T09:08:26+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/78d258383fbccb603763ec75b2eeacfe3bb2ffaf"
+  },
+  {
+    "sha": "9b6ad2263f14abcbd66981c19e4a4773221eee74",
+    "message": "chore(): bump grpc-protobuf (#14915)",
+    "author": "david-leifker",
+    "committer": "web-flow",
+    "date": "2025-10-02T20:50:51+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/9b6ad2263f14abcbd66981c19e4a4773221eee74"
+  },
+  {
+    "sha": "1d46fc7fb0cb6302826d847303d025954aa9ec16",
+    "message": "ci(cloudflare): fix workflow check for secret (#14906)",
+    "author": "chakru-r",
+    "committer": "web-flow",
+    "date": "2025-10-02T18:38:43+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/1d46fc7fb0cb6302826d847303d025954aa9ec16"
+  },
+  {
+    "sha": "9f4ec9b22001712d13e5be25a7baabb78cbba721",
+    "message": "ci(nightly): add more profiles to nightly tests (#14907)",
+    "author": "chakru-r",
+    "committer": "web-flow",
+    "date": "2025-10-02T18:38:01+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/9f4ec9b22001712d13e5be25a7baabb78cbba721"
+  },
+  {
+    "sha": "5b4a082c032a96f249a76ab5bd93ad5d9632b512",
+    "message": "fix(ingest/snowflake): Fixed the Snowflake external URL generation issue for privatelink connections. (#14905)",
+    "author": "treff7es",
+    "committer": "web-flow",
+    "date": "2025-10-02T15:49:59+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/5b4a082c032a96f249a76ab5bd93ad5d9632b512"
+  },
+  {
+    "sha": "28b866a721f267fa58907d2d238eb15e23d5d0ab",
+    "message": "feat: ConnectionModel and DataHubGraph:get_urns_by_filter and StructuredProperties from saas (#14912)",
+    "author": "sgomezvillamor",
+    "committer": "web-flow",
+    "date": "2025-10-02T15:23:06+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/28b866a721f267fa58907d2d238eb15e23d5d0ab"
+  },
+  {
+    "sha": "5da54bf14db2e719db58f284598c4d515f96b82c",
+    "message": "feat(s3/ingest): performance improvements for get_dir_to_process and get_folder_info (#14709)",
+    "author": "ligfx",
+    "committer": "web-flow",
+    "date": "2025-10-02T13:51:02+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/5da54bf14db2e719db58f284598c4d515f96b82c"
+  },
+  {
+    "sha": "f7ea7f033d2dd29b36f4a0d2a4e1e1b3888d076b",
+    "message": "chore(devenv): upgrade of opensearch to 2.17 and stability improvements (#14895)",
+    "author": "alexsku",
+    "committer": "web-flow",
+    "date": "2025-10-02T05:38:09+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/f7ea7f033d2dd29b36f4a0d2a4e1e1b3888d076b"
+  },
+  {
+    "sha": "660a4efa5fb36899a7fcc47b90b7cd34694f8168",
+    "message": "MCL Generation via CDC (#14824)\n\nCo-authored-by: David Leifker <david.leifker@acryl.io>",
+    "author": "chakru-r",
+    "committer": "web-flow",
+    "date": "2025-10-01T23:23:31+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/660a4efa5fb36899a7fcc47b90b7cd34694f8168"
+  },
+  {
+    "sha": "0f5d5fd358641de5950a07e1dea235393b2fd047",
+    "message": "fix(protobuf): use DynamicMessage for MESSAGE-type extension defaults (#14900)\n\nCo-authored-by: Claude <noreply@anthropic.com>",
+    "author": "abedatahub",
+    "committer": "web-flow",
+    "date": "2025-10-01T19:41:18+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/0f5d5fd358641de5950a07e1dea235393b2fd047"
+  },
+  {
+    "sha": "04d0a5011893e3004fd9b80bf36a3c52651afb9a",
+    "message": "feat(): Basepath support (#14866)\n\nCo-authored-by: Esteban Gutierrez <esteban.gutierrez@acryl.io>\nCo-authored-by: Chris Collins <chriscollins3456@gmail.com>",
+    "author": "david-leifker",
+    "committer": "web-flow",
+    "date": "2025-10-01T16:08:38+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/04d0a5011893e3004fd9b80bf36a3c52651afb9a"
+  },
+  {
+    "sha": "00caa38adf0d84b399172d3e231941117f31ea5f",
+    "message": "feat(ingestion/sqlglot): preserve CTEs when extracting SELECT from INSERT statements and add corresponding unit test (#14898)",
+    "author": "askumar27",
+    "committer": "web-flow",
+    "date": "2025-10-01T11:52:35+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/00caa38adf0d84b399172d3e231941117f31ea5f"
+  },
+  {
+    "sha": "824899975851883b9f6ae332b7ac84c4a5bdbda0",
+    "message": "chore(model): remove unused model (#14887)",
+    "author": "anshbansal",
+    "committer": "web-flow",
+    "date": "2025-10-01T08:32:34+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/824899975851883b9f6ae332b7ac84c4a5bdbda0"
+  },
+  {
+    "sha": "b25748eda18cc4d82c76eb42ff773682447bcd21",
+    "message": "feat(web): UI pagination for Assertion List page  (#14859)",
+    "author": "AdrianMachado",
+    "committer": "web-flow",
+    "date": "2025-09-30T22:06:14+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/b25748eda18cc4d82c76eb42ff773682447bcd21"
+  },
+  {
+    "sha": "ddffb85e14626e2f1abc5c27bbe7b19447e7fbe4",
+    "message": "fix(auth): include dataProcessInstance in policies UI (#14880)",
+    "author": "chakru-r",
+    "committer": "web-flow",
+    "date": "2025-09-30T14:00:48+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/ddffb85e14626e2f1abc5c27bbe7b19447e7fbe4"
+  },
+  {
+    "sha": "ba56bc9e29660d6175cee0e862c8f84a2fe4b652",
+    "message": "docs(cli): add details on parameters (#14886)",
+    "author": "anshbansal",
+    "committer": "web-flow",
+    "date": "2025-09-30T12:41:20+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/ba56bc9e29660d6175cee0e862c8f84a2fe4b652"
+  },
+  {
+    "sha": "af12c2be371c229ed36836b5a5ddfeb48e96d1a9",
+    "message": "docs(snaplogic): Add snaplogic to integration page (#14881)",
+    "author": "SalimAbdul-snaplogic",
+    "committer": "web-flow",
+    "date": "2025-09-30T08:56:59+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/af12c2be371c229ed36836b5a5ddfeb48e96d1a9"
+  },
+  {
+    "sha": "e9e18e4705b23c0f52b2ca6a33af03b1cde48d66",
+    "message": "feat(secret): FileSecretStore and EnvironmentSecretStore (#14882)",
+    "author": "sgomezvillamor",
+    "committer": "web-flow",
+    "date": "2025-09-30T07:30:56+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/e9e18e4705b23c0f52b2ca6a33af03b1cde48d66"
+  },
+  {
+    "sha": "795a6828e89788415b0b8408767da8d083e56612",
+    "message": "feat(identity): only suggest users that are active or have displayName (#14867)",
+    "author": "benjiaming",
+    "committer": "web-flow",
+    "date": "2025-09-29T23:19:56+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/795a6828e89788415b0b8408767da8d083e56612"
+  },
+  {
+    "sha": "1e749d0c55acaa2620d00b0789999a6e6cfda857",
+    "message": "docs(ingest): decode strings for easier getting started (#14830)",
+    "author": "anshbansal",
+    "committer": "web-flow",
+    "date": "2025-09-29T11:13:20+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/1e749d0c55acaa2620d00b0789999a6e6cfda857"
+  },
+  {
+    "sha": "e698f0bf1ddc8779f594df274f9f377affb28012",
+    "message": "feat(sdk/search): add tags, glossary terms filter (#14873)\n\nCo-authored-by: Mayuri N <mayuri.nehate@datahub.com>",
+    "author": "mayurinehate",
+    "committer": "web-flow",
+    "date": "2025-09-29T06:31:39+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/e698f0bf1ddc8779f594df274f9f377affb28012"
+  },
+  {
+    "sha": "8d13b03e85f9ff09cc7ec55facc61adac9bf141e",
+    "message": "feat(sdk/search): add owner filter (#14649)\n\nCo-authored-by: Mayuri N <mayuri.nehate@datahub.com>",
+    "author": "mayurinehate",
+    "committer": "web-flow",
+    "date": "2025-09-29T04:35:29+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/8d13b03e85f9ff09cc7ec55facc61adac9bf141e"
+  },
+  {
+    "sha": "0b75674ab33329912b236296571e970bfc02f7d7",
+    "message": "free up disk space in quickstart verification CI (#14879)",
+    "author": "chakru-r",
+    "committer": "web-flow",
+    "date": "2025-09-28T19:36:23+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/0b75674ab33329912b236296571e970bfc02f7d7"
+  },
+  {
+    "sha": "900d7fe24461a142a8fdcf5bf1840ce9fc65b628",
+    "message": "docs: hide pydantic_removed_field marked fields from documentation (#14829)\n\nCo-authored-by: Claude <noreply@anthropic.com>",
+    "author": "sgomezvillamor",
+    "committer": "web-flow",
+    "date": "2025-09-28T09:36:37+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/900d7fe24461a142a8fdcf5bf1840ce9fc65b628"
+  },
+  {
+    "sha": "c18b125a05f15c69dc4715607d2eb5ab100a5c82",
+    "message": "feat(ingestion): Enhanced column lineage extraction for Looker/LookML (#14826)",
+    "author": "askumar27",
+    "committer": "web-flow",
+    "date": "2025-09-26T16:27:18+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/c18b125a05f15c69dc4715607d2eb5ab100a5c82"
+  },
+  {
+    "sha": "50c5841b509a9633fba4e888885283b7fefaea19",
+    "message": "fix(schema-registry): fix v1.2.0.1 schema registry bug (#14846)",
+    "author": "david-leifker",
+    "committer": "web-flow",
+    "date": "2025-09-26T15:22:25+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/50c5841b509a9633fba4e888885283b7fefaea19"
+  },
+  {
+    "sha": "7e9c525448c32c7e687b0943a3f3f732db948161",
+    "message": "fix(ingestion): Fix for module level variable caching in sqllite check (#14861)",
+    "author": "treff7es",
+    "committer": "web-flow",
+    "date": "2025-09-26T12:24:51+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/7e9c525448c32c7e687b0943a3f3f732db948161"
+  },
+  {
+    "sha": "4bf3f0e66d4464b11c9765427c4e7b64f00fe748",
+    "message": "feat(Plugin Loader) Add config to control plugin loader when failure happens (#14769)\n\nCo-authored-by: jjia <jjia@netflix.com>\nCo-authored-by: Hyejin Yoon <0327jane@gmail.com>",
+    "author": "zhixuanjia",
+    "committer": "web-flow",
+    "date": "2025-09-26T08:56:51+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/4bf3f0e66d4464b11c9765427c4e7b64f00fe748"
+  },
+  {
+    "sha": "eb066dcf1e99168659815a1794f7323daade09f2",
+    "message": "fix(ingest/gcs): fix a number of issues and add integration tests (#14857)",
+    "author": "ligfx",
+    "committer": "web-flow",
+    "date": "2025-09-25T18:53:33+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/eb066dcf1e99168659815a1794f7323daade09f2"
+  },
+  {
+    "sha": "a85f83d556b8f66b7f078fea580d691a2788b85c",
+    "message": "fix(): fix config value (#14865)",
+    "author": "david-leifker",
+    "committer": "web-flow",
+    "date": "2025-09-25T18:45:42+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/a85f83d556b8f66b7f078fea580d691a2788b85c"
+  },
+  {
+    "sha": "55d714e0cd692a4c84c9376575170f0440a96b7c",
+    "message": "fix(ingest/mssql): don't split_statements on keywords inside bracketed identifiers (#14863)",
+    "author": "ligfx",
+    "committer": "web-flow",
+    "date": "2025-09-25T16:29:38+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/55d714e0cd692a4c84c9376575170f0440a96b7c"
+  },
+  {
+    "sha": "72ee770ae3ef3352d3fd33d26ab53c1edca54ddd",
+    "message": "feat(ui) Update summary page editability (#14822)",
+    "author": "chriscollins3456",
+    "committer": "web-flow",
+    "date": "2025-09-25T14:53:13+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/72ee770ae3ef3352d3fd33d26ab53c1edca54ddd"
+  },
+  {
+    "sha": "941b3c725a9a9461048359d4c4d02f2ee0482cd2",
+    "message": "feat(ingest): add lowercase urn config option to metabase source (#14850)",
+    "author": "kevinkarchacryl",
+    "committer": "web-flow",
+    "date": "2025-09-25T12:50:56+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/941b3c725a9a9461048359d4c4d02f2ee0482cd2"
+  },
+  {
+    "sha": "0fa4639857f3ca469e1fdb986c30075481ec8ac1",
+    "message": "fix(sdk): fixes imports for some SaaS classes (#14843)\n\nCo-authored-by: Jay <159848059+jayacryl@users.noreply.github.com>",
+    "author": "sgomezvillamor",
+    "committer": "web-flow",
+    "date": "2025-09-25T12:32:55+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/0fa4639857f3ca469e1fdb986c30075481ec8ac1"
+  },
+  {
+    "sha": "a1abac5250fa59802dcdca09803a55217de3819a",
+    "message": "feat(ui/ingest): make filter params part of url for navigation (#14852)",
+    "author": "anshbansal",
+    "committer": "web-flow",
+    "date": "2025-09-25T06:31:28+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/a1abac5250fa59802dcdca09803a55217de3819a"
+  },
+  {
+    "sha": "bd0379b8cb9346f3403ef9f7fa1c16acb0dad594",
+    "message": "fix(security): disable akka dns (#14858)",
+    "author": "david-leifker",
+    "committer": "web-flow",
+    "date": "2025-09-24T23:16:14+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/bd0379b8cb9346f3403ef9f7fa1c16acb0dad594"
+  },
+  {
+    "sha": "dac35550cca4e329c981543181f8296c0ac1aed1",
+    "message": "feat(alchemy): updating input with maxSize and Helper Text (#14856)",
+    "author": "gabe-lyons",
+    "committer": "web-flow",
+    "date": "2025-09-24T20:00:23+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/dac35550cca4e329c981543181f8296c0ac1aed1"
+  },
+  {
+    "sha": "60d888412f03e7845735ba67ddb3dd3ed1faee78",
+    "message": "feat(ui/ingest): filter for status on run history (#14851)",
+    "author": "anshbansal",
+    "committer": "web-flow",
+    "date": "2025-09-24T15:18:42+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/60d888412f03e7845735ba67ddb3dd3ed1faee78"
+  },
+  {
+    "sha": "6677f7d7ea5cb26fe9f919b5b334492e6e2aad39",
+    "message": "fix(ui/ingest): system source save (#14847)",
+    "author": "anshbansal",
+    "committer": "web-flow",
+    "date": "2025-09-24T15:14:34+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/6677f7d7ea5cb26fe9f919b5b334492e6e2aad39"
+  },
+  {
+    "sha": "7e868493fed8036cd3aef2310e02be6289309bf0",
+    "message": "fix(ingest/redshift): Fix for missing schema containers during ingestion (#14845)",
+    "author": "treff7es",
+    "committer": "web-flow",
+    "date": "2025-09-24T12:41:39+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/7e868493fed8036cd3aef2310e02be6289309bf0"
+  },
+  {
+    "sha": "b6eab24406a309f79bc6745bd217534907907729",
+    "message": "refactor(ui): Fix typo in onboarding \"Quality\" pop-up message (#14816)\n\nCo-authored-by: Hyejin Yoon <0327jane@gmail.com>",
+    "author": "serragnoli",
+    "committer": "web-flow",
+    "date": "2025-09-24T08:32:34+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/b6eab24406a309f79bc6745bd217534907907729"
+  },
+  {
+    "sha": "30c16d2e6fdfa749c548cb4b553f29483cc11c52",
+    "message": "Update react readme instructions (#14839)",
+    "author": "AdrianMachado",
+    "committer": "web-flow",
+    "date": "2025-09-23T19:32:56+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/30c16d2e6fdfa749c548cb4b553f29483cc11c52"
+  },
+  {
+    "sha": "b0c9662be7c9e2472ec16dd0a776a3c73348397f",
+    "message": "feature(transformers): Introduce Set browsePathsV2 transformer (#14825)",
+    "author": "skrydal",
+    "committer": "web-flow",
+    "date": "2025-09-23T19:20:01+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/b0c9662be7c9e2472ec16dd0a776a3c73348397f"
+  },
+  {
+    "sha": "ec166abade11929bec0c8ea92ca358b3bd17e834",
+    "message": "tests(snaplogic): fix tests (#14848)",
+    "author": "sgomezvillamor",
+    "committer": "web-flow",
+    "date": "2025-09-23T18:18:32+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/ec166abade11929bec0c8ea92ca358b3bd17e834"
+  },
+  {
+    "sha": "0f69e96078b5f75a7f1280c57957401e13cf4bf8",
+    "message": "feat(sdk): Added support for Change Audit Stamps in Dashboard and Chart entities (#14815)",
+    "author": "askumar27",
+    "committer": "web-flow",
+    "date": "2025-09-23T14:07:52+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/0f69e96078b5f75a7f1280c57957401e13cf4bf8"
+  },
+  {
+    "sha": "9be65bd9715d86d48be5ebad196659d7b89a9521",
+    "message": "feat(ingest/tableau): enable extract_lineage_from_unsupported_custom_sql_queries by default (#14717)",
+    "author": "ligfx",
+    "committer": "web-flow",
+    "date": "2025-09-23T13:39:56+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/9be65bd9715d86d48be5ebad196659d7b89a9521"
+  },
+  {
+    "sha": "6a97baeee42062d80273e6dd3d650242b338a56f",
+    "message": "feat(ingestion/snaplogic): Add snaplogic as a source for metadata ingestion (#14231)",
+    "author": "SalimAbdul-snaplogic",
+    "committer": "web-flow",
+    "date": "2025-09-23T11:26:24+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/6a97baeee42062d80273e6dd3d650242b338a56f"
+  },
+  {
+    "sha": "ddaebfbde192881aec3b769e46a8b8426ea834de",
+    "message": "doc(datahub cloud): update recommended versions for cli, helm (#14841)",
+    "author": "anshbansal",
+    "committer": "web-flow",
+    "date": "2025-09-23T09:25:10+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/ddaebfbde192881aec3b769e46a8b8426ea834de"
+  },
+  {
+    "sha": "a379f21089ea210ce8f5c17f8c4d6e8ae2029b73",
+    "message": "feat(ui/ingest): bring back exact start time in run history (#14837)",
+    "author": "AdrianMachado",
+    "committer": "web-flow",
+    "date": "2025-09-23T08:22:21+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/a379f21089ea210ce8f5c17f8c4d6e8ae2029b73"
+  },
+  {
+    "sha": "77fa969b76bda4d781092dc0be75e352033eb6b8",
+    "message": "fix(ingestion): avoid pyarrow CVE-2023-47248 (#14819)\n\nCo-authored-by: Harshal Sheth <hsheth2@gmail.com>\nCo-authored-by: Piotr Skrydalewicz <piotr.skrydalewicz@acryl.io>",
+    "author": "sgomezvillamor",
+    "committer": "web-flow",
+    "date": "2025-09-23T08:19:03+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/77fa969b76bda4d781092dc0be75e352033eb6b8"
+  },
+  {
+    "sha": "a17fc4e0a862c6fef71c8a35663df909a7d2b244",
+    "message": "chore(python): drop pydantic v1 support (#14014)\n\nCo-authored-by: Sergio Gómez Villamor <sgomezvillamor@gmail.com>\nCo-authored-by: Piotr Skrydalewicz <piotr.skrydalewicz@acryl.io>",
+    "author": "hsheth2",
+    "committer": "web-flow",
+    "date": "2025-09-23T07:40:29+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/a17fc4e0a862c6fef71c8a35663df909a7d2b244"
+  },
+  {
+    "sha": "00bc0db68c695f6d1af4524c62d6f8b9641882b2",
+    "message": "feat(quickstart): bump min docker req (#14827)",
+    "author": "deepgarg760",
+    "committer": "web-flow",
+    "date": "2025-09-23T04:57:49+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/00bc0db68c695f6d1af4524c62d6f8b9641882b2"
+  },
+  {
+    "sha": "c130241c2af59dc94f593a3481c19c9b917151aa",
+    "message": "fix(tests): removing flakey v1 test (#14676)",
+    "author": "gabe-lyons",
+    "committer": "web-flow",
+    "date": "2025-09-22T23:36:45+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/c130241c2af59dc94f593a3481c19c9b917151aa"
+  },
+  {
+    "sha": "d68b86c5d67357014f68efb08c5202761f158d2a",
+    "message": "docs(teams): removing stale teams docs (#14810)",
+    "author": "gabe-lyons",
+    "committer": "web-flow",
+    "date": "2025-09-22T21:03:46+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/d68b86c5d67357014f68efb08c5202761f158d2a"
+  },
+  {
+    "sha": "b654d93962932f90c2e5773415a8ed35fda6d73c",
+    "message": "fix(ui): fix link in entity header flashing infinitely (#14820)",
+    "author": "purnimagarg1",
+    "committer": "web-flow",
+    "date": "2025-09-22T16:19:00+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/b654d93962932f90c2e5773415a8ed35fda6d73c"
+  },
+  {
+    "sha": "9778c10b1bbfa8bb26ea088c368c9acb6329c092",
+    "message": "test: bring cypress tests for structured properties to OSS (#14832)",
+    "author": "purnimagarg1",
+    "committer": "web-flow",
+    "date": "2025-09-22T15:26:19+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/9778c10b1bbfa8bb26ea088c368c9acb6329c092"
+  },
+  {
+    "sha": "3b18fd2369edb4882fda0513b0e544c7148a52dc",
+    "message": "chore(deps): fix (org.postgresql:postgresql) (#14831)",
+    "author": "relaxedboi",
+    "committer": "web-flow",
+    "date": "2025-09-22T14:36:35+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/3b18fd2369edb4882fda0513b0e544c7148a52dc"
+  },
+  {
+    "sha": "082719b197f70b1cc3dda2ec3b60279b4cbf8434",
+    "message": "docs(bigquery): improve docs about strategies for lineage/usage extraction (#14806)",
+    "author": "sgomezvillamor",
+    "committer": "web-flow",
+    "date": "2025-09-22T12:36:31+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/082719b197f70b1cc3dda2ec3b60279b4cbf8434"
+  },
+  {
+    "sha": "beb93f1dc85aeb97c1a188302aaf991bb04640f0",
+    "message": "ci: add username pr-labeler (#14828)",
+    "author": "deepgarg760",
+    "committer": "web-flow",
+    "date": "2025-09-22T09:23:37+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/beb93f1dc85aeb97c1a188302aaf991bb04640f0"
+  },
+  {
+    "sha": "01b3ef27d4d0258c28e6e7ea4a9dfa0f53de340e",
+    "message": "feat(ui): Add context paths for Data Products (#14802)",
+    "author": "sakethvarma397",
+    "committer": "web-flow",
+    "date": "2025-09-19T21:09:52+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/01b3ef27d4d0258c28e6e7ea4a9dfa0f53de340e"
+  },
+  {
+    "sha": "04b76b56646fb063317b3ad96c2c16839751ccf9",
+    "message": "docs(): Update saas vs. oss docs for v0.3.14 (#14814)\n\nCo-authored-by: John Joyce <john@Mac.lan>",
+    "author": "jjoyce0510",
+    "committer": "web-flow",
+    "date": "2025-09-19T16:40:04+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/04b76b56646fb063317b3ad96c2c16839751ccf9"
+  },
+  {
+    "sha": "d26b335b59b1ed91e3aca84177b34f24d6faeaee",
+    "message": "fix(summaryTab): follow ups from reloading modules PR (#14779)",
+    "author": "v-tarasevich-blitz-brain",
+    "committer": "web-flow",
+    "date": "2025-09-19T16:14:16+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/d26b335b59b1ed91e3aca84177b34f24d6faeaee"
+  },
+  {
+    "sha": "23389d03449bcf8fe43d901f8c6c07ea8918a084",
+    "message": "fix(summary-tab): show correct feedback when trying to add duplicate link (#14817)\n\nCo-authored-by: Chris Collins <chriscollins3456@gmail.com>",
+    "author": "purnimagarg1",
+    "committer": "web-flow",
+    "date": "2025-09-19T15:54:36+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/23389d03449bcf8fe43d901f8c6c07ea8918a084"
+  },
+  {
+    "sha": "5c79114cb2654f8d481e207d1d01b42aa3af39a6",
+    "message": "feat(ingestion/superset): add HTTP retry configuration to prevent infinite loops (#14818)",
+    "author": "sgomezvillamor",
+    "committer": "web-flow",
+    "date": "2025-09-19T13:13:37+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/5c79114cb2654f8d481e207d1d01b42aa3af39a6"
+  },
+  {
+    "sha": "109a41996949cc26c024e50f4683becf39f4b415",
+    "message": "feat(ui) Add ability to add links to asset header (#14770)\n\nCo-authored-by: v-tarasevich-blitz-brain <v.tarasevich@blitz-brain.com>\nCo-authored-by: purnimagarg1 <purnima.garg@apptware.com>",
+    "author": "chriscollins3456",
+    "committer": "web-flow",
+    "date": "2025-09-18T22:35:57+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/109a41996949cc26c024e50f4683becf39f4b415"
+  },
+  {
+    "sha": "6bf511d8a82e9722a8a1bf4fb2b603e32e3fd43d",
+    "message": "fix(ingestion/looker): handle potential None values in explore dataset entity (#14813)",
+    "author": "askumar27",
+    "committer": "web-flow",
+    "date": "2025-09-18T22:08:07+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/6bf511d8a82e9722a8a1bf4fb2b603e32e3fd43d"
+  },
+  {
+    "sha": "50a231cd1a3c2a72dc060c3d83ebf043cb98e78a",
+    "message": "Update Entity Dropdown to Menu Component (#14656)",
+    "author": "annadoesdesign",
+    "committer": "web-flow",
+    "date": "2025-09-18T21:55:42+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/50a231cd1a3c2a72dc060c3d83ebf043cb98e78a"
+  },
+  {
+    "sha": "7c1200c704935088bd94f36e09b1e3bb39cfbac2",
+    "message": "refactor(ingestion): looker source migration to use SDKv2 entities (#14693)",
+    "author": "askumar27",
+    "committer": "web-flow",
+    "date": "2025-09-18T20:26:50+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/7c1200c704935088bd94f36e09b1e3bb39cfbac2"
+  },
+  {
+    "sha": "8560c1924152f264a760a3231b459cb5af71d7d9",
+    "message": "chore(): bump spring (#14811)",
+    "author": "david-leifker",
+    "committer": "web-flow",
+    "date": "2025-09-18T19:28:12+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/8560c1924152f264a760a3231b459cb5af71d7d9"
+  },
+  {
+    "sha": "d268d14ee23952bfc9ca301f94a2067e1e673de8",
+    "message": "feat(ui): add summary page feature flag to local storage and make it generic (#14807)\n\nCo-authored-by: Chris Collins <chriscollins3456@gmail.com>",
+    "author": "purnimagarg1",
+    "committer": "web-flow",
+    "date": "2025-09-18T18:30:01+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/d268d14ee23952bfc9ca301f94a2067e1e673de8"
+  },
+  {
+    "sha": "7768abc6ebb6f2ac854a3c58d65622af594920ee",
+    "message": "Update menu on structured props table to new component (#14655)\n\nCo-authored-by: Anna Everhart <anna.everhart@datahub.com>",
+    "author": "annadoesdesign",
+    "committer": "web-flow",
+    "date": "2025-09-18T16:45:03+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/7768abc6ebb6f2ac854a3c58d65622af594920ee"
+  },
+  {
+    "sha": "8d3e2fa4333176ae95ac7e10f24c48cd9f59a5c7",
+    "message": "docs(slack): Update Slack setup instructions for token generation (#14745)",
+    "author": "gabe-lyons",
+    "committer": "web-flow",
+    "date": "2025-09-18T16:39:56+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/8d3e2fa4333176ae95ac7e10f24c48cd9f59a5c7"
+  },
+  {
+    "sha": "478cd97db47c834eee1c2a90542d2c8285c71f23",
+    "message": "improvement(ui/summary-tab): handle deleted structured properties in properties header of asset summary (#14805)",
+    "author": "purnimagarg1",
+    "committer": "web-flow",
+    "date": "2025-09-18T16:02:48+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/478cd97db47c834eee1c2a90542d2c8285c71f23"
+  },
+  {
+    "sha": "5be17c644485f46afb2098a19a055342e840df62",
+    "message": "feat(ingestion/tableau): parameter to have entity owners as email address of owner (#14724)",
+    "author": "acrylJonny",
+    "committer": "web-flow",
+    "date": "2025-09-18T15:25:14+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/5be17c644485f46afb2098a19a055342e840df62"
+  },
+  {
+    "sha": "60dcd8ce214302d6b067d18d9526b34dba4da7d5",
+    "message": "Revert \"Revert \"docs(release): Add release notes for version 0.3.14\"\" (#14789)\n\nCo-authored-by: Chris Collins <chriscollins3456@gmail.com>\nCo-authored-by: Andrew Sikowitz <andrew.sikowitz@acryl.io>",
+    "author": "gabe-lyons",
+    "committer": "web-flow",
+    "date": "2025-09-18T14:54:19+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/60dcd8ce214302d6b067d18d9526b34dba4da7d5"
+  },
+  {
+    "sha": "5efad7bdd2f6d876d1ae24d65689413f76346044",
+    "message": "fix(summaryTab):  UI fixes (#14778)",
+    "author": "v-tarasevich-blitz-brain",
+    "committer": "web-flow",
+    "date": "2025-09-18T14:31:05+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/5efad7bdd2f6d876d1ae24d65689413f76346044"
+  },
+  {
+    "sha": "da885c61963c9af37be85265ad103dd049f6b26d",
+    "message": "refactor(ingestion): lookml source migration to use SDKv2 entities (#14710)",
+    "author": "askumar27",
+    "committer": "web-flow",
+    "date": "2025-09-18T02:37:42+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/da885c61963c9af37be85265ad103dd049f6b26d"
+  },
+  {
+    "sha": "ad69b3fd7e024f2f2407a40257bc400aeabe6e5a",
+    "message": "docs(teams): Update Teams App setup instructions (#14803)",
+    "author": "gabe-lyons",
+    "committer": "web-flow",
+    "date": "2025-09-18T00:56:07+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/ad69b3fd7e024f2f2407a40257bc400aeabe6e5a"
+  },
+  {
+    "sha": "2ccd764ce12a6551824cb4b8b02b9bf53492b23d",
+    "message": "fix(impact-lineage): separate viz and impact query path (#14773)",
+    "author": "david-leifker",
+    "committer": "web-flow",
+    "date": "2025-09-17T22:49:33+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/2ccd764ce12a6551824cb4b8b02b9bf53492b23d"
+  },
+  {
+    "sha": "524d7994eb56085da7410b7d115b900b7742ebd4",
+    "message": "docs(logical): Add logical models feature guide (#14774)",
+    "author": "asikowitz",
+    "committer": "web-flow",
+    "date": "2025-09-17T22:07:12+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/524d7994eb56085da7410b7d115b900b7742ebd4"
+  },
+  {
+    "sha": "6fdeb84785181715e0eb354a59087f1187292d4c",
+    "message": "fix(summaryTab): fix empty state when assets were deleted (#14777)",
+    "author": "v-tarasevich-blitz-brain",
+    "committer": "web-flow",
+    "date": "2025-09-17T21:41:57+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/6fdeb84785181715e0eb354a59087f1187292d4c"
+  },
+  {
+    "sha": "d090c1da4a4540c814bbe4f448d440ddfcc63f2e",
+    "message": "fix(summaryTab):  bring fixes from saas (#14764)",
+    "author": "v-tarasevich-blitz-brain",
+    "committer": "web-flow",
+    "date": "2025-09-17T21:38:37+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/d090c1da4a4540c814bbe4f448d440ddfcc63f2e"
+  },
+  {
+    "sha": "5c07dc6e5aece6f867bedc2bdaf12d93a7d349b1",
+    "message": "feat(superset/preset): propagate chart & dashboard tags to DataHub (#14538)",
+    "author": "bmaquet",
+    "committer": "web-flow",
+    "date": "2025-09-17T21:19:43+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/5c07dc6e5aece6f867bedc2bdaf12d93a7d349b1"
+  },
+  {
+    "sha": "a50bb3089802d08fecb0f70a672faa0c362942ed",
+    "message": "fix(ui/summary-tab): fix functionality on add assets button in assets module (#14801)\n\nCo-authored-by: Chris Collins <chriscollins3456@gmail.com>",
+    "author": "purnimagarg1",
+    "committer": "web-flow",
+    "date": "2025-09-17T21:06:04+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/a50bb3089802d08fecb0f70a672faa0c362942ed"
+  },
+  {
+    "sha": "df5148a610590d93fcbf8152bb370e666fd7da48",
+    "message": "fix(ui): fetch data product info for entity preview (#14800)",
+    "author": "purnimagarg1",
+    "committer": "web-flow",
+    "date": "2025-09-17T21:04:57+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/df5148a610590d93fcbf8152bb370e666fd7da48"
+  },
+  {
+    "sha": "9ef4c3945e754c075a311b37a90ff1e3a3b57df8",
+    "message": "fix(ui): handle edit documentation button on sidebar with new summary page and update permissions (#14799)\n\nCo-authored-by: Chris Collins <chriscollins3456@gmail.com>",
+    "author": "purnimagarg1",
+    "committer": "web-flow",
+    "date": "2025-09-17T21:04:36+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/9ef4c3945e754c075a311b37a90ff1e3a3b57df8"
+  },
+  {
+    "sha": "a1c3af3360d1331936a325020ad934f5eb4d7427",
+    "message": "feat(summary-page): add analytics events for asset summary page (#14798)\n\nCo-authored-by: Chris Collins <chriscollins3456@gmail.com>",
+    "author": "purnimagarg1",
+    "committer": "web-flow",
+    "date": "2025-09-17T21:02:30+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/a1c3af3360d1331936a325020ad934f5eb4d7427"
+  },
+  {
+    "sha": "c3768afe3f8c28ac098d266a5d9ffcd6363e4ed4",
+    "message": "improvement(ui/summary-tab): use editor from component library in CompactMarkdownViewer for consistent styles (#14797)",
+    "author": "purnimagarg1",
+    "committer": "web-flow",
+    "date": "2025-09-17T20:37:05+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/c3768afe3f8c28ac098d266a5d9ffcd6363e4ed4"
+  },
+  {
+    "sha": "73415978354d0f6438d07afebd2818bdc484492a",
+    "message": "fix(ui/summary-tab): fix view more button when switching tabs (#14796)",
+    "author": "purnimagarg1",
+    "committer": "web-flow",
+    "date": "2025-09-17T20:34:28+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/73415978354d0f6438d07afebd2818bdc484492a"
+  },
+  {
+    "sha": "3294e721e1b2e7de70153fb7de8fd36aae440bfc",
+    "message": "feat(summary-tab): use manage summary permission to allow editing documentation and links (#14688)\n\nCo-authored-by: Chris Collins <chriscollins3456@gmail.com>",
+    "author": "purnimagarg1",
+    "committer": "web-flow",
+    "date": "2025-09-17T20:30:28+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/3294e721e1b2e7de70153fb7de8fd36aae440bfc"
+  },
+  {
+    "sha": "29982adc61d145c9bfb8b932ff513b4796315b8f",
+    "message": "fix(exception): surface exceptions to API response (#14795)",
+    "author": "anshbansal",
+    "committer": "web-flow",
+    "date": "2025-09-17T19:21:34+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/29982adc61d145c9bfb8b932ff513b4796315b8f"
+  },
+  {
+    "sha": "6fe831387b6c7a4081d9054d63f2a27769278654",
+    "message": "docs(): Updating datahub cloud actions source docs to include support for MCL events (#14786)\n\nCo-authored-by: John Joyce <john@Mac.lan>",
+    "author": "jjoyce0510",
+    "committer": "web-flow",
+    "date": "2025-09-17T16:54:06+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/6fe831387b6c7a4081d9054d63f2a27769278654"
+  },
+  {
+    "sha": "6073e20f9295b828b6904de55545600b4046c97f",
+    "message": "docs(): Add documentation for Microsoft Teams Application (#14783)\n\nCo-authored-by: John Joyce <john@ip-192-168-1-63.us-west-2.compute.internal>\nCo-authored-by: Anton Kuraev <anton.kuraev@acryl.io>\nCo-authored-by: John Joyce <john@Mac.lan>",
+    "author": "jjoyce0510",
+    "committer": "web-flow",
+    "date": "2025-09-17T16:51:20+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/6073e20f9295b828b6904de55545600b4046c97f"
+  },
+  {
+    "sha": "eaa472ecf1fdc1cad1b951552bec611eefb1ee75",
+    "message": "feat(): Adding authenticator for OIDC OAuth  (#14707)\n\nCo-authored-by: John Joyce <john@Mac.lan>",
+    "author": "jjoyce0510",
+    "committer": "web-flow",
+    "date": "2025-09-17T16:50:47+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/eaa472ecf1fdc1cad1b951552bec611eefb1ee75"
+  },
+  {
+    "sha": "c075d1407cd01226ee835794dceb1a534e754e5f",
+    "message": "fix(): Fix bundled venv (#14660)\n\nCo-authored-by: John Joyce <john@Mac.lan>",
+    "author": "jjoyce0510",
+    "committer": "web-flow",
+    "date": "2025-09-17T16:50:12+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/c075d1407cd01226ee835794dceb1a534e754e5f"
+  },
+  {
+    "sha": "e2c5767e39d0ee58f0077167aaa4b06a88abc159",
+    "message": "fix(ge_profiler): support nonnull_count for complex types (#14631)",
+    "author": "ligfx",
+    "committer": "web-flow",
+    "date": "2025-09-17T15:04:31+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/e2c5767e39d0ee58f0077167aaa4b06a88abc159"
+  },
+  {
+    "sha": "acffdce9861fc33266947fba425e7fbcf807aaa0",
+    "message": "feat(dbt): add filtering for materialized nodes based on their physical location (#14689)\n\nCo-authored-by: Abdullah Tariq <abdullah.tariq@adevinta.com>\nCo-authored-by: skrydal <piotr.skrydalewicz@gmail.com>",
+    "author": "abdullahtariqq",
+    "committer": "web-flow",
+    "date": "2025-09-17T13:18:16+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/acffdce9861fc33266947fba425e7fbcf807aaa0"
+  },
+  {
+    "sha": "002cc398d0bc19a2e66f8447c3f53c8a5cedd418",
+    "message": "fix(ingest): change redash sql parse error to warnining (#14785)",
+    "author": "kevinkarchacryl",
+    "committer": "web-flow",
+    "date": "2025-09-17T12:06:15+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/002cc398d0bc19a2e66f8447c3f53c8a5cedd418"
+  },
+  {
+    "sha": "667b7cb12cfdec763bbc9c65e45b2646222a41b0",
+    "message": "fix(sdk_v2/lineage): Fix handling of null platform (#14784)",
+    "author": "skrydal",
+    "committer": "web-flow",
+    "date": "2025-09-17T07:11:03+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/667b7cb12cfdec763bbc9c65e45b2646222a41b0"
+  },
+  {
+    "sha": "6d2501ba0ae3d2fcd4f0df4f16887aba2fd5d0e6",
+    "message": "Revert \"docs(release): Add release notes for version 0.3.14\" (#14788)",
+    "author": "gabe-lyons",
+    "committer": "web-flow",
+    "date": "2025-09-16T23:04:25+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/6d2501ba0ae3d2fcd4f0df4f16887aba2fd5d0e6"
+  },
+  {
+    "sha": "bd8f33511082d07ce8eeae51bc1c0cb44d9f9f87",
+    "message": "docs(release): Add release notes for version 0.3.14 (#14732)\n\nCo-authored-by: Ben Blazke <benjiaming@users.noreply.github.com>\nCo-authored-by: Aseem Bansal <asmbansal2@gmail.com>\nCo-authored-by: Chris Collins <chriscollins3456@gmail.com>\nCo-authored-by: Jay <159848059+jayacryl@users.noreply.github.com>\nCo-authored-by: Chakru <161002324+chakru-r@users.noreply.github.com>\nCo-authored-by: david-leifker <114954101+david-leifker@users.noreply.github.com>",
+    "author": "gabe-lyons",
+    "committer": "web-flow",
+    "date": "2025-09-16T22:47:09+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/bd8f33511082d07ce8eeae51bc1c0cb44d9f9f87"
+  },
+  {
+    "sha": "0c388dcfa11a8f039c63e51bd0f367c982b7cfae",
+    "message": "feat(docs) Add feature guide doc for the new Custom Asset Summaries (#14782)",
+    "author": "chriscollins3456",
+    "committer": "web-flow",
+    "date": "2025-09-16T22:34:08+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/0c388dcfa11a8f039c63e51bd0f367c982b7cfae"
+  },
+  {
+    "sha": "8fafa22c68ea7a130f6243e78eccd18958d402e7",
+    "message": "feat(ui) Update home page template editability (#14772)",
+    "author": "chriscollins3456",
+    "committer": "web-flow",
+    "date": "2025-09-16T19:04:07+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/8fafa22c68ea7a130f6243e78eccd18958d402e7"
+  },
+  {
+    "sha": "e8e97beee63bf6d60825a579b14015928c0a390e",
+    "message": "fix(ui) Add collection of minor fixes for summary pages and home page (#14771)",
+    "author": "chriscollins3456",
+    "committer": "web-flow",
+    "date": "2025-09-16T14:50:40+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/e8e97beee63bf6d60825a579b14015928c0a390e"
+  },
+  {
+    "sha": "4fd60c698c1db62cf5f2391ccf2bc48c8b65a396",
+    "message": "fix(ui): Render the values instead of urns in Policies Modal (#14613)",
+    "author": "sakethvarma397",
+    "committer": "web-flow",
+    "date": "2025-09-16T04:18:07+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/4fd60c698c1db62cf5f2391ccf2bc48c8b65a396"
+  },
+  {
+    "sha": "e479ca59b77e8e9698374bba64c8d4de25beeb7d",
+    "message": "docs(Ask DataHub) Update naming conventions for Ask DataHub (#14746)",
+    "author": "maggiehays",
+    "committer": "web-flow",
+    "date": "2025-09-16T00:07:16+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/e479ca59b77e8e9698374bba64c8d4de25beeb7d"
+  },
+  {
+    "sha": "29f717b7d1ca24e8a66fe1074459e683257ea32b",
+    "message": "fix(ui/browse): Fix bug where browse would not paginate when leaving a nested container (#14483)",
+    "author": "asikowitz",
+    "committer": "web-flow",
+    "date": "2025-09-15T20:41:41+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/29f717b7d1ca24e8a66fe1074459e683257ea32b"
+  },
+  {
+    "sha": "f38c25dabb96be23ab38e74b6eafccac49cdf3aa",
+    "message": "refactor(ui): Prevent console warnings in Tabs.tsx and SidebarAboutSection.tsx (#14144)",
+    "author": "asikowitz",
+    "committer": "web-flow",
+    "date": "2025-09-15T20:29:05+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/f38c25dabb96be23ab38e74b6eafccac49cdf3aa"
+  },
+  {
+    "sha": "f5f753343f24049d42c1857cbb7b6287b86f4662",
+    "message": "fix(web): Search results Scroll Issue with filters sidebar (#14484)\n\nCo-authored-by: AndrewsRajasekar <andrajasekar@paypal.com>\nCo-authored-by: Apple <apple@Apples-MacBook-Pro.local>",
+    "author": "andrewsrajasekar",
+    "committer": "web-flow",
+    "date": "2025-09-15T18:10:47+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/f5f753343f24049d42c1857cbb7b6287b86f4662"
+  },
+  {
+    "sha": "d82ae8014e46b79fc1686fc125b1ab1a18e48e09",
+    "message": "feat(bigquery): add created and modified timestamps to dataset containers (#14716)\n\nCo-authored-by: Claude <noreply@anthropic.com>",
+    "author": "sgomezvillamor",
+    "committer": "web-flow",
+    "date": "2025-09-15T16:24:58+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/d82ae8014e46b79fc1686fc125b1ab1a18e48e09"
+  },
+  {
+    "sha": "36cf767d2dcd282995b0aaa44cc2e734b0159e64",
+    "message": "Revert \"chore(ingestion/iceberg): Safe-guard pyiceberg version before pydantic 1->2 transition (#14736)\" (#14767)",
+    "author": "skrydal",
+    "committer": "web-flow",
+    "date": "2025-09-15T16:20:56+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/36cf767d2dcd282995b0aaa44cc2e734b0159e64"
+  },
+  {
+    "sha": "229911a4959c32cd48be4da9926b4fed27eda194",
+    "message": "fix(ui): Increasing the 'Try your test' modal width (#14612)",
+    "author": "sakethvarma397",
+    "committer": "web-flow",
+    "date": "2025-09-15T16:08:28+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/229911a4959c32cd48be4da9926b4fed27eda194"
+  },
+  {
+    "sha": "f8a401ddd15268aea53f61c404f15424f1565c9d",
+    "message": "fix(ui) Fix weird indents on schema table descriptions (#14652)",
+    "author": "chriscollins3456",
+    "committer": "web-flow",
+    "date": "2025-09-15T15:53:20+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/f8a401ddd15268aea53f61c404f15424f1565c9d"
+  },
+  {
+    "sha": "acd72362907df79675fc5c6f927c58aac6cdc260",
+    "message": "fixes to improve stability of the ci build (#14752)",
+    "author": "alexsku",
+    "committer": "web-flow",
+    "date": "2025-09-15T14:44:42+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/acd72362907df79675fc5c6f927c58aac6cdc260"
+  },
+  {
+    "sha": "2788b867c5263d20a12daf7e31be67745074a8bc",
+    "message": "fix(ingest/pipeline):  Fix BatchPartitionExecutor Shutdown Race Condition (#14750)",
+    "author": "treff7es",
+    "committer": "web-flow",
+    "date": "2025-09-15T12:59:16+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/2788b867c5263d20a12daf7e31be67745074a8bc"
+  },
+  {
+    "sha": "92bcccd2bc474d086e2799851300acc6c07d1772",
+    "message": "docs(ingestion/redshift): add required permissions for table and view discovery in pre-requisites documentation (#14765)",
+    "author": "acrylJonny",
+    "committer": "web-flow",
+    "date": "2025-09-15T11:55:20+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/92bcccd2bc474d086e2799851300acc6c07d1772"
+  },
+  {
+    "sha": "b568eac9bca88fecec9701f6bfec207ed683cf49",
+    "message": "chore(ingestion/iceberg): Include explicit extras in dependencies (#14766)",
+    "author": "skrydal",
+    "committer": "web-flow",
+    "date": "2025-09-15T11:47:04+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/b568eac9bca88fecec9701f6bfec207ed683cf49"
+  },
+  {
+    "sha": "492e28a938098eefe05db3ed7e5b8353bb58f525",
+    "message": "feat(ingest/neo4j): migrate Neo4j source to DataHub Python SDK v2 (#14591)\n\nCo-authored-by: Cursor Agent <cursoragent@cursor.com>\nCo-authored-by: Claude <noreply@anthropic.com>",
+    "author": "sgomezvillamor",
+    "committer": "web-flow",
+    "date": "2025-09-15T08:42:54+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/492e28a938098eefe05db3ed7e5b8353bb58f525"
+  },
+  {
+    "sha": "f706465a05e5c9f8f40952aa0773bb755dcc4cff",
+    "message": "fix(ci): use correct path for cypress test result xmls (#14756)",
+    "author": "chakru-r",
+    "committer": "web-flow",
+    "date": "2025-09-14T22:34:25+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/f706465a05e5c9f8f40952aa0773bb755dcc4cff"
+  },
+  {
+    "sha": "45ba15f4ac285f2be1497cded420f8cdceb3f500",
+    "message": "fix(ci): revert workaround to enumerate image targets (#14755)",
+    "author": "chakru-r",
+    "committer": "web-flow",
+    "date": "2025-09-14T22:34:07+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/45ba15f4ac285f2be1497cded420f8cdceb3f500"
+  },
+  {
+    "sha": "289c5c118457304fed79adc7f687723573690e2c",
+    "message": "fix(structured-properties): fix structured properties manage role (#14751)",
+    "author": "david-leifker",
+    "committer": "web-flow",
+    "date": "2025-09-12T21:09:05+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/289c5c118457304fed79adc7f687723573690e2c"
+  },
+  {
+    "sha": "7e8049bfe6a288b25d4fb30190ad01f29e58aa1d",
+    "message": "docs(ingestion/redshift): update documentation to cover svv and stv system tables (#14727)",
+    "author": "acrylJonny",
+    "committer": "web-flow",
+    "date": "2025-09-12T18:48:50+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/7e8049bfe6a288b25d4fb30190ad01f29e58aa1d"
+  },
+  {
+    "sha": "10649f3f38179bd90cae19798f1717311f7b7911",
+    "message": "feat(ingest/fivetran): map google_cloud_postgresql => postgres (#14742)",
+    "author": "ligfx",
+    "committer": "web-flow",
+    "date": "2025-09-12T17:12:10+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/10649f3f38179bd90cae19798f1717311f7b7911"
+  },
+  {
+    "sha": "becfe19fee97163c2d58c0e179202cafe7b4da81",
+    "message": "chore(deps): bump actions/setup-python from 5 to 6 (#14701)\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>\nCo-authored-by: david-leifker <114954101+david-leifker@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-12T17:11:28+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/becfe19fee97163c2d58c0e179202cafe7b4da81"
+  },
+  {
+    "sha": "d3e8139d535a08db43a5f471201020d41280355f",
+    "message": "chore(deps-dev): bump vite from 6.3.5 to 6.3.6 in /datahub-web-react (#14720)\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-12T16:24:33+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/d3e8139d535a08db43a5f471201020d41280355f"
+  },
+  {
+    "sha": "46ac6c428a99c2b7f196679b91415fefe62043d6",
+    "message": "chore(deps): bump aquasecurity/trivy-action from 0.33.0 to 0.33.1 (#14699)\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>\nCo-authored-by: david-leifker <114954101+david-leifker@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-12T16:04:49+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/46ac6c428a99c2b7f196679b91415fefe62043d6"
+  },
+  {
+    "sha": "ef5a5b4fa2f2a1a1f9651d222668bb7d1b143145",
+    "message": "fix(ci): cloudflare workflow cannot run without token (#14749)",
+    "author": "david-leifker",
+    "committer": "web-flow",
+    "date": "2025-09-12T15:58:57+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/ef5a5b4fa2f2a1a1f9651d222668bb7d1b143145"
+  },
+  {
+    "sha": "8fc449b45fe6d7d6a16330d6e1a66623c0f48b02",
+    "message": "chore(deps): bump actions/stale from 9 to 10 (#14697)\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-12T15:52:50+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/8fc449b45fe6d7d6a16330d6e1a66623c0f48b02"
+  },
+  {
+    "sha": "17ec667af1e1487eb5d5c2e1d7bb6edbcfc1c1f5",
+    "message": "chore(deps): bump aws-actions/configure-aws-credentials from 4 to 5 (#14698)\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-12T15:52:40+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/17ec667af1e1487eb5d5c2e1d7bb6edbcfc1c1f5"
+  },
+  {
+    "sha": "87c2d14ea28331e0e9a221af29114e32a10606da",
+    "message": "fix(ui) Improve flakiness of modules and templates cypress tests  (#14748)",
+    "author": "chriscollins3456",
+    "committer": "web-flow",
+    "date": "2025-09-12T15:51:44+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/87c2d14ea28331e0e9a221af29114e32a10606da"
+  },
+  {
+    "sha": "e62719b207f3dbf88cc052e2fc7b2edc3f34aa55",
+    "message": "chore(deps): bump actions/download-artifact from 4 to 5 (#14700)\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-12T15:51:34+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/e62719b207f3dbf88cc052e2fc7b2edc3f34aa55"
+  },
+  {
+    "sha": "dede42d9336fe07f396a8086ddc1d5b0bd780faf",
+    "message": "docs(dev-setup): Update IntelliJ setup instructions (#14718)",
+    "author": "abedatahub",
+    "committer": "web-flow",
+    "date": "2025-09-11T23:52:13+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/dede42d9336fe07f396a8086ddc1d5b0bd780faf"
+  },
+  {
+    "sha": "c3283ef3145afc137b26d1e85cccf1428b548489",
+    "message": "docs(platform-instance): documentation refresh (#14739)",
+    "author": "david-leifker",
+    "committer": "web-flow",
+    "date": "2025-09-11T20:17:06+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/c3283ef3145afc137b26d1e85cccf1428b548489"
+  },
+  {
+    "sha": "030b4ace937329ba865ded4eebc7832348c7cdc5",
+    "message": "chore(bump): bump msk-iam-auth (#14744)",
+    "author": "david-leifker",
+    "committer": "web-flow",
+    "date": "2025-09-11T18:57:50+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/030b4ace937329ba865ded4eebc7832348c7cdc5"
+  },
+  {
+    "sha": "f34abede15366de607bf5b9bca6fd2888197570f",
+    "message": "fix(trivy): fix pattern (#14743)",
+    "author": "david-leifker",
+    "committer": "web-flow",
+    "date": "2025-09-11T18:32:14+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/f34abede15366de607bf5b9bca6fd2888197570f"
+  },
+  {
+    "sha": "57250477bfcbd08895244931a063a4bb3f7bbbf3",
+    "message": "feat(access-request): enable groups to be granted to role and grey button when granted (#14622)",
+    "author": "acrylJonny",
+    "committer": "web-flow",
+    "date": "2025-09-11T18:15:01+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/57250477bfcbd08895244931a063a4bb3f7bbbf3"
+  },
+  {
+    "sha": "4ce1ae8dd1913aaf390d7746e3ac97ba17bd0a50",
+    "message": "feat(docs): revise tuning instructions for smart assertions (#14740)",
+    "author": "jayacryl",
+    "committer": "web-flow",
+    "date": "2025-09-11T17:42:42+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/4ce1ae8dd1913aaf390d7746e3ac97ba17bd0a50"
+  },
+  {
+    "sha": "ac80e8171bb8bb6a032557955419f5aa1cb24aeb",
+    "message": "fix(kafka-setup): remove default to enable topicDefaults to be used (#14738)",
+    "author": "chakru-r",
+    "committer": "web-flow",
+    "date": "2025-09-11T16:38:11+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/ac80e8171bb8bb6a032557955419f5aa1cb24aeb"
+  },
+  {
+    "sha": "3af386b626da363df1efc7a21fe383b5485cf0cd",
+    "message": "chore(ingestion/iceberg): Safe-guard pyiceberg version before pydantic 1->2 transition (#14736)",
+    "author": "skrydal",
+    "committer": "web-flow",
+    "date": "2025-09-11T16:32:33+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/3af386b626da363df1efc7a21fe383b5485cf0cd"
+  },
+  {
+    "sha": "14130701b5d111034b9aa74eb51082b6f5f42d99",
+    "message": "fix(ingest): use sequence for sdk input types (#14695)\n\nCo-authored-by: Anush Kumar <anush.kumar@datahub.com>",
+    "author": "hsheth2",
+    "committer": "web-flow",
+    "date": "2025-09-11T15:49:09+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/14130701b5d111034b9aa74eb51082b6f5f42d99"
+  },
+  {
+    "sha": "4244620e7a6692a838cf5f40803c011c6cfea8ed",
+    "message": "feat(cassandra): Add optional SSL configuration (#14726)",
+    "author": "brock-acryl",
+    "committer": "web-flow",
+    "date": "2025-09-11T15:37:30+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/4244620e7a6692a838cf5f40803c011c6cfea8ed"
+  },
+  {
+    "sha": "01932d3f87be0a8d5dcbef433a0ec4785a704c2f",
+    "message": "fix(ingest/pipeline): Fix for slow ingestion and incomplete ingestion report metrics (#14735)",
+    "author": "treff7es",
+    "committer": "web-flow",
+    "date": "2025-09-11T14:07:47+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/01932d3f87be0a8d5dcbef433a0ec4785a704c2f"
+  },
+  {
+    "sha": "d0519ddce3cf9c2f771f774bef0eba4379462787",
+    "message": "fix(docs): fixing spelling mistakes (#14730)",
+    "author": "acrylJonny",
+    "committer": "web-flow",
+    "date": "2025-09-11T07:59:11+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/d0519ddce3cf9c2f771f774bef0eba4379462787"
+  },
+  {
+    "sha": "137ffb7d48adbc73df4d0c466d9695c510fac3d7",
+    "message": "fix(ingest): only add to samples where platform match (#14722)",
+    "author": "anshbansal",
+    "committer": "web-flow",
+    "date": "2025-09-11T07:56:39+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/137ffb7d48adbc73df4d0c466d9695c510fac3d7"
+  },
+  {
+    "sha": "5f23652fd33ad5e8f0b5be7ea5ea4b3bba0710fe",
+    "message": "fix(ingestion/iceberg): Improve iceberg source resiliency to server errors (#14731)",
+    "author": "skrydal",
+    "committer": "web-flow",
+    "date": "2025-09-10T22:57:03+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/5f23652fd33ad5e8f0b5be7ea5ea4b3bba0710fe"
+  },
+  {
+    "sha": "3fbef4a63245afaee1b317ba8c4a728e3fcf2d62",
+    "message": "chore(setup): Limit mixpanel dependency <=4.10.1 (#14725)",
+    "author": "skrydal",
+    "committer": "web-flow",
+    "date": "2025-09-10T16:56:10+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/3fbef4a63245afaee1b317ba8c4a728e3fcf2d62"
+  },
+  {
+    "sha": "d67681b08f0035e115c2867e4d10e7d58d04ebec",
+    "message": "feat(web): extended incidents graphql apis to return more context (#14671)",
+    "author": "jayacryl",
+    "committer": "web-flow",
+    "date": "2025-09-10T16:21:12+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/d67681b08f0035e115c2867e4d10e7d58d04ebec"
+  },
+  {
+    "sha": "a82d4e0647af9c3dbc28a4277bd6a43069585544",
+    "message": "fix(ingest/athena): Fix Athena partition extraction and CONCAT function type issues (#14712)",
+    "author": "treff7es",
+    "committer": "web-flow",
+    "date": "2025-09-10T10:33:54+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/a82d4e0647af9c3dbc28a4277bd6a43069585544"
+  },
+  {
+    "sha": "c7ad3f45ead81974c3d98cf76a522fd357f9c9fc",
+    "message": "feat(ui): Add option to remove asset from an Application (#14679)",
+    "author": "sakethvarma397",
+    "committer": "web-flow",
+    "date": "2025-09-09T23:17:21+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/c7ad3f45ead81974c3d98cf76a522fd357f9c9fc"
+  },
+  {
+    "sha": "c731e725ff4293ef783eed998b135612d8a13218",
+    "message": "docs(metrics): Add a best practices guide for micrometer metrics library (#14711)",
+    "author": "abedatahub",
+    "committer": "web-flow",
+    "date": "2025-09-09T18:22:12+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/c731e725ff4293ef783eed998b135612d8a13218"
+  },
+  {
+    "sha": "6ec6f0150d3eb8dae9f80ad199c400eb0cf4b855",
+    "message": "refactor(metrics): Make MetricUtils.registry non-nullable\n\n- Make MetricUtils.registry non-nullable with default no-op implementation. This allows us to remove boilerplate for handling the null case\n- Rename request context metric names to follow convention",
+    "author": "abedatahub",
+    "committer": "web-flow",
+    "date": "2025-09-09T18:08:16+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/6ec6f0150d3eb8dae9f80ad199c400eb0cf4b855"
+  },
+  {
+    "sha": "4ea758da19c4d13009f2b11b2055cada380fc2eb",
+    "message": "chore(ingest/sqlparser): Bump sqlglot to 27.12.0 (#14673)",
+    "author": "treff7es",
+    "committer": "web-flow",
+    "date": "2025-09-09T17:57:52+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/4ea758da19c4d13009f2b11b2055cada380fc2eb"
+  },
+  {
+    "sha": "3d464941d0e08c23b645b53e39daa4804b8e615c",
+    "message": "fix(ingest/tableau): retry when getting 'unexpected error occurred' (#14672)",
+    "author": "ligfx",
+    "committer": "web-flow",
+    "date": "2025-09-09T14:25:49+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/3d464941d0e08c23b645b53e39daa4804b8e615c"
+  },
+  {
+    "sha": "5ce93f54b40cdec5534ba3d878e6841065e83e66",
+    "message": "feat(ingest): add time taken by compute stats overall (#14713)",
+    "author": "anshbansal",
+    "committer": "web-flow",
+    "date": "2025-09-09T09:23:13+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/5ce93f54b40cdec5534ba3d878e6841065e83e66"
+  },
+  {
+    "sha": "aee04b568036424d8c23255b3d5cf419184234d2",
+    "message": "feat(build): improve failure logging (#14696)",
+    "author": "david-leifker",
+    "committer": "web-flow",
+    "date": "2025-09-08T21:57:20+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/aee04b568036424d8c23255b3d5cf419184234d2"
+  },
+  {
+    "sha": "6a3f31b0930e370e313e708a95a3ec56b410e202",
+    "message": "fix(docs): correct redshift usage stats capability (#14706)",
+    "author": "kevinkarchacryl",
+    "committer": "web-flow",
+    "date": "2025-09-08T18:40:45+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/6a3f31b0930e370e313e708a95a3ec56b410e202"
+  },
+  {
+    "sha": "3e1e9fcf34056c942fbdde6d9ae47292ab62417d",
+    "message": "fix(ui): add warning for view all modal (#14702)",
+    "author": "anshbansal",
+    "committer": "web-flow",
+    "date": "2025-09-08T13:57:41+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/3e1e9fcf34056c942fbdde6d9ae47292ab62417d"
+  },
+  {
+    "sha": "9105241bfd1822c0b9d43b45b34fc4fd9c16241e",
+    "message": "feat(superset/preset): add dataset and column description (#14426)",
+    "author": "bmaquet",
+    "committer": "web-flow",
+    "date": "2025-09-08T07:35:43+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/9105241bfd1822c0b9d43b45b34fc4fd9c16241e"
+  },
+  {
+    "sha": "da1326d047f5b524cdb3c48f07376c726a6b9963",
+    "message": "fix(ui): Improve Model/Model Group description handling (truncate + editableProperties) (#14595)",
+    "author": "yoonhyejin",
+    "committer": "web-flow",
+    "date": "2025-09-08T07:25:00+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/da1326d047f5b524cdb3c48f07376c726a6b9963"
+  },
+  {
+    "sha": "f8a95b0ade75257c322c757396a9e55e6aa67e02",
+    "message": "chore(ingestion/file-based lineage): update from com.linkedin.pegasus2avro.dataset to datahub.metadata.schema_classes (#14690)",
+    "author": "acrylJonny",
+    "committer": "web-flow",
+    "date": "2025-09-08T07:20:07+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/f8a95b0ade75257c322c757396a9e55e6aa67e02"
+  },
+  {
+    "sha": "55817d14b842818131fd5ccb1eb80a74378ac9cc",
+    "message": "feat(openapi-v3) enhance scroll API (#14677)\n\nCo-authored-by: jjia <jjia@netflix.com>\nCo-authored-by: david-leifker <114954101+david-leifker@users.noreply.github.com>",
+    "author": "zhixuanjia",
+    "committer": "web-flow",
+    "date": "2025-09-06T14:57:01+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/55817d14b842818131fd5ccb1eb80a74378ac9cc"
+  },
+  {
+    "sha": "80f206290ead249e8b5f772fa3efa12c718843f1",
+    "message": "feat(metrics): add modern Micrometer metrics PFP-1613 (#14661)\n\n- Add micrometer metrics in RequestContext\n- Add a smoke test that verifies metrics via the prometheus endpoint",
+    "author": "abedatahub",
+    "committer": "web-flow",
+    "date": "2025-09-05T21:53:54+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/80f206290ead249e8b5f772fa3efa12c718843f1"
+  },
+  {
+    "sha": "8b194cdd28d5970d11f24f78ecc3bef2b70a958d",
+    "message": "fix(ci): adjust trivy configuration for pyspark cache (#14692)",
+    "author": "david-leifker",
+    "committer": "web-flow",
+    "date": "2025-09-05T19:21:01+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/8b194cdd28d5970d11f24f78ecc3bef2b70a958d"
+  },
+  {
+    "sha": "fa4c866d0b8eea30b02857cd4ec9123701f4be7a",
+    "message": "chore(): bump netty version (#14691)",
+    "author": "david-leifker",
+    "committer": "web-flow",
+    "date": "2025-09-05T18:03:06+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/fa4c866d0b8eea30b02857cd4ec9123701f4be7a"
+  },
+  {
+    "sha": "29d3974bf3534421b211654ccc2e2bced0f27876",
+    "message": "feat(ui/summary-tab):implement permissions for modules section (#14685)",
+    "author": "purnimagarg1",
+    "committer": "web-flow",
+    "date": "2025-09-05T17:06:51+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/29d3974bf3534421b211654ccc2e2bced0f27876"
+  },
+  {
+    "sha": "cb038a3d35f4960449ba1664b4ad6c576ee6fd23",
+    "message": "chore(deps): bump aquasecurity/trivy-action from 0.32.0 to 0.33.0 (#14618)\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>\nCo-authored-by: david-leifker <114954101+david-leifker@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-05T17:02:05+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/cb038a3d35f4960449ba1664b4ad6c576ee6fd23"
+  },
+  {
+    "sha": "c6a7426ecae331712d568b2bfaa20c3d9607cca3",
+    "message": "chore(deps): bump actions/setup-java from 4 to 5 (#14558)\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>\nCo-authored-by: david-leifker <114954101+david-leifker@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-05T16:19:55+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/c6a7426ecae331712d568b2bfaa20c3d9607cca3"
+  },
+  {
+    "sha": "2a1b7c422986d52f67c7b16ad37b86eb7556662f",
+    "message": "chore(docker): use prebuilt dockerize v0.24 (#14668)",
+    "author": "hsheth2",
+    "committer": "web-flow",
+    "date": "2025-09-05T16:04:08+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/2a1b7c422986d52f67c7b16ad37b86eb7556662f"
+  },
+  {
+    "sha": "ff11ac5210dfbabfbf8083309e514d661b136254",
+    "message": "build(deps): bump actions/checkout from 4 to 5 (#14486)\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-05T15:43:49+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/ff11ac5210dfbabfbf8083309e514d661b136254"
+  },
+  {
+    "sha": "6f42a796f86b7b8d86e0083f83a939f6ed8b2c20",
+    "message": "test(protobuf): bump protobuf and additional tests (#14650)",
+    "author": "david-leifker",
+    "committer": "web-flow",
+    "date": "2025-09-05T15:06:43+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/6f42a796f86b7b8d86e0083f83a939f6ed8b2c20"
+  },
+  {
+    "sha": "409ade6ffd83706fbef051841e3700a60bca9971",
+    "message": "fix(ci): use image tags from buildLog for nightly tests (#14683)",
+    "author": "chakru-r",
+    "committer": "web-flow",
+    "date": "2025-09-05T15:03:39+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/409ade6ffd83706fbef051841e3700a60bca9971"
+  },
+  {
+    "sha": "46e29e102f2873871be7ba946ce02f44e034943d",
+    "message": "fix(ci): push images on pr-publish  without waiting for tests (#14681)",
+    "author": "chakru-r",
+    "committer": "web-flow",
+    "date": "2025-09-05T14:46:21+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/46e29e102f2873871be7ba946ce02f44e034943d"
+  },
+  {
+    "sha": "e69a083881ff9609ab0247c1423fb8492aa214a0",
+    "message": "fix(ui): fix intermediate white screen after loading asset collection module (#14687)",
+    "author": "purnimagarg1",
+    "committer": "web-flow",
+    "date": "2025-09-05T14:38:46+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/e69a083881ff9609ab0247c1423fb8492aa214a0"
+  },
+  {
+    "sha": "f458021060a4b2dd426a18bd9e2ece01e631ba01",
+    "message": "fix(ui/structured-properties): fix error on create structured property (#14686)",
+    "author": "purnimagarg1",
+    "committer": "web-flow",
+    "date": "2025-09-05T14:31:46+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/f458021060a4b2dd426a18bd9e2ece01e631ba01"
+  },
+  {
+    "sha": "4296069475b1ad47cdcc51718540d0a923443799",
+    "message": "feat(ui) Update About section in summary tab with new design (#14678)",
+    "author": "chriscollins3456",
+    "committer": "web-flow",
+    "date": "2025-09-05T14:31:02+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/4296069475b1ad47cdcc51718540d0a923443799"
+  },
+  {
+    "sha": "c1694a3db100048fad7468329be0ab2da192663d",
+    "message": "feat(ui) Add remaining modules + design nits on asset summary page (#14663)",
+    "author": "chriscollins3456",
+    "committer": "web-flow",
+    "date": "2025-09-05T13:35:35+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/c1694a3db100048fad7468329be0ab2da192663d"
+  },
+  {
+    "sha": "cc8e87143e69ddcff72dac01501de412d986293f",
+    "message": "fix(cli): Fix to the deletion command (#14667)\n\nCo-authored-by: Harshal Sheth <hsheth2@gmail.com>",
+    "author": "skrydal",
+    "committer": "web-flow",
+    "date": "2025-09-05T11:37:55+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/cc8e87143e69ddcff72dac01501de412d986293f"
+  },
+  {
+    "sha": "d996f9b37f0d648c4dc8e67e07e2ab735fd7f6cf",
+    "message": "ci(test): metadata-io fixture load stability (#14670)",
+    "author": "david-leifker",
+    "committer": "web-flow",
+    "date": "2025-09-04T20:13:10+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/d996f9b37f0d648c4dc8e67e07e2ab735fd7f6cf"
+  },
+  {
+    "sha": "03bca391d3a0dbed0cc60f295150eb122d2148f0",
+    "message": "fix(summary-tab): fix structured property value type issue (#14644)\n\nCo-authored-by: Chris Collins <chriscollins3456@gmail.com>",
+    "author": "purnimagarg1",
+    "committer": "web-flow",
+    "date": "2025-09-04T18:03:04+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/03bca391d3a0dbed0cc60f295150eb122d2148f0"
+  },
+  {
+    "sha": "4341e64732c0cd2c58f56f04760bfe7de22529a4",
+    "message": "docs(saas): Release Notes for v0.3.13.3 (#14657)",
+    "author": "asikowitz",
+    "committer": "web-flow",
+    "date": "2025-09-04T17:38:33+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/4341e64732c0cd2c58f56f04760bfe7de22529a4"
+  },
+  {
+    "sha": "3f8e690ca7c4dafad1d56f583bfddf02e9d5c509",
+    "message": "feat(summary-tab): support assets module on the summary pages (#14653)\n\nCo-authored-by: Chris Collins <chriscollins3456@gmail.com>",
+    "author": "purnimagarg1",
+    "committer": "web-flow",
+    "date": "2025-09-04T17:17:52+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/3f8e690ca7c4dafad1d56f583bfddf02e9d5c509"
+  },
+  {
+    "sha": "465bfd8e011010de5b082b8092d0700689e34b4c",
+    "message": "feat(ui) Tie together custom summary frontend with updated backend (#14640)",
+    "author": "chriscollins3456",
+    "committer": "web-flow",
+    "date": "2025-09-04T15:47:56+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/465bfd8e011010de5b082b8092d0700689e34b4c"
+  },
+  {
+    "sha": "5b0d9c131a1ddaf750f6f8c349512e1b7c691e29",
+    "message": "fix(): Update docker-unified-nightly.yml (#14666)",
+    "author": "david-leifker",
+    "committer": "web-flow",
+    "date": "2025-09-04T15:35:01+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/5b0d9c131a1ddaf750f6f8c349512e1b7c691e29"
+  },
+  {
+    "sha": "ab4358ce651668699ba8d831106300233e1f56f7",
+    "message": "feat(graphql) Add data modeling changes and updates to graphql layer for asset summary pages (#14638)",
+    "author": "chriscollins3456",
+    "committer": "web-flow",
+    "date": "2025-09-04T14:43:56+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/ab4358ce651668699ba8d831106300233e1f56f7"
+  },
+  {
+    "sha": "f6f939d40f4c71216b83f37ec6f76f712ef614d3",
+    "message": "feat(ingestion/datahub): Improve system metadata handling in datahub source (#14643)",
+    "author": "skrydal",
+    "committer": "web-flow",
+    "date": "2025-09-04T14:40:56+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/f6f939d40f4c71216b83f37ec6f76f712ef614d3"
+  },
+  {
+    "sha": "510b2a408255c066f30e305714893342a308e470",
+    "message": "feat(ui/summary-tab): use permissions for documentation and links in the summary tab (#14629)",
+    "author": "purnimagarg1",
+    "committer": "web-flow",
+    "date": "2025-09-04T14:26:47+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/510b2a408255c066f30e305714893342a308e470"
+  },
+  {
+    "sha": "94c56decdc36d70d564f6e4c6e30baa39578e7f4",
+    "message": "feat: add new permission for managing asset summary (#14627)\n\nCo-authored-by: Chris Collins <chriscollins3456@gmail.com>",
+    "author": "purnimagarg1",
+    "committer": "web-flow",
+    "date": "2025-09-04T14:21:01+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/94c56decdc36d70d564f6e4c6e30baa39578e7f4"
+  },
+  {
+    "sha": "fe655cc255c82c40fc2fa0c28c013416abd7d5f5",
+    "message": "fix(ui): remove margin bottom (#14642)",
+    "author": "anshbansal",
+    "committer": "web-flow",
+    "date": "2025-09-04T07:48:27+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/fe655cc255c82c40fc2fa0c28c013416abd7d5f5"
+  },
+  {
+    "sha": "c74347c74911c78d0118405d2e7d55d7b096af61",
+    "message": "chore(kafka): fixes lower bound version for confluent_kafka dep in ingestion (#14647)",
+    "author": "sgomezvillamor",
+    "committer": "web-flow",
+    "date": "2025-09-04T07:46:14+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/c74347c74911c78d0118405d2e7d55d7b096af61"
+  },
+  {
+    "sha": "ada78e8820ee93586eee872b25d36ed5722e3f4a",
+    "message": "docs(snowflake): fix shares example (#14645)",
+    "author": "NehaGslab",
+    "committer": "web-flow",
+    "date": "2025-09-04T05:47:15+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/ada78e8820ee93586eee872b25d36ed5722e3f4a"
+  },
+  {
+    "sha": "37c82af54e8cafa1374d94341ab5f78b892c69c3",
+    "message": "test(ci): test stability fix (#14658)",
+    "author": "david-leifker",
+    "committer": "web-flow",
+    "date": "2025-09-04T04:05:41+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/37c82af54e8cafa1374d94341ab5f78b892c69c3"
+  },
+  {
+    "sha": "188e5af79eeed9d1f4fb9dd5c9d7f5075b7f9ccf",
+    "message": "feat(ingest): respect user email pattern in usage aggregator (#14562)\n\nCo-authored-by: Claude <noreply@anthropic.com>",
+    "author": "hsheth2",
+    "committer": "web-flow",
+    "date": "2025-09-03T23:34:42+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/188e5af79eeed9d1f4fb9dd5c9d7f5075b7f9ccf"
+  },
+  {
+    "sha": "ceb8dd2e11bbee042b09676f901d29752f93782f",
+    "message": "feat(sdk): add container support for charts and dashboards (#14641)",
+    "author": "hsheth2",
+    "committer": "web-flow",
+    "date": "2025-09-03T19:36:07+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/ceb8dd2e11bbee042b09676f901d29752f93782f"
+  },
+  {
+    "sha": "5b9c38c8f203db811cabae067e1cd8e5cad2a05c",
+    "message": "fix(web): shimmer of announcement bar (#14651)",
+    "author": "jayacryl",
+    "committer": "web-flow",
+    "date": "2025-09-03T18:37:17+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/5b9c38c8f203db811cabae067e1cd8e5cad2a05c"
+  },
+  {
+    "sha": "00fcd48b3fafbc814055bfa067301a5ccbec036e",
+    "message": "docs(ingest/qlik): fix Qlik docs formatting (#14570)\n\nCo-authored-by: Cursor Agent <cursoragent@cursor.com>",
+    "author": "hsheth2",
+    "committer": "web-flow",
+    "date": "2025-09-03T18:16:32+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/00fcd48b3fafbc814055bfa067301a5ccbec036e"
+  },
+  {
+    "sha": "fa0904b6e4fe31530451f321a8e02120a2a21fc3",
+    "message": "fix(ci): restore workflow and quickstart env (#14654)",
+    "author": "david-leifker",
+    "committer": "web-flow",
+    "date": "2025-09-03T17:17:26+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/fa0904b6e4fe31530451f321a8e02120a2a21fc3"
+  },
+  {
+    "sha": "5971e79c7643769a69641890f8af645a2ae892d2",
+    "message": "feat(datahub-actions): Adding support for Metadata Change Log in DataHub Cloud Events Source (#14497)\n\nCo-authored-by: John Joyce <john@Mac.lan>",
+    "author": "jjoyce0510",
+    "committer": "web-flow",
+    "date": "2025-09-03T15:46:22+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/5971e79c7643769a69641890f8af645a2ae892d2"
+  },
+  {
+    "sha": "9ec58e3876ee9295339a737048f600789e390f5c",
+    "message": "fix(ingest/unity): Backport proxy fix for unity catalog sql library (#14571)",
+    "author": "treff7es",
+    "committer": "web-flow",
+    "date": "2025-09-03T15:37:45+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/9ec58e3876ee9295339a737048f600789e390f5c"
+  },
+  {
+    "sha": "a5a37cc2bb49098105727fc92f627cfc660e599f",
+    "message": "feat(ingest/bigquery): Set user-agent for bigquery connections (#14597)",
+    "author": "treff7es",
+    "committer": "web-flow",
+    "date": "2025-09-03T15:21:44+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/a5a37cc2bb49098105727fc92f627cfc660e599f"
+  },
+  {
+    "sha": "b79a2b91b0ac0eeba363776973b399b32c12f180",
+    "message": "feat(summary-tab): display links on glossary node entities (#14623)",
+    "author": "purnimagarg1",
+    "committer": "web-flow",
+    "date": "2025-09-03T15:17:08+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/b79a2b91b0ac0eeba363776973b399b32c12f180"
+  },
+  {
+    "sha": "b80620292fc5c0434857f10db655307640cf6f09",
+    "message": "feat(ui/summary): Add ability to edit links in summary tab (#14567)\n\nCo-authored-by: Chris Collins <chriscollins3456@gmail.com>",
+    "author": "purnimagarg1",
+    "committer": "web-flow",
+    "date": "2025-09-03T15:16:23+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/b80620292fc5c0434857f10db655307640cf6f09"
+  },
+  {
+    "sha": "e4c2e8a58651d7ace2b2b784c8083bbae6fdaf87",
+    "message": "fix(ci): fix nightly tag for smoke-tests (#14648)",
+    "author": "david-leifker",
+    "committer": "web-flow",
+    "date": "2025-09-03T14:08:38+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/e4c2e8a58651d7ace2b2b784c8083bbae6fdaf87"
+  },
+  {
+    "sha": "b73fa5f2d781bac3fb158e3c752401a630a2e48b",
+    "message": "Revert \"chore(kafka): fixes lower bound version for confluent_kafka dep in ingestion\" (#14646)",
+    "author": "sgomezvillamor",
+    "committer": "web-flow",
+    "date": "2025-09-03T12:56:25+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/b73fa5f2d781bac3fb158e3c752401a630a2e48b"
+  },
+  {
+    "sha": "71b21a9e643bc88eee8d2bfbbc66f15db7d122a4",
+    "message": "chore(kafka): fixes lower bound version for confluent_kafka dep in ingestion (#14630)",
+    "author": "sgomezvillamor",
+    "committer": "web-flow",
+    "date": "2025-09-03T12:54:05+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/71b21a9e643bc88eee8d2bfbbc66f15db7d122a4"
+  },
+  {
+    "sha": "6f4a1097907864fa02197e99b8d30c8f4a3cfb6d",
+    "message": "feat: impact lineage graph traversal improvements (#14609)",
+    "author": "david-leifker",
+    "committer": "web-flow",
+    "date": "2025-09-03T12:53:12+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/6f4a1097907864fa02197e99b8d30c8f4a3cfb6d"
+  },
+  {
+    "sha": "0807cb485ba5fe6506dde1f6a3ae0cbb9325c9d4",
+    "message": "test(oidc): validate /userInfo groups (#14632)",
+    "author": "david-leifker",
+    "committer": "web-flow",
+    "date": "2025-09-03T12:52:16+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/0807cb485ba5fe6506dde1f6a3ae0cbb9325c9d4"
+  },
+  {
+    "sha": "9357d9681205d92b08fa53a74a4e7d0ec3c28b8c",
+    "message": "docs: update project permissions in BigQuery docs (#14624)",
+    "author": "vpipkt",
+    "committer": "web-flow",
+    "date": "2025-09-03T09:30:45+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/9357d9681205d92b08fa53a74a4e7d0ec3c28b8c"
+  },
+  {
+    "sha": "4a09e8b9a315a8b15c13220fc5134188de5f993b",
+    "message": "fix(config): cleanup comments in config file (#14596)",
+    "author": "chakru-r",
+    "committer": "web-flow",
+    "date": "2025-09-03T07:33:45+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/4a09e8b9a315a8b15c13220fc5134188de5f993b"
+  },
+  {
+    "sha": "91000841ae0753617fd4f656646a532ef15bad5e",
+    "message": "fix(publish): fix jar publishing tasks (#14616)",
+    "author": "chakru-r",
+    "committer": "web-flow",
+    "date": "2025-09-03T06:55:54+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/91000841ae0753617fd4f656646a532ef15bad5e"
+  },
+  {
+    "sha": "59a2bd458c80ae8fd65c33d60a82de8a28a3d804",
+    "message": "fix(ci): stop nightly builds on push (#14637)",
+    "author": "david-leifker",
+    "committer": "web-flow",
+    "date": "2025-09-03T02:14:20+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/59a2bd458c80ae8fd65c33d60a82de8a28a3d804"
+  },
+  {
+    "sha": "42139195b93f92ebcbf488a93f74f70fa6d991f1",
+    "message": "docs: Update docs banner to promote Context event (#14639)",
+    "author": "grayayer",
+    "committer": "web-flow",
+    "date": "2025-09-02T22:35:09+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/42139195b93f92ebcbf488a93f74f70fa6d991f1"
+  },
+  {
+    "sha": "34cf72a5d6713b112e0befd74d9f1434b564cb59",
+    "message": "feat(ci): nightly build workflow (#14560)",
+    "author": "david-leifker",
+    "committer": "web-flow",
+    "date": "2025-09-02T21:01:04+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/34cf72a5d6713b112e0befd74d9f1434b564cb59"
+  },
+  {
+    "sha": "117a9e91d0d2c63e03c2c3971210ff82b88d5f50",
+    "message": "fix(ingest/databricks): fix upstream external path lineage when using system tables (#14633)",
+    "author": "ligfx",
+    "committer": "web-flow",
+    "date": "2025-09-02T20:54:52+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/117a9e91d0d2c63e03c2c3971210ff82b88d5f50"
+  },
+  {
+    "sha": "27f8e0f4f29e158c3230056708ca7844a2530922",
+    "message": "feat(web): Add tooltip and size parameter to EmbeddedHealthIcon (#14604)",
+    "author": "jayacryl",
+    "committer": "web-flow",
+    "date": "2025-09-02T18:05:23+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/27f8e0f4f29e158c3230056708ca7844a2530922"
+  },
+  {
+    "sha": "06747d6543eac79a99e0a75a69ce07847884816c",
+    "message": "feat(build): make :docker:build default to buildAllImages (#14634)",
+    "author": "chakru-r",
+    "committer": "web-flow",
+    "date": "2025-09-02T17:19:14+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/06747d6543eac79a99e0a75a69ce07847884816c"
+  },
+  {
+    "sha": "efb0a6ff319a66d4adc87dead1dcd15b1d7898cd",
+    "message": "fix(cypress) Fix flaky modules.js cypress test (#14606)",
+    "author": "chriscollins3456",
+    "committer": "web-flow",
+    "date": "2025-09-02T16:26:39+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/efb0a6ff319a66d4adc87dead1dcd15b1d7898cd"
+  },
+  {
+    "sha": "bffb2ffdc5ac5def2d1d5b24ae3dc470a14aebab",
+    "message": "fix(config): disable legacy kafka topics (#14615)",
+    "author": "chakru-r",
+    "committer": "web-flow",
+    "date": "2025-09-02T15:22:38+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/bffb2ffdc5ac5def2d1d5b24ae3dc470a14aebab"
+  },
+  {
+    "sha": "505655a4bab144d52a6a0c6bdadfe52f5b21402c",
+    "message": "fix(spark-smoke-test): debian13 deprecated software-properties-common (#14619)",
+    "author": "chakru-r",
+    "committer": "web-flow",
+    "date": "2025-09-02T14:28:02+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/505655a4bab144d52a6a0c6bdadfe52f5b21402c"
+  },
+  {
+    "sha": "c03a77db86d1efaa24fa4d59eb2aa2e41a9510c9",
+    "message": "docs(datahub-cli): include docs information for deploying recipes to remote executor using `datahub ingest deploy...` (#14625)",
+    "author": "acrylJonny",
+    "committer": "web-flow",
+    "date": "2025-09-02T12:55:13+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/c03a77db86d1efaa24fa4d59eb2aa2e41a9510c9"
+  },
+  {
+    "sha": "742409fddceda719dc7aeeb6980735522be9de18",
+    "message": "fix(ingestion/nifi): Change Zookeeper image to bitnamilegacy version in test (#14626)",
+    "author": "treff7es",
+    "committer": "web-flow",
+    "date": "2025-09-02T12:45:33+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/742409fddceda719dc7aeeb6980735522be9de18"
+  },
+  {
+    "sha": "584f6ce3d0b6b054118329f425d4a873dc18ae8a",
+    "message": "feat(ingest/unity) : add mlmodel / mlmodel version support  (#14594)",
+    "author": "yoonhyejin",
+    "committer": "web-flow",
+    "date": "2025-09-02T06:22:17+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/584f6ce3d0b6b054118329f425d4a873dc18ae8a"
+  },
+  {
+    "sha": "5a8be79c71240fd77f589190af6d49d1946a8755",
+    "message": "docs: improve code comment guidelines in CLAUDE.md (#14620)\n\nCo-authored-by: Claude <noreply@anthropic.com>",
+    "author": "sgomezvillamor",
+    "committer": "web-flow",
+    "date": "2025-09-01T16:41:01+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/5a8be79c71240fd77f589190af6d49d1946a8755"
+  },
+  {
+    "sha": "3401821f60406569b02148c40e118034e939e0c0",
+    "message": "test(snowflake): add test for include_queries=False behavior (#14617)\n\nCo-authored-by: Tim Drahn <tkdrahn@gmail.com>\nCo-authored-by: Claude <noreply@anthropic.com>",
+    "author": "sgomezvillamor",
+    "committer": "web-flow",
+    "date": "2025-09-01T16:37:00+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/3401821f60406569b02148c40e118034e939e0c0"
+  },
+  {
+    "sha": "8e468c82ec96c9de7722fffbf680fe4caf2e0cfb",
+    "message": "fix(snowflake): honor include_queries flag (#14452)\n\nCo-authored-by: Sergio Gómez Villamor <sgomezvillamor@gmail.com>",
+    "author": "tkdrahn",
+    "committer": "web-flow",
+    "date": "2025-09-01T15:31:14+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/8e468c82ec96c9de7722fffbf680fe4caf2e0cfb"
+  },
+  {
+    "sha": "8a839b807788a15e7a7878c0f546bff2b2982b6f",
+    "message": "fix(ci): publish head images only after passing tests (#14600)",
+    "author": "chakru-r",
+    "committer": "web-flow",
+    "date": "2025-09-01T13:22:29+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/8a839b807788a15e7a7878c0f546bff2b2982b6f"
+  },
+  {
+    "sha": "6044d8d2989e6957aaecccc1870c7eb0d8e61a22",
+    "message": "feat(ui/ingest): add analytics events (#14557)",
+    "author": "anshbansal",
+    "committer": "web-flow",
+    "date": "2025-09-01T12:11:48+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/6044d8d2989e6957aaecccc1870c7eb0d8e61a22"
+  },
+  {
+    "sha": "22e382d1beee273148da94261ddf9f6b435f3aaa",
+    "message": "test(ui): Refactor useExtractFieldTagsInfo and useExtractFieldGlossaryTermsInfo tests (#14607)",
+    "author": "asikowitz",
+    "committer": "web-flow",
+    "date": "2025-08-30T19:29:35+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/22e382d1beee273148da94261ddf9f6b435f3aaa"
+  },
+  {
+    "sha": "9698850f0800b2bb0c3b32688e0491aee27cfaa3",
+    "message": "fix(ingestion/snowflake): Fix views schema extraction for corner cases (#14601)",
+    "author": "skrydal",
+    "committer": "web-flow",
+    "date": "2025-08-29T21:01:54+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/9698850f0800b2bb0c3b32688e0491aee27cfaa3"
+  },
+  {
+    "sha": "0aaa8c69876ce7f6fd257db70d377a77d68c1260",
+    "message": "feat(graphql): Support logical models (#14588)",
+    "author": "asikowitz",
+    "committer": "web-flow",
+    "date": "2025-08-29T20:36:01+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/0aaa8c69876ce7f6fd257db70d377a77d68c1260"
+  },
+  {
+    "sha": "12e2e83505c46cb127f16dd1577568220906ed74",
+    "message": "fix(openapi): add GraphQL exception handling to GlobalControllerExceptionHandler (#PFP-1620)",
+    "author": "abedatahub",
+    "committer": "web-flow",
+    "date": "2025-08-29T19:56:56+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/12e2e83505c46cb127f16dd1577568220906ed74"
+  },
+  {
+    "sha": "de2eedc8fa78073952e1126ff506a6be76f73e1f",
+    "message": "fix(elasticsearch): version for security reason (#14574)",
+    "author": "simoncjl",
+    "committer": "web-flow",
+    "date": "2025-08-29T19:19:06+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/de2eedc8fa78073952e1126ff506a6be76f73e1f"
+  },
+  {
+    "sha": "be8c684b3510bb61d4a4ac09c9a3c69614a3fab5",
+    "message": "refactor(ingestion): renamed redshift lineage_v2 to lineage and other v2 nomenclatures (#14603)",
+    "author": "askumar27",
+    "committer": "web-flow",
+    "date": "2025-08-29T18:37:26+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/be8c684b3510bb61d4a4ac09c9a3c69614a3fab5"
+  },
+  {
+    "sha": "8c6daf3becd7e2ffabfc8b0d1bf99106823405e0",
+    "message": "feat(schemaField): Support tags and terms directly on schema field entity (#14598)\n\nCo-authored-by: Jay <159848059+jayacryl@users.noreply.github.com>\nCo-authored-by: John Joyce <jjoyce0510@gmail.com>\nCo-authored-by: John Joyce <john@Mac.lan>",
+    "author": "asikowitz",
+    "committer": "web-flow",
+    "date": "2025-08-29T18:18:47+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/8c6daf3becd7e2ffabfc8b0d1bf99106823405e0"
+  },
+  {
+    "sha": "73a351f92fea0a9e64408d687d5ad4caf5cce9bc",
+    "message": "feat(mssql): quote_schemas & odbc_connect fields with related logic were added to SQLServerConfig (#13771)\n\nCo-authored-by: Sergio Gómez Villamor <sgomezvillamor@gmail.com>",
+    "author": "sleeperdeep",
+    "committer": "web-flow",
+    "date": "2025-08-29T18:16:19+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/73a351f92fea0a9e64408d687d5ad4caf5cce9bc"
+  },
+  {
+    "sha": "60269e70fd6590b43022efc544eb63ffa77db63b",
+    "message": "fix(constants): jdk8 support fix (#14583)",
+    "author": "david-leifker",
+    "committer": "web-flow",
+    "date": "2025-08-29T17:43:25+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/60269e70fd6590b43022efc544eb63ffa77db63b"
+  },
+  {
+    "sha": "24f6d65b2d6d7bb5fa0f875a11becd16db1acfaf",
+    "message": "chore(ci) Update cypress projectId to match new project for cypress cloud (#14602)",
+    "author": "chriscollins3456",
+    "committer": "web-flow",
+    "date": "2025-08-29T17:36:48+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/24f6d65b2d6d7bb5fa0f875a11becd16db1acfaf"
+  },
+  {
+    "sha": "b64f2a1533c1badaf53024d0a511814e3a2bd388",
+    "message": "refactor(ingestion): Updated Redshift lineage_v1 refs and removed v1 implementation (#14580)",
+    "author": "askumar27",
+    "committer": "web-flow",
+    "date": "2025-08-29T17:09:10+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/b64f2a1533c1badaf53024d0a511814e3a2bd388"
+  },
+  {
+    "sha": "3e2883936b7c2f918e0457cd9f8ea788803f2fa9",
+    "message": "fix(excel): Add missing dependencies (#14592)\n\nCo-authored-by: Claude <noreply@anthropic.com>",
+    "author": "sgomezvillamor",
+    "committer": "web-flow",
+    "date": "2025-08-29T10:16:11+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/3e2883936b7c2f918e0457cd9f8ea788803f2fa9"
+  },
+  {
+    "sha": "131e1eef331920c20d19a640044593dcf1b01925",
+    "message": "doc(ui): avoiding PropTypes (#14581)",
+    "author": "anshbansal",
+    "committer": "web-flow",
+    "date": "2025-08-29T08:13:29+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/131e1eef331920c20d19a640044593dcf1b01925"
+  },
+  {
+    "sha": "ea0677b918f71399ae6e743acf8693d7d9416137",
+    "message": "feat(snowflake): add China region support (#14434)\n\nCo-authored-by: Claude <noreply@anthropic.com>",
+    "author": "sgomezvillamor",
+    "committer": "web-flow",
+    "date": "2025-08-29T08:01:52+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/ea0677b918f71399ae6e743acf8693d7d9416137"
+  },
+  {
+    "sha": "edddd5b371bdfc2f5a5d21dde8aad29c5c160424",
+    "message": "tests(incidents_v2): fix flakiness by waiting for sibling specific test id (#14589)",
+    "author": "gabe-lyons",
+    "committer": "web-flow",
+    "date": "2025-08-29T04:50:14+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/edddd5b371bdfc2f5a5d21dde8aad29c5c160424"
+  },
+  {
+    "sha": "d8281bfb41f987f0471a7428a2eeff53c93383e5",
+    "message": "chore(): bump kubectl version (#14585)",
+    "author": "david-leifker",
+    "committer": "web-flow",
+    "date": "2025-08-29T02:13:38+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/d8281bfb41f987f0471a7428a2eeff53c93383e5"
+  },
+  {
+    "sha": "df9d39c4b9285c5206e4391ddb1bae15e8161086",
+    "message": "chore(airflow): cleanup deps + lingering print statement (#14584)",
+    "author": "hsheth2",
+    "committer": "web-flow",
+    "date": "2025-08-28T19:03:29+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/df9d39c4b9285c5206e4391ddb1bae15e8161086"
+  },
+  {
+    "sha": "98094712707725e359e741b0f44279b5dd06bfce",
+    "message": "docs(release-notes): v0.3.13.2-acryl (#14561)\n\nCo-authored-by: Chakru <161002324+chakru-r@users.noreply.github.com>\nCo-authored-by: Chris Collins <chriscollins3456@gmail.com>\nCo-authored-by: Andrew Sikowitz <andrew.sikowitz@acryl.io>\nCo-authored-by: Saketh Varma <sakethvarma397@gmail.com>\nCo-authored-by: Ben Blazke <ben.blazke@datahub.com>",
+    "author": "jayacryl",
+    "committer": "web-flow",
+    "date": "2025-08-28T16:30:09+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/98094712707725e359e741b0f44279b5dd06bfce"
+  },
+  {
+    "sha": "c7b8da593f2eb1d53a155e7ce5554f2e898ff1d4",
+    "message": "feat(summaryTab): add support of created property (#14542)\n\nCo-authored-by: Chris Collins <chriscollins3456@gmail.com>",
+    "author": "v-tarasevich-blitz-brain",
+    "committer": "web-flow",
+    "date": "2025-08-28T16:17:02+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/c7b8da593f2eb1d53a155e7ce5554f2e898ff1d4"
+  },
+  {
+    "sha": "d74575708d1b91a74a2052975c7e889e402c861d",
+    "message": "feat(secret): escape special character in secret value (#14578)",
+    "author": null,
+    "committer": "web-flow",
+    "date": "2025-08-28T14:08:59+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/d74575708d1b91a74a2052975c7e889e402c861d"
+  },
+  {
+    "sha": "67a441f3121b69d45b24caebb921d59cabd28662",
+    "message": "fix(tool_meta_extractor): relax hex query detection to search entire query text (#14582)",
+    "author": "sgomezvillamor",
+    "committer": "web-flow",
+    "date": "2025-08-28T11:22:40+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/67a441f3121b69d45b24caebb921d59cabd28662"
+  },
+  {
+    "sha": "fe8f1087460c1c330877074e5fc7716f61e4bb03",
+    "message": "fix(sdk): make Filter type permissive of implicit and dict (#14569)",
+    "author": "mayurinehate",
+    "committer": "web-flow",
+    "date": "2025-08-28T09:52:00+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/fe8f1087460c1c330877074e5fc7716f61e4bb03"
+  },
+  {
+    "sha": "340b1bf9308524305f920a2960ed566d556b3351",
+    "message": "feat(ingest/excel): Add Excel Source (#13261)\n\nCo-authored-by: Sergio Gómez Villamor <sgomezvillamor@gmail.com>",
+    "author": "mminichino",
+    "committer": "web-flow",
+    "date": "2025-08-28T08:03:37+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/340b1bf9308524305f920a2960ed566d556b3351"
+  },
+  {
+    "sha": "f2c39cdc8a11ec72de6a77a798e4b487b2e6d7ab",
+    "message": "feat(propagation) Add support for metadata attribution for additional metadata (#14577)",
+    "author": "chriscollins3456",
+    "committer": "web-flow",
+    "date": "2025-08-27T21:45:28+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/f2c39cdc8a11ec72de6a77a798e4b487b2e6d7ab"
+  },
+  {
+    "sha": "5b864143c07f5be1dce14165fcd0597a93753afd",
+    "message": "chore(ingest): update path to sample-dbt repo (#14579)",
+    "author": "hsheth2",
+    "committer": "web-flow",
+    "date": "2025-08-27T21:25:12+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/5b864143c07f5be1dce14165fcd0597a93753afd"
+  },
+  {
+    "sha": "c29716955913d81ce7b2e7c15ccc3a9866938f8d",
+    "message": "feat(summaryTab): add property header (#14499)\n\nCo-authored-by: Chris Collins <chriscollins3456@gmail.com>",
+    "author": "v-tarasevich-blitz-brain",
+    "committer": "web-flow",
+    "date": "2025-08-27T20:25:49+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/c29716955913d81ce7b2e7c15ccc3a9866938f8d"
+  },
+  {
+    "sha": "fd053255cdb2a3ebb5a8cbb02fd80cf2a0bd2bc8",
+    "message": "feat(links): bring edit links functionality from SaaS (#14559)\n\nCo-authored-by: v-tarasevich-blitz-brain <v.tarasevich@blitz-brain.com>",
+    "author": "purnimagarg1",
+    "committer": "web-flow",
+    "date": "2025-08-27T18:08:20+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/fd053255cdb2a3ebb5a8cbb02fd80cf2a0bd2bc8"
+  },
+  {
+    "sha": "4f98d15d9aefa2562c2038502c6f6cf636140131",
+    "message": "feat(ui/summary): build add, view and delete link functionalities in the new summary tab (#14540)",
+    "author": "purnimagarg1",
+    "committer": "web-flow",
+    "date": "2025-08-27T17:49:23+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/4f98d15d9aefa2562c2038502c6f6cf636140131"
+  },
+  {
+    "sha": "3fe39bf149901a292e27070a5cd895ac358ad1fc",
+    "message": "feat(customSearchCards): add descriptions (#14472)\n\nCo-authored-by: Chris Collins <chriscollins3456@gmail.com>",
+    "author": "v-tarasevich-blitz-brain",
+    "committer": "web-flow",
+    "date": "2025-08-27T17:28:36+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/3fe39bf149901a292e27070a5cd895ac358ad1fc"
+  },
+  {
+    "sha": "b1d96ab3bb53f67bf0d8b040de523f8a7738adf2",
+    "message": "fix(customHomePage): bring changes for query builder from Saas (#14420)\n\nCo-authored-by: Chris Collins <chriscollins3456@gmail.com>",
+    "author": "v-tarasevich-blitz-brain",
+    "committer": "web-flow",
+    "date": "2025-08-27T17:26:09+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/b1d96ab3bb53f67bf0d8b040de523f8a7738adf2"
+  },
+  {
+    "sha": "c2f9fc812c748e7c79ed663fe87719356d65683b",
+    "message": "feat(models): support charts in edges fields of other charts (#14339)",
+    "author": "ligfx",
+    "committer": "web-flow",
+    "date": "2025-08-27T16:37:08+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/c2f9fc812c748e7c79ed663fe87719356d65683b"
+  },
+  {
+    "sha": "d1c36b27f2f9f87acce5647b47ce373b2a1fb8f6",
+    "message": "improvement(ui): save underline and font-size from rich text editor and improve styles (#14525)\n\nCo-authored-by: Chris Collins <chriscollins3456@gmail.com>",
+    "author": "purnimagarg1",
+    "committer": "web-flow",
+    "date": "2025-08-27T16:32:24+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/d1c36b27f2f9f87acce5647b47ce373b2a1fb8f6"
+  },
+  {
+    "sha": "99b8d50fd5cf6f77053c15e5a997f5c8378fd54d",
+    "message": "test: (ui/homepage): write cypress tests for custom home page (#14346)",
+    "author": "purnimagarg1",
+    "committer": "web-flow",
+    "date": "2025-08-27T16:26:15+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/99b8d50fd5cf6f77053c15e5a997f5c8378fd54d"
+  },
+  {
+    "sha": "8cf6d574e79ca37a84606da66399cf813f2a998d",
+    "message": "improvement(ui/homepage): include filter for groups you are in from View All on Your Assets module  (#14526)\n\nCo-authored-by: Chris Collins <chriscollins3456@gmail.com>",
+    "author": "purnimagarg1",
+    "committer": "web-flow",
+    "date": "2025-08-27T15:00:32+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/8cf6d574e79ca37a84606da66399cf813f2a998d"
+  },
+  {
+    "sha": "22341a164ba37a709db787c01583582d39f7f6ce",
+    "message": "fix(customHomePage): handle fetching deleted template (#14414)\n\nCo-authored-by: Chris Collins <chriscollins3456@gmail.com>",
+    "author": "v-tarasevich-blitz-brain",
+    "committer": "web-flow",
+    "date": "2025-08-27T14:56:45+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/22341a164ba37a709db787c01583582d39f7f6ce"
+  },
+  {
+    "sha": "afd3ab4e061fbe3def68a63e9fc3e058f056313a",
+    "message": "fix(analyticsEvents): fix misnaming of events (#14456)\n\nCo-authored-by: Chris Collins <chriscollins3456@gmail.com>",
+    "author": "v-tarasevich-blitz-brain",
+    "committer": "web-flow",
+    "date": "2025-08-27T14:25:51+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/afd3ab4e061fbe3def68a63e9fc3e058f056313a"
+  },
+  {
+    "sha": "cbb5f9a9b607ec71d11b723425c3559b0f0980f4",
+    "message": "feat(kafka): refactor kafka topic mgmt and move setup to system-update (#14564)",
+    "author": "chakru-r",
+    "committer": "web-flow",
+    "date": "2025-08-27T11:33:56+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/cbb5f9a9b607ec71d11b723425c3559b0f0980f4"
+  },
+  {
+    "sha": "0252818bd0f8b5905b7662c4fa0a21eaf52b31d1",
+    "message": "feat(ingest/powerbi): Add ODBC SQL query parsing with DSN-to-database/schema mapping (#13752)\n\nCo-authored-by: Sergio Gómez Villamor <sgomezvillamor@gmail.com>\nCo-authored-by: Claude <noreply@anthropic.com>",
+    "author": "mminichino",
+    "committer": "web-flow",
+    "date": "2025-08-27T09:55:23+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/0252818bd0f8b5905b7662c4fa0a21eaf52b31d1"
+  },
+  {
+    "sha": "ef11b16632f83d4dc4e5e991b13dcb4c29cf6d0e",
+    "message": "fix(ingestion/openapi): Update method comparison for openapi (#14311)\n\nCo-authored-by: Sergio Gómez Villamor <sgomezvillamor@gmail.com>",
+    "author": "kammillam",
+    "committer": "web-flow",
+    "date": "2025-08-27T09:54:53+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/ef11b16632f83d4dc4e5e991b13dcb4c29cf6d0e"
+  },
+  {
+    "sha": "add6d88b776b154d8f87666d046024e2b6ad9319",
+    "message": "fix(ingest/grafana): add provisioning verification to prevent test race conditions (#14566)\n\nCo-authored-by: Cursor Agent <cursoragent@cursor.com>\nCo-authored-by: hsheth2 <hsheth2@gmail.com>",
+    "author": "sgomezvillamor",
+    "committer": "web-flow",
+    "date": "2025-08-27T00:23:05+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/add6d88b776b154d8f87666d046024e2b6ad9319"
+  },
+  {
+    "sha": "8202977c74b8e1c7c4f14ffde29e16e2c7bdcb63",
+    "message": "fix(ui): open links from inside modal in a new tab (#14431)",
+    "author": "purnimagarg1",
+    "committer": "web-flow",
+    "date": "2025-08-26T21:49:13+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/8202977c74b8e1c7c4f14ffde29e16e2c7bdcb63"
+  },
+  {
+    "sha": "4e83f951bedb9c44f78a0a06cf3e22b8884d5560",
+    "message": "fix(forms) Consolidate how we add owners in forms and elsewhere (#14449)",
+    "author": "chriscollins3456",
+    "committer": "web-flow",
+    "date": "2025-08-26T21:48:10+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/4e83f951bedb9c44f78a0a06cf3e22b8884d5560"
+  },
+  {
+    "sha": "45cf4908c1f8c2e4f860106236c1682183a7c854",
+    "message": "fix(ui) Fix merge siblings function to handle multiple ownership types (#14543)",
+    "author": "chriscollins3456",
+    "committer": "web-flow",
+    "date": "2025-08-26T21:45:24+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/45cf4908c1f8c2e4f860106236c1682183a7c854"
+  },
+  {
+    "sha": "da127b92dfb385b4eef02b3fbdfdd98abecbe64e",
+    "message": "feat(s3): support wildcards in bucket name component of path_specs (#14549)",
+    "author": "ligfx",
+    "committer": "web-flow",
+    "date": "2025-08-26T20:29:52+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/da127b92dfb385b4eef02b3fbdfdd98abecbe64e"
+  },
+  {
+    "sha": "8e1112a0d143924de1896c78c4060653c225eae8",
+    "message": "fix(ingest/dynamodb): clean up starter DynamoDB recipes (#14476)",
+    "author": "ligfx",
+    "committer": "web-flow",
+    "date": "2025-08-26T20:29:05+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/8e1112a0d143924de1896c78c4060653c225eae8"
+  },
+  {
+    "sha": "df02af2ef75ff1f5bad94a3bddaf4d8a9139b5d8",
+    "message": "feat(openapi-v3): Support filter object in scroll API (#14524)\n\nCo-authored-by: jjia <jjia@netflix.com>",
+    "author": null,
+    "committer": "web-flow",
+    "date": "2025-08-26T16:25:42+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/df02af2ef75ff1f5bad94a3bddaf4d8a9139b5d8"
+  },
+  {
+    "sha": "ec25174c36f691f82337210affc6218f6918ebee",
+    "message": "fix(ingest): add missing subtype modifier (#14563)",
+    "author": "anshbansal",
+    "committer": "web-flow",
+    "date": "2025-08-26T16:19:55+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/ec25174c36f691f82337210affc6218f6918ebee"
+  },
+  {
+    "sha": "0462415095eb6b144b3afdc914d308c7471162b5",
+    "message": "feat(ingestion/sql-queries): support incremental lineage (#14548)",
+    "author": "acrylJonny",
+    "committer": "web-flow",
+    "date": "2025-08-26T09:02:40+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/0462415095eb6b144b3afdc914d308c7471162b5"
+  },
+  {
+    "sha": "1fd084f39b4fec79cd05769619470d79c07fb9f5",
+    "message": "fix(ci): disable legacy quickstart validation (#14537)",
+    "author": "chakru-r",
+    "committer": "web-flow",
+    "date": "2025-08-25T20:08:16+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/1fd084f39b4fec79cd05769619470d79c07fb9f5"
+  },
+  {
+    "sha": "126737b7a02994c137380bbd399c777601c8009e",
+    "message": "feat(ui/summary): build inline documentation editor for summary tab (#14514)",
+    "author": "purnimagarg1",
+    "committer": "web-flow",
+    "date": "2025-08-25T14:26:08+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/126737b7a02994c137380bbd399c777601c8009e"
+  },
+  {
+    "sha": "0e141255adadb24eb42c64a2ba964085536a5228",
+    "message": "chore(ingest): bump datahub-actions python version to 3.11 (#14546)",
+    "author": "hsheth2",
+    "committer": "web-flow",
+    "date": "2025-08-25T08:32:58+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/0e141255adadb24eb42c64a2ba964085536a5228"
+  },
+  {
+    "sha": "b3f20ee437bc1614352783c9b684eca1684946a9",
+    "message": "test(ingestion/json-schema): add test for JSON Schema $ref loop in definitions (#14536)",
+    "author": "sgomezvillamor",
+    "committer": "web-flow",
+    "date": "2025-08-25T05:21:50+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/b3f20ee437bc1614352783c9b684eca1684946a9"
+  },
+  {
+    "sha": "7eacb05625fd8379e6d21c662531c55754335747",
+    "message": "docs(contributing): added PR title format (#14534)",
+    "author": "askumar27",
+    "committer": "web-flow",
+    "date": "2025-08-25T05:12:20+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/7eacb05625fd8379e6d21c662531c55754335747"
+  },
+  {
+    "sha": "88064ba1632a736a3511d30303f585528e43a128",
+    "message": "chore(deps): fix CVE-2025-48924 (commons-lang:commons-lang) (#14480)",
+    "author": "relaxedboi",
+    "committer": "web-flow",
+    "date": "2025-08-23T14:48:29+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/88064ba1632a736a3511d30303f585528e43a128"
+  },
+  {
+    "sha": "984e875fd9bac1998a6f7fa4b9c0abd6cc8f8e64",
+    "message": "bug(lineage): Misleading lineage edge (#14509)",
+    "author": "benjiaming",
+    "committer": "web-flow",
+    "date": "2025-08-22T23:49:19+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/984e875fd9bac1998a6f7fa4b9c0abd6cc8f8e64"
+  },
+  {
+    "sha": "6c06d54f6cea5469e1b1fe4cdd7d4e02702765f1",
+    "message": "Updated switch and bg color to gradient updated MD sizing (#14545)",
+    "author": "annadoesdesign",
+    "committer": "web-flow",
+    "date": "2025-08-22T21:39:57+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/6c06d54f6cea5469e1b1fe4cdd7d4e02702765f1"
+  },
+  {
+    "sha": "c28539812df9079b4bc86213ac49212e36211e66",
+    "message": "fix(web): assertion summary card has right subtitles (#14551)",
+    "author": "jayacryl",
+    "committer": "web-flow",
+    "date": "2025-08-22T20:57:39+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/c28539812df9079b4bc86213ac49212e36211e66"
+  },
+  {
+    "sha": "88842566cf8c563efbdc3d76c560ffeb9f31e3a9",
+    "message": "fix(ingestion/grafana): stabilize integration tests (#14547)",
+    "author": "acrylJonny",
+    "committer": "web-flow",
+    "date": "2025-08-22T18:38:29+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/88842566cf8c563efbdc3d76c560ffeb9f31e3a9"
+  },
+  {
+    "sha": "0add55247382b246f9270c7ce387f78dfed4cf8e",
+    "message": "feat(ui): expose appConfig on window object (#6464) (#14535)",
+    "author": "benjiaming",
+    "committer": "web-flow",
+    "date": "2025-08-22T17:29:53+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/0add55247382b246f9270c7ce387f78dfed4cf8e"
+  },
+  {
+    "sha": "225d6aefb48ea9284c232d2ca52df1c736348cac",
+    "message": "chore(deps-dev): bump vite-plugin-static-copy from 3.0.0 to 3.1.2 in /datahub-web-react (#14528)\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-22T16:04:05+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/225d6aefb48ea9284c232d2ca52df1c736348cac"
+  },
+  {
+    "sha": "1ac2eb44352c99faeb4997a1c6d7108cd127eec4",
+    "message": "fix(cypress) Delete flaky V1 UI cypress file (#14544)",
+    "author": "chriscollins3456",
+    "committer": "web-flow",
+    "date": "2025-08-22T16:02:59+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/1ac2eb44352c99faeb4997a1c6d7108cd127eec4"
+  },
+  {
+    "sha": "5dd2a3633a11f683a8dbccf53335f9912bd5b49e",
+    "message": "feat(ui/summary): add the new summary tab to glossary node entity (#14541)",
+    "author": "purnimagarg1",
+    "committer": "web-flow",
+    "date": "2025-08-22T15:34:33+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/5dd2a3633a11f683a8dbccf53335f9912bd5b49e"
+  },
+  {
+    "sha": "8234cbec8fdffed8859dd728e8b1063adc3827c4",
+    "message": "feat(customHomePage/hierarchy): add support of pagination for root level nodes (#14485)\n\nCo-authored-by: Chris Collins <chriscollins3456@gmail.com>",
+    "author": "v-tarasevich-blitz-brain",
+    "committer": "web-flow",
+    "date": "2025-08-22T15:29:16+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/8234cbec8fdffed8859dd728e8b1063adc3827c4"
+  },
+  {
+    "sha": "85fa97623b67eb7a24e9f184ccf6b5d47e3cdbaa",
+    "message": "fix(build): add kubectl to datahub-upgrade image (#14527)",
+    "author": "chakru-r",
+    "committer": "web-flow",
+    "date": "2025-08-22T14:30:33+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/85fa97623b67eb7a24e9f184ccf6b5d47e3cdbaa"
+  },
+  {
+    "sha": "d9dda1b059f2bbbef31e92009aba40fbc75df7e2",
+    "message": "feat(customHomePage/assetCollection): add dynamic filters (#14435)\n\nCo-authored-by: Chris Collins <chriscollins3456@gmail.com>",
+    "author": "v-tarasevich-blitz-brain",
+    "committer": "web-flow",
+    "date": "2025-08-22T13:59:33+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/d9dda1b059f2bbbef31e92009aba40fbc75df7e2"
+  },
+  {
+    "sha": "b3fafc38be1db047663571d99a6bd1bc3f960e59",
+    "message": "feat(snowflake): ingest views from information schema (#14444)\n\nCo-authored-by: Claude <noreply@anthropic.com>",
+    "author": "sgomezvillamor",
+    "committer": "web-flow",
+    "date": "2025-08-22T09:13:04+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/b3fafc38be1db047663571d99a6bd1bc3f960e59"
+  },
+  {
+    "sha": "6d64e1e9d934155739fd81aee26887f328ea871e",
+    "message": "doc: fix wrong sentence (#14529)",
+    "author": "anshbansal",
+    "committer": "web-flow",
+    "date": "2025-08-22T09:00:32+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/6d64e1e9d934155739fd81aee26887f328ea871e"
+  },
+  {
+    "sha": "d7a64258d15a4ecc02272eb787d5623245dfc994",
+    "message": "feat(ingestion/dbt): allow for dbt resources to be secondaries in sibling relationship on switch (#13230)\n\nCo-authored-by: Harshal Sheth <hsheth2@gmail.com>",
+    "author": "acrylJonny",
+    "committer": "web-flow",
+    "date": "2025-08-22T06:32:18+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/d7a64258d15a4ecc02272eb787d5623245dfc994"
+  },
+  {
+    "sha": "e6ac57f46593cf291ea7cafb5edf28846a174f49",
+    "message": "chore(ingest): remove pickle from stateful ingestion (#14531)",
+    "author": "hsheth2",
+    "committer": "web-flow",
+    "date": "2025-08-21T23:12:47+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/e6ac57f46593cf291ea7cafb5edf28846a174f49"
+  },
+  {
+    "sha": "d64d2966397bd72bc9b3f908555bd98a16ec82d6",
+    "message": "fix(ingestion): updated schema name handling to support Snowflake quoted identifiers #14210 (#14523)",
+    "author": "askumar27",
+    "committer": "web-flow",
+    "date": "2025-08-21T22:44:06+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/d64d2966397bd72bc9b3f908555bd98a16ec82d6"
+  },
+  {
+    "sha": "bf09c5eebfde13907cecf3cd75ec18f9ebd03fac",
+    "message": "fix(ingestion): updated json_extract function for postgres db #12604 (#14533)",
+    "author": "askumar27",
+    "committer": "web-flow",
+    "date": "2025-08-21T22:42:51+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/bf09c5eebfde13907cecf3cd75ec18f9ebd03fac"
+  },
+  {
+    "sha": "829cf62fc3df6e02c2da2421ff25100f92b2fe11",
+    "message": "docs(sdk): update read_* examples to not also create (#14506)",
+    "author": "hsheth2",
+    "committer": "web-flow",
+    "date": "2025-08-21T21:51:11+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/829cf62fc3df6e02c2da2421ff25100f92b2fe11"
+  },
+  {
+    "sha": "171cd819209b44e2655d4a1ea49af21ac6359f5e",
+    "message": "chore(): upgrade netty (#14530)",
+    "author": "david-leifker",
+    "committer": "web-flow",
+    "date": "2025-08-21T20:26:50+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/171cd819209b44e2655d4a1ea49af21ac6359f5e"
+  },
+  {
+    "sha": "d5cd59a5ee60fe59d2190b3bfda0cf9d5a4347ae",
+    "message": "feat(customHomePage): bring rest of SaaS fixes (#14398)\n\nCo-authored-by: Chris Collins <chriscollins3456@gmail.com>",
+    "author": "v-tarasevich-blitz-brain",
+    "committer": "web-flow",
+    "date": "2025-08-21T19:29:39+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/d5cd59a5ee60fe59d2190b3bfda0cf9d5a4347ae"
+  },
+  {
+    "sha": "d1bc40167b9d6b5cc0c1e5dd7611b8d6d838beb0",
+    "message": "fix(schema-registry): fix internal schema-registry deserialization (#14479)",
+    "author": "david-leifker",
+    "committer": "web-flow",
+    "date": "2025-08-21T18:43:29+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/d1bc40167b9d6b5cc0c1e5dd7611b8d6d838beb0"
+  },
+  {
+    "sha": "d92e9e93bc4af457aa16404d31beabc875214747",
+    "message": "fix(ui): Fix state mutation in Edit Source form (#14505)",
+    "author": "sakethvarma397",
+    "committer": "web-flow",
+    "date": "2025-08-21T18:11:13+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/d92e9e93bc4af457aa16404d31beabc875214747"
+  },
+  {
+    "sha": "0a1e99a4e338b1e048baa430d956f22ca91cc7c1",
+    "message": "Add AWS MSK IAM authentication module and unit tests (#14520)",
+    "author": "JohnRTurner",
+    "committer": "web-flow",
+    "date": "2025-08-21T18:08:32+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/0a1e99a4e338b1e048baa430d956f22ca91cc7c1"
+  },
+  {
+    "sha": "653952e714e343986928d6045dc10b7b132ebdf9",
+    "message": "docs(sdk): improve sdk examples + docs (#14507)",
+    "author": "hsheth2",
+    "committer": "web-flow",
+    "date": "2025-08-21T17:22:08+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/653952e714e343986928d6045dc10b7b132ebdf9"
+  },
+  {
+    "sha": "2cad5ddcb3f6051e1ce14ee590ae0fb5dab6ef2c",
+    "message": "Update Domains state management to improve scaling with many Domains (#14478)",
+    "author": "chriscollins3456",
+    "committer": "web-flow",
+    "date": "2025-08-21T16:21:01+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/2cad5ddcb3f6051e1ce14ee590ae0fb5dab6ef2c"
+  },
+  {
+    "sha": "a79b542d657f8baa33d217a9aef426f2d90ef4c3",
+    "message": "fix(ui) Prevent ever searching past the 10k asset boundary (#14437)",
+    "author": "chriscollins3456",
+    "committer": "web-flow",
+    "date": "2025-08-21T16:18:47+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/a79b542d657f8baa33d217a9aef426f2d90ef4c3"
+  },
+  {
+    "sha": "904d4e85eb2e64c6c53cdabd9139b22c76b65107",
+    "message": "fix(ui) Allow empty strings for sibling values (#14502)",
+    "author": "chriscollins3456",
+    "committer": "web-flow",
+    "date": "2025-08-21T15:26:43+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/904d4e85eb2e64c6c53cdabd9139b22c76b65107"
+  },
+  {
+    "sha": "6361eb1c59c37fc114f23590c91feacf020241dc",
+    "message": "fix(ui/ingest): wrap name to 2 lines before truncate (#14516)",
+    "author": "anshbansal",
+    "committer": "web-flow",
+    "date": "2025-08-21T08:28:17+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/6361eb1c59c37fc114f23590c91feacf020241dc"
+  },
+  {
+    "sha": "f2579071276120050008e36d5b7df2c7959fccc6",
+    "message": "docs(applications): Feature Guide for Applications (#14178)\n\nCo-authored-by: Maggie Hays <maggiem.hays@gmail.com>",
+    "author": "gabe-lyons",
+    "committer": "web-flow",
+    "date": "2025-08-20T22:45:29+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/f2579071276120050008e36d5b7df2c7959fccc6"
+  },
+  {
+    "sha": "e27cac350cfab2246592e0a435a403ff961e9a4d",
+    "message": "docs(custom validator): removing incorrect logging guidance (#14451)",
+    "author": "gabe-lyons",
+    "committer": "web-flow",
+    "date": "2025-08-20T22:45:14+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/e27cac350cfab2246592e0a435a403ff961e9a4d"
+  },
+  {
+    "sha": "8ade946f76d736059813a94517940b60167c9ee7",
+    "message": "feat(components) Consolidate SaaS and OSS component libraries (#14504)",
+    "author": "chriscollins3456",
+    "committer": "web-flow",
+    "date": "2025-08-20T22:37:02+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/8ade946f76d736059813a94517940b60167c9ee7"
+  },
+  {
+    "sha": "a9fbd6154c023124c22263574b3fab68a6fdc4ee",
+    "message": "feat(metadata-service/scroll): Support slice on OpenAPI scroll APIs (#14510)",
+    "author": "asikowitz",
+    "committer": "web-flow",
+    "date": "2025-08-20T22:30:17+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/a9fbd6154c023124c22263574b3fab68a6fdc4ee"
+  },
+  {
+    "sha": "1394299cd3aacc255a9c62968c5568af6400a195",
+    "message": "fix(ci): smoke-test stability docs propagation (#14522)",
+    "author": "david-leifker",
+    "committer": "web-flow",
+    "date": "2025-08-20T22:26:43+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/1394299cd3aacc255a9c62968c5568af6400a195"
+  },
+  {
+    "sha": "5dfe104b33f88ec7c6a4cdb8f6f215ca008324bc",
+    "message": "feat(ui/summary): add new summary tab on the required entities (#14463)",
+    "author": "purnimagarg1",
+    "committer": "web-flow",
+    "date": "2025-08-20T22:26:02+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/5dfe104b33f88ec7c6a4cdb8f6f215ca008324bc"
+  },
+  {
+    "sha": "cbcbe023f1360f0fbdc06512e0c7583d65bf57ba",
+    "message": "fix(customHomePage): fix removing of nested groups in query builder (#14455)",
+    "author": "v-tarasevich-blitz-brain",
+    "committer": "web-flow",
+    "date": "2025-08-20T21:52:36+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/cbcbe023f1360f0fbdc06512e0c7583d65bf57ba"
+  },
+  {
+    "sha": "b5dad155f7379149fe848227ae0600ecac505c1a",
+    "message": "feat(customHomePage/hierarchy): add possibility to automatically expand a single root node (#14429)",
+    "author": "v-tarasevich-blitz-brain",
+    "committer": "web-flow",
+    "date": "2025-08-20T21:51:32+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/b5dad155f7379149fe848227ae0600ecac505c1a"
+  },
+  {
+    "sha": "22683e66ed7b5b6f2d2aac29e2fb212deb0751e9",
+    "message": "fix(ui/homepage): fix truncation issues in entity list in modules (#14488)\n\nCo-authored-by: Chris Collins <chriscollins3456@gmail.com>",
+    "author": "purnimagarg1",
+    "committer": "web-flow",
+    "date": "2025-08-20T21:47:31+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/22683e66ed7b5b6f2d2aac29e2fb212deb0751e9"
+  },
+  {
+    "sha": "6aaaedf43be0059e4ec84de40c52ea415a2085a9",
+    "message": "feat(summary): add feature flag for asset summary page (#14460)\n\nCo-authored-by: Chris Collins <chriscollins3456@gmail.com>",
+    "author": "purnimagarg1",
+    "committer": "web-flow",
+    "date": "2025-08-20T21:45:06+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/6aaaedf43be0059e4ec84de40c52ea415a2085a9"
+  },
+  {
+    "sha": "995a7d6b091d8917381b625e996b0bf390c35fea",
+    "message": "chore(ingest): disable Vertica tests (#14521)",
+    "author": "hsheth2",
+    "committer": "web-flow",
+    "date": "2025-08-20T21:40:42+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/995a7d6b091d8917381b625e996b0bf390c35fea"
+  },
+  {
+    "sha": "f8eed36185d28fc997fdf93eb24c39577933159a",
+    "message": "fix(customHomePage): fix unnecessary expanding of selected nodes (#14302)",
+    "author": "v-tarasevich-blitz-brain",
+    "committer": "web-flow",
+    "date": "2025-08-20T21:31:26+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/f8eed36185d28fc997fdf93eb24c39577933159a"
+  },
+  {
+    "sha": "211895cb523557046cc3feb1f71dcf69fecdfb79",
+    "message": "feat(ui/homepage): add infinite scroll to 'Your Assets' module (#14443)",
+    "author": "purnimagarg1",
+    "committer": "web-flow",
+    "date": "2025-08-20T19:23:29+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/211895cb523557046cc3feb1f71dcf69fecdfb79"
+  },
+  {
+    "sha": "5a2336ee4809051b6125e1acb9bb0b556cc70a03",
+    "message": "fix(ui): fix entity hover cards covering health popover (#14433)",
+    "author": "purnimagarg1",
+    "committer": "web-flow",
+    "date": "2025-08-20T18:52:41+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/5a2336ee4809051b6125e1acb9bb0b556cc70a03"
+  },
+  {
+    "sha": "07854022cd853b488b9fb6d62e0a7e611635ac36",
+    "message": "refactor: Change both title and URL for Adoption Stories to Customer Stories (#14503)",
+    "author": "grayayer",
+    "committer": "web-flow",
+    "date": "2025-08-20T18:16:51+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/07854022cd853b488b9fb6d62e0a7e611635ac36"
+  },
+  {
+    "sha": "3ffa7aa8f205837a1cb0e3d695a75048c922c4c0",
+    "message": "fix(cypress): fix cypress test failure updating source (#14517)",
+    "author": "david-leifker",
+    "committer": "web-flow",
+    "date": "2025-08-20T17:12:16+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/3ffa7aa8f205837a1cb0e3d695a75048c922c4c0"
+  },
+  {
+    "sha": "f4cfed9e6d99963b0361c84fcb36b68e5ae3b088",
+    "message": "chore(ingest): update url for GX fork (#14508)",
+    "author": "hsheth2",
+    "committer": "web-flow",
+    "date": "2025-08-20T16:08:33+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/f4cfed9e6d99963b0361c84fcb36b68e5ae3b088"
+  },
+  {
+    "sha": "eb902858e7d65adb986b4ce3a71d5f0882ebac10",
+    "message": "fix(ui/ingest): expand when clicking anywhere not just icon (#14515)",
+    "author": "anshbansal",
+    "committer": "web-flow",
+    "date": "2025-08-20T15:42:35+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/eb902858e7d65adb986b4ce3a71d5f0882ebac10"
+  },
+  {
+    "sha": "d4349b3ae2de323b27b0d9bf138be2aba6e60cdb",
+    "message": "Upgrading spring version to non-vulnerable version (#14512)",
+    "author": "relaxedboi",
+    "committer": "web-flow",
+    "date": "2025-08-20T15:34:21+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/d4349b3ae2de323b27b0d9bf138be2aba6e60cdb"
+  },
+  {
+    "sha": "a52b7fa074e0b20c30ee6a7e24c018d6f95169ec",
+    "message": "doc(sql): add doc on sql aggregator (#14496)",
+    "author": "anshbansal",
+    "committer": "web-flow",
+    "date": "2025-08-20T15:03:08+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/a52b7fa074e0b20c30ee6a7e24c018d6f95169ec"
+  },
+  {
+    "sha": "13494185efeea6bc73461cee2cea70868298d9ed",
+    "message": "refactor(ui): helper method to get subtypes (#14513)",
+    "author": "anshbansal",
+    "committer": "web-flow",
+    "date": "2025-08-20T14:56:34+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/13494185efeea6bc73461cee2cea70868298d9ed"
+  },
+  {
+    "sha": "7d7f3ec273850a9cd177be41e1ad63c144c9c7e8",
+    "message": "feat(ingest/dynamodb): make max_schema_size configurable (#14477)",
+    "author": "ligfx",
+    "committer": "web-flow",
+    "date": "2025-08-20T12:34:49+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/7d7f3ec273850a9cd177be41e1ad63c144c9c7e8"
+  },
+  {
+    "sha": "4a283a07bd268d83b08164448daf6bc6b01d8478",
+    "message": "docs: remove navbar overwrite (#14494)",
+    "author": "yoonhyejin",
+    "committer": "web-flow",
+    "date": "2025-08-20T03:49:17+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/4a283a07bd268d83b08164448daf6bc6b01d8478"
+  },
+  {
+    "sha": "4a1bab60158d3af496b26fff103eb34bd0300144",
+    "message": "fix(ui) Add roles to avatar stack component (#14501)",
+    "author": "chriscollins3456",
+    "committer": "web-flow",
+    "date": "2025-08-19T21:40:06+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/4a1bab60158d3af496b26fff103eb34bd0300144"
+  },
+  {
+    "sha": "6740a634fcd61dfdedadf51100d871082611f812",
+    "message": "Upgrade datahub-actions container to depend on latest non-rc of acryl-executor  (#14500)",
+    "author": "jjoyce0510",
+    "committer": "web-flow",
+    "date": "2025-08-19T18:18:02+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/6740a634fcd61dfdedadf51100d871082611f812"
+  },
+  {
+    "sha": "8ad96399dcf40c0f66aacad916ae2d059b96b685",
+    "message": "feat(): Add support for generating default venvs in datahub-actions (based on recent version of CLI)  (#14491)\n\nCo-authored-by: John Joyce <john@ip-192-168-1-63.us-west-2.compute.internal>",
+    "author": "jjoyce0510",
+    "committer": "web-flow",
+    "date": "2025-08-19T17:12:55+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/8ad96399dcf40c0f66aacad916ae2d059b96b685"
+  },
+  {
+    "sha": "952807eb13f93c4ddc64af4dd1f6529f346c51dd",
+    "message": "fix(cli): skip version warning message for servers (#14470)",
+    "author": "bmaquet",
+    "committer": "web-flow",
+    "date": "2025-08-19T15:37:46+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/952807eb13f93c4ddc64af4dd1f6529f346c51dd"
+  },
+  {
+    "sha": "c0b32ced3478186dd67410350b2a08be2c7fc4f6",
+    "message": "fix(ingestion): Bump jupyter server dependency (#14492)",
+    "author": "skrydal",
+    "committer": "web-flow",
+    "date": "2025-08-19T14:07:10+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/c0b32ced3478186dd67410350b2a08be2c7fc4f6"
+  },
+  {
+    "sha": "9a741dc92fce8de983c8be97e5a4ec51158ef694",
+    "message": "fix(ingest): exclude soft deleted entities from counts (#14490)",
+    "author": "anshbansal",
+    "committer": "web-flow",
+    "date": "2025-08-19T11:40:53+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/9a741dc92fce8de983c8be97e5a4ec51158ef694"
+  },
+  {
+    "sha": "eac262fcd3ad181659aa25d97844e8591551b086",
+    "message": "feat(actions): add DomainNameResolver for human-friendly domain names (#14355)\n\nCo-authored-by: Claude <noreply@anthropic.com>",
+    "author": "tulikabhatt",
+    "committer": "web-flow",
+    "date": "2025-08-18T22:21:47+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/eac262fcd3ad181659aa25d97844e8591551b086"
+  },
+  {
+    "sha": "ede00da2da2b6950150198ed963b2d421963bb1a",
+    "message": "doc(search): add search examples for lineage and usage new filters (#14487)",
+    "author": "anshbansal",
+    "committer": "web-flow",
+    "date": "2025-08-18T11:59:43+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/ede00da2da2b6950150198ed963b2d421963bb1a"
+  },
+  {
+    "sha": "48db231c984add7376c730a765658abe71b21f92",
+    "message": "docs(release): update v1.2.0 known issues (#14474)",
+    "author": "david-leifker",
+    "committer": "web-flow",
+    "date": "2025-08-15T19:55:43+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/48db231c984add7376c730a765658abe71b21f92"
+  },
+  {
+    "sha": "19c99a3b8af8bb9a53859ad3e6e5f7cf8fbfabbc",
+    "message": "fix(deps) fix : (commons-httpclient:commons-httpclient) (#14436)\n\nCo-authored-by: david-leifker <114954101+david-leifker@users.noreply.github.com>",
+    "author": "relaxedboi",
+    "committer": "web-flow",
+    "date": "2025-08-15T18:16:47+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/19c99a3b8af8bb9a53859ad3e6e5f7cf8fbfabbc"
+  },
+  {
+    "sha": "6c6abca29eb09e864c8b4b437998a2ca38cbfc4b",
+    "message": "feat(development): per project quickstart nuke (#14473)\n\nCo-authored-by: Esteban Gutierrez <esteban.gutierrez@acryl.io>",
+    "author": "david-leifker",
+    "committer": "web-flow",
+    "date": "2025-08-15T18:14:27+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/6c6abca29eb09e864c8b4b437998a2ca38cbfc4b"
+  },
+  {
+    "sha": "352df9ee25bd08e1ba517c6699bc95c07810ebbb",
+    "message": "fix(docs): Add new access workflow event fields (#14467)\n\nCo-authored-by: John Joyce <john@ip-192-168-1-63.us-west-2.compute.internal>",
+    "author": "jjoyce0510",
+    "committer": "web-flow",
+    "date": "2025-08-15T18:13:35+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/352df9ee25bd08e1ba517c6699bc95c07810ebbb"
+  },
+  {
+    "sha": "9741c407c78acc92a02715e624871ec534d24a4d",
+    "message": "docs(core-vs-cloud) update feature comparison  (#14440)\n\nCo-authored-by: Jay <159848059+jayacryl@users.noreply.github.com>",
+    "author": "maggiehays",
+    "committer": "web-flow",
+    "date": "2025-08-15T16:35:20+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/9741c407c78acc92a02715e624871ec534d24a4d"
+  },
+  {
+    "sha": "ccf2e74e2a9f4fee5f6a5f6e3840e59597b4e8ee",
+    "message": "fix(tests) triggering metadata-io tests on configuration changes (#14468)\n\nCo-authored-by: david-leifker <114954101+david-leifker@users.noreply.github.com>",
+    "author": "alexsku",
+    "committer": "web-flow",
+    "date": "2025-08-15T16:23:33+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/ccf2e74e2a9f4fee5f6a5f6e3840e59597b4e8ee"
+  },
+  {
+    "sha": "21ea800a08442af23a2476014408f39a74395895",
+    "message": "docs(release): 3.13 recommended versions (#14450)",
+    "author": "jayacryl",
+    "committer": "web-flow",
+    "date": "2025-08-15T15:54:53+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/21ea800a08442af23a2476014408f39a74395895"
+  },
+  {
+    "sha": "1b730eeb9de718922d28f1dcf256eeca36c2d51c",
+    "message": "fix(test): fix unit test failures (#14469)\n\nCo-authored-by: Esteban Gutierrez <esteban.gutierrez@acryl.io>",
+    "author": "david-leifker",
+    "committer": "web-flow",
+    "date": "2025-08-15T15:53:39+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/1b730eeb9de718922d28f1dcf256eeca36c2d51c"
+  },
+  {
+    "sha": "8e830d1ef6048f47b92eb57a4c37bf00ed03f31f",
+    "message": "Revert \"feat(ingest/snowflake): breaking change for match_fully_qualified_names\" (#14465)",
+    "author": "anshbansal",
+    "committer": "web-flow",
+    "date": "2025-08-15T05:43:53+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/8e830d1ef6048f47b92eb57a4c37bf00ed03f31f"
+  },
+  {
+    "sha": "9d3cbeace509b1dcaac5ff1ce517ed4208b33f26",
+    "message": "fix(ui/ingest): always show scroll bar on summary tab (#14461)",
+    "author": "anshbansal",
+    "committer": "web-flow",
+    "date": "2025-08-15T05:43:41+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/9d3cbeace509b1dcaac5ff1ce517ed4208b33f26"
+  },
+  {
+    "sha": "de3c454fd6c3742c0598739fabeec3eaa54d3fae",
+    "message": "chore(deps): fix (commons-collections:commons-collections) (#14425)\n\nCo-authored-by: david-leifker <114954101+david-leifker@users.noreply.github.com>",
+    "author": "relaxedboi",
+    "committer": "web-flow",
+    "date": "2025-08-13T15:54:33+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/de3c454fd6c3742c0598739fabeec3eaa54d3fae"
+  },
+  {
+    "sha": "f62a76e4d2b2723b2de228109fe29d89783ea935",
+    "message": "fix(smoke-test): v1 ui group smoke test (#14439)",
+    "author": "jayacryl",
+    "committer": "web-flow",
+    "date": "2025-08-13T15:24:49+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/f62a76e4d2b2723b2de228109fe29d89783ea935"
+  },
+  {
+    "sha": "4c9f420137c8571decdf171a8985584014588d4d",
+    "message": "docs(assertions): better explanations of collection mechanisms (#14419)",
+    "author": "jayacryl",
+    "committer": "web-flow",
+    "date": "2025-08-13T15:05:31+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/4c9f420137c8571decdf171a8985584014588d4d"
+  },
+  {
+    "sha": "bb4d747e3989ee67fc364cf06a7c050094dcd189",
+    "message": "feat(ingest/snowflake): breaking change for match_fully_qualified_names (#13852)",
+    "author": "anshbansal",
+    "committer": "web-flow",
+    "date": "2025-08-13T10:14:59+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/bb4d747e3989ee67fc364cf06a7c050094dcd189"
+  },
+  {
+    "sha": "582983ca27bdeb4355a65e3807526c162d2c3179",
+    "message": "fix(mock-data): properly add run id (#14432)",
+    "author": "anshbansal",
+    "committer": "web-flow",
+    "date": "2025-08-13T09:58:47+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/582983ca27bdeb4355a65e3807526c162d2c3179"
+  },
+  {
+    "sha": "22bce85410ffe912ac38c72a2473af2f3bea065d",
+    "message": "feat(snowflake): enhance pushdown_deny_usernames by allowing patterns and add pushdown_allow_usernames (#14428)",
+    "author": "sgomezvillamor",
+    "committer": "web-flow",
+    "date": "2025-08-13T09:58:23+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/22bce85410ffe912ac38c72a2473af2f3bea065d"
+  },
+  {
+    "sha": "2bc8642c97ff527c86ef2b61fdefd5bd4aca42e2",
+    "message": "docs: release note updates for scim (#14441)",
+    "author": "chakru-r",
+    "committer": "web-flow",
+    "date": "2025-08-13T09:55:56+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/2bc8642c97ff527c86ef2b61fdefd5bd4aca42e2"
+  },
+  {
+    "sha": "3b071ea3ce37ae370db8cf4139891155c176dec2",
+    "message": "feat(spark-lineage): add column-level lineage capture control (#14300)",
+    "author": "kyungryun",
+    "committer": "web-flow",
+    "date": "2025-08-13T09:07:10+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/3b071ea3ce37ae370db8cf4139891155c176dec2"
+  },
+  {
+    "sha": "4eb4d617b67f4903fab07e1f2919611d988a4b14",
+    "message": "fix(ui): Surfacing data product removal api messages (#14382)",
+    "author": "sakethvarma397",
+    "committer": "web-flow",
+    "date": "2025-08-13T00:41:38+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/4eb4d617b67f4903fab07e1f2919611d988a4b14"
+  },
+  {
+    "sha": "68329e4b7b398828336ea9ffb420ad0ecf150306",
+    "message": "Fixes SEO Duplicate Titles Issue,  (#14391)",
+    "author": "grayayer",
+    "committer": "web-flow",
+    "date": "2025-08-12T23:43:35+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/68329e4b7b398828336ea9ffb420ad0ecf150306"
+  },
+  {
+    "sha": "e93de201b7cf7c25f536b5990982cfd7ef57f95c",
+    "message": "docs(sdk): extended and organized assertion & subscriptions docs (#14418)",
+    "author": "jayacryl",
+    "committer": "web-flow",
+    "date": "2025-08-12T21:08:45+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/e93de201b7cf7c25f536b5990982cfd7ef57f95c"
+  },
+  {
+    "sha": "1fd05788131723e6c7c8d411316d8079e2a6ae50",
+    "message": "feat(platforms): adding abinitio, controlm informatica platform logos (#14438)",
+    "author": "gabe-lyons",
+    "committer": "web-flow",
+    "date": "2025-08-12T21:08:35+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/1fd05788131723e6c7c8d411316d8079e2a6ae50"
+  },
+  {
+    "sha": "b4842b194c28426291fd29b2a090c5cccb0a5c9b",
+    "message": "fix(ui/lineage): Do not hide transformational nodes in cycles with their parent (#14423)",
+    "author": "asikowitz",
+    "committer": "web-flow",
+    "date": "2025-08-12T18:38:50+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/b4842b194c28426291fd29b2a090c5cccb0a5c9b"
+  },
+  {
+    "sha": "738f16ce91da49506c877b3c9a80feec6e81c278",
+    "message": "fix(ingest/hex): use viewer external URL for published projects/components (#14353)",
+    "author": "ligfx",
+    "committer": "web-flow",
+    "date": "2025-08-12T16:43:19+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/738f16ce91da49506c877b3c9a80feec6e81c278"
+  },
+  {
+    "sha": "152806fd16203bfe860bea5a1ec7bf1c5e62db7e",
+    "message": "fix(hazelcast):  expose additional DNS resolution knobs (#14424)",
+    "author": "esteban",
+    "committer": "web-flow",
+    "date": "2025-08-12T15:34:23+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/152806fd16203bfe860bea5a1ec7bf1c5e62db7e"
+  },
+  {
+    "sha": "6fa4f3e590a74bb59ce8da695f7956dc092e5206",
+    "message": "fix(ingest/unity): Add option to set databricks api page size (#14430)",
+    "author": "treff7es",
+    "committer": "web-flow",
+    "date": "2025-08-12T11:38:32+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/6fa4f3e590a74bb59ce8da695f7956dc092e5206"
+  },
+  {
+    "sha": "48f5ba466d2968a3c45ed1cd6ab67ce50ed71c43",
+    "message": "feat(superset/preset): add column-level-lineage support for aggregate charts (#14242)\n\nThanks for the contribution!",
+    "author": "bmaquet",
+    "committer": "web-flow",
+    "date": "2025-08-12T07:17:10+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/48f5ba466d2968a3c45ed1cd6ab67ce50ed71c43"
+  },
+  {
+    "sha": "f1e7ce72f0cf6f647a001b4d75b6cd622dc27c7c",
+    "message": "fix(ingest/looker): Ignore fields with empty column name to not generate invalid field urns (#14338)",
+    "author": "treff7es",
+    "committer": "web-flow",
+    "date": "2025-08-12T06:55:14+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/f1e7ce72f0cf6f647a001b4d75b6cd622dc27c7c"
+  },
+  {
+    "sha": "be252bb0c7d2924cc0348dc10edf3390e6a7fc10",
+    "message": "docs(automations/propagation): Document upstream propagation support and known issues (#14315)",
+    "author": "asikowitz",
+    "committer": "web-flow",
+    "date": "2025-08-12T04:47:15+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/be252bb0c7d2924cc0348dc10edf3390e6a7fc10"
+  },
+  {
+    "sha": "79ee2b6fc068fe03800b411dcccb4a0a8c5d4b61",
+    "message": "feat(siblings): Fix siblings search to apply consistent ordering (#14298)",
+    "author": "gabe-lyons",
+    "committer": "web-flow",
+    "date": "2025-08-11T22:43:50+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/79ee2b6fc068fe03800b411dcccb4a0a8c5d4b61"
+  },
+  {
+    "sha": "3acdc930e2614dc139d595127eaf7dca933c7126",
+    "message": "fix(ui): Show better strings for 10k+ csv download  (#14386)",
+    "author": "sakethvarma397",
+    "committer": "web-flow",
+    "date": "2025-08-11T22:32:38+00:00",
+    "url": "https://github.com/datahub-project/datahub/commit/3acdc930e2614dc139d595127eaf7dca933c7126"
+  }
+]

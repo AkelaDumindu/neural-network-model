@@ -1,0 +1,11 @@
+{
+  "full_name": "sequelize/sequelize",
+  "description": "Feature-rich ORM for modern Node.js and TypeScript, it supports PostgreSQL (with JSON and JSONB support), MySQL, MariaDB, SQLite, MS SQL Server, Snowflake, Oracle DB (v6), DB2 and DB2 for IBM i.",
+  "language": "TypeScript",
+  "created_at": "2010-07-22T07:11:11+00:00",
+  "updated_at": "2025-10-23T15:03:59+00:00",
+  "stargazers": 30199,
+  "forks": 4305,
+  "url": "https://github.com/sequelize/sequelize",
+  "organization": "sequelize"
+}

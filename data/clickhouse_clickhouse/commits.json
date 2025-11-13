@@ -1,0 +1,4002 @@
+[
+  {
+    "sha": "7c6333b5daf3889ada17cc9e096bc5129c483d91",
+    "message": "Merge pull request #88378 from xiaohuanlin/fix-database-replicated-use-interserver-host\n\nFix DatabaseReplicated to respect interserver_http_host config",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-21T22:47:14+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/7c6333b5daf3889ada17cc9e096bc5129c483d91"
+  },
+  {
+    "sha": "66fca799cc057332c959ad1e60fe42bfac88fb84",
+    "message": "Merge pull request #88855 from ClickHouse/Algunenano-patch-1\n\nUpdate README with 25.10 community call information",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-21T22:45:46+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/66fca799cc057332c959ad1e60fe42bfac88fb84"
+  },
+  {
+    "sha": "4cf5ad25506d822e14ccc1807e99591066fd844e",
+    "message": "Merge pull request #88160 from ClickHouse/plain_remove_recursive\n\nImplement `removeRecursive` natively for plain object storage disks",
+    "author": "Michicosun",
+    "committer": "web-flow",
+    "date": "2025-10-21T22:44:14+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/4cf5ad25506d822e14ccc1807e99591066fd844e"
+  },
+  {
+    "sha": "58971a6c7edd40dbf4287185929449ca8e229cc9",
+    "message": "Merge pull request #87600 from ClickHouse/pqf\n\nMore fixes for parquet reader v3, enable it in stateless tests",
+    "author": "al13n321",
+    "committer": "web-flow",
+    "date": "2025-10-21T15:32:09+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/58971a6c7edd40dbf4287185929449ca8e229cc9"
+  },
+  {
+    "sha": "202205ad4ad1f74654848abb47d8c58c36db1df3",
+    "message": "Merge pull request #88839 from ClickHouse/no-fs-needles-in-anyalltokens\n\nhasAny/AllTokens: Remove support for Array(FixedString) needles",
+    "author": "rschu1ze",
+    "committer": "web-flow",
+    "date": "2025-10-21T14:19:43+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/202205ad4ad1f74654848abb47d8c58c36db1df3"
+  },
+  {
+    "sha": "a4a1f9dcbed5e3d1f2ebbf094a9a4aba4951e4c9",
+    "message": "Merge pull request #88854 from ClickHouse/zoesteinkamp-patch-1\n\nUpdate meetup listings in README.md",
+    "author": "Algunenano",
+    "committer": "web-flow",
+    "date": "2025-10-21T12:54:05+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/a4a1f9dcbed5e3d1f2ebbf094a9a4aba4951e4c9"
+  },
+  {
+    "sha": "ce6f135b58f4faa1c9fcda7c80ac52ebde43e21a",
+    "message": "Update README with 25.10 community call information",
+    "author": "Algunenano",
+    "committer": "web-flow",
+    "date": "2025-10-21T12:51:55+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/ce6f135b58f4faa1c9fcda7c80ac52ebde43e21a"
+  },
+  {
+    "sha": "81c20fb8acea9c6e302253e08bc6b8e9a5eec0d7",
+    "message": "Update meetup listings in README.md\n\nRemoved duplicate meetups and outdated recent meetups.",
+    "author": "zoesteinkamp",
+    "committer": "web-flow",
+    "date": "2025-10-21T12:43:09+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/81c20fb8acea9c6e302253e08bc6b8e9a5eec0d7"
+  },
+  {
+    "sha": "26c50f89303570dab51d3ee62d3c69025813b660",
+    "message": "Merge pull request #88737 from raimannma/fix/datetime_undefined_behaviour\n\nFix DateTime64 to Date conversion for out-of-range dates when working with time zones",
+    "author": "yariks5s",
+    "committer": "web-flow",
+    "date": "2025-10-21T12:37:25+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/26c50f89303570dab51d3ee62d3c69025813b660"
+  },
+  {
+    "sha": "93fa26675b1f279ad3e691884dee56219c9545ac",
+    "message": "Merge remote-tracking branch 'origin/master' into pqf",
+    "author": "al13n321",
+    "committer": "al13n321",
+    "date": "2025-10-21T11:53:19+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/93fa26675b1f279ad3e691884dee56219c9545ac"
+  },
+  {
+    "sha": "f241c9e68bc4a3235d9a56714db48a8ac6ad0611",
+    "message": "hasAny/AllTokens: Remove support for Array(FixedString) needles",
+    "author": "rschu1ze",
+    "committer": "rschu1ze",
+    "date": "2025-10-21T11:45:09+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/f241c9e68bc4a3235d9a56714db48a8ac6ad0611"
+  },
+  {
+    "sha": "db4efe2c304fcd59abca60301927144109715e45",
+    "message": "Merge pull request #87994 from Ergus/Fix_87887\n\nSolve direct read issue with low cardinality text columns",
+    "author": "Ergus",
+    "committer": "web-flow",
+    "date": "2025-10-21T09:41:29+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/db4efe2c304fcd59abca60301927144109715e45"
+  },
+  {
+    "sha": "11797213956bccc20bc35a9be90eb3f7c0893730",
+    "message": "Merge pull request #88600 from ClickHouse/vdimir/joined_block_split_single_row_bytes\n\nSupport limit in bytes for joined_block_split_single_row",
+    "author": "vdimir",
+    "committer": "web-flow",
+    "date": "2025-10-21T08:37:40+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/11797213956bccc20bc35a9be90eb3f7c0893730"
+  },
+  {
+    "sha": "4cbd6ef1901dbd899c40b65ef15d4705dfed4ef3",
+    "message": "Fix DateTime64 to Date conversion for out-of-range dates when working with time zones",
+    "author": "raimannma",
+    "committer": "raimannma",
+    "date": "2025-10-17T16:06:31+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/4cbd6ef1901dbd899c40b65ef15d4705dfed4ef3"
+  },
+  {
+    "sha": "cef63b39d2055abc126dead2e3ec8ef867c24df3",
+    "message": "Merge pull request #88826 from ClickHouse/fix-ci-libfuzzer-timeout\n\nget TIMEOUT back",
+    "author": "yakov-olkhovskiy",
+    "committer": "web-flow",
+    "date": "2025-10-21T08:26:22+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/cef63b39d2055abc126dead2e3ec8ef867c24df3"
+  },
+  {
+    "sha": "464ef7dbb91f60a43c71f37013741bd965a606f5",
+    "message": "Merge pull request #88821 from ClickHouse/ci_flaky_catalog\n\nCI: Add workflow to collect and track flaky test issues",
+    "author": "maxknv",
+    "committer": "web-flow",
+    "date": "2025-10-21T08:01:40+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/464ef7dbb91f60a43c71f37013741bd965a606f5"
+  },
+  {
+    "sha": "bfb7f4050540631dd8b881fc20a1e3d65c59674d",
+    "message": "Maybe please ubsan",
+    "author": "al13n321",
+    "committer": "al13n321",
+    "date": "2025-10-21T07:55:50+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/bfb7f4050540631dd8b881fc20a1e3d65c59674d"
+  },
+  {
+    "sha": "ba04f4affd2b2623a8ae3219e3e0c66d7d8ef2f0",
+    "message": "get TIMEOUT back",
+    "author": "yakov-olkhovskiy",
+    "committer": "web-flow",
+    "date": "2025-10-21T07:43:44+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/ba04f4affd2b2623a8ae3219e3e0c66d7d8ef2f0"
+  },
+  {
+    "sha": "44e92774d9b93ec6871924165cc5f5ce9cbb72a7",
+    "message": "Merge pull request #88814 from Algunenano/async_exception\n\nCatch exceptions when async logging fails to prevent program aborts",
+    "author": "Algunenano",
+    "committer": "web-flow",
+    "date": "2025-10-21T07:43:13+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/44e92774d9b93ec6871924165cc5f5ce9cbb72a7"
+  },
+  {
+    "sha": "972f939bb149ac5d83e9f9ac688cf4ce3413458d",
+    "message": "unrelated: black formatter",
+    "author": "maxknv",
+    "committer": "maxknv",
+    "date": "2025-10-20T23:52:13+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/972f939bb149ac5d83e9f9ac688cf4ce3413458d"
+  },
+  {
+    "sha": "4cada679bc10c6cf95f1a4891b6d8e777c3717da",
+    "message": "feat: add hourly workflow to collect and track flaky test issues",
+    "author": "maxknv",
+    "committer": "maxknv",
+    "date": "2025-10-20T22:54:14+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/4cada679bc10c6cf95f1a4891b6d8e777c3717da"
+  },
+  {
+    "sha": "55614ec5e3e8b0163662c240605316a11945e4fc",
+    "message": "Add stay_alive parameter to test instances for restart support\n\nThe test needs to restart ClickHouse instances to apply interserver_http_host\nconfiguration changes. This requires stay_alive=True parameter in the instance\nconfiguration to allow restart operations during testing.",
+    "author": "xiaohuanlin",
+    "committer": "xiaohuanlin",
+    "date": "2025-10-20T14:14:05+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/55614ec5e3e8b0163662c240605316a11945e4fc"
+  },
+  {
+    "sha": "d263a7df7723c08aafd6bd2c52508249c0e98e68",
+    "message": "Configure interserver_http_host dynamically with actual node IPs\n\nThe test now dynamically configures each node's interserver_http_host\nwith its actual Docker container IP address at runtime, before creating\nthe replicated databases. This ensures nodes register with IP addresses\ninstead of hostnames in ZooKeeper.\n\nPreviously, removing the interserver_http_host config caused the system\nto fall back to getFQDNOrHostName(), which returned hostnames.",
+    "author": "xiaohuanlin",
+    "committer": "xiaohuanlin",
+    "date": "2025-10-20T03:26:36+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/d263a7df7723c08aafd6bd2c52508249c0e98e68"
+  },
+  {
+    "sha": "7017ef7f2c06e4647f154b291d02adcea794a4b7",
+    "message": "Fix test configuration to properly test interserver_http_host",
+    "author": "xiaohuanlin",
+    "committer": "xiaohuanlin",
+    "date": "2025-10-20T02:36:17+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/7017ef7f2c06e4647f154b291d02adcea794a4b7"
+  },
+  {
+    "sha": "c4f2e50e1611c16272383d3d1e0e534c12435c78",
+    "message": "Fix test to check host_id value instead of replica name",
+    "author": "xiaohuanlin",
+    "committer": "xiaohuanlin",
+    "date": "2025-10-12T02:37:09+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/c4f2e50e1611c16272383d3d1e0e534c12435c78"
+  },
+  {
+    "sha": "f519126c738ba194b157c3ea90678f710c76297e",
+    "message": "Fix urlencoded text in test",
+    "author": "xiaohuanlin",
+    "committer": "xiaohuanlin",
+    "date": "2025-10-11T19:24:28+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/f519126c738ba194b157c3ea90678f710c76297e"
+  },
+  {
+    "sha": "9dd658aea06f6618f331f15d85bfa3771f590c3c",
+    "message": "Fix DatabaseReplicated to respect interserver_http_host config\n\nDatabaseReplicated ignored interserver_http_host when registering replicas\nin ZooKeeper, always using hostname instead. This prevented node replacements\nwith same IP but different hostname from connecting to existing databases.\n\nNow uses getInterserverIOAddress() like StorageReplicatedMergeTree does.\n\nFixes #88361",
+    "author": "xiaohuanlin",
+    "committer": "xiaohuanlin",
+    "date": "2025-10-11T00:57:47+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/9dd658aea06f6618f331f15d85bfa3771f590c3c"
+  },
+  {
+    "sha": "6669df3368ad27f610ed9950334e42529dbbefef",
+    "message": "Merge pull request #87020 from ianton-ru/iceberg_table_name_encode\n\nFix table name encoding in data lake rest catalog",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-20T22:10:54+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/6669df3368ad27f610ed9950334e42529dbbefef"
+  },
+  {
+    "sha": "198d9991ac6b9514019c82af3897263bd7d9da2d",
+    "message": "Merge pull request #84545 from ClickHouse/add-test-65587\n\nAdd a test for #65587, but it shows a bug with parallel replicas",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-20T22:05:18+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/198d9991ac6b9514019c82af3897263bd7d9da2d"
+  },
+  {
+    "sha": "70499bfa5026902d9c134d812afa8e79e5104ef9",
+    "message": "Merge pull request #79878 from filimonov/patch-17\n\nIgnore log_comment for query_cache",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-20T22:12:36+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/70499bfa5026902d9c134d812afa8e79e5104ef9"
+  },
+  {
+    "sha": "4ccdeca9e95eea2c9c7460e674dbbc26416dab40",
+    "message": "remove unnecessary changes",
+    "author": "Michicosun",
+    "committer": "Michicosun",
+    "date": "2025-10-20T21:00:17+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/4ccdeca9e95eea2c9c7460e674dbbc26416dab40"
+  },
+  {
+    "sha": "9fdb9a44dcd9a468ad0abf04e3fae5ca0083e5eb",
+    "message": "fix comments",
+    "author": "Michicosun",
+    "committer": "Michicosun",
+    "date": "2025-10-20T20:58:21+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/9fdb9a44dcd9a468ad0abf04e3fae5ca0083e5eb"
+  },
+  {
+    "sha": "d330cf07851971b98489e9fc1c846eecec807831",
+    "message": "Avoid uncaught exception when async logging fails",
+    "author": "Algunenano",
+    "committer": "Algunenano",
+    "date": "2025-10-20T12:57:02+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/d330cf07851971b98489e9fc1c846eecec807831"
+  },
+  {
+    "sha": "17847becb5ec9d61ed5581c0b37f56a87b01a649",
+    "message": "Merge branch 'master' into iceberg_table_name_encode",
+    "author": "ianton-ru",
+    "committer": "web-flow",
+    "date": "2025-10-20T11:55:01+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/17847becb5ec9d61ed5581c0b37f56a87b01a649"
+  },
+  {
+    "sha": "ac5c272c1a9ed00a7f57ec66daf63c665e2d4845",
+    "message": "Add comments and fix test name",
+    "author": "ianton-ru",
+    "committer": "ianton-ru",
+    "date": "2025-10-20T11:53:30+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/ac5c272c1a9ed00a7f57ec66daf63c665e2d4845"
+  },
+  {
+    "sha": "edefb984236c45db0f5fd8e2f984ecbe5835e438",
+    "message": "Merge pull request #88155 from simonmichal/issue-54499\n\nFull support of operator IS NOT DISTINCT FROM (<=>)",
+    "author": "vdimir",
+    "committer": "web-flow",
+    "date": "2025-10-20T11:45:27+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/edefb984236c45db0f5fd8e2f984ecbe5835e438"
+  },
+  {
+    "sha": "9d11f9d8d4691eeffd890afe5650193e070cde28",
+    "message": "Conflict",
+    "author": "al13n321",
+    "committer": "al13n321",
+    "date": "2025-10-20T11:43:04+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/9d11f9d8d4691eeffd890afe5650193e070cde28"
+  },
+  {
+    "sha": "ead778dd80a97dec287721e7848f56147e181bbb",
+    "message": "Merge pull request #88237 from ClickHouse/vdimir/grace_hash_plus\n\nImmense improvements for the grace hash join",
+    "author": "vdimir",
+    "committer": "web-flow",
+    "date": "2025-10-20T11:11:57+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/ead778dd80a97dec287721e7848f56147e181bbb"
+  },
+  {
+    "sha": "f0b09bc463c546e8f97ca570e70db62325ed511d",
+    "message": "Merge remote-tracking branch 'origin/master' into pqf",
+    "author": "al13n321",
+    "committer": "al13n321",
+    "date": "2025-10-20T10:58:43+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/f0b09bc463c546e8f97ca570e70db62325ed511d"
+  },
+  {
+    "sha": "43835a02629ed00baaaf92891d4a6a4228f35376",
+    "message": "Review comments",
+    "author": "al13n321",
+    "committer": "al13n321",
+    "date": "2025-10-20T09:32:38+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/43835a02629ed00baaaf92891d4a6a4228f35376"
+  },
+  {
+    "sha": "f4e5a97abc61f5a6003d51456ae5c234a0b702f6",
+    "message": "Merge pull request #88672 from ClickHouse/yarik/profiling-and-logging-of-slow-merges-destruction\n\nAdd profiling and logging on merge destruction",
+    "author": "yariks5s",
+    "committer": "web-flow",
+    "date": "2025-10-20T09:24:55+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/f4e5a97abc61f5a6003d51456ae5c234a0b702f6"
+  },
+  {
+    "sha": "15631a985da1ffe88e14533d956731c0d385a4c3",
+    "message": "Merge pull request #88728 from ClickHouse/zk-connection-log\n\nFix append to system.zookeeper_connection_log",
+    "author": "antonio2368",
+    "committer": "web-flow",
+    "date": "2025-10-20T09:17:07+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/15631a985da1ffe88e14533d956731c0d385a4c3"
+  },
+  {
+    "sha": "6d0891cf74f4f41db268e374c562228b0433cdcc",
+    "message": "Fixes",
+    "author": "al13n321",
+    "committer": "al13n321",
+    "date": "2025-10-20T09:12:38+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/6d0891cf74f4f41db268e374c562228b0433cdcc"
+  },
+  {
+    "sha": "c6cb88b799e25e635f2e6b9e7a6619f1be162e5c",
+    "message": "Merge branch 'master' into add-test-65587",
+    "author": "devcrafter",
+    "committer": "web-flow",
+    "date": "2025-10-20T08:22:46+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/c6cb88b799e25e635f2e6b9e7a6619f1be162e5c"
+  },
+  {
+    "sha": "4ad1a78610bcce51f2a7f9f83d1b5ed28598df5b",
+    "message": "Merge remote-tracking branch 'principal/master' into Fix_87887",
+    "author": "Ergus",
+    "committer": "Ergus",
+    "date": "2025-10-20T07:52:36+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/4ad1a78610bcce51f2a7f9f83d1b5ed28598df5b"
+  },
+  {
+    "sha": "a94c7b96f7446d3436132cb9905ba6f20028afc6",
+    "message": "Merge pull request #88801 from ClickHouse/limit-constraint-violated-message-length\n\nLimit exception message length when a constraint is violated",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-19T22:51:34+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/a94c7b96f7446d3436132cb9905ba6f20028afc6"
+  },
+  {
+    "sha": "12141b413a639cecf7182b069fa46f5c3755a8e2",
+    "message": "Merge pull request #88524 from FRosner/frosner/81794\n\nClickHouse#81794 Pretty print JSON columns in Vertical format",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-19T20:48:55+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/12141b413a639cecf7182b069fa46f5c3755a8e2"
+  },
+  {
+    "sha": "6fed7466d35991d298f17b9e1d71afc20c618099",
+    "message": "Merge pull request #87956 from ClickHouse/pqpw\n\nFix parquet prewhere with non-UInt8 condition",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-19T20:15:42+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/6fed7466d35991d298f17b9e1d71afc20c618099"
+  },
+  {
+    "sha": "1e930764f6f69e719459f9c0a7f02872c5cf397b",
+    "message": "Limit exception message length when a constraint is violated",
+    "author": "alexey-milovidov",
+    "committer": "alexey-milovidov",
+    "date": "2025-10-19T20:08:11+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/1e930764f6f69e719459f9c0a7f02872c5cf397b"
+  },
+  {
+    "sha": "5b0e228c597cd82115fac4fa6948c401f3bb15d0",
+    "message": "Merge pull request #88771 from ClickHouse/Blargian-patch-17\n\nDocs: remove URL markdown functions in favour of autogenerated docs",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-19T18:06:57+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/5b0e228c597cd82115fac4fa6948c401f3bb15d0"
+  },
+  {
+    "sha": "0cfbc96092fa7dd3d7cc4618dd39de14a7c7e61f",
+    "message": "Merge pull request #88791 from ClickHouse/remove-obsolete-setting\n\nRemove obsolete setting from tests",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-19T18:06:02+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/0cfbc96092fa7dd3d7cc4618dd39de14a7c7e61f"
+  },
+  {
+    "sha": "d3cbe6538969612cf9875ed302d87b2fffe7428a",
+    "message": "Merge pull request #88789 from ClickHouse/miscellaneous-14\n\nMiscellaneous",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-19T18:06:15+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/d3cbe6538969612cf9875ed302d87b2fffe7428a"
+  },
+  {
+    "sha": "65186f29cea5ed4041bf2eed987cbabcb4b36732",
+    "message": "Merge pull request #84886 from ClickHouse/add-test\n\nAdded tests for fixed parallel replicas issues",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-19T17:14:37+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/65186f29cea5ed4041bf2eed987cbabcb4b36732"
+  },
+  {
+    "sha": "182e0560113a9c83ce475380ae466afbf7f43599",
+    "message": "Merge branch 'master' into pqpw",
+    "author": "alexey-milovidov",
+    "committer": "alexey-milovidov",
+    "date": "2025-10-19T03:27:54+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/182e0560113a9c83ce475380ae466afbf7f43599"
+  },
+  {
+    "sha": "14a656a60165fd5cf62809c5f4503f31453633af",
+    "message": "Merge pull request #87095 from ClickHouse/boolwark\n\nFix simple parquet reader v3 assert on bool column min/max",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-19T03:26:47+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/14a656a60165fd5cf62809c5f4503f31453633af"
+  },
+  {
+    "sha": "47cd3853e8c9911f8e62acca35b77f708fb9a133",
+    "message": "Merge pull request #88788 from ClickHouse/miscellaneous-13\n\nMiscellaneous",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-19T01:23:18+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/47cd3853e8c9911f8e62acca35b77f708fb9a133"
+  },
+  {
+    "sha": "73c700e8e79b48f6e2001e30a0a43bd2ee41f446",
+    "message": "Remove obsolete setting",
+    "author": "alexey-milovidov",
+    "committer": "alexey-milovidov",
+    "date": "2025-10-19T01:20:58+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/73c700e8e79b48f6e2001e30a0a43bd2ee41f446"
+  },
+  {
+    "sha": "95c2885f13fee32fd19bb05c846deffd861c19b3",
+    "message": "Update 03700_vertical_format_pretty_print_json.sql",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-19T01:19:36+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/95c2885f13fee32fd19bb05c846deffd861c19b3"
+  },
+  {
+    "sha": "fbcdf345e9d5d2c5f674696ae5564413dbff4dfb",
+    "message": "Merge branch 'master' into boolwark",
+    "author": "alexey-milovidov",
+    "committer": "alexey-milovidov",
+    "date": "2025-10-18T23:11:21+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/fbcdf345e9d5d2c5f674696ae5564413dbff4dfb"
+  },
+  {
+    "sha": "4d7d4e850778e5458c1881b398f72724209678a1",
+    "message": "Update FilterDescription.cpp",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-18T23:08:48+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/4d7d4e850778e5458c1881b398f72724209678a1"
+  },
+  {
+    "sha": "9d148c8795cf1169224cd1ae2d55e65a4a5cd9fd",
+    "message": "Update 3457_query_cache_log_comment.sql",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-18T22:45:23+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/9d148c8795cf1169224cd1ae2d55e65a4a5cd9fd"
+  },
+  {
+    "sha": "62e97c71e96e409eb6f34fe0edc840c75bac728d",
+    "message": "Merge pull request #88754 from ClickHouse/fix-tests-after-86628\n\nFix tests after #86628",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-18T22:38:09+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/62e97c71e96e409eb6f34fe0edc840c75bac728d"
+  },
+  {
+    "sha": "e5c158f18d711de7788655b260d1ca72923895fa",
+    "message": "Merge pull request #88769 from ClickHouse/play-check-credential-only-on-paste\n\nCheck credentials in the Web UI only on pasting",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-18T22:48:56+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/e5c158f18d711de7788655b260d1ca72923895fa"
+  },
+  {
+    "sha": "fe769c4b5cead5da2d680233c103c358fb1f1795",
+    "message": "Merge pull request #88735 from ClickHouse/Blargian-patch-23\n\nDocs: update source code docs with versions for Dynamic functions",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-18T22:47:54+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/fe769c4b5cead5da2d680233c103c358fb1f1795"
+  },
+  {
+    "sha": "584e93d663ab962d5d9d28e5aed1a44507ba02b8",
+    "message": "Merge pull request #88380 from amosbird/fix-48604\n\nDisable positional arguments when defining projections",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-18T22:42:38+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/584e93d663ab962d5d9d28e5aed1a44507ba02b8"
+  },
+  {
+    "sha": "c28c3a915042b5d1f9d85d2826d978cca4f7df63",
+    "message": "Merge pull request #88468 from c-end/insert-disk-full\n\nRefine min_free_disk_bytes/ratio_to_perform_insert implementation",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-18T22:42:14+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/c28c3a915042b5d1f9d85d2826d978cca4f7df63"
+  },
+  {
+    "sha": "8ddc9a194da9a91be7ad5fb26a129e93a3d8c5df",
+    "message": "Merge pull request #88412 from ilejn/no_role_hash_ldap\n\nNo role hash in LDAP",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-18T22:41:25+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/8ddc9a194da9a91be7ad5fb26a129e93a3d8c5df"
+  },
+  {
+    "sha": "4e989c7265523294dec9f9ce7c87f867a6bd30fb",
+    "message": "Merge pull request #88725 from Blargian/URL_functions\n\nDocs: update source docs for URL functions",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-18T22:40:33+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/4e989c7265523294dec9f9ce7c87f867a6bd30fb"
+  },
+  {
+    "sha": "25c8b4bd747319b4a31b21633b8c1df97ae3e4e2",
+    "message": "Merge pull request #88740 from ClickHouse/fs-cache-fix-having-zero-bytes\n\nNth attempt to fix having zero bytes cache error",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-18T22:38:53+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/25c8b4bd747319b4a31b21633b8c1df97ae3e4e2"
+  },
+  {
+    "sha": "bb23b988a0e4af6645f9fc8b342310a5d029bd21",
+    "message": "Miscellaneous",
+    "author": "alexey-milovidov",
+    "committer": "alexey-milovidov",
+    "date": "2025-10-18T22:34:35+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/bb23b988a0e4af6645f9fc8b342310a5d029bd21"
+  },
+  {
+    "sha": "11e7f7b2cd32165b186bbc115664ecaef309b465",
+    "message": "Merge pull request #87206 from k-morozov/improve_update_mutations\n\nImprove updating mutations",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-18T22:32:21+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/11e7f7b2cd32165b186bbc115664ecaef309b465"
+  },
+  {
+    "sha": "e8e0dd6b0faa7ee1e7a5a3e45ceab35db10f285c",
+    "message": "Merge pull request #84229 from Blargian/update_protobuf_examples\n\nDocs: update Protobuf format documentation",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-18T21:46:41+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/e8e0dd6b0faa7ee1e7a5a3e45ceab35db10f285c"
+  },
+  {
+    "sha": "1cb55ad3c00ac8e4762083cede81e65e5a6e486f",
+    "message": "Miscellaneous",
+    "author": "alexey-milovidov",
+    "committer": "alexey-milovidov",
+    "date": "2025-10-18T20:58:00+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/1cb55ad3c00ac8e4762083cede81e65e5a6e486f"
+  },
+  {
+    "sha": "6a20ac4117eea0518b9f9eddd3671e9720b26b78",
+    "message": "Fixes",
+    "author": "PedroTadim",
+    "committer": "PedroTadim",
+    "date": "2025-10-18T20:53:27+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/6a20ac4117eea0518b9f9eddd3671e9720b26b78"
+  },
+  {
+    "sha": "ffc18ccdcf48e6e95db85e24b6811033f7232d1a",
+    "message": "docs check fixes",
+    "author": "Blargian",
+    "committer": "Blargian",
+    "date": "2025-10-18T18:09:48+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/ffc18ccdcf48e6e95db85e24b6811033f7232d1a"
+  },
+  {
+    "sha": "af36708a8cfd3155e2ca4e51f132b699285a9438",
+    "message": "Merge pull request #88772 from ClickHouse/Blargian-patch-19\n\nDocs: remove markdown docs for ULID functions in favour of autogenerated docs",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-18T17:39:44+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/af36708a8cfd3155e2ca4e51f132b699285a9438"
+  },
+  {
+    "sha": "180aa65e0c4c55ef8bca3e2395f2d9303cd8703b",
+    "message": "Change category back to TypeConversion",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-18T17:30:40+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/180aa65e0c4c55ef8bca3e2395f2d9303cd8703b"
+  },
+  {
+    "sha": "97c6a11bd0fd862d65a75fb45b16de0722d54f29",
+    "message": "Remove hard tabs",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-18T17:27:08+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/97c6a11bd0fd862d65a75fb45b16de0722d54f29"
+  },
+  {
+    "sha": "a1c1fe03c21969bff78ae1bd75e1d9f19dcd9640",
+    "message": "Update src/Functions/serverConstants.cpp",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-18T17:22:07+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/a1c1fe03c21969bff78ae1bd75e1d9f19dcd9640"
+  },
+  {
+    "sha": "81cfce52ae9e50bb22b5bdb37fc70cbefc31593b",
+    "message": "Set keeper fault injection to 0",
+    "author": "kssenii",
+    "committer": "kssenii",
+    "date": "2025-10-18T16:43:12+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/81cfce52ae9e50bb22b5bdb37fc70cbefc31593b"
+  },
+  {
+    "sha": "d4c52fcbb7b986a22dad492daaf33bbcfb91d8c0",
+    "message": "Update aspell-dict.txt",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-18T16:37:45+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/d4c52fcbb7b986a22dad492daaf33bbcfb91d8c0"
+  },
+  {
+    "sha": "530ceda7cf16d4f3fef49d87453269632850384d",
+    "message": "Update ulid-functions.md",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-18T16:37:11+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/530ceda7cf16d4f3fef49d87453269632850384d"
+  },
+  {
+    "sha": "41cc9de555f7ff593ef83d2a9e9f2f5d4451988d",
+    "message": "Update tests",
+    "author": "PedroTadim",
+    "committer": "PedroTadim",
+    "date": "2025-10-18T15:06:24+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/41cc9de555f7ff593ef83d2a9e9f2f5d4451988d"
+  },
+  {
+    "sha": "c0692b74ae07899516f60599469e9c432e806c9a",
+    "message": "Merge remote-tracking branch 'origin/master' into add-test",
+    "author": "PedroTadim",
+    "committer": "PedroTadim",
+    "date": "2025-10-18T14:47:14+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/c0692b74ae07899516f60599469e9c432e806c9a"
+  },
+  {
+    "sha": "bc5f12af9c78ec5e39d720c07c3d859df967e3cb",
+    "message": "Merge pull request #88416 from CurtizJ/tokens-performance\n\nBetter performance of functions `tokens`, `hasAllTokens`, `hasAnyTokens`",
+    "author": "CurtizJ",
+    "committer": "web-flow",
+    "date": "2025-10-18T12:54:28+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/bc5f12af9c78ec5e39d720c07c3d859df967e3cb"
+  },
+  {
+    "sha": "f3fc9afa94b6f89172b0304c0faed318b7ce9405",
+    "message": "Merge pull request #88445 from ClickHouse/qbit-transposition-optimisation\n\nAdd `AVX-512VL` to dynamic dispatch and optimise `QBit` [un]transposition",
+    "author": "rienath",
+    "committer": "web-flow",
+    "date": "2025-10-18T09:00:18+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/f3fc9afa94b6f89172b0304c0faed318b7ce9405"
+  },
+  {
+    "sha": "d4629324a3d10a74282be27d1b013ef13ce77ee7",
+    "message": "separate pretty print method in nullable",
+    "author": "FRosner",
+    "committer": "FRosner",
+    "date": "2025-10-18T06:09:04+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/d4629324a3d10a74282be27d1b013ef13ce77ee7"
+  },
+  {
+    "sha": "7c79c2de629e2b6ac3b01b41ba3b98c94846a234",
+    "message": "Update anchors to fix docs build",
+    "author": "Blargian",
+    "committer": "Blargian",
+    "date": "2025-10-18T05:18:23+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/7c79c2de629e2b6ac3b01b41ba3b98c94846a234"
+  },
+  {
+    "sha": "993c29f3b3d6b09565d1924fa35d86d8f4a1f1e8",
+    "message": "Update ulid-functions.md",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-18T05:04:06+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/993c29f3b3d6b09565d1924fa35d86d8f4a1f1e8"
+  },
+  {
+    "sha": "361237387c7c96e418f88feac8c24d0ac97eff8b",
+    "message": "Remove markdown docs for ULID functions in favour of autogenerated docs",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-18T04:53:57+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/361237387c7c96e418f88feac8c24d0ac97eff8b"
+  },
+  {
+    "sha": "5fea5819bd8c1ea3ae924895950759fcea22fd9b",
+    "message": "Remove URL markdown functions in favor of autogenerated docs",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-18T04:44:05+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/5fea5819bd8c1ea3ae924895950759fcea22fd9b"
+  },
+  {
+    "sha": "8a88531768b264d85ce03df7de5db28c30cf35a3",
+    "message": "Fix style",
+    "author": "Blargian",
+    "committer": "Blargian",
+    "date": "2025-10-18T04:39:04+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/8a88531768b264d85ce03df7de5db28c30cf35a3"
+  },
+  {
+    "sha": "849789abc6971af73eba5cafda059858b834a3e6",
+    "message": "Merge branch 'ClickHouse:master' into update_protobuf_examples",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-18T03:33:09+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/849789abc6971af73eba5cafda059858b834a3e6"
+  },
+  {
+    "sha": "10599ffd58eb84e4f6c057b2aea5904c3193ca2b",
+    "message": "Merge branch 'master' into Blargian-patch-23",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-18T03:32:19+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/10599ffd58eb84e4f6c057b2aea5904c3193ca2b"
+  },
+  {
+    "sha": "678836899b090eb95c7183e137ce458a1722a61f",
+    "message": "fix style and update reference files",
+    "author": "Blargian",
+    "committer": "Blargian",
+    "date": "2025-10-18T03:24:39+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/678836899b090eb95c7183e137ce458a1722a61f"
+  },
+  {
+    "sha": "cedadccc10eaceb0dd6236e553f60e4b66a5835b",
+    "message": "Fix style",
+    "author": "Blargian",
+    "committer": "Blargian",
+    "date": "2025-10-18T03:13:15+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/cedadccc10eaceb0dd6236e553f60e4b66a5835b"
+  },
+  {
+    "sha": "9e899051bb4fa8e6313dffd81b7152d311b566fb",
+    "message": "Merge pull request #79530 from cw5121/try_remove_path_node_cache\n\ntry remove partition_path node cache when executing forget partition",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-18T01:43:45+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/9e899051bb4fa8e6313dffd81b7152d311b566fb"
+  },
+  {
+    "sha": "7814319414da900ffb97a6f339c8123d45fa8add",
+    "message": "Merge pull request #74066 from JiaQiTang98/fix-throttling\n\nfix: fix cannot config server level throttling from zookeeper",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-18T01:39:58+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/7814319414da900ffb97a6f339c8123d45fa8add"
+  },
+  {
+    "sha": "d7167d9f57f574707428a98cb38aeb3f71e45c86",
+    "message": "Merge pull request #88611 from ClickHouse/local-integration-flaky-random\n\nCI: Integration tests: parallelize for local run",
+    "author": "Felixoid",
+    "committer": "web-flow",
+    "date": "2025-10-17T23:56:23+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/d7167d9f57f574707428a98cb38aeb3f71e45c86"
+  },
+  {
+    "sha": "c9c7cc6ee112988902f6c3319d2ba1f0925c6850",
+    "message": "Check credentials in the Web UI only on pasting",
+    "author": "alexey-milovidov",
+    "committer": "alexey-milovidov",
+    "date": "2025-10-17T23:41:21+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/c9c7cc6ee112988902f6c3319d2ba1f0925c6850"
+  },
+  {
+    "sha": "c89792d14ca29e4021d018e8b2ce60fedbb5c083",
+    "message": "Merge pull request #88617 from pranavmehta94/pranav/global-in-fix\n\ncleanup temporary table entry from snapshot_detached_tables during table drop",
+    "author": "nickitat",
+    "committer": "web-flow",
+    "date": "2025-10-17T22:03:10+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/c89792d14ca29e4021d018e8b2ce60fedbb5c083"
+  },
+  {
+    "sha": "932e041af8cb91b8ce299ff58c63d8aaebf525fc",
+    "message": "Merge pull request #88678 from ClickHouse/evillique-patch-1\n\nDisable 02122_4letter_words_stress_zookeeper for Shared Catalog",
+    "author": "devcrafter",
+    "committer": "web-flow",
+    "date": "2025-10-17T21:45:45+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/932e041af8cb91b8ce299ff58c63d8aaebf525fc"
+  },
+  {
+    "sha": "1f20d99bab23035e7f0d1c7dd2056b97b588c56b",
+    "message": "Merge branch 'master' into fix-throttling",
+    "author": "alexey-milovidov",
+    "committer": "alexey-milovidov",
+    "date": "2025-10-17T21:11:41+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/1f20d99bab23035e7f0d1c7dd2056b97b588c56b"
+  },
+  {
+    "sha": "459bea06a26d82f4a54124e15c2208fa917a4a25",
+    "message": "Update src/Interpreters/Context.h",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-17T21:09:42+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/459bea06a26d82f4a54124e15c2208fa917a4a25"
+  },
+  {
+    "sha": "d2184cf8ae0fafd5129aa9fe085c9cab0677b28b",
+    "message": "Merge branch 'master' into local-integration-flaky-random",
+    "author": "Felixoid",
+    "committer": "Felixoid",
+    "date": "2025-10-17T20:43:12+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/d2184cf8ae0fafd5129aa9fe085c9cab0677b28b"
+  },
+  {
+    "sha": "8dfa25a31195a9283868e17392695e6aa7d7cace",
+    "message": "update docs further",
+    "author": "FRosner",
+    "committer": "FRosner",
+    "date": "2025-10-17T20:26:35+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/8dfa25a31195a9283868e17392695e6aa7d7cace"
+  },
+  {
+    "sha": "b76482d7ae6984634c81840670cab9a0239becce",
+    "message": "make pretty printing work both for nullable and non-nullable JSON column",
+    "author": "FRosner",
+    "committer": "FRosner",
+    "date": "2025-10-17T20:22:24+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/b76482d7ae6984634c81840670cab9a0239becce"
+  },
+  {
+    "sha": "ac8fed6c8073f783824165e5509e663128035120",
+    "message": "Merge pull request #88726 from ClickHouse/ci_pytest_parser_fix\n\nCI: Pytest parser fix",
+    "author": "maxknv",
+    "committer": "web-flow",
+    "date": "2025-10-17T19:43:30+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/ac8fed6c8073f783824165e5509e663128035120"
+  },
+  {
+    "sha": "303ec5689151defe917b79ac174b01792132f4cb",
+    "message": "Revert \"Fix tests after #86628\"\n\nThis reverts commit e3f9a8c456d737b27d31b0b374fa01ee07c251e4.",
+    "author": "kssenii",
+    "committer": "kssenii",
+    "date": "2025-10-17T19:32:03+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/303ec5689151defe917b79ac174b01792132f4cb"
+  },
+  {
+    "sha": "9c4b22beca501b22ec935e82a9c46ea6e3b18b76",
+    "message": "Revert \"Fix tests\"\n\nThis reverts commit 4fb2a8c525668aa37f04803b90867e4b316a3089.",
+    "author": "kssenii",
+    "committer": "kssenii",
+    "date": "2025-10-17T19:31:47+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/9c4b22beca501b22ec935e82a9c46ea6e3b18b76"
+  },
+  {
+    "sha": "4fb2a8c525668aa37f04803b90867e4b316a3089",
+    "message": "Fix tests",
+    "author": "kssenii",
+    "committer": "kssenii",
+    "date": "2025-10-17T19:27:10+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/4fb2a8c525668aa37f04803b90867e4b316a3089"
+  },
+  {
+    "sha": "daa77cb64c1a84c60dd94de590d7a6ab02f18c35",
+    "message": "fix build and style",
+    "author": "yariks5s",
+    "committer": "web-flow",
+    "date": "2025-10-17T19:21:03+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/daa77cb64c1a84c60dd94de590d7a6ab02f18c35"
+  },
+  {
+    "sha": "167311d58ffcdb71cdeac343d2ba03aeea8e4e9d",
+    "message": "Merge branch 'master' into improve_update_mutations",
+    "author": "alexey-milovidov",
+    "committer": "alexey-milovidov",
+    "date": "2025-10-17T19:15:24+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/167311d58ffcdb71cdeac343d2ba03aeea8e4e9d"
+  },
+  {
+    "sha": "12a8e3d14fcf5a000ebf08b9b2a4a910db968294",
+    "message": "Merge pull request #77012 from sadra-barikbin/patch-1\n\nFix an example table in `JOIN` clause doc",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-17T19:06:47+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/12a8e3d14fcf5a000ebf08b9b2a4a910db968294"
+  },
+  {
+    "sha": "4aa303aa036eaa6c59d6fb1a54f70a32907e2103",
+    "message": "Merge pull request #75992 from ClickHouse/vidmir/columns_in_ci_report\n\nDo not display empty columns in CI report",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-17T19:06:35+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/4aa303aa036eaa6c59d6fb1a54f70a32907e2103"
+  },
+  {
+    "sha": "1d63b79ebc6447c6231cbfae4f69cffe4298ad17",
+    "message": "Merge pull request #88659 from Blargian/remaining_string_search\n\nDocs: add documentation to source for missing `multiSearch*` functions",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-17T18:59:55+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/1d63b79ebc6447c6231cbfae4f69cffe4298ad17"
+  },
+  {
+    "sha": "f1cc20c182469cf2cedacfa64de8f83b94b0d24c",
+    "message": "update reference file",
+    "author": "Blargian",
+    "committer": "Blargian",
+    "date": "2025-10-17T18:59:06+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/f1cc20c182469cf2cedacfa64de8f83b94b0d24c"
+  },
+  {
+    "sha": "09f54aa8077d7b7d88e4d037e1c8b521ec592242",
+    "message": "Merge pull request #75221 from CaptTofu/patg-otel-trace-visualizer-readme\n\nUpdated query of opentelemetry_span_log to use start_time_us (query_s…",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-17T18:49:04+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/09f54aa8077d7b7d88e4d037e1c8b521ec592242"
+  },
+  {
+    "sha": "4f2022538bd7ff0ac5b080163bf55079a3b97fbc",
+    "message": "Merge pull request #88746 from YenchangChan/startup-keeper-onboot\n\nStartup clickhouse-keeper on boot",
+    "author": "thevar1able",
+    "committer": "web-flow",
+    "date": "2025-10-17T18:29:02+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/4f2022538bd7ff0ac5b080163bf55079a3b97fbc"
+  },
+  {
+    "sha": "cb563b42b2aded90df16791e73eda7dd5ee7027a",
+    "message": "fix style",
+    "author": "Blargian",
+    "committer": "Blargian",
+    "date": "2025-10-17T18:21:24+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/cb563b42b2aded90df16791e73eda7dd5ee7027a"
+  },
+  {
+    "sha": "0cb1b9f590b138f3b7215b037c4a3124b8ae0175",
+    "message": "Merge branch 'master' into vidmir/columns_in_ci_report",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-17T18:20:33+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/0cb1b9f590b138f3b7215b037c4a3124b8ae0175"
+  },
+  {
+    "sha": "58f007e320e033b582f90145c9d001f8b4685638",
+    "message": "Update ci/praktika/json.html\n\nCo-authored-by: Sergei Trifonov <sergei@clickhouse.com>",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-17T18:19:00+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/58f007e320e033b582f90145c9d001f8b4685638"
+  },
+  {
+    "sha": "db72d7f38f0be315b173ee27743c7d4643ec626a",
+    "message": "Update ci/praktika/json.html\n\nCo-authored-by: Sergei Trifonov <sergei@clickhouse.com>",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-17T18:18:52+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/db72d7f38f0be315b173ee27743c7d4643ec626a"
+  },
+  {
+    "sha": "d84c776daea5b8c105cf95d1525ce6e3a14ea254",
+    "message": "Add comment\n\nAdded a comment about ZK path limitations for clarity.",
+    "author": "evillique",
+    "committer": "web-flow",
+    "date": "2025-10-17T18:10:49+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/d84c776daea5b8c105cf95d1525ce6e3a14ea254"
+  },
+  {
+    "sha": "d3e0c755af8a48a017ecea7af0ac81433b48d2a3",
+    "message": "Merge branch 'master' into patch-1",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-17T18:08:25+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/d3e0c755af8a48a017ecea7af0ac81433b48d2a3"
+  },
+  {
+    "sha": "e3f9a8c456d737b27d31b0b374fa01ee07c251e4",
+    "message": "Fix tests after #86628",
+    "author": "alexey-milovidov",
+    "committer": "alexey-milovidov",
+    "date": "2025-10-17T17:44:48+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/e3f9a8c456d737b27d31b0b374fa01ee07c251e4"
+  },
+  {
+    "sha": "ee32e68a3ff0ef74245648873cb3fa7651b2d27b",
+    "message": "better logging = fixups",
+    "author": "yariks5s",
+    "committer": "web-flow",
+    "date": "2025-10-17T17:36:01+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/ee32e68a3ff0ef74245648873cb3fa7651b2d27b"
+  },
+  {
+    "sha": "3e1bf49b0b26b34aa578824d24adf4a2857abbd1",
+    "message": "Merge pull request #88567 from leshikus/fix-timeouts-1\n\nCI: Fix terminating a process in a docker",
+    "author": "maxknv",
+    "committer": "web-flow",
+    "date": "2025-10-17T17:31:04+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/3e1bf49b0b26b34aa578824d24adf4a2857abbd1"
+  },
+  {
+    "sha": "3370b3afa425d8bfb55fcb3e6cf035728fc5a76a",
+    "message": "Better implementation of ProfileEvent increment",
+    "author": "yariks5s",
+    "committer": "web-flow",
+    "date": "2025-10-17T17:22:55+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/3370b3afa425d8bfb55fcb3e6cf035728fc5a76a"
+  },
+  {
+    "sha": "d0af5698c0766ce1716666c43cf6a4a2825198e0",
+    "message": "Merge pull request #85737 from Blargian/functions_ml\n\nDocs: move documentation for machine learning functions to source code",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-17T17:22:30+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/d0af5698c0766ce1716666c43cf6a4a2825198e0"
+  },
+  {
+    "sha": "c25cf15bfe9d75d86d451689a16514437574f43e",
+    "message": "Merge branch 'master' into try_remove_path_node_cache",
+    "author": "alexey-milovidov",
+    "committer": "alexey-milovidov",
+    "date": "2025-10-17T17:19:09+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/c25cf15bfe9d75d86d451689a16514437574f43e"
+  },
+  {
+    "sha": "8111a6ffea3485dbde6daded56d86d611adbe2dc",
+    "message": "Merge pull request #88632 from ClickHouse/Blargian-patch-19\n\nDocs: remove markdown docs in favor of system table generated docs for NumericIndexedVector functions",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-17T17:16:49+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/8111a6ffea3485dbde6daded56d86d611adbe2dc"
+  },
+  {
+    "sha": "a478e2bf06fc1bdf0fe00a1812a35efbbd4e9108",
+    "message": "Update source code docs",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-17T17:15:45+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/a478e2bf06fc1bdf0fe00a1812a35efbbd4e9108"
+  },
+  {
+    "sha": "66d8e3dbe4335148897c319e41a3ccc72aeaa828",
+    "message": "assign events to ProfileEvents::end()",
+    "author": "yariks5s",
+    "committer": "web-flow",
+    "date": "2025-10-17T17:11:28+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/66d8e3dbe4335148897c319e41a3ccc72aeaa828"
+  },
+  {
+    "sha": "6e04694417ca84ec8ea30c9d2b9af8ad2e1ceecb",
+    "message": "Remove unused ProfileEvents",
+    "author": "yariks5s",
+    "committer": "web-flow",
+    "date": "2025-10-17T17:07:44+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/6e04694417ca84ec8ea30c9d2b9af8ad2e1ceecb"
+  },
+  {
+    "sha": "9fa380e9caf1a6092f898fbf699d6178daac3393",
+    "message": "Fix docs build",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-17T17:06:52+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/9fa380e9caf1a6092f898fbf699d6178daac3393"
+  },
+  {
+    "sha": "d84188c3586c547c575a9cacc52cfaa5d923d95d",
+    "message": "Merge remote-tracking branch 'origin/fs-cache-fix-having-zero-bytes' into fs-cache-fix-having-zero-bytes",
+    "author": "kssenii",
+    "committer": "kssenii",
+    "date": "2025-10-17T17:05:47+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/d84188c3586c547c575a9cacc52cfaa5d923d95d"
+  },
+  {
+    "sha": "e6219c5d8e2f677c096bb96e126f3ccc2229f80c",
+    "message": "Fix unit tests",
+    "author": "kssenii",
+    "committer": "kssenii",
+    "date": "2025-10-17T17:05:23+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/e6219c5d8e2f677c096bb96e126f3ccc2229f80c"
+  },
+  {
+    "sha": "fbd396e784e5a5a21a5810591bd690497eb120b7",
+    "message": "Merge pull request #88736 from ClickHouse/simple_merge_selector_heuristic_order\n\nChange order of heuristic application in `SimpleMergeSelector`",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-17T16:39:00+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/fbd396e784e5a5a21a5810591bd690497eb120b7"
+  },
+  {
+    "sha": "7dbef641c7bbdad17ec7d057ed0ebb80161d712b",
+    "message": "Merge pull request #88538 from ClickHouse/xdg-base-directories\n\nMove `clickhouse-client` history file to `XDG_STATE_HOME`",
+    "author": "thevar1able",
+    "committer": "web-flow",
+    "date": "2025-10-17T16:28:37+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/7dbef641c7bbdad17ec7d057ed0ebb80161d712b"
+  },
+  {
+    "sha": "91ea5f10df5531b1e0ca99bda2ac1d435328b846",
+    "message": "Merge pull request #88739 from ClickHouse/Blargian-patch-21\n\nDocs: remove out of date tip",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-17T16:21:01+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/91ea5f10df5531b1e0ca99bda2ac1d435328b846"
+  },
+  {
+    "sha": "bca78942634f1bc12a6e3d2974fa50ef310da5df",
+    "message": "Merge pull request #88738 from ClickHouse/Blargian-patch-20\n\nDocs: correct an example",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-17T16:20:51+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/bca78942634f1bc12a6e3d2974fa50ef310da5df"
+  },
+  {
+    "sha": "26828247ce374bae8094e5db97457f9c7e4ecbf4",
+    "message": "format",
+    "author": "Michicosun",
+    "committer": "Michicosun",
+    "date": "2025-10-17T16:07:09+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/26828247ce374bae8094e5db97457f9c7e4ecbf4"
+  },
+  {
+    "sha": "10da19372f6bc72d5fcfcb4ef9f5aaac833a6ce0",
+    "message": "better undo in case of exception",
+    "author": "Michicosun",
+    "committer": "Michicosun",
+    "date": "2025-10-17T15:58:38+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/10da19372f6bc72d5fcfcb4ef9f5aaac833a6ce0"
+  },
+  {
+    "sha": "ac73e8aadd5ed22496418f457e6c8e846b264c45",
+    "message": "Startup clickhouse-keeper on boot",
+    "author": "YenchangChan",
+    "committer": "YenchangChan",
+    "date": "2025-10-17T15:51:30+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/ac73e8aadd5ed22496418f457e6c8e846b264c45"
+  },
+  {
+    "sha": "4ab18707644061231cc4cf9e3d7a36b649f080ca",
+    "message": "better test",
+    "author": "Michicosun",
+    "committer": "Michicosun",
+    "date": "2025-10-17T15:49:59+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/4ab18707644061231cc4cf9e3d7a36b649f080ca"
+  },
+  {
+    "sha": "560a21073d148f92b394afab026935ef874110ee",
+    "message": "Merge pull request #88341 from ClickHouse/disable_catalogs_in_system_tables\n\nDisable catalogs in system tables",
+    "author": "alesapin",
+    "committer": "web-flow",
+    "date": "2025-10-17T15:49:02+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/560a21073d148f92b394afab026935ef874110ee"
+  },
+  {
+    "sha": "f01e7d14d5e7733ddb8322ab984e9bde9002cc53",
+    "message": "Merge pull request #88680 from ClickHouse/Blargian-patch-17\n\nDocs: remove markdown docs for Tuple functions in favor of autogen docs",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-17T15:47:21+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/f01e7d14d5e7733ddb8322ab984e9bde9002cc53"
+  },
+  {
+    "sha": "85b4ca35c0fa9e4fd5e589801ff20aed67cbfe96",
+    "message": "add unit test",
+    "author": "Michicosun",
+    "committer": "Michicosun",
+    "date": "2025-10-17T15:43:09+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/85b4ca35c0fa9e4fd5e589801ff20aed67cbfe96"
+  },
+  {
+    "sha": "a0224965fac32a27e226d7e88055c4e2396e3646",
+    "message": "suppress redundant prints",
+    "author": "maxknv",
+    "committer": "maxknv",
+    "date": "2025-10-17T15:19:32+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/a0224965fac32a27e226d7e88055c4e2396e3646"
+  },
+  {
+    "sha": "334d8d58a4205f452c3e08115eacabf06bdfcb9f",
+    "message": "update praktika pytest parser to detect syntax errors",
+    "author": "maxknv",
+    "committer": "maxknv",
+    "date": "2025-10-17T15:19:14+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/334d8d58a4205f452c3e08115eacabf06bdfcb9f"
+  },
+  {
+    "sha": "196fef283c7ccff0af2e87b75c67970293762ea0",
+    "message": "start flaky check only on changes in test modules",
+    "author": "maxknv",
+    "committer": "maxknv",
+    "date": "2025-10-17T15:18:08+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/196fef283c7ccff0af2e87b75c67970293762ea0"
+  },
+  {
+    "sha": "58cde6f825d902a29af3e05804831dfe9ef099e7",
+    "message": "Merge pull request #88683 from ClickHouse/divanik/move_template_RPNBuilder_definition_to_cpp\n\nMove RPNBuilder implementation to cpp file",
+    "author": "divanik",
+    "committer": "web-flow",
+    "date": "2025-10-17T14:55:32+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/58cde6f825d902a29af3e05804831dfe9ef099e7"
+  },
+  {
+    "sha": "d0013c3e514cfcf85660bb80b74415e62210e4ec",
+    "message": "Update src/IO/ReadBufferFromS3.cpp\n\nCo-authored-by: Antonio Andelic <antonio2368@users.noreply.github.com>",
+    "author": "kssenii",
+    "committer": "web-flow",
+    "date": "2025-10-17T14:54:07+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/d0013c3e514cfcf85660bb80b74415e62210e4ec"
+  },
+  {
+    "sha": "f65170577ce5870fe4b02853bab9f1496eba4f9c",
+    "message": "Merge pull request #88454 from scanhex12/read_in_order_iceberg\n\nRead in order optimization for iceberg",
+    "author": "scanhex12",
+    "committer": "web-flow",
+    "date": "2025-10-17T14:53:46+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/f65170577ce5870fe4b02853bab9f1496eba4f9c"
+  },
+  {
+    "sha": "03273e2b54ec7a1013513d7173d36a96258ecc59",
+    "message": "Merge branch 'master' into remaining_string_search",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-17T14:52:23+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/03273e2b54ec7a1013513d7173d36a96258ecc59"
+  },
+  {
+    "sha": "2a29c252b96b3a0054ad963cec0424344cd86393",
+    "message": "Minor improvements",
+    "author": "Blargian",
+    "committer": "Blargian",
+    "date": "2025-10-17T14:46:15+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/2a29c252b96b3a0054ad963cec0424344cd86393"
+  },
+  {
+    "sha": "47c15c5aed1a9b18dc3f51a0a6d79e8787d2052e",
+    "message": "Use array_size instead of string_size for array 2.0",
+    "author": "rienath",
+    "committer": "rienath",
+    "date": "2025-10-17T14:43:49+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/47c15c5aed1a9b18dc3f51a0a6d79e8787d2052e"
+  },
+  {
+    "sha": "2ca1c1a3e8ddf1f0fb85351bd6c872ddb4c5a1dc",
+    "message": "fix build",
+    "author": "Michicosun",
+    "committer": "Michicosun",
+    "date": "2025-10-17T14:43:23+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/2ca1c1a3e8ddf1f0fb85351bd6c872ddb4c5a1dc"
+  },
+  {
+    "sha": "f30713553803968f84cbbdf612569ded446dac76",
+    "message": "Merge branch 'qbit-transposition-optimisation' of github.com:ClickHouse/ClickHouse into qbit-transposition-optimisation",
+    "author": "rienath",
+    "committer": "rienath",
+    "date": "2025-10-17T14:42:23+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/f30713553803968f84cbbdf612569ded446dac76"
+  },
+  {
+    "sha": "f7e7b7a6fafd7358b46f69a824e36563cc2e8c7d",
+    "message": "Swap problematic hex for build with UTF-8 chars",
+    "author": "Blargian",
+    "committer": "Blargian",
+    "date": "2025-10-17T14:41:43+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/f7e7b7a6fafd7358b46f69a824e36563cc2e8c7d"
+  },
+  {
+    "sha": "be72a5a99ebad43a7f1c9efcf8d229a820c1d030",
+    "message": "Optimise loop",
+    "author": "rienath",
+    "committer": "rienath",
+    "date": "2025-10-17T14:36:34+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/be72a5a99ebad43a7f1c9efcf8d229a820c1d030"
+  },
+  {
+    "sha": "566b631773ab7df2863c2257fac302c416651b9b",
+    "message": "Use array_size instead of string_size for array\n\nCo-authored-by: Pavel Kruglov <48961922+Avogar@users.noreply.github.com>",
+    "author": "rienath",
+    "committer": "web-flow",
+    "date": "2025-10-17T14:20:58+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/566b631773ab7df2863c2257fac302c416651b9b"
+  },
+  {
+    "sha": "29d657451fe4dc1778163769e422586bac8068bb",
+    "message": "Merge remote-tracking branch 'upstream/master' into HEAD",
+    "author": "CurtizJ",
+    "committer": "CurtizJ",
+    "date": "2025-10-17T14:20:26+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/29d657451fe4dc1778163769e422586bac8068bb"
+  },
+  {
+    "sha": "78783c2facbccdab108f9cf6525de2c778d2783e",
+    "message": "Add test",
+    "author": "antonio2368",
+    "committer": "antonio2368",
+    "date": "2025-10-17T11:43:13+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/78783c2facbccdab108f9cf6525de2c778d2783e"
+  },
+  {
+    "sha": "1578417275d36d445e114fd88ca099d9edb8848e",
+    "message": "Merge branch 'master' into update_protobuf_examples",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-17T13:31:20+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/1578417275d36d445e114fd88ca099d9edb8848e"
+  },
+  {
+    "sha": "5090c6f47431cfe5ac2fd9713f6924b48b1b015b",
+    "message": "Nth attempt to fix having zero bytes error",
+    "author": "kssenii",
+    "committer": "kssenii",
+    "date": "2025-10-17T13:19:29+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/5090c6f47431cfe5ac2fd9713f6924b48b1b015b"
+  },
+  {
+    "sha": "f60587ca287af7df4dbd70e2202e0bb51926fa5f",
+    "message": "CLickHouse -> ClickHouse",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-17T13:20:59+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/f60587ca287af7df4dbd70e2202e0bb51926fa5f"
+  },
+  {
+    "sha": "6901bc81787f3899f11e541ce38a3929e69e159b",
+    "message": "Escape string literals causing build failure",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-17T13:17:08+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/6901bc81787f3899f11e541ce38a3929e69e159b"
+  },
+  {
+    "sha": "7ee408e15d5d429d0fc5520d55d881798aee22c7",
+    "message": "Remove out of date tip",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-17T13:06:12+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/7ee408e15d5d429d0fc5520d55d881798aee22c7"
+  },
+  {
+    "sha": "e05986dbe156a10c29bf0f6d31a87902e2777c7c",
+    "message": "correct example",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-17T13:02:40+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/e05986dbe156a10c29bf0f6d31a87902e2777c7c"
+  },
+  {
+    "sha": "dbe05d0197272785e38620316db37d282e39747d",
+    "message": "test",
+    "author": "yariks5s",
+    "committer": "web-flow",
+    "date": "2025-10-17T13:00:32+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/dbe05d0197272785e38620316db37d282e39747d"
+  },
+  {
+    "sha": "233d8021b9ea01ee9ec480a30abcf665f5835a3c",
+    "message": "Split profileEvents for each executor",
+    "author": "yariks5s",
+    "committer": "web-flow",
+    "date": "2025-10-17T12:59:59+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/233d8021b9ea01ee9ec480a30abcf665f5835a3c"
+  },
+  {
+    "sha": "fadddb6de7715803d52c3a41e8a672d9873c5410",
+    "message": "Merge branch 'master' into plain_remove_recursive",
+    "author": "Michicosun",
+    "committer": "Michicosun",
+    "date": "2025-10-17T12:55:03+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/fadddb6de7715803d52c3a41e8a672d9873c5410"
+  },
+  {
+    "sha": "aa0754437a32f93494ff5cfed2670e89dda2d8bf",
+    "message": "Merge pull request #88588 from jmaicher/fix/86629/view_with_s3_cluster_and_sql_security_definer\n\nFix SQL SECURITY DEFINER with *cluster functions",
+    "author": "vitlibar",
+    "committer": "web-flow",
+    "date": "2025-10-17T12:51:55+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/aa0754437a32f93494ff5cfed2670e89dda2d8bf"
+  },
+  {
+    "sha": "ce996746e152114c7268b0efbacb60aa9c8fb71a",
+    "message": "Change R-strings to ordinary strings",
+    "author": "Blargian",
+    "committer": "Blargian",
+    "date": "2025-10-17T12:51:12+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/ce996746e152114c7268b0efbacb60aa9c8fb71a"
+  },
+  {
+    "sha": "45157e3ee724254318150263b03c6147c97755bb",
+    "message": "Merge pull request #88585 from Algunenano/no_symbols\n\nIntroduce an option to disable all debug symbols",
+    "author": "Algunenano",
+    "committer": "web-flow",
+    "date": "2025-10-17T12:47:29+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/45157e3ee724254318150263b03c6147c97755bb"
+  },
+  {
+    "sha": "576d27cd5f959075a28af7ed055e0a48146b7694",
+    "message": "Source code docs updates",
+    "author": "Blargian",
+    "committer": "Blargian",
+    "date": "2025-10-17T12:45:18+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/576d27cd5f959075a28af7ed055e0a48146b7694"
+  },
+  {
+    "sha": "9e38957672882b6319968cd3b284550e69655e78",
+    "message": "Merge pull request #88721 from ClickHouse/Blargian-patch-21\n\nDocs: delete time-series-analysis category in favor of time-series category",
+    "author": "rschu1ze",
+    "committer": "web-flow",
+    "date": "2025-10-17T12:45:02+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/9e38957672882b6319968cd3b284550e69655e78"
+  },
+  {
+    "sha": "9a97e507d6fd92c18fb21de184670c2f96ced6e7",
+    "message": "Merge pull request #88513 from ClickHouse/keeper-node-acl-remove\n\nKeeper improvement: add config for checking node ACL on removal",
+    "author": "antonio2368",
+    "committer": "web-flow",
+    "date": "2025-10-17T12:42:38+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/9a97e507d6fd92c18fb21de184670c2f96ced6e7"
+  },
+  {
+    "sha": "5034f9d7acc05a1ce94a8e6270ca391002801dab",
+    "message": "Merge pull request #88679 from ClickHouse/glarionov-add-overload-to-hasAllAnyTokens-functions\n\nAdd overload to hasAny/hasAllTokens to accept a string input",
+    "author": "rschu1ze",
+    "committer": "web-flow",
+    "date": "2025-10-17T12:36:17+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/5034f9d7acc05a1ce94a8e6270ca391002801dab"
+  },
+  {
+    "sha": "da5cabe18f645c08a5a061060c4540136c3b31db",
+    "message": "Fix style in a comment",
+    "author": "divanik",
+    "committer": "divanik",
+    "date": "2025-10-17T12:18:09+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/da5cabe18f645c08a5a061060c4540136c3b31db"
+  },
+  {
+    "sha": "109fc6fca4b8aca1969bbfa378fb438cfffc6793",
+    "message": "Merge remote-tracking branch 'principal/master' into Fix_87887",
+    "author": "Ergus",
+    "committer": "Ergus",
+    "date": "2025-10-17T12:13:53+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/109fc6fca4b8aca1969bbfa378fb438cfffc6793"
+  },
+  {
+    "sha": "ca887146e504fca80706423a6757e9239a9c3985",
+    "message": "Remove full stop from example header",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-17T12:05:05+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/ca887146e504fca80706423a6757e9239a9c3985"
+  },
+  {
+    "sha": "0dbd3a6b547dcf7a093478e1eecb790c588fbb91",
+    "message": "Incorporate review feedback",
+    "author": "Blargian",
+    "committer": "Blargian",
+    "date": "2025-10-17T12:03:27+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/0dbd3a6b547dcf7a093478e1eecb790c588fbb91"
+  },
+  {
+    "sha": "c5bb9fde5f1c2f627c5ff4d06a274df7062d450e",
+    "message": "Remove time-series analysis from index (all functions now in time-series page)",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-17T11:56:00+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/c5bb9fde5f1c2f627c5ff4d06a274df7062d450e"
+  },
+  {
+    "sha": "ba31062cb7fa16a22af4854b55d89e0eea123be0",
+    "message": "Merge pull request #88673 from ClickHouse/Blargian-patch-22\n\nDocs: correct an anchor link (minor)",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-17T11:49:27+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/ba31062cb7fa16a22af4854b55d89e0eea123be0"
+  },
+  {
+    "sha": "09b78b0add59c5a48d753fe9e9e32584598ca4ac",
+    "message": "Merge pull request #81838 from Blargian/dictionary_functions_part1\n\nDocs: move documentation for dictionary functions into source",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-17T11:44:40+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/09b78b0add59c5a48d753fe9e9e32584598ca4ac"
+  },
+  {
+    "sha": "41835e43da2e0d0d060af59309d9971e8e7ba99a",
+    "message": "Merge pull request #88636 from ClickHouse/Blargian-patch-20\n\nDocs: remove markdown docs for \"other\" functions in favor of docs generated from system tables",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-17T11:38:55+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/41835e43da2e0d0d060af59309d9971e8e7ba99a"
+  },
+  {
+    "sha": "82f1d403001a10cefed68bba03c27c947192ca6e",
+    "message": "change order of heuristic application",
+    "author": "Michicosun",
+    "committer": "Michicosun",
+    "date": "2025-10-17T11:35:30+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/82f1d403001a10cefed68bba03c27c947192ca6e"
+  },
+  {
+    "sha": "d7477fdedff7feceedd5e4224be1251ac62e5a84",
+    "message": "Add version and reformat source code docs",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-17T11:33:42+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/d7477fdedff7feceedd5e4224be1251ac62e5a84"
+  },
+  {
+    "sha": "2392a94b7c89a7f5326a1ee9b351e7f58f799b7b",
+    "message": "Merge branch 'master' into pranav/global-in-fix",
+    "author": "nickitat",
+    "committer": "web-flow",
+    "date": "2025-10-17T11:32:59+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/2392a94b7c89a7f5326a1ee9b351e7f58f799b7b"
+  },
+  {
+    "sha": "4076cdc666fa7a954da7502a5d73716066919efd",
+    "message": "Update source code docs with versions",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-17T11:29:05+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/4076cdc666fa7a954da7502a5d73716066919efd"
+  },
+  {
+    "sha": "d5317326e060f30403d54aa3307c4dbb4b81e53e",
+    "message": "Merge pull request #88646 from azat/tests/test_backup_restore_s3\n\ntests: fix test_backup_restore_s3 flakiness",
+    "author": "azat",
+    "committer": "web-flow",
+    "date": "2025-10-17T11:28:01+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/d5317326e060f30403d54aa3307c4dbb4b81e53e"
+  },
+  {
+    "sha": "e2b78d60f508b890b4e05a88da74d7eb4d6c4ac2",
+    "message": "Small enhacements",
+    "author": "divanik",
+    "committer": "divanik",
+    "date": "2025-10-17T11:22:59+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/e2b78d60f508b890b4e05a88da74d7eb4d6c4ac2"
+  },
+  {
+    "sha": "e64732748893f1d70fad24559416cdae5e080619",
+    "message": "Merge pull request #88609 from ClickHouse/no-logical-error\n\nStatistics: Don't throw LOGICAL_ERROR where not appropriate",
+    "author": "rschu1ze",
+    "committer": "web-flow",
+    "date": "2025-10-17T11:20:42+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/e64732748893f1d70fad24559416cdae5e080619"
+  },
+  {
+    "sha": "c8453379e2703524c857b28166cc1804f08a1c2e",
+    "message": "add null values",
+    "author": "FRosner",
+    "committer": "FRosner",
+    "date": "2025-10-17T11:18:11+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/c8453379e2703524c857b28166cc1804f08a1c2e"
+  },
+  {
+    "sha": "752d501cfbf56c5c4c8a546c4ea343636a32bc93",
+    "message": "incorporate review feedback",
+    "author": "Blargian",
+    "committer": "Blargian",
+    "date": "2025-10-17T11:15:40+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/752d501cfbf56c5c4c8a546c4ea343636a32bc93"
+  },
+  {
+    "sha": "d9913281c5812a4d16755d906cc25afa0bf368d6",
+    "message": "A bit more consistency and tiny changes",
+    "author": "divanik",
+    "committer": "divanik",
+    "date": "2025-10-17T11:14:07+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/d9913281c5812a4d16755d906cc25afa0bf368d6"
+  },
+  {
+    "sha": "26cb6450859e58f8fbe70cc27f9e44df85489df3",
+    "message": "fix test",
+    "author": "FRosner",
+    "committer": "FRosner",
+    "date": "2025-10-17T11:05:18+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/26cb6450859e58f8fbe70cc27f9e44df85489df3"
+  },
+  {
+    "sha": "3fd967135551d5bccb5bd3c687358bd31dbb9b48",
+    "message": "Fix review comments",
+    "author": "leshikus",
+    "committer": "leshikus",
+    "date": "2025-10-17T11:03:55+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/3fd967135551d5bccb5bd3c687358bd31dbb9b48"
+  },
+  {
+    "sha": "8c8475033328766db851a78970cb6e4c690d2377",
+    "message": "Fix append to system.zookeeper_connection_log",
+    "author": "antonio2368",
+    "committer": "antonio2368",
+    "date": "2025-10-17T11:02:40+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/8c8475033328766db851a78970cb6e4c690d2377"
+  },
+  {
+    "sha": "9cfe2df92d1e6d46425e7470498084b536a49b58",
+    "message": "Apply suggestions from code review",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-17T10:56:51+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/9cfe2df92d1e6d46425e7470498084b536a49b58"
+  },
+  {
+    "sha": "711daf8b8bb85d9d29bd4ca51a8392b9698e851e",
+    "message": "Update source docs for URL functions",
+    "author": "Blargian",
+    "committer": "Blargian",
+    "date": "2025-10-17T10:32:00+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/711daf8b8bb85d9d29bd4ca51a8392b9698e851e"
+  },
+  {
+    "sha": "608fab7036a83c7ca535e325aec5c00cfe0beb3b",
+    "message": "Cosmetics",
+    "author": "rschu1ze",
+    "committer": "rschu1ze",
+    "date": "2025-10-17T09:54:49+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/608fab7036a83c7ca535e325aec5c00cfe0beb3b"
+  },
+  {
+    "sha": "c9afb5af438d20df48b6f44ffc03e723486c49e4",
+    "message": "Fix style check",
+    "author": "divanik",
+    "committer": "divanik",
+    "date": "2025-10-17T10:09:27+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/c9afb5af438d20df48b6f44ffc03e723486c49e4"
+  },
+  {
+    "sha": "b45b02d7d44ba575ad03702e8ebf1d0795b835d3",
+    "message": "Merge pull request #88668 from ClickHouse/wrap-PooledConnection-dtor\n\nwrap `~PooledConnection` in try-catch",
+    "author": "mstetsyuk",
+    "committer": "web-flow",
+    "date": "2025-10-17T09:54:10+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/b45b02d7d44ba575ad03702e8ebf1d0795b835d3"
+  },
+  {
+    "sha": "f510edc9510f08005456fc0e7fd72da1205277e5",
+    "message": "Fix clang-tidy",
+    "author": "rschu1ze",
+    "committer": "rschu1ze",
+    "date": "2025-10-17T09:44:44+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/f510edc9510f08005456fc0e7fd72da1205277e5"
+  },
+  {
+    "sha": "b329f1f0a0c97f416f49f78f1bc40d38320f8f29",
+    "message": "Minor docs update",
+    "author": "rschu1ze",
+    "committer": "rschu1ze",
+    "date": "2025-10-17T09:40:54+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/b329f1f0a0c97f416f49f78f1bc40d38320f8f29"
+  },
+  {
+    "sha": "d9dfd0dae40e3b52f259161b9f0ba1c34cb96261",
+    "message": "Merge remote-tracking branch 'ClickHouse/master' into glarionov-add-overload-to-hasAllAnyTokens-functions",
+    "author": "rschu1ze",
+    "committer": "rschu1ze",
+    "date": "2025-10-17T09:37:46+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/d9dfd0dae40e3b52f259161b9f0ba1c34cb96261"
+  },
+  {
+    "sha": "11e106e35d6ff0ecd8e2334de60e376716a7a358",
+    "message": "delete time-series-analysis category in favor of time-series category",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-17T09:37:44+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/11e106e35d6ff0ecd8e2334de60e376716a7a358"
+  },
+  {
+    "sha": "b73b46862a4559d6732898abf62b8a27f99fe4fe",
+    "message": "Merge remote-tracking branch 'ClickHouse/master' into no-logical-error",
+    "author": "rschu1ze",
+    "committer": "rschu1ze",
+    "date": "2025-10-17T09:27:32+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/b73b46862a4559d6732898abf62b8a27f99fe4fe"
+  },
+  {
+    "sha": "80ddc89f1d0d2f6a4bec4c0539e4dbe0a38a2e66",
+    "message": "Merge pull request #88709 from ClickHouse/Blargian-patch-21\n\nDocs: remove random number markdown docs in favor of autogenerated docs from system tables",
+    "author": "rschu1ze",
+    "committer": "web-flow",
+    "date": "2025-10-17T09:25:03+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/80ddc89f1d0d2f6a4bec4c0539e4dbe0a38a2e66"
+  },
+  {
+    "sha": "a1fde5eda7e838fe2a4349ddb1fb3f1bfb5f7c2e",
+    "message": "update anchors",
+    "author": "Blargian",
+    "committer": "Blargian",
+    "date": "2025-10-17T09:17:04+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/a1fde5eda7e838fe2a4349ddb1fb3f1bfb5f7c2e"
+  },
+  {
+    "sha": "ba1100ac33e464278e2f1c87a15a7b5b290ca1af",
+    "message": "style",
+    "author": "scanhex12",
+    "committer": "scanhex12",
+    "date": "2025-10-17T08:58:41+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/ba1100ac33e464278e2f1c87a15a7b5b290ca1af"
+  },
+  {
+    "sha": "7175f76d05de6280f900d977d515406ae46b5fe6",
+    "message": "Fix after merge",
+    "author": "vdimir",
+    "committer": "web-flow",
+    "date": "2025-10-17T08:57:38+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/7175f76d05de6280f900d977d515406ae46b5fe6"
+  },
+  {
+    "sha": "42993af915b4564a102db103f70d6a83a824f3a0",
+    "message": "Merge branch 'master' into vdimir/grace_hash_plus",
+    "author": "vdimir",
+    "committer": "web-flow",
+    "date": "2025-10-17T08:57:10+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/42993af915b4564a102db103f70d6a83a824f3a0"
+  },
+  {
+    "sha": "a98c8538921ae71783f0ea34b7341eb0ae2e3ce8",
+    "message": "Merge branch 'master' into vdimir/joined_block_split_single_row_bytes",
+    "author": "vdimir",
+    "committer": "web-flow",
+    "date": "2025-10-17T08:56:31+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/a98c8538921ae71783f0ea34b7341eb0ae2e3ce8"
+  },
+  {
+    "sha": "b7d7b8e052784518f265a68753198e6b6c382eab",
+    "message": "better",
+    "author": "scanhex12",
+    "committer": "scanhex12",
+    "date": "2025-10-17T08:52:51+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/b7d7b8e052784518f265a68753198e6b6c382eab"
+  },
+  {
+    "sha": "7128cd4a5d4d9d45a3e25d6b01156903242cee07",
+    "message": "better",
+    "author": "scanhex12",
+    "committer": "scanhex12",
+    "date": "2025-10-17T08:48:39+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/7128cd4a5d4d9d45a3e25d6b01156903242cee07"
+  },
+  {
+    "sha": "5e625183a3fe896516533b27f3b8745a13ae59bb",
+    "message": "Fix hostname",
+    "author": "antonio2368",
+    "committer": "antonio2368",
+    "date": "2025-10-17T08:09:25+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/5e625183a3fe896516533b27f3b8745a13ae59bb"
+  },
+  {
+    "sha": "8ad62897b1fc80380f40b45f4119a9c73f2baa25",
+    "message": "Merge pull request #88605 from azat/prewhere-const-shrink-fix\n\nFix potential crash caused by concurrent mutation of underlying const PREWHERE columns",
+    "author": "azat",
+    "committer": "web-flow",
+    "date": "2025-10-17T07:33:30+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/8ad62897b1fc80380f40b45f4119a9c73f2baa25"
+  },
+  {
+    "sha": "082ee798baf207b0069629df0f6281a29179781b",
+    "message": "tests: fix test_backup_restore_s3 flakiness\n\nPreviously upload_directory() uploads the whole database folder, and\nsome tables may merge some parts (i.e. *_log).",
+    "author": "azat",
+    "committer": "azat",
+    "date": "2025-10-16T11:05:06+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/082ee798baf207b0069629df0f6281a29179781b"
+  },
+  {
+    "sha": "cb6620d1183ba6a961d62fa103d6df9cbc649a06",
+    "message": "Remove markdown docs in favor of autogenerated docs from system tables",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-17T07:21:56+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/cb6620d1183ba6a961d62fa103d6df9cbc649a06"
+  },
+  {
+    "sha": "d478d6f39854d818b8250d0114381353fb878726",
+    "message": "Merge pull request #82221 from Blargian/region_functions\n\nDocs: move embedded dictionary functions documentation into source code",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-17T07:10:13+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/d478d6f39854d818b8250d0114381353fb878726"
+  },
+  {
+    "sha": "460d5540205cfe12d8f7df25bc877a2b1a53d6f4",
+    "message": "Merge branch 'master' of https://github.com/ClickHouse/ClickHouse into Blargian-patch-22",
+    "author": "Blargian",
+    "committer": "Blargian",
+    "date": "2025-10-17T07:06:39+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/460d5540205cfe12d8f7df25bc877a2b1a53d6f4"
+  },
+  {
+    "sha": "75eb477c28d9c9d915c8a88eef8f7bd317c4f501",
+    "message": "Merge branch 'master' of https://github.com/ClickHouse/ClickHouse into Blargian-patch-20",
+    "author": "Blargian",
+    "committer": "Blargian",
+    "date": "2025-10-17T07:05:50+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/75eb477c28d9c9d915c8a88eef8f7bd317c4f501"
+  },
+  {
+    "sha": "8416c212ca45dd184aec63c384180ca36a2eaed0",
+    "message": "Merge branch 'master' into update_protobuf_examples",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-17T07:04:15+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/8416c212ca45dd184aec63c384180ca36a2eaed0"
+  },
+  {
+    "sha": "8b984f9293b046911db560e572e2db03929d0a55",
+    "message": "resolve merge conflict issue",
+    "author": "Blargian",
+    "committer": "Blargian",
+    "date": "2025-10-17T07:03:24+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/8b984f9293b046911db560e572e2db03929d0a55"
+  },
+  {
+    "sha": "498afe876d145556b824dfd060bb45be7184a64e",
+    "message": "Merge pull request #88574 from ClickHouse/Avogar-patch-8\n\nMake a note about JSON keys with nulls in the docs",
+    "author": "Avogar",
+    "committer": "web-flow",
+    "date": "2025-10-17T07:01:13+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/498afe876d145556b824dfd060bb45be7184a64e"
+  },
+  {
+    "sha": "ba71b5d64f63f39052f14a3f0ff28badbd0ad249",
+    "message": "Merge master into branch",
+    "author": "Blargian",
+    "committer": "Blargian",
+    "date": "2025-10-17T06:56:04+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/ba71b5d64f63f39052f14a3f0ff28badbd0ad249"
+  },
+  {
+    "sha": "0df09291fd6e7dc2cb1c8e0a1a69a41ff456d59b",
+    "message": "Move dictionary functions to source",
+    "author": "Blargian",
+    "committer": "Blargian",
+    "date": "2025-10-17T06:42:37+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/0df09291fd6e7dc2cb1c8e0a1a69a41ff456d59b"
+  },
+  {
+    "sha": "c48a53d5e960e612395730129701cdd993c5872a",
+    "message": "remove cloud not supported badge",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-17T06:34:50+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/c48a53d5e960e612395730129701cdd993c5872a"
+  },
+  {
+    "sha": "6a8a5a32c09385be6a1d588a3ab0650ad44f800c",
+    "message": "Merge pull request #88667 from ClickHouse/Blargian-patch-21\n\nDocs: correction to source code docs categories",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-17T06:32:49+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/6a8a5a32c09385be6a1d588a3ab0650ad44f800c"
+  },
+  {
+    "sha": "0ac19049e41206322b9d5333dc6b7b61ec3458ee",
+    "message": "Merge pull request #86023 from Blargian/map-functions\n\nDocs: move documentation for map functions into source",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-17T06:32:03+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/0ac19049e41206322b9d5333dc6b7b61ec3458ee"
+  },
+  {
+    "sha": "b4ef5d437504c4eaa1069144ae9411813f621916",
+    "message": "Merge pull request #88701 from ClickHouse/fix-backup-tests-race\n\nReuse cluster_conf in backup_restore_on_cluster",
+    "author": "Felixoid",
+    "committer": "web-flow",
+    "date": "2025-10-17T05:56:03+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/b4ef5d437504c4eaa1069144ae9411813f621916"
+  },
+  {
+    "sha": "7ad07243d5cc7f47b9331ff367c23213cf65be8b",
+    "message": "Merge pull request #78959 from M1eyu2018/master\n\nUpdate libhdfs3 to support ec in pread",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-17T03:14:53+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/7ad07243d5cc7f47b9331ff367c23213cf65be8b"
+  },
+  {
+    "sha": "ed63861b69ecdf23b7bdba3274a22477caa8717e",
+    "message": "Update StorageReplicatedMergeTree.cpp",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-17T03:09:54+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/ed63861b69ecdf23b7bdba3274a22477caa8717e"
+  },
+  {
+    "sha": "9bd887bb12d5c9e00ab1501e44334d7b198f7ff5",
+    "message": "Merge pull request #88705 from ClickHouse/imp-ci-libfuzzer\n\nCI libfuzzer: increase fuzzers' run time to 60 minutes",
+    "author": "yakov-olkhovskiy",
+    "committer": "web-flow",
+    "date": "2025-10-17T02:52:51+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/9bd887bb12d5c9e00ab1501e44334d7b198f7ff5"
+  },
+  {
+    "sha": "89f14ef3a7d461ff61bb2d35d65daad28df30ade",
+    "message": "Update tests/queries/0_stateless/3457_query_cache_log_comment.sql",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-17T02:52:09+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/89f14ef3a7d461ff61bb2d35d65daad28df30ade"
+  },
+  {
+    "sha": "447d43bb1885a021586045333824f5d3bf0df5c9",
+    "message": "Merge pull request #88663 from azat/tests/test_trace_log_memory_context\n\ntests: fix test_trace_log_memory_context flakiness",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-17T02:39:02+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/447d43bb1885a021586045333824f5d3bf0df5c9"
+  },
+  {
+    "sha": "3ee87ee5cd48ed59ba9db8c8f4420a2c403c7a97",
+    "message": "Merge pull request #82005 from orloffv/patch-6\n\nAdd SYNC/ASYNC options to command summary in backup docs",
+    "author": "PedroTadim",
+    "committer": "web-flow",
+    "date": "2025-10-17T02:17:57+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/3ee87ee5cd48ed59ba9db8c8f4420a2c403c7a97"
+  },
+  {
+    "sha": "d5d66f077e4e6edd8f11aaf727f466d3cf74b36c",
+    "message": "Merge pull request #82348 from qgeffard/master\n\nFix path detection for shard metadata",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-17T02:30:11+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/d5d66f077e4e6edd8f11aaf727f466d3cf74b36c"
+  },
+  {
+    "sha": "ab3d1613de9afc60469c10b01bd792ade5376623",
+    "message": "Update docs/en/sql-reference/data-types/newjson.md",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-17T01:59:58+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/ab3d1613de9afc60469c10b01bd792ade5376623"
+  },
+  {
+    "sha": "d8dca62888ed496edd11a02f6a0de69238f944dc",
+    "message": "Update docs/en/sql-reference/data-types/newjson.md",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-17T01:59:35+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/d8dca62888ed496edd11a02f6a0de69238f944dc"
+  },
+  {
+    "sha": "566b780a5ab581c50fd069e06783f1fe8c58b404",
+    "message": "Merge branch 'master' into map-functions",
+    "author": "alexey-milovidov",
+    "committer": "alexey-milovidov",
+    "date": "2025-10-17T01:55:08+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/566b780a5ab581c50fd069e06783f1fe8c58b404"
+  },
+  {
+    "sha": "fd81ce4920354d3c42deffc68461f8d3fef872b4",
+    "message": "Update AggregateFunctionFactory.h",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-17T01:52:31+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/fd81ce4920354d3c42deffc68461f8d3fef872b4"
+  },
+  {
+    "sha": "5ff195fff7b404cf986a53cbc7fb9a5c2c8a2b2b",
+    "message": "Update AggregateFunctionFactory.h",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-17T01:52:16+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/5ff195fff7b404cf986a53cbc7fb9a5c2c8a2b2b"
+  },
+  {
+    "sha": "5563ec288f86cbcb61042dfcb76b531bd78c3b4b",
+    "message": "Merge pull request #83249 from flozdra/master\n\ndocs: correct S3 backup logic between disks",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-17T01:50:21+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/5563ec288f86cbcb61042dfcb76b531bd78c3b4b"
+  },
+  {
+    "sha": "40fcabaab66bd9ce516bc6e7c0f6676aad21d24b",
+    "message": "Merge branch 'master' into region_functions",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-17T01:48:30+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/40fcabaab66bd9ce516bc6e7c0f6676aad21d24b"
+  },
+  {
+    "sha": "c2ac84d4f60de248abac8a5a5be9f1eea3fa72ec",
+    "message": "Update FunctionsEmbeddedDictionaries.cpp",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-17T01:47:52+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/c2ac84d4f60de248abac8a5a5be9f1eea3fa72ec"
+  },
+  {
+    "sha": "43bfcac374226300f481f6f5d09e16ef8d084202",
+    "message": "Merge pull request #82286 from Blargian/functions_h3_pt4\n\nDocs: move H3 function documentation to source. (4)",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-17T01:45:52+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/43bfcac374226300f481f6f5d09e16ef8d084202"
+  },
+  {
+    "sha": "b3147560c8fb0e4cf946d4067a1f903d4f201109",
+    "message": "Merge pull request #82275 from Blargian/functions_h3_pt3\n\nDocs: move documentation for H3 functions into source code (3)",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-17T01:44:24+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/b3147560c8fb0e4cf946d4067a1f903d4f201109"
+  },
+  {
+    "sha": "2af2ba6f16a5da33a4c26ab24b5b11fa734a3109",
+    "message": "Update backup.md",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-17T01:42:13+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/2af2ba6f16a5da33a4c26ab24b5b11fa734a3109"
+  },
+  {
+    "sha": "7c354b0439e5480c0ddb597fbae236204cd21a91",
+    "message": "Update README.md",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-17T01:34:21+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/7c354b0439e5480c0ddb597fbae236204cd21a91"
+  },
+  {
+    "sha": "b3ec031c7f9d8d5d7c095ac82b4343a86b1517f2",
+    "message": "Merge pull request #88660 from CurtizJ/fix-text-index-condition-cache\n\nFix reading from text index with query condition cache",
+    "author": "CurtizJ",
+    "committer": "web-flow",
+    "date": "2025-10-17T01:12:25+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/b3ec031c7f9d8d5d7c095ac82b4343a86b1517f2"
+  },
+  {
+    "sha": "9f8d6afe898edf5d3b6561aed20b5558fe272401",
+    "message": "Merge pull request #84682 from ClickHouse/more-stable-01825_new_type_json_ghdata_insert_select\n\nIgnore builds/sanitizers tags for flaky check (always run modified tests under flaky check)",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-17T01:26:48+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/9f8d6afe898edf5d3b6561aed20b5558fe272401"
+  },
+  {
+    "sha": "d27abdb01a09e4c13f961db969c4f6511838dd9b",
+    "message": "better function 'tokens'",
+    "author": "CurtizJ",
+    "committer": "CurtizJ",
+    "date": "2025-10-17T01:00:56+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/d27abdb01a09e4c13f961db969c4f6511838dd9b"
+  },
+  {
+    "sha": "8dd08f12fc65f0f72716fdf122f51a09851c2f38",
+    "message": "Update AggregateFunctionFactory.h",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-17T00:51:07+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/8dd08f12fc65f0f72716fdf122f51a09851c2f38"
+  },
+  {
+    "sha": "928791128bd361ed9cf383a698bcc2c8cc862420",
+    "message": "Merge pull request #83880 from ClickHouse/lz4f\n\nFix suspected bug in Lz4InflatingReadBuffer",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-17T00:48:41+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/928791128bd361ed9cf383a698bcc2c8cc862420"
+  },
+  {
+    "sha": "c181ed4aa9d847ef02fb2fc4e4148ed090e81ebc",
+    "message": "Merge pull request #84260 from mlorek/antlr/rename\n\nrename db and dict stmts",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-17T00:34:57+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/c181ed4aa9d847ef02fb2fc4e4148ed090e81ebc"
+  },
+  {
+    "sha": "b56d17e2bf6d8605ce7f67b9143942b8313efc4c",
+    "message": "clang format changes",
+    "author": "george-larionov",
+    "committer": "george-larionov",
+    "date": "2025-10-17T00:34:48+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/b56d17e2bf6d8605ce7f67b9143942b8313efc4c"
+  },
+  {
+    "sha": "080aeffbfbc5b20106220facd2422dcbb5c7a343",
+    "message": "updating general text index docs page",
+    "author": "george-larionov",
+    "committer": "george-larionov",
+    "date": "2025-10-17T00:27:37+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/080aeffbfbc5b20106220facd2422dcbb5c7a343"
+  },
+  {
+    "sha": "bcf56cd180eb00653613e368ecc739f7eeda9829",
+    "message": "increase run time to 60 minutes",
+    "author": "yakov-olkhovskiy",
+    "committer": "web-flow",
+    "date": "2025-10-17T00:26:59+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/bcf56cd180eb00653613e368ecc739f7eeda9829"
+  },
+  {
+    "sha": "68acd34fe92f5a6203d8b682e9232c4099bafb76",
+    "message": "addressing PR comments",
+    "author": "george-larionov",
+    "committer": "george-larionov",
+    "date": "2025-10-17T00:14:45+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/68acd34fe92f5a6203d8b682e9232c4099bafb76"
+  },
+  {
+    "sha": "47981ac0a0f695607baf14ff2e245ee3551b50fd",
+    "message": "Merge pull request #84409 from korowa/fix-server-const-folding\n\nfix server constants folding in analyzer",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-17T00:05:44+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/47981ac0a0f695607baf14ff2e245ee3551b50fd"
+  },
+  {
+    "sha": "038bca0ee205a121fa9448dfc74457140c24bff4",
+    "message": "Merge remote-tracking branch 'upstream/master' into HEAD",
+    "author": "CurtizJ",
+    "committer": "CurtizJ",
+    "date": "2025-10-16T23:24:22+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/038bca0ee205a121fa9448dfc74457140c24bff4"
+  },
+  {
+    "sha": "0ce7a0e476e926893cfacd170db3a5e23f480aff",
+    "message": "Merge branch 'master' into functions_ml",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-16T22:09:36+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/0ce7a0e476e926893cfacd170db3a5e23f480aff"
+  },
+  {
+    "sha": "42be83a1b6391373463667c1cd986361eaf0ffe0",
+    "message": "Merge pull request #85924 from bigo-sg/opt_serialized\n\nFix performance degradation caused by large serialized key while grouping by multiple string/number columns",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-16T22:04:22+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/42be83a1b6391373463667c1cd986361eaf0ffe0"
+  },
+  {
+    "sha": "ca2862521f74030712b9b7bcf4671c0813701ce1",
+    "message": "Reuse cluster_conf in backup_restore_on_cluster",
+    "author": "Felixoid",
+    "committer": "Felixoid",
+    "date": "2025-10-16T22:00:50+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/ca2862521f74030712b9b7bcf4671c0813701ce1"
+  },
+  {
+    "sha": "7787aa9c97e79026e53a372a869e701a5309e4b8",
+    "message": "Merge pull request #88697 from ClickHouse/revert-88693-revert-87706-autogenerate-system-tables\n\nRevert \"Revert \"first pass - autogenerated system tables\"\"",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-16T21:21:42+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/7787aa9c97e79026e53a372a869e701a5309e4b8"
+  },
+  {
+    "sha": "4e7ebabcb534f1cc035858f1fb0cdd94645e7a63",
+    "message": "Merge pull request #88639 from azat/duplicated-parts-logs\n\nBetter logging in case of duplicated parts",
+    "author": "azat",
+    "committer": "web-flow",
+    "date": "2025-10-16T21:08:35+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/4e7ebabcb534f1cc035858f1fb0cdd94645e7a63"
+  },
+  {
+    "sha": "eaf1173616128515d04c4e026ff8739479cfa95e",
+    "message": "Merge pull request #88698 from ClickHouse/fixup-after-merge\n\nFixup after merge",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-16T21:39:05+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/eaf1173616128515d04c4e026ff8739479cfa95e"
+  },
+  {
+    "sha": "11bccad51fc2c259ae13f54fc0aec26df2ae0cbc",
+    "message": "Merge pull request #86800 from ClickHouse/chesema-02008\n\nadd arraySort to the second arg, fix test 02008_materialize_column",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-16T21:23:17+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/11bccad51fc2c259ae13f54fc0aec26df2ae0cbc"
+  },
+  {
+    "sha": "d9a7ceb8adce96686062e3ce5d2d34705c988f4a",
+    "message": "Fixup after merge",
+    "author": "alexey-milovidov",
+    "committer": "alexey-milovidov",
+    "date": "2025-10-16T21:16:15+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/d9a7ceb8adce96686062e3ce5d2d34705c988f4a"
+  },
+  {
+    "sha": "0ef23e4b1f9d8aa330c5e493044dc2f650aea656",
+    "message": "Merge pull request #84079 from iit2009046/feature/limit-all\n\nImplementation of LIMIT BY ALL",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-16T21:07:38+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/0ef23e4b1f9d8aa330c5e493044dc2f650aea656"
+  },
+  {
+    "sha": "3d0e46c9dea71a171692a3b92716cfde87b2d2ef",
+    "message": "Merge pull request #87578 from ClickHouse/clarify-compatibility-docs\n\nDocs: clarifying compatibility setting autogenerated doc",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-16T20:51:21+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/3d0e46c9dea71a171692a3b92716cfde87b2d2ef"
+  },
+  {
+    "sha": "fd6fdded7468a77aa08b22838893add8a2bc2ebe",
+    "message": "Merge pull request #87058 from ClickHouse/vdimir/functions_to_subcolumns_outer_join\n\nFix optimize_functions_to_subcolumns with OUTER JOIN",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-16T20:33:59+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/fd6fdded7468a77aa08b22838893add8a2bc2ebe"
+  },
+  {
+    "sha": "77e4a51b8d7be64857a0dfa7cf05b00db487d944",
+    "message": "Revert \"Revert \"first pass - autogenerated system tables\"\"",
+    "author": "dhtclk",
+    "committer": "web-flow",
+    "date": "2025-10-16T20:23:19+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/77e4a51b8d7be64857a0dfa7cf05b00db487d944"
+  },
+  {
+    "sha": "54bdfbab6517d3f92871848de7d72e687a82156e",
+    "message": "update docs",
+    "author": "george-larionov",
+    "committer": "george-larionov",
+    "date": "2025-10-16T20:06:36+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/54bdfbab6517d3f92871848de7d72e687a82156e"
+  },
+  {
+    "sha": "762e728b9327f649740504d082567cb66df971ff",
+    "message": "Merge pull request #88695 from ClickHouse/Blargian-patch-23\n\nDocs: fix incorrect note formatting",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-16T20:03:46+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/762e728b9327f649740504d082567cb66df971ff"
+  },
+  {
+    "sha": "ae4cbc689c4e68bdeaa23dda36b12be05dc0d8fb",
+    "message": "Merge remote-tracking branch 'upstream/master' into HEAD",
+    "author": "CurtizJ",
+    "committer": "CurtizJ",
+    "date": "2025-10-16T19:51:05+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/ae4cbc689c4e68bdeaa23dda36b12be05dc0d8fb"
+  },
+  {
+    "sha": "f068806e3bba4235cf145bb2a4c0215ef0db2700",
+    "message": "tidy build",
+    "author": "yariks5s",
+    "committer": "web-flow",
+    "date": "2025-10-16T19:50:27+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/f068806e3bba4235cf145bb2a4c0215ef0db2700"
+  },
+  {
+    "sha": "1f69a5cf1004032ed96709380c8d50c2152426f3",
+    "message": "boop",
+    "author": "thevar1able",
+    "committer": "thevar1able",
+    "date": "2025-10-16T19:45:56+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/1f69a5cf1004032ed96709380c8d50c2152426f3"
+  },
+  {
+    "sha": "d2ff9368a559ffed94e524a870836d98c0ab9491",
+    "message": "Update embedded docs",
+    "author": "rschu1ze",
+    "committer": "rschu1ze",
+    "date": "2025-10-16T19:29:14+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/d2ff9368a559ffed94e524a870836d98c0ab9491"
+  },
+  {
+    "sha": "dc3d683eb0b5cdcfccdb5add128f8f989c4ded4e",
+    "message": "Merge branch 'master' of github.com:ClickHouse/ClickHouse into glarionov-add-overload-to-hasAllAnyTokens-functions",
+    "author": "george-larionov",
+    "committer": "george-larionov",
+    "date": "2025-10-16T19:08:41+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/dc3d683eb0b5cdcfccdb5add128f8f989c4ded4e"
+  },
+  {
+    "sha": "c84fcaa1badb22a9f429f07af1b0ba79af4f661b",
+    "message": "Merge pull request #88693 from ClickHouse/revert-87706-autogenerate-system-tables\n\nRevert \"first pass - autogenerated system tables\"",
+    "author": "dhtclk",
+    "committer": "web-flow",
+    "date": "2025-10-16T19:00:19+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/c84fcaa1badb22a9f429f07af1b0ba79af4f661b"
+  },
+  {
+    "sha": "6bf05fdd03f96f22fe5954f31b8bb575cb1f3973",
+    "message": "Address reviews",
+    "author": "yariks5s",
+    "committer": "web-flow",
+    "date": "2025-10-16T18:52:36+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/6bf05fdd03f96f22fe5954f31b8bb575cb1f3973"
+  },
+  {
+    "sha": "2ce8f564222551042456513fa54cfd6c88406736",
+    "message": "Fix note",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-16T18:37:21+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/2ce8f564222551042456513fa54cfd6c88406736"
+  },
+  {
+    "sha": "36fe81c49fe2c6f4f43ed7141be591b4b46455f0",
+    "message": "Fix incorrect note",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-16T18:34:46+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/36fe81c49fe2c6f4f43ed7141be591b4b46455f0"
+  },
+  {
+    "sha": "25675b2c707910fef56856943416f4845be31348",
+    "message": "Fix potential crash caused by concurrent mutation of underlying const PREWHERE columns\n\nThe issue was that in MergeTreeReadTask we may have column that has\nother references, usually it is a constant column that created during\nanalysis (that is not a constant anymore where we call shrink, i.e.\nafter `materialize()`), and we do not need to mutate such column anyway.\n\nv2: move code from MergeTreeSplitPrewhereIntoReadSteps.cpp::addClonedDAGToDAG() into MergeTreeReadTask",
+    "author": "azat",
+    "committer": "azat",
+    "date": "2025-10-15T20:23:45+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/25675b2c707910fef56856943416f4845be31348"
+  },
+  {
+    "sha": "69412297e2f0851542d4011d3fb45e05403d0284",
+    "message": "Revert \"first pass - autogenerated system tables\"",
+    "author": "dhtclk",
+    "committer": "web-flow",
+    "date": "2025-10-16T18:28:25+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/69412297e2f0851542d4011d3fb45e05403d0284"
+  },
+  {
+    "sha": "5dda6ad0c7958f36f2dfcde96f3e93eca8d918c6",
+    "message": "Fix fasttest",
+    "author": "thevar1able",
+    "committer": "thevar1able",
+    "date": "2025-10-16T18:11:43+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/5dda6ad0c7958f36f2dfcde96f3e93eca8d918c6"
+  },
+  {
+    "sha": "92d234785d08e2b83e2c1fbbfa8d20ab72b79545",
+    "message": "adding overload 2 support for non-indexed columns",
+    "author": "george-larionov",
+    "committer": "george-larionov",
+    "date": "2025-10-16T18:09:58+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/92d234785d08e2b83e2c1fbbfa8d20ab72b79545"
+  },
+  {
+    "sha": "0b8b0ec9482d3da76efe9f1d9dc8a4cf0f416d68",
+    "message": "Merge pull request #87279 from spinojara/joingeterror\n\nFix joinGet error message",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-16T17:57:09+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/0b8b0ec9482d3da76efe9f1d9dc8a4cf0f416d68"
+  },
+  {
+    "sha": "0cd5b2d89ec1a15a9db26237df9b36c6f92035d0",
+    "message": "Merge pull request #87318 from chhetripradeep/pchhetri/add-system-reconnect-zookeeper-command\n\nAdd SYSTEM RECONNECT ZOOKEEPER command",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-16T17:53:00+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/0cd5b2d89ec1a15a9db26237df9b36c6f92035d0"
+  },
+  {
+    "sha": "8aba1d4b3803c1449b853f92f61ffdb4705a8ea9",
+    "message": "fix style",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-16T17:50:58+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/8aba1d4b3803c1449b853f92f61ffdb4705a8ea9"
+  },
+  {
+    "sha": "7d2b4ca31c7474b0d2c3dbbfcf11969897effbbb",
+    "message": "Merge pull request #88684 from ClickHouse/revert-88239-add_check_to_reverse_index\n\nRevert \"Add sanity check to `ReverseIndex`\"",
+    "author": "nickitat",
+    "committer": "web-flow",
+    "date": "2025-10-16T17:50:52+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/7d2b4ca31c7474b0d2c3dbbfcf11969897effbbb"
+  },
+  {
+    "sha": "1c201ad9b7b35302c9f33ae8d2162ff354421ba3",
+    "message": "fix docs",
+    "author": "CurtizJ",
+    "committer": "CurtizJ",
+    "date": "2025-10-16T17:49:21+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/1c201ad9b7b35302c9f33ae8d2162ff354421ba3"
+  },
+  {
+    "sha": "75e1dc8fd0ccfba3ad78cf825e02b8cb67099f9b",
+    "message": "Merge pull request #87556 from zheguang/startswith-case-followup\n\nAdd starts and endsWithCaseInsensitive test coverage",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-16T17:49:05+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/75e1dc8fd0ccfba3ad78cf825e02b8cb67099f9b"
+  },
+  {
+    "sha": "3ad0e9c5c6fe704c359c9c5527394b884580a51a",
+    "message": "Lint",
+    "author": "thevar1able",
+    "committer": "thevar1able",
+    "date": "2025-10-16T17:45:28+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/3ad0e9c5c6fe704c359c9c5527394b884580a51a"
+  },
+  {
+    "sha": "b23ecf6be883092f091a1b7f09bfec11c7130193",
+    "message": "Revert \"Add sanity check to `ReverseIndex`\"",
+    "author": "nickitat",
+    "committer": "web-flow",
+    "date": "2025-10-16T17:45:05+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/b23ecf6be883092f091a1b7f09bfec11c7130193"
+  },
+  {
+    "sha": "c1eede5cf207ef611f42af9405069f77e6bdab9e",
+    "message": "Merge pull request #87585 from ClickHouse/pervakovg/default_analyzer\n\nReapply \"Use Analyzer to generate actions from default expression\" and fix prewhere issue",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-16T17:43:30+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/c1eede5cf207ef611f42af9405069f77e6bdab9e"
+  },
+  {
+    "sha": "8e1307cc8f43df7b894c20cad1b6df0c4c5f3644",
+    "message": "Merge remote-tracking branch 'upstream/master' into HEAD",
+    "author": "CurtizJ",
+    "committer": "CurtizJ",
+    "date": "2025-10-16T17:40:36+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/8e1307cc8f43df7b894c20cad1b6df0c4c5f3644"
+  },
+  {
+    "sha": "1a2bb0e8d2a68777560c1431054962e01833ab29",
+    "message": "Update docs",
+    "author": "thevar1able",
+    "committer": "thevar1able",
+    "date": "2025-10-16T17:39:06+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/1a2bb0e8d2a68777560c1431054962e01833ab29"
+  },
+  {
+    "sha": "ab9aebe9f6e712fca27fa36e34e293be05ffe7dc",
+    "message": "Merge pull request #87706 from ClickHouse/autogenerate-system-tables\n\nfirst pass - autogenerated system tables",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-16T17:35:55+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/ab9aebe9f6e712fca27fa36e34e293be05ffe7dc"
+  },
+  {
+    "sha": "ddd0c0d7ce9901b15689287933c31a598087c8e6",
+    "message": "Merge branch 'master' into autogenerate-system-tables",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-16T17:35:46+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/ddd0c0d7ce9901b15689287933c31a598087c8e6"
+  },
+  {
+    "sha": "003284abd1ef2a2175e3396446068dbc6db03961",
+    "message": "Typo",
+    "author": "thevar1able",
+    "committer": "thevar1able",
+    "date": "2025-10-15T18:56:55+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/003284abd1ef2a2175e3396446068dbc6db03961"
+  },
+  {
+    "sha": "e747fec21f1f61de28cca7114def5d3e7e5bbd45",
+    "message": "Fix tidy",
+    "author": "thevar1able",
+    "committer": "thevar1able",
+    "date": "2025-10-15T17:51:51+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/e747fec21f1f61de28cca7114def5d3e7e5bbd45"
+  },
+  {
+    "sha": "b727cdafe992943894b00b950169175697737930",
+    "message": "Create intermediate directories",
+    "author": "thevar1able",
+    "committer": "thevar1able",
+    "date": "2025-10-15T16:54:58+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/b727cdafe992943894b00b950169175697737930"
+  },
+  {
+    "sha": "bb1f1c889ca80dba869906c3f4c4270b7164d4e8",
+    "message": "Remove redundant include",
+    "author": "thevar1able",
+    "committer": "thevar1able",
+    "date": "2025-10-15T13:23:52+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/bb1f1c889ca80dba869906c3f4c4270b7164d4e8"
+  },
+  {
+    "sha": "6c19731e92db9f3ebb28a11816cab6d01b43d5f5",
+    "message": "Lint",
+    "author": "thevar1able",
+    "committer": "thevar1able",
+    "date": "2025-10-15T13:22:56+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/6c19731e92db9f3ebb28a11816cab6d01b43d5f5"
+  },
+  {
+    "sha": "42f41c7d9f59f7f95e362eb7d758fffc492c20e6",
+    "message": "Use XDG_STATE_HOME",
+    "author": "thevar1able",
+    "committer": "thevar1able",
+    "date": "2025-10-14T19:42:41+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/42f41c7d9f59f7f95e362eb7d758fffc492c20e6"
+  },
+  {
+    "sha": "d87478b7c21490515ca43d942ecd49a135fc4a35",
+    "message": "Lint",
+    "author": "thevar1able",
+    "committer": "thevar1able",
+    "date": "2025-10-14T18:41:24+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/d87478b7c21490515ca43d942ecd49a135fc4a35"
+  },
+  {
+    "sha": "9b5f4308bbd26b733b652e3ab203df8f95f504c9",
+    "message": "Draft implementation",
+    "author": "thevar1able",
+    "committer": "thevar1able",
+    "date": "2025-10-14T13:46:01+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/9b5f4308bbd26b733b652e3ab203df8f95f504c9"
+  },
+  {
+    "sha": "42d8feded0449f9b88a7e03255daf5b5600c0b10",
+    "message": "Merge pull request #87958 from Avogar/fix-group-by-injective-bad-type\n\nDon't remove injective functions from GROUP BY if arguments types are not allowed in GROUP BY",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-16T17:28:10+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/42d8feded0449f9b88a7e03255daf5b5600c0b10"
+  },
+  {
+    "sha": "2e3fcd24efa12abf734990c5d215ea729bb75210",
+    "message": "Merge pull request #88065 from chhetripradeep/pchhetri/keeper-client-tls-auth\n\nclickhouse-keeper-client: Add support to connect to tls port of clickhouse-keeper",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-16T17:27:11+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/2e3fcd24efa12abf734990c5d215ea729bb75210"
+  },
+  {
+    "sha": "c6d4e8e657524dd2bca96b672244083787f1703b",
+    "message": "Merge pull request #88239 from ClickHouse/add_check_to_reverse_index\n\nAdd sanity check to `ReverseIndex`",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-16T17:24:23+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/c6d4e8e657524dd2bca96b672244083787f1703b"
+  },
+  {
+    "sha": "709b641b0a7f0385e3ab899075e9e83aacca1ef2",
+    "message": "Merge pull request #88086 from grantholly-clickhouse/fix_typo_in_insert_dependencies_for_mv\n\nfixing typo in error message created when inserting with cyclic materialized views",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-16T17:22:58+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/709b641b0a7f0385e3ab899075e9e83aacca1ef2"
+  },
+  {
+    "sha": "940df8a079258aa522ee9924e61f6d8321f22077",
+    "message": "Merge pull request #88091 from xiaohuanlin/fix-array-join-empty-88059\n\nFix logical error with empty ARRAY JOIN from COLUMNS()",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-16T17:21:24+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/940df8a079258aa522ee9924e61f6d8321f22077"
+  },
+  {
+    "sha": "655054ae297a8572851e3749cdf6849086fa8612",
+    "message": "fix typo: 02537_distributed_loosing_files_after_exception -> 02537_distributed_losing_files_after_exception",
+    "author": "mstetsyuk",
+    "committer": "mstetsyuk",
+    "date": "2025-10-16T17:16:20+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/655054ae297a8572851e3749cdf6849086fa8612"
+  },
+  {
+    "sha": "d686eaa174b46dc86f5126e6964ab2718bfc3e79",
+    "message": "Merge pull request #88087 from maxjustus/enable-analyzer-for-ddl\n\nEnable the analyzer for table DDL",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-16T17:12:04+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/d686eaa174b46dc86f5126e6964ab2718bfc3e79"
+  },
+  {
+    "sha": "d14b109fb6d0596788c6d0656a57542a56196439",
+    "message": "better",
+    "author": "mstetsyuk",
+    "committer": "mstetsyuk",
+    "date": "2025-10-16T17:06:34+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/d14b109fb6d0596788c6d0656a57542a56196439"
+  },
+  {
+    "sha": "37f3ea6205324940d31e1441a9c9d30df73680bc",
+    "message": "Merge remote-tracking branch 'origin/master' into disable_catalogs_in_system_tables",
+    "author": "alesapin",
+    "committer": "alesapin",
+    "date": "2025-10-16T16:47:15+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/37f3ea6205324940d31e1441a9c9d30df73680bc"
+  },
+  {
+    "sha": "cc408829d6214fdd06f22fc898b337ecf2c02663",
+    "message": "Move functions to cpp file",
+    "author": "divanik",
+    "committer": "divanik",
+    "date": "2025-10-16T16:34:33+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/cc408829d6214fdd06f22fc898b337ecf2c02663"
+  },
+  {
+    "sha": "f6cb150e2f92b79cd533392e33defda073e976fc",
+    "message": "Merge pull request #87991 from ClickHouse/more_runtime_filters\n\nUse Set for join runtime filter when the number of elements is small",
+    "author": "davenger",
+    "committer": "web-flow",
+    "date": "2025-10-16T16:29:40+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/f6cb150e2f92b79cd533392e33defda073e976fc"
+  },
+  {
+    "sha": "75329ef8270acd78c698d2e845618f43bd5ab947",
+    "message": "Better logging in case of duplicated parts\n\nThe caller can do different things",
+    "author": "azat",
+    "committer": "azat",
+    "date": "2025-10-16T10:57:45+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/75329ef8270acd78c698d2e845618f43bd5ab947"
+  },
+  {
+    "sha": "fe36601333528c6f69ad29d74cea9bc87545fb1a",
+    "message": "tests: fix test_trace_log_memory_context flakiness\n\nI did not added TRUNCATE at the beginning because I was worrying that we\nwill loose server-wide events that we need, but a) I forgot that likely\nwe will not loose anything, because likely there were no flushes yet,\nand b) now we have waiting until we will have all events\n\nCI: https://s3.amazonaws.com/clickhouse-test-reports/json.html?PR=88341&sha=2d06e23217700797f66415cfc38b1fd5e5e70d93&name_0=PR&name_1=Integration%20tests%20%28arm_binary%2C%20distributed%20plan%2C%203%2F4%29",
+    "author": "azat",
+    "committer": "azat",
+    "date": "2025-10-16T13:18:59+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/fe36601333528c6f69ad29d74cea9bc87545fb1a"
+  },
+  {
+    "sha": "04fffc43d75cfb8d2058a1353f9b06788001b1f5",
+    "message": "Remove markdown docs for Tuple functions in favor of autogen docs",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-16T16:17:36+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/04fffc43d75cfb8d2058a1353f9b06788001b1f5"
+  },
+  {
+    "sha": "843d3102b76500f92d99bc1959ce9d98207b67f0",
+    "message": "Merge pull request #88645 from ClickHouse/revert-88526-coal_tuples\n\nRevert \"Fix coalescing merge tree for tuple types\"",
+    "author": "antonio2368",
+    "committer": "web-flow",
+    "date": "2025-10-16T16:12:07+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/843d3102b76500f92d99bc1959ce9d98207b67f0"
+  },
+  {
+    "sha": "2a04f9ac11a997803876dd003c004425c330ae31",
+    "message": "Merge pull request #88675 from ClickHouse/ci_fix_labels_in_report\n\nCI: cidb label to be separate from test name",
+    "author": "maxknv",
+    "committer": "web-flow",
+    "date": "2025-10-16T16:04:51+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/2a04f9ac11a997803876dd003c004425c330ae31"
+  },
+  {
+    "sha": "0bae2240dcdb3f3c4037c0613db3ee20ec9587ac",
+    "message": "Update 02122_4letter_words_stress_zookeeper.sh",
+    "author": "evillique",
+    "committer": "web-flow",
+    "date": "2025-10-16T15:46:16+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/0bae2240dcdb3f3c4037c0613db3ee20ec9587ac"
+  },
+  {
+    "sha": "29db8b5e847c5899de862476be267c99a73dc459",
+    "message": "updating tests and removing logger",
+    "author": "george-larionov",
+    "committer": "george-larionov",
+    "date": "2025-10-16T15:45:47+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/29db8b5e847c5899de862476be267c99a73dc459"
+  },
+  {
+    "sha": "1e70a248bb9ad99303da1b2532a89e7116b5e377",
+    "message": "Merge pull request #88322 from lonnylot/patch-1\n\nMySQL \"LAG\" vs ClickHouse \"lag\" function compatibility",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-16T15:35:58+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/1e70a248bb9ad99303da1b2532a89e7116b5e377"
+  },
+  {
+    "sha": "4bfe98cecee7ecc8a39f881cf8749b161a25bf5a",
+    "message": "CI: Separate labels from names in the report",
+    "author": "maxknv",
+    "committer": "maxknv",
+    "date": "2025-10-16T15:22:18+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/4bfe98cecee7ecc8a39f881cf8749b161a25bf5a"
+  },
+  {
+    "sha": "cab94d12636caffc97a5e8d47411825917026b24",
+    "message": "Merge pull request #88674 from ClickHouse/revert-78700-bayes-ngram\n\nRevert \"Intern Task: Text Classification with Ngram Models\"",
+    "author": "tavplubix",
+    "committer": "web-flow",
+    "date": "2025-10-16T15:14:34+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/cab94d12636caffc97a5e8d47411825917026b24"
+  },
+  {
+    "sha": "dab2bb5e9a90f1e243c434e5c668b3015e8f7221",
+    "message": "Revert \"Intern Task: Text Classification with Ngram Models\"",
+    "author": "tavplubix",
+    "committer": "web-flow",
+    "date": "2025-10-16T15:13:11+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/dab2bb5e9a90f1e243c434e5c668b3015e8f7221"
+  },
+  {
+    "sha": "a37aab8f7134d47b735197fcd1e318a6f9439ff7",
+    "message": "Merge pull request #88527 from ClickHouse/fuzzer-fix\n\nSmall fuzzer fixes",
+    "author": "PedroTadim",
+    "committer": "web-flow",
+    "date": "2025-10-16T15:12:32+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/a37aab8f7134d47b735197fcd1e318a6f9439ff7"
+  },
+  {
+    "sha": "b1f45acef3da1e60c4259d53e99d3e6207e90bb0",
+    "message": "correct anchor",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-16T15:01:58+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/b1f45acef3da1e60c4259d53e99d3e6207e90bb0"
+  },
+  {
+    "sha": "286f64e89a4f8637b64d556b4c397b9e9778d89a",
+    "message": "Merge pull request #78700 from nihalzp/bayes-ngram\n\nIntern Task: Text Classification with Ngram Models",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-16T14:59:43+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/286f64e89a4f8637b64d556b4c397b9e9778d89a"
+  },
+  {
+    "sha": "1bf00b38c3a7197c2c54b199c413158079a13c7c",
+    "message": "Merge pull request #88662 from ClickHouse/Blargian-patch-17\n\nDocs: remove markdown docs in favor of system table generated docs for rounding and string-splitting functions",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-16T14:53:01+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/1bf00b38c3a7197c2c54b199c413158079a13c7c"
+  },
+  {
+    "sha": "2d0e0607b4edd3ed5df9e8cdd05ed2e9c216c9bd",
+    "message": "profiling and logging",
+    "author": "yariks5s",
+    "committer": "web-flow",
+    "date": "2025-10-16T14:51:31+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/2d0e0607b4edd3ed5df9e8cdd05ed2e9c216c9bd"
+  },
+  {
+    "sha": "2af4758c8fbc9fa670a818d9ca5f4c2d75a5878c",
+    "message": "Fix build",
+    "author": "rschu1ze",
+    "committer": "rschu1ze",
+    "date": "2025-10-16T14:32:30+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/2af4758c8fbc9fa670a818d9ca5f4c2d75a5878c"
+  },
+  {
+    "sha": "06cfa502855b62310d6121a1f35539d64da0b1d5",
+    "message": "Merge remote-tracking branch 'ClickHouse/master' into Blargian-patch-21",
+    "author": "rschu1ze",
+    "committer": "rschu1ze",
+    "date": "2025-10-16T14:31:26+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/06cfa502855b62310d6121a1f35539d64da0b1d5"
+  },
+  {
+    "sha": "c8d2df3ddc644d8eb870c1589bc0eeb3153c86be",
+    "message": "Merge pull request #88411 from nihalzp/negative-limit\n\nAdd support for negative `LIMIT` and negative `OFFSET`",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-16T14:23:17+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/c8d2df3ddc644d8eb870c1589bc0eeb3153c86be"
+  },
+  {
+    "sha": "9a9b884ce66789d827a431c47cb0c8b4dbce5e0e",
+    "message": "Better description",
+    "author": "Algunenano",
+    "committer": "Algunenano",
+    "date": "2025-10-16T14:22:54+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/9a9b884ce66789d827a431c47cb0c8b4dbce5e0e"
+  },
+  {
+    "sha": "e38bf791db639a51c96a14c14b0f10390e808286",
+    "message": "wrap ~PooledConnection in try-catch",
+    "author": "mstetsyuk",
+    "committer": "mstetsyuk",
+    "date": "2025-10-16T14:22:11+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/e38bf791db639a51c96a14c14b0f10390e808286"
+  },
+  {
+    "sha": "2bdd7f0e08e2811ca725f5bd25c71de921f39c83",
+    "message": "Merge remote-tracking branch 'ClickHouse/master' into no-logical-error",
+    "author": "rschu1ze",
+    "committer": "rschu1ze",
+    "date": "2025-10-16T14:21:41+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/2bdd7f0e08e2811ca725f5bd25c71de921f39c83"
+  },
+  {
+    "sha": "c0615b70588b8a94cd2a1197219d89f4323b7377",
+    "message": "Only disable debug symbols in PRs",
+    "author": "Algunenano",
+    "committer": "Algunenano",
+    "date": "2025-10-16T14:09:17+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/c0615b70588b8a94cd2a1197219d89f4323b7377"
+  },
+  {
+    "sha": "77fb3a5af243ac4a51a05cca067df4a82bb6926e",
+    "message": "Escape < character",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-16T14:07:13+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/77fb3a5af243ac4a51a05cca067df4a82bb6926e"
+  },
+  {
+    "sha": "f27cd6182fc58ddbb7d39a74c07c448d2e2be995",
+    "message": "Merge branch 'master' into map-functions",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-16T14:00:58+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/f27cd6182fc58ddbb7d39a74c07c448d2e2be995"
+  },
+  {
+    "sha": "047837e4039c1354ebf2d2d532af2700ae385127",
+    "message": "String -> StringReplacement",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-16T13:55:39+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/047837e4039c1354ebf2d2d532af2700ae385127"
+  },
+  {
+    "sha": "9a75d2347e764fc9dbe055809abc1870df6ee33a",
+    "message": "String -> StringReplacement",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-16T13:55:00+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/9a75d2347e764fc9dbe055809abc1870df6ee33a"
+  },
+  {
+    "sha": "c746a5e03a26816c38bb0d5c132cbe7d3ecd952c",
+    "message": "Category String -> StringReplacement",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-16T13:53:30+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/c746a5e03a26816c38bb0d5c132cbe7d3ecd952c"
+  },
+  {
+    "sha": "8b60666468db2f9be28e5c97e19d1938ea4da837",
+    "message": "Merge pull request #88423 from evillique/fix-cyclic-dependency\n\nFix false cyclic dependency in Database Replicated",
+    "author": "evillique",
+    "committer": "web-flow",
+    "date": "2025-10-16T13:46:43+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/8b60666468db2f9be28e5c97e19d1938ea4da837"
+  },
+  {
+    "sha": "e357610d8a58427232a724ed6206447368ab22fd",
+    "message": "Preserve configs for keeper and clickhouse instances",
+    "author": "Felixoid",
+    "committer": "Felixoid",
+    "date": "2025-10-15T23:36:54+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/e357610d8a58427232a724ed6206447368ab22fd"
+  },
+  {
+    "sha": "9e0abc2643ee1bd7963418c3d22c86ea51e3a3b9",
+    "message": "Process CI and local launches test suits following the same logic\n\n- Split tests to parallel and sequential + batches",
+    "author": "Felixoid",
+    "committer": "Felixoid",
+    "date": "2025-10-15T23:35:51+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/9e0abc2643ee1bd7963418c3d22c86ea51e3a3b9"
+  },
+  {
+    "sha": "86b1cede8ab086c27d056518df1ceabb7a700747",
+    "message": "Update link",
+    "author": "Blargian",
+    "committer": "Blargian",
+    "date": "2025-10-16T13:31:11+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/86b1cede8ab086c27d056518df1ceabb7a700747"
+  },
+  {
+    "sha": "433ab8a1339fc5851cac0c3d9dd8d907e809071b",
+    "message": "Merge pull request #88561 from tuanpach/clickhouse-proc-ci-save-system-metadata-files-ealier\n\nSave system metadata files from remote database disks to the local disk earlier",
+    "author": "azat",
+    "committer": "web-flow",
+    "date": "2025-10-16T13:23:35+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/433ab8a1339fc5851cac0c3d9dd8d907e809071b"
+  },
+  {
+    "sha": "2edf5851e993fec7624fd4b07b748fd05eab46ba",
+    "message": "small formatting fixes and update reference files",
+    "author": "Blargian",
+    "committer": "Blargian",
+    "date": "2025-10-16T13:21:23+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/2edf5851e993fec7624fd4b07b748fd05eab46ba"
+  },
+  {
+    "sha": "8dd9f6d9636735a3db9364960d039c4260c10857",
+    "message": "Fix",
+    "author": "PedroTadim",
+    "committer": "PedroTadim",
+    "date": "2025-10-16T13:16:23+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/8dd9f6d9636735a3db9364960d039c4260c10857"
+  },
+  {
+    "sha": "266d2681927c8ddf1ec8fba9fba07b5a7d9dc9ac",
+    "message": "Merge branch 'master' of https://github.com/ClickHouse/ClickHouse into Blargian-patch-20",
+    "author": "Blargian",
+    "committer": "Blargian",
+    "date": "2025-10-16T13:09:45+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/266d2681927c8ddf1ec8fba9fba07b5a7d9dc9ac"
+  },
+  {
+    "sha": "a717d1cea92387f2852b257cb52ae29f50c66f85",
+    "message": "Remove markdown docs in favor of docs generated from system tables",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-16T13:06:16+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/a717d1cea92387f2852b257cb52ae29f50c66f85"
+  },
+  {
+    "sha": "cb43014a33d7fa280d68430156e4998fe3c452c3",
+    "message": "Remove markdown docs in favor of system table generated docs",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-16T13:03:12+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/cb43014a33d7fa280d68430156e4998fe3c452c3"
+  },
+  {
+    "sha": "4479f15b85df093ed677f9fbdcd187d2bf0538fe",
+    "message": "fix reading from text index with query condition cache",
+    "author": "CurtizJ",
+    "committer": "CurtizJ",
+    "date": "2025-10-16T12:45:21+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/4479f15b85df093ed677f9fbdcd187d2bf0538fe"
+  },
+  {
+    "sha": "23a14f4383e086bceaeb3156dc69f7e833037e5e",
+    "message": "Debugging use uniform range as much as possible",
+    "author": "PedroTadim",
+    "committer": "PedroTadim",
+    "date": "2025-10-16T12:44:00+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/23a14f4383e086bceaeb3156dc69f7e833037e5e"
+  },
+  {
+    "sha": "52e4148e684c0bbd2d862096bf7e49ac5be33d06",
+    "message": "Add documentation to source for missing multiSearch* functions",
+    "author": "Blargian",
+    "committer": "Blargian",
+    "date": "2025-10-16T12:35:13+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/52e4148e684c0bbd2d862096bf7e49ac5be33d06"
+  },
+  {
+    "sha": "dcdbb4bad2147095b40945574b9c685c42dfd856",
+    "message": "revert remove sqashing in min_joined_block_size_rows=0",
+    "author": "vdimir",
+    "committer": "vdimir",
+    "date": "2025-10-16T12:24:50+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/dcdbb4bad2147095b40945574b9c685c42dfd856"
+  },
+  {
+    "sha": "df7d5d1a991beac17bc9b6d52ce7dda22357a065",
+    "message": "Merge pull request #88516 from ClickHouse/Blargian-patch-17\n\nDocs: correct the `max_size_rows` and `reserved_size_rows` for crash_log in server settings",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-16T12:24:22+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/df7d5d1a991beac17bc9b6d52ce7dda22357a065"
+  },
+  {
+    "sha": "84b242742cadf89cb9fedaa6b21f4227648a72c7",
+    "message": "Don't set sharding key on peer queries",
+    "author": "PedroTadim",
+    "committer": "PedroTadim",
+    "date": "2025-10-16T12:11:33+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/84b242742cadf89cb9fedaa6b21f4227648a72c7"
+  },
+  {
+    "sha": "a8396089f9ff436de622c87ef118a9b76e6e0c14",
+    "message": "Use chassert",
+    "author": "PedroTadim",
+    "committer": "PedroTadim",
+    "date": "2025-10-16T12:08:46+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/a8396089f9ff436de622c87ef118a9b76e6e0c14"
+  },
+  {
+    "sha": "b4577a89495971bcaa67ec0e33d239e11d22bcfe",
+    "message": "Playing with floating-point values",
+    "author": "PedroTadim",
+    "committer": "PedroTadim",
+    "date": "2025-10-16T12:03:00+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/b4577a89495971bcaa67ec0e33d239e11d22bcfe"
+  },
+  {
+    "sha": "73c08dba277b5877e41d12833cfdab18b75ca11e",
+    "message": "Merge pull request #88154 from ClickHouse/cleanup_stale_replicas\n\nCleanup stale replicas from DDL Worker replicas set",
+    "author": "alesapin",
+    "committer": "web-flow",
+    "date": "2025-10-16T11:43:24+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/73c08dba277b5877e41d12833cfdab18b75ca11e"
+  },
+  {
+    "sha": "eda0769cf11c8c77da5c0666f5088c0fa11659ba",
+    "message": "Remove trailing zeroes in QBit RowBinary serialization",
+    "author": "rienath",
+    "committer": "rienath",
+    "date": "2025-10-16T11:13:05+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/eda0769cf11c8c77da5c0666f5088c0fa11659ba"
+  },
+  {
+    "sha": "44ec7f5b324dcc75ad6e1b0c15e0b921a962aedd",
+    "message": "Merge pull request #88608 from azat/fix-rewrite-parts\n\nFix LOGICAL_ERROR when ALTER TABLE REWRITE PARTS batched with other mutations",
+    "author": "azat",
+    "committer": "web-flow",
+    "date": "2025-10-16T11:35:41+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/44ec7f5b324dcc75ad6e1b0c15e0b921a962aedd"
+  },
+  {
+    "sha": "1987a49854450f2dfbb0f8a22c455a7edd5abd52",
+    "message": "Revert \"Fix coalescing merge tree for tuple types\"",
+    "author": "antonio2368",
+    "committer": "web-flow",
+    "date": "2025-10-16T11:12:52+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/1987a49854450f2dfbb0f8a22c455a7edd5abd52"
+  },
+  {
+    "sha": "8e545b269f2df8ebf8d77d50c9d5c036c967e920",
+    "message": "update links",
+    "author": "Blargian",
+    "committer": "Blargian",
+    "date": "2025-10-16T11:06:20+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/8e545b269f2df8ebf8d77d50c9d5c036c967e920"
+  },
+  {
+    "sha": "3232b8c46d691f7247cccb1cf2387edee301157b",
+    "message": "Merge branch 'disable_catalogs_in_system_tables' of github.com:ClickHouse/ClickHouse into disable_catalogs_in_system_tables",
+    "author": "alesapin",
+    "committer": "alesapin",
+    "date": "2025-10-16T10:57:12+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/3232b8c46d691f7247cccb1cf2387edee301157b"
+  },
+  {
+    "sha": "d7bb6efd2c59227f39b9146d7671441e07404465",
+    "message": "Make test rerunable",
+    "author": "alesapin",
+    "committer": "alesapin",
+    "date": "2025-10-16T10:56:28+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/d7bb6efd2c59227f39b9146d7671441e07404465"
+  },
+  {
+    "sha": "9dea2ef62345e94bd43b5d817096a00a06af98b0",
+    "message": "Merge pull request #88455 from ClickHouse/demo\n\nInline`AddedColumns::appendFromBlock`",
+    "author": "nickitat",
+    "committer": "web-flow",
+    "date": "2025-10-16T10:56:19+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/9dea2ef62345e94bd43b5d817096a00a06af98b0"
+  },
+  {
+    "sha": "a68ac171af970f0053e52ead81eb65b88a79b920",
+    "message": "update links",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-16T10:49:09+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/a68ac171af970f0053e52ead81eb65b88a79b920"
+  },
+  {
+    "sha": "93c7d95c39edc5857282679ce240d7b39bf76598",
+    "message": "add default implementation IColumn::collectSerializedValueSizes",
+    "author": "vdimir",
+    "committer": "vdimir",
+    "date": "2025-10-16T10:30:00+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/93c7d95c39edc5857282679ce240d7b39bf76598"
+  },
+  {
+    "sha": "5b963539c02460eecf36e22a1653fcc7bd23f9fb",
+    "message": "Move text index tests to text index tesst prefix",
+    "author": "rschu1ze",
+    "committer": "rschu1ze",
+    "date": "2025-10-16T10:26:45+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/5b963539c02460eecf36e22a1653fcc7bd23f9fb"
+  },
+  {
+    "sha": "2a9f712d04a4e60eb6fb28f5fffc7f2e255b75f2",
+    "message": "Merge remote-tracking branch 'ClickHouse/master' into no-logical-error",
+    "author": "rschu1ze",
+    "committer": "rschu1ze",
+    "date": "2025-10-16T10:23:19+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/2a9f712d04a4e60eb6fb28f5fffc7f2e255b75f2"
+  },
+  {
+    "sha": "c6ea7b2568c46817fd1d3759aa87d46e508d9f59",
+    "message": "Remove static docs in favor of docs generated from system tables",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-16T10:21:49+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/c6ea7b2568c46817fd1d3759aa87d46e508d9f59"
+  },
+  {
+    "sha": "60cd276555845f1cd7e846b52c387f8ac57e76cb",
+    "message": "Merge pull request #88465 from ClickHouse/pr-fix-join-with-array-join\n\nPR: fix (disable) JOINs with ARRAY/CROSS JOIN on left side",
+    "author": "devcrafter",
+    "committer": "web-flow",
+    "date": "2025-10-16T10:19:44+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/60cd276555845f1cd7e846b52c387f8ac57e76cb"
+  },
+  {
+    "sha": "b55c9f1008d785cca922306f2c53375a83757aaa",
+    "message": "Merge pull request #88484 from ClickHouse/backup-fix-restore-on-big-cluster\n\nDynamic `backups.max_attempts_after_bad_version` to work on big clusters",
+    "author": "Felixoid",
+    "committer": "web-flow",
+    "date": "2025-10-16T10:17:47+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/b55c9f1008d785cca922306f2c53375a83757aaa"
+  },
+  {
+    "sha": "b240fc69ba4ee571fea0502ba3fbc09b44b3155e",
+    "message": "Merge pull request #88564 from Algunenano/relocate_binary\n\nRelocate the binary before other threads are started",
+    "author": "Algunenano",
+    "committer": "web-flow",
+    "date": "2025-10-16T09:53:57+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/b240fc69ba4ee571fea0502ba3fbc09b44b3155e"
+  },
+  {
+    "sha": "c6a5309b1d350834cd5839333d928cc1e093c542",
+    "message": "Use max_binary_array_size settings to validate QBit binary serialization size",
+    "author": "rienath",
+    "committer": "rienath",
+    "date": "2025-10-16T09:40:42+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/c6a5309b1d350834cd5839333d928cc1e093c542"
+  },
+  {
+    "sha": "207b74849aa72290ee863b5b3a0aa821e8f0620a",
+    "message": "Merge branch 'master' into keeper-node-acl-remove",
+    "author": "antonio2368",
+    "committer": "antonio2368",
+    "date": "2025-10-16T09:35:17+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/207b74849aa72290ee863b5b3a0aa821e8f0620a"
+  },
+  {
+    "sha": "38be8777ddca6db4dd68ed9814bc436e99af1466",
+    "message": "Merge pull request #88515 from ClickHouse/keeper-enable-async-replication\n\nEnable Keeper internal async replication by default",
+    "author": "antonio2368",
+    "committer": "web-flow",
+    "date": "2025-10-16T09:34:53+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/38be8777ddca6db4dd68ed9814bc436e99af1466"
+  },
+  {
+    "sha": "6a49fedf5e26b41bd504e2a4fe07763df3251f19",
+    "message": "Remove markdown docs in favor of system table generated docs",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-16T09:31:41+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/6a49fedf5e26b41bd504e2a4fe07763df3251f19"
+  },
+  {
+    "sha": "6a023a64eba56e076fd74f3005f5fc1153d53d80",
+    "message": "Merge branch 'master' of https://github.com/ClickHouse/ClickHouse into Blargian-patch-17",
+    "author": "Blargian",
+    "committer": "Blargian",
+    "date": "2025-10-16T09:26:12+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/6a023a64eba56e076fd74f3005f5fc1153d53d80"
+  },
+  {
+    "sha": "78a7ef3187b6e5f39c13a5da28bc788dde823670",
+    "message": "Merge pull request #88570 from ClickHouse/keeper_client_recursive_copy_move\n\nIntroduce `cpr`/`mvr` operations for Keeper client",
+    "author": "Michicosun",
+    "committer": "web-flow",
+    "date": "2025-10-16T09:20:27+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/78a7ef3187b6e5f39c13a5da28bc788dde823670"
+  },
+  {
+    "sha": "d05d16ec80ae9a9b6667ccea9a6e64b64e623ec0",
+    "message": "Merge pull request #88586 from ClickHouse/fix_plain_recursive_move\n\nFix `plain-rewritable` move fs tree operation",
+    "author": "Michicosun",
+    "committer": "web-flow",
+    "date": "2025-10-16T09:16:22+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/d05d16ec80ae9a9b6667ccea9a6e64b64e623ec0"
+  },
+  {
+    "sha": "4c28059018c85cb13b02f2675660e516524ecae5",
+    "message": "Merge pull request #88596 from ClickHouse/file_directory_name_collision_test\n\nTest plain directory file name collision",
+    "author": "Michicosun",
+    "committer": "web-flow",
+    "date": "2025-10-16T09:04:43+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/4c28059018c85cb13b02f2675660e516524ecae5"
+  },
+  {
+    "sha": "68bbb8294a8bce110f047d34257527341ceafef7",
+    "message": "Merge pull request #88473 from ClickHouse/vdimir/issue_88103\n\nFix column not found with `query_plan_use_logical_join_step=0`",
+    "author": "vdimir",
+    "committer": "web-flow",
+    "date": "2025-10-16T08:21:38+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/68bbb8294a8bce110f047d34257527341ceafef7"
+  },
+  {
+    "sha": "2388515f4819fbcdfad05df569a008d155ed2e5a",
+    "message": "Debug info and use better error code",
+    "author": "PedroTadim",
+    "committer": "PedroTadim",
+    "date": "2025-10-16T07:34:14+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/2388515f4819fbcdfad05df569a008d155ed2e5a"
+  },
+  {
+    "sha": "9b805bb07a0ede7b43aeb613f733aa94c4f324aa",
+    "message": "Merge branch 'master' into more_runtime_filters",
+    "author": "davenger",
+    "committer": "web-flow",
+    "date": "2025-10-16T07:24:09+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/9b805bb07a0ede7b43aeb613f733aa94c4f324aa"
+  },
+  {
+    "sha": "a9057f10c91586216018d441e4a03a0194717977",
+    "message": "cleanup temporary table entry from snapshot_detached_tables during table drop",
+    "author": "pranavmehta94",
+    "committer": "pranavmehta94",
+    "date": "2025-10-16T07:18:54+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/a9057f10c91586216018d441e4a03a0194717977"
+  },
+  {
+    "sha": "8bac61329d049c09de217f3acfccdcac65a90694",
+    "message": "Merge pull request #88526 from scanhex12/coal_tuples\n\nFix coalescing merge tree for tuple types",
+    "author": "scanhex12",
+    "committer": "web-flow",
+    "date": "2025-10-16T07:07:34+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/8bac61329d049c09de217f3acfccdcac65a90694"
+  },
+  {
+    "sha": "63c16c714b83fa5701e42a9fcdbc28dc807a8a46",
+    "message": "Merge pull request #88602 from ClickHouse/fix_88569\n\nFix crash when rewriting IN to EXISTS in some case",
+    "author": "davenger",
+    "committer": "web-flow",
+    "date": "2025-10-16T07:07:00+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/63c16c714b83fa5701e42a9fcdbc28dc807a8a46"
+  },
+  {
+    "sha": "7552fcb28069ee5f7f0a0256a0fa2ffd50a323dc",
+    "message": "Fix spacing",
+    "author": "lonnylot",
+    "committer": "web-flow",
+    "date": "2025-10-16T03:13:38+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/7552fcb28069ee5f7f0a0256a0fa2ffd50a323dc"
+  },
+  {
+    "sha": "b4b46dd020ffb4a8e9c29c86d49b1f6c3a097827",
+    "message": "Update ReadFromSystemNumbersStep.cpp",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-16T00:36:35+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/b4b46dd020ffb4a8e9c29c86d49b1f6c3a097827"
+  },
+  {
+    "sha": "7a2a0971031716599dfe3d1a89df59befd2af3da",
+    "message": "Merge branch 'master' into bayes-ngram",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-16T00:33:26+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/7a2a0971031716599dfe3d1a89df59befd2af3da"
+  },
+  {
+    "sha": "ba034920e346fe1f5239e826a2ffd69d19ffa3bd",
+    "message": "Make python in docker unbuffered",
+    "author": "Felixoid",
+    "committer": "Felixoid",
+    "date": "2025-10-15T22:43:14+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/ba034920e346fe1f5239e826a2ffd69d19ffa3bd"
+  },
+  {
+    "sha": "0871004f390c7f6c9f5ee90d7fe9cd9c67d3e86f",
+    "message": "Merge pull request #88456 from azat/tests/01848_http_insert_segfault\n\nAdd some debugging HTTP connection drain",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-15T22:58:21+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/0871004f390c7f6c9f5ee90d7fe9cd9c67d3e86f"
+  },
+  {
+    "sha": "8db00451e3029d73a55ae9cd99562ee47ddccc20",
+    "message": "Update 03652_join_using_legacy_step.sql",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-15T22:53:55+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/8db00451e3029d73a55ae9cd99562ee47ddccc20"
+  },
+  {
+    "sha": "7eabb6e832097a0f85d3e06233f7b8e0b12f0054",
+    "message": "Add LOGICAL_ERROR constant to Statistics.cpp",
+    "author": "rschu1ze",
+    "committer": "web-flow",
+    "date": "2025-10-15T22:50:43+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/7eabb6e832097a0f85d3e06233f7b8e0b12f0054"
+  },
+  {
+    "sha": "bf1144fb8709dadb45b35c671e087237dafaf9bc",
+    "message": "Merge pull request #88491 from JiaQiTang98/final-compatibility\n\nFix join with subquery and final in old analyzer",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-15T22:48:48+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/bf1144fb8709dadb45b35c671e087237dafaf9bc"
+  },
+  {
+    "sha": "0a69f6b196b401649004f3d6975a69f67ccdc3c0",
+    "message": "Merge pull request #88548 from ClickHouse/local-integration-flaky-random\n\nSmall improvements for local launch of integration tests",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-15T22:32:47+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/0a69f6b196b401649004f3d6975a69f67ccdc3c0"
+  },
+  {
+    "sha": "9f52555dcb4e1b31ea991d041312fdc10ad14afa",
+    "message": "Statistics: Don't throw LOGICAL_ERROR where not appropriate",
+    "author": "rschu1ze",
+    "committer": "rschu1ze",
+    "date": "2025-10-15T22:24:13+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/9f52555dcb4e1b31ea991d041312fdc10ad14afa"
+  },
+  {
+    "sha": "c3ca046577ec6d3f897ff7bcf2874098dbdbd36f",
+    "message": "Merge pull request #88520 from xiaohuanlin/fix-issue-88166\n\nFix UBSAN overflow in DateTimeTransforms accurate cast",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-15T22:06:42+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/c3ca046577ec6d3f897ff7bcf2874098dbdbd36f"
+  },
+  {
+    "sha": "5e70ceafe381fb239036cddd604abfb8a26104a3",
+    "message": "Fix LOGICAL_ERROR when ALTER TABLE REWRITE PARTS batched with other mutations",
+    "author": "azat",
+    "committer": "azat",
+    "date": "2025-10-15T20:39:33+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/5e70ceafe381fb239036cddd604abfb8a26104a3"
+  },
+  {
+    "sha": "528bc02a91717b5f663eb4cc76901a71d8a15df5",
+    "message": "Merge pull request #88262 from CurtizJ/skip-indexes-parallel-replicas\n\nSupport reading from text index with parallel replicas",
+    "author": "CurtizJ",
+    "committer": "web-flow",
+    "date": "2025-10-15T21:26:48+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/528bc02a91717b5f663eb4cc76901a71d8a15df5"
+  },
+  {
+    "sha": "f02519621d1f97f353e5f521a3528c6bb4257dab",
+    "message": "fix",
+    "author": "scanhex12",
+    "committer": "scanhex12",
+    "date": "2025-10-15T21:23:47+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/f02519621d1f97f353e5f521a3528c6bb4257dab"
+  },
+  {
+    "sha": "a360d63511b98f41aeef8320ee23c929a399cdc3",
+    "message": "better fix",
+    "author": "scanhex12",
+    "committer": "scanhex12",
+    "date": "2025-10-15T21:10:09+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/a360d63511b98f41aeef8320ee23c929a399cdc3"
+  },
+  {
+    "sha": "817ef6e7f79a4fc42fd35212a86db8100641376f",
+    "message": "update docs",
+    "author": "Michicosun",
+    "committer": "Michicosun",
+    "date": "2025-10-15T21:04:54+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/817ef6e7f79a4fc42fd35212a86db8100641376f"
+  },
+  {
+    "sha": "816a390e33a1054bf27bc62ed48ac2234cf17af3",
+    "message": "Merge pull request #88584 from azat/sync-profile-events\n\nSync ProfileEvents",
+    "author": "azat",
+    "committer": "web-flow",
+    "date": "2025-10-15T20:30:51+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/816a390e33a1054bf27bc62ed48ac2234cf17af3"
+  },
+  {
+    "sha": "7f1ea1cbca02587f98cc9cf9147127eaa8dfeec8",
+    "message": "Merge pull request #88603 from ClickHouse/auto/v25.3.7.194-lts\n\nUpdate version_date.tsv and changelog after v25.3.7.194-lts",
+    "author": "fm4v",
+    "committer": "web-flow",
+    "date": "2025-10-15T18:58:12+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/7f1ea1cbca02587f98cc9cf9147127eaa8dfeec8"
+  },
+  {
+    "sha": "6c32e02367f900c76c57bb978171cbfd498ec8ce",
+    "message": "Merge pull request #88562 from ClickHouse/ci_catch_exception_in_try_catch\n\nCI: Wrap logs collection in try/catch",
+    "author": "maxknv",
+    "committer": "web-flow",
+    "date": "2025-10-15T18:42:24+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/6c32e02367f900c76c57bb978171cbfd498ec8ce"
+  },
+  {
+    "sha": "592092fb681cf423c3a1f75e4152d1246fb13eab",
+    "message": "fix: set only_analyze to true for Analyzer DDL validation",
+    "author": "maxjustus",
+    "committer": "maxjustus",
+    "date": "2025-10-08T16:33:26+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/592092fb681cf423c3a1f75e4152d1246fb13eab"
+  },
+  {
+    "sha": "b920935c2f756de4dfc1f0fb00928768b00d16ed",
+    "message": "fix: update DDL tests for new analyzer",
+    "author": "maxjustus",
+    "committer": "maxjustus",
+    "date": "2025-10-07T20:37:59+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/b920935c2f756de4dfc1f0fb00928768b00d16ed"
+  },
+  {
+    "sha": "0409e4b69cbaa58990f2e919c394a2240e30e4af",
+    "message": "fix: handle recursive default expressions for new analyzer path",
+    "author": "maxjustus",
+    "committer": "maxjustus",
+    "date": "2025-10-03T12:35:30+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/0409e4b69cbaa58990f2e919c394a2240e30e4af"
+  },
+  {
+    "sha": "09ed44b805984935d67e32d84e4bdaad8263aa94",
+    "message": "fix: match old analyzer error for matcher nodes in default expressions",
+    "author": "maxjustus",
+    "committer": "maxjustus",
+    "date": "2025-10-03T00:13:43+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/09ed44b805984935d67e32d84e4bdaad8263aa94"
+  },
+  {
+    "sha": "7387cc5562fae2aa32ad23503cae873fb5397f90",
+    "message": "fix: skip validating default expressions if there are none in DDL",
+    "author": "maxjustus",
+    "committer": "maxjustus",
+    "date": "2025-10-02T19:56:05+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/7387cc5562fae2aa32ad23503cae873fb5397f90"
+  },
+  {
+    "sha": "e19a83b8263c19b0b300140249e9f7d1d7d43c68",
+    "message": "feat: enable new analyzer use for CREATE/UPDATE queries when resolving default expressions",
+    "author": "maxjustus",
+    "committer": "maxjustus",
+    "date": "2025-10-01T22:02:11+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/e19a83b8263c19b0b300140249e9f7d1d7d43c68"
+  },
+  {
+    "sha": "84fcb8b043b323f69cd41101dedd20bee41dd506",
+    "message": "Merge pull request #88601 from ClickHouse/ci_minor_issues\n\nCI: Truncate to big PR summary comment",
+    "author": "maxknv",
+    "committer": "web-flow",
+    "date": "2025-10-15T18:33:29+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/84fcb8b043b323f69cd41101dedd20bee41dd506"
+  },
+  {
+    "sha": "03b1c26494a75cd70c014aaab2dbe09a921bc6a3",
+    "message": "Merge pull request #88595 from ClickHouse/ci_custom_url_for_cidb_read\n\nCI: Set custom CIDB URL for reading statistics from CIDB",
+    "author": "maxknv",
+    "committer": "web-flow",
+    "date": "2025-10-15T18:33:04+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/03b1c26494a75cd70c014aaab2dbe09a921bc6a3"
+  },
+  {
+    "sha": "ffa784bca9c860de79daa90da6fb8d1c05d98e5a",
+    "message": "Update version_date.tsv and changelogs after v25.3.7.194-lts",
+    "author": "robot-clickhouse",
+    "committer": "robot-clickhouse",
+    "date": "2025-10-15T18:08:41+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/ffa784bca9c860de79daa90da6fb8d1c05d98e5a"
+  },
+  {
+    "sha": "db280c671726163b3eef420e3b8d52f45a6ee239",
+    "message": "Leave original function IN agruments in consistent state",
+    "author": "davenger",
+    "committer": "davenger",
+    "date": "2025-10-15T17:37:13+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/db280c671726163b3eef420e3b8d52f45a6ee239"
+  },
+  {
+    "sha": "e79e228173a76ecb0aeed26f0ad19ea85a1cc41e",
+    "message": "Test cases that reproduce #88569",
+    "author": "davenger",
+    "committer": "davenger",
+    "date": "2025-10-15T17:30:20+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/e79e228173a76ecb0aeed26f0ad19ea85a1cc41e"
+  },
+  {
+    "sha": "966be7436586fb8368003576a11b4e0855ea024b",
+    "message": "CI: Minor fixes",
+    "author": "maxknv",
+    "committer": "maxknv",
+    "date": "2025-10-15T17:18:00+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/966be7436586fb8368003576a11b4e0855ea024b"
+  },
+  {
+    "sha": "d5151b55012a91f9acf0c2cfdb75cf97dc0c9736",
+    "message": "Support limit in bytes for joined_block_split_single_row",
+    "author": "vdimir",
+    "committer": "vdimir",
+    "date": "2025-10-15T17:17:30+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/d5151b55012a91f9acf0c2cfdb75cf97dc0c9736"
+  },
+  {
+    "sha": "bf667e76b03ed074c2b22454c993f615cf09b753",
+    "message": "Fixes",
+    "author": "PedroTadim",
+    "committer": "PedroTadim",
+    "date": "2025-10-15T16:41:21+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/bf667e76b03ed074c2b22454c993f615cf09b753"
+  },
+  {
+    "sha": "87b4fc2fddbbfa8cd86fdfad71b819262a0e2b21",
+    "message": "Merge remote-tracking branch 'upstream/master' into fix-cyclic-dependency",
+    "author": "evillique",
+    "committer": "evillique",
+    "date": "2025-10-15T16:55:06+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/87b4fc2fddbbfa8cd86fdfad71b819262a0e2b21"
+  },
+  {
+    "sha": "9d342c11c00c0a6ce6a44c7b14a9d36b59cb2c01",
+    "message": "fix test",
+    "author": "Michicosun",
+    "committer": "Michicosun",
+    "date": "2025-10-15T16:46:09+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/9d342c11c00c0a6ce6a44c7b14a9d36b59cb2c01"
+  },
+  {
+    "sha": "ca2dda953cce7483f42d9c9920c7d9dc35a2662d",
+    "message": "Merge remote-tracking branch 'origin/master' into cleanup_stale_replicas",
+    "author": "alesapin",
+    "committer": "alesapin",
+    "date": "2025-10-15T16:43:45+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/ca2dda953cce7483f42d9c9920c7d9dc35a2662d"
+  },
+  {
+    "sha": "6a6bec590fd7f0a02f8922f09dfef7012e72248e",
+    "message": "Merge branch 'master' into cleanup_stale_replicas",
+    "author": "alesapin",
+    "committer": "alesapin",
+    "date": "2025-10-15T16:43:32+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/6a6bec590fd7f0a02f8922f09dfef7012e72248e"
+  },
+  {
+    "sha": "f947d6f5b7aba0522270b1898a922b0edb27d494",
+    "message": "test plain directory file name collision",
+    "author": "Michicosun",
+    "committer": "Michicosun",
+    "date": "2025-10-15T16:32:09+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/f947d6f5b7aba0522270b1898a922b0edb27d494"
+  },
+  {
+    "sha": "7d43c028f7f3feebc40d754c694bbafdc5d8d44e",
+    "message": "CI: Set custom CIDB URL for reading statistics from CIDB",
+    "author": "maxknv",
+    "committer": "maxknv",
+    "date": "2025-10-15T16:29:56+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/7d43c028f7f3feebc40d754c694bbafdc5d8d44e"
+  },
+  {
+    "sha": "f338b517d1cf2d8cb5bff29c30738a4aebe5770a",
+    "message": "Support more engines on database peers",
+    "author": "PedroTadim",
+    "committer": "PedroTadim",
+    "date": "2025-10-15T16:25:27+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/f338b517d1cf2d8cb5bff29c30738a4aebe5770a"
+  },
+  {
+    "sha": "89201670485d1bb0504a592ce2ea902eeee66d4a",
+    "message": "Merge remote-tracking branch 'blessed/master' into no_symbols",
+    "author": "Algunenano",
+    "committer": "Algunenano",
+    "date": "2025-10-15T16:23:42+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/89201670485d1bb0504a592ce2ea902eeee66d4a"
+  },
+  {
+    "sha": "b70d91f52433734f48d6e6e34a2f019813023436",
+    "message": "CI: Wrap logs collection in try/catch",
+    "author": "maxknv",
+    "committer": "maxknv",
+    "date": "2025-10-15T16:19:45+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/b70d91f52433734f48d6e6e34a2f019813023436"
+  },
+  {
+    "sha": "eed15f0e02ba0549f63f585b9264f14d98b2e8f9",
+    "message": "Merge branch 'master' into fix-group-by-injective-bad-type",
+    "author": "devcrafter",
+    "committer": "web-flow",
+    "date": "2025-10-15T16:12:01+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/eed15f0e02ba0549f63f585b9264f14d98b2e8f9"
+  },
+  {
+    "sha": "2d06e23217700797f66415cfc38b1fd5e5e70d93",
+    "message": "Merge branch 'master' into disable_catalogs_in_system_tables",
+    "author": "alesapin",
+    "committer": "web-flow",
+    "date": "2025-10-15T16:09:23+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/2d06e23217700797f66415cfc38b1fd5e5e70d93"
+  },
+  {
+    "sha": "eee98336c1716d7eda247af616b28d45af0cefa6",
+    "message": "Merge pull request #86628 from ClickHouse/s3queue-make-bucket-lock-persistent-node-in-keeper\n\ns3queue: make bucket lock in ordered mode persistent; add keeper fault injection in tests",
+    "author": "kssenii",
+    "committer": "web-flow",
+    "date": "2025-10-15T16:07:38+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/eee98336c1716d7eda247af616b28d45af0cefa6"
+  },
+  {
+    "sha": "45201ef544e8c4ebac4c3a09048f926dc3f563e0",
+    "message": "Remove the timeout change, this is not related to PR",
+    "author": "leshikus",
+    "committer": "leshikus",
+    "date": "2025-10-15T15:53:30+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/45201ef544e8c4ebac4c3a09048f926dc3f563e0"
+  },
+  {
+    "sha": "62b4e8c4b95a0bccbc6cb309317ec4b14de1cebb",
+    "message": "Show catalogs in SHOW TABLES",
+    "author": "alesapin",
+    "committer": "alesapin",
+    "date": "2025-10-15T15:48:44+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/62b4e8c4b95a0bccbc6cb309317ec4b14de1cebb"
+  },
+  {
+    "sha": "d8a0f03f463acd66ea2a9eebdffc02341ce38c45",
+    "message": "Revert",
+    "author": "PedroTadim",
+    "committer": "PedroTadim",
+    "date": "2025-10-15T15:45:21+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/d8a0f03f463acd66ea2a9eebdffc02341ce38c45"
+  },
+  {
+    "sha": "ee7e7f2a27ee04919f0e1ec56b5d170505223d15",
+    "message": "Merge pull request #88472 from ClickHouse/revert-88342-fix/test_ddl_worker_with_loopback_hosts\n\nRevert \"Harden test_ddl_worker_with_loopback_hosts against CI flakes\" and add proper fix",
+    "author": "alesapin",
+    "committer": "web-flow",
+    "date": "2025-10-15T15:40:37+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/ee7e7f2a27ee04919f0e1ec56b5d170505223d15"
+  },
+  {
+    "sha": "15899fb49019a892f75e1ce54c27a82e10cd4723",
+    "message": "More tables and storage_policy doesn't exist for SharedJoin and SharedSet",
+    "author": "PedroTadim",
+    "committer": "PedroTadim",
+    "date": "2025-10-15T15:36:30+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/15899fb49019a892f75e1ce54c27a82e10cd4723"
+  },
+  {
+    "sha": "66ee7a434bd457f11ff14d43034ee1e9625b62c7",
+    "message": "Missing table oracle settings for peer tables",
+    "author": "PedroTadim",
+    "committer": "PedroTadim",
+    "date": "2025-10-15T15:33:04+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/66ee7a434bd457f11ff14d43034ee1e9625b62c7"
+  },
+  {
+    "sha": "0b0dd55ee2a261a2e6e8e50c798a04c24b2af00b",
+    "message": "Fix SQL SECURITY DEFINER with *cluster functions\n\nKeep shared ctx ptr in scope as interpreter copies weak ptr to it internally, which otherwise expires with ctor return.\n\nCloses #86629",
+    "author": "jmaicher",
+    "committer": "jmaicher",
+    "date": "2025-10-15T15:28:10+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/0b0dd55ee2a261a2e6e8e50c798a04c24b2af00b"
+  },
+  {
+    "sha": "6893b2c281a8bd39cb533ec2870267df13d96153",
+    "message": "remove subtree in reverse order",
+    "author": "Michicosun",
+    "committer": "Michicosun",
+    "date": "2025-10-15T15:24:40+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/6893b2c281a8bd39cb533ec2870267df13d96153"
+  },
+  {
+    "sha": "1ddc9afc19b8ed9a5abf04740dd4b0de7ca05e7d",
+    "message": "Merge branch 'ClickHouse:master' into map-functions",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-15T15:22:24+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/1ddc9afc19b8ed9a5abf04740dd4b0de7ca05e7d"
+  },
+  {
+    "sha": "7e31d41cada315d2982383b46e17e8f60b49ddb8",
+    "message": "Merge pull request #88125 from Blargian/other_functions\n\nDocs: move functions to source",
+    "author": "Blargian",
+    "committer": "web-flow",
+    "date": "2025-10-15T15:21:50+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/7e31d41cada315d2982383b46e17e8f60b49ddb8"
+  },
+  {
+    "sha": "2a4f57a86ef80130bb3413f116fd2b480623c44d",
+    "message": "Very explicit API",
+    "author": "alesapin",
+    "committer": "alesapin",
+    "date": "2025-10-15T15:10:00+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/2a4f57a86ef80130bb3413f116fd2b480623c44d"
+  },
+  {
+    "sha": "df3b91d1f90a9d7985414ca0642c69382c3026ee",
+    "message": "Test with CROSS join on left side",
+    "author": "devcrafter",
+    "committer": "devcrafter",
+    "date": "2025-10-15T15:03:10+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/df3b91d1f90a9d7985414ca0642c69382c3026ee"
+  },
+  {
+    "sha": "c55bad4aa1b01d8df60a1f2d22799b0704ccfe38",
+    "message": "Merge pull request #88457 from ClickHouse/fix-ci-libfuzzers\n\nImprove CI libfuzzer - add multithreading, increase run time.",
+    "author": "yakov-olkhovskiy",
+    "committer": "web-flow",
+    "date": "2025-10-15T15:02:33+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/c55bad4aa1b01d8df60a1f2d22799b0704ccfe38"
+  },
+  {
+    "sha": "d2c395b492f544430601082853a3985e9534f212",
+    "message": "Merge pull request #88573 from azat/tests/test_async_load_databases\n\ntest: fix flakiness of test_async_load_databases (pushing to MV reordered and lack of proper cleanup)",
+    "author": "azat",
+    "committer": "web-flow",
+    "date": "2025-10-15T14:57:50+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/d2c395b492f544430601082853a3985e9534f212"
+  },
+  {
+    "sha": "4270426a5ef8fb9abdb8c03b9b955cdbe5c728ef",
+    "message": "Fix backups.max_attempts_after_bad_version for big clusters",
+    "author": "Felixoid",
+    "committer": "Felixoid",
+    "date": "2025-10-13T20:36:03+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/4270426a5ef8fb9abdb8c03b9b955cdbe5c728ef"
+  },
+  {
+    "sha": "b436c738c824efc24c1091cae0bbe3a154471759",
+    "message": "Move gereric concurrency part to a helper",
+    "author": "Felixoid",
+    "committer": "Felixoid",
+    "date": "2025-10-13T20:29:06+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/b436c738c824efc24c1091cae0bbe3a154471759"
+  },
+  {
+    "sha": "b14fdfb03977ecfbf8f59d13e9ebd5917324a4ef",
+    "message": "It doesn't exist",
+    "author": "PedroTadim",
+    "committer": "PedroTadim",
+    "date": "2025-10-15T14:47:29+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/b14fdfb03977ecfbf8f59d13e9ebd5917324a4ef"
+  },
+  {
+    "sha": "a7d26849d8bfb8616e55ec3e65b0500cb27427e5",
+    "message": "fix review issues",
+    "author": "Michicosun",
+    "committer": "Michicosun",
+    "date": "2025-10-15T14:47:17+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/a7d26849d8bfb8616e55ec3e65b0500cb27427e5"
+  },
+  {
+    "sha": "bde91f0c78d0f02191eb1df7a092d840a548713f",
+    "message": "Merge pull request #84423 from JiaQiTang98/paimon-support\n\nStep1: Paimon table function support",
+    "author": "hanfei1991",
+    "committer": "web-flow",
+    "date": "2025-10-15T14:42:15+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/bde91f0c78d0f02191eb1df7a092d840a548713f"
+  },
+  {
+    "sha": "d6925202b5378a7afc9418ed687028144b828175",
+    "message": "Merge pull request #88007 from vitlibar/fix-undefined-behaviour-in-timeseries-group-array\n\nFix undefined behaviour in timeSeriesGroupArray()",
+    "author": "vitlibar",
+    "committer": "web-flow",
+    "date": "2025-10-15T14:35:35+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/d6925202b5378a7afc9418ed687028144b828175"
+  },
+  {
+    "sha": "4c5c1c7a1f9612ee31aea363c8b53081266ed0f3",
+    "message": "Remove the unit test timeout, it does not check unit tests for CI commit",
+    "author": "leshikus",
+    "committer": "leshikus",
+    "date": "2025-10-15T14:23:55+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/4c5c1c7a1f9612ee31aea363c8b53081266ed0f3"
+  },
+  {
+    "sha": "44cbdef9e17d79e56660f46f64db4e7ac53bb8f6",
+    "message": "Merge pull request #87625 from k-morozov/database_replicas_add_description\n\nAdd column descriptions in system.database_replicas",
+    "author": "vitlibar",
+    "committer": "web-flow",
+    "date": "2025-10-15T14:23:27+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/44cbdef9e17d79e56660f46f64db4e7ac53bb8f6"
+  },
+  {
+    "sha": "8b078e7d34d8226dbf9b9bd80f31057928c64e10",
+    "message": "better reflect",
+    "author": "Michicosun",
+    "committer": "Michicosun",
+    "date": "2025-10-15T14:23:00+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/8b078e7d34d8226dbf9b9bd80f31057928c64e10"
+  },
+  {
+    "sha": "1c27ea6f21e23fb09e7aaaf78a28017352e44e28",
+    "message": "reflect change into the tests",
+    "author": "Michicosun",
+    "committer": "Michicosun",
+    "date": "2025-10-15T14:22:29+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/1c27ea6f21e23fb09e7aaaf78a28017352e44e28"
+  },
+  {
+    "sha": "4f120c14c729e9e37b4b32a26707d7c8d31a7993",
+    "message": "fix recursive directory move for plain-rewritable disks",
+    "author": "Michicosun",
+    "committer": "Michicosun",
+    "date": "2025-10-15T14:22:13+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/4f120c14c729e9e37b4b32a26707d7c8d31a7993"
+  },
+  {
+    "sha": "5eb09dc2b817b0b97e0d5e033e88b021f4afe7c8",
+    "message": "Remove the first test timeout message",
+    "author": "leshikus",
+    "committer": "leshikus",
+    "date": "2025-10-15T14:06:27+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/5eb09dc2b817b0b97e0d5e033e88b021f4afe7c8"
+  },
+  {
+    "sha": "eab6b3b02c35d14a58eea7f151807f2c2f146a40",
+    "message": "Missing setting",
+    "author": "PedroTadim",
+    "committer": "PedroTadim",
+    "date": "2025-10-15T14:04:40+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/eab6b3b02c35d14a58eea7f151807f2c2f146a40"
+  },
+  {
+    "sha": "7c38e016b688d2e6f054e3439819f197691ca52c",
+    "message": "Add SIGKILL message",
+    "author": "leshikus",
+    "committer": "leshikus",
+    "date": "2025-10-15T14:00:46+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/7c38e016b688d2e6f054e3439819f197691ca52c"
+  },
+  {
+    "sha": "bb32bc23b76dfa78c797b34ed7c9a5f5be8e9968",
+    "message": "Fix terminating a process in a docker",
+    "author": "leshikus",
+    "committer": "leshikus",
+    "date": "2025-10-15T13:56:21+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/bb32bc23b76dfa78c797b34ed7c9a5f5be8e9968"
+  },
+  {
+    "sha": "0231c456c22b85342c4a19d927a6ec30f8841e1a",
+    "message": "Defensive lines",
+    "author": "PedroTadim",
+    "committer": "PedroTadim",
+    "date": "2025-10-15T13:56:10+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/0231c456c22b85342c4a19d927a6ec30f8841e1a"
+  },
+  {
+    "sha": "a5391e99f789dde6441425188981a949f137d359",
+    "message": "Merge pull request #88440 from korowa/fix-gby-overflow-sparse\n\nFix sparse columns aggregation for any overflow mode",
+    "author": "antaljanosbenjamin",
+    "committer": "web-flow",
+    "date": "2025-10-15T13:55:54+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/a5391e99f789dde6441425188981a949f137d359"
+  },
+  {
+    "sha": "f2cd763215cf3b1c4a44c8b3c5811f8925fb4245",
+    "message": "Merge pull request #83586 from ClickHouse/revert-83490-revert-82535-compression-logs-profile-events\n\nRevert \"Revert \"Compress logs and profile events in the native protocol\"\"",
+    "author": "alexey-milovidov",
+    "committer": "web-flow",
+    "date": "2025-10-15T14:01:02+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/f2cd763215cf3b1c4a44c8b3c5811f8925fb4245"
+  },
+  {
+    "sha": "008f8ed1f8940dc73703a28961d2e42912a335ff",
+    "message": "Generate UUIDs and fixes",
+    "author": "PedroTadim",
+    "committer": "PedroTadim",
+    "date": "2025-10-15T13:07:07+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/008f8ed1f8940dc73703a28961d2e42912a335ff"
+  },
+  {
+    "sha": "a4b6a27928aca6db2d2ddbf106a540273d1b76d6",
+    "message": "Update Server.cpp",
+    "author": "Algunenano",
+    "committer": "web-flow",
+    "date": "2025-10-15T13:31:09+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/a4b6a27928aca6db2d2ddbf106a540273d1b76d6"
+  },
+  {
+    "sha": "54e3228327ea9e364146c089fbd19471ce5c3d75",
+    "message": "Introduce an option to disable all debug symbols",
+    "author": "Algunenano",
+    "committer": "Algunenano",
+    "date": "2025-10-15T13:29:23+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/54e3228327ea9e364146c089fbd19471ce5c3d75"
+  },
+  {
+    "sha": "89f06a20927b31761e395bbd9eaab7305605193e",
+    "message": "better calculation of task size for text index",
+    "author": "CurtizJ",
+    "committer": "CurtizJ",
+    "date": "2025-10-15T13:29:07+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/89f06a20927b31761e395bbd9eaab7305605193e"
+  },
+  {
+    "sha": "af6293aaef01cc864487bf0fcb0f74601124167f",
+    "message": "Sync ProfileEvents",
+    "author": "azat",
+    "committer": "azat",
+    "date": "2025-10-15T13:22:42+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/af6293aaef01cc864487bf0fcb0f74601124167f"
+  },
+  {
+    "sha": "36567ae43f3c300846c6891bf6afc285a3479ea4",
+    "message": "Update example",
+    "author": "Avogar",
+    "committer": "web-flow",
+    "date": "2025-10-15T13:06:50+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/36567ae43f3c300846c6891bf6afc285a3479ea4"
+  },
+  {
+    "sha": "7599e4566cc83092cb5d52d559f5dc380bdffe7c",
+    "message": "Make a note about JSON keys with nulls in the docs",
+    "author": "Avogar",
+    "committer": "web-flow",
+    "date": "2025-10-15T13:05:46+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/7599e4566cc83092cb5d52d559f5dc380bdffe7c"
+  },
+  {
+    "sha": "bb9500dd2ed0c6631cf8f53733b89674488bc651",
+    "message": "More replicated databases settings",
+    "author": "PedroTadim",
+    "committer": "PedroTadim",
+    "date": "2025-10-15T13:02:19+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/bb9500dd2ed0c6631cf8f53733b89674488bc651"
+  },
+  {
+    "sha": "9c83ae79b5e911ad2cc1eba9610259990e314920",
+    "message": "Update Server.cpp",
+    "author": "Algunenano",
+    "committer": "web-flow",
+    "date": "2025-10-15T13:00:24+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/9c83ae79b5e911ad2cc1eba9610259990e314920"
+  },
+  {
+    "sha": "f7460a6696b2b03ee4c61c7c5ea8c5a8bc1e6e21",
+    "message": "Update probabilities",
+    "author": "PedroTadim",
+    "committer": "PedroTadim",
+    "date": "2025-10-15T12:37:54+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/f7460a6696b2b03ee4c61c7c5ea8c5a8bc1e6e21"
+  },
+  {
+    "sha": "bb24b61b1dc9dd4b85a17f5861b63a9f1b8bf608",
+    "message": "Update Server.cpp",
+    "author": "Algunenano",
+    "committer": "web-flow",
+    "date": "2025-10-15T12:34:03+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/bb24b61b1dc9dd4b85a17f5861b63a9f1b8bf608"
+  },
+  {
+    "sha": "6ba78f204136f71f9b9bda20c5bf5bef6837a1fb",
+    "message": "Merge pull request #88544 from ClickHouse/fix_pmt\n\nFix `ColumnBLOB should be converted to a regular column before usage` from `CREATE AS SELECT`",
+    "author": "nickitat",
+    "committer": "web-flow",
+    "date": "2025-10-15T12:24:39+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/6ba78f204136f71f9b9bda20c5bf5bef6837a1fb"
+  },
+  {
+    "sha": "6d76c316de9bbca60c580bb7766a6d351e5a1772",
+    "message": "Separate results in 01852_multiple_joins_with_union_join",
+    "author": "devcrafter",
+    "committer": "devcrafter",
+    "date": "2025-10-15T12:21:50+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/6d76c316de9bbca60c580bb7766a6d351e5a1772"
+  },
+  {
+    "sha": "703f510b77da58cf316e476df08b713f72de9a34",
+    "message": "tests: fix flakiness of test_async_load_databases due to pushing to MV reorder\n\nRefs: https://github.com/ClickHouse/ClickHouse/pull/88339#issuecomment-3406121252",
+    "author": "azat",
+    "committer": "azat",
+    "date": "2025-10-15T12:18:50+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/703f510b77da58cf316e476df08b713f72de9a34"
+  },
+  {
+    "sha": "764bb34624707e2db0ab0618918441fd8bfea690",
+    "message": "tests: fix test_async_load_databases flakiness",
+    "author": "azat",
+    "committer": "azat",
+    "date": "2025-10-15T12:09:40+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/764bb34624707e2db0ab0618918441fd8bfea690"
+  },
+  {
+    "sha": "0f1ff9c673bde87b706a6b49c018e4a985a5c06d",
+    "message": "Merge pull request #88198 from ClickHouse/fix_plain_undo\n\nFix plain object storage move directory operation undo",
+    "author": "Michicosun",
+    "committer": "web-flow",
+    "date": "2025-10-15T12:00:17+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/0f1ff9c673bde87b706a6b49c018e4a985a5c06d"
+  },
+  {
+    "sha": "1cbefbb76ce621955407b4f251acfad206280135",
+    "message": "Try to create more tables",
+    "author": "PedroTadim",
+    "committer": "PedroTadim",
+    "date": "2025-10-15T11:58:56+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/1cbefbb76ce621955407b4f251acfad206280135"
+  },
+  {
+    "sha": "845fc7538103c6338a2af8e2e744fe2ee64ab39a",
+    "message": "Merge pull request #88498 from buyval01/fix-darwin-build\n\nAdd missed include for build on darwin",
+    "author": "antaljanosbenjamin",
+    "committer": "web-flow",
+    "date": "2025-10-15T11:58:02+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/845fc7538103c6338a2af8e2e744fe2ee64ab39a"
+  },
+  {
+    "sha": "3f78be6e6a1493f6a097274028b1a621f76b5ebe",
+    "message": "Merge remote-tracking branch 'principal/master' into Fix_87887",
+    "author": "Ergus",
+    "committer": "Ergus",
+    "date": "2025-10-15T11:55:28+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/3f78be6e6a1493f6a097274028b1a621f76b5ebe"
+  },
+  {
+    "sha": "98cce3708aa7c75163a1fa8cfb40d548e4453311",
+    "message": "New settings and fix order",
+    "author": "PedroTadim",
+    "committer": "PedroTadim",
+    "date": "2025-10-15T11:53:08+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/98cce3708aa7c75163a1fa8cfb40d548e4453311"
+  },
+  {
+    "sha": "1bb7db24d5a721fb103e01da38b4fd0809f0509c",
+    "message": "add test",
+    "author": "Michicosun",
+    "committer": "Michicosun",
+    "date": "2025-10-15T11:41:49+00:00",
+    "url": "https://github.com/ClickHouse/ClickHouse/commit/1bb7db24d5a721fb103e01da38b4fd0809f0509c"
+  }
+]

@@ -1,0 +1,1482 @@
+[
+  {
+    "login": "kohsuke",
+    "contributions": 6028,
+    "profile_url": "https://github.com/kohsuke"
+  },
+  {
+    "login": "jglick",
+    "contributions": 3955,
+    "profile_url": "https://github.com/jglick"
+  },
+  {
+    "login": "daniel-beck",
+    "contributions": 1716,
+    "profile_url": "https://github.com/daniel-beck"
+  },
+  {
+    "login": "oleg-nenashev",
+    "contributions": 1459,
+    "profile_url": "https://github.com/oleg-nenashev"
+  },
+  {
+    "login": "renovate[bot]",
+    "contributions": 1406,
+    "profile_url": "https://github.com/apps/renovate"
+  },
+  {
+    "login": "dependabot[bot]",
+    "contributions": 927,
+    "profile_url": "https://github.com/apps/dependabot"
+  },
+  {
+    "login": "basil",
+    "contributions": 791,
+    "profile_url": "https://github.com/basil"
+  },
+  {
+    "login": "olivergondza",
+    "contributions": 602,
+    "profile_url": "https://github.com/olivergondza"
+  },
+  {
+    "login": "jenkins-release-bot",
+    "contributions": 591,
+    "profile_url": "https://github.com/jenkins-release-bot"
+  },
+  {
+    "login": "stephenc",
+    "contributions": 565,
+    "profile_url": "https://github.com/stephenc"
+  },
+  {
+    "login": "olamy",
+    "contributions": 555,
+    "profile_url": "https://github.com/olamy"
+  },
+  {
+    "login": "janfaracik",
+    "contributions": 517,
+    "profile_url": "https://github.com/janfaracik"
+  },
+  {
+    "login": "timja",
+    "contributions": 423,
+    "profile_url": "https://github.com/timja"
+  },
+  {
+    "login": "tfennelly",
+    "contributions": 317,
+    "profile_url": "https://github.com/tfennelly"
+  },
+  {
+    "login": "Vlatombe",
+    "contributions": 307,
+    "profile_url": "https://github.com/Vlatombe"
+  },
+  {
+    "login": "kutzi",
+    "contributions": 305,
+    "profile_url": "https://github.com/kutzi"
+  },
+  {
+    "login": "Wadeck",
+    "contributions": 271,
+    "profile_url": "https://github.com/Wadeck"
+  },
+  {
+    "login": "krisstern",
+    "contributions": 268,
+    "profile_url": "https://github.com/krisstern"
+  },
+  {
+    "login": "batmat",
+    "contributions": 260,
+    "profile_url": "https://github.com/batmat"
+  },
+  {
+    "login": "ssogabe",
+    "contributions": 248,
+    "profile_url": "https://github.com/ssogabe"
+  },
+  {
+    "login": "ndeloof",
+    "contributions": 236,
+    "profile_url": "https://github.com/ndeloof"
+  },
+  {
+    "login": "StefanSpieker",
+    "contributions": 212,
+    "profile_url": "https://github.com/StefanSpieker"
+  },
+  {
+    "login": "jsoref",
+    "contributions": 206,
+    "profile_url": "https://github.com/jsoref"
+  },
+  {
+    "login": "NotMyFault",
+    "contributions": 198,
+    "profile_url": "https://github.com/NotMyFault"
+  },
+  {
+    "login": "jtnord",
+    "contributions": 196,
+    "profile_url": "https://github.com/jtnord"
+  },
+  {
+    "login": "MarkEWaite",
+    "contributions": 194,
+    "profile_url": "https://github.com/MarkEWaite"
+  },
+  {
+    "login": "jeffret-b",
+    "contributions": 176,
+    "profile_url": "https://github.com/jeffret-b"
+  },
+  {
+    "login": "mawinter69",
+    "contributions": 151,
+    "profile_url": "https://github.com/mawinter69"
+  },
+  {
+    "login": "vjuranek",
+    "contributions": 145,
+    "profile_url": "https://github.com/vjuranek"
+  },
+  {
+    "login": "imod",
+    "contributions": 121,
+    "profile_url": "https://github.com/imod"
+  },
+  {
+    "login": "abayer",
+    "contributions": 109,
+    "profile_url": "https://github.com/abayer"
+  },
+  {
+    "login": "fqueiruga",
+    "contributions": 99,
+    "profile_url": "https://github.com/fqueiruga"
+  },
+  {
+    "login": "jvz",
+    "contributions": 90,
+    "profile_url": "https://github.com/jvz"
+  },
+  {
+    "login": "res0nance",
+    "contributions": 90,
+    "profile_url": "https://github.com/res0nance"
+  },
+  {
+    "login": "kzantow",
+    "contributions": 89,
+    "profile_url": "https://github.com/kzantow"
+  },
+  {
+    "login": "dwnusbaum",
+    "contributions": 83,
+    "profile_url": "https://github.com/dwnusbaum"
+  },
+  {
+    "login": "LinuxSuRen",
+    "contributions": 74,
+    "profile_url": "https://github.com/LinuxSuRen"
+  },
+  {
+    "login": "christ66",
+    "contributions": 74,
+    "profile_url": "https://github.com/christ66"
+  },
+  {
+    "login": "recena",
+    "contributions": 68,
+    "profile_url": "https://github.com/recena"
+  },
+  {
+    "login": "scherler",
+    "contributions": 65,
+    "profile_url": "https://github.com/scherler"
+  },
+  {
+    "login": "KostyaSha",
+    "contributions": 65,
+    "profile_url": "https://github.com/KostyaSha"
+  },
+  {
+    "login": "ohtake",
+    "contributions": 62,
+    "profile_url": "https://github.com/ohtake"
+  },
+  {
+    "login": "varmenise",
+    "contributions": 60,
+    "profile_url": "https://github.com/varmenise"
+  },
+  {
+    "login": "pjanouse",
+    "contributions": 55,
+    "profile_url": "https://github.com/pjanouse"
+  },
+  {
+    "login": "aheritier",
+    "contributions": 54,
+    "profile_url": "https://github.com/aheritier"
+  },
+  {
+    "login": "recampbell",
+    "contributions": 51,
+    "profile_url": "https://github.com/recampbell"
+  },
+  {
+    "login": "MRamonLeon",
+    "contributions": 50,
+    "profile_url": "https://github.com/MRamonLeon"
+  },
+  {
+    "login": "uhafner",
+    "contributions": 47,
+    "profile_url": "https://github.com/uhafner"
+  },
+  {
+    "login": "alanharder",
+    "contributions": 47,
+    "profile_url": "https://github.com/alanharder"
+  },
+  {
+    "login": "slide",
+    "contributions": 45,
+    "profile_url": "https://github.com/slide"
+  },
+  {
+    "login": "amuniz",
+    "contributions": 45,
+    "profile_url": "https://github.com/amuniz"
+  },
+  {
+    "login": "lacostej",
+    "contributions": 44,
+    "profile_url": "https://github.com/lacostej"
+  },
+  {
+    "login": "ikedam",
+    "contributions": 43,
+    "profile_url": "https://github.com/ikedam"
+  },
+  {
+    "login": "tan9",
+    "contributions": 43,
+    "profile_url": "https://github.com/tan9"
+  },
+  {
+    "login": "albers",
+    "contributions": 42,
+    "profile_url": "https://github.com/albers"
+  },
+  {
+    "login": "fredg02",
+    "contributions": 41,
+    "profile_url": "https://github.com/fredg02"
+  },
+  {
+    "login": "damianszczepanik",
+    "contributions": 41,
+    "profile_url": "https://github.com/damianszczepanik"
+  },
+  {
+    "login": "rsandell",
+    "contributions": 38,
+    "profile_url": "https://github.com/rsandell"
+  },
+  {
+    "login": "lvotypko",
+    "contributions": 36,
+    "profile_url": "https://github.com/lvotypko"
+  },
+  {
+    "login": "benebsiny",
+    "contributions": 36,
+    "profile_url": "https://github.com/benebsiny"
+  },
+  {
+    "login": "oldelvet",
+    "contributions": 35,
+    "profile_url": "https://github.com/oldelvet"
+  },
+  {
+    "login": "gbhat618",
+    "contributions": 33,
+    "profile_url": "https://github.com/gbhat618"
+  },
+  {
+    "login": "fbelzunc",
+    "contributions": 32,
+    "profile_url": "https://github.com/fbelzunc"
+  },
+  {
+    "login": "mustafau",
+    "contributions": 32,
+    "profile_url": "https://github.com/mustafau"
+  },
+  {
+    "login": "huybrechts",
+    "contributions": 28,
+    "profile_url": "https://github.com/huybrechts"
+  },
+  {
+    "login": "zbynek",
+    "contributions": 28,
+    "profile_url": "https://github.com/zbynek"
+  },
+  {
+    "login": "csimons",
+    "contributions": 28,
+    "profile_url": "https://github.com/csimons"
+  },
+  {
+    "login": "paxswill",
+    "contributions": 26,
+    "profile_url": "https://github.com/paxswill"
+  },
+  {
+    "login": "jieryn",
+    "contributions": 26,
+    "profile_url": "https://github.com/jieryn"
+  },
+  {
+    "login": "ridemountainpig",
+    "contributions": 25,
+    "profile_url": "https://github.com/ridemountainpig"
+  },
+  {
+    "login": "orrc",
+    "contributions": 25,
+    "profile_url": "https://github.com/orrc"
+  },
+  {
+    "login": "strangelookingnerd",
+    "contributions": 23,
+    "profile_url": "https://github.com/strangelookingnerd"
+  },
+  {
+    "login": "SohamJuneja",
+    "contributions": 23,
+    "profile_url": "https://github.com/SohamJuneja"
+  },
+  {
+    "login": "stisti",
+    "contributions": 22,
+    "profile_url": "https://github.com/stisti"
+  },
+  {
+    "login": "romenrg",
+    "contributions": 20,
+    "profile_url": "https://github.com/romenrg"
+  },
+  {
+    "login": "Dohbedoh",
+    "contributions": 20,
+    "profile_url": "https://github.com/Dohbedoh"
+  },
+  {
+    "login": "Jimilian",
+    "contributions": 20,
+    "profile_url": "https://github.com/Jimilian"
+  },
+  {
+    "login": "deadmoose",
+    "contributions": 20,
+    "profile_url": "https://github.com/deadmoose"
+  },
+  {
+    "login": "Langer0416",
+    "contributions": 19,
+    "profile_url": "https://github.com/Langer0416"
+  },
+  {
+    "login": "darxriggs",
+    "contributions": 19,
+    "profile_url": "https://github.com/darxriggs"
+  },
+  {
+    "login": "frankie139506",
+    "contributions": 19,
+    "profile_url": "https://github.com/frankie139506"
+  },
+  {
+    "login": "yaroslavafenkin",
+    "contributions": 19,
+    "profile_url": "https://github.com/yaroslavafenkin"
+  },
+  {
+    "login": "apuig",
+    "contributions": 19,
+    "profile_url": "https://github.com/apuig"
+  },
+  {
+    "login": "lemeurherve",
+    "contributions": 18,
+    "profile_url": "https://github.com/lemeurherve"
+  },
+  {
+    "login": "jetersen",
+    "contributions": 18,
+    "profile_url": "https://github.com/jetersen"
+  },
+  {
+    "login": "svanoort",
+    "contributions": 18,
+    "profile_url": "https://github.com/svanoort"
+  },
+  {
+    "login": "liorhson",
+    "contributions": 17,
+    "profile_url": "https://github.com/liorhson"
+  },
+  {
+    "login": "daspilker",
+    "contributions": 16,
+    "profile_url": "https://github.com/daspilker"
+  },
+  {
+    "login": "Kevin-CB",
+    "contributions": 16,
+    "profile_url": "https://github.com/Kevin-CB"
+  },
+  {
+    "login": "github-actions[bot]",
+    "contributions": 16,
+    "profile_url": "https://github.com/apps/github-actions"
+  },
+  {
+    "login": "glasswalk3r",
+    "contributions": 16,
+    "profile_url": "https://github.com/glasswalk3r"
+  },
+  {
+    "login": "offa",
+    "contributions": 16,
+    "profile_url": "https://github.com/offa"
+  },
+  {
+    "login": "caseyduquettesc",
+    "contributions": 15,
+    "profile_url": "https://github.com/caseyduquettesc"
+  },
+  {
+    "login": "rodrigc",
+    "contributions": 15,
+    "profile_url": "https://github.com/rodrigc"
+  },
+  {
+    "login": "mikecirioli",
+    "contributions": 15,
+    "profile_url": "https://github.com/mikecirioli"
+  },
+  {
+    "login": "alecharp",
+    "contributions": 14,
+    "profile_url": "https://github.com/alecharp"
+  },
+  {
+    "login": "bkmeneguello",
+    "contributions": 14,
+    "profile_url": "https://github.com/bkmeneguello"
+  },
+  {
+    "login": "eltociear",
+    "contributions": 14,
+    "profile_url": "https://github.com/eltociear"
+  },
+  {
+    "login": "bap2000",
+    "contributions": 14,
+    "profile_url": "https://github.com/bap2000"
+  },
+  {
+    "login": "escoem",
+    "contributions": 14,
+    "profile_url": "https://github.com/escoem"
+  },
+  {
+    "login": "ksenia-nenasheva",
+    "contributions": 13,
+    "profile_url": "https://github.com/ksenia-nenasheva"
+  },
+  {
+    "login": "resmo",
+    "contributions": 12,
+    "profile_url": "https://github.com/resmo"
+  },
+  {
+    "login": "mattmoor",
+    "contributions": 12,
+    "profile_url": "https://github.com/mattmoor"
+  },
+  {
+    "login": "boaglio",
+    "contributions": 12,
+    "profile_url": "https://github.com/boaglio"
+  },
+  {
+    "login": "ydubreuil",
+    "contributions": 12,
+    "profile_url": "https://github.com/ydubreuil"
+  },
+  {
+    "login": "fcojfernandez",
+    "contributions": 11,
+    "profile_url": "https://github.com/fcojfernandez"
+  },
+  {
+    "login": "mc1arke",
+    "contributions": 11,
+    "profile_url": "https://github.com/mc1arke"
+  },
+  {
+    "login": "petere",
+    "contributions": 11,
+    "profile_url": "https://github.com/petere"
+  },
+  {
+    "login": "magnayn",
+    "contributions": 11,
+    "profile_url": "https://github.com/magnayn"
+  },
+  {
+    "login": "molekamp",
+    "contributions": 11,
+    "profile_url": "https://github.com/molekamp"
+  },
+  {
+    "login": "kuisathaverat",
+    "contributions": 10,
+    "profile_url": "https://github.com/kuisathaverat"
+  },
+  {
+    "login": "stellargo",
+    "contributions": 10,
+    "profile_url": "https://github.com/stellargo"
+  },
+  {
+    "login": "rseguy",
+    "contributions": 10,
+    "profile_url": "https://github.com/rseguy"
+  },
+  {
+    "login": "thomasgl-orange",
+    "contributions": 10,
+    "profile_url": "https://github.com/thomasgl-orange"
+  },
+  {
+    "login": "tejasdrolia",
+    "contributions": 10,
+    "profile_url": "https://github.com/tejasdrolia"
+  },
+  {
+    "login": "kevinburke",
+    "contributions": 10,
+    "profile_url": "https://github.com/kevinburke"
+  },
+  {
+    "login": "nairb774",
+    "contributions": 10,
+    "profile_url": "https://github.com/nairb774"
+  },
+  {
+    "login": "charanbir",
+    "contributions": 9,
+    "profile_url": "https://github.com/charanbir"
+  },
+  {
+    "login": "Zastai",
+    "contributions": 9,
+    "profile_url": "https://github.com/Zastai"
+  },
+  {
+    "login": "takashiharano",
+    "contributions": 9,
+    "profile_url": "https://github.com/takashiharano"
+  },
+  {
+    "login": "mebigfatguy",
+    "contributions": 9,
+    "profile_url": "https://github.com/mebigfatguy"
+  },
+  {
+    "login": "slonopotamus",
+    "contributions": 9,
+    "profile_url": "https://github.com/slonopotamus"
+  },
+  {
+    "login": "mkochenough",
+    "contributions": 9,
+    "profile_url": "https://github.com/mkochenough"
+  },
+  {
+    "login": "alvarolobato",
+    "contributions": 9,
+    "profile_url": "https://github.com/alvarolobato"
+  },
+  {
+    "login": "wolfs",
+    "contributions": 9,
+    "profile_url": "https://github.com/wolfs"
+  },
+  {
+    "login": "SoleneGK",
+    "contributions": 8,
+    "profile_url": "https://github.com/SoleneGK"
+  },
+  {
+    "login": "phoenix384",
+    "contributions": 8,
+    "profile_url": "https://github.com/phoenix384"
+  },
+  {
+    "login": "gcummings",
+    "contributions": 8,
+    "profile_url": "https://github.com/gcummings"
+  },
+  {
+    "login": "PaulSandoz",
+    "contributions": 8,
+    "profile_url": "https://github.com/PaulSandoz"
+  },
+  {
+    "login": "Mysterious-Dev",
+    "contributions": 8,
+    "profile_url": "https://github.com/Mysterious-Dev"
+  },
+  {
+    "login": "tauonico",
+    "contributions": 8,
+    "profile_url": "https://github.com/tauonico"
+  },
+  {
+    "login": "dtrebbien",
+    "contributions": 8,
+    "profile_url": "https://github.com/dtrebbien"
+  },
+  {
+    "login": "evernat",
+    "contributions": 7,
+    "profile_url": "https://github.com/evernat"
+  },
+  {
+    "login": "godfath3r",
+    "contributions": 7,
+    "profile_url": "https://github.com/godfath3r"
+  },
+  {
+    "login": "redlab",
+    "contributions": 7,
+    "profile_url": "https://github.com/redlab"
+  },
+  {
+    "login": "1weiho",
+    "contributions": 7,
+    "profile_url": "https://github.com/1weiho"
+  },
+  {
+    "login": "wolfgarnet",
+    "contributions": 7,
+    "profile_url": "https://github.com/wolfgarnet"
+  },
+  {
+    "login": "95jonpet",
+    "contributions": 7,
+    "profile_url": "https://github.com/95jonpet"
+  },
+  {
+    "login": "MadsNielsen",
+    "contributions": 7,
+    "profile_url": "https://github.com/MadsNielsen"
+  },
+  {
+    "login": "davidolorundare",
+    "contributions": 7,
+    "profile_url": "https://github.com/davidolorundare"
+  },
+  {
+    "login": "damienfinck",
+    "contributions": 7,
+    "profile_url": "https://github.com/damienfinck"
+  },
+  {
+    "login": "alauregaillard",
+    "contributions": 7,
+    "profile_url": "https://github.com/alauregaillard"
+  },
+  {
+    "login": "andresrc",
+    "contributions": 7,
+    "profile_url": "https://github.com/andresrc"
+  },
+  {
+    "login": "johnou",
+    "contributions": 6,
+    "profile_url": "https://github.com/johnou"
+  },
+  {
+    "login": "Egor18",
+    "contributions": 6,
+    "profile_url": "https://github.com/Egor18"
+  },
+  {
+    "login": "laurence-h",
+    "contributions": 6,
+    "profile_url": "https://github.com/laurence-h"
+  },
+  {
+    "login": "aman-raza",
+    "contributions": 6,
+    "profile_url": "https://github.com/aman-raza"
+  },
+  {
+    "login": "tomass",
+    "contributions": 6,
+    "profile_url": "https://github.com/tomass"
+  },
+  {
+    "login": "Riliane",
+    "contributions": 6,
+    "profile_url": "https://github.com/Riliane"
+  },
+  {
+    "login": "raul-arabaolaza",
+    "contributions": 6,
+    "profile_url": "https://github.com/raul-arabaolaza"
+  },
+  {
+    "login": "pjdarton",
+    "contributions": 6,
+    "profile_url": "https://github.com/pjdarton"
+  },
+  {
+    "login": "akiellor",
+    "contributions": 6,
+    "profile_url": "https://github.com/akiellor"
+  },
+  {
+    "login": "aHenryJard",
+    "contributions": 6,
+    "profile_url": "https://github.com/aHenryJard"
+  },
+  {
+    "login": "abhishekmaity",
+    "contributions": 6,
+    "profile_url": "https://github.com/abhishekmaity"
+  },
+  {
+    "login": "dukhlov",
+    "contributions": 6,
+    "profile_url": "https://github.com/dukhlov"
+  },
+  {
+    "login": "dominiquebrice",
+    "contributions": 6,
+    "profile_url": "https://github.com/dominiquebrice"
+  },
+  {
+    "login": "felfert",
+    "contributions": 6,
+    "profile_url": "https://github.com/felfert"
+  },
+  {
+    "login": "mfriedenhagen",
+    "contributions": 6,
+    "profile_url": "https://github.com/mfriedenhagen"
+  },
+  {
+    "login": "ialbors-pfc",
+    "contributions": 6,
+    "profile_url": "https://github.com/ialbors-pfc"
+  },
+  {
+    "login": "markawm",
+    "contributions": 6,
+    "profile_url": "https://github.com/markawm"
+  },
+  {
+    "login": "marco-miller",
+    "contributions": 6,
+    "profile_url": "https://github.com/marco-miller"
+  },
+  {
+    "login": "larrys",
+    "contributions": 6,
+    "profile_url": "https://github.com/larrys"
+  },
+  {
+    "login": "jgreffe",
+    "contributions": 6,
+    "profile_url": "https://github.com/jgreffe"
+  },
+  {
+    "login": "sghill",
+    "contributions": 5,
+    "profile_url": "https://github.com/sghill"
+  },
+  {
+    "login": "redsolo",
+    "contributions": 5,
+    "profile_url": "https://github.com/redsolo"
+  },
+  {
+    "login": "longngn",
+    "contributions": 5,
+    "profile_url": "https://github.com/longngn"
+  },
+  {
+    "login": "singghh",
+    "contributions": 5,
+    "profile_url": "https://github.com/singghh"
+  },
+  {
+    "login": "PierreBtz",
+    "contributions": 5,
+    "profile_url": "https://github.com/PierreBtz"
+  },
+  {
+    "login": "petermarcoen",
+    "contributions": 5,
+    "profile_url": "https://github.com/petermarcoen"
+  },
+  {
+    "login": "NicuPascu",
+    "contributions": 5,
+    "profile_url": "https://github.com/NicuPascu"
+  },
+  {
+    "login": "emonty",
+    "contributions": 5,
+    "profile_url": "https://github.com/emonty"
+  },
+  {
+    "login": "ManuelB",
+    "contributions": 5,
+    "profile_url": "https://github.com/ManuelB"
+  },
+  {
+    "login": "LarryNorth",
+    "contributions": 5,
+    "profile_url": "https://github.com/LarryNorth"
+  },
+  {
+    "login": "jernst",
+    "contributions": 5,
+    "profile_url": "https://github.com/jernst"
+  },
+  {
+    "login": "calvinpark",
+    "contributions": 5,
+    "profile_url": "https://github.com/calvinpark"
+  },
+  {
+    "login": "alexlehm",
+    "contributions": 5,
+    "profile_url": "https://github.com/alexlehm"
+  },
+  {
+    "login": "swiest",
+    "contributions": 4,
+    "profile_url": "https://github.com/swiest"
+  },
+  {
+    "login": "waldyr",
+    "contributions": 4,
+    "profile_url": "https://github.com/waldyr"
+  },
+  {
+    "login": "anafke",
+    "contributions": 4,
+    "profile_url": "https://github.com/anafke"
+  },
+  {
+    "login": "gulyaev13",
+    "contributions": 4,
+    "profile_url": "https://github.com/gulyaev13"
+  },
+  {
+    "login": "petehayes",
+    "contributions": 4,
+    "profile_url": "https://github.com/petehayes"
+  },
+  {
+    "login": "jonsten",
+    "contributions": 4,
+    "profile_url": "https://github.com/jonsten"
+  },
+  {
+    "login": "lmwang",
+    "contributions": 4,
+    "profile_url": "https://github.com/lmwang"
+  },
+  {
+    "login": "vivek",
+    "contributions": 4,
+    "profile_url": "https://github.com/vivek"
+  },
+  {
+    "login": "dduportal",
+    "contributions": 4,
+    "profile_url": "https://github.com/dduportal"
+  },
+  {
+    "login": "Pldi23",
+    "contributions": 4,
+    "profile_url": "https://github.com/Pldi23"
+  },
+  {
+    "login": "ilpianista",
+    "contributions": 4,
+    "profile_url": "https://github.com/ilpianista"
+  },
+  {
+    "login": "bozaro",
+    "contributions": 4,
+    "profile_url": "https://github.com/bozaro"
+  },
+  {
+    "login": "BobDu",
+    "contributions": 4,
+    "profile_url": "https://github.com/BobDu"
+  },
+  {
+    "login": "node",
+    "contributions": 4,
+    "profile_url": "https://github.com/node"
+  },
+  {
+    "login": "kconnor13",
+    "contributions": 4,
+    "profile_url": "https://github.com/kconnor13"
+  },
+  {
+    "login": "lewisbirks",
+    "contributions": 4,
+    "profile_url": "https://github.com/lewisbirks"
+  },
+  {
+    "login": "baaym",
+    "contributions": 4,
+    "profile_url": "https://github.com/baaym"
+  },
+  {
+    "login": "eidottermihi",
+    "contributions": 4,
+    "profile_url": "https://github.com/eidottermihi"
+  },
+  {
+    "login": "olivierdagenais",
+    "contributions": 4,
+    "profile_url": "https://github.com/olivierdagenais"
+  },
+  {
+    "login": "pjrt",
+    "contributions": 4,
+    "profile_url": "https://github.com/pjrt"
+  },
+  {
+    "login": "Si-So",
+    "contributions": 4,
+    "profile_url": "https://github.com/Si-So"
+  },
+  {
+    "login": "based2",
+    "contributions": 3,
+    "profile_url": "https://github.com/based2"
+  },
+  {
+    "login": "Austry",
+    "contributions": 3,
+    "profile_url": "https://github.com/Austry"
+  },
+  {
+    "login": "atmcarmo",
+    "contributions": 3,
+    "profile_url": "https://github.com/atmcarmo"
+  },
+  {
+    "login": "apprme",
+    "contributions": 3,
+    "profile_url": "https://github.com/apprme"
+  },
+  {
+    "login": "POPSuL",
+    "contributions": 3,
+    "profile_url": "https://github.com/POPSuL"
+  },
+  {
+    "login": "tsparber",
+    "contributions": 3,
+    "profile_url": "https://github.com/tsparber"
+  },
+  {
+    "login": "timp",
+    "contributions": 3,
+    "profile_url": "https://github.com/timp"
+  },
+  {
+    "login": "VirtualTim",
+    "contributions": 3,
+    "profile_url": "https://github.com/VirtualTim"
+  },
+  {
+    "login": "thomasvandoren",
+    "contributions": 3,
+    "profile_url": "https://github.com/thomasvandoren"
+  },
+  {
+    "login": "fengxx",
+    "contributions": 3,
+    "profile_url": "https://github.com/fengxx"
+  },
+  {
+    "login": "sylvestre",
+    "contributions": 3,
+    "profile_url": "https://github.com/sylvestre"
+  },
+  {
+    "login": "ctapobep",
+    "contributions": 3,
+    "profile_url": "https://github.com/ctapobep"
+  },
+  {
+    "login": "ddavison",
+    "contributions": 3,
+    "profile_url": "https://github.com/ddavison"
+  },
+  {
+    "login": "dwdyer",
+    "contributions": 3,
+    "profile_url": "https://github.com/dwdyer"
+  },
+  {
+    "login": "ikikko",
+    "contributions": 3,
+    "profile_url": "https://github.com/ikikko"
+  },
+  {
+    "login": "kevinlin18",
+    "contributions": 3,
+    "profile_url": "https://github.com/kevinlin18"
+  },
+  {
+    "login": "liketic",
+    "contributions": 3,
+    "profile_url": "https://github.com/liketic"
+  },
+  {
+    "login": "mleinart",
+    "contributions": 3,
+    "profile_url": "https://github.com/mleinart"
+  },
+  {
+    "login": "qxo",
+    "contributions": 3,
+    "profile_url": "https://github.com/qxo"
+  },
+  {
+    "login": "sfarbota",
+    "contributions": 3,
+    "profile_url": "https://github.com/sfarbota"
+  },
+  {
+    "login": "wyukawa",
+    "contributions": 3,
+    "profile_url": "https://github.com/wyukawa"
+  },
+  {
+    "login": "akshayabd",
+    "contributions": 3,
+    "profile_url": "https://github.com/akshayabd"
+  },
+  {
+    "login": "csiden",
+    "contributions": 3,
+    "profile_url": "https://github.com/csiden"
+  },
+  {
+    "login": "cesarsotovalero",
+    "contributions": 3,
+    "profile_url": "https://github.com/cesarsotovalero"
+  },
+  {
+    "login": "Wilfred",
+    "contributions": 3,
+    "profile_url": "https://github.com/Wilfred"
+  },
+  {
+    "login": "andham",
+    "contributions": 3,
+    "profile_url": "https://github.com/andham"
+  },
+  {
+    "login": "kukido",
+    "contributions": 3,
+    "profile_url": "https://github.com/kukido"
+  },
+  {
+    "login": "AlessandroMenti",
+    "contributions": 3,
+    "profile_url": "https://github.com/AlessandroMenti"
+  },
+  {
+    "login": "stikonas",
+    "contributions": 3,
+    "profile_url": "https://github.com/stikonas"
+  },
+  {
+    "login": "AbhyudayaSharma",
+    "contributions": 3,
+    "profile_url": "https://github.com/AbhyudayaSharma"
+  },
+  {
+    "login": "DuMaM",
+    "contributions": 3,
+    "profile_url": "https://github.com/DuMaM"
+  },
+  {
+    "login": "cliffano",
+    "contributions": 3,
+    "profile_url": "https://github.com/cliffano"
+  },
+  {
+    "login": "ringerc",
+    "contributions": 3,
+    "profile_url": "https://github.com/ringerc"
+  },
+  {
+    "login": "duemir",
+    "contributions": 3,
+    "profile_url": "https://github.com/duemir"
+  },
+  {
+    "login": "Sangaibisi",
+    "contributions": 3,
+    "profile_url": "https://github.com/Sangaibisi"
+  },
+  {
+    "login": "erwandf",
+    "contributions": 3,
+    "profile_url": "https://github.com/erwandf"
+  },
+  {
+    "login": "EstherAF",
+    "contributions": 3,
+    "profile_url": "https://github.com/EstherAF"
+  },
+  {
+    "login": "soid",
+    "contributions": 3,
+    "profile_url": "https://github.com/soid"
+  },
+  {
+    "login": "Grogdunn",
+    "contributions": 3,
+    "profile_url": "https://github.com/Grogdunn"
+  },
+  {
+    "login": "ingorichter",
+    "contributions": 3,
+    "profile_url": "https://github.com/ingorichter"
+  },
+  {
+    "login": "smccarthy",
+    "contributions": 3,
+    "profile_url": "https://github.com/smccarthy"
+  },
+  {
+    "login": "foxtrot9",
+    "contributions": 3,
+    "profile_url": "https://github.com/foxtrot9"
+  },
+  {
+    "login": "manandbytes",
+    "contributions": 3,
+    "profile_url": "https://github.com/manandbytes"
+  },
+  {
+    "login": "OEP",
+    "contributions": 3,
+    "profile_url": "https://github.com/OEP"
+  },
+  {
+    "login": "samrocketman",
+    "contributions": 3,
+    "profile_url": "https://github.com/samrocketman"
+  },
+  {
+    "login": "mpailloncy",
+    "contributions": 3,
+    "profile_url": "https://github.com/mpailloncy"
+  },
+  {
+    "login": "Bananeweizen",
+    "contributions": 3,
+    "profile_url": "https://github.com/Bananeweizen"
+  },
+  {
+    "login": "mmlegrand",
+    "contributions": 3,
+    "profile_url": "https://github.com/mmlegrand"
+  },
+  {
+    "login": "MartinNowak",
+    "contributions": 3,
+    "profile_url": "https://github.com/MartinNowak"
+  },
+  {
+    "login": "szpak",
+    "contributions": 3,
+    "profile_url": "https://github.com/szpak"
+  },
+  {
+    "login": "jeromepochat",
+    "contributions": 3,
+    "profile_url": "https://github.com/jeromepochat"
+  },
+  {
+    "login": "josiahhaswell",
+    "contributions": 3,
+    "profile_url": "https://github.com/josiahhaswell"
+  },
+  {
+    "login": "jpederzolli",
+    "contributions": 3,
+    "profile_url": "https://github.com/jpederzolli"
+  },
+  {
+    "login": "JoelJ",
+    "contributions": 3,
+    "profile_url": "https://github.com/JoelJ"
+  },
+  {
+    "login": "jbleduigou",
+    "contributions": 3,
+    "profile_url": "https://github.com/jbleduigou"
+  },
+  {
+    "login": "das7pad",
+    "contributions": 2,
+    "profile_url": "https://github.com/das7pad"
+  },
+  {
+    "login": "imeredith",
+    "contributions": 2,
+    "profile_url": "https://github.com/imeredith"
+  },
+  {
+    "login": "JackOfMostTrades",
+    "contributions": 2,
+    "profile_url": "https://github.com/JackOfMostTrades"
+  },
+  {
+    "login": "hayato1980",
+    "contributions": 2,
+    "profile_url": "https://github.com/hayato1980"
+  },
+  {
+    "login": "MUCCHU",
+    "contributions": 2,
+    "profile_url": "https://github.com/MUCCHU"
+  },
+  {
+    "login": "gnikonorov",
+    "contributions": 2,
+    "profile_url": "https://github.com/gnikonorov"
+  },
+  {
+    "login": "belingueres",
+    "contributions": 2,
+    "profile_url": "https://github.com/belingueres"
+  },
+  {
+    "login": "franciscoruiz",
+    "contributions": 2,
+    "profile_url": "https://github.com/franciscoruiz"
+  },
+  {
+    "login": "flabrie",
+    "contributions": 2,
+    "profile_url": "https://github.com/flabrie"
+  },
+  {
+    "login": "adamwolf",
+    "contributions": 2,
+    "profile_url": "https://github.com/adamwolf"
+  },
+  {
+    "login": "jan-z",
+    "contributions": 2,
+    "profile_url": "https://github.com/jan-z"
+  },
+  {
+    "login": "ventojna",
+    "contributions": 2,
+    "profile_url": "https://github.com/ventojna"
+  },
+  {
+    "login": "fuentesj",
+    "contributions": 2,
+    "profile_url": "https://github.com/fuentesj"
+  },
+  {
+    "login": "tsartarzan",
+    "contributions": 2,
+    "profile_url": "https://github.com/tsartarzan"
+  },
+  {
+    "login": "jcoste-orange",
+    "contributions": 2,
+    "profile_url": "https://github.com/jcoste-orange"
+  },
+  {
+    "login": "jorgenpt",
+    "contributions": 2,
+    "profile_url": "https://github.com/jorgenpt"
+  },
+  {
+    "login": "comuttun",
+    "contributions": 2,
+    "profile_url": "https://github.com/comuttun"
+  },
+  {
+    "login": "kaiinkinen",
+    "contributions": 2,
+    "profile_url": "https://github.com/kaiinkinen"
+  },
+  {
+    "login": "kmaehashi",
+    "contributions": 2,
+    "profile_url": "https://github.com/kmaehashi"
+  },
+  {
+    "login": "kpfleming",
+    "contributions": 2,
+    "profile_url": "https://github.com/kpfleming"
+  },
+  {
+    "login": "kevinsawicki",
+    "contributions": 2,
+    "profile_url": "https://github.com/kevinsawicki"
+  },
+  {
+    "login": "alshopov",
+    "contributions": 2,
+    "profile_url": "https://github.com/alshopov"
+  },
+  {
+    "login": "Simek",
+    "contributions": 2,
+    "profile_url": "https://github.com/Simek"
+  },
+  {
+    "login": "bernolanger",
+    "contributions": 2,
+    "profile_url": "https://github.com/bernolanger"
+  },
+  {
+    "login": "bmoyles",
+    "contributions": 2,
+    "profile_url": "https://github.com/bmoyles"
+  },
+  {
+    "login": "Carbenium",
+    "contributions": 2,
+    "profile_url": "https://github.com/Carbenium"
+  },
+  {
+    "login": "cquinn",
+    "contributions": 2,
+    "profile_url": "https://github.com/cquinn"
+  },
+  {
+    "login": "tfiskgul",
+    "contributions": 2,
+    "profile_url": "https://github.com/tfiskgul"
+  },
+  {
+    "login": "mrcarlosrendon",
+    "contributions": 2,
+    "profile_url": "https://github.com/mrcarlosrendon"
+  },
+  {
+    "login": "carlossg",
+    "contributions": 2,
+    "profile_url": "https://github.com/carlossg"
+  },
+  {
+    "login": "Chrimle",
+    "contributions": 2,
+    "profile_url": "https://github.com/Chrimle"
+  },
+  {
+    "login": "CMoH",
+    "contributions": 2,
+    "profile_url": "https://github.com/CMoH"
+  },
+  {
+    "login": "costincaraivan",
+    "contributions": 2,
+    "profile_url": "https://github.com/costincaraivan"
+  },
+  {
+    "login": "jcmoore3",
+    "contributions": 2,
+    "profile_url": "https://github.com/jcmoore3"
+  },
+  {
+    "login": "dapak",
+    "contributions": 2,
+    "profile_url": "https://github.com/dapak"
+  },
+  {
+    "login": "darinpope",
+    "contributions": 2,
+    "profile_url": "https://github.com/darinpope"
+  },
+  {
+    "login": "davidmc24",
+    "contributions": 2,
+    "profile_url": "https://github.com/davidmc24"
+  },
+  {
+    "login": "debayangg",
+    "contributions": 2,
+    "profile_url": "https://github.com/debayangg"
+  },
+  {
+    "login": "d-rep",
+    "contributions": 2,
+    "profile_url": "https://github.com/d-rep"
+  },
+  {
+    "login": "Elbandi",
+    "contributions": 2,
+    "profile_url": "https://github.com/Elbandi"
+  },
+  {
+    "login": "eas5",
+    "contributions": 2,
+    "profile_url": "https://github.com/eas5"
+  },
+  {
+    "login": "emanuelez",
+    "contributions": 2,
+    "profile_url": "https://github.com/emanuelez"
+  },
+  {
+    "login": "fedepell",
+    "contributions": 2,
+    "profile_url": "https://github.com/fedepell"
+  },
+  {
+    "login": "froque",
+    "contributions": 2,
+    "profile_url": "https://github.com/froque"
+  }
+]

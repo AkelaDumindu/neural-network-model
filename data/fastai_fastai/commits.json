@@ -1,0 +1,4002 @@
+[
+  {
+    "sha": "b342f8b5e975226e1e732dfb6922c9873b21a992",
+    "message": "clean",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2025-09-05T06:49:50+00:00",
+    "url": "https://github.com/fastai/fastai/commit/b342f8b5e975226e1e732dfb6922c9873b21a992"
+  },
+  {
+    "sha": "64d7e85e6a5fbebed3003fae10582b3c5bfe8d7b",
+    "message": "Merge pull request #4124 from FacuRoffet99/deprecation-fix\n\nAddress deprecation warnings in fp16 Callback",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2025-08-31T03:29:29+00:00",
+    "url": "https://github.com/fastai/fastai/commit/64d7e85e6a5fbebed3003fae10582b3c5bfe8d7b"
+  },
+  {
+    "sha": "7aa5c7657c5f29552aeccafced0dcd69d3af9118",
+    "message": "Fixed torch deprecations",
+    "author": "FacuRoffet99",
+    "committer": "web-flow",
+    "date": "2025-08-31T00:50:08+00:00",
+    "url": "https://github.com/fastai/fastai/commit/7aa5c7657c5f29552aeccafced0dcd69d3af9118"
+  },
+  {
+    "sha": "65f45d0b44f409df3ebbe5e0e4146a12f03a0dd0",
+    "message": "Merge pull request #4121 from austinvhuang/main\n\nMake SaveModelCallback fix compatible with TextLearner",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2025-08-21T02:48:08+00:00",
+    "url": "https://github.com/fastai/fastai/commit/65f45d0b44f409df3ebbe5e0e4146a12f03a0dd0"
+  },
+  {
+    "sha": "b9df11c1d117d01eb8604ebe3c6733a147db2b52",
+    "message": "Make SaveModelCallback fix https://github.com/fastai/fastai/pull/4118 compatible with TextLearner - pass kwargs through to load_model_Text",
+    "author": "austinvhuang",
+    "committer": "austinvhuang",
+    "date": "2025-08-20T16:57:06+00:00",
+    "url": "https://github.com/fastai/fastai/commit/b9df11c1d117d01eb8604ebe3c6733a147db2b52"
+  },
+  {
+    "sha": "d5f1d44dc5bffaa58bb81197d059bfd46c2e27a3",
+    "message": "bump",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2025-08-19T22:00:51+00:00",
+    "url": "https://github.com/fastai/fastai/commit/d5f1d44dc5bffaa58bb81197d059bfd46c2e27a3"
+  },
+  {
+    "sha": "39d8f371da10dd64fa5577fd36162e30b0fb5364",
+    "message": "release",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2025-08-19T22:00:35+00:00",
+    "url": "https://github.com/fastai/fastai/commit/39d8f371da10dd64fa5577fd36162e30b0fb5364"
+  },
+  {
+    "sha": "20723dbd96fe0cd855403eae85386de7c3c9c707",
+    "message": "workflow",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2025-08-19T21:40:06+00:00",
+    "url": "https://github.com/fastai/fastai/commit/20723dbd96fe0cd855403eae85386de7c3c9c707"
+  },
+  {
+    "sha": "53061e55362625af03976b6adb363313701657b0",
+    "message": "Merge pull request #4120 from austinvhuang/main\n\nset weights_only=False for load_model_text, fixes LRFinder / lr_find",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2025-08-19T21:33:29+00:00",
+    "url": "https://github.com/fastai/fastai/commit/53061e55362625af03976b6adb363313701657b0"
+  },
+  {
+    "sha": "3e37870a508680111ecc4fd70c6fa3b0cb19a326",
+    "message": "Add weights_only=False to torch.load calls in TextLearner",
+    "author": "austinvhuang",
+    "committer": "austinvhuang",
+    "date": "2025-08-19T20:48:51+00:00",
+    "url": "https://github.com/fastai/fastai/commit/3e37870a508680111ecc4fd70c6fa3b0cb19a326"
+  },
+  {
+    "sha": "6e67807d777ba9aa028e065fbb44c49d7251b183",
+    "message": "set weights_only=False for load_model_text, fixes LRFinder / lr_find",
+    "author": "austinvhuang",
+    "committer": "austinvhuang",
+    "date": "2025-08-19T16:13:33+00:00",
+    "url": "https://github.com/fastai/fastai/commit/6e67807d777ba9aa028e065fbb44c49d7251b183"
+  },
+  {
+    "sha": "834f21086d6d38ac5d9300f7102fcf0a20590dda",
+    "message": "Merge pull request #4112 from Atoms-1/improve-transformblock-docs\n\ndocs: Link ImageBlock and other task-specific blocks to TransformBlock",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2025-08-18T23:27:31+00:00",
+    "url": "https://github.com/fastai/fastai/commit/834f21086d6d38ac5d9300f7102fcf0a20590dda"
+  },
+  {
+    "sha": "6ea0bf31403751012eb360bb45df6b493be52ddc",
+    "message": "Merge pull request #4117 from fastai/dependabot/github_actions/actions/checkout-5\n\nBump actions/checkout from 4 to 5",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2025-08-18T23:26:33+00:00",
+    "url": "https://github.com/fastai/fastai/commit/6ea0bf31403751012eb360bb45df6b493be52ddc"
+  },
+  {
+    "sha": "8974288272031f288a9736303efbfd283d0bcce0",
+    "message": "Merge pull request #4118 from FacuRoffet99/savemodelcallback-fix\n\nFixed SaveModelCallback",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2025-08-18T23:26:04+00:00",
+    "url": "https://github.com/fastai/fastai/commit/8974288272031f288a9736303efbfd283d0bcce0"
+  },
+  {
+    "sha": "bc361ca317c69becb8a679a0a640061cb22e4982",
+    "message": "Merge pull request #4119 from austinvhuang/main\n\nfix: Pass alpha and beta parameters to rnn_cbs() in TextLearner constructor",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2025-08-18T21:14:33+00:00",
+    "url": "https://github.com/fastai/fastai/commit/bc361ca317c69becb8a679a0a640061cb22e4982"
+  },
+  {
+    "sha": "d450b62b387dd118db8d6227bba3099b1d559a8a",
+    "message": "fix: Pass alpha and beta parameters to rnn_cbs() in TextLearner initialization",
+    "author": "austinvhuang",
+    "committer": "austinvhuang",
+    "date": "2025-08-18T19:59:14+00:00",
+    "url": "https://github.com/fastai/fastai/commit/d450b62b387dd118db8d6227bba3099b1d559a8a"
+  },
+  {
+    "sha": "4c74df83a355c85e0d1c89a1e7ebf835efededdf",
+    "message": "Fixed SaveModelCallback",
+    "author": "FacuRoffet99",
+    "committer": "web-flow",
+    "date": "2025-08-18T17:26:46+00:00",
+    "url": "https://github.com/fastai/fastai/commit/4c74df83a355c85e0d1c89a1e7ebf835efededdf"
+  },
+  {
+    "sha": "bc423725e59807f7f73e143fefdcb537898a21d3",
+    "message": "Bump actions/checkout from 4 to 5\n\nBumps [actions/checkout](https://github.com/actions/checkout) from 4 to 5.\n- [Release notes](https://github.com/actions/checkout/releases)\n- [Changelog](https://github.com/actions/checkout/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/actions/checkout/compare/v4...v5)\n\n---\nupdated-dependencies:\n- dependency-name: actions/checkout\n  dependency-version: '5'\n  dependency-type: direct:production\n  update-type: version-update:semver-major\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-18T01:41:14+00:00",
+    "url": "https://github.com/fastai/fastai/commit/bc423725e59807f7f73e143fefdcb537898a21d3"
+  },
+  {
+    "sha": "36cc0c0e58784c6015d689377eeacc940822c265",
+    "message": "README.md",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2025-08-07T03:04:47+00:00",
+    "url": "https://github.com/fastai/fastai/commit/36cc0c0e58784c6015d689377eeacc940822c265"
+  },
+  {
+    "sha": "a8e9c43d8fd8c22f7db178ed9f4bcbd466f6719f",
+    "message": "bump",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2025-08-07T02:46:23+00:00",
+    "url": "https://github.com/fastai/fastai/commit/a8e9c43d8fd8c22f7db178ed9f4bcbd466f6719f"
+  },
+  {
+    "sha": "f32bfd9c055694e97e17395c4b71c657fa3a7f73",
+    "message": "release",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2025-08-07T02:45:54+00:00",
+    "url": "https://github.com/fastai/fastai/commit/f32bfd9c055694e97e17395c4b71c657fa3a7f73"
+  },
+  {
+    "sha": "a6bfaa0d7d8ccb3001959857caa4711ebe3384f5",
+    "message": "fixes #4116",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2025-08-07T02:45:19+00:00",
+    "url": "https://github.com/fastai/fastai/commit/a6bfaa0d7d8ccb3001959857caa4711ebe3384f5"
+  },
+  {
+    "sha": "a58a2bde224f9f707affdf1b68963ebe02519639",
+    "message": "docs: Add reference to ImageBlock and other task-specific blocks under TransformBlock",
+    "author": "realatoms",
+    "committer": "realatoms",
+    "date": "2025-07-29T09:14:41+00:00",
+    "url": "https://github.com/fastai/fastai/commit/a58a2bde224f9f707affdf1b68963ebe02519639"
+  },
+  {
+    "sha": "1ac4ee147baf86d2f66f13da9d755a4970f1160b",
+    "message": "Merge pull request #4098 from Timmecom/update-plot-lr-find\n\nUpdate plot lr find",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2025-06-05T22:32:37+00:00",
+    "url": "https://github.com/fastai/fastai/commit/1ac4ee147baf86d2f66f13da9d755a4970f1160b"
+  },
+  {
+    "sha": "c5df718db7f3ff7b72928dd21e28026d525bfb88",
+    "message": "Ran nbdev_export",
+    "author": "Timmecom",
+    "committer": "Timmecom",
+    "date": "2025-06-05T20:20:27+00:00",
+    "url": "https://github.com/fastai/fastai/commit/c5df718db7f3ff7b72928dd21e28026d525bfb88"
+  },
+  {
+    "sha": "a08b61d99a1b00ff7a1cb857d02d5bb9cdb0ba4a",
+    "message": "Add return statement for figure in plot_lr_find method within the notebook.",
+    "author": "Timmecom",
+    "committer": "Timmecom",
+    "date": "2025-06-04T10:59:13+00:00",
+    "url": "https://github.com/fastai/fastai/commit/a08b61d99a1b00ff7a1cb857d02d5bb9cdb0ba4a"
+  },
+  {
+    "sha": "76457f3a094e874c44887df3ccc6fb037f925c83",
+    "message": "Remove the return statement from the .py file which was autogenerated from the notebooks",
+    "author": "Timmecom",
+    "committer": "Timmecom",
+    "date": "2025-06-04T10:53:52+00:00",
+    "url": "https://github.com/fastai/fastai/commit/76457f3a094e874c44887df3ccc6fb037f925c83"
+  },
+  {
+    "sha": "1f24b4254a4bb3ec798aacac0c460a3beb28cb99",
+    "message": "Updated the implementation to fit the overall code style",
+    "author": "Timmecom",
+    "committer": "Timmecom",
+    "date": "2025-06-03T19:27:39+00:00",
+    "url": "https://github.com/fastai/fastai/commit/1f24b4254a4bb3ec798aacac0c460a3beb28cb99"
+  },
+  {
+    "sha": "948e20ecbfa2d798f1a58345011a5fcd74ae06ed",
+    "message": "Add return statement for figure in plot_lr_find method",
+    "author": "Timmecom",
+    "committer": "Timmecom",
+    "date": "2025-06-03T19:19:20+00:00",
+    "url": "https://github.com/fastai/fastai/commit/948e20ecbfa2d798f1a58345011a5fcd74ae06ed"
+  },
+  {
+    "sha": "8546a06e4792276561c189391fc1bf38824b0bb0",
+    "message": "bump",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2025-05-24T03:53:00+00:00",
+    "url": "https://github.com/fastai/fastai/commit/8546a06e4792276561c189391fc1bf38824b0bb0"
+  },
+  {
+    "sha": "d68f909e3046274d7f580374c3f85abdc5ef22ee",
+    "message": "release",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2025-05-24T03:52:47+00:00",
+    "url": "https://github.com/fastai/fastai/commit/d68f909e3046274d7f580374c3f85abdc5ef22ee"
+  },
+  {
+    "sha": "9178dd16496630816a9ac889981eead2279b3554",
+    "message": "Merge pull request #4095 from tonyhoo/torch_update\n\nupdate torch version to 2.7",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2025-05-23T23:31:26+00:00",
+    "url": "https://github.com/fastai/fastai/commit/9178dd16496630816a9ac889981eead2279b3554"
+  },
+  {
+    "sha": "f213bbc3d459176a4fd7c71c5e415cceb70d9977",
+    "message": "update torch version",
+    "author": "tonyhoo",
+    "committer": "tonyhoo",
+    "date": "2025-05-23T16:06:14+00:00",
+    "url": "https://github.com/fastai/fastai/commit/f213bbc3d459176a4fd7c71c5e415cceb70d9977"
+  },
+  {
+    "sha": "f4de849baa79b64792ae5e98ef37e5f8fa4be66f",
+    "message": "Update docs.yml",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2025-04-19T19:47:43+00:00",
+    "url": "https://github.com/fastai/fastai/commit/f4de849baa79b64792ae5e98ef37e5f8fa4be66f"
+  },
+  {
+    "sha": "7638d4717cd901ad1d2d7923d77ef184660cb2d3",
+    "message": "bump",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2025-04-18T21:15:15+00:00",
+    "url": "https://github.com/fastai/fastai/commit/7638d4717cd901ad1d2d7923d77ef184660cb2d3"
+  },
+  {
+    "sha": "0daeff32fe102c6c5e818e8d97d698cd635a8b47",
+    "message": "release",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2025-04-18T21:14:55+00:00",
+    "url": "https://github.com/fastai/fastai/commit/0daeff32fe102c6c5e818e8d97d698cd635a8b47"
+  },
+  {
+    "sha": "2d0f76630e02a43df8574ee5181d1274b38ef5fb",
+    "message": "dep",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2025-04-18T21:13:32+00:00",
+    "url": "https://github.com/fastai/fastai/commit/2d0f76630e02a43df8574ee5181d1274b38ef5fb"
+  },
+  {
+    "sha": "439f47a944bc0c15605a5802b1ab43c515d3cc8b",
+    "message": "Merge pull request #4091 from warner-benjamin/fix_export_test\n\nFix export test by running loaded model on GPU",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2025-04-08T19:41:23+00:00",
+    "url": "https://github.com/fastai/fastai/commit/439f47a944bc0c15605a5802b1ab43c515d3cc8b"
+  },
+  {
+    "sha": "077a01b963a3aa22dea6b542c7617da80cf28789",
+    "message": "Fix test by running loaded model on GPU\n\nCo-authored-by:  Rens Dimmendaal <rensdimmendaal@users.noreply.github.com>",
+    "author": "warner-benjamin",
+    "committer": "warner-benjamin",
+    "date": "2025-04-08T15:28:33+00:00",
+    "url": "https://github.com/fastai/fastai/commit/077a01b963a3aa22dea6b542c7617da80cf28789"
+  },
+  {
+    "sha": "eee543ec28326714ad49daa82633b49410083a0a",
+    "message": "pyproject",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2025-04-02T23:06:03+00:00",
+    "url": "https://github.com/fastai/fastai/commit/eee543ec28326714ad49daa82633b49410083a0a"
+  },
+  {
+    "sha": "21b1d65e5c98dbe0fe791fb362580c43ef41b114",
+    "message": "Merge pull request #4088 from warner-benjamin/add_some_missing_docment_tables\n\nSwitch callable to Callable and generate missing docment tables",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2025-04-01T21:06:36+00:00",
+    "url": "https://github.com/fastai/fastai/commit/21b1d65e5c98dbe0fe791fb362580c43ef41b114"
+  },
+  {
+    "sha": "59de729fdf58153fc1c453c72a5aaf1bb1aefc07",
+    "message": "Switch callable to Callable and generate missing docment tables",
+    "author": "warner-benjamin",
+    "committer": "warner-benjamin",
+    "date": "2025-04-01T00:32:46+00:00",
+    "url": "https://github.com/fastai/fastai/commit/59de729fdf58153fc1c453c72a5aaf1bb1aefc07"
+  },
+  {
+    "sha": "84bd284742ecc03dba11a41c71c4843800eaf1e2",
+    "message": "Merge pull request #4083 from RensDimmendaal/make-export-plum-compatible\n\nFix fasttransform/plum-dispatch adoption errors",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2025-03-29T19:58:45+00:00",
+    "url": "https://github.com/fastai/fastai/commit/84bd284742ecc03dba11a41c71c4843800eaf1e2"
+  },
+  {
+    "sha": "734f12f30c42eef725eab890b007d8671c512e9d",
+    "message": "main",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2025-03-29T19:36:29+00:00",
+    "url": "https://github.com/fastai/fastai/commit/734f12f30c42eef725eab890b007d8671c512e9d"
+  },
+  {
+    "sha": "812431bef51f7f177a1b3526c82e5c790cdf4674",
+    "message": "Merge pull request #4087 from warner-benjamin/numpy_dtypes_safeload\n\nPyTorch 2.6 safe loading support for fastai optimizers",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2025-03-29T18:28:26+00:00",
+    "url": "https://github.com/fastai/fastai/commit/812431bef51f7f177a1b3526c82e5c790cdf4674"
+  },
+  {
+    "sha": "20a98506c8e14d4874209897594da2d082c11713",
+    "message": "add numpy dtypes to to safe_globals so optimizer hypers can load",
+    "author": "warner-benjamin",
+    "committer": "warner-benjamin",
+    "date": "2025-03-26T20:55:46+00:00",
+    "url": "https://github.com/fastai/fastai/commit/20a98506c8e14d4874209897594da2d082c11713"
+  },
+  {
+    "sha": "c7190a1384026f2f6f1f3d4ca92a28126b1c07cc",
+    "message": "add cloudpickle and export test\n\nCo-Authored-By: Benjamin Warner <51142400+warner-benjamin@users.noreply.github.com>",
+    "author": "RensDimmendaal",
+    "committer": "RensDimmendaal",
+    "date": "2025-03-24T18:39:57+00:00",
+    "url": "https://github.com/fastai/fastai/commit/c7190a1384026f2f6f1f3d4ca92a28126b1c07cc"
+  },
+  {
+    "sha": "43ac38e234f529af2853f55acb5912120630d95b",
+    "message": "set minimum python version to 3.10",
+    "author": "RensDimmendaal",
+    "committer": "RensDimmendaal",
+    "date": "2025-03-22T19:23:38+00:00",
+    "url": "https://github.com/fastai/fastai/commit/43ac38e234f529af2853f55acb5912120630d95b"
+  },
+  {
+    "sha": "32810c2ac173eeaba583ee1daff2ab1d24630b61",
+    "message": "Update GitHub Actions workflow to install libraries from main branch of answerdotai repositories (#4080)",
+    "author": "RensDimmendaal",
+    "committer": "web-flow",
+    "date": "2025-03-20T13:50:18+00:00",
+    "url": "https://github.com/fastai/fastai/commit/32810c2ac173eeaba583ee1daff2ab1d24630b61"
+  },
+  {
+    "sha": "b7a13c33971586015bf63384058d074432682844",
+    "message": "Update main.yml",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2025-03-18T05:49:41+00:00",
+    "url": "https://github.com/fastai/fastai/commit/b7a13c33971586015bf63384058d074432682844"
+  },
+  {
+    "sha": "f8c971116fe80384b53e3cdf76f38b2618ca0f93",
+    "message": "bump",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2025-03-18T05:35:11+00:00",
+    "url": "https://github.com/fastai/fastai/commit/f8c971116fe80384b53e3cdf76f38b2618ca0f93"
+  },
+  {
+    "sha": "e357206e69c51f08056b5e0e1fe2ba6733f7d8ee",
+    "message": "debump",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2025-03-18T05:34:56+00:00",
+    "url": "https://github.com/fastai/fastai/commit/e357206e69c51f08056b5e0e1fe2ba6733f7d8ee"
+  },
+  {
+    "sha": "ce1b3b6db1bb45dd40597a6885ad4db73d5e5e70",
+    "message": "bump",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2025-03-18T05:34:32+00:00",
+    "url": "https://github.com/fastai/fastai/commit/ce1b3b6db1bb45dd40597a6885ad4db73d5e5e70"
+  },
+  {
+    "sha": "5e9dc8756af16322a1fb18a962047cbf0d1ada04",
+    "message": "release",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2025-03-18T05:34:12+00:00",
+    "url": "https://github.com/fastai/fastai/commit/5e9dc8756af16322a1fb18a962047cbf0d1ada04"
+  },
+  {
+    "sha": "a1243f3ffa42331b9f50eb6f5a8b06a166e26126",
+    "message": "bump",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2025-03-18T05:33:11+00:00",
+    "url": "https://github.com/fastai/fastai/commit/a1243f3ffa42331b9f50eb6f5a8b06a166e26126"
+  },
+  {
+    "sha": "aa0f9bc7d32f82f7973476abe7fdfb7ee3ca9cd4",
+    "message": "Merge pull request #4074 from RensDimmendaal/use-fasttransform\n\nUse fasttransform",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2025-03-18T05:24:34+00:00",
+    "url": "https://github.com/fastai/fastai/commit/aa0f9bc7d32f82f7973476abe7fdfb7ee3ca9cd4"
+  },
+  {
+    "sha": "52fafb8ff229a553fda4127c5c1b56c9057109c0",
+    "message": "Merge branch 'main' into use-fasttransform",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2025-03-18T05:18:58+00:00",
+    "url": "https://github.com/fastai/fastai/commit/52fafb8ff229a553fda4127c5c1b56c9057109c0"
+  },
+  {
+    "sha": "925a097270e04dc8ac315bc12660d31dfb4a51e4",
+    "message": "bump",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2025-03-12T19:09:53+00:00",
+    "url": "https://github.com/fastai/fastai/commit/925a097270e04dc8ac315bc12660d31dfb4a51e4"
+  },
+  {
+    "sha": "330dbecaed462af4c42e2236e67d2b73c44fb807",
+    "message": "release",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2025-03-12T19:09:11+00:00",
+    "url": "https://github.com/fastai/fastai/commit/330dbecaed462af4c42e2236e67d2b73c44fb807"
+  },
+  {
+    "sha": "900769f6ea2bb7d84ed8059fa4a633512bc0065c",
+    "message": "bump",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2025-03-12T19:08:56+00:00",
+    "url": "https://github.com/fastai/fastai/commit/900769f6ea2bb7d84ed8059fa4a633512bc0065c"
+  },
+  {
+    "sha": "4633a6527128c553643ccfd6794305e0cae7fbec",
+    "message": "Merge pull request #4058 from rother/update-conda-instructions\n\nUpdated install instructions for conda in readme.",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2025-03-12T19:07:38+00:00",
+    "url": "https://github.com/fastai/fastai/commit/4633a6527128c553643ccfd6794305e0cae7fbec"
+  },
+  {
+    "sha": "4570572637e93abb17c6a8e07f8f7d96386e2430",
+    "message": "Merge pull request #4078 from warner-benjamin/pytorch26\n\nAdd support for PyTorch 2.6",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2025-03-12T19:05:43+00:00",
+    "url": "https://github.com/fastai/fastai/commit/4570572637e93abb17c6a8e07f8f7d96386e2430"
+  },
+  {
+    "sha": "5cb38afc9e8af8f6b2e89e850faff0c396375b61",
+    "message": "add support for pytorch 2.6",
+    "author": "warner-benjamin",
+    "committer": "warner-benjamin",
+    "date": "2025-03-12T16:59:05+00:00",
+    "url": "https://github.com/fastai/fastai/commit/5cb38afc9e8af8f6b2e89e850faff0c396375b61"
+  },
+  {
+    "sha": "27ab7158b4a9d218c59beadc12e883b887019118",
+    "message": "clean",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2025-03-12T04:16:43+00:00",
+    "url": "https://github.com/fastai/fastai/commit/27ab7158b4a9d218c59beadc12e883b887019118"
+  },
+  {
+    "sha": "40750d813bbe808eed0f0bb975377646cbc72f64",
+    "message": "Merge pull request #4077 from annakavosh/fix-broken-colab-link\n\nFix broken Colab link - Issue #4069",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2025-03-12T00:04:07+00:00",
+    "url": "https://github.com/fastai/fastai/commit/40750d813bbe808eed0f0bb975377646cbc72f64"
+  },
+  {
+    "sha": "88610d9a63086ed28ddf7eeb68da79c32a8a4e00",
+    "message": "Fix broken Colab link in index.ipynb",
+    "author": "annakavosh",
+    "committer": "annakavosh",
+    "date": "2025-03-10T22:03:48+00:00",
+    "url": "https://github.com/fastai/fastai/commit/88610d9a63086ed28ddf7eeb68da79c32a8a4e00"
+  },
+  {
+    "sha": "d664d6a79802d689ed75e0f90d0220b129ff4918",
+    "message": "Fix broken Colab link",
+    "author": "annakavosh",
+    "committer": "annakavosh",
+    "date": "2025-03-10T20:20:34+00:00",
+    "url": "https://github.com/fastai/fastai/commit/d664d6a79802d689ed75e0f90d0220b129ff4918"
+  },
+  {
+    "sha": "651d58f71978e665e0d54487ac3b28b70ef74cb1",
+    "message": "add fasttransform as dependency",
+    "author": null,
+    "committer": null,
+    "date": "2025-03-03T20:10:33+00:00",
+    "url": "https://github.com/fastai/fastai/commit/651d58f71978e665e0d54487ac3b28b70ef74cb1"
+  },
+  {
+    "sha": "33ffab3b6daf055d98b3b1b84b2eb1a9b5143944",
+    "message": "update fastcore requirement to >=1.8.0,<1.9",
+    "author": null,
+    "committer": null,
+    "date": "2025-03-03T19:53:52+00:00",
+    "url": "https://github.com/fastai/fastai/commit/33ffab3b6daf055d98b3b1b84b2eb1a9b5143944"
+  },
+  {
+    "sha": "15b034463cb8794af5ebf6ac12d18ba7f95bb783",
+    "message": "Fix #4072 untar_data() ignores provided base\n\nUpdated untar_data() to pass a None config to FastDownload when an overridden\nbase is provided. FastDownload _always_ uses a provided config object and\nignores base if both are given.",
+    "author": "jeraymond",
+    "committer": null,
+    "date": "2025-02-26T18:27:36+00:00",
+    "url": "https://github.com/fastai/fastai/commit/15b034463cb8794af5ebf6ac12d18ba7f95bb783"
+  },
+  {
+    "sha": "d797fcd963039877e2e9048de32e6e26481cc558",
+    "message": "Merge pull request #4073 from jeraymond/4072-fix-untar_data-ignores-base\n\nFix #4072 untar_data() ignores provided base",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2025-02-28T20:27:58+00:00",
+    "url": "https://github.com/fastai/fastai/commit/d797fcd963039877e2e9048de32e6e26481cc558"
+  },
+  {
+    "sha": "9c367bfb27d1cb2629f91ced57baa52c880e9e98",
+    "message": "Fix #4072 untar_data() ignores provided base\n\nUpdated untar_data() to pass a None config to FastDownload when an overridden\nbase is provided. FastDownload _always_ uses a provided config object and\nignores base if both are given.",
+    "author": "jeraymond",
+    "committer": "jeraymond",
+    "date": "2025-02-26T18:27:36+00:00",
+    "url": "https://github.com/fastai/fastai/commit/9c367bfb27d1cb2629f91ced57baa52c880e9e98"
+  },
+  {
+    "sha": "d9d5758f58a4d8122624f56160f4141018cb8073",
+    "message": "updated prints w new Transform repr",
+    "author": null,
+    "committer": null,
+    "date": "2025-01-27T14:26:32+00:00",
+    "url": "https://github.com/fastai/fastai/commit/d9d5758f58a4d8122624f56160f4141018cb8073"
+  },
+  {
+    "sha": "beb4e43dd8f3925c6c994fec9b54cc626259386f",
+    "message": "more moves from fastcore.typedispatch -> plum.dispatch",
+    "author": null,
+    "committer": null,
+    "date": "2025-01-27T14:11:36+00:00",
+    "url": "https://github.com/fastai/fastai/commit/beb4e43dd8f3925c6c994fec9b54cc626259386f"
+  },
+  {
+    "sha": "7b529ee917a057548bef8437d69d90c0067f15a4",
+    "message": "add setups to docs, not fasttransform related but broke running of nbdev_test",
+    "author": null,
+    "committer": null,
+    "date": "2025-01-27T14:10:03+00:00",
+    "url": "https://github.com/fastai/fastai/commit/7b529ee917a057548bef8437d69d90c0067f15a4"
+  },
+  {
+    "sha": "1509450768450923434d88500421e6d5b24c53d3",
+    "message": "fastcore.typedispatch -> plum.dispatch",
+    "author": null,
+    "committer": null,
+    "date": "2025-01-27T14:08:57+00:00",
+    "url": "https://github.com/fastai/fastai/commit/1509450768450923434d88500421e6d5b24c53d3"
+  },
+  {
+    "sha": "0c6aca08eff1ca55ca74780a98f7b1b0bf8de452",
+    "message": "make show_batch fasttransform compatible",
+    "author": null,
+    "committer": null,
+    "date": "2025-01-27T13:47:46+00:00",
+    "url": "https://github.com/fastai/fastai/commit/0c6aca08eff1ca55ca74780a98f7b1b0bf8de452"
+  },
+  {
+    "sha": "b5d3a61f2e6d19118af6d0ea722c2a4becf564fa",
+    "message": "use fasttransform",
+    "author": null,
+    "committer": null,
+    "date": "2025-01-27T13:11:32+00:00",
+    "url": "https://github.com/fastai/fastai/commit/b5d3a61f2e6d19118af6d0ea722c2a4becf564fa"
+  },
+  {
+    "sha": "798b2bdb821863364efe271160f530c3043edff4",
+    "message": "Updated index.ipynb with fixed conda instructions",
+    "author": "rother",
+    "committer": "web-flow",
+    "date": "2025-01-15T12:57:14+00:00",
+    "url": "https://github.com/fastai/fastai/commit/798b2bdb821863364efe271160f530c3043edff4"
+  },
+  {
+    "sha": "747ef49792ba2e49347edc8be59cf26b255f55d8",
+    "message": "Updated install instructions for conda. This installs the latest version.",
+    "author": "rother",
+    "committer": "rother",
+    "date": "2024-12-19T14:37:29+00:00",
+    "url": "https://github.com/fastai/fastai/commit/747ef49792ba2e49347edc8be59cf26b255f55d8"
+  },
+  {
+    "sha": "b624c9f54a170e721e77be254e407be8624f294a",
+    "message": "rm",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2024-12-14T04:24:41+00:00",
+    "url": "https://github.com/fastai/fastai/commit/b624c9f54a170e721e77be254e407be8624f294a"
+  },
+  {
+    "sha": "e92d2135db9874271bcd8c84c2f469297901ef39",
+    "message": "main.yml",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2024-12-14T04:24:17+00:00",
+    "url": "https://github.com/fastai/fastai/commit/e92d2135db9874271bcd8c84c2f469297901ef39"
+  },
+  {
+    "sha": "ec4f4d291d2d5aa914220022f11957878e5ede93",
+    "message": "pyproject.toml",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2024-11-17T08:15:54+00:00",
+    "url": "https://github.com/fastai/fastai/commit/ec4f4d291d2d5aa914220022f11957878e5ede93"
+  },
+  {
+    "sha": "9d9f51f0e241a0d4348b88eb7588eb5c7c23b969",
+    "message": "Merge pull request #3992 from fastai/dependabot/github_actions/actions/setup-python-5\n\nBump actions/setup-python from 4 to 5",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2024-10-19T04:07:43+00:00",
+    "url": "https://github.com/fastai/fastai/commit/9d9f51f0e241a0d4348b88eb7588eb5c7c23b969"
+  },
+  {
+    "sha": "3cc2e635312a1cec326207fc3557a346dcd73ac9",
+    "message": "Merge pull request #4002 from fastai/dependabot/github_actions/actions/cache-4\n\nBump actions/cache from 3 to 4",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2024-10-19T04:07:24+00:00",
+    "url": "https://github.com/fastai/fastai/commit/3cc2e635312a1cec326207fc3557a346dcd73ac9"
+  },
+  {
+    "sha": "b8f01d6a87bb526edb2a528f86f4e40f066aa3f4",
+    "message": "CI",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2024-10-19T04:02:40+00:00",
+    "url": "https://github.com/fastai/fastai/commit/b8f01d6a87bb526edb2a528f86f4e40f066aa3f4"
+  },
+  {
+    "sha": "c71986367ab37c6e027307dbdef0583a34c65b0e",
+    "message": "py bump",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2024-10-19T04:02:03+00:00",
+    "url": "https://github.com/fastai/fastai/commit/c71986367ab37c6e027307dbdef0583a34c65b0e"
+  },
+  {
+    "sha": "bcdcbb9c819d55b30b766ed297aa2436a2efa586",
+    "message": "bump",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2024-10-19T04:01:36+00:00",
+    "url": "https://github.com/fastai/fastai/commit/bcdcbb9c819d55b30b766ed297aa2436a2efa586"
+  },
+  {
+    "sha": "e5ae977fde1a7dc799572a39c442f935d82c0d35",
+    "message": "release",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2024-10-19T03:20:10+00:00",
+    "url": "https://github.com/fastai/fastai/commit/e5ae977fde1a7dc799572a39c442f935d82c0d35"
+  },
+  {
+    "sha": "08952612b66f54fa9143b95debc1249aebf1e115",
+    "message": "bump",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2024-10-19T03:19:44+00:00",
+    "url": "https://github.com/fastai/fastai/commit/08952612b66f54fa9143b95debc1249aebf1e115"
+  },
+  {
+    "sha": "9498eebea937c94eee3f50a7e01e838c853a77fd",
+    "message": "release",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2024-10-19T03:19:24+00:00",
+    "url": "https://github.com/fastai/fastai/commit/9498eebea937c94eee3f50a7e01e838c853a77fd"
+  },
+  {
+    "sha": "80e032b0eb98860166f3ace7d2408ac210174b12",
+    "message": "Fix SyntaxWarning",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2024-09-25T15:53:46+00:00",
+    "url": "https://github.com/fastai/fastai/commit/80e032b0eb98860166f3ace7d2408ac210174b12"
+  },
+  {
+    "sha": "dfba2911b676f2833f36a70de4266fbebd9d5c49",
+    "message": "Merge pull request #4049 from CraigRichards/master\n\nMinor update to documentation",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2024-09-19T06:59:21+00:00",
+    "url": "https://github.com/fastai/fastai/commit/dfba2911b676f2833f36a70de4266fbebd9d5c49"
+  },
+  {
+    "sha": "1dd2d1b24f41a700c6ca5ddba30c878135abe79f",
+    "message": "Minor update to documentation",
+    "author": null,
+    "committer": null,
+    "date": "2024-09-11T05:27:28+00:00",
+    "url": "https://github.com/fastai/fastai/commit/1dd2d1b24f41a700c6ca5ddba30c878135abe79f"
+  },
+  {
+    "sha": "9ef68374aee798c16fa23ad2e428fa6ae7bd9aed",
+    "message": "release",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2024-08-27T06:50:42+00:00",
+    "url": "https://github.com/fastai/fastai/commit/9ef68374aee798c16fa23ad2e428fa6ae7bd9aed"
+  },
+  {
+    "sha": "2ab4bcc489222e3707999dfc620b9e1dc53a19ed",
+    "message": "fastcore dep",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2024-08-27T06:50:11+00:00",
+    "url": "https://github.com/fastai/fastai/commit/2ab4bcc489222e3707999dfc620b9e1dc53a19ed"
+  },
+  {
+    "sha": "4dbd8199d97cc663543f841c527fefddfe96799c",
+    "message": "fix badge",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2024-08-25T20:17:11+00:00",
+    "url": "https://github.com/fastai/fastai/commit/4dbd8199d97cc663543f841c527fefddfe96799c"
+  },
+  {
+    "sha": "64092dbff59c913950b794799ee6d8f43a8cc705",
+    "message": "fixes #4044",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2024-08-25T20:10:56+00:00",
+    "url": "https://github.com/fastai/fastai/commit/64092dbff59c913950b794799ee6d8f43a8cc705"
+  },
+  {
+    "sha": "85625d621ff1a068f114a3318cc31b927019de05",
+    "message": "bump",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2024-07-30T22:42:18+00:00",
+    "url": "https://github.com/fastai/fastai/commit/85625d621ff1a068f114a3318cc31b927019de05"
+  },
+  {
+    "sha": "06ae707580babe47f26ada80912f0d698fdd004c",
+    "message": "release",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2024-07-30T22:26:19+00:00",
+    "url": "https://github.com/fastai/fastai/commit/06ae707580babe47f26ada80912f0d698fdd004c"
+  },
+  {
+    "sha": "bf54bb432f9a219106fa890cd83aa481d0559390",
+    "message": "clean",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2024-07-30T22:24:23+00:00",
+    "url": "https://github.com/fastai/fastai/commit/bf54bb432f9a219106fa890cd83aa481d0559390"
+  },
+  {
+    "sha": "c19f8c627162f07135a0b2acb44d497cfd3ccbad",
+    "message": "Merge pull request #4034 from kevin-vitro/3901_fixing_pickling_issue\n\nadding code to fix pickling issue",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2024-07-30T22:14:34+00:00",
+    "url": "https://github.com/fastai/fastai/commit/c19f8c627162f07135a0b2acb44d497cfd3ccbad"
+  },
+  {
+    "sha": "af35e99d1e84798175e68dca90193549f12bd353",
+    "message": "Merge pull request #4040 from tonyhoo/torch_24\n\nSupport PyTorch 2.4",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2024-07-29T23:25:26+00:00",
+    "url": "https://github.com/fastai/fastai/commit/af35e99d1e84798175e68dca90193549f12bd353"
+  },
+  {
+    "sha": "04519d9b837236b3e538938d728f81d883d80c2c",
+    "message": "Support PyTorch 2.4",
+    "author": "tonyhoo",
+    "committer": "tonyhoo",
+    "date": "2024-07-29T21:31:25+00:00",
+    "url": "https://github.com/fastai/fastai/commit/04519d9b837236b3e538938d728f81d883d80c2c"
+  },
+  {
+    "sha": "a00f6090418db26ff72fe86727d3a9ce63bf62c9",
+    "message": "fix test",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2024-07-13T20:56:40+00:00",
+    "url": "https://github.com/fastai/fastai/commit/a00f6090418db26ff72fe86727d3a9ce63bf62c9"
+  },
+  {
+    "sha": "ae148cefd9a4323b6e3fb58f6af6a0734651c260",
+    "message": "Merge pull request #4038 from KareimGazer/patch-1\n\nfix typo quick_start.ipynb",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2024-06-29T21:32:38+00:00",
+    "url": "https://github.com/fastai/fastai/commit/ae148cefd9a4323b6e3fb58f6af6a0734651c260"
+  },
+  {
+    "sha": "6a17b5346b5614838396ddad3e73fe8432daa5c8",
+    "message": "fix typo quick_start.ipynb\n\nchanged 'difference' to 'different'",
+    "author": "KareimGazer",
+    "committer": "web-flow",
+    "date": "2024-06-29T21:28:37+00:00",
+    "url": "https://github.com/fastai/fastai/commit/6a17b5346b5614838396ddad3e73fe8432daa5c8"
+  },
+  {
+    "sha": "715aa4a06c8b28ccc01d33207fefc634378f1947",
+    "message": "matching source git diff",
+    "author": "kevin-vitro",
+    "committer": "kevin-vitro",
+    "date": "2024-06-26T15:47:30+00:00",
+    "url": "https://github.com/fastai/fastai/commit/715aa4a06c8b28ccc01d33207fefc634378f1947"
+  },
+  {
+    "sha": "6a778a9a60dbd1727681c9357215ff6867674c6e",
+    "message": "removing extra newline",
+    "author": "kevin-vitro",
+    "committer": "kevin-vitro",
+    "date": "2024-06-26T15:45:42+00:00",
+    "url": "https://github.com/fastai/fastai/commit/6a778a9a60dbd1727681c9357215ff6867674c6e"
+  },
+  {
+    "sha": "97fb3780c6f662e7068d8060741f6e0659da4ed1",
+    "message": "trying a less aggressive approach",
+    "author": "kevin-vitro",
+    "committer": "kevin-vitro",
+    "date": "2024-06-26T15:40:50+00:00",
+    "url": "https://github.com/fastai/fastai/commit/97fb3780c6f662e7068d8060741f6e0659da4ed1"
+  },
+  {
+    "sha": "cc83b744c78f6eed3bf9ac6cd16423bf15ecb93d",
+    "message": "adding more comprehensive test",
+    "author": "kevin-vitro",
+    "committer": "kevin-vitro",
+    "date": "2024-06-24T14:56:34+00:00",
+    "url": "https://github.com/fastai/fastai/commit/cc83b744c78f6eed3bf9ac6cd16423bf15ecb93d"
+  },
+  {
+    "sha": "630e1ecf2bec143249704025d0704ade65990b51",
+    "message": "adding code to fix pickling issue",
+    "author": "kevin-vitro",
+    "committer": "kevin-vitro",
+    "date": "2024-06-24T14:29:55+00:00",
+    "url": "https://github.com/fastai/fastai/commit/630e1ecf2bec143249704025d0704ade65990b51"
+  },
+  {
+    "sha": "785ec908c7f75a272c718dd0df53822bdf5e9e0e",
+    "message": "export",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2024-05-25T05:16:59+00:00",
+    "url": "https://github.com/fastai/fastai/commit/785ec908c7f75a272c718dd0df53822bdf5e9e0e"
+  },
+  {
+    "sha": "2fd8171a4c95586dc257c62f6097e8f889719e27",
+    "message": "call .numpy to work around sklearn bug",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2024-05-25T05:13:26+00:00",
+    "url": "https://github.com/fastai/fastai/commit/2fd8171a4c95586dc257c62f6097e8f889719e27"
+  },
+  {
+    "sha": "deb098a2e182d1fc0cc47f54651aac3a1d0a0bfb",
+    "message": "bump",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2024-05-25T04:42:36+00:00",
+    "url": "https://github.com/fastai/fastai/commit/deb098a2e182d1fc0cc47f54651aac3a1d0a0bfb"
+  },
+  {
+    "sha": "6db9f9cd77d6bb1cd8a939852b0a0c48ce20e01b",
+    "message": "release",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2024-04-27T22:14:00+00:00",
+    "url": "https://github.com/fastai/fastai/commit/6db9f9cd77d6bb1cd8a939852b0a0c48ce20e01b"
+  },
+  {
+    "sha": "3bbde65ee8b9df63068aad8b5d0214fb0db7a90c",
+    "message": "Merge pull request #4026 from warner-benjamin/pytorch23",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2024-04-27T22:11:46+00:00",
+    "url": "https://github.com/fastai/fastai/commit/3bbde65ee8b9df63068aad8b5d0214fb0db7a90c"
+  },
+  {
+    "sha": "98850d144126368bcf095d6043e93d3073607e77",
+    "message": "Support PyTorch 2.3",
+    "author": "warner-benjamin",
+    "committer": "warner-benjamin",
+    "date": "2024-04-24T22:43:27+00:00",
+    "url": "https://github.com/fastai/fastai/commit/98850d144126368bcf095d6043e93d3073607e77"
+  },
+  {
+    "sha": "37bc4dbf1839d5476bcf52f298f9f3ab60e19a7d",
+    "message": "Merge pull request #4024 from NickOveracker/master",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2024-04-17T03:08:02+00:00",
+    "url": "https://github.com/fastai/fastai/commit/37bc4dbf1839d5476bcf52f298f9f3ab60e19a7d"
+  },
+  {
+    "sha": "b2c4d947391b11adcf6b515c271a34e91d69b587",
+    "message": "Change `, quoting)` to `, quoting=quoting`)",
+    "author": "NickOveracker",
+    "committer": "web-flow",
+    "date": "2024-04-17T01:03:33+00:00",
+    "url": "https://github.com/fastai/fastai/commit/b2c4d947391b11adcf6b515c271a34e91d69b587"
+  },
+  {
+    "sha": "068fc05666b9740ffea610610bffc1d91e675ee8",
+    "message": "Add quoting parameter into the actual pandas.from_csv call.",
+    "author": "NickOveracker",
+    "committer": "web-flow",
+    "date": "2024-04-15T02:02:51+00:00",
+    "url": "https://github.com/fastai/fastai/commit/068fc05666b9740ffea610610bffc1d91e675ee8"
+  },
+  {
+    "sha": "6c57aff8d8bbefaad5d42720e930fdaec1953879",
+    "message": "Add quoting parameter into the actual pandas.from_csv call.",
+    "author": "NickOveracker",
+    "committer": "web-flow",
+    "date": "2024-04-15T02:02:15+00:00",
+    "url": "https://github.com/fastai/fastai/commit/6c57aff8d8bbefaad5d42720e930fdaec1953879"
+  },
+  {
+    "sha": "bb38b141a44a47d83f8ac8339dcfaad04dd38763",
+    "message": "Add quoting parameter to DataLoaders.from_csv() (Text ipynb)",
+    "author": "NickOveracker",
+    "committer": "web-flow",
+    "date": "2024-04-15T01:05:25+00:00",
+    "url": "https://github.com/fastai/fastai/commit/bb38b141a44a47d83f8ac8339dcfaad04dd38763"
+  },
+  {
+    "sha": "90d6348ec3ea163f762b9007247835b528a65ad3",
+    "message": "Add quoting parameter to DataLoaders.from_csv (Vision ipynb)",
+    "author": "NickOveracker",
+    "committer": "web-flow",
+    "date": "2024-04-15T01:03:24+00:00",
+    "url": "https://github.com/fastai/fastai/commit/90d6348ec3ea163f762b9007247835b528a65ad3"
+  },
+  {
+    "sha": "4257122190404e10ab26bbbb4901d7dfc64ae97f",
+    "message": "Add quoting parameter to from_csv() (text)",
+    "author": "NickOveracker",
+    "committer": "web-flow",
+    "date": "2024-04-15T00:12:24+00:00",
+    "url": "https://github.com/fastai/fastai/commit/4257122190404e10ab26bbbb4901d7dfc64ae97f"
+  },
+  {
+    "sha": "d214ffeacea79270ae75855c862f376eab1c6ba2",
+    "message": "Add quoting parameter to from_csv() (vision)",
+    "author": "NickOveracker",
+    "committer": "web-flow",
+    "date": "2024-04-15T00:10:35+00:00",
+    "url": "https://github.com/fastai/fastai/commit/d214ffeacea79270ae75855c862f376eab1c6ba2"
+  },
+  {
+    "sha": "1fec8a2380d6de28d081435e88683a440c47a2f1",
+    "message": "Merge pull request #3995 from myenugula/Add-TabWeightedDL",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2024-03-04T02:10:25+00:00",
+    "url": "https://github.com/fastai/fastai/commit/1fec8a2380d6de28d081435e88683a440c47a2f1"
+  },
+  {
+    "sha": "285bd31f5ec08a9554ff6f4726234e609b553108",
+    "message": "Ran nbdev_export to sync notebooks and library",
+    "author": "myenugula",
+    "committer": "myenugula",
+    "date": "2024-03-03T09:42:44+00:00",
+    "url": "https://github.com/fastai/fastai/commit/285bd31f5ec08a9554ff6f4726234e609b553108"
+  },
+  {
+    "sha": "be2948c96524fb8b9b8cde8c9d651771029411c0",
+    "message": "Merge branch 'master' into Add-TabWeightedDL",
+    "author": "myenugula",
+    "committer": "web-flow",
+    "date": "2024-03-03T09:37:29+00:00",
+    "url": "https://github.com/fastai/fastai/commit/be2948c96524fb8b9b8cde8c9d651771029411c0"
+  },
+  {
+    "sha": "9e5b1211d647a94d4e3de5d1f0a95b308558405a",
+    "message": "Ran nbdev_export to sync notebooks and library",
+    "author": "myenugula",
+    "committer": "myenugula",
+    "date": "2024-03-03T08:52:29+00:00",
+    "url": "https://github.com/fastai/fastai/commit/9e5b1211d647a94d4e3de5d1f0a95b308558405a"
+  },
+  {
+    "sha": "3e9fbcc5caccdc16f13499f3bb2277ee434fd732",
+    "message": "Merge pull request #3990 from myenugula/TabDataLoader-create_item",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2024-03-02T01:57:10+00:00",
+    "url": "https://github.com/fastai/fastai/commit/3e9fbcc5caccdc16f13499f3bb2277ee434fd732"
+  },
+  {
+    "sha": "86ec2a93cb59f67eab066db4104bb2134aa0d5e7",
+    "message": "Discard changes to nbs/41_tabular.data.ipynb",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2024-03-02T01:54:40+00:00",
+    "url": "https://github.com/fastai/fastai/commit/86ec2a93cb59f67eab066db4104bb2134aa0d5e7"
+  },
+  {
+    "sha": "80d881ec4250c079d364946c6c05f754559708bd",
+    "message": "Merge pull request #3964 from turbotimon/master",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2024-02-29T19:59:24+00:00",
+    "url": "https://github.com/fastai/fastai/commit/80d881ec4250c079d364946c6c05f754559708bd"
+  },
+  {
+    "sha": "8e268e3b501ff27bc9efac1cfa7f4a746271c8bb",
+    "message": "release",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2024-02-01T00:26:01+00:00",
+    "url": "https://github.com/fastai/fastai/commit/8e268e3b501ff27bc9efac1cfa7f4a746271c8bb"
+  },
+  {
+    "sha": "35921f7addad22975bed844321cc8a344b994f7b",
+    "message": "bump",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2024-02-01T00:24:52+00:00",
+    "url": "https://github.com/fastai/fastai/commit/35921f7addad22975bed844321cc8a344b994f7b"
+  },
+  {
+    "sha": "ab229ebdacedb29fa59e347d3a07983be0e628af",
+    "message": "release",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2024-02-01T00:24:17+00:00",
+    "url": "https://github.com/fastai/fastai/commit/ab229ebdacedb29fa59e347d3a07983be0e628af"
+  },
+  {
+    "sha": "6741a7c0cab856a39cf8bc96428908a336fbcee4",
+    "message": "Merge pull request #4004 from warner-benjamin/pytorch22",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2024-01-31T18:52:06+00:00",
+    "url": "https://github.com/fastai/fastai/commit/6741a7c0cab856a39cf8bc96428908a336fbcee4"
+  },
+  {
+    "sha": "52aaf7183f0c25d1f06b782d2729d05984245048",
+    "message": "Bump versions for PyTorch 2.2",
+    "author": "warner-benjamin",
+    "committer": "warner-benjamin",
+    "date": "2024-01-31T16:57:49+00:00",
+    "url": "https://github.com/fastai/fastai/commit/52aaf7183f0c25d1f06b782d2729d05984245048"
+  },
+  {
+    "sha": "0d371188262f6b1cbc67021438037361fb8f6bbc",
+    "message": "Bump actions/cache from 3 to 4\n\nBumps [actions/cache](https://github.com/actions/cache) from 3 to 4.\n- [Release notes](https://github.com/actions/cache/releases)\n- [Changelog](https://github.com/actions/cache/blob/main/RELEASES.md)\n- [Commits](https://github.com/actions/cache/compare/v3...v4)\n\n---\nupdated-dependencies:\n- dependency-name: actions/cache\n  dependency-type: direct:production\n  update-type: version-update:semver-major\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2024-01-22T01:59:11+00:00",
+    "url": "https://github.com/fastai/fastai/commit/0d371188262f6b1cbc67021438037361fb8f6bbc"
+  },
+  {
+    "sha": "43dbef38fe52b8b074d91ee1773e702a1401a486",
+    "message": "Merge pull request #3994 from jkyamog/fix_for_mps_deprecated_warning\n\nfixes fastai/fastai#3981 to stop deprecated warning messages",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2024-01-07T05:14:04+00:00",
+    "url": "https://github.com/fastai/fastai/commit/43dbef38fe52b8b074d91ee1773e702a1401a486"
+  },
+  {
+    "sha": "6930e423b1457364650b2ca9ab1b133eee4abd41",
+    "message": "Add TabWeightedDL class",
+    "author": "myenugula",
+    "committer": "myenugula",
+    "date": "2023-12-15T06:56:35+00:00",
+    "url": "https://github.com/fastai/fastai/commit/6930e423b1457364650b2ca9ab1b133eee4abd41"
+  },
+  {
+    "sha": "2e4beb18a1a7ca066b4acd9d131f04dec9c24c9f",
+    "message": "fixes fastai/fastai#3981 to stop deprecated warning messages, use the current torch.backends.mps.is_built attribute",
+    "author": "jkyamog",
+    "committer": "jkyamog",
+    "date": "2023-12-15T03:23:31+00:00",
+    "url": "https://github.com/fastai/fastai/commit/2e4beb18a1a7ca066b4acd9d131f04dec9c24c9f"
+  },
+  {
+    "sha": "b1e4ab7ca4ff4bbccf166d54a657c94cfae58758",
+    "message": "Bump actions/setup-python from 4 to 5\n\nBumps [actions/setup-python](https://github.com/actions/setup-python) from 4 to 5.\n- [Release notes](https://github.com/actions/setup-python/releases)\n- [Commits](https://github.com/actions/setup-python/compare/v4...v5)\n\n---\nupdated-dependencies:\n- dependency-name: actions/setup-python\n  dependency-type: direct:production\n  update-type: version-update:semver-major\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2023-12-11T01:18:38+00:00",
+    "url": "https://github.com/fastai/fastai/commit/b1e4ab7ca4ff4bbccf166d54a657c94cfae58758"
+  },
+  {
+    "sha": "37c3d53682953bac081f90af5eed8d807773ee73",
+    "message": "Add create_item to TabDataLoader",
+    "author": "myenugula",
+    "committer": "myenugula",
+    "date": "2023-12-03T17:28:37+00:00",
+    "url": "https://github.com/fastai/fastai/commit/37c3d53682953bac081f90af5eed8d807773ee73"
+  },
+  {
+    "sha": "7723c4e95ac897e8c2d7341f8a503443f294297a",
+    "message": "Merge pull request #3983 from myenugula/fix-dependencies\n\nUpdate Conda env file dependencies",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2023-12-02T00:09:58+00:00",
+    "url": "https://github.com/fastai/fastai/commit/7723c4e95ac897e8c2d7341f8a503443f294297a"
+  },
+  {
+    "sha": "4d6ad29203068c36bbea51a43106d85a1f9903c7",
+    "message": "Update conda env file dependencies",
+    "author": "myenugula",
+    "committer": "myenugula",
+    "date": "2023-11-26T23:49:45+00:00",
+    "url": "https://github.com/fastai/fastai/commit/4d6ad29203068c36bbea51a43106d85a1f9903c7"
+  },
+  {
+    "sha": "f20692835425637038ad8e69ee687fd94db330ab",
+    "message": "reset _modidx.py",
+    "author": "turbotimon",
+    "committer": "turbotimon",
+    "date": "2023-11-16T13:40:24+00:00",
+    "url": "https://github.com/fastai/fastai/commit/f20692835425637038ad8e69ee687fd94db330ab"
+  },
+  {
+    "sha": "9a272e725e281fc42840e0466a04487d7459a715",
+    "message": "Merge branch 'fix-nbdev-build-issue'",
+    "author": "turbotimon",
+    "committer": "turbotimon",
+    "date": "2023-11-16T13:30:53+00:00",
+    "url": "https://github.com/fastai/fastai/commit/9a272e725e281fc42840e0466a04487d7459a715"
+  },
+  {
+    "sha": "c8651c50b4e9460de5416ea83c9eb8b386cfc240",
+    "message": "execute nbdev_export (manually reset _modidx.py)",
+    "author": "turbotimon",
+    "committer": "turbotimon",
+    "date": "2023-11-16T13:30:02+00:00",
+    "url": "https://github.com/fastai/fastai/commit/c8651c50b4e9460de5416ea83c9eb8b386cfc240"
+  },
+  {
+    "sha": "041a1d64ddea640eb8b2cbb5a870ce46b05e799c",
+    "message": "Merge remote-tracking branch 'upstream/master' into fix-nvdev-build-issue",
+    "author": "turbotimon",
+    "committer": "turbotimon",
+    "date": "2023-11-16T10:23:18+00:00",
+    "url": "https://github.com/fastai/fastai/commit/041a1d64ddea640eb8b2cbb5a870ce46b05e799c"
+  },
+  {
+    "sha": "96f0e2027c8fd82eef40984faf14c1c81e0eb031",
+    "message": "Merge pull request #3975 from eihli/fix-typo-in-distributed-notebook\n\nFix errors in distributed notebook example",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2023-11-01T22:40:55+00:00",
+    "url": "https://github.com/fastai/fastai/commit/96f0e2027c8fd82eef40984faf14c1c81e0eb031"
+  },
+  {
+    "sha": "391be874e8ca47a58115eb296d07953c09c453ea",
+    "message": "Update the fix to be a non-breaking change\n\nThe issue with the previous code is that if someone was initializing a\nDistributedDL and required that the DistributedDL be on the same device\nas the DataLoader that it's wrapping, then the old code would have\nbroken that functionality.\n\nThis commit makes it so that we only muck with the previous behavior in\nthe case where someone explicitly passes in `device` as a kwarg,\neffectively _opting in_ to the new functionality.",
+    "author": "eihli",
+    "committer": "eihli",
+    "date": "2023-10-30T05:06:44+00:00",
+    "url": "https://github.com/fastai/fastai/commit/391be874e8ca47a58115eb296d07953c09c453ea"
+  },
+  {
+    "sha": "54d45146b4225a68271f5fd925f67819218e81a0",
+    "message": "Alternative fix",
+    "author": "eihli",
+    "committer": "eihli",
+    "date": "2023-10-28T23:46:49+00:00",
+    "url": "https://github.com/fastai/fastai/commit/54d45146b4225a68271f5fd925f67819218e81a0"
+  },
+  {
+    "sha": "5c5c74302991b83e37c943057d39f062d0a3935c",
+    "message": "Move learner's DLs to devices after parallelizing\n\nThis change takes advantage of and relies on the work done in the\n`device` property setter of DataLoader. That setter moves the\nDataLoader's Transformers over to the correct device.\n\nFor example, if this change were instead:\n\n\tself.learn.dls.loaders = [self._wrap_dl(to_device(dl, self.learn.model.device)) for dl in self.dls]\n\nThen the DataLoader's Transformers might be on a different device than\nthe DataLoader that it belongs to. If the Transformer's `encodes` method\nrelies on state that was initialized before the Transformer was\ndistributed, then that state won't be on the same device of the batch\nthat it's encoding.",
+    "author": "eihli",
+    "committer": "eihli",
+    "date": "2023-10-28T22:29:00+00:00",
+    "url": "https://github.com/fastai/fastai/commit/5c5c74302991b83e37c943057d39f062d0a3935c"
+  },
+  {
+    "sha": "4b9845632314336ff2a9915a37fa1cf43c69f31d",
+    "message": "Fix errors in distributed notebook example\n\n`distrib_ctx` is defined in `fastai.distributed.py`, there is no\n\"accelerate\" module.\n\nAlso, something in the data loader code initializes the CUDA device and\nif you try to run the `notebook_launcher` afterwards you get an error\nthat \"CUDA has been initialized before the `notebook_launcher` could\ncreate a forked subprocess\".\n\nThe documentation from 🤗 says:\n\n\tNext, you should make a get_dataloaders function that will\n\treturn your built dataloaders for you. As mentioned earlier, if\n\tdata is automatically sent to the GPU or a TPU device when\n\tbuilding your DataLoaders, they must be built using this method.\n\nAnd their example has the dataloader function called inside the training\nloop function that gets passed to `notebook_launcher`:\n\n\tdef training_loop(mixed_precision=\"fp16\", seed: int = 42, batch_size: int = 64):\n\t    set_seed(seed)\n\t    # Initialize accelerator\n\t    accelerator = Accelerator(mixed_precision=mixed_precision)\n\t    # Build dataloaders\n\t    train_dataloader, eval_dataloader = get_dataloaders(batch_size)\n\t    # ...",
+    "author": "eihli",
+    "committer": "eihli",
+    "date": "2023-10-22T04:22:24+00:00",
+    "url": "https://github.com/fastai/fastai/commit/4b9845632314336ff2a9915a37fa1cf43c69f31d"
+  },
+  {
+    "sha": "325a27f564fcbb1c3accda251c0ea6a9fca95246",
+    "message": "Merge pull request #3976 from warner-benjamin/dls_device\n\nPlace Transforms on device on `DataLoader.__init__` and when calling `to`.",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2023-10-26T02:31:38+00:00",
+    "url": "https://github.com/fastai/fastai/commit/325a27f564fcbb1c3accda251c0ea6a9fca95246"
+  },
+  {
+    "sha": "0ed7039ce4a59b70df28d381f7e31d119dfeac28",
+    "message": "use hasattr & getattr to check for parameters' to",
+    "author": "warner-benjamin",
+    "committer": "warner-benjamin",
+    "date": "2023-10-24T05:47:54+00:00",
+    "url": "https://github.com/fastai/fastai/commit/0ed7039ce4a59b70df28d381f7e31d119dfeac28"
+  },
+  {
+    "sha": "614e4d6b1af799a5ea1116d04c8e9b995bb785ac",
+    "message": "Don't call to when tfm parameters is none",
+    "author": "warner-benjamin",
+    "committer": "warner-benjamin",
+    "date": "2023-10-24T05:19:41+00:00",
+    "url": "https://github.com/fastai/fastai/commit/614e4d6b1af799a5ea1116d04c8e9b995bb785ac"
+  },
+  {
+    "sha": "a2270854a12b2b4f73a687cfb5c9fdec3916cb4a",
+    "message": "place transforms on device on DataLoader init",
+    "author": "warner-benjamin",
+    "committer": "warner-benjamin",
+    "date": "2023-10-24T04:47:05+00:00",
+    "url": "https://github.com/fastai/fastai/commit/a2270854a12b2b4f73a687cfb5c9fdec3916cb4a"
+  },
+  {
+    "sha": "a703e4b4742a42174e8226a703fa971976f397af",
+    "message": "run nbdev_export",
+    "author": "turbotimon",
+    "committer": "turbotimon",
+    "date": "2023-10-17T08:04:28+00:00",
+    "url": "https://github.com/fastai/fastai/commit/a703e4b4742a42174e8226a703fa971976f397af"
+  },
+  {
+    "sha": "f121be93a5729b9ac902a288a44e0aed77245896",
+    "message": "move changes to nbs",
+    "author": "turbotimon",
+    "committer": "turbotimon",
+    "date": "2023-10-16T16:23:48+00:00",
+    "url": "https://github.com/fastai/fastai/commit/f121be93a5729b9ac902a288a44e0aed77245896"
+  },
+  {
+    "sha": "b273fbb32d075ef1d6fd372687b5f56564cead9a",
+    "message": "readme",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2023-10-15T04:38:05+00:00",
+    "url": "https://github.com/fastai/fastai/commit/b273fbb32d075ef1d6fd372687b5f56564cead9a"
+  },
+  {
+    "sha": "df236e51383d70bdf6733298d73999a9775673dd",
+    "message": "release",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2023-10-15T04:03:41+00:00",
+    "url": "https://github.com/fastai/fastai/commit/df236e51383d70bdf6733298d73999a9775673dd"
+  },
+  {
+    "sha": "c63598c6774f60009c82c62eddcd701102cac375",
+    "message": "Merge pull request #3958 from fastai/dependabot/github_actions/actions/checkout-4\n\nBump actions/checkout from 3 to 4",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2023-10-15T03:57:10+00:00",
+    "url": "https://github.com/fastai/fastai/commit/c63598c6774f60009c82c62eddcd701102cac375"
+  },
+  {
+    "sha": "459cdf7dc9107310c16d336700e25752b7afc72f",
+    "message": "Merge pull request #3965 from sanjay-subramanya/tutorial-doc-correction\n\nUpdate 38_tutorial.text.ipynb",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2023-10-15T03:55:28+00:00",
+    "url": "https://github.com/fastai/fastai/commit/459cdf7dc9107310c16d336700e25752b7afc72f"
+  },
+  {
+    "sha": "d75358d3fbeffab098bcffb32a53dde58d4c85be",
+    "message": "Merge pull request #3969 from warner-benjamin/mutable_mapping\n\nAdd `MutableMapping` to `torch_core.apply` to Support Moving Transformers Dicts",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2023-10-14T22:17:59+00:00",
+    "url": "https://github.com/fastai/fastai/commit/d75358d3fbeffab098bcffb32a53dde58d4c85be"
+  },
+  {
+    "sha": "70050523b7a062a5c792d0a24053ba2cbecde033",
+    "message": "Merge pull request #3973 from warner-benjamin/pandas_cat_dtype\n\nFix Pandas Categorical FutureWarning",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2023-10-14T04:28:17+00:00",
+    "url": "https://github.com/fastai/fastai/commit/70050523b7a062a5c792d0a24053ba2cbecde033"
+  },
+  {
+    "sha": "28b4d2a7e8db792bc686e6f8b31f392def2d6342",
+    "message": "Fix Pandas Categorical FutureWarning",
+    "author": "warner-benjamin",
+    "committer": "warner-benjamin",
+    "date": "2023-10-14T02:53:52+00:00",
+    "url": "https://github.com/fastai/fastai/commit/28b4d2a7e8db792bc686e6f8b31f392def2d6342"
+  },
+  {
+    "sha": "4dceef2a90d075296aef1c36d386500899a56424",
+    "message": "Merge pull request #3972 from fastai/revert-3971-pandas_cat_type\n\nRevert \"Resolve Pandas CategoricalDtype FutureWarning\"",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2023-10-13T22:16:13+00:00",
+    "url": "https://github.com/fastai/fastai/commit/4dceef2a90d075296aef1c36d386500899a56424"
+  },
+  {
+    "sha": "773bbc3e1104e65d8e39ba3ed533d4db6ea894b8",
+    "message": "Revert \"Resolve Pandas CategoricalDtype FutureWarning\"",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2023-10-13T22:16:04+00:00",
+    "url": "https://github.com/fastai/fastai/commit/773bbc3e1104e65d8e39ba3ed533d4db6ea894b8"
+  },
+  {
+    "sha": "9b0c0c9c53d61c692c69d5a9d0cf22eb09f192cb",
+    "message": "Sync library from c3157c1",
+    "author": "warner-benjamin",
+    "committer": "warner-benjamin",
+    "date": "2023-10-13T22:04:54+00:00",
+    "url": "https://github.com/fastai/fastai/commit/9b0c0c9c53d61c692c69d5a9d0cf22eb09f192cb"
+  },
+  {
+    "sha": "2d1ce6532d2992b7a8fc065a34994000c2ce6bf9",
+    "message": "Merge pull request #3970 from warner-benjamin/torch_21\n\nPyTorch 2.1 and Sync Lib",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2023-10-13T21:43:05+00:00",
+    "url": "https://github.com/fastai/fastai/commit/2d1ce6532d2992b7a8fc065a34994000c2ce6bf9"
+  },
+  {
+    "sha": "2b1d15e70957e511f9e1131f91ffdf7b29eb9e2d",
+    "message": "Merge pull request #3971 from warner-benjamin/pandas_cat_type\n\nResolve Pandas CategoricalDtype FutureWarning",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2023-10-13T21:42:17+00:00",
+    "url": "https://github.com/fastai/fastai/commit/2b1d15e70957e511f9e1131f91ffdf7b29eb9e2d"
+  },
+  {
+    "sha": "f38bef7e58134ef86dfaffa6ba96bc4c293b6f3d",
+    "message": "Resolve Pandas CategoricalDtype FutureWarning",
+    "author": "warner-benjamin",
+    "committer": "warner-benjamin",
+    "date": "2023-10-13T21:02:07+00:00",
+    "url": "https://github.com/fastai/fastai/commit/f38bef7e58134ef86dfaffa6ba96bc4c293b6f3d"
+  },
+  {
+    "sha": "0fb41a4d10792ee6bf8170d1513b09031313fb71",
+    "message": "Add MutableMapping to torch_core.apply",
+    "author": "warner-benjamin",
+    "committer": "warner-benjamin",
+    "date": "2023-10-13T18:45:45+00:00",
+    "url": "https://github.com/fastai/fastai/commit/0fb41a4d10792ee6bf8170d1513b09031313fb71"
+  },
+  {
+    "sha": "2ee64e8410f4969d008817fdc3a92b7c3fca882a",
+    "message": "PyTorch 2.1 and Sync Lib",
+    "author": "warner-benjamin",
+    "committer": "warner-benjamin",
+    "date": "2023-10-13T02:47:54+00:00",
+    "url": "https://github.com/fastai/fastai/commit/2ee64e8410f4969d008817fdc3a92b7c3fca882a"
+  },
+  {
+    "sha": "1f9c45c64677f6e80ce8b2618cd8a7ad06f22f14",
+    "message": "Update 38_tutorial.text.ipynb\n\nReplaced  the word \"images\" with \"texts\" in following text as shown:\r\n\"the types used, through an argument called `blocks`: here we have images and categories, so we pass `TextBlock` and `CategoryBlock`\"\r\nto \r\n\"the types used, through an argument called `blocks`: here we have texts and categories, so we pass `TextBlock` and `CategoryBlock`\"",
+    "author": "sanjay-subramanya",
+    "committer": "web-flow",
+    "date": "2023-09-28T07:12:14+00:00",
+    "url": "https://github.com/fastai/fastai/commit/1f9c45c64677f6e80ce8b2618cd8a7ad06f22f14"
+  },
+  {
+    "sha": "7f55ea63b6b4b0028b886572fbd4f62cc030d361",
+    "message": "improve plot_loss",
+    "author": "turbotimon",
+    "committer": "turbotimon",
+    "date": "2023-09-26T08:54:54+00:00",
+    "url": "https://github.com/fastai/fastai/commit/7f55ea63b6b4b0028b886572fbd4f62cc030d361"
+  },
+  {
+    "sha": "c3157c10b0e68b72414455b0fe3b1c204f6f35f1",
+    "message": "Merge pull request #3960 from kevinunger/fix-broken-links\n\nFix acl links",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2023-09-18T20:50:48+00:00",
+    "url": "https://github.com/fastai/fastai/commit/c3157c10b0e68b72414455b0fe3b1c204f6f35f1"
+  },
+  {
+    "sha": "21bd7495da32cf02b454cb1b01369686342c17d8",
+    "message": "fix acl links",
+    "author": "kevinunger",
+    "committer": "kevinunger",
+    "date": "2023-09-18T17:12:40+00:00",
+    "url": "https://github.com/fastai/fastai/commit/21bd7495da32cf02b454cb1b01369686342c17d8"
+  },
+  {
+    "sha": "bcea19bb0deea313ab781a7b1b5f01d45bd4b2fb",
+    "message": "Merge pull request #3951 from Hazem-Ahmed-Abdelraouf/jaccard-multi\n\nAdded Jaccard coefficient metric for multiclass target in segmentation",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2023-09-15T03:12:41+00:00",
+    "url": "https://github.com/fastai/fastai/commit/bcea19bb0deea313ab781a7b1b5f01d45bd4b2fb"
+  },
+  {
+    "sha": "8580c32579cb4657fc7e6a70abbff582d3de5684",
+    "message": "Returned cell outputs",
+    "author": "Hazem-Ahmed-Abdelraouf",
+    "committer": "Hazem-Ahmed-Abdelraouf",
+    "date": "2023-09-13T07:34:11+00:00",
+    "url": "https://github.com/fastai/fastai/commit/8580c32579cb4657fc7e6a70abbff582d3de5684"
+  },
+  {
+    "sha": "923a027146ddb89dc3d8831e46ec2748904fac0f",
+    "message": "Bump actions/checkout from 3 to 4\n\nBumps [actions/checkout](https://github.com/actions/checkout) from 3 to 4.\n- [Release notes](https://github.com/actions/checkout/releases)\n- [Changelog](https://github.com/actions/checkout/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/actions/checkout/compare/v3...v4)\n\n---\nupdated-dependencies:\n- dependency-name: actions/checkout\n  dependency-type: direct:production\n  update-type: version-update:semver-major\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2023-09-11T01:36:41+00:00",
+    "url": "https://github.com/fastai/fastai/commit/923a027146ddb89dc3d8831e46ec2748904fac0f"
+  },
+  {
+    "sha": "9fd1d9209d3062c55dc3d977d38105747ff7266b",
+    "message": "Merge pull request #3943 from warner-benjamin/slim_ci\n\nSlim & Speedup fastai Test Action",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2023-09-06T04:02:03+00:00",
+    "url": "https://github.com/fastai/fastai/commit/9fd1d9209d3062c55dc3d977d38105747ff7266b"
+  },
+  {
+    "sha": "8283ae96274191436b99b88292f95b420fb4e816",
+    "message": "Merge pull request #3948 from johan12345/fix_timmbody_script\n\nfix torch.jit.script on TimmBody",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2023-09-05T23:29:49+00:00",
+    "url": "https://github.com/fastai/fastai/commit/8283ae96274191436b99b88292f95b420fb4e816"
+  },
+  {
+    "sha": "0d3c5518d068147d0e1dc717e10b2506859f3c6a",
+    "message": "do not print model",
+    "author": "johan12345",
+    "committer": "johan12345",
+    "date": "2023-09-05T13:37:25+00:00",
+    "url": "https://github.com/fastai/fastai/commit/0d3c5518d068147d0e1dc717e10b2506859f3c6a"
+  },
+  {
+    "sha": "f03ef6763724f4531143e576ab8c4d607522e72b",
+    "message": "Revert \"Added tests and splitted the cells\"\n\nThis reverts commit 0e3287f0d58e0a355dbe0fbf9f27fb541f856b85.",
+    "author": "Hazem-Ahmed-Abdelraouf",
+    "committer": "Hazem-Ahmed-Abdelraouf",
+    "date": "2023-09-01T21:22:13+00:00",
+    "url": "https://github.com/fastai/fastai/commit/f03ef6763724f4531143e576ab8c4d607522e72b"
+  },
+  {
+    "sha": "0e3287f0d58e0a355dbe0fbf9f27fb541f856b85",
+    "message": "Added tests and splitted the cells",
+    "author": "Hazem-Ahmed-Abdelraouf",
+    "committer": "Hazem-Ahmed-Abdelraouf",
+    "date": "2023-09-01T13:51:33+00:00",
+    "url": "https://github.com/fastai/fastai/commit/0e3287f0d58e0a355dbe0fbf9f27fb541f856b85"
+  },
+  {
+    "sha": "c77f25f05d4be0a83b4776138b72686cbccc305b",
+    "message": "Added Jaccard coefficient metric for multiclass target in segmentation",
+    "author": "Hazem-Ahmed-Abdelraouf",
+    "committer": "Hazem-Ahmed-Abdelraouf",
+    "date": "2023-08-31T09:14:44+00:00",
+    "url": "https://github.com/fastai/fastai/commit/c77f25f05d4be0a83b4776138b72686cbccc305b"
+  },
+  {
+    "sha": "2ab23e4f1b201d213acdfccd6365b010541d4bf0",
+    "message": "fix torch.jit.script on TimmBody",
+    "author": "johan12345",
+    "committer": "johan12345",
+    "date": "2023-08-28T08:18:28+00:00",
+    "url": "https://github.com/fastai/fastai/commit/2ab23e4f1b201d213acdfccd6365b010541d4bf0"
+  },
+  {
+    "sha": "aa28534a96c182794d88a0a9bbe002fb02983386",
+    "message": "Merge pull request #3937 from warner-benjamin/cutmix_fix\n\nResolve CutMix Deprecation Warning",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2023-08-22T05:26:03+00:00",
+    "url": "https://github.com/fastai/fastai/commit/aa28534a96c182794d88a0a9bbe002fb02983386"
+  },
+  {
+    "sha": "9d8c7305fc4527685e06a21ffb5dfd3be99e21a6",
+    "message": "Merge pull request #3944 from warner-benjamin/torchvision_weights\n\nSupport TorchVision's Multi-Weight API",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2023-08-22T05:20:33+00:00",
+    "url": "https://github.com/fastai/fastai/commit/9d8c7305fc4527685e06a21ffb5dfd3be99e21a6"
+  },
+  {
+    "sha": "b873a474b3434df0250dbfd19975fe0e3dc93783",
+    "message": "support torchvision's multi-weight api",
+    "author": "warner-benjamin",
+    "committer": "warner-benjamin",
+    "date": "2023-08-17T22:15:36+00:00",
+    "url": "https://github.com/fastai/fastai/commit/b873a474b3434df0250dbfd19975fe0e3dc93783"
+  },
+  {
+    "sha": "dca3164cc4b3d520aff90b511629de65e0abf565",
+    "message": "Merge pull request #3942 from warner-benjamin/doc_deploy\n\nFix the Deploy to GitHub Pages Action",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2023-08-17T19:31:45+00:00",
+    "url": "https://github.com/fastai/fastai/commit/dca3164cc4b3d520aff90b511629de65e0abf565"
+  },
+  {
+    "sha": "d2490bf065860351a079c2fa021c8bcf720fb4a4",
+    "message": "slim fastai test action",
+    "author": "warner-benjamin",
+    "committer": "warner-benjamin",
+    "date": "2023-08-17T18:12:08+00:00",
+    "url": "https://github.com/fastai/fastai/commit/d2490bf065860351a079c2fa021c8bcf720fb4a4"
+  },
+  {
+    "sha": "05337ca2e367714212de9f2097a4c9a00e833e9c",
+    "message": "Add ipykernel to dev-requirements for 70c_captum",
+    "author": "warner-benjamin",
+    "committer": "warner-benjamin",
+    "date": "2023-08-17T17:57:21+00:00",
+    "url": "https://github.com/fastai/fastai/commit/05337ca2e367714212de9f2097a4c9a00e833e9c"
+  },
+  {
+    "sha": "c7bf24745c8fab0ec5d8728924a65f25d4cabdd6",
+    "message": "Merge pull request #3936 from warner-benjamin/min_python_torch\n\nMinimum Requirement of Python 3.8 & PyTorch 1.10",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2023-08-17T07:01:28+00:00",
+    "url": "https://github.com/fastai/fastai/commit/c7bf24745c8fab0ec5d8728924a65f25d4cabdd6"
+  },
+  {
+    "sha": "8a901277264a067d79eda4401b6600813b0ecd8c",
+    "message": "resolve cutmix deprecation warning",
+    "author": "warner-benjamin",
+    "committer": "warner-benjamin",
+    "date": "2023-08-07T17:56:41+00:00",
+    "url": "https://github.com/fastai/fastai/commit/8a901277264a067d79eda4401b6600813b0ecd8c"
+  },
+  {
+    "sha": "de73e440ffa4b81b66a12483a6596bd3ce693d0c",
+    "message": "minimum requirement of python 3.8 & pytorch 1.10",
+    "author": "warner-benjamin",
+    "committer": "warner-benjamin",
+    "date": "2023-08-07T17:01:33+00:00",
+    "url": "https://github.com/fastai/fastai/commit/de73e440ffa4b81b66a12483a6596bd3ce693d0c"
+  },
+  {
+    "sha": "66ad0b125b01843adb8be863ffe940a39110b2f2",
+    "message": "Merge pull request #3929 from warner-benjamin/bfloat16_amp\n\nAdd support for BFloat16 Mixed Precision",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2023-08-07T01:02:58+00:00",
+    "url": "https://github.com/fastai/fastai/commit/66ad0b125b01843adb8be863ffe940a39110b2f2"
+  },
+  {
+    "sha": "20bd1b185da59082d3e3684ddd8474c8b0c867f8",
+    "message": "revert formatting",
+    "author": "warner-benjamin",
+    "committer": "warner-benjamin",
+    "date": "2023-08-06T22:20:36+00:00",
+    "url": "https://github.com/fastai/fastai/commit/20bd1b185da59082d3e3684ddd8474c8b0c867f8"
+  },
+  {
+    "sha": "fa2b2390e22f194c4587c96f82515eaf4f2760e2",
+    "message": "Merge pull request #3934 from bkowshik/bkowshik-fix-format-string\n\nFixed format string, Closes #3920",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2023-08-06T03:57:54+00:00",
+    "url": "https://github.com/fastai/fastai/commit/fa2b2390e22f194c4587c96f82515eaf4f2760e2"
+  },
+  {
+    "sha": "1fdf5ee0ef9c83a5cd3c5cd428e61ce1a4dad510",
+    "message": "Merge pull request #3930 from warner-benjamin/remove_neptune\n\nNeptuneCallback is part of Neptune",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2023-08-06T03:23:29+00:00",
+    "url": "https://github.com/fastai/fastai/commit/1fdf5ee0ef9c83a5cd3c5cd428e61ce1a4dad510"
+  },
+  {
+    "sha": "98298737fb26f3f7c49079e1b4c4aa1d2c63fb74",
+    "message": "Fix string format in plot_top_losses for SegmentationInterpretation",
+    "author": "bkowshik",
+    "committer": "bkowshik",
+    "date": "2023-08-05T04:26:36+00:00",
+    "url": "https://github.com/fastai/fastai/commit/98298737fb26f3f7c49079e1b4c4aa1d2c63fb74"
+  },
+  {
+    "sha": "1ab1bd928aefa47586571aae10d394b4873f5bc1",
+    "message": "Merge branch 'fastai:master' into remove_neptune",
+    "author": "warner-benjamin",
+    "committer": "web-flow",
+    "date": "2023-08-05T05:49:51+00:00",
+    "url": "https://github.com/fastai/fastai/commit/1ab1bd928aefa47586571aae10d394b4873f5bc1"
+  },
+  {
+    "sha": "1ebe28d3c47022bf2796464d1d9cdf190c7d984a",
+    "message": "Merge branch 'fastai:master' into bfloat16_amp",
+    "author": "warner-benjamin",
+    "committer": "web-flow",
+    "date": "2023-08-05T05:49:34+00:00",
+    "url": "https://github.com/fastai/fastai/commit/1ebe28d3c47022bf2796464d1d9cdf190c7d984a"
+  },
+  {
+    "sha": "792dd717b9d7a95b691329e19b926371fec43a80",
+    "message": "Merge pull request #3928 from warner-benjamin/tabular-fix\n\nFix `set_categories` call for pandas 1.3+",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2023-08-05T02:51:18+00:00",
+    "url": "https://github.com/fastai/fastai/commit/792dd717b9d7a95b691329e19b926371fec43a80"
+  },
+  {
+    "sha": "c93117d000d15fc8bd4064524001ea5696226252",
+    "message": "NeptuneCallback is part of Neptune 2.x",
+    "author": "warner-benjamin",
+    "committer": "warner-benjamin",
+    "date": "2023-07-25T23:06:39+00:00",
+    "url": "https://github.com/fastai/fastai/commit/c93117d000d15fc8bd4064524001ea5696226252"
+  },
+  {
+    "sha": "222e3a88bfc4804b024602d2cc4551f3834329db",
+    "message": "MixedPrecision: use python 3.7 f-string",
+    "author": "warner-benjamin",
+    "committer": "warner-benjamin",
+    "date": "2023-07-25T22:55:04+00:00",
+    "url": "https://github.com/fastai/fastai/commit/222e3a88bfc4804b024602d2cc4551f3834329db"
+  },
+  {
+    "sha": "da0012bfd34cc043714ac7a85d655a76a6f1c9ed",
+    "message": "Add support for bfloat16 mixed precision",
+    "author": "warner-benjamin",
+    "committer": "warner-benjamin",
+    "date": "2023-07-25T22:35:01+00:00",
+    "url": "https://github.com/fastai/fastai/commit/da0012bfd34cc043714ac7a85d655a76a6f1c9ed"
+  },
+  {
+    "sha": "2140e990d3d8b492b432015402bab05fc3a1fc03",
+    "message": "Fix `set_categories` call for pandas 1.3+",
+    "author": "warner-benjamin",
+    "committer": "warner-benjamin",
+    "date": "2023-07-25T22:31:14+00:00",
+    "url": "https://github.com/fastai/fastai/commit/2140e990d3d8b492b432015402bab05fc3a1fc03"
+  },
+  {
+    "sha": "f21ab589c2fedc67c68ac47c39447cb4365a7808",
+    "message": "Merge pull request #3926 from astewartau/patch-1\n\nUpdate learner.py - fixed type in warning",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2023-07-24T03:02:11+00:00",
+    "url": "https://github.com/fastai/fastai/commit/f21ab589c2fedc67c68ac47c39447cb4365a7808"
+  },
+  {
+    "sha": "16bfd9842729672407f54da1d68d06c3d6c390e8",
+    "message": "Fix typo in notebooks",
+    "author": "astewartau",
+    "committer": "web-flow",
+    "date": "2023-07-24T02:44:39+00:00",
+    "url": "https://github.com/fastai/fastai/commit/16bfd9842729672407f54da1d68d06c3d6c390e8"
+  },
+  {
+    "sha": "3caa81ed63f79417d578a2bb34a54ae18d08016c",
+    "message": "Update learner.py - fixed type in warning\n\nFixed a typo in a UserWarning - \"Saved filed\" changed to \"Saved file\"",
+    "author": "astewartau",
+    "committer": "web-flow",
+    "date": "2023-07-10T23:29:41+00:00",
+    "url": "https://github.com/fastai/fastai/commit/3caa81ed63f79417d578a2bb34a54ae18d08016c"
+  },
+  {
+    "sha": "b4d8ac0fecc4bd32da9411c055cf4b86a037e73e",
+    "message": "Merge pull request #3912 from MSciesiek/fix_casting_types_for_mps\n\nFix casting types for mps",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2023-05-26T22:59:26+00:00",
+    "url": "https://github.com/fastai/fastai/commit/b4d8ac0fecc4bd32da9411c055cf4b86a037e73e"
+  },
+  {
+    "sha": "84766395743d183385390ff6d82b52ccc0c7edee",
+    "message": "Update augment.py\n\nImplicitly cast types in mask_tensor",
+    "author": "MSciesiek",
+    "committer": "MSciesiek",
+    "date": "2023-05-05T14:24:42+00:00",
+    "url": "https://github.com/fastai/fastai/commit/84766395743d183385390ff6d82b52ccc0c7edee"
+  },
+  {
+    "sha": "7176ffbfc6b4661995f7fb355333ee72219a96b7",
+    "message": "Merge pull request #3916 from 0xSushmanth/patch-1\n\nFix Readme in Windows Support section",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2023-05-26T02:38:08+00:00",
+    "url": "https://github.com/fastai/fastai/commit/7176ffbfc6b4661995f7fb355333ee72219a96b7"
+  },
+  {
+    "sha": "bccc3fe6231f3c77357c16ee694b9804547bba04",
+    "message": "image",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2023-05-26T01:30:56+00:00",
+    "url": "https://github.com/fastai/fastai/commit/bccc3fe6231f3c77357c16ee694b9804547bba04"
+  },
+  {
+    "sha": "2ba95cca33800b56dacdb5eccd06fa3df88b47f2",
+    "message": "Merge branch 'patch-1' of https://github.com/0xSushmanth/fastai into pr/3916",
+    "author": "0xSushmanth",
+    "committer": "0xSushmanth",
+    "date": "2023-05-23T14:45:39+00:00",
+    "url": "https://github.com/fastai/fastai/commit/2ba95cca33800b56dacdb5eccd06fa3df88b47f2"
+  },
+  {
+    "sha": "1fa5205a929dc639324430c4143ca4b886bcdf80",
+    "message": "fix markdown index.ipynb",
+    "author": "0xSushmanth",
+    "committer": "0xSushmanth",
+    "date": "2023-05-23T14:27:50+00:00",
+    "url": "https://github.com/fastai/fastai/commit/1fa5205a929dc639324430c4143ca4b886bcdf80"
+  },
+  {
+    "sha": "e3bd5ebbc4b66ecc218ac44726032ffcd01897a0",
+    "message": "fix inpyb markdown",
+    "author": "0xSushmanth",
+    "committer": "0xSushmanth",
+    "date": "2023-05-23T14:27:50+00:00",
+    "url": "https://github.com/fastai/fastai/commit/e3bd5ebbc4b66ecc218ac44726032ffcd01897a0"
+  },
+  {
+    "sha": "d37d72222dfa91c05c67aa95f0dc87e752d21d91",
+    "message": "Update index.ipynb",
+    "author": "0xSushmanth",
+    "committer": "web-flow",
+    "date": "2023-05-23T14:18:03+00:00",
+    "url": "https://github.com/fastai/fastai/commit/d37d72222dfa91c05c67aa95f0dc87e752d21d91"
+  },
+  {
+    "sha": "9490499cef7ed10edf0c7f52e2c4532e38d79d95",
+    "message": "Fix Readme",
+    "author": "0xSushmanth",
+    "committer": "web-flow",
+    "date": "2023-05-18T17:16:03+00:00",
+    "url": "https://github.com/fastai/fastai/commit/9490499cef7ed10edf0c7f52e2c4532e38d79d95"
+  },
+  {
+    "sha": "74fd6ea8cca582cc878d89658541873761ecb617",
+    "message": "CHANGELOG.md",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2023-03-28T21:27:25+00:00",
+    "url": "https://github.com/fastai/fastai/commit/74fd6ea8cca582cc878d89658541873761ecb617"
+  },
+  {
+    "sha": "b699d3b3f4b72eb2b321e39efeebd94a189f6804",
+    "message": "bump",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2023-03-28T20:52:08+00:00",
+    "url": "https://github.com/fastai/fastai/commit/b699d3b3f4b72eb2b321e39efeebd94a189f6804"
+  },
+  {
+    "sha": "864d71da2d9bd55a7f93ea4a77b6e80c7decd736",
+    "message": "release",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2023-03-28T20:28:37+00:00",
+    "url": "https://github.com/fastai/fastai/commit/864d71da2d9bd55a7f93ea4a77b6e80c7decd736"
+  },
+  {
+    "sha": "a65c385a38d46d586a7762aaa618b5dd6ef3e978",
+    "message": "bump fastcore dep",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2023-03-28T20:26:54+00:00",
+    "url": "https://github.com/fastai/fastai/commit/a65c385a38d46d586a7762aaa618b5dd6ef3e978"
+  },
+  {
+    "sha": "125d2efcc505c12f8d9e8f80a56c295d14ab60ec",
+    "message": "Merge pull request #3899 from ggosline/pytorch_2.0_compiler\n\nPytorch 2.0 compiler",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2023-03-28T20:19:07+00:00",
+    "url": "https://github.com/fastai/fastai/commit/125d2efcc505c12f8d9e8f80a56c295d14ab60ec"
+  },
+  {
+    "sha": "909b673b0e4e5afadbbe8037106e480b303bd419",
+    "message": "Update fastai/layers.py",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2023-03-28T20:02:39+00:00",
+    "url": "https://github.com/fastai/fastai/commit/909b673b0e4e5afadbbe8037106e480b303bd419"
+  },
+  {
+    "sha": "c7b292171d7332d34b3297a0f3cbdc28adca7eed",
+    "message": "Python 2 _dynamo compiler can't handle the TensorBase type conversion operation. So I deleted it.",
+    "author": null,
+    "committer": null,
+    "date": "2023-03-27T20:57:52+00:00",
+    "url": "https://github.com/fastai/fastai/commit/c7b292171d7332d34b3297a0f3cbdc28adca7eed"
+  },
+  {
+    "sha": "b8c0e52fe11ea7cf02711680baa1b67184a5cb09",
+    "message": "Python 2 _dynamo compiler can't handle the TensorBase type conversion operation. So I deleted it.",
+    "author": null,
+    "committer": null,
+    "date": "2023-03-27T17:41:27+00:00",
+    "url": "https://github.com/fastai/fastai/commit/b8c0e52fe11ea7cf02711680baa1b67184a5cb09"
+  },
+  {
+    "sha": "930d3e97b7d47f179ba6a17a05e18ccf2a2a464e",
+    "message": "Merge pull request #3895 from deven-gqc/master\n\nfix callout renders",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2023-03-21T22:07:11+00:00",
+    "url": "https://github.com/fastai/fastai/commit/930d3e97b7d47f179ba6a17a05e18ccf2a2a464e"
+  },
+  {
+    "sha": "fb4de2cb91dc8d5cf78b11906aee654dcea344f0",
+    "message": "fix callout renders",
+    "author": "deven-gqc",
+    "committer": "deven-gqc",
+    "date": "2023-03-21T19:43:50+00:00",
+    "url": "https://github.com/fastai/fastai/commit/fb4de2cb91dc8d5cf78b11906aee654dcea344f0"
+  },
+  {
+    "sha": "7443e0449a3920e878f331d0ac5b78018583662e",
+    "message": "Merge pull request #3890 from warner-benjamin/pytorch_2.0\n\nPyTorch 2.0 Compatibility",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2023-03-16T02:02:56+00:00",
+    "url": "https://github.com/fastai/fastai/commit/7443e0449a3920e878f331d0ac5b78018583662e"
+  },
+  {
+    "sha": "917603737cbd5c438ce90d9b96385d6556835c2c",
+    "message": "PyTorch 2.0 compatibility",
+    "author": "warner-benjamin",
+    "committer": "warner-benjamin",
+    "date": "2023-03-15T23:51:53+00:00",
+    "url": "https://github.com/fastai/fastai/commit/917603737cbd5c438ce90d9b96385d6556835c2c"
+  },
+  {
+    "sha": "d5063506ccf01b2e78923c98268ce61bd668d7cc",
+    "message": "Merge pull request #3889 from nesaboz/nb_master_FASTAI_HOME\n\nAdding clarity on config.ini's directory in a docstring.",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2023-03-11T01:33:44+00:00",
+    "url": "https://github.com/fastai/fastai/commit/d5063506ccf01b2e78923c98268ce61bd668d7cc"
+  },
+  {
+    "sha": "5d8d9d3646524e24bd67e8a19b7cae1488d4bd70",
+    "message": "Adding to docstring of untar_data",
+    "author": "nesaboz",
+    "committer": "nesaboz",
+    "date": "2023-03-10T23:58:00+00:00",
+    "url": "https://github.com/fastai/fastai/commit/5d8d9d3646524e24bd67e8a19b7cae1488d4bd70"
+  },
+  {
+    "sha": "2e8e28dd890fbb49029b512362fa2620cf763d0b",
+    "message": "Adding clarity on config.ini's directory in docstring. Useful to know if one needs to change the env variable.",
+    "author": "nesaboz",
+    "committer": "nesaboz",
+    "date": "2023-03-10T23:47:18+00:00",
+    "url": "https://github.com/fastai/fastai/commit/2e8e28dd890fbb49029b512362fa2620cf763d0b"
+  },
+  {
+    "sha": "5684969a9561b61b9c93ff130c31399ebc2127a2",
+    "message": "Merge pull request #3884 from nglillywhite/3880-pass-pilimage-to-predict-fix\n\nIssue #3880 Possible Fix",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2023-03-07T20:37:47+00:00",
+    "url": "https://github.com/fastai/fastai/commit/5684969a9561b61b9c93ff130c31399ebc2127a2"
+  },
+  {
+    "sha": "176accfd5ae929d73d183d596c7155d3a9401f2f",
+    "message": "Merge pull request #3887 from warner-benjamin/tensorbase_deepcopy\n\nBetter version support for `TensorBase.new_empty`",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2023-03-01T03:56:36+00:00",
+    "url": "https://github.com/fastai/fastai/commit/176accfd5ae929d73d183d596c7155d3a9401f2f"
+  },
+  {
+    "sha": "5616162f2cff81ad774bb1a3e50f9b5d834f0ac4",
+    "message": "Better version support for TensorBase.new_empty",
+    "author": "warner-benjamin",
+    "committer": "warner-benjamin",
+    "date": "2023-03-01T03:34:54+00:00",
+    "url": "https://github.com/fastai/fastai/commit/5616162f2cff81ad774bb1a3e50f9b5d834f0ac4"
+  },
+  {
+    "sha": "ad9fb7c80401ce9895bb7b0428a9ba3f1e5127e7",
+    "message": "Issue #3880 Fix\n\nRemoved isinstance(fn,cls) and added PILImage.create test",
+    "author": "nglillywhite",
+    "committer": "nglillywhite",
+    "date": "2023-02-27T05:36:37+00:00",
+    "url": "https://github.com/fastai/fastai/commit/ad9fb7c80401ce9895bb7b0428a9ba3f1e5127e7"
+  },
+  {
+    "sha": "4d1834cb0b6ac20b068de55cf57f40a0c2296cd4",
+    "message": "Merge pull request #3882 from warner-benjamin/tensorbase_deepcopy\n\nTensorBase deepcopy Compatibility",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2023-02-27T03:13:37+00:00",
+    "url": "https://github.com/fastai/fastai/commit/4d1834cb0b6ac20b068de55cf57f40a0c2296cd4"
+  },
+  {
+    "sha": "5ca290c18546dff06f125a0cea69ffb59b701ce6",
+    "message": "Merge pull request #3881 from nglillywhite/fix-contributing-links-and-commands\n\nFixed CONTRIBUTING.md Links & Commands",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2023-02-24T23:51:23+00:00",
+    "url": "https://github.com/fastai/fastai/commit/5ca290c18546dff06f125a0cea69ffb59b701ce6"
+  },
+  {
+    "sha": "abf96ddb04b6065af102af5b611b55c973250258",
+    "message": "Removed nbdev_diff_nbs & Updated Links & Commands",
+    "author": "nglillywhite",
+    "committer": "nglillywhite",
+    "date": "2023-02-24T23:46:57+00:00",
+    "url": "https://github.com/fastai/fastai/commit/abf96ddb04b6065af102af5b611b55c973250258"
+  },
+  {
+    "sha": "ddfe17bc898e06d06eec363f24922d030356d591",
+    "message": "TensorBase deepcopy compatibility",
+    "author": "warner-benjamin",
+    "committer": "warner-benjamin",
+    "date": "2023-02-23T23:49:06+00:00",
+    "url": "https://github.com/fastai/fastai/commit/ddfe17bc898e06d06eec363f24922d030356d591"
+  },
+  {
+    "sha": "f05a06f6c19d344c617fefbc280991820b430f60",
+    "message": "Updated 'nbdev_update' command and link",
+    "author": "nglillywhite",
+    "committer": "nglillywhite",
+    "date": "2023-02-22T08:25:30+00:00",
+    "url": "https://github.com/fastai/fastai/commit/f05a06f6c19d344c617fefbc280991820b430f60"
+  },
+  {
+    "sha": "5256ecbe1b7ad129615b74040acf56775258245c",
+    "message": "Fixed CONTRIBUTING.md Links & Commands\n - Both 'nbdev_install_hooks' & 'nbdev_test' were outdated",
+    "author": "nglillywhite",
+    "committer": "nglillywhite",
+    "date": "2023-02-22T08:02:20+00:00",
+    "url": "https://github.com/fastai/fastai/commit/5256ecbe1b7ad129615b74040acf56775258245c"
+  },
+  {
+    "sha": "d0e21cb65ee3ebf4229d2e74224bef0059865f18",
+    "message": "bump",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2023-02-17T22:30:53+00:00",
+    "url": "https://github.com/fastai/fastai/commit/d0e21cb65ee3ebf4229d2e74224bef0059865f18"
+  },
+  {
+    "sha": "4321469566c0d9721e0101025eefb611db399368",
+    "message": "Merge pull request #3878 from MichalZnalezniak/master\n\nFix rank0_first problems after merging #3873",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2023-02-17T20:04:32+00:00",
+    "url": "https://github.com/fastai/fastai/commit/4321469566c0d9721e0101025eefb611db399368"
+  },
+  {
+    "sha": "e64e78c88822ba65f24714fea6977c9db7ba3415",
+    "message": "Fix rank0_first",
+    "author": "MichalZnalezniak",
+    "committer": "MichalZnalezniak",
+    "date": "2023-02-17T12:02:16+00:00",
+    "url": "https://github.com/fastai/fastai/commit/e64e78c88822ba65f24714fea6977c9db7ba3415"
+  },
+  {
+    "sha": "137fdfa230358b3c163ef8ef000f42b801445d7e",
+    "message": "release",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2023-02-15T02:47:17+00:00",
+    "url": "https://github.com/fastai/fastai/commit/137fdfa230358b3c163ef8ef000f42b801445d7e"
+  },
+  {
+    "sha": "b1ad528575902366eb844bfa9cb50a8e0df2b5d0",
+    "message": "release",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2023-02-15T02:46:01+00:00",
+    "url": "https://github.com/fastai/fastai/commit/b1ad528575902366eb844bfa9cb50a8e0df2b5d0"
+  },
+  {
+    "sha": "1e0e2d709d4889fa0e4f9aa6247f34311c0b0160",
+    "message": "Merge pull request #3839 from muellerzr/fix-save\n\nFix load hanging in distributed processes",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2023-02-15T02:40:13+00:00",
+    "url": "https://github.com/fastai/fastai/commit/1e0e2d709d4889fa0e4f9aa6247f34311c0b0160"
+  },
+  {
+    "sha": "a8c2e9e024291348afeb1ddfba7af9214d6461df",
+    "message": "Merge branch 'master' into fix-save",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2023-02-15T02:29:58+00:00",
+    "url": "https://github.com/fastai/fastai/commit/a8c2e9e024291348afeb1ddfba7af9214d6461df"
+  },
+  {
+    "sha": "adb1d7a4a8054cf480ff39b70fc109d804efb9ed",
+    "message": "Merge pull request #3873 from warner-benjamin/dataloaders_device\n\nSet DataLoaders device if not None and to exists",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2023-02-15T02:28:16+00:00",
+    "url": "https://github.com/fastai/fastai/commit/adb1d7a4a8054cf480ff39b70fc109d804efb9ed"
+  },
+  {
+    "sha": "9a2c1b736c6eb5b471e96fda1adf03112bb76169",
+    "message": "Merge pull request #3875 from warner-benjamin/transform_to\n\nAdd support for a batch transforms `to` method",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2023-02-15T02:24:47+00:00",
+    "url": "https://github.com/fastai/fastai/commit/9a2c1b736c6eb5b471e96fda1adf03112bb76169"
+  },
+  {
+    "sha": "e7c86fedf39b73cc34d0bd211c36d35247f07040",
+    "message": "Merge pull request #3876 from warner-benjamin/channels_last\n\nChannelsLast Callback Improvements, Additional Documentation, & Bug Fix",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2023-02-15T02:23:53+00:00",
+    "url": "https://github.com/fastai/fastai/commit/e7c86fedf39b73cc34d0bd211c36d35247f07040"
+  },
+  {
+    "sha": "485d17d7e9a380c1ace0cb014ce4d4f17052ac1e",
+    "message": "ChannelsLast Callback Improvements",
+    "author": "warner-benjamin",
+    "committer": "warner-benjamin",
+    "date": "2023-02-14T21:34:54+00:00",
+    "url": "https://github.com/fastai/fastai/commit/485d17d7e9a380c1ace0cb014ce4d4f17052ac1e"
+  },
+  {
+    "sha": "0a1c974b2948a7ddb3a72fe6f302b095ccad96f6",
+    "message": "Compatibility with TabularPandas",
+    "author": "warner-benjamin",
+    "committer": "warner-benjamin",
+    "date": "2023-02-14T20:39:36+00:00",
+    "url": "https://github.com/fastai/fastai/commit/0a1c974b2948a7ddb3a72fe6f302b095ccad96f6"
+  },
+  {
+    "sha": "86d8e195f93802361c22cc01ca270589c44ab623",
+    "message": "Add support for a batch transforms to method",
+    "author": "warner-benjamin",
+    "committer": "warner-benjamin",
+    "date": "2023-02-14T18:28:07+00:00",
+    "url": "https://github.com/fastai/fastai/commit/86d8e195f93802361c22cc01ca270589c44ab623"
+  },
+  {
+    "sha": "3d30bf34e3276c675a25284879275ed1cbbbcfec",
+    "message": "Set DataLoaders device if not None and to exists",
+    "author": "warner-benjamin",
+    "committer": "warner-benjamin",
+    "date": "2023-02-13T04:45:20+00:00",
+    "url": "https://github.com/fastai/fastai/commit/3d30bf34e3276c675a25284879275ed1cbbbcfec"
+  },
+  {
+    "sha": "9758667e0cb5b63e238c118ac0d03571a02c277f",
+    "message": "Merge pull request #3871 from warner-benjamin/np_int\n\nChange remaining np.int types to int",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2023-02-13T00:34:31+00:00",
+    "url": "https://github.com/fastai/fastai/commit/9758667e0cb5b63e238c118ac0d03571a02c277f"
+  },
+  {
+    "sha": "1f6fe6733e815827f4446e027b6ecd30975e6e93",
+    "message": "Merge pull request #3872 from warner-benjamin/pilbase_image_create\n\nAllow Pillow Image to be passed to PILBase.create",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2023-02-13T00:33:46+00:00",
+    "url": "https://github.com/fastai/fastai/commit/1f6fe6733e815827f4446e027b6ecd30975e6e93"
+  },
+  {
+    "sha": "0e7e7f2ba02ab73d629be5375dcace4078131eb0",
+    "message": "Allow Pillow Image to be passed to PILBase.create",
+    "author": "warner-benjamin",
+    "committer": "warner-benjamin",
+    "date": "2023-02-12T22:29:16+00:00",
+    "url": "https://github.com/fastai/fastai/commit/0e7e7f2ba02ab73d629be5375dcace4078131eb0"
+  },
+  {
+    "sha": "abf014e9d0ea5d1737b8fe1210d6abeaa2809b35",
+    "message": "Switch np.int to int",
+    "author": "warner-benjamin",
+    "committer": "warner-benjamin",
+    "date": "2023-02-12T18:19:37+00:00",
+    "url": "https://github.com/fastai/fastai/commit/abf014e9d0ea5d1737b8fe1210d6abeaa2809b35"
+  },
+  {
+    "sha": "dedec6be9334b1c3abfcdc9a70fe43898a74e39e",
+    "message": "fix test",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2023-01-21T21:47:07+00:00",
+    "url": "https://github.com/fastai/fastai/commit/dedec6be9334b1c3abfcdc9a70fe43898a74e39e"
+  },
+  {
+    "sha": "b3d5a79a5b4de30dc4a5a1131b2a5d7685ade13f",
+    "message": "Merge pull request #3857 from kunaltyagi/patch-1\n\nMove training-only step to separate function in `Learner`",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2023-01-17T22:58:55+00:00",
+    "url": "https://github.com/fastai/fastai/commit/b3d5a79a5b4de30dc4a5a1131b2a5d7685ade13f"
+  },
+  {
+    "sha": "f109acd703e5e69ab461b08f312c3d8aaa6f032a",
+    "message": "Merge pull request #3858 from wolever/fix-default-device-with-mps\n\nFix default_device to correctly detect + use mps (Apple Silicon)",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2023-01-16T04:58:50+00:00",
+    "url": "https://github.com/fastai/fastai/commit/f109acd703e5e69ab461b08f312c3d8aaa6f032a"
+  },
+  {
+    "sha": "61a99b0ef43c70c6c8bb4339f7aad4ce37575952",
+    "message": "Fix default_device to correctly detect + uses mps\n\n`torch.backends.mps.is_available` does not exist in PyTorch 1.13.1. If\nthis attribute is unavailable, try using `torch.has_mps` instead.",
+    "author": "wolever",
+    "committer": "wolever",
+    "date": "2023-01-14T06:10:39+00:00",
+    "url": "https://github.com/fastai/fastai/commit/61a99b0ef43c70c6c8bb4339f7aad4ce37575952"
+  },
+  {
+    "sha": "04de17c2d7c8ea25326a3245b1c2770e0fa4b737",
+    "message": "add missing line from nbdev_export",
+    "author": "kunaltyagi",
+    "committer": "kunaltyagi",
+    "date": "2023-01-13T04:26:10+00:00",
+    "url": "https://github.com/fastai/fastai/commit/04de17c2d7c8ea25326a3245b1c2770e0fa4b737"
+  },
+  {
+    "sha": "a4717322e7a6ea09eea593b0f42f7a601dd26b17",
+    "message": "Move training only step to separate function\n\n* Separates difference between post-training and post-validation into a single function\n* Allows overloading a much simpler function to change learner behavior",
+    "author": "kunaltyagi",
+    "committer": "kunaltyagi",
+    "date": "2023-01-12T11:06:52+00:00",
+    "url": "https://github.com/fastai/fastai/commit/a4717322e7a6ea09eea593b0f42f7a601dd26b17"
+  },
+  {
+    "sha": "8511edd8f10399264e5158325e79d5e92ef2cc3f",
+    "message": "Merge pull request #3855 from Shubhamai/fixing-typo\n\nfixing a micro typo",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2023-01-04T22:11:43+00:00",
+    "url": "https://github.com/fastai/fastai/commit/8511edd8f10399264e5158325e79d5e92ef2cc3f"
+  },
+  {
+    "sha": "4c3fd140daa04deac9ea399c3f3429583c5a3449",
+    "message": "fixing a micro typo",
+    "author": "Shubhamai",
+    "committer": "Shubhamai",
+    "date": "2023-01-04T18:30:20+00:00",
+    "url": "https://github.com/fastai/fastai/commit/4c3fd140daa04deac9ea399c3f3429583c5a3449"
+  },
+  {
+    "sha": "0d952d3c234629ec6d6a909186e79af3c5a9a1b8",
+    "message": "Merge pull request #3850 from Mazchoo/master\n\nChanged to int (it is the same as np.int) but will work on later vers…",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-12-23T17:49:47+00:00",
+    "url": "https://github.com/fastai/fastai/commit/0d952d3c234629ec6d6a909186e79af3c5a9a1b8"
+  },
+  {
+    "sha": "e2627bb5619ec2aa2403d675665f6e790ff8fe07",
+    "message": "Merge pull request #3851 from phultquist/tutorial-typo-fix\n\nFix typo in tutorial: \"Fell free\" ➡️ \"Feel free\"",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-12-23T17:49:12+00:00",
+    "url": "https://github.com/fastai/fastai/commit/e2627bb5619ec2aa2403d675665f6e790ff8fe07"
+  },
+  {
+    "sha": "54a36ab69e233de8ac9ff9158f4591a854303e5a",
+    "message": "update to \"feel free\"",
+    "author": "phultquist",
+    "committer": "web-flow",
+    "date": "2022-12-23T17:28:47+00:00",
+    "url": "https://github.com/fastai/fastai/commit/54a36ab69e233de8ac9ff9158f4591a854303e5a"
+  },
+  {
+    "sha": "5a055c2d9ed12ed89609a1ee4df05efd05ff99bd",
+    "message": "Changed the line in the generating notebook as well",
+    "author": "EllipsMatthewMitchell",
+    "committer": "EllipsMatthewMitchell",
+    "date": "2022-12-22T09:29:23+00:00",
+    "url": "https://github.com/fastai/fastai/commit/5a055c2d9ed12ed89609a1ee4df05efd05ff99bd"
+  },
+  {
+    "sha": "61b0cd9a4c0034b4931089d221fbaefaf7ff0297",
+    "message": "Revert \"Made changed to torch_core notebook\"\n\nThis reverts commit 5212c992c184c59a84c60bf1da74dfaab82c5e73.",
+    "author": "EllipsMatthewMitchell",
+    "committer": "EllipsMatthewMitchell",
+    "date": "2022-12-22T09:28:09+00:00",
+    "url": "https://github.com/fastai/fastai/commit/61b0cd9a4c0034b4931089d221fbaefaf7ff0297"
+  },
+  {
+    "sha": "5212c992c184c59a84c60bf1da74dfaab82c5e73",
+    "message": "Made changed to torch_core notebook",
+    "author": "EllipsMatthewMitchell",
+    "committer": "EllipsMatthewMitchell",
+    "date": "2022-12-22T09:25:21+00:00",
+    "url": "https://github.com/fastai/fastai/commit/5212c992c184c59a84c60bf1da74dfaab82c5e73"
+  },
+  {
+    "sha": "6c26a69705675ed8e0a55bbca80635500787d225",
+    "message": "Changed to int (it is the same as np.int) but will work on later versions of numpy",
+    "author": "EllipsMatthewMitchell",
+    "committer": "EllipsMatthewMitchell",
+    "date": "2022-12-21T13:57:22+00:00",
+    "url": "https://github.com/fastai/fastai/commit/6c26a69705675ed8e0a55bbca80635500787d225"
+  },
+  {
+    "sha": "c48e245d07713292a9029d6a469624d897ce20dc",
+    "message": "Merge pull request #3847 from warner-benjamin/optimizer_docs\n\nOptimizer documentation pass & small fixes",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-12-15T00:15:04+00:00",
+    "url": "https://github.com/fastai/fastai/commit/c48e245d07713292a9029d6a469624d897ce20dc"
+  },
+  {
+    "sha": "265334886c932b315de0459f426e16d9e5f9a8ee",
+    "message": "Optimizer documentation pass & small fixes",
+    "author": "warner-benjamin",
+    "committer": "warner-benjamin",
+    "date": "2022-12-14T22:58:37+00:00",
+    "url": "https://github.com/fastai/fastai/commit/265334886c932b315de0459f426e16d9e5f9a8ee"
+  },
+  {
+    "sha": "c5e5b5aca8c2fa4ab7cf33ee8528176aa288eb3f",
+    "message": "generics",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-12-13T01:12:49+00:00",
+    "url": "https://github.com/fastai/fastai/commit/c5e5b5aca8c2fa4ab7cf33ee8528176aa288eb3f"
+  },
+  {
+    "sha": "dacb7b05c5a7585a79071d1d560d049868c4e037",
+    "message": "MutableSequence",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-12-13T01:09:19+00:00",
+    "url": "https://github.com/fastai/fastai/commit/dacb7b05c5a7585a79071d1d560d049868c4e037"
+  },
+  {
+    "sha": "d72d75815b0b947b740a7601269eb7727f447e12",
+    "message": "Merge pull request #3843 from warner-benjamin/initialized_OptimWrapper\n\nAllow passing a pre-initialized `OptimWrapper` to `Learner`",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-12-13T01:04:00+00:00",
+    "url": "https://github.com/fastai/fastai/commit/d72d75815b0b947b740a7601269eb7727f447e12"
+  },
+  {
+    "sha": "619d34c0ff576c65dc32d716ec389e9c3a5a1fbd",
+    "message": "change type hints",
+    "author": "warner-benjamin",
+    "committer": "warner-benjamin",
+    "date": "2022-12-12T22:28:26+00:00",
+    "url": "https://github.com/fastai/fastai/commit/619d34c0ff576c65dc32d716ec389e9c3a5a1fbd"
+  },
+  {
+    "sha": "a5cd6398ea75d2c74e85d4edd21755fa93e410d4",
+    "message": "Couple more docment improvments",
+    "author": "warner-benjamin",
+    "committer": "warner-benjamin",
+    "date": "2022-12-08T19:26:12+00:00",
+    "url": "https://github.com/fastai/fastai/commit/a5cd6398ea75d2c74e85d4edd21755fa93e410d4"
+  },
+  {
+    "sha": "0f2cbde6b536f5f0d2ad9813ad16c162fa300b35",
+    "message": "Allow using a pre-initialized OptimWrapper",
+    "author": "warner-benjamin",
+    "committer": "warner-benjamin",
+    "date": "2022-12-03T20:05:41+00:00",
+    "url": "https://github.com/fastai/fastai/commit/0f2cbde6b536f5f0d2ad9813ad16c162fa300b35"
+  },
+  {
+    "sha": "44a5b086f49fe920f2d74284fb41b39b7746444c",
+    "message": "Fix load hanging in distributed processes",
+    "author": "muellerzr",
+    "committer": "muellerzr",
+    "date": "2022-11-14T15:41:06+00:00",
+    "url": "https://github.com/fastai/fastai/commit/44a5b086f49fe920f2d74284fb41b39b7746444c"
+  },
+  {
+    "sha": "6fc2502d7c4a25773840c68074d4e1748bde53bf",
+    "message": "bump",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-11-02T03:58:23+00:00",
+    "url": "https://github.com/fastai/fastai/commit/6fc2502d7c4a25773840c68074d4e1748bde53bf"
+  },
+  {
+    "sha": "9794faa5afa6da4fc17191c392449e64d0b6fa1f",
+    "message": "release",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-11-02T03:04:35+00:00",
+    "url": "https://github.com/fastai/fastai/commit/9794faa5afa6da4fc17191c392449e64d0b6fa1f"
+  },
+  {
+    "sha": "a3f8e41078b1b56f5ca8e1f74e53e43fe1ab96e5",
+    "message": "Merge pull request #3831 from JonathanGrant/kwarg-save-load\n\nAdd torch save and load kwargs",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-11-01T23:46:16+00:00",
+    "url": "https://github.com/fastai/fastai/commit/a3f8e41078b1b56f5ca8e1f74e53e43fe1ab96e5"
+  },
+  {
+    "sha": "0a20fa1b1c221cb7665d07f6362bfbfa3ffaa87c",
+    "message": "Merge branch 'master' into kwarg-save-load",
+    "author": "JonathanGrant",
+    "committer": "web-flow",
+    "date": "2022-11-01T23:09:09+00:00",
+    "url": "https://github.com/fastai/fastai/commit/0a20fa1b1c221cb7665d07f6362bfbfa3ffaa87c"
+  },
+  {
+    "sha": "f0cf70b900b6a5ddc58267a971bfdd1b944efab8",
+    "message": "ran nbddev export",
+    "author": "JonathanGrant",
+    "committer": "JonathanGrant",
+    "date": "2022-11-01T23:07:37+00:00",
+    "url": "https://github.com/fastai/fastai/commit/f0cf70b900b6a5ddc58267a971bfdd1b944efab8"
+  },
+  {
+    "sha": "422fd1588e84704a15be02d99e8d64aab236a25f",
+    "message": "Merge pull request #3832 from warner-benjamin/synclibrary\n\nSync notebooks with library and rollback `to_float` change",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-11-01T06:32:01+00:00",
+    "url": "https://github.com/fastai/fastai/commit/422fd1588e84704a15be02d99e8d64aab236a25f"
+  },
+  {
+    "sha": "7f4bc62cee25b3258abf1944c60665c61e4bae4e",
+    "message": "Sync notebooks with library and fix to_float",
+    "author": "warner-benjamin",
+    "committer": "warner-benjamin",
+    "date": "2022-11-01T04:55:40+00:00",
+    "url": "https://github.com/fastai/fastai/commit/7f4bc62cee25b3258abf1944c60665c61e4bae4e"
+  },
+  {
+    "sha": "dc96cfac9d932781576dc90dc53ea29e44606f10",
+    "message": "Merge pull request #3830 from warner-benjamin/ci_fix\n\nnbdev CI: add notebook-library sync check",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-11-01T03:04:55+00:00",
+    "url": "https://github.com/fastai/fastai/commit/dc96cfac9d932781576dc90dc53ea29e44606f10"
+  },
+  {
+    "sha": "dfc7d18c49b9e8950d3c91bbec4aea23ae63cc12",
+    "message": "Merge pull request #3828 from warner-benjamin/pytorch113compat\n\nPyTorch 1.13 Compatibility",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-11-01T03:00:23+00:00",
+    "url": "https://github.com/fastai/fastai/commit/dfc7d18c49b9e8950d3c91bbec4aea23ae63cc12"
+  },
+  {
+    "sha": "53b6aff38eb29faf27aef351a601598f0036537b",
+    "message": "Use fastai/workflows to run test-nbdev-sync",
+    "author": "warner-benjamin",
+    "committer": "warner-benjamin",
+    "date": "2022-11-01T02:20:14+00:00",
+    "url": "https://github.com/fastai/fastai/commit/53b6aff38eb29faf27aef351a601598f0036537b"
+  },
+  {
+    "sha": "5fe4e31b73781e9f85c08697803c97a9759406ca",
+    "message": "Merge pull request #1 from JonathanGrant/pytorch-save-kwargs\n\nPytorch save kwargs in python code",
+    "author": "JonathanGrant",
+    "committer": "web-flow",
+    "date": "2022-11-01T00:55:51+00:00",
+    "url": "https://github.com/fastai/fastai/commit/5fe4e31b73781e9f85c08697803c97a9759406ca"
+  },
+  {
+    "sha": "99a245df94ecb7b8720b702fb0b998886ed3ecdf",
+    "message": "Add torch save and load kwargs\n\npreserve other kwargs in case someone is relying on their position",
+    "author": "JonathanGrant",
+    "committer": "web-flow",
+    "date": "2022-11-01T00:52:40+00:00",
+    "url": "https://github.com/fastai/fastai/commit/99a245df94ecb7b8720b702fb0b998886ed3ecdf"
+  },
+  {
+    "sha": "b9979305aed70b6ff5842510b0fb0caa99880fb1",
+    "message": "Add notebook-library sync check",
+    "author": "warner-benjamin",
+    "committer": "warner-benjamin",
+    "date": "2022-10-31T23:09:24+00:00",
+    "url": "https://github.com/fastai/fastai/commit/b9979305aed70b6ff5842510b0fb0caa99880fb1"
+  },
+  {
+    "sha": "69bd86072283a116671b285286ea5f75d10d4b2f",
+    "message": "PyTorch 1.13 compatibility",
+    "author": "warner-benjamin",
+    "committer": "warner-benjamin",
+    "date": "2022-10-31T04:55:52+00:00",
+    "url": "https://github.com/fastai/fastai/commit/69bd86072283a116671b285286ea5f75d10d4b2f"
+  },
+  {
+    "sha": "90f8b49d96341c6ddbecde5acdc655fb5eb70dfe",
+    "message": "add torch_load_kwargs as well",
+    "author": "JonathanGrant",
+    "committer": "web-flow",
+    "date": "2022-10-30T12:59:30+00:00",
+    "url": "https://github.com/fastai/fastai/commit/90f8b49d96341c6ddbecde5acdc655fb5eb70dfe"
+  },
+  {
+    "sha": "adfdcd30f66af8cd03795c40255eaa3bb77bbc44",
+    "message": "Add torch_save_kwargs to fastai.save_model\n\nThis lets us do nice things like set `pickle_module`",
+    "author": "JonathanGrant",
+    "committer": "web-flow",
+    "date": "2022-10-30T12:56:34+00:00",
+    "url": "https://github.com/fastai/fastai/commit/adfdcd30f66af8cd03795c40255eaa3bb77bbc44"
+  },
+  {
+    "sha": "b13204daa98a0f55d3f3e699d619a51dfbf8fa44",
+    "message": "Merge pull request #3823 from EmbraceLife/master\n\nminor typos correction in 00_torch_core, and 01_layers",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-10-23T21:28:39+00:00",
+    "url": "https://github.com/fastai/fastai/commit/b13204daa98a0f55d3f3e699d619a51dfbf8fa44"
+  },
+  {
+    "sha": "c68ee8f483da812f524ef37d51471e2ecb84aa3b",
+    "message": "add a 'not' to  source; correct an example by replacing  with",
+    "author": null,
+    "committer": null,
+    "date": "2022-10-23T05:39:59+00:00",
+    "url": "https://github.com/fastai/fastai/commit/c68ee8f483da812f524ef37d51471e2ecb84aa3b"
+  },
+  {
+    "sha": "0447c0f851858b9da033dc655b42d4f1de8727d3",
+    "message": "minor changes on the docs of  and",
+    "author": null,
+    "committer": null,
+    "date": "2022-10-23T05:34:31+00:00",
+    "url": "https://github.com/fastai/fastai/commit/0447c0f851858b9da033dc655b42d4f1de8727d3"
+  },
+  {
+    "sha": "6929df902fe52069b098eaad044ebb1afbdf29a0",
+    "message": "Merge pull request #3822 from restlessronin/unbind-copy-attrs\n\nRecursive copying of attribute dictionaries for TensorImage subclass",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-10-21T21:20:57+00:00",
+    "url": "https://github.com/fastai/fastai/commit/6929df902fe52069b098eaad044ebb1afbdf29a0"
+  },
+  {
+    "sha": "765e23dd1fbe1eb7bff86852b0331150deb6f298",
+    "message": "handle corner case",
+    "author": "restlessronin",
+    "committer": "restlessronin",
+    "date": "2022-10-21T05:29:50+00:00",
+    "url": "https://github.com/fastai/fastai/commit/765e23dd1fbe1eb7bff86852b0331150deb6f298"
+  },
+  {
+    "sha": "f227987cd777ec02025ca862073159ffcb416945",
+    "message": "recursive copy attrs",
+    "author": "restlessronin",
+    "committer": "restlessronin",
+    "date": "2022-10-20T15:55:36+00:00",
+    "url": "https://github.com/fastai/fastai/commit/f227987cd777ec02025ca862073159ffcb416945"
+  },
+  {
+    "sha": "2ed8cce96c2465afdacb14922c28c8e1695dfd83",
+    "message": "Merge pull request #3820 from marib00/fix-learner-normalization-1ch\n\nAdd check to '_add_norm'",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-10-20T06:35:01+00:00",
+    "url": "https://github.com/fastai/fastai/commit/2ed8cce96c2465afdacb14922c28c8e1695dfd83"
+  },
+  {
+    "sha": "eddc0847e7dc94b3e8d66cfbd943013ee927f7f4",
+    "message": "Merge pull request #3821 from warner-benjamin/optimwrapper\n\n`OptimWrapper` sets same param groups as `Optimizer`",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-10-19T23:52:26+00:00",
+    "url": "https://github.com/fastai/fastai/commit/eddc0847e7dc94b3e8d66cfbd943013ee927f7f4"
+  },
+  {
+    "sha": "fd4e0b41fa143ac01c4dd31bc256ad785546642b",
+    "message": "Forgotten nbdev_export",
+    "author": "marib00",
+    "committer": "marib00",
+    "date": "2022-10-19T18:23:08+00:00",
+    "url": "https://github.com/fastai/fastai/commit/fd4e0b41fa143ac01c4dd31bc256ad785546642b"
+  },
+  {
+    "sha": "443bf8edde2692957bc348996e4fa6ab5d5eaf6b",
+    "message": "[Fixed] Add 'n_in' check to '_add_norm' and '_timm_norm'",
+    "author": "marib00",
+    "committer": "marib00",
+    "date": "2022-10-19T18:21:03+00:00",
+    "url": "https://github.com/fastai/fastai/commit/443bf8edde2692957bc348996e4fa6ab5d5eaf6b"
+  },
+  {
+    "sha": "9b619787a9f2475225c0df73a9acf04a40a7ff59",
+    "message": "OptimWrapper sets same param groups as Optimizer",
+    "author": "warner-benjamin",
+    "committer": "warner-benjamin",
+    "date": "2022-10-19T03:27:35+00:00",
+    "url": "https://github.com/fastai/fastai/commit/9b619787a9f2475225c0df73a9acf04a40a7ff59"
+  },
+  {
+    "sha": "7399dbd52ea39918c7dbf1ab7f0aed16ddbcfeff",
+    "message": "Add check to '_add_norm'",
+    "author": "marib00",
+    "committer": "marib00",
+    "date": "2022-10-18T19:32:01+00:00",
+    "url": "https://github.com/fastai/fastai/commit/7399dbd52ea39918c7dbf1ab7f0aed16ddbcfeff"
+  },
+  {
+    "sha": "816e74f5a52980fc0dcf0c002bb9617976897c0e",
+    "message": "Merge pull request #3819 from Salehbigdeli/text-classifier-config\n\nFix default config for text classifier",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-10-17T04:18:50+00:00",
+    "url": "https://github.com/fastai/fastai/commit/816e74f5a52980fc0dcf0c002bb9617976897c0e"
+  },
+  {
+    "sha": "64168b556f93efd68cfb19885c69493672f182dd",
+    "message": "Fix default config for text classifier",
+    "author": "Salehbigdeli",
+    "committer": "Salehbigdeli",
+    "date": "2022-10-17T04:05:38+00:00",
+    "url": "https://github.com/fastai/fastai/commit/64168b556f93efd68cfb19885c69493672f182dd"
+  },
+  {
+    "sha": "f5184092fe3de30b6efc643d23d91e84741f57af",
+    "message": "Update docs.yml",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-10-15T21:51:21+00:00",
+    "url": "https://github.com/fastai/fastai/commit/f5184092fe3de30b6efc643d23d91e84741f57af"
+  },
+  {
+    "sha": "9563a28abc275ff1ae62001e950df17a8df0077e",
+    "message": "Update docs.yml",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-10-15T20:51:54+00:00",
+    "url": "https://github.com/fastai/fastai/commit/9563a28abc275ff1ae62001e950df17a8df0077e"
+  },
+  {
+    "sha": "31c9a4f41c2ad5e31c1dfbfd88df7861fe44b568",
+    "message": "Merge pull request #3818 from jhicks2306/typo-pr\n\namended typo 'confifent'",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-10-15T20:43:38+00:00",
+    "url": "https://github.com/fastai/fastai/commit/31c9a4f41c2ad5e31c1dfbfd88df7861fe44b568"
+  },
+  {
+    "sha": "162fd2620f62281f68d201ed25f6ab84ac2b9498",
+    "message": "amended typo 'confifent'",
+    "author": "jhicks2306",
+    "committer": "jhicks2306",
+    "date": "2022-10-15T06:26:08+00:00",
+    "url": "https://github.com/fastai/fastai/commit/162fd2620f62281f68d201ed25f6ab84ac2b9498"
+  },
+  {
+    "sha": "77d07c6a289f2426bf8a80c5f18d3af07f972773",
+    "message": "Merge pull request #3813 from jimmiemunyi/updating-docs\n\nUpdate nbdev_install_hooks in dev-setup docs",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-10-07T20:45:22+00:00",
+    "url": "https://github.com/fastai/fastai/commit/77d07c6a289f2426bf8a80c5f18d3af07f972773"
+  },
+  {
+    "sha": "dc3be65c02ea6b236ada5c1e4c30d251c610d755",
+    "message": "cleaned metadata after PR changes",
+    "author": "jimmiemunyi",
+    "committer": "jimmiemunyi",
+    "date": "2022-10-07T12:01:00+00:00",
+    "url": "https://github.com/fastai/fastai/commit/dc3be65c02ea6b236ada5c1e4c30d251c610d755"
+  },
+  {
+    "sha": "7cd0cd7ca6b0b991b26e563d051e35eb61648156",
+    "message": "updated nbdev_install_hooks in dev-setup docs",
+    "author": "jimmiemunyi",
+    "committer": "jimmiemunyi",
+    "date": "2022-10-06T20:43:45+00:00",
+    "url": "https://github.com/fastai/fastai/commit/7cd0cd7ca6b0b991b26e563d051e35eb61648156"
+  },
+  {
+    "sha": "d4c445f4394ef8e5c65121668d6778ea8b9ac2b5",
+    "message": "Merge pull request #3804 from sashashura/patch-1\n\nGitHub Workflows security hardening",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-10-06T03:26:47+00:00",
+    "url": "https://github.com/fastai/fastai/commit/d4c445f4394ef8e5c65121668d6778ea8b9ac2b5"
+  },
+  {
+    "sha": "784e09730c9af320dd3dda580c6bbef6509abe42",
+    "message": "Merge pull request #3812 from fabridamicelli/fix_docu_typo\n\nfix typo in tutorial: aug_transnforms --> aug_transforms",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-10-06T01:17:07+00:00",
+    "url": "https://github.com/fastai/fastai/commit/784e09730c9af320dd3dda580c6bbef6509abe42"
+  },
+  {
+    "sha": "6ae3ffca2319a7d7fda090f5f1053cc6c626fec2",
+    "message": "fix typo: aug_transnforms --> transforms",
+    "author": "fabridamicelli",
+    "committer": "fabridamicelli",
+    "date": "2022-10-05T21:22:20+00:00",
+    "url": "https://github.com/fastai/fastai/commit/6ae3ffca2319a7d7fda090f5f1053cc6c626fec2"
+  },
+  {
+    "sha": "de5982cfac41597d432e3c424da847d250f8c5e1",
+    "message": "Merge pull request #3810 from seeM/fix-docs\n\nfix docs that were skipped leading to broken/outdated `show_doc` outputs",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-09-30T19:53:43+00:00",
+    "url": "https://github.com/fastai/fastai/commit/de5982cfac41597d432e3c424da847d250f8c5e1"
+  },
+  {
+    "sha": "f5994a117b88917cfb06c1d17a7f09f5197d155e",
+    "message": "fix docs that were skipped leading to broken/outdated `show_doc` outputs\n\nalso split cell with mixed import and code",
+    "author": "seeM",
+    "committer": "seeM",
+    "date": "2022-09-30T07:27:58+00:00",
+    "url": "https://github.com/fastai/fastai/commit/f5994a117b88917cfb06c1d17a7f09f5197d155e"
+  },
+  {
+    "sha": "14286a0f3ad3a6de4e034a72e97339fbf59c06b9",
+    "message": "Merge pull request #3808 from tcapelle/master\n\nAdd `img_cls` param to `ImageDataLoaders`",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-09-28T21:29:16+00:00",
+    "url": "https://github.com/fastai/fastai/commit/14286a0f3ad3a6de4e034a72e97339fbf59c06b9"
+  },
+  {
+    "sha": "caaa8dcf8d76a9154083f5c06b2984e44f4aed50",
+    "message": "add img_cls param to ImageDataloaders",
+    "author": "tcapelle",
+    "committer": "tcapelle",
+    "date": "2022-09-28T10:51:21+00:00",
+    "url": "https://github.com/fastai/fastai/commit/caaa8dcf8d76a9154083f5c06b2984e44f4aed50"
+  },
+  {
+    "sha": "ca939450cc2f89662170a8d89079c21377ca8597",
+    "message": "Merge pull request #3805 from deven-gqc/master\n\nfix typo in distributed training nb",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-09-27T18:32:18+00:00",
+    "url": "https://github.com/fastai/fastai/commit/ca939450cc2f89662170a8d89079c21377ca8597"
+  },
+  {
+    "sha": "2b7e98d0e7aefc50801f63072eefde3999efd1e6",
+    "message": "Merge pull request #3806 from warner-benjamin/migrate_callouts\n\nMigrate callouts to Quarto format",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-09-27T18:31:17+00:00",
+    "url": "https://github.com/fastai/fastai/commit/2b7e98d0e7aefc50801f63072eefde3999efd1e6"
+  },
+  {
+    "sha": "ee8a5b6a219d2ddd7432ec4b28e75d0b0d868913",
+    "message": "Migrate callouts from nbdev v1 to nbdev v2 format",
+    "author": "warner-benjamin",
+    "committer": "warner-benjamin",
+    "date": "2022-09-27T17:24:05+00:00",
+    "url": "https://github.com/fastai/fastai/commit/ee8a5b6a219d2ddd7432ec4b28e75d0b0d868913"
+  },
+  {
+    "sha": "e8c276c850760173cddd521a07efb6bb55958074",
+    "message": "fix typo in distributed training nb",
+    "author": "deven-gqc",
+    "committer": "deven-gqc",
+    "date": "2022-09-27T13:37:04+00:00",
+    "url": "https://github.com/fastai/fastai/commit/e8c276c850760173cddd521a07efb6bb55958074"
+  },
+  {
+    "sha": "c186db2c109fe0c25b64a5b76041e231c96044ae",
+    "message": "build: harden docs.yml permissions\n\nSigned-off-by: Alex <aleksandrosansan@gmail.com>",
+    "author": "sashashura",
+    "committer": "sashashura",
+    "date": "2022-09-26T17:49:59+00:00",
+    "url": "https://github.com/fastai/fastai/commit/c186db2c109fe0c25b64a5b76041e231c96044ae"
+  },
+  {
+    "sha": "47fff89a10adcb43367ec8fdf4571e792debd80e",
+    "message": "build: harden main.yml permissions\n\nSigned-off-by: Alex <aleksandrosansan@gmail.com>",
+    "author": "sashashura",
+    "committer": "sashashura",
+    "date": "2022-09-26T17:48:31+00:00",
+    "url": "https://github.com/fastai/fastai/commit/47fff89a10adcb43367ec8fdf4571e792debd80e"
+  },
+  {
+    "sha": "95d5956b851517ada0e3a691643585b59eb938e5",
+    "message": "build: harden rsync-tst.yml permissions\n\nSigned-off-by: Alex <aleksandrosansan@gmail.com>",
+    "author": "sashashura",
+    "committer": "sashashura",
+    "date": "2022-09-26T17:46:42+00:00",
+    "url": "https://github.com/fastai/fastai/commit/95d5956b851517ada0e3a691643585b59eb938e5"
+  },
+  {
+    "sha": "48295280118ec7019c9c3bd70f15c7daac281e47",
+    "message": "backticks",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-09-26T17:41:30+00:00",
+    "url": "https://github.com/fastai/fastai/commit/48295280118ec7019c9c3bd70f15c7daac281e47"
+  },
+  {
+    "sha": "ffe33562c68e6cf2050cfc5f30aaa7cab7951de6",
+    "message": "Merge pull request #3803 from Ben-Karr/unhide-quickstart-imports\n\nShow Quick Start imports",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-09-26T16:59:00+00:00",
+    "url": "https://github.com/fastai/fastai/commit/ffe33562c68e6cf2050cfc5f30aaa7cab7951de6"
+  },
+  {
+    "sha": "a202807001ad0c4af704947b24aca2c82ac472c6",
+    "message": "unhide imports",
+    "author": "Ben-Karr",
+    "committer": "Ben-Karr",
+    "date": "2022-09-26T16:33:55+00:00",
+    "url": "https://github.com/fastai/fastai/commit/a202807001ad0c4af704947b24aca2c82ac472c6"
+  },
+  {
+    "sha": "577897d52c3e657a0842050516d1b89b73a13cfe",
+    "message": "Merge pull request #3802 from Ben-Karr/weighteddl-init-order\n\nSwitch the order for WeightedDL initialization",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-09-25T20:10:24+00:00",
+    "url": "https://github.com/fastai/fastai/commit/577897d52c3e657a0842050516d1b89b73a13cfe"
+  },
+  {
+    "sha": "00a301de1cedf7f63f3515d8c2d25c932c0ebd30",
+    "message": "switch the order for WeightedDL initialization",
+    "author": "Ben-Karr",
+    "committer": "Ben-Karr",
+    "date": "2022-09-25T16:59:46+00:00",
+    "url": "https://github.com/fastai/fastai/commit/00a301de1cedf7f63f3515d8c2d25c932c0ebd30"
+  },
+  {
+    "sha": "2527a12b47d7f401345ce13b9e008c6327c50d1b",
+    "message": "Merge pull request #3801 from TomPham97/patch-1\n\nSmall typo in 13a_learner.ipynb",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-09-23T01:14:51+00:00",
+    "url": "https://github.com/fastai/fastai/commit/2527a12b47d7f401345ce13b9e008c6327c50d1b"
+  },
+  {
+    "sha": "0b9fdf4b2de7c56c36673d85ccec12631ab98308",
+    "message": "Small typo in 13a_learner.ipynb\n\nTo learn more about `Callback`s *an* -> To learn more about `Callback`s *and*",
+    "author": "TomPham97",
+    "committer": "web-flow",
+    "date": "2022-09-23T00:58:42+00:00",
+    "url": "https://github.com/fastai/fastai/commit/0b9fdf4b2de7c56c36673d85ccec12631ab98308"
+  },
+  {
+    "sha": "26f74bf289aa87abc14d049665b671ca4abfcfee",
+    "message": "Merge pull request #3798 from Peur-Gustava/get_preds_documents\n\nadd documents for Learner.get_preds",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-09-18T22:59:35+00:00",
+    "url": "https://github.com/fastai/fastai/commit/26f74bf289aa87abc14d049665b671ca4abfcfee"
+  },
+  {
+    "sha": "0c92ace5f1f37e0e87d541d691dc654555b428de",
+    "message": "Merge pull request #3799 from Peur-Gustava/broken_links\n\nUpdate documentation",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-09-18T22:59:03+00:00",
+    "url": "https://github.com/fastai/fastai/commit/0c92ace5f1f37e0e87d541d691dc654555b428de"
+  },
+  {
+    "sha": "590c7403268ca918937ca81ca7a10919efb092b0",
+    "message": "update readme",
+    "author": "kurianbenoy",
+    "committer": "kurianbenoy",
+    "date": "2022-09-18T04:56:16+00:00",
+    "url": "https://github.com/fastai/fastai/commit/590c7403268ca918937ca81ca7a10919efb092b0"
+  },
+  {
+    "sha": "f1df4f3dc2c4cd6beb134479b6e12db6348b104f",
+    "message": "fix broken-link",
+    "author": "kurianbenoy",
+    "committer": "kurianbenoy",
+    "date": "2022-09-18T04:46:55+00:00",
+    "url": "https://github.com/fastai/fastai/commit/f1df4f3dc2c4cd6beb134479b6e12db6348b104f"
+  },
+  {
+    "sha": "3d0ef6cb852c5527d61d7b7bb2b2d24a3e100326",
+    "message": "update with latest nbdev commands",
+    "author": "kurianbenoy",
+    "committer": "kurianbenoy",
+    "date": "2022-09-18T04:46:32+00:00",
+    "url": "https://github.com/fastai/fastai/commit/3d0ef6cb852c5527d61d7b7bb2b2d24a3e100326"
+  },
+  {
+    "sha": "96e5ded3ee5f5c762725dc8212a09b0c89bc2346",
+    "message": ":unicorn: add description for all arguments for Learner.get_preds() method",
+    "author": "kurianbenoy",
+    "committer": "kurianbenoy",
+    "date": "2022-09-18T04:19:44+00:00",
+    "url": "https://github.com/fastai/fastai/commit/96e5ded3ee5f5c762725dc8212a09b0c89bc2346"
+  },
+  {
+    "sha": "43944fa151f9d328ab17b42bef10e945e891faa0",
+    "message": "Merge pull request #3797 from SaadAhmedGit/master\n\nAdded **kwargs to _array2tensor()",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-09-17T18:55:07+00:00",
+    "url": "https://github.com/fastai/fastai/commit/43944fa151f9d328ab17b42bef10e945e891faa0"
+  },
+  {
+    "sha": "e0407cb3884c5106755bfe7482b05792df669d92",
+    "message": "Refactored _array2tensor() **kwargs support logic",
+    "author": "SaadAhmedGit",
+    "committer": "web-flow",
+    "date": "2022-09-17T13:40:16+00:00",
+    "url": "https://github.com/fastai/fastai/commit/e0407cb3884c5106755bfe7482b05792df669d92"
+  },
+  {
+    "sha": "ad845a6f8ba6cb1945a06199a3a50f2dc8ca2e7c",
+    "message": "Refactored _array2tensor() **kwargs support logic",
+    "author": "SaadAhmedGit",
+    "committer": "web-flow",
+    "date": "2022-09-17T13:39:07+00:00",
+    "url": "https://github.com/fastai/fastai/commit/ad845a6f8ba6cb1945a06199a3a50f2dc8ca2e7c"
+  },
+  {
+    "sha": "9caeffbc271db8de9429be34f77fe558e92a5a42",
+    "message": "Updated .py file relative to the nb changes",
+    "author": "SaadAhmedGit",
+    "committer": "web-flow",
+    "date": "2022-09-16T15:30:14+00:00",
+    "url": "https://github.com/fastai/fastai/commit/9caeffbc271db8de9429be34f77fe558e92a5a42"
+  },
+  {
+    "sha": "2e580618abbd9a19a04392015d2febc722713a32",
+    "message": "Revert \"Updated .py file from created from notebook\"\n\nThis reverts commit 278588592cd1f5ef38e2a5ec3a59bd17c638ec56.",
+    "author": "SaadAhmedGit",
+    "committer": "SaadAhmedGit",
+    "date": "2022-09-16T15:27:13+00:00",
+    "url": "https://github.com/fastai/fastai/commit/2e580618abbd9a19a04392015d2febc722713a32"
+  },
+  {
+    "sha": "278588592cd1f5ef38e2a5ec3a59bd17c638ec56",
+    "message": "Updated .py file from created from notebook",
+    "author": "SaadAhmedGit",
+    "committer": "web-flow",
+    "date": "2022-09-16T15:14:47+00:00",
+    "url": "https://github.com/fastai/fastai/commit/278588592cd1f5ef38e2a5ec3a59bd17c638ec56"
+  },
+  {
+    "sha": "70ff54ef26efe4d258607cf3d4b26e96bb7379d2",
+    "message": "Added **kwargs to _array2tensor()\n\nAs discussed in the comments of #3781,\r\n_array2tensor() should be able to create a tensor from an ndarray using kwargs and this commit adds that feature.",
+    "author": "SaadAhmedGit",
+    "committer": "web-flow",
+    "date": "2022-09-16T10:51:48+00:00",
+    "url": "https://github.com/fastai/fastai/commit/70ff54ef26efe4d258607cf3d4b26e96bb7379d2"
+  },
+  {
+    "sha": "9313e05f90620f827fd5112e366c309f08acd80f",
+    "message": "Merge pull request #3796 from SaadAhmedGit/master\n\nopens README.md with utf-8 in setup.py",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-09-15T22:12:31+00:00",
+    "url": "https://github.com/fastai/fastai/commit/9313e05f90620f827fd5112e366c309f08acd80f"
+  },
+  {
+    "sha": "58d8fbd4c3505a0b1e9b8ab5ee97050a65485758",
+    "message": "README.md now explicitly opens with utf-8\n\nWhen this previously wasn't the case, running pip install -e\"fastai[dev]\" gave me the following error on Windows:\r\n\r\nTraceback (most recent call last):\r\n        File \"<string>\", line 2, in <module>\r\n        File \"<pip-setuptools-caller>\", line 34, in <module>\r\n        File \"D:\\Code\\VSCode_Workspaces\\Python\\fastai\\setup.py\", line 34, in <module>\r\n          long_description = open('README.md').read()\r\n        File \"C:\\Users\\saada\\AppData\\Local\\Programs\\Python\\Python310\\lib\\encodings\\cp1252.py\", line 23, in decode\r\n          return codecs.charmap_decode(input,self.errors,decoding_table)[0]\r\n      UnicodeDecodeError: 'charmap' codec can't decode byte 0x9d in position 918: character maps to <undefined>\r\n\r\nExplicitly speciying it to open README.md with the utf8 encoding fixes the issue",
+    "author": "SaadAhmedGit",
+    "committer": "web-flow",
+    "date": "2022-09-15T20:48:43+00:00",
+    "url": "https://github.com/fastai/fastai/commit/58d8fbd4c3505a0b1e9b8ab5ee97050a65485758"
+  },
+  {
+    "sha": "aa58b1316ad8e7a5fa2e434e15e5fe6df4f4db56",
+    "message": "fixes #3781",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-09-15T19:54:21+00:00",
+    "url": "https://github.com/fastai/fastai/commit/aa58b1316ad8e7a5fa2e434e15e5fe6df4f4db56"
+  },
+  {
+    "sha": "b3f2580b3c07221e820d8390b8445aa7ea0c5e74",
+    "message": "Merge pull request #3791 from datumbox/add_tv_models\n\nAdd latest TorchVision models on fastai",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-09-14T05:21:09+00:00",
+    "url": "https://github.com/fastai/fastai/commit/b3f2580b3c07221e820d8390b8445aa7ea0c5e74"
+  },
+  {
+    "sha": "5c774bd2033e67d838efa009039d1344a8a818d7",
+    "message": "Merge pull request #3794 from Peur-Gustava/outdated-README\n\nupdate README with nbdev",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-09-13T22:29:56+00:00",
+    "url": "https://github.com/fastai/fastai/commit/5c774bd2033e67d838efa009039d1344a8a818d7"
+  },
+  {
+    "sha": "1cf7996f221d7038f0e14069df4d82628698ad0c",
+    "message": "update README with nbdev",
+    "author": "kurianbenoy",
+    "committer": "kurianbenoy",
+    "date": "2022-09-13T18:47:12+00:00",
+    "url": "https://github.com/fastai/fastai/commit/1cf7996f221d7038f0e14069df4d82628698ad0c"
+  },
+  {
+    "sha": "83831a3434cdaf0a5ca214dfc4bd7fec65d4ffac",
+    "message": "Add latest TorchVision models on fastai",
+    "author": "datumbox",
+    "committer": "web-flow",
+    "date": "2022-09-12T22:33:18+00:00",
+    "url": "https://github.com/fastai/fastai/commit/83831a3434cdaf0a5ca214dfc4bd7fec65d4ffac"
+  },
+  {
+    "sha": "9467ea7c74b555fbc3a89e068a0d9626e1e58256",
+    "message": "Merge pull request #3786 from SergeyDidenko/patch-1\n\nFixed broken migrating links",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-09-08T02:35:08+00:00",
+    "url": "https://github.com/fastai/fastai/commit/9467ea7c74b555fbc3a89e068a0d9626e1e58256"
+  },
+  {
+    "sha": "b44d51090f9cce2541d109c87a28bb51baf4bcc1",
+    "message": "Fixed broken migrating links",
+    "author": "SergeyDidenko",
+    "committer": "web-flow",
+    "date": "2022-09-03T19:27:57+00:00",
+    "url": "https://github.com/fastai/fastai/commit/b44d51090f9cce2541d109c87a28bb51baf4bcc1"
+  },
+  {
+    "sha": "2c515fc9ad6428645d509ac3f8795c61db3a76d9",
+    "message": "clean_ids = False",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-08-19T04:56:35+00:00",
+    "url": "https://github.com/fastai/fastai/commit/2c515fc9ad6428645d509ac3f8795c61db3a76d9"
+  },
+  {
+    "sha": "c5b9aa050e1ed382b40a7f772a07d74453fdcacb",
+    "message": "fix imports",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-08-18T03:11:44+00:00",
+    "url": "https://github.com/fastai/fastai/commit/c5b9aa050e1ed382b40a7f772a07d74453fdcacb"
+  },
+  {
+    "sha": "292b78798fb9f591a9f47e07961506f40aec8dfa",
+    "message": "widgets default_exp",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-08-18T02:47:06+00:00",
+    "url": "https://github.com/fastai/fastai/commit/292b78798fb9f591a9f47e07961506f40aec8dfa"
+  },
+  {
+    "sha": "398f4e84fe86427f93d6348bb5869342d5f48228",
+    "message": "conda_user",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-08-18T02:45:13+00:00",
+    "url": "https://github.com/fastai/fastai/commit/398f4e84fe86427f93d6348bb5869342d5f48228"
+  },
+  {
+    "sha": "f49da95e4fc5030cc888f41f770935c3fd496f5d",
+    "message": "Merge pull request #3779 from DanteOz/fix-markdown-lists\n\nFix markdown lists in docs",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-08-18T02:31:55+00:00",
+    "url": "https://github.com/fastai/fastai/commit/f49da95e4fc5030cc888f41f770935c3fd496f5d"
+  },
+  {
+    "sha": "d488276392811a565c2cc35ed9b6aac7ab176be9",
+    "message": "clean nbs",
+    "author": "DanteOz",
+    "committer": "DanteOz",
+    "date": "2022-08-18T00:27:18+00:00",
+    "url": "https://github.com/fastai/fastai/commit/d488276392811a565c2cc35ed9b6aac7ab176be9"
+  },
+  {
+    "sha": "fd1779f46ab17f37814e6e7e103bdc59eb5da919",
+    "message": "Fix md lists",
+    "author": "DanteOz",
+    "committer": "DanteOz",
+    "date": "2022-08-18T00:24:34+00:00",
+    "url": "https://github.com/fastai/fastai/commit/fd1779f46ab17f37814e6e7e103bdc59eb5da919"
+  },
+  {
+    "sha": "7c6099b27e3bdf25250b34fb367bf777b3bcd38c",
+    "message": "Merge pull request #3778 from Ben-Karr/fix-migrating-links\n\nFix broken links to migration guides in index.ipynb",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-08-13T20:22:45+00:00",
+    "url": "https://github.com/fastai/fastai/commit/7c6099b27e3bdf25250b34fb367bf777b3bcd38c"
+  },
+  {
+    "sha": "d6181c33b6f8ed63810f24ed7605d671a33d0f89",
+    "message": "fix broken links",
+    "author": "Ben-Karr",
+    "committer": "Ben-Karr",
+    "date": "2022-08-13T09:42:23+00:00",
+    "url": "https://github.com/fastai/fastai/commit/d6181c33b6f8ed63810f24ed7605d671a33d0f89"
+  },
+  {
+    "sha": "3f36028ba8c03abc65890b6f7fbc434a3b37f38c",
+    "message": "Merge pull request #3776 from Ben-Karr/fix-hyperlink\n\nAdapt .qmd file extension and fix broken hyperlink",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-08-12T20:34:03+00:00",
+    "url": "https://github.com/fastai/fastai/commit/3f36028ba8c03abc65890b6f7fbc434a3b37f38c"
+  },
+  {
+    "sha": "1fa683e659773c61c82f1e556251232f19ead8ef",
+    "message": "Adapt .qmd file extension and fix broken hyperlink",
+    "author": "Ben-Karr",
+    "committer": "Ben-Karr",
+    "date": "2022-08-12T15:45:02+00:00",
+    "url": "https://github.com/fastai/fastai/commit/1fa683e659773c61c82f1e556251232f19ead8ef"
+  },
+  {
+    "sha": "1823f0c8764f3815c15c50497d9c430d8b860f30",
+    "message": "fixes #3775",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-08-12T04:01:19+00:00",
+    "url": "https://github.com/fastai/fastai/commit/1823f0c8764f3815c15c50497d9c430d8b860f30"
+  },
+  {
+    "sha": "55a1d761d7f6b8fd7a427ef710bfa29c3d090e8a",
+    "message": "Merge pull request #3774 from EmbraceLife/master\n\nupdate Contributing section of index.ipynb",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-08-11T08:09:41+00:00",
+    "url": "https://github.com/fastai/fastai/commit/55a1d761d7f6b8fd7a427ef710bfa29c3d090e8a"
+  },
+  {
+    "sha": "15cc9d25d28d92ad07793583cc289ae7c57b4871",
+    "message": "update Contributing section of index.ipynb",
+    "author": null,
+    "committer": null,
+    "date": "2022-08-11T07:23:00+00:00",
+    "url": "https://github.com/fastai/fastai/commit/15cc9d25d28d92ad07793583cc289ae7c57b4871"
+  },
+  {
+    "sha": "5ebc43dcd3c9abb328ff3f32f31b6d61ffcb4f67",
+    "message": "Merge pull request #3772 from rayman1104/patch-1\n\nFix 04_data.external.ipynb copy-paste issue",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-08-10T16:09:41+00:00",
+    "url": "https://github.com/fastai/fastai/commit/5ebc43dcd3c9abb328ff3f32f31b6d61ffcb4f67"
+  },
+  {
+    "sha": "417f4b7c477cc961c8d5786d74de3722f84701eb",
+    "message": "Fix typo in 04_data.external.ipynb",
+    "author": "rayman1104",
+    "committer": "web-flow",
+    "date": "2022-08-09T09:17:06+00:00",
+    "url": "https://github.com/fastai/fastai/commit/417f4b7c477cc961c8d5786d74de3722f84701eb"
+  },
+  {
+    "sha": "f1977193eb21742f72c72199a52f862a471c4bf5",
+    "message": "site-url",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-08-08T00:11:08+00:00",
+    "url": "https://github.com/fastai/fastai/commit/f1977193eb21742f72c72199a52f862a471c4bf5"
+  },
+  {
+    "sha": "4ccd13f8373d0cfed586bc88a03831a470a16c0a",
+    "message": "clean",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-08-07T23:28:11+00:00",
+    "url": "https://github.com/fastai/fastai/commit/4ccd13f8373d0cfed586bc88a03831a470a16c0a"
+  },
+  {
+    "sha": "825c27624e4f6612fc0ce87769d9238d0ab96bab",
+    "message": "fixes #3769",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-08-07T23:23:49+00:00",
+    "url": "https://github.com/fastai/fastai/commit/825c27624e4f6612fc0ce87769d9238d0ab96bab"
+  },
+  {
+    "sha": "a0e8f3b739e35dc8d5d1cf002110b26c3b35254c",
+    "message": "enable widgets test",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-08-07T00:47:33+00:00",
+    "url": "https://github.com/fastai/fastai/commit/a0e8f3b739e35dc8d5d1cf002110b26c3b35254c"
+  },
+  {
+    "sha": "c593c3bea3b9205d921728b99f19e8e5007da91f",
+    "message": "fixes #3765",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-08-05T22:08:23+00:00",
+    "url": "https://github.com/fastai/fastai/commit/c593c3bea3b9205d921728b99f19e8e5007da91f"
+  },
+  {
+    "sha": "f28b71b2cf43e18a370709edda4e8d21816fd257",
+    "message": "update",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-08-05T22:04:24+00:00",
+    "url": "https://github.com/fastai/fastai/commit/f28b71b2cf43e18a370709edda4e8d21816fd257"
+  },
+  {
+    "sha": "0241be01e0782020d5a73668751dd98810f1b34a",
+    "message": "bump",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-08-03T23:42:54+00:00",
+    "url": "https://github.com/fastai/fastai/commit/0241be01e0782020d5a73668751dd98810f1b34a"
+  },
+  {
+    "sha": "24353a755fcb6fd7f93348edfd1fb659644adf13",
+    "message": "fix gh url",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-08-03T23:40:33+00:00",
+    "url": "https://github.com/fastai/fastai/commit/24353a755fcb6fd7f93348edfd1fb659644adf13"
+  },
+  {
+    "sha": "baa89b5db562834ef90181f31ae2465e87619cb7",
+    "message": "fixes #3763",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-08-03T23:36:19+00:00",
+    "url": "https://github.com/fastai/fastai/commit/baa89b5db562834ef90181f31ae2465e87619cb7"
+  },
+  {
+    "sha": "5e0204f91a86a7aa7360c403cf2f86a3be3fb11f",
+    "message": "fix image repr",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-08-03T23:16:16+00:00",
+    "url": "https://github.com/fastai/fastai/commit/5e0204f91a86a7aa7360c403cf2f86a3be3fb11f"
+  },
+  {
+    "sha": "36be30d82ee2cff04736c51fda82a1e4dee5a732",
+    "message": "rename",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-08-02T22:00:12+00:00",
+    "url": "https://github.com/fastai/fastai/commit/36be30d82ee2cff04736c51fda82a1e4dee5a732"
+  },
+  {
+    "sha": "834e7018576ed8c0e14b257442fb1cbd3f386f4f",
+    "message": "bump",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-08-02T19:55:20+00:00",
+    "url": "https://github.com/fastai/fastai/commit/834e7018576ed8c0e14b257442fb1cbd3f386f4f"
+  },
+  {
+    "sha": "f9698a6e3518c87c139ee9fb0c88ce85f6287652",
+    "message": "release",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-08-02T19:19:49+00:00",
+    "url": "https://github.com/fastai/fastai/commit/f9698a6e3518c87c139ee9fb0c88ce85f6287652"
+  },
+  {
+    "sha": "0454367fc4c1eed67d966b656d538e1b9ce6ebb8",
+    "message": "fixes #3762",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-08-01T23:41:38+00:00",
+    "url": "https://github.com/fastai/fastai/commit/0454367fc4c1eed67d966b656d538e1b9ce6ebb8"
+  },
+  {
+    "sha": "fb3ddd24157ee97b6e905c9eabc0120f8d5e0d55",
+    "message": ".gitignore",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-08-01T21:15:42+00:00",
+    "url": "https://github.com/fastai/fastai/commit/fb3ddd24157ee97b6e905c9eabc0120f8d5e0d55"
+  },
+  {
+    "sha": "eea3f5e85644b08a99f380b96b0c3f458a4fbaf9",
+    "message": "fixes #3761",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-08-01T21:11:44+00:00",
+    "url": "https://github.com/fastai/fastai/commit/eea3f5e85644b08a99f380b96b0c3f458a4fbaf9"
+  },
+  {
+    "sha": "399162be47182e6b893848bdb5dfbf6af6cec427",
+    "message": "Bump actions/setup-python from 3 to 4 (#3757)\n\nBumps [actions/setup-python](https://github.com/actions/setup-python) from 3 to 4.\r\n- [Release notes](https://github.com/actions/setup-python/releases)\r\n- [Commits](https://github.com/actions/setup-python/compare/v3...v4)\r\n\r\n---\r\nupdated-dependencies:\r\n- dependency-name: actions/setup-python\r\n  dependency-type: direct:production\r\n  update-type: version-update:semver-major\r\n...\r\n\r\nSigned-off-by: dependabot[bot] <support@github.com>\r\n\r\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2022-08-01T14:30:51+00:00",
+    "url": "https://github.com/fastai/fastai/commit/399162be47182e6b893848bdb5dfbf6af6cec427"
+  },
+  {
+    "sha": "5b6786a3cf4f98b86dcfed8b30738455ede2c640",
+    "message": "rm some skip_showdoc",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-07-30T05:49:00+00:00",
+    "url": "https://github.com/fastai/fastai/commit/5b6786a3cf4f98b86dcfed8b30738455ede2c640"
+  },
+  {
+    "sha": "42513e562b23bd9e7e36241b78ef61b083613402",
+    "message": "fix flatten_check",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-07-29T00:51:14+00:00",
+    "url": "https://github.com/fastai/fastai/commit/42513e562b23bd9e7e36241b78ef61b083613402"
+  },
+  {
+    "sha": "c63fd86338daa1cf58924f6c1494cbe721577a8f",
+    "message": "skip fp16",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-07-28T20:53:01+00:00",
+    "url": "https://github.com/fastai/fastai/commit/c63fd86338daa1cf58924f6c1494cbe721577a8f"
+  },
+  {
+    "sha": "86cdff7756dd3c5d4a4cdcd69add82e488680b05",
+    "message": "Merge pull request #3754 from muellerzr/migrating_pytorch\n\nFix nits in migration tutorial",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-07-28T17:44:31+00:00",
+    "url": "https://github.com/fastai/fastai/commit/86cdff7756dd3c5d4a4cdcd69add82e488680b05"
+  },
+  {
+    "sha": "b8771a9bacbf70671192e8cd391166cd4a8dc6b2",
+    "message": "Fix nits in tutorial",
+    "author": "muellerzr",
+    "committer": "muellerzr",
+    "date": "2022-07-28T12:48:39+00:00",
+    "url": "https://github.com/fastai/fastai/commit/b8771a9bacbf70671192e8cd391166cd4a8dc6b2"
+  },
+  {
+    "sha": "b85588f343dff4c1a92661ab9be9079cc6c4592e",
+    "message": "decode_at",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-07-28T04:06:01+00:00",
+    "url": "https://github.com/fastai/fastai/commit/b85588f343dff4c1a92661ab9be9079cc6c4592e"
+  },
+  {
+    "sha": "63e5e7d2980d33d627779a59defe3b5deb8522f2",
+    "message": "Revert \"export `show_at`, `decode_at` (#3751)\" (#3753)\n\nThis reverts commit edd8427e23c509b71d00703d60fdb0a6e106a4fa.",
+    "author": "hamelsmu",
+    "committer": "web-flow",
+    "date": "2022-07-28T02:19:13+00:00",
+    "url": "https://github.com/fastai/fastai/commit/63e5e7d2980d33d627779a59defe3b5deb8522f2"
+  },
+  {
+    "sha": "edd8427e23c509b71d00703d60fdb0a6e106a4fa",
+    "message": "export `show_at`, `decode_at` (#3751)",
+    "author": "seeM",
+    "committer": "web-flow",
+    "date": "2022-07-28T02:00:46+00:00",
+    "url": "https://github.com/fastai/fastai/commit/edd8427e23c509b71d00703d60fdb0a6e106a4fa"
+  },
+  {
+    "sha": "e3401b6c14e110995dd0c6a7f46ec04843907de4",
+    "message": "fix ci regex (#3750)",
+    "author": "seeM",
+    "committer": "web-flow",
+    "date": "2022-07-28T02:00:21+00:00",
+    "url": "https://github.com/fastai/fastai/commit/e3401b6c14e110995dd0c6a7f46ec04843907de4"
+  },
+  {
+    "sha": "561abe3fbe61223dbe6ed126b6600fe426083ff3",
+    "message": "lower link",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-07-27T22:02:11+00:00",
+    "url": "https://github.com/fastai/fastai/commit/561abe3fbe61223dbe6ed126b6600fe426083ff3"
+  },
+  {
+    "sha": "e867fc08978eeeb2803ff2c8aa7e4c631347b8c9",
+    "message": "html suffix",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-07-27T21:47:26+00:00",
+    "url": "https://github.com/fastai/fastai/commit/e867fc08978eeeb2803ff2c8aa7e4c631347b8c9"
+  },
+  {
+    "sha": "ee28ee5c04960f46a29a2ed0099c46adab8bc68d",
+    "message": "Delete docs.yml.old",
+    "author": "hamelsmu",
+    "committer": "web-flow",
+    "date": "2022-07-27T03:00:01+00:00",
+    "url": "https://github.com/fastai/fastai/commit/ee28ee5c04960f46a29a2ed0099c46adab8bc68d"
+  },
+  {
+    "sha": "a92882ad5ac3153bd68aa5357b8440bfc82e8808",
+    "message": "clean nbs",
+    "author": "hamelsmu",
+    "committer": "hamelsmu",
+    "date": "2022-07-27T02:55:38+00:00",
+    "url": "https://github.com/fastai/fastai/commit/a92882ad5ac3153bd68aa5357b8440bfc82e8808"
+  },
+  {
+    "sha": "89e6d67b3cb7a9cd3d11681f32e7dc044e777bb5",
+    "message": "Update main.yml",
+    "author": "hamelsmu",
+    "committer": "web-flow",
+    "date": "2022-07-27T02:45:11+00:00",
+    "url": "https://github.com/fastai/fastai/commit/89e6d67b3cb7a9cd3d11681f32e7dc044e777bb5"
+  },
+  {
+    "sha": "6dee33c7c5a1c16d5233123480b06baa465acb0c",
+    "message": "Update main.yml",
+    "author": "hamelsmu",
+    "committer": "web-flow",
+    "date": "2022-07-27T02:43:05+00:00",
+    "url": "https://github.com/fastai/fastai/commit/6dee33c7c5a1c16d5233123480b06baa465acb0c"
+  },
+  {
+    "sha": "e2e5c15680a96fc84ffbc8f57a510f6550fe1316",
+    "message": "Update main.yml",
+    "author": "hamelsmu",
+    "committer": "web-flow",
+    "date": "2022-07-27T02:31:36+00:00",
+    "url": "https://github.com/fastai/fastai/commit/e2e5c15680a96fc84ffbc8f57a510f6550fe1316"
+  },
+  {
+    "sha": "24d2f3999849a33309794ba22e760c29e2f85d78",
+    "message": "Rename main.yml.off to main.yml",
+    "author": "hamelsmu",
+    "committer": "web-flow",
+    "date": "2022-07-27T02:30:24+00:00",
+    "url": "https://github.com/fastai/fastai/commit/24d2f3999849a33309794ba22e760c29e2f85d78"
+  },
+  {
+    "sha": "a6b831cb3c2f8e8114f679231a71a79249f1d3e5",
+    "message": "entry-point",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-07-26T23:47:35+00:00",
+    "url": "https://github.com/fastai/fastai/commit/a6b831cb3c2f8e8114f679231a71a79249f1d3e5"
+  },
+  {
+    "sha": "6e3e77e29b75ae631794f27dcd5c82a6d7b0fea9",
+    "message": "Update rsync-tst.yml",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-07-26T23:17:33+00:00",
+    "url": "https://github.com/fastai/fastai/commit/6e3e77e29b75ae631794f27dcd5c82a6d7b0fea9"
+  },
+  {
+    "sha": "cf99776aed2ba132bc277627f991942b6489cb77",
+    "message": "rsync-tst",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-07-26T23:16:18+00:00",
+    "url": "https://github.com/fastai/fastai/commit/cf99776aed2ba132bc277627f991942b6489cb77"
+  },
+  {
+    "sha": "cdc0453813ca6513b475642a0272c86e19def783",
+    "message": "Update docs.yml",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-07-26T22:38:52+00:00",
+    "url": "https://github.com/fastai/fastai/commit/cdc0453813ca6513b475642a0272c86e19def783"
+  },
+  {
+    "sha": "1f97b39f99e3e767798b12cdb413e692756f050a",
+    "message": "Update docs.yml",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-07-26T22:12:04+00:00",
+    "url": "https://github.com/fastai/fastai/commit/1f97b39f99e3e767798b12cdb413e692756f050a"
+  },
+  {
+    "sha": "89a626431df3be4402eb772156279be823dee5d4",
+    "message": "Update docs.yml",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-07-26T22:11:08+00:00",
+    "url": "https://github.com/fastai/fastai/commit/89a626431df3be4402eb772156279be823dee5d4"
+  },
+  {
+    "sha": "236e38acc51d95d4569463a02c998199a61b68d8",
+    "message": "Update docs.yml",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-07-26T22:09:37+00:00",
+    "url": "https://github.com/fastai/fastai/commit/236e38acc51d95d4569463a02c998199a61b68d8"
+  },
+  {
+    "sha": "333513b264cb47c12052e647c6669194fb347964",
+    "message": "Update docs.yml",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-07-26T22:06:41+00:00",
+    "url": "https://github.com/fastai/fastai/commit/333513b264cb47c12052e647c6669194fb347964"
+  },
+  {
+    "sha": "c67a3ef19b7f1868f4b54002031f6df275eb3869",
+    "message": "docs.yml",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-07-26T21:58:44+00:00",
+    "url": "https://github.com/fastai/fastai/commit/c67a3ef19b7f1868f4b54002031f6df275eb3869"
+  },
+  {
+    "sha": "0b07ba970ba236c20820ac996613d1298ccfe3d5",
+    "message": "docs.yml",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-07-26T20:22:37+00:00",
+    "url": "https://github.com/fastai/fastai/commit/0b07ba970ba236c20820ac996613d1298ccfe3d5"
+  },
+  {
+    "sha": "c5b281568bd0f1a9121e1e47cbb86675218331ac",
+    "message": "Update docs.yml",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-07-26T19:49:17+00:00",
+    "url": "https://github.com/fastai/fastai/commit/c5b281568bd0f1a9121e1e47cbb86675218331ac"
+  },
+  {
+    "sha": "eebaeb98bb04dc696091d030c0d0ea4d71923011",
+    "message": "Update docs.yml",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-07-26T19:48:09+00:00",
+    "url": "https://github.com/fastai/fastai/commit/eebaeb98bb04dc696091d030c0d0ea4d71923011"
+  },
+  {
+    "sha": "9e02e07a1fca882959f597727d6a657a26810946",
+    "message": "rsync",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-07-26T19:46:31+00:00",
+    "url": "https://github.com/fastai/fastai/commit/9e02e07a1fca882959f597727d6a657a26810946"
+  },
+  {
+    "sha": "c3497e3bae6049799d1864277d26d84989012782",
+    "message": "ipynb",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-07-26T10:36:26+00:00",
+    "url": "https://github.com/fastai/fastai/commit/c3497e3bae6049799d1864277d26d84989012782"
+  },
+  {
+    "sha": "06fe6ce646c61ae15aaae9fc3cbcdc5495248ec8",
+    "message": "html",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-07-26T10:25:39+00:00",
+    "url": "https://github.com/fastai/fastai/commit/06fe6ce646c61ae15aaae9fc3cbcdc5495248ec8"
+  },
+  {
+    "sha": "920260caa079aecb12b0b53c2556a0a3855a3da0",
+    "message": "sidebar",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-07-26T08:58:37+00:00",
+    "url": "https://github.com/fastai/fastai/commit/920260caa079aecb12b0b53c2556a0a3855a3da0"
+  },
+  {
+    "sha": "a9d5dccdd32447df7b825f7a9f15a4195c18f725",
+    "message": "rm nbdev",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-07-26T08:47:03+00:00",
+    "url": "https://github.com/fastai/fastai/commit/a9d5dccdd32447df7b825f7a9f15a4195c18f725"
+  },
+  {
+    "sha": "6652ff4fe18a75533b1142bf2792f19adf148c1e",
+    "message": "quiet",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-07-26T08:44:53+00:00",
+    "url": "https://github.com/fastai/fastai/commit/6652ff4fe18a75533b1142bf2792f19adf148c1e"
+  },
+  {
+    "sha": "304e5476900ae76fcc22bd3691cd6adbd3884a96",
+    "message": "workflow",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-07-26T08:35:14+00:00",
+    "url": "https://github.com/fastai/fastai/commit/304e5476900ae76fcc22bd3691cd6adbd3884a96"
+  },
+  {
+    "sha": "80e1d0b9808c84856b6e25cb8d614f88bcc08ecf",
+    "message": "card",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-07-26T08:31:06+00:00",
+    "url": "https://github.com/fastai/fastai/commit/80e1d0b9808c84856b6e25cb8d614f88bcc08ecf"
+  },
+  {
+    "sha": "50c8a760bf4a1bfb2c24ef00b5c100a3d55b4389",
+    "message": "fixes #3747",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-07-26T08:18:56+00:00",
+    "url": "https://github.com/fastai/fastai/commit/50c8a760bf4a1bfb2c24ef00b5c100a3d55b4389"
+  },
+  {
+    "sha": "51edd15b0ea08087a5a896794d26a4803ad80e6b",
+    "message": "nbdev2 fixes",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-07-25T23:10:18+00:00",
+    "url": "https://github.com/fastai/fastai/commit/51edd15b0ea08087a5a896794d26a4803ad80e6b"
+  },
+  {
+    "sha": "f5eb2af5abff55f0dc9946446c922f2a820e1d2a",
+    "message": "settings.ini",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-07-25T19:36:49+00:00",
+    "url": "https://github.com/fastai/fastai/commit/f5eb2af5abff55f0dc9946446c922f2a820e1d2a"
+  },
+  {
+    "sha": "11d82740cf656171949b78f253a16e6f5964c764",
+    "message": "Merge pull request #3743 from cvergnes/fix-same-file-error\n\nfix same file error message when resizing image",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-07-25T18:54:12+00:00",
+    "url": "https://github.com/fastai/fastai/commit/11d82740cf656171949b78f253a16e6f5964c764"
+  },
+  {
+    "sha": "518c331dfb33669910ac8f14ba7bc9e9014931f1",
+    "message": "fix same file error message",
+    "author": "cvergnes",
+    "committer": "cvergnes",
+    "date": "2022-07-24T21:02:14+00:00",
+    "url": "https://github.com/fastai/fastai/commit/518c331dfb33669910ac8f14ba7bc9e9014931f1"
+  },
+  {
+    "sha": "ec0bfcbd8d98f6d819e7834e9746df3dfdd8a25e",
+    "message": "NL",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-07-20T22:05:29+00:00",
+    "url": "https://github.com/fastai/fastai/commit/ec0bfcbd8d98f6d819e7834e9746df3dfdd8a25e"
+  },
+  {
+    "sha": "fe5c9b6ac2ae224956f33fb240656b31a2f86adc",
+    "message": "Merge pull request #3712 from misza222/patch-2\n\nUpdate load_learner docs",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-07-20T19:18:53+00:00",
+    "url": "https://github.com/fastai/fastai/commit/fe5c9b6ac2ae224956f33fb240656b31a2f86adc"
+  },
+  {
+    "sha": "24a28066fbee0fcf6e352a50c8b0764eb477b2f9",
+    "message": "Update 13a_learner.ipynb\n\nUpdate docs for load_learner in the notebook",
+    "author": "misza222",
+    "committer": "web-flow",
+    "date": "2022-07-20T12:09:32+00:00",
+    "url": "https://github.com/fastai/fastai/commit/24a28066fbee0fcf6e352a50c8b0764eb477b2f9"
+  },
+  {
+    "sha": "f4fd3aafbbfc3e5e1e48d9a8397a2ff333c011dc",
+    "message": "Merge branch 'fastai:master' into patch-2",
+    "author": "misza222",
+    "committer": "web-flow",
+    "date": "2022-07-20T10:36:30+00:00",
+    "url": "https://github.com/fastai/fastai/commit/f4fd3aafbbfc3e5e1e48d9a8397a2ff333c011dc"
+  },
+  {
+    "sha": "7ec403cd41079bc81d80d48de67f7ab2b8141929",
+    "message": "Merge pull request #3741 from madhavajay/madhava/fix_nb_50_bbox\n\nFixes 50_tutorial.datablock.ipynb issue",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-07-18T03:20:23+00:00",
+    "url": "https://github.com/fastai/fastai/commit/7ec403cd41079bc81d80d48de67f7ab2b8141929"
+  },
+  {
+    "sha": "d61cf00deb17fad825c6479f3830187dd7d65f55",
+    "message": "Fixed very strange issue where int type is breaking things\n\n- Notebook 50 bounding boxes were broken due to this\n\tdls = coco.dataloaders(coco_source)\n\tdls.show_batch(max_n=9)",
+    "author": "madhavajay",
+    "committer": "madhavajay",
+    "date": "2022-07-18T03:07:01+00:00",
+    "url": "https://github.com/fastai/fastai/commit/d61cf00deb17fad825c6479f3830187dd7d65f55"
+  },
+  {
+    "sha": "caf805e3c27c54e723d19cd850b13a76de759e1c",
+    "message": "Merge pull request #3737 from DanteOz/colsplitter-on-value\n\nAdd split value argument to ColSplitter",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-07-17T05:37:24+00:00",
+    "url": "https://github.com/fastai/fastai/commit/caf805e3c27c54e723d19cd850b13a76de759e1c"
+  },
+  {
+    "sha": "8ae46d89f714d0a8f672a5bf3b39bae050ab7e0c",
+    "message": "Add support for splitting on a sequence of values",
+    "author": "DanteOz",
+    "committer": "DanteOz",
+    "date": "2022-07-17T01:12:29+00:00",
+    "url": "https://github.com/fastai/fastai/commit/8ae46d89f714d0a8f672a5bf3b39bae050ab7e0c"
+  },
+  {
+    "sha": "fa188e5bb7ff7dc6129345a045045e8052427da5",
+    "message": "fix parallel test",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-07-16T05:09:11+00:00",
+    "url": "https://github.com/fastai/fastai/commit/fa188e5bb7ff7dc6129345a045045e8052427da5"
+  },
+  {
+    "sha": "c31cd2417a9c33dd17ea31ff652fe94ba253bf0c",
+    "message": "fixes #3739",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-07-16T00:54:15+00:00",
+    "url": "https://github.com/fastai/fastai/commit/c31cd2417a9c33dd17ea31ff652fe94ba253bf0c"
+  },
+  {
+    "sha": "bf4307265a3c2d6296954171155b46599bda7d8d",
+    "message": "bump",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-07-15T01:44:00+00:00",
+    "url": "https://github.com/fastai/fastai/commit/bf4307265a3c2d6296954171155b46599bda7d8d"
+  },
+  {
+    "sha": "e6afc96cef990a4fee4c1639987d916e6ed87f40",
+    "message": "Add split value argument to ColSplitter",
+    "author": "DanteOz",
+    "committer": "DanteOz",
+    "date": "2022-07-15T00:39:44+00:00",
+    "url": "https://github.com/fastai/fastai/commit/e6afc96cef990a4fee4c1639987d916e6ed87f40"
+  },
+  {
+    "sha": "508b396f0b4a54b5d861d4795704d6af52cd556a",
+    "message": "Merge pull request #3711 from seeM/union-annots\n\nuse py310 style union annotations",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-07-12T09:58:26+00:00",
+    "url": "https://github.com/fastai/fastai/commit/508b396f0b4a54b5d861d4795704d6af52cd556a"
+  },
+  {
+    "sha": "cd5c9831e84fd3d97afcd2c87c1b29c21d8eb8b3",
+    "message": "use py310 style union annotations",
+    "author": "seeM",
+    "committer": "seeM",
+    "date": "2022-07-12T08:18:05+00:00",
+    "url": "https://github.com/fastai/fastai/commit/cd5c9831e84fd3d97afcd2c87c1b29c21d8eb8b3"
+  },
+  {
+    "sha": "23f85be425c03c358bdb0ffde6df3587fc0c6e63",
+    "message": "bump",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-07-07T19:28:46+00:00",
+    "url": "https://github.com/fastai/fastai/commit/23f85be425c03c358bdb0ffde6df3587fc0c6e63"
+  },
+  {
+    "sha": "53963f214a266c3a04680650d78849e5bbf8b884",
+    "message": "release",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-07-07T18:47:11+00:00",
+    "url": "https://github.com/fastai/fastai/commit/53963f214a266c3a04680650d78849e5bbf8b884"
+  },
+  {
+    "sha": "990253fd618a1f24ca9cc2a069c9c7095b0b6b11",
+    "message": "fastcore.parallel",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-07-07T18:44:45+00:00",
+    "url": "https://github.com/fastai/fastai/commit/990253fd618a1f24ca9cc2a069c9c7095b0b6b11"
+  },
+  {
+    "sha": "6f435d55855c7f1a02c1dddb360e2517d3ab8aad",
+    "message": "1.7 compat",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-07-07T17:12:12+00:00",
+    "url": "https://github.com/fastai/fastai/commit/6f435d55855c7f1a02c1dddb360e2517d3ab8aad"
+  },
+  {
+    "sha": "c6eac9bfa0dbb86aad85aa19dc5bd78fff476a6d",
+    "message": "Merge pull request #3724 from tmabraham/remove-optim-method\n\nremove unused optimizer method",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-07-06T23:15:12+00:00",
+    "url": "https://github.com/fastai/fastai/commit/c6eac9bfa0dbb86aad85aa19dc5bd78fff476a6d"
+  },
+  {
+    "sha": "543d1e442e3d6eab619e347ac161c80e18de71b2",
+    "message": "remove unused optimizer method",
+    "author": "tmabraham",
+    "committer": "tmabraham",
+    "date": "2022-07-06T09:45:45+00:00",
+    "url": "https://github.com/fastai/fastai/commit/543d1e442e3d6eab619e347ac161c80e18de71b2"
+  },
+  {
+    "sha": "a1032b12ef8fae584eb8145aed722145356fccb0",
+    "message": "Merge pull request #3720 from tcapelle/mps\n\nFix mps checks",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-07-04T08:42:30+00:00",
+    "url": "https://github.com/fastai/fastai/commit/a1032b12ef8fae584eb8145aed722145356fccb0"
+  },
+  {
+    "sha": "cdec49c70d5835397e50bad0cfe9f865eef8aca1",
+    "message": "mps check",
+    "author": "tcapelle",
+    "committer": "tcapelle",
+    "date": "2022-07-04T07:18:50+00:00",
+    "url": "https://github.com/fastai/fastai/commit/cdec49c70d5835397e50bad0cfe9f865eef8aca1"
+  },
+  {
+    "sha": "363156e5b21ef1b7f611d47d776870e0d1c7d339",
+    "message": "update",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-07-04T06:39:34+00:00",
+    "url": "https://github.com/fastai/fastai/commit/363156e5b21ef1b7f611d47d776870e0d1c7d339"
+  },
+  {
+    "sha": "a7eb4af124d87669e1498c6be610db493785fe99",
+    "message": "fixes #3719",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-07-04T06:31:44+00:00",
+    "url": "https://github.com/fastai/fastai/commit/a7eb4af124d87669e1498c6be610db493785fe99"
+  },
+  {
+    "sha": "18bd4e62f37e1668ceccc5e55adc1f95ba920efc",
+    "message": "release",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-07-04T04:02:45+00:00",
+    "url": "https://github.com/fastai/fastai/commit/18bd4e62f37e1668ceccc5e55adc1f95ba920efc"
+  },
+  {
+    "sha": "4f628bbfea90f023603f6a8849de6939bb647c61",
+    "message": "fix test",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-07-04T04:02:14+00:00",
+    "url": "https://github.com/fastai/fastai/commit/4f628bbfea90f023603f6a8849de6939bb647c61"
+  },
+  {
+    "sha": "6e6857a2be97c4c8998c245a922a22d35c30c8e1",
+    "message": "fixes #3704",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-07-04T03:58:16+00:00",
+    "url": "https://github.com/fastai/fastai/commit/6e6857a2be97c4c8998c245a922a22d35c30c8e1"
+  },
+  {
+    "sha": "62de7d0ceaf37ad539ab6596812e7ba84b1a23be",
+    "message": "fixes #3716",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-06-30T01:21:23+00:00",
+    "url": "https://github.com/fastai/fastai/commit/62de7d0ceaf37ad539ab6596812e7ba84b1a23be"
+  },
+  {
+    "sha": "87bb9f936d880b451758b3a2c12e6472821c3092",
+    "message": "Merge pull request #3715 from Qbiwan/master\n\nadd documentation to args for Tracking callbacks and ReduceLROnPlateau",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-06-28T16:54:39+00:00",
+    "url": "https://github.com/fastai/fastai/commit/87bb9f936d880b451758b3a2c12e6472821c3092"
+  },
+  {
+    "sha": "010715df1840a01bc8b6fe8e3c4ff4d93fe5b763",
+    "message": "add docs for args for remaining callbacks",
+    "author": "Qbiwan",
+    "committer": "Qbiwan",
+    "date": "2022-06-28T13:37:22+00:00",
+    "url": "https://github.com/fastai/fastai/commit/010715df1840a01bc8b6fe8e3c4ff4d93fe5b763"
+  },
+  {
+    "sha": "b334999a1a69f2fd1303a5db350fb2812494099f",
+    "message": "bump",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-06-28T05:00:17+00:00",
+    "url": "https://github.com/fastai/fastai/commit/b334999a1a69f2fd1303a5db350fb2812494099f"
+  },
+  {
+    "sha": "f24e1a0930c1095da5225125614df2c257a89a71",
+    "message": "release",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-06-28T04:42:19+00:00",
+    "url": "https://github.com/fastai/fastai/commit/f24e1a0930c1095da5225125614df2c257a89a71"
+  },
+  {
+    "sha": "1aa22e1c1df03384000607876c2ca9ead1d4e327",
+    "message": "Merge pull request #3713 from Qbiwan/master\n\nadd documentation to args in class SaveModelCallback",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-06-27T22:01:20+00:00",
+    "url": "https://github.com/fastai/fastai/commit/1aa22e1c1df03384000607876c2ca9ead1d4e327"
+  },
+  {
+    "sha": "dad297b3a76e03097448315e91ff95b76d3eeff1",
+    "message": "callback tracker docment",
+    "author": "Qbiwan",
+    "committer": "Qbiwan",
+    "date": "2022-06-27T16:21:33+00:00",
+    "url": "https://github.com/fastai/fastai/commit/dad297b3a76e03097448315e91ff95b76d3eeff1"
+  },
+  {
+    "sha": "8a5e335d54a452b72c5734dfcfe44861902c4ce2",
+    "message": "Update learner.py\n\nDocumentation contradicting default values for cpu parameter",
+    "author": "misza222",
+    "committer": "web-flow",
+    "date": "2022-06-27T04:30:21+00:00",
+    "url": "https://github.com/fastai/fastai/commit/8a5e335d54a452b72c5734dfcfe44861902c4ce2"
+  },
+  {
+    "sha": "9d2d9590204c94a9f8383f984bd22b2084dd681d",
+    "message": "skip",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-06-26T21:36:31+00:00",
+    "url": "https://github.com/fastai/fastai/commit/9d2d9590204c94a9f8383f984bd22b2084dd681d"
+  },
+  {
+    "sha": "9d3d53b8cfb5feee67d939ad6866be4d30193f5a",
+    "message": "clean",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-06-23T01:37:08+00:00",
+    "url": "https://github.com/fastai/fastai/commit/9d3d53b8cfb5feee67d939ad6866be4d30193f5a"
+  },
+  {
+    "sha": "95717afbfa4a3c0eb8d047d11cf5265828da69a8",
+    "message": "fixes #3706",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-06-23T01:35:09+00:00",
+    "url": "https://github.com/fastai/fastai/commit/95717afbfa4a3c0eb8d047d11cf5265828da69a8"
+  },
+  {
+    "sha": "ceeba805f43e6258e7131d78706859f45c342575",
+    "message": "bump",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-06-19T19:59:04+00:00",
+    "url": "https://github.com/fastai/fastai/commit/ceeba805f43e6258e7131d78706859f45c342575"
+  },
+  {
+    "sha": "85858cadddd33d9c1ad9b2ed111570dd15bba6bb",
+    "message": "Merge pull request #3702 from muellerzr/fix-pil\n\nFix AttributeError with PIL",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-06-19T19:49:59+00:00",
+    "url": "https://github.com/fastai/fastai/commit/85858cadddd33d9c1ad9b2ed111570dd15bba6bb"
+  },
+  {
+    "sha": "da3b5d05e4d8530e9563312208389047475847c3",
+    "message": "Fix AttributeError",
+    "author": "muellerzr",
+    "committer": "muellerzr",
+    "date": "2022-06-19T14:15:01+00:00",
+    "url": "https://github.com/fastai/fastai/commit/da3b5d05e4d8530e9563312208389047475847c3"
+  },
+  {
+    "sha": "c82a58b9b41b8a41b4db790b57a50df7d022cfa7",
+    "message": "bump",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-06-19T09:58:35+00:00",
+    "url": "https://github.com/fastai/fastai/commit/c82a58b9b41b8a41b4db790b57a50df7d022cfa7"
+  },
+  {
+    "sha": "1830e766761c2f6d287cc904f6c679c906a43e2a",
+    "message": "Merge pull request #3695 from fastai/dependabot/github_actions/actions/checkout-3\n\nBump actions/checkout from 2 to 3",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-06-19T09:37:37+00:00",
+    "url": "https://github.com/fastai/fastai/commit/1830e766761c2f6d287cc904f6c679c906a43e2a"
+  },
+  {
+    "sha": "9d59b610bb2acefdc23c9f15092a5c72a5e269b3",
+    "message": "Merge pull request #3696 from fastai/dependabot/github_actions/actions/setup-python-4\n\nBump actions/setup-python from 3 to 4",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-06-19T09:37:22+00:00",
+    "url": "https://github.com/fastai/fastai/commit/9d59b610bb2acefdc23c9f15092a5c72a5e269b3"
+  },
+  {
+    "sha": "3a6dd77c7db29abc8513fd4fa0a55e5c6c5570c1",
+    "message": "Merge pull request #3694 from fastai/dependabot/github_actions/actions/upload-artifact-3\n\nBump actions/upload-artifact from 2 to 3",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-06-19T09:37:05+00:00",
+    "url": "https://github.com/fastai/fastai/commit/3a6dd77c7db29abc8513fd4fa0a55e5c6c5570c1"
+  },
+  {
+    "sha": "b1f48dcc2b0ba18772f7e82fb8d21c385710c3e6",
+    "message": "release",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-06-19T06:28:02+00:00",
+    "url": "https://github.com/fastai/fastai/commit/b1f48dcc2b0ba18772f7e82fb8d21c385710c3e6"
+  },
+  {
+    "sha": "b3ec3e1ab032a34777565d1649f091110ff2fa8f",
+    "message": "fixes #3699",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-06-19T06:21:54+00:00",
+    "url": "https://github.com/fastai/fastai/commit/b3ec3e1ab032a34777565d1649f091110ff2fa8f"
+  },
+  {
+    "sha": "e5b81a5d41cc88318e24e8c879966ffdcda3cbf4",
+    "message": "bump",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-06-19T04:11:20+00:00",
+    "url": "https://github.com/fastai/fastai/commit/e5b81a5d41cc88318e24e8c879966ffdcda3cbf4"
+  },
+  {
+    "sha": "7c90e0554435f6949b1eb7d986735593b5a4f0dd",
+    "message": "release",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-06-19T01:38:35+00:00",
+    "url": "https://github.com/fastai/fastai/commit/7c90e0554435f6949b1eb7d986735593b5a4f0dd"
+  },
+  {
+    "sha": "db29e1550e9c98817e163e2089226babb70df895",
+    "message": "release",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-06-19T01:37:23+00:00",
+    "url": "https://github.com/fastai/fastai/commit/db29e1550e9c98817e163e2089226babb70df895"
+  },
+  {
+    "sha": "1c674baf1e235dc8c010b0c8ac3ef470a6650d01",
+    "message": "release",
+    "author": "jph00",
+    "committer": "jph00",
+    "date": "2022-06-19T01:15:07+00:00",
+    "url": "https://github.com/fastai/fastai/commit/1c674baf1e235dc8c010b0c8ac3ef470a6650d01"
+  },
+  {
+    "sha": "8d01f872ac54dcaec25721362760abb126f08200",
+    "message": "Bump actions/setup-python from 3 to 4\n\nBumps [actions/setup-python](https://github.com/actions/setup-python) from 3 to 4.\n- [Release notes](https://github.com/actions/setup-python/releases)\n- [Commits](https://github.com/actions/setup-python/compare/v3...v4)\n\n---\nupdated-dependencies:\n- dependency-name: actions/setup-python\n  dependency-type: direct:production\n  update-type: version-update:semver-major\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2022-06-19T01:05:05+00:00",
+    "url": "https://github.com/fastai/fastai/commit/8d01f872ac54dcaec25721362760abb126f08200"
+  },
+  {
+    "sha": "9b2587278054132173d862937a8e683fcf94d1bc",
+    "message": "Bump actions/checkout from 2 to 3\n\nBumps [actions/checkout](https://github.com/actions/checkout) from 2 to 3.\n- [Release notes](https://github.com/actions/checkout/releases)\n- [Changelog](https://github.com/actions/checkout/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/actions/checkout/compare/v2...v3)\n\n---\nupdated-dependencies:\n- dependency-name: actions/checkout\n  dependency-type: direct:production\n  update-type: version-update:semver-major\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2022-06-19T01:05:02+00:00",
+    "url": "https://github.com/fastai/fastai/commit/9b2587278054132173d862937a8e683fcf94d1bc"
+  },
+  {
+    "sha": "f4573df42d8cf1e88feafafbb84874abc861b473",
+    "message": "Bump actions/upload-artifact from 2 to 3\n\nBumps [actions/upload-artifact](https://github.com/actions/upload-artifact) from 2 to 3.\n- [Release notes](https://github.com/actions/upload-artifact/releases)\n- [Commits](https://github.com/actions/upload-artifact/compare/v2...v3)\n\n---\nupdated-dependencies:\n- dependency-name: actions/upload-artifact\n  dependency-type: direct:production\n  update-type: version-update:semver-major\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2022-06-19T01:04:58+00:00",
+    "url": "https://github.com/fastai/fastai/commit/f4573df42d8cf1e88feafafbb84874abc861b473"
+  },
+  {
+    "sha": "9f4b693b5c515255d573cb8d86bb6fd41c740837",
+    "message": "Merge pull request #3684 from turrisxyz/Dependabot-GitHub-Actions\n\nchore: Included githubactions in the dependabot config",
+    "author": "jph00",
+    "committer": "web-flow",
+    "date": "2022-06-19T01:01:18+00:00",
+    "url": "https://github.com/fastai/fastai/commit/9f4b693b5c515255d573cb8d86bb6fd41c740837"
+  }
+]

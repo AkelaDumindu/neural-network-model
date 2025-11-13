@@ -1,0 +1,11 @@
+{
+  "full_name": "postgres/postgres",
+  "description": "Mirror of the official PostgreSQL GIT repository. Note that this is just a *mirror* - we don't work with pull requests on github. To contribute, please see https://wiki.postgresql.org/wiki/Submitting_a_Patch",
+  "language": "C",
+  "created_at": "2010-09-21T11:35:45+00:00",
+  "updated_at": "2025-10-23T09:17:25+00:00",
+  "stargazers": 18847,
+  "forks": 5165,
+  "url": "https://github.com/postgres/postgres",
+  "organization": "postgres"
+}

@@ -1,0 +1,4002 @@
+[
+  {
+    "sha": "bd295c014f47ac2462d6145f87ae627ae765860f",
+    "message": "feat(terraform): add aliases for workspace management (#12845)",
+    "author": "Jeconias",
+    "committer": "web-flow",
+    "date": "2025-10-22T17:12:22+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/bd295c014f47ac2462d6145f87ae627ae765860f"
+  },
+  {
+    "sha": "f1934d2c769e43d87fd6b2138bed90ed6b1455fe",
+    "message": "fix(git): improve ggu, ggl, gp, ggfl, ggp functions (#13370)\n\nCo-authored-by: Hans Kristian Kismul <hans.kristian.kismul@finn.no>",
+    "author": "hanskr",
+    "committer": "web-flow",
+    "date": "2025-10-21T08:48:56+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/f1934d2c769e43d87fd6b2138bed90ed6b1455fe"
+  },
+  {
+    "sha": "caba9ae0347b5b52b65bccc27ff420cb77b71720",
+    "message": "fix(ssh): use `grep -E` instead of `egrep` (#13380)",
+    "author": "Fl0exe",
+    "committer": "web-flow",
+    "date": "2025-10-21T08:42:04+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/caba9ae0347b5b52b65bccc27ff420cb77b71720"
+  },
+  {
+    "sha": "ac9258296117df625ba69d8e3cd1fe4883062c2b",
+    "message": "chore(deps): bump charset-normalizer in /.github/workflows/dependencies (#13378)\n\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-21T08:33:03+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/ac9258296117df625ba69d8e3cd1fe4883062c2b"
+  },
+  {
+    "sha": "8337a07400cbdb1123df51ddd88fb4cf349c30b1",
+    "message": "chore: update license year (#13369)",
+    "author": "Olexandr88",
+    "committer": "web-flow",
+    "date": "2025-10-21T08:32:28+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/8337a07400cbdb1123df51ddd88fb4cf349c30b1"
+  },
+  {
+    "sha": "1672a12704798353725a5d559acc3917adb0075e",
+    "message": "chore(deps): bump github/codeql-action from 4.30.8 to 4.30.9 (#13376)\n\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-21T08:29:15+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/1672a12704798353725a5d559acc3917adb0075e"
+  },
+  {
+    "sha": "064f0c1d0adbe5a4a4a239eab452f80ad0a7ee20",
+    "message": "chore(deps): bump idna in /.github/workflows/dependencies (#13377)\n\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-21T08:28:57+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/064f0c1d0adbe5a4a4a239eab452f80ad0a7ee20"
+  },
+  {
+    "sha": "d1c04d8a33f9127d03b69617c5367db5ceebc8a7",
+    "message": "chore(task): fix error in README (#13367)",
+    "author": "uthark",
+    "committer": "web-flow",
+    "date": "2025-10-15T09:13:54+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/d1c04d8a33f9127d03b69617c5367db5ceebc8a7"
+  },
+  {
+    "sha": "c5f64018fffbffe6624690e929b6ff745514336b",
+    "message": "chore(deps): bump github/codeql-action from 3.30.6 to 4.30.8 (#13364)\n\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-13T09:57:33+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/c5f64018fffbffe6624690e929b6ff745514336b"
+  },
+  {
+    "sha": "853680fd621a8907338e0eee080dc6cf754408bf",
+    "message": "fix(history-substring-search): honor `CASE_SENSITIVE` variable (#13360)",
+    "author": "pfrederiksen",
+    "committer": "web-flow",
+    "date": "2025-10-09T10:52:09+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/853680fd621a8907338e0eee080dc6cf754408bf"
+  },
+  {
+    "sha": "c6482fa5be724e9504c6ffe92203440e4c3239b5",
+    "message": "chore(deps): bump github/codeql-action from 3.30.5 to 3.30.6 (#13351)\n\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-06T07:21:58+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/c6482fa5be724e9504c6ffe92203440e4c3239b5"
+  },
+  {
+    "sha": "d4cb4f249c365ba921840f1a4279ffd55d09e9a3",
+    "message": "chore(deps): bump certifi in /.github/workflows/dependencies (#13353)\n\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-06T07:21:45+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/d4cb4f249c365ba921840f1a4279ffd55d09e9a3"
+  },
+  {
+    "sha": "182dfdf210f961f141903fdd36f65350bcedc904",
+    "message": "chore(deps): bump ossf/scorecard-action from 2.4.2 to 2.4.3 (#13352)\n\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-06T07:21:34+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/182dfdf210f961f141903fdd36f65350bcedc904"
+  },
+  {
+    "sha": "1210973cbc978097adfa8f31becf5fe4e2acce99",
+    "message": "fix(flutter): fix captured keyboard during completion generation (#13350)",
+    "author": "Vonarian",
+    "committer": "web-flow",
+    "date": "2025-10-05T07:16:44+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/1210973cbc978097adfa8f31becf5fe4e2acce99"
+  },
+  {
+    "sha": "d57775d89e15687b87eef990b864492d6c973238",
+    "message": "fix(git): replace `whatchanged` with `log` (#13338)\n\nCloses #13333",
+    "author": "carlosala",
+    "committer": "web-flow",
+    "date": "2025-09-29T06:41:24+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/d57775d89e15687b87eef990b864492d6c973238"
+  },
+  {
+    "sha": "1237525b23abf2ad785c7ed434093a11261c71b0",
+    "message": "docs(common-aliases): fix tar.gz command (#13332)",
+    "author": "Ranjuna120",
+    "committer": "web-flow",
+    "date": "2025-09-29T06:32:18+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/1237525b23abf2ad785c7ed434093a11261c71b0"
+  },
+  {
+    "sha": "9ac3b895d426dfdd000b8ae884a8bf9d42840839",
+    "message": "chore(deps): bump pyyaml in /.github/workflows/dependencies (#13337)\n\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-29T06:31:23+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/9ac3b895d426dfdd000b8ae884a8bf9d42840839"
+  },
+  {
+    "sha": "e7528a5b373568591b0ba4f5c0fe1b552c0d6874",
+    "message": "chore(deps): bump github/codeql-action from 3.30.3 to 3.30.5 (#13336)\n\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-29T06:27:53+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/e7528a5b373568591b0ba4f5c0fe1b552c0d6874"
+  },
+  {
+    "sha": "242e2faa51675494cbfa78a81f3ff47d81039863",
+    "message": "ci: improve security in project.yml workflow (#13329)\n\nThere is no inherent security vulnerability in the workflow, but there were\ncertain practices that increased latent risk. In this commit, we:\n\n- Explicitly bind app token for each step that needs it, instead of setting it for\n  all steps after \"Store app token\"\n- Refactor \"classify\" step, to not rely on files passed around, and instead uses\n  only awk script.\n- Remove all instances of template injection within `run` scripts. There was nothing\n  dangerous, but the practice is unsafe.\n- Sanitize all unwanted characters from PR plugin and theme names.\n\nReferences: W2M1-06 W2M1-07",
+    "author": "mcornella",
+    "committer": "web-flow",
+    "date": "2025-09-27T18:00:50+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/242e2faa51675494cbfa78a81f3ff47d81039863"
+  },
+  {
+    "sha": "6d5482ef59d1a3ae3b40b4583317ebe802f81447",
+    "message": "chore: remove obsolete gitpod integration (#13334)",
+    "author": "mcornella",
+    "committer": "web-flow",
+    "date": "2025-09-27T13:56:46+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/6d5482ef59d1a3ae3b40b4583317ebe802f81447"
+  },
+  {
+    "sha": "763aab3271f4bbe3b41caabd28088b7fb31abae4",
+    "message": "fix(command-not-found): support latest homebrew (#13327)\n\nCo-authored-by: Carlo Sala <carlosalag@protonmail.com>",
+    "author": "ChristianKilmer",
+    "committer": "web-flow",
+    "date": "2025-09-23T09:57:21+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/763aab3271f4bbe3b41caabd28088b7fb31abae4"
+  },
+  {
+    "sha": "58cba614652ce8115138fef5c7d80c8a0c0a58f4",
+    "message": "chore(deps): bump ossf/scorecard-action from 2.4.0 to 2.4.2 (#13322)\n\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-22T08:50:59+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/58cba614652ce8115138fef5c7d80c8a0c0a58f4"
+  },
+  {
+    "sha": "b428e3177022a5d2c026a670ff9df64fcb704ec2",
+    "message": "chore(deps): bump actions/checkout from 4.3.0 to 5.0.0 (#13323)\n\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-22T08:50:42+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/b428e3177022a5d2c026a670ff9df64fcb704ec2"
+  },
+  {
+    "sha": "ddd77516efb1393af738e57de9522e091c63c5b6",
+    "message": "ci: add scorecard automatic update (#13319)",
+    "author": "carlosala",
+    "committer": "web-flow",
+    "date": "2025-09-19T15:55:16+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/ddd77516efb1393af738e57de9522e091c63c5b6"
+  },
+  {
+    "sha": "7f3d8a34e2d850b51782f0900151413b435296d4",
+    "message": "ci: Harden GitHub Actions [StepSecurity] (#13318)",
+    "author": "step-security-bot",
+    "committer": "web-flow",
+    "date": "2025-09-19T15:30:10+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/7f3d8a34e2d850b51782f0900151413b435296d4"
+  },
+  {
+    "sha": "c87eb79140ac359cf4f71604ddbf7209e1282939",
+    "message": "feat(cli): only allow `omz pr test` on PRs with `testers needed` label (#13238)",
+    "author": "mcornella",
+    "committer": "web-flow",
+    "date": "2025-09-19T13:58:21+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/c87eb79140ac359cf4f71604ddbf7209e1282939"
+  },
+  {
+    "sha": "c1e9748909af0f26dfe45c98b1f5527c790e31c4",
+    "message": "docs(tldr): state that `tldr` should be installed separately (#13298)",
+    "author": "suJayant",
+    "committer": "web-flow",
+    "date": "2025-09-19T13:51:23+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/c1e9748909af0f26dfe45c98b1f5527c790e31c4"
+  },
+  {
+    "sha": "d3888251acae61f0ce2c7a780e97a5d2f406bd9f",
+    "message": "fix(check_for_upgrade): ensure compatibility with screen (#13302)\n\nCo-authored-by: Paul Frederiksen <pfrederiksen@Pauls-Laptop.local>",
+    "author": "pfrederiksen",
+    "committer": "web-flow",
+    "date": "2025-09-19T13:47:45+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/d3888251acae61f0ce2c7a780e97a5d2f406bd9f"
+  },
+  {
+    "sha": "34d6932b081055901ee95512eae5935a11bb51cd",
+    "message": "feat(task): add completion plugin (#13313)",
+    "author": "LinPr",
+    "committer": "web-flow",
+    "date": "2025-09-19T13:41:21+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/34d6932b081055901ee95512eae5935a11bb51cd"
+  },
+  {
+    "sha": "2b2d6d746ca3ed6dfac26be331e49fa80a1191ab",
+    "message": "fix(bgnotify): use lsappinfo, add support for ghostty (#13314)",
+    "author": "denysdovhan",
+    "committer": "web-flow",
+    "date": "2025-09-19T13:39:50+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/2b2d6d746ca3ed6dfac26be331e49fa80a1191ab"
+  },
+  {
+    "sha": "9e23925b8581d22033f07f1983587412d3761494",
+    "message": "fix(magic-enter): check for cmd existance before executing\n\nCloses #13294",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2025-09-10T01:30:04+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/9e23925b8581d22033f07f1983587412d3761494"
+  },
+  {
+    "sha": "8c168e26625ac8376d9156b1b189cd2ae8c16dc7",
+    "message": "chore(deps): bump actions/setup-python from 5 to 6 (#13293)\n\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-08T04:06:41+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/8c168e26625ac8376d9156b1b189cd2ae8c16dc7"
+  },
+  {
+    "sha": "7b516064ec099ef3438024dc264972b4251d8c1a",
+    "message": "feat(brew): add three more aliases (#13285)",
+    "author": "conrmahr",
+    "committer": "web-flow",
+    "date": "2025-09-06T05:49:07+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/7b516064ec099ef3438024dc264972b4251d8c1a"
+  },
+  {
+    "sha": "9ad0ce6482858bd56d828fae9e19a4f32b6d3c3a",
+    "message": "fix(magic-enter): avoid unexpected console output\n\nCloses #13290",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2025-09-06T04:19:49+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/9ad0ce6482858bd56d828fae9e19a4f32b6d3c3a"
+  },
+  {
+    "sha": "26863c50b3eaad4b13f7dfa07e06053e1d4834a2",
+    "message": "docs(gpg-agent): clarify plugin purpose (#13289)",
+    "author": "glektarssza",
+    "committer": "web-flow",
+    "date": "2025-09-06T01:55:42+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/26863c50b3eaad4b13f7dfa07e06053e1d4834a2"
+  },
+  {
+    "sha": "b9c9fcfd3fb93c43b456ddb608308c9ac9bffab1",
+    "message": "feat(repo): auto-complete docs rebase update-refs (#13286)",
+    "author": "modestotech",
+    "committer": "web-flow",
+    "date": "2025-09-05T00:06:24+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/b9c9fcfd3fb93c43b456ddb608308c9ac9bffab1"
+  },
+  {
+    "sha": "680298e920069b313650c1e1e413197c251c9cde",
+    "message": "feat(spackenv): Adding Spackenv plugin (#13191)\n\n* Add spackenv plugin to handle Spack environment\n\n* Use \":t\" instead of 'basename'",
+    "author": "prehensilecode",
+    "committer": "web-flow",
+    "date": "2025-09-01T19:02:29+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/680298e920069b313650c1e1e413197c251c9cde"
+  },
+  {
+    "sha": "61b144d809f8f8258cfd74a4bb3c6c8b66bac0b1",
+    "message": "feat(magic-enter plugin): Add support for jj to magic-enter plugin (#13241)",
+    "author": "bb",
+    "committer": "web-flow",
+    "date": "2025-09-01T18:47:54+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/61b144d809f8f8258cfd74a4bb3c6c8b66bac0b1"
+  },
+  {
+    "sha": "9d00a004b21791557c7d5cd1070b21054125b149",
+    "message": "feat(tt): add plugin tt (#8273)",
+    "author": "ymlair",
+    "committer": "web-flow",
+    "date": "2025-09-01T18:37:37+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/9d00a004b21791557c7d5cd1070b21054125b149"
+  },
+  {
+    "sha": "28ac0e95daa52e8d784b0560af72c58515e7f7de",
+    "message": "fix(juanghurtado): Changed text color to red when 'root' (#7104)",
+    "author": "vanildosouto",
+    "committer": "web-flow",
+    "date": "2025-09-01T18:31:29+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/28ac0e95daa52e8d784b0560af72c58515e7f7de"
+  },
+  {
+    "sha": "10b750af26c643335726735c832f1029250db90b",
+    "message": "feat(kompost): Add plugin for kompose (#7729)\n\nCo-authored-by: Kevin S Kirkup <kevin.kirkup@pureport.com>",
+    "author": "kevinkirkup",
+    "committer": "web-flow",
+    "date": "2025-09-01T18:28:12+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/10b750af26c643335726735c832f1029250db90b"
+  },
+  {
+    "sha": "2525dae6613652ec9cb572bdc2fdf80ef837a967",
+    "message": "feat(git): use remote default branch to guess main branch (#13212)\n\nCo-authored-by: Carlo Sala <carlosalag@protonmail.com>",
+    "author": "ElisarEisenbach",
+    "committer": "web-flow",
+    "date": "2025-08-26T03:13:21+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/2525dae6613652ec9cb572bdc2fdf80ef837a967"
+  },
+  {
+    "sha": "266bc17ab3587920a7a98262c78dc5a026583bf3",
+    "message": "fix(chruby): avoid adding PATH entries twice (#12980)",
+    "author": "dskecse",
+    "committer": "web-flow",
+    "date": "2025-08-26T02:51:00+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/266bc17ab3587920a7a98262c78dc5a026583bf3"
+  },
+  {
+    "sha": "b95022dde6a200ba3dbb96c8b997ba74d8db0136",
+    "message": "chore(deps): bump requests in /.github/workflows/dependencies (#13280)\n\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-25T00:37:09+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/b95022dde6a200ba3dbb96c8b997ba74d8db0136"
+  },
+  {
+    "sha": "cef64c465aa81b68fbbec5b008eeae1cb63805d3",
+    "message": "fix(install): ensure `--unattended` is respected (#13275)\n\nCloses #13274",
+    "author": "carlosala",
+    "committer": "web-flow",
+    "date": "2025-08-19T10:46:13+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/cef64c465aa81b68fbbec5b008eeae1cb63805d3"
+  },
+  {
+    "sha": "c2a69fe5904e074f0049a941c09f039acdce40a3",
+    "message": "chore(deps): bump actions/checkout from 4 to 5 (#13271)\n\nBumps [actions/checkout](https://github.com/actions/checkout) from 4 to 5.\n- [Release notes](https://github.com/actions/checkout/releases)\n- [Changelog](https://github.com/actions/checkout/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/actions/checkout/compare/v4...v5)\n\n---\nupdated-dependencies:\n- dependency-name: actions/checkout\n  dependency-version: '5'\n  dependency-type: direct:production\n  update-type: version-update:semver-major\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-18T06:32:18+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/c2a69fe5904e074f0049a941c09f039acdce40a3"
+  },
+  {
+    "sha": "736632228a5f39573a15f4533b7672851f30bbe6",
+    "message": "feat(copyfile): add error handling (#13248)",
+    "author": "0xHouss",
+    "committer": "web-flow",
+    "date": "2025-08-16T19:31:40+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/736632228a5f39573a15f4533b7672851f30bbe6"
+  },
+  {
+    "sha": "7504f22a0ce649ab577a6232f2a673ea98d773a6",
+    "message": "feat(battery): add wattage for macOS (#13258)",
+    "author": "PixiBixi",
+    "committer": "web-flow",
+    "date": "2025-08-16T19:28:32+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/7504f22a0ce649ab577a6232f2a673ea98d773a6"
+  },
+  {
+    "sha": "92a03105acd514fe81fb3a1f581ff0daeb11cead",
+    "message": "docs(key-bindings): clarify comment\n\nCloses #13265",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2025-08-16T19:26:22+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/92a03105acd514fe81fb3a1f581ff0daeb11cead"
+  },
+  {
+    "sha": "5d37f723f6c92d9fe043ea9f0aa460cd0bd0258a",
+    "message": "fix(asdf): avoid prepending path entry multiple times (#13268)",
+    "author": "phealy",
+    "committer": "web-flow",
+    "date": "2025-08-16T19:17:14+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/5d37f723f6c92d9fe043ea9f0aa460cd0bd0258a"
+  },
+  {
+    "sha": "51760e1d4aa417846b41a32ad845aaacc053a7f5",
+    "message": "feat(installer): add confirmation before overwriting existing .zshrc (#13086)",
+    "author": "olwooz",
+    "committer": "web-flow",
+    "date": "2025-08-16T16:29:43+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/51760e1d4aa417846b41a32ad845aaacc053a7f5"
+  },
+  {
+    "sha": "8bd49fb0475c8be9a9d0f5daa518a8ff3bbe78fb",
+    "message": "fix(virtualenv): take into account `$VIRTUAL_ENV_PROMPT`\n\nCloses #13262",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2025-08-16T16:27:50+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/8bd49fb0475c8be9a9d0f5daa518a8ff3bbe78fb"
+  },
+  {
+    "sha": "2423b7a12dc4624a2d8a7c58be4ac75cb82fd8c7",
+    "message": "docs(web-search): add missing entries (#13263)",
+    "author": "lucasdavila86",
+    "committer": "web-flow",
+    "date": "2025-08-13T08:14:21+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/2423b7a12dc4624a2d8a7c58be4ac75cb82fd8c7"
+  },
+  {
+    "sha": "801f09c1caf6d3ea8f5d41dea3bdc1c70d7ea913",
+    "message": "fix(poetry-env): add support for poetry 2 (#13260)",
+    "author": "Hato1",
+    "committer": "web-flow",
+    "date": "2025-08-12T08:37:03+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/801f09c1caf6d3ea8f5d41dea3bdc1c70d7ea913"
+  },
+  {
+    "sha": "9fe2c26abd3f476a3377bf37b513e5cabf3f3637",
+    "message": "chore(deps): bump certifi in /.github/workflows/dependencies (#13246)\n\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-11T11:47:37+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/9fe2c26abd3f476a3377bf37b513e5cabf3f3637"
+  },
+  {
+    "sha": "73024e8f0849ff22ea15dee1d7c38157cefc77d3",
+    "message": "chore(deps): bump charset-normalizer in /.github/workflows/dependencies (#13257)\n\nBumps [charset-normalizer](https://github.com/jawah/charset_normalizer) from 3.4.2 to 3.4.3.\n- [Release notes](https://github.com/jawah/charset_normalizer/releases)\n- [Changelog](https://github.com/jawah/charset_normalizer/blob/master/CHANGELOG.md)\n- [Commits](https://github.com/jawah/charset_normalizer/compare/3.4.2...3.4.3)\n\n---\nupdated-dependencies:\n- dependency-name: charset-normalizer\n  dependency-version: 3.4.3\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-11T08:25:23+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/73024e8f0849ff22ea15dee1d7c38157cefc77d3"
+  },
+  {
+    "sha": "9d8d4cf41482a95127ca41faecc0a7ee0781ca2e",
+    "message": "feat(extract): support `.pk{3,4,7}` files (#13254)",
+    "author": "drjaska",
+    "committer": "web-flow",
+    "date": "2025-08-08T09:23:24+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/9d8d4cf41482a95127ca41faecc0a7ee0781ca2e"
+  },
+  {
+    "sha": "ef96242b9baad6b2211c386cb9af9418ace5d876",
+    "message": "feat(web-search): add crates.io, docs.rs (#13250)",
+    "author": "xusd320",
+    "committer": "web-flow",
+    "date": "2025-08-07T06:46:00+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/ef96242b9baad6b2211c386cb9af9418ace5d876"
+  },
+  {
+    "sha": "a6beb0f5958e935d33b0edb6d4470c3d7c4e8917",
+    "message": "feat(jonathan): add conda support (#13243)",
+    "author": "parintorn0",
+    "committer": "web-flow",
+    "date": "2025-08-01T08:08:48+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/a6beb0f5958e935d33b0edb6d4470c3d7c4e8917"
+  },
+  {
+    "sha": "5c804257ceb5b3062b876afae290adf72c474aad",
+    "message": "ci: use `actions/create-github-app-token` (#13233)",
+    "author": "carlosala",
+    "committer": "web-flow",
+    "date": "2025-07-28T17:20:50+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/5c804257ceb5b3062b876afae290adf72c474aad"
+  },
+  {
+    "sha": "98a182d71b59a24d6b694d3e6b7a49212c06e04f",
+    "message": "ci: add strict permissions to `dependencies.yml` workflow (#13232)\n\nJust use `contents:read` initial permission. The other permissions needed are\nthose attached to the @ohmyzsh GitHub App.",
+    "author": "mcornella",
+    "committer": "web-flow",
+    "date": "2025-07-28T17:13:35+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/98a182d71b59a24d6b694d3e6b7a49212c06e04f"
+  },
+  {
+    "sha": "52f7ad6913cd039c32f4088d101c30db2492d518",
+    "message": "chore(deps): bump certifi in /.github/workflows/dependencies (#13218)\n\nBumps [certifi](https://github.com/certifi/python-certifi) from 2025.4.26 to 2025.7.14.\n- [Commits](https://github.com/certifi/python-certifi/compare/2025.04.26...2025.07.14)\n\n---\nupdated-dependencies:\n- dependency-name: certifi\n  dependency-version: 2025.7.14\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-28T16:55:43+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/52f7ad6913cd039c32f4088d101c30db2492d518"
+  },
+  {
+    "sha": "70f0e5285f802ce6eb7feea4588ff8917246233e",
+    "message": "fix(web-search): rename `claude` alias (#13229)\n\nRename the 'claude' alias to 'claudeai' in the web-search plugin to\nprevent conflicts with the Claude CLI tool. This ensures users can access\nboth the web search functionality and the Claude CLI without collision.",
+    "author": "malavbhavsar",
+    "committer": "web-flow",
+    "date": "2025-07-25T07:53:51+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/70f0e5285f802ce6eb7feea4588ff8917246233e"
+  },
+  {
+    "sha": "13d4176a686507678ffd1b889838356f95f217e0",
+    "message": "fix(web-search): rename alias to `claudeai` to avoid conflict with CLI (#13224)",
+    "author": "gregoryfm",
+    "committer": "web-flow",
+    "date": "2025-07-23T06:16:18+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/13d4176a686507678ffd1b889838356f95f217e0"
+  },
+  {
+    "sha": "788b5776c03996d6c88dce786f9e0879a0c3aa6e",
+    "message": "feat(web-search): add search with `claude.ai` and `grok.com` (#13222)",
+    "author": "wagnermor",
+    "committer": "web-flow",
+    "date": "2025-07-22T17:29:47+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/788b5776c03996d6c88dce786f9e0879a0c3aa6e"
+  },
+  {
+    "sha": "537807c863a90c51a4ec6fbb6b818c3668472425",
+    "message": "feat(alias-finder): use ripgrep if possible (#13043)\n\nCo-authored-by: Carlo Sala <carlosalag@protonmail.com>",
+    "author": "roeniss",
+    "committer": "web-flow",
+    "date": "2025-07-21T16:58:09+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/537807c863a90c51a4ec6fbb6b818c3668472425"
+  },
+  {
+    "sha": "e3e468d1388d262b0018350a1248a176bfb31660",
+    "message": "chore: fix typos (#13219)",
+    "author": "jishudashen",
+    "committer": "web-flow",
+    "date": "2025-07-21T16:39:25+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/e3e468d1388d262b0018350a1248a176bfb31660"
+  },
+  {
+    "sha": "ff97957f1ccb33b1c1c27e47e2e24789ce2ae33f",
+    "message": "feat(tmux): avoid autostart inside `zed` editor (#13220)",
+    "author": "BacLuc",
+    "committer": "web-flow",
+    "date": "2025-07-21T16:37:09+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/ff97957f1ccb33b1c1c27e47e2e24789ce2ae33f"
+  },
+  {
+    "sha": "2ac69955e84d5ab2407e848275dfc2768b3b1531",
+    "message": "fix(termsupport): ensure non-error return code (#13217)",
+    "author": "bvoq",
+    "committer": "web-flow",
+    "date": "2025-07-21T09:11:35+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/2ac69955e84d5ab2407e848275dfc2768b3b1531"
+  },
+  {
+    "sha": "8425e9774ea4be998a51c8c73c7f6e33000f9176",
+    "message": "fix(keychain): reversed logic\n\nCloses #13106",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2025-07-21T08:04:10+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/8425e9774ea4be998a51c8c73c7f6e33000f9176"
+  },
+  {
+    "sha": "dc3bbcda2689b26cfb16e714225e263fa74e3f70",
+    "message": "feat(web-search): add RubyGems.org (#13210)",
+    "author": "NARKOZ",
+    "committer": "web-flow",
+    "date": "2025-07-18T10:53:14+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/dc3bbcda2689b26cfb16e714225e263fa74e3f70"
+  },
+  {
+    "sha": "df200c943a1dcfa040f334b8006e495af39205fd",
+    "message": "feat(keychain): support >2.9 (#13189)\n\nCo-authored-by: Carlo Sala <carlosalag@protonmail.com>",
+    "author": "zack6849",
+    "committer": "web-flow",
+    "date": "2025-07-18T10:44:05+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/df200c943a1dcfa040f334b8006e495af39205fd"
+  },
+  {
+    "sha": "3e7ef0182f59c7990a52cf6ec2981adb56d5b368",
+    "message": "chore: document Incident Response Plan (#13195)",
+    "author": "mcornella",
+    "committer": "web-flow",
+    "date": "2025-07-01T15:59:18+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/3e7ef0182f59c7990a52cf6ec2981adb56d5b368"
+  },
+  {
+    "sha": "cb72d7dcbf08b435c7f8a6470802b207b2aa02c3",
+    "message": "fix(af-magic): fix venv prompt counting parenthesis (#13190)",
+    "author": "kahlstrm",
+    "committer": "web-flow",
+    "date": "2025-06-29T15:11:47+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/cb72d7dcbf08b435c7f8a6470802b207b2aa02c3"
+  },
+  {
+    "sha": "f9d3e0ff568820be25a80ed80b7a4776f3fb009a",
+    "message": "feat(wd): update to v0.10.1 (#13192)\n\nCo-authored-by: ohmyzsh[bot] <54982679+ohmyzsh[bot]@users.noreply.github.com>",
+    "author": "ohmyzsh[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-29T15:09:07+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/f9d3e0ff568820be25a80ed80b7a4776f3fb009a"
+  },
+  {
+    "sha": "01433503c2a474c049fa56d792ebfd9274e683cc",
+    "message": "fix(rbw): reset clipboard in `rbwpw` only in the last invocation (#13185)\n\nThe previous behavior would reset the clipboard after 20 seconds always, even\nif the `rbwpw` function was called again in between. This commit fixes that\nbehavior.\n\nCo-authored-by: Marc Cornellà <marc@mcornella.com>",
+    "author": "carlosala",
+    "committer": "web-flow",
+    "date": "2025-06-25T19:33:17+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/01433503c2a474c049fa56d792ebfd9274e683cc"
+  },
+  {
+    "sha": "f8022980a3423f25e3d5e1b6a60d2372a2ba006b",
+    "message": "feat(ubuntu): add `apt-fast` support (#13175)",
+    "author": "AmrElsayyad",
+    "committer": "web-flow",
+    "date": "2025-06-19T08:05:40+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/f8022980a3423f25e3d5e1b6a60d2372a2ba006b"
+  },
+  {
+    "sha": "7ee92de190b3710b55aa04e10eb54e907587e61c",
+    "message": "chore(deps): bump urllib3 in /.github/workflows/dependencies (#13176)\n\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-19T08:02:32+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/7ee92de190b3710b55aa04e10eb54e907587e61c"
+  },
+  {
+    "sha": "2fbdfa93f942611c56bb02657a39f577bd7f0ef0",
+    "message": "fix(init): ensure hostname is always valid for macOS (#13171)",
+    "author": "sergiitk",
+    "committer": "web-flow",
+    "date": "2025-06-16T14:54:12+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/2fbdfa93f942611c56bb02657a39f577bd7f0ef0"
+  },
+  {
+    "sha": "042605ee6b2afeb21e380d05b22d5072f0eeff44",
+    "message": "chore(deps): bump requests in /.github/workflows/dependencies (#13164)\n\nBumps [requests](https://github.com/psf/requests) from 2.32.3 to 2.32.4.\n- [Release notes](https://github.com/psf/requests/releases)\n- [Changelog](https://github.com/psf/requests/blob/main/HISTORY.md)\n- [Commits](https://github.com/psf/requests/compare/v2.32.3...v2.32.4)\n\n---\nupdated-dependencies:\n- dependency-name: requests\n  dependency-version: 2.32.4\n  dependency-type: direct:production\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-10T14:15:59+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/042605ee6b2afeb21e380d05b22d5072f0eeff44"
+  },
+  {
+    "sha": "3ff8c7ef678a990a88ca988c3a4f007296af4934",
+    "message": "feat(agnoster): add terraform to prompt (#7892)",
+    "author": "roblugton",
+    "committer": "web-flow",
+    "date": "2025-06-09T18:40:46+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/3ff8c7ef678a990a88ca988c3a4f007296af4934"
+  },
+  {
+    "sha": "788eaa5930eeafceb0cc43f338b0bacf7a2e36a8",
+    "message": "fix(functions): escape especial chars in WSL (#13158)",
+    "author": "jwblangley",
+    "committer": "web-flow",
+    "date": "2025-06-08T08:25:23+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/788eaa5930eeafceb0cc43f338b0bacf7a2e36a8"
+  },
+  {
+    "sha": "ac5295678f3325de1a69f9e2a603d69573112d05",
+    "message": "feat(agnoster): add conda support (#13160)\n\nCo-authored-by: Carlo Sala <carlosalag@protonmail.com>",
+    "author": "AYO-YO",
+    "committer": "web-flow",
+    "date": "2025-06-08T08:23:48+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/ac5295678f3325de1a69f9e2a603d69573112d05"
+  },
+  {
+    "sha": "95ef2516697aa764d1d4bb93ad3490584cc118ec",
+    "message": "feat(dotnet): add `restore` alias (#13146)",
+    "author": "YunusAkbalik",
+    "committer": "web-flow",
+    "date": "2025-05-29T10:49:56+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/95ef2516697aa764d1d4bb93ad3490584cc118ec"
+  },
+  {
+    "sha": "658240f49816bd6ae1e693a383e26b703ef2d0fb",
+    "message": "feat(kubectl): add aliases for `get events` (#13147)",
+    "author": "mm503",
+    "committer": "web-flow",
+    "date": "2025-05-29T07:33:01+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/658240f49816bd6ae1e693a383e26b703ef2d0fb"
+  },
+  {
+    "sha": "6ef47526f852114209e36af87938075b4caa28e1",
+    "message": "feat(laravel): add `db:wipe` alias (#13071)",
+    "author": "JGamboa",
+    "committer": "web-flow",
+    "date": "2025-05-26T11:27:53+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/6ef47526f852114209e36af87938075b4caa28e1"
+  },
+  {
+    "sha": "095ac3ca8f4c3a89a69ff3b45cb67346f76babbd",
+    "message": "feat(cli): add `--enabled` flag to `omz plugin list` (#13128)",
+    "author": "glektarssza",
+    "committer": "web-flow",
+    "date": "2025-05-24T10:44:24+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/095ac3ca8f4c3a89a69ff3b45cb67346f76babbd"
+  },
+  {
+    "sha": "ecdc1e722a9f458b3b5c4900403ee77848e1dba2",
+    "message": "docs(rsync): improve README (#13137)",
+    "author": "Hanashiko",
+    "committer": "web-flow",
+    "date": "2025-05-24T10:42:44+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/ecdc1e722a9f458b3b5c4900403ee77848e1dba2"
+  },
+  {
+    "sha": "526969cad351fe85ff4a9a3949736bc08de2b12d",
+    "message": "feat(mvn): add verify aliases (#13133)",
+    "author": "jonas-grgt",
+    "committer": "web-flow",
+    "date": "2025-05-24T10:40:40+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/526969cad351fe85ff4a9a3949736bc08de2b12d"
+  },
+  {
+    "sha": "13c702964c0287059a75eaec98cd71de51f4f19c",
+    "message": "fix(async): ensure `git_prompt_status` can be registered (#13134)",
+    "author": "paillechat",
+    "committer": "web-flow",
+    "date": "2025-05-24T10:39:17+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/13c702964c0287059a75eaec98cd71de51f4f19c"
+  },
+  {
+    "sha": "d39804a5a6ba208159356b6ecd8308b559c588d0",
+    "message": "docs(universalarchive): expand documentation (#13136)",
+    "author": "Hanashiko",
+    "committer": "web-flow",
+    "date": "2025-05-24T07:30:14+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/d39804a5a6ba208159356b6ecd8308b559c588d0"
+  },
+  {
+    "sha": "1ed17ac0523ebc4d12e4e5324fd5f5ce5dafc668",
+    "message": "feat(terraform): add `init -reconfigure` aliases` (#13129)",
+    "author": "kahlstrm",
+    "committer": "web-flow",
+    "date": "2025-05-23T13:43:53+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/1ed17ac0523ebc4d12e4e5324fd5f5ce5dafc668"
+  },
+  {
+    "sha": "0354add542b6d769dbe39e10eb0caa0a11b2b716",
+    "message": "fix(blinks)!: use `default` instead of `black` color (#13123)",
+    "author": "glektarssza",
+    "committer": "web-flow",
+    "date": "2025-05-22T09:27:34+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/0354add542b6d769dbe39e10eb0caa0a11b2b716"
+  },
+  {
+    "sha": "40c2a72e03b1df100b3937dd44a9754f17c06c6d",
+    "message": "fix(history): handle HIST_STAMPS with whitespace in timestamp format (#13099)\n\nCo-authored-by: Kirill Fedorov <kfedorov@ibsys.ru>",
+    "author": "F3adlz",
+    "committer": "web-flow",
+    "date": "2025-05-22T09:23:50+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/40c2a72e03b1df100b3937dd44a9754f17c06c6d"
+  },
+  {
+    "sha": "881c8b78d3e3ade9bccfddb3e616842807d07a59",
+    "message": "feat(termsupport): add WezTerm support (#13121)\n\nCo-authored-by: Carlo Sala <carlosalag@protonmail.com>",
+    "author": "tobii-dev",
+    "committer": "web-flow",
+    "date": "2025-05-18T17:14:44+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/881c8b78d3e3ade9bccfddb3e616842807d07a59"
+  },
+  {
+    "sha": "c95509ebfdbcc3c497f12697cfd2717bcb0a528b",
+    "message": "feat(kamal): add autocomplete support and aliases for Kamal (https://kamal-deploy.org/) (#13080)",
+    "author": "igor-alexandrov",
+    "committer": "web-flow",
+    "date": "2025-05-14T21:48:50+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/c95509ebfdbcc3c497f12697cfd2717bcb0a528b"
+  },
+  {
+    "sha": "c34c1da736f4f162206e1153e66850788f3e2e16",
+    "message": "docs(vi-mode): explaination for text objects (#13116)",
+    "author": "LorenzoBettini",
+    "committer": "web-flow",
+    "date": "2025-05-12T07:56:26+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/c34c1da736f4f162206e1153e66850788f3e2e16"
+  },
+  {
+    "sha": "3f8ea81b89cda583acea098c9b7353c295619d4d",
+    "message": "feat(z): update to cf9225fe (#13115)\n\nCo-authored-by: ohmyzsh[bot] <54982679+ohmyzsh[bot]@users.noreply.github.com>",
+    "author": "ohmyzsh[bot]",
+    "committer": "web-flow",
+    "date": "2025-05-11T09:06:03+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/3f8ea81b89cda583acea098c9b7353c295619d4d"
+  },
+  {
+    "sha": "62afbdebb96bf91c044a92b75d86f85a67da67a7",
+    "message": "feat(jj): add `jjgfa` alias (#13105)",
+    "author": "imp",
+    "committer": "web-flow",
+    "date": "2025-05-06T15:27:04+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/62afbdebb96bf91c044a92b75d86f85a67da67a7"
+  },
+  {
+    "sha": "51d0e0aa1de9c7f96012b9a0feda6509ed2a025b",
+    "message": "docs(pip): add explanation for aliases (#13103)",
+    "author": "Hanashiko",
+    "committer": "web-flow",
+    "date": "2025-05-05T11:00:29+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/51d0e0aa1de9c7f96012b9a0feda6509ed2a025b"
+  },
+  {
+    "sha": "8648cd640b428bdd7dea65886c2671ef1e8ffe32",
+    "message": "chore(deps): bump charset-normalizer in /.github/workflows/dependencies (#13100)\n\nBumps [charset-normalizer](https://github.com/jawah/charset_normalizer) from 3.4.1 to 3.4.2.\n- [Release notes](https://github.com/jawah/charset_normalizer/releases)\n- [Changelog](https://github.com/jawah/charset_normalizer/blob/master/CHANGELOG.md)\n- [Commits](https://github.com/jawah/charset_normalizer/compare/3.4.1...3.4.2)\n\n---\nupdated-dependencies:\n- dependency-name: charset-normalizer\n  dependency-version: 3.4.2\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-05-04T15:22:51+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/8648cd640b428bdd7dea65886c2671ef1e8ffe32"
+  },
+  {
+    "sha": "f6a7bbf81a18d30f75bad72de3398d0f55c8792b",
+    "message": "fix(debian): avoid `aptitude` hardcoding\n\nCloses #13095",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2025-04-29T08:42:26+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/f6a7bbf81a18d30f75bad72de3398d0f55c8792b"
+  },
+  {
+    "sha": "2ee4f9808ff50bf35f36b28657933afd6d80e268",
+    "message": "docs(python): fix typo (#13096)",
+    "author": "anandb-ripencc",
+    "committer": "web-flow",
+    "date": "2025-04-29T08:34:33+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/2ee4f9808ff50bf35f36b28657933afd6d80e268"
+  },
+  {
+    "sha": "137bfbbfd1e39897f02ca47e9f010b0d81cc15ef",
+    "message": "chore(deps): bump certifi in /.github/workflows/dependencies (#13094)\n\nBumps [certifi](https://github.com/certifi/python-certifi) from 2025.1.31 to 2025.4.26.\n- [Commits](https://github.com/certifi/python-certifi/compare/2025.01.31...2025.04.26)\n\n---\nupdated-dependencies:\n- dependency-name: certifi\n  dependency-version: 2025.4.26\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-27T12:55:23+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/137bfbbfd1e39897f02ca47e9f010b0d81cc15ef"
+  },
+  {
+    "sha": "476a7fc89e38a0fdc483ec6452394f2f2e0413bf",
+    "message": "chore: fix typo (#13089)",
+    "author": "michaelelliot",
+    "committer": "web-flow",
+    "date": "2025-04-27T08:26:11+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/476a7fc89e38a0fdc483ec6452394f2f2e0413bf"
+  },
+  {
+    "sha": "44913a1f16424f21b5989a0dd7d2c95d02047cec",
+    "message": "feat(wd): update to v0.10.0 (#13093)\n\nCo-authored-by: ohmyzsh[bot] <54982679+ohmyzsh[bot]@users.noreply.github.com>",
+    "author": "ohmyzsh[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-27T08:25:02+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/44913a1f16424f21b5989a0dd7d2c95d02047cec"
+  },
+  {
+    "sha": "959b6cf5eed78f108dc6e0f46b53816f5168dd3a",
+    "message": "fix(emacs): do not emit ANSI escape codes in vterm\n\nCloses #13067",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2025-04-24T13:42:26+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/959b6cf5eed78f108dc6e0f46b53816f5168dd3a"
+  },
+  {
+    "sha": "de1ca65dcaebd19f5ca6626616bb79b529362458",
+    "message": "feat(procs): support completion for `procs<0.14` (#13053)\n\nCo-authored-by: Carlo Sala <carlosalag@protonmail.com>",
+    "author": "adamofthepage",
+    "committer": "web-flow",
+    "date": "2025-04-19T19:08:03+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/de1ca65dcaebd19f5ca6626616bb79b529362458"
+  },
+  {
+    "sha": "92bad89f8a9141fcdc0b682941ee46729b6e4cb6",
+    "message": "docs(asdf): update usage example (#13055)",
+    "author": "arthur-mountain",
+    "committer": "web-flow",
+    "date": "2025-04-19T18:55:23+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/92bad89f8a9141fcdc0b682941ee46729b6e4cb6"
+  },
+  {
+    "sha": "9957e4e8be9d63b9c42673f0eb86fa2dea845b32",
+    "message": "feat(git): add gcfu alias for `commit --fixup` (#13027)",
+    "author": "roeniss",
+    "committer": "web-flow",
+    "date": "2025-04-19T18:48:34+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/9957e4e8be9d63b9c42673f0eb86fa2dea845b32"
+  },
+  {
+    "sha": "b92874c716776bc8a19773d12354b77d08349d7b",
+    "message": "fix(archlinux): properly check keyring version (#12979)",
+    "author": "deimosian",
+    "committer": "web-flow",
+    "date": "2025-04-19T18:44:45+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/b92874c716776bc8a19773d12354b77d08349d7b"
+  },
+  {
+    "sha": "95a0ece8d39a7797850ef7a4cc8849b6e1158706",
+    "message": "fix(agnoster): respect bg / fg user envs (#12897)\n\nCo-authored-by: Carlo Sala <carlosalag@protonmail.com>",
+    "author": "paaguti",
+    "committer": "web-flow",
+    "date": "2025-04-19T18:19:23+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/95a0ece8d39a7797850ef7a4cc8849b6e1158706"
+  },
+  {
+    "sha": "afbbdd6099085fbc6a3d06cc44f90b566302bd43",
+    "message": "docs: fix typos (#13061)",
+    "author": "NicholasWilsonDEV",
+    "committer": "web-flow",
+    "date": "2025-04-19T17:58:05+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/afbbdd6099085fbc6a3d06cc44f90b566302bd43"
+  },
+  {
+    "sha": "a7426f0b38817bf7cd7000a5d378b7cfb059884f",
+    "message": "fix(git-prompt): use `--git-common-dir` to load stash count (#13072)",
+    "author": "signe",
+    "committer": "web-flow",
+    "date": "2025-04-19T17:49:16+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/a7426f0b38817bf7cd7000a5d378b7cfb059884f"
+  },
+  {
+    "sha": "c1e5ff31693f391a0bbb30b12c8e7bc1cc976b7b",
+    "message": "fix(branch): handle branches with `/` properly (#13063)\n\nCo-authored-by: Takha Polat <takha.polat@bell-sw.com>",
+    "author": "swivelmargarita",
+    "committer": "web-flow",
+    "date": "2025-04-17T14:57:53+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/c1e5ff31693f391a0bbb30b12c8e7bc1cc976b7b"
+  },
+  {
+    "sha": "a84a0332a822a78ddf3f66d0e1ed3990d4badd12",
+    "message": "chore(deps): bump urllib3 in /.github/workflows/dependencies (#13065)\n\nBumps [urllib3](https://github.com/urllib3/urllib3) from 2.3.0 to 2.4.0.\n- [Release notes](https://github.com/urllib3/urllib3/releases)\n- [Changelog](https://github.com/urllib3/urllib3/blob/main/CHANGES.rst)\n- [Commits](https://github.com/urllib3/urllib3/compare/2.3.0...2.4.0)\n\n---\nupdated-dependencies:\n- dependency-name: urllib3\n  dependency-version: 2.4.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-13T21:11:55+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/a84a0332a822a78ddf3f66d0e1ed3990d4badd12"
+  },
+  {
+    "sha": "750d3ac4b493dca13ef0ced55fa6a2cd02dc7ee8",
+    "message": "fix(macos): use `command man` instead of `man` (#13046)",
+    "author": "Maple38",
+    "committer": "web-flow",
+    "date": "2025-04-03T14:38:51+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/750d3ac4b493dca13ef0ced55fa6a2cd02dc7ee8"
+  },
+  {
+    "sha": "f81259fb344685e2dc8b67f8ad8764ccd4e8502e",
+    "message": "fix(cli): support `noexec` environments (#13042)\n\nCloses #13032",
+    "author": "carlosala",
+    "committer": "web-flow",
+    "date": "2025-03-29T11:55:20+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/f81259fb344685e2dc8b67f8ad8764ccd4e8502e"
+  },
+  {
+    "sha": "a78d006faa022a5104b542d7dec5a3439e72046e",
+    "message": "fix(asdf)!: remove legacy <0.16 integration\n\n`asdf` plugin only supports asdf 0.16 and ahead from now on.",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2025-03-29T09:47:03+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/a78d006faa022a5104b542d7dec5a3439e72046e"
+  },
+  {
+    "sha": "2f3a141f65ba082e1eb42ea3123fc2bd978c0c83",
+    "message": "docs(asdf): match README with 0.16 (#13026)\n\nCo-authored-by: Carlo Sala <carlosalag@protonmail.com>",
+    "author": "kartikvashistha",
+    "committer": "web-flow",
+    "date": "2025-03-29T09:42:46+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/2f3a141f65ba082e1eb42ea3123fc2bd978c0c83"
+  },
+  {
+    "sha": "346c09d469c9d2681399b0938e9af883ebdae829",
+    "message": "fix(dnf): function name typo (#13040)",
+    "author": "Mikrz",
+    "committer": "web-flow",
+    "date": "2025-03-29T09:40:25+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/346c09d469c9d2681399b0938e9af883ebdae829"
+  },
+  {
+    "sha": "506cedb7ca1f4ba91a0ad102e8395d194c0b1a59",
+    "message": "chore(alias-finder): code style (#13038)",
+    "author": "roeniss",
+    "committer": "web-flow",
+    "date": "2025-03-29T09:38:29+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/506cedb7ca1f4ba91a0ad102e8395d194c0b1a59"
+  },
+  {
+    "sha": "fa396ad7718af77e896472772bffd4a7e9110193",
+    "message": "feat(docker): add alias for stats (#12988)",
+    "author": "realChriss",
+    "committer": "web-flow",
+    "date": "2025-03-25T17:04:39+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/fa396ad7718af77e896472772bffd4a7e9110193"
+  },
+  {
+    "sha": "4efdc90dba95200b010def504c471f0e191fea84",
+    "message": "docs(docker): add section for podman's docker wrapper (#13024)",
+    "author": "roeniss",
+    "committer": "web-flow",
+    "date": "2025-03-25T17:03:02+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/4efdc90dba95200b010def504c471f0e191fea84"
+  },
+  {
+    "sha": "1de190e4391ce6c2fbe2bdf0025104cf3cb98231",
+    "message": "fix(alias-finder): early return on cmd len <2 (#13030)",
+    "author": "roeniss",
+    "committer": "web-flow",
+    "date": "2025-03-25T16:56:06+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/1de190e4391ce6c2fbe2bdf0025104cf3cb98231"
+  },
+  {
+    "sha": "eeaf9f89b0e8b10a02f16cb6cdd93779c28eb2ea",
+    "message": "fix(tmux): disable AUTOREFRESH by default (#13034)",
+    "author": "carlosala",
+    "committer": "web-flow",
+    "date": "2025-03-24T19:52:31+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/eeaf9f89b0e8b10a02f16cb6cdd93779c28eb2ea"
+  },
+  {
+    "sha": "899af6328b395f1db2e74d09880a1af435a188ca",
+    "message": "fix(bgnotify): detect if sway is running and not just installed (#12989)\n\nCo-authored-by: Carlo Sala <carlosalag@protonmail.com>",
+    "author": "SuperTux88",
+    "committer": "web-flow",
+    "date": "2025-03-21T11:47:25+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/899af6328b395f1db2e74d09880a1af435a188ca"
+  },
+  {
+    "sha": "ac1335125cb7fe742d825a95bb288ff8a8bfadd9",
+    "message": "feat(macos): add support for Ghostty (#12890)",
+    "author": "adilrc",
+    "committer": "web-flow",
+    "date": "2025-03-20T19:36:07+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/ac1335125cb7fe742d825a95bb288ff8a8bfadd9"
+  },
+  {
+    "sha": "407be8f0368379892f7c0d5a3994bfca74e06969",
+    "message": "feat(dirhistory): preserve forward directories with `cde` alias (#9328)\n\nCloses #11954\n\nCo-authored-by: Jeff Williams <jeffsmessages@gmail.com>",
+    "author": "mcornella",
+    "committer": "mcornella",
+    "date": "2025-03-20T19:28:39+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/407be8f0368379892f7c0d5a3994bfca74e06969"
+  },
+  {
+    "sha": "22ec00d1f62ffe9c5e04d6eefc49be40e082407d",
+    "message": "chore(install): option case matching (#12881)",
+    "author": "siddarthreddygsr",
+    "committer": "web-flow",
+    "date": "2025-03-20T19:29:33+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/22ec00d1f62ffe9c5e04d6eefc49be40e082407d"
+  },
+  {
+    "sha": "0c8c7bf2a8efa66b504d17e3b56881925a580b40",
+    "message": "docs(tmux): add note to README for #5282",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2025-03-20T19:23:47+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/0c8c7bf2a8efa66b504d17e3b56881925a580b40"
+  },
+  {
+    "sha": "ec07c79d7ef9f30d4f7aef7eb54b605cd78bfb3d",
+    "message": "feat(tmux): refresh global environments automatically (#5282)",
+    "author": "delphij",
+    "committer": "web-flow",
+    "date": "2025-03-20T19:25:40+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/ec07c79d7ef9f30d4f7aef7eb54b605cd78bfb3d"
+  },
+  {
+    "sha": "068299685ceac5af570232ca5daa0ecd4d1f7d62",
+    "message": "fix(dirhistory): support iTerm2 natural text key bindings (#11026)\n\nFixes #11026\nFixes #11407",
+    "author": "mcornella",
+    "committer": "mcornella",
+    "date": "2025-03-20T19:07:36+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/068299685ceac5af570232ca5daa0ecd4d1f7d62"
+  },
+  {
+    "sha": "5eaebdf0fe870a8c599c89c6b70a0c5ee8c78b42",
+    "message": "fix(termsupport): ensure ohmyzsh can run with `set -eu`\n\nCloses #12870",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2025-03-20T19:02:34+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/5eaebdf0fe870a8c599c89c6b70a0c5ee8c78b42"
+  },
+  {
+    "sha": "85d60d489c54150cc9df5cef0504f6af90638fbd",
+    "message": "feat(dirhistory): add support for ghostty (#12868)",
+    "author": "Kristijan",
+    "committer": "web-flow",
+    "date": "2025-03-20T18:47:01+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/85d60d489c54150cc9df5cef0504f6af90638fbd"
+  },
+  {
+    "sha": "070f823a84642ba93b844fa80382e8375ca941c8",
+    "message": "feat(uv): alias `uv` with `noglob` (#12866)",
+    "author": "bretello",
+    "committer": "web-flow",
+    "date": "2025-03-20T18:44:01+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/070f823a84642ba93b844fa80382e8375ca941c8"
+  },
+  {
+    "sha": "6591606d566cb37d53a7b996f0ff05a59998dc16",
+    "message": "feat(jira): add `project` command to open project (#12851)",
+    "author": "Ken-vdE",
+    "committer": "web-flow",
+    "date": "2025-03-20T18:43:08+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/6591606d566cb37d53a7b996f0ff05a59998dc16"
+  },
+  {
+    "sha": "da2510c199edfd3fd28d6297b38ff129b20d3d91",
+    "message": "fix(nicoluaj): avoid overriding customization params (#12859)",
+    "author": "xuhdev",
+    "committer": "web-flow",
+    "date": "2025-03-20T18:41:27+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/da2510c199edfd3fd28d6297b38ff129b20d3d91"
+  },
+  {
+    "sha": "bea0dd2ca02cdb2c6cc88f2478aafe87a743f42a",
+    "message": "feat(mix): autocomplete `format` command (#13012)",
+    "author": "RobertDober",
+    "committer": "web-flow",
+    "date": "2025-03-20T10:30:05+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/bea0dd2ca02cdb2c6cc88f2478aafe87a743f42a"
+  },
+  {
+    "sha": "34e9830dd399b6e068e41907def76a7e97653219",
+    "message": "fix(ranq-quote): use https for quote retrieval (#13021)",
+    "author": "sam-tj",
+    "committer": "web-flow",
+    "date": "2025-03-20T10:22:12+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/34e9830dd399b6e068e41907def76a7e97653219"
+  },
+  {
+    "sha": "f97e871c33da57d20e1b0411da6b1674126192a9",
+    "message": "fix(conda): correct typo in alias parameter (#13010)\n\nCloses #13009",
+    "author": "garywei944",
+    "committer": "web-flow",
+    "date": "2025-03-11T08:51:15+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/f97e871c33da57d20e1b0411da6b1674126192a9"
+  },
+  {
+    "sha": "1c2127727af0ac452292f844ee32306f12906d03",
+    "message": "feat(jj): enable dynamic completion (#13003)",
+    "author": "nasso",
+    "committer": "web-flow",
+    "date": "2025-03-04T10:46:29+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/1c2127727af0ac452292f844ee32306f12906d03"
+  },
+  {
+    "sha": "30e516a3aa47d90b5f507d5ddacb1b9b69567975",
+    "message": "feat(jj): add jujutsu plugin (#12292)",
+    "author": "nasso",
+    "committer": "web-flow",
+    "date": "2025-03-03T16:15:43+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/30e516a3aa47d90b5f507d5ddacb1b9b69567975"
+  },
+  {
+    "sha": "6e7ac0544e71c7b777746cb50f70de68c6495b86",
+    "message": "fix(agnoster): print white text over black for light theme only (#12983)",
+    "author": "tuzi3040",
+    "committer": "web-flow",
+    "date": "2025-02-19T11:37:18+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/6e7ac0544e71c7b777746cb50f70de68c6495b86"
+  },
+  {
+    "sha": "92da3108b52be506dc1334e8f0dc67c5d1c13d57",
+    "message": "fix(agnoster): print white text over black (#12525)",
+    "author": "Kekun",
+    "committer": "web-flow",
+    "date": "2025-02-14T09:18:01+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/92da3108b52be506dc1334e8f0dc67c5d1c13d57"
+  },
+  {
+    "sha": "7d32e7fc3fb56032252548a690744a26c3ac3059",
+    "message": "fix(updater): detect p10k instant prompt (#12971)\n\nFixes #12781",
+    "author": "mcornella",
+    "committer": "web-flow",
+    "date": "2025-02-13T11:22:23+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/7d32e7fc3fb56032252548a690744a26c3ac3059"
+  },
+  {
+    "sha": "0e99f402cd5a335042559396ae300a7668bac933",
+    "message": "feat(agnoster): add color config and add some git stuff (#12505)\n\nCo-authored-by: Kilobyte22 <stiepen22@gmx.de>\r\nCo-authored-by: Carlo Sala <carlosalag@protonmail.com>",
+    "author": "ssgelm",
+    "committer": "web-flow",
+    "date": "2025-02-12T19:33:35+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/0e99f402cd5a335042559396ae300a7668bac933"
+  },
+  {
+    "sha": "8074eb8b46d20a2f3ad2b99201388900a2e33450",
+    "message": "fix(chruby): update brew sourcing for Apple Silicon (#12941)\n\nCo-authored-by: Carlo Sala <carlosalag@protonmail.com>",
+    "author": "dskecse",
+    "committer": "web-flow",
+    "date": "2025-02-12T19:24:56+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/8074eb8b46d20a2f3ad2b99201388900a2e33450"
+  },
+  {
+    "sha": "4d9d346718caa6efdf6f350ed803e70d34fc6577",
+    "message": "feat(asdf): support asdf v0.16 ahead\n\nCo-authored-by: Valgard Trontheim <github@trontheim.de>\n\nCloses #12964\nCloses #12967",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2025-02-12T19:15:25+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/4d9d346718caa6efdf6f350ed803e70d34fc6577"
+  },
+  {
+    "sha": "db32c6ccce91e0b36873c8bfccd1e40f452a2060",
+    "message": "fix(mvn): handle directories in `<relativePath>` (#12957)",
+    "author": "mensinda",
+    "committer": "web-flow",
+    "date": "2025-02-04T12:37:02+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/db32c6ccce91e0b36873c8bfccd1e40f452a2060"
+  },
+  {
+    "sha": "2b547d113b7e55a556b695c9372f1beb721efd67",
+    "message": "chore(deps): bump certifi in /.github/workflows/dependencies (#12955)\n\nBumps [certifi](https://github.com/certifi/python-certifi) from 2024.12.14 to 2025.1.31.\n- [Commits](https://github.com/certifi/python-certifi/compare/2024.12.14...2025.01.31)\n\n---\nupdated-dependencies:\n- dependency-name: certifi\n  dependency-type: direct:production\n  update-type: version-update:semver-major\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-02-02T12:38:22+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/2b547d113b7e55a556b695c9372f1beb721efd67"
+  },
+  {
+    "sha": "2343ad517d3439877e85c03846a38e4b3bf6d984",
+    "message": "feat(wd): update to v0.9.3 (#12954)\n\nCo-authored-by: ohmyzsh[bot] <54982679+ohmyzsh[bot]@users.noreply.github.com>",
+    "author": "ohmyzsh[bot]",
+    "committer": "web-flow",
+    "date": "2025-02-02T06:50:33+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/2343ad517d3439877e85c03846a38e4b3bf6d984"
+  },
+  {
+    "sha": "1c34b0e67d4f1dff36a079f31d7dafe8bcf92f6e",
+    "message": "feat(terraform): support `TF_DATA_DIR` in `tf_prompt_info` (#12949)",
+    "author": "soemiran",
+    "committer": "web-flow",
+    "date": "2025-01-30T15:14:04+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/1c34b0e67d4f1dff36a079f31d7dafe8bcf92f6e"
+  },
+  {
+    "sha": "33d4db7feeacaf82c8e277555010cd6f5d9f1c7c",
+    "message": "docs(ember-cli): fix typo (#12945)",
+    "author": "guspan-tanadi",
+    "committer": "web-flow",
+    "date": "2025-01-29T13:59:04+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/33d4db7feeacaf82c8e277555010cd6f5d9f1c7c"
+  },
+  {
+    "sha": "ce9a4a0196a372b153a592ecd61b728cd88bb767",
+    "message": "feat(dnf): add `dnf5` completion\n\nCloses #12939",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2025-01-26T13:21:14+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/ce9a4a0196a372b153a592ecd61b728cd88bb767"
+  },
+  {
+    "sha": "9ffc14c3e1de2054fa113e2c7d42cbdac542769b",
+    "message": "chore(deps): bump semver from 3.0.3 to 3.0.4 in /.github/workflows/dependencies (#12938)\n\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-01-26T13:11:35+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/9ffc14c3e1de2054fa113e2c7d42cbdac542769b"
+  },
+  {
+    "sha": "cc9259d6ad6b1d3cab488cc02f705be1c840c785",
+    "message": "docs(git-auto-fetch): fix typo (#12937)",
+    "author": "marcusvoltolim",
+    "committer": "web-flow",
+    "date": "2025-01-24T20:40:58+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/cc9259d6ad6b1d3cab488cc02f705be1c840c785"
+  },
+  {
+    "sha": "3bd48b12c8047a12986c79b825ea2451fe5f0ddb",
+    "message": "chore: ignore `.zwc` files (#12936)",
+    "author": "euamotubaina",
+    "committer": "web-flow",
+    "date": "2025-01-24T20:39:17+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/3bd48b12c8047a12986c79b825ea2451fe5f0ddb"
+  },
+  {
+    "sha": "5fd2059e5eda17ee07501a21d47189d4b96d6ff3",
+    "message": "feat(jira): allow branch name customization (#12850)\n\nCo-authored-by: Carlo Sala <carlosalag@protonmail.com>",
+    "author": "Ken-vdE",
+    "committer": "web-flow",
+    "date": "2025-01-23T20:08:55+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/5fd2059e5eda17ee07501a21d47189d4b96d6ff3"
+  },
+  {
+    "sha": "85c49414926ad86f76d7bad3635f948bb5f883cb",
+    "message": "fix(cli)!: remove harmful `--unattended` flag for `omz update` (#12935)\n\nCo-authored-by: Carlo Sala <carlosalag@protonmail.com>",
+    "author": "mcornella",
+    "committer": "web-flow",
+    "date": "2025-01-23T20:06:00+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/85c49414926ad86f76d7bad3635f948bb5f883cb"
+  },
+  {
+    "sha": "d2e79501b252ffafa2a25b541f67332c3e186807",
+    "message": "fix(timer): minutes calculation logic (#12857)",
+    "author": "shun095",
+    "committer": "web-flow",
+    "date": "2025-01-23T20:04:45+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/d2e79501b252ffafa2a25b541f67332c3e186807"
+  },
+  {
+    "sha": "69410e702014b6f6f09f659a5747c5a6ace7a09a",
+    "message": "feat(foot): add foot plugin (#12849)",
+    "author": "fossdd",
+    "committer": "web-flow",
+    "date": "2025-01-23T19:43:27+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/69410e702014b6f6f09f659a5747c5a6ace7a09a"
+  },
+  {
+    "sha": "4e29c670a48a17276d04b3e47262b10f28dfcc0b",
+    "message": "fix(changelog): show if there are no changes (#12934)",
+    "author": "mcornella",
+    "committer": "web-flow",
+    "date": "2025-01-23T19:38:12+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/4e29c670a48a17276d04b3e47262b10f28dfcc0b"
+  },
+  {
+    "sha": "1bae19973671dde75506c541ba576de4dae8cb29",
+    "message": "fix(direnv): warn user if command not found (#12840)\n\nCo-authored-by: Carlo Sala <carlosalag@protonmail.com>",
+    "author": "thethomasboyer",
+    "committer": "web-flow",
+    "date": "2025-01-23T19:37:00+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/1bae19973671dde75506c541ba576de4dae8cb29"
+  },
+  {
+    "sha": "bd0a5b2598f5614aa60b056783cd3acb803c664a",
+    "message": "docs(chucknorris): add useful note (#12822)",
+    "author": "keithrbennett",
+    "committer": "web-flow",
+    "date": "2025-01-23T19:28:44+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/bd0a5b2598f5614aa60b056783cd3acb803c664a"
+  },
+  {
+    "sha": "9a0e22c184f4348b4bda4cd3de306d65eb541341",
+    "message": "feat(perl): add `perlbrew` auto activation (#12814)\n\nCo-authored-by: Carlo Sala <carlosalag@protonmail.com>",
+    "author": "jamesrtnz",
+    "committer": "web-flow",
+    "date": "2025-01-23T19:24:43+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/9a0e22c184f4348b4bda4cd3de306d65eb541341"
+  },
+  {
+    "sha": "501f29f90c67bfb47506715c894e710c46ae3e0e",
+    "message": "fix(tailscale): fix completion binding for alias to `Tailscale` (#12928)\n\nFixes #12928",
+    "author": "mcornella",
+    "committer": "mcornella",
+    "date": "2025-01-23T19:10:10+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/501f29f90c67bfb47506715c894e710c46ae3e0e"
+  },
+  {
+    "sha": "cca4043238421ae8e018720326d5357027f27cf8",
+    "message": "feat(python): support multiple venvs via `$PYTHON_VENV_NAMES` (#12932)",
+    "author": "mcornella",
+    "committer": "web-flow",
+    "date": "2025-01-23T18:54:50+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/cca4043238421ae8e018720326d5357027f27cf8"
+  },
+  {
+    "sha": "6e9cda3d30d8e73c11e4d32044b7f4c5e06f822d",
+    "message": "chore(deps): bump semver in /.github/workflows/dependencies (#12924)\n\nBumps [semver](https://github.com/python-semver/python-semver) from 3.0.2 to 3.0.3.\n- [Release notes](https://github.com/python-semver/python-semver/releases)\n- [Changelog](https://github.com/python-semver/python-semver/blob/master/CHANGELOG.rst)\n- [Commits](https://github.com/python-semver/python-semver/compare/3.0.2...3.0.3)\n\n---\nupdated-dependencies:\n- dependency-name: semver\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-01-19T22:30:40+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/6e9cda3d30d8e73c11e4d32044b7f4c5e06f822d"
+  },
+  {
+    "sha": "d689aa289e5dcda7c35b907af62bd08feb679b37",
+    "message": "feat(gitfast): update to version v2.2 (#12923)\n\nCo-authored-by: ohmyzsh[bot] <54982679+ohmyzsh[bot]@users.noreply.github.com>",
+    "author": "ohmyzsh[bot]",
+    "committer": "web-flow",
+    "date": "2025-01-19T10:20:14+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/d689aa289e5dcda7c35b907af62bd08feb679b37"
+  },
+  {
+    "sha": "8c5b71b2f430283d0e9404ad1d2b470ed336aaab",
+    "message": "ci(deps): update `gitfast` to its new structure (#12922)\n\nCo-authored-by: Carlo Sala <carlosalag@protonmail.com>",
+    "author": "felipec",
+    "committer": "web-flow",
+    "date": "2025-01-19T10:18:37+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/8c5b71b2f430283d0e9404ad1d2b470ed336aaab"
+  },
+  {
+    "sha": "028d65363230b4aa54f3aaa14e03237243a2f1d8",
+    "message": "fix(sonicradish): reset color typo (#12912)",
+    "author": "abhivashistha5",
+    "committer": "web-flow",
+    "date": "2025-01-15T16:03:32+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/028d65363230b4aa54f3aaa14e03237243a2f1d8"
+  },
+  {
+    "sha": "04cba220f7bd7b27483a5b346e2ca717f0341895",
+    "message": "feat(eza): add color-scale options (#12841)",
+    "author": "nicojust",
+    "committer": "web-flow",
+    "date": "2025-01-15T11:40:52+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/04cba220f7bd7b27483a5b346e2ca717f0341895"
+  },
+  {
+    "sha": "7a3695aadf51aaa24e79175b1684d4836e31956d",
+    "message": "fix(grc): add linuxbrew path (#12903)",
+    "author": "mbologna",
+    "committer": "web-flow",
+    "date": "2025-01-12T13:25:00+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/7a3695aadf51aaa24e79175b1684d4836e31956d"
+  },
+  {
+    "sha": "cae2e451933ffe1108bfd00fa67ff5d63741ab85",
+    "message": "fix(rust): call `rustc` through `rustup run` (#12901)",
+    "author": "mephesto1337",
+    "committer": "web-flow",
+    "date": "2025-01-10T13:17:49+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/cae2e451933ffe1108bfd00fa67ff5d63741ab85"
+  },
+  {
+    "sha": "276e540eed9c47d11539dfcd056cd9d162e1c732",
+    "message": "fix(cli): ensure `ksharrays` is unset\n\nCloses #12900",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2025-01-10T13:11:33+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/276e540eed9c47d11539dfcd056cd9d162e1c732"
+  },
+  {
+    "sha": "5c17bcd21f104d2508e0bc94d984c4d9e6a607da",
+    "message": "feat(web-search): add perplexity.ai (#12815)",
+    "author": "pvbhanuteja",
+    "committer": "web-flow",
+    "date": "2025-01-08T08:34:00+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/5c17bcd21f104d2508e0bc94d984c4d9e6a607da"
+  },
+  {
+    "sha": "d82669199b5d900b50fd06dd3518c277f0def869",
+    "message": "fix(af-magic): add logic for virtualenv separator (#12875)",
+    "author": "kahlstrm",
+    "committer": "web-flow",
+    "date": "2024-12-30T09:15:05+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/d82669199b5d900b50fd06dd3518c277f0def869"
+  },
+  {
+    "sha": "9c8afcc3ee2fe6da2e2487a623498a9105cbd38c",
+    "message": "chore(deps): bump charset-normalizer in /.github/workflows/dependencies (#12874)\n\nBumps [charset-normalizer](https://github.com/jawah/charset_normalizer) from 3.4.0 to 3.4.1.\n- [Release notes](https://github.com/jawah/charset_normalizer/releases)\n- [Changelog](https://github.com/jawah/charset_normalizer/blob/master/CHANGELOG.md)\n- [Commits](https://github.com/jawah/charset_normalizer/compare/3.4.0...3.4.1)\n\n---\nupdated-dependencies:\n- dependency-name: charset-normalizer\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-29T12:22:49+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/9c8afcc3ee2fe6da2e2487a623498a9105cbd38c"
+  },
+  {
+    "sha": "f733dc340b2a1c5b2e61a4da7de790b2f557175f",
+    "message": "chore(deps): bump urllib3 from 2.2.3 to 2.3.0 in /.github/workflows/dependencies (#12863)\n\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-22T15:19:12+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/f733dc340b2a1c5b2e61a4da7de790b2f557175f"
+  },
+  {
+    "sha": "048e166c9ea6c70d383141d89054740ae8d59681",
+    "message": "feat(z): update to dd94ef04 (#12862)\n\nCo-authored-by: ohmyzsh[bot] <54982679+ohmyzsh[bot]@users.noreply.github.com>",
+    "author": "ohmyzsh[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-22T10:46:24+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/048e166c9ea6c70d383141d89054740ae8d59681"
+  },
+  {
+    "sha": "b9e73b44811becbdf24cff54441c73839a29c523",
+    "message": "docs(per-directory-history): add variable docs (#12844)",
+    "author": "franzudev",
+    "committer": "web-flow",
+    "date": "2024-12-15T22:40:09+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/b9e73b44811becbdf24cff54441c73839a29c523"
+  },
+  {
+    "sha": "62e3e0b2fdd25919de6ae2d4e09317e1bd07a2dc",
+    "message": "chore(deps): bump certifi from 2024.8.30 to 2024.12.14 in /.github/workflows/dependencies (#12848)\n\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2024-12-15T22:38:56+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/62e3e0b2fdd25919de6ae2d4e09317e1bd07a2dc"
+  },
+  {
+    "sha": "69a6359f7cf8978d464573fb7b023ee3cd00181a",
+    "message": "feat(ngrok): add completion plugin (#12826)",
+    "author": "jonstacks",
+    "committer": "web-flow",
+    "date": "2024-11-28T08:57:21+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/69a6359f7cf8978d464573fb7b023ee3cd00181a"
+  },
+  {
+    "sha": "366d25435229bfa725109a147d6cb2fef8011b3c",
+    "message": "feat(wd): update to v0.9.2 (#12820)\n\nCo-authored-by: ohmyzsh[bot] <54982679+ohmyzsh[bot]@users.noreply.github.com>",
+    "author": "ohmyzsh[bot]",
+    "committer": "web-flow",
+    "date": "2024-11-24T12:25:13+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/366d25435229bfa725109a147d6cb2fef8011b3c"
+  },
+  {
+    "sha": "ccbe504f224a0aae688aaa729d4258e3392a9fc8",
+    "message": "chore: fix some typos (#12818)",
+    "author": "binchengqu",
+    "committer": "web-flow",
+    "date": "2024-11-21T08:01:48+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/ccbe504f224a0aae688aaa729d4258e3392a9fc8"
+  },
+  {
+    "sha": "6c91a5e389a26f532ba2fdbe40216b0d79e33124",
+    "message": "feat(laravel): add alias for `optimize:clear` (#12793)\n\nCo-authored-by: Carlo Sala <carlosalag@protonmail.com>",
+    "author": "texe",
+    "committer": "web-flow",
+    "date": "2024-11-20T09:04:46+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/6c91a5e389a26f532ba2fdbe40216b0d79e33124"
+  },
+  {
+    "sha": "9991822f8cfcef020fa7e99a6d47303bd900f721",
+    "message": "feat(bazel): add bzlmod integrity gen function (#12797)\n\nCo-authored-by: Carlo Sala <carlosalag@protonmail.com>",
+    "author": "hofbi",
+    "committer": "web-flow",
+    "date": "2024-11-19T20:20:58+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/9991822f8cfcef020fa7e99a6d47303bd900f721"
+  },
+  {
+    "sha": "1b9d6e5c82cab11ad58eb43988d4e5a256dabdc6",
+    "message": "feat(timoni): add completion plugin (#12802)",
+    "author": "matheuscscp",
+    "committer": "web-flow",
+    "date": "2024-11-19T20:11:51+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/1b9d6e5c82cab11ad58eb43988d4e5a256dabdc6"
+  },
+  {
+    "sha": "2e8d2d74014f366461d36712840ea59e8f734df3",
+    "message": "fix(pipenv): fix auto-shell functionality when cd-ing out (#12813)\n\nCo-authored-by: Jean-Tiare Le Bigot <jt@yadutaf.fr>",
+    "author": "mcornella",
+    "committer": "web-flow",
+    "date": "2024-11-19T20:05:34+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/2e8d2d74014f366461d36712840ea59e8f734df3"
+  },
+  {
+    "sha": "9ad764d80c3b0cca1fb3251cb9c14e25543d5a42",
+    "message": "feat(vault): re-introduce vault plugin (#12753)\n\nCo-authored-by: Carlo Sala <carlosalag@protonmail.com>",
+    "author": "nervo",
+    "committer": "web-flow",
+    "date": "2024-11-19T19:47:20+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/9ad764d80c3b0cca1fb3251cb9c14e25543d5a42"
+  },
+  {
+    "sha": "e636eeb6963edf52d726112155bd9712654e2381",
+    "message": "fix(tailscale): load completion when `tailscale` is an alias (#12726)\n\nThis makes it work when Tailscale is installed via App Store:\r\nhttps://tailscale.com/kb/1080/cli?tab=macos.\r\n\r\nCo-authored-by: Marc Cornellà <marc@mcornella.com>",
+    "author": "Hyffer",
+    "committer": "web-flow",
+    "date": "2024-11-19T19:34:28+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/e636eeb6963edf52d726112155bd9712654e2381"
+  },
+  {
+    "sha": "081d704f3273df6095b712096e3f334b04f52782",
+    "message": "feat(pyenv): add prompt customization (#12738)\n\nCo-authored-by: Carlo Sala <carlosalag@protonmail.com>",
+    "author": "shtrom",
+    "committer": "web-flow",
+    "date": "2024-11-19T19:32:01+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/081d704f3273df6095b712096e3f334b04f52782"
+  },
+  {
+    "sha": "b5d52682cab844a5ffdc1b1f2ee80de561e0e6aa",
+    "message": "fix(dash): urlencode special parameters like `:` in query (#12811)\n\nIn macOS, using queries such as `dash php:enum` does not open Dash.app,\npossibly due to colon character being interpreted as a port.\n\nURL-encoding the parameter (: -> %3A) makes this work again.\n\nFixes https://discord.com/channels/642496866407284746/809850042575093760/1308076125456437300",
+    "author": "mcornella",
+    "committer": "web-flow",
+    "date": "2024-11-19T14:43:04+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/b5d52682cab844a5ffdc1b1f2ee80de561e0e6aa"
+  },
+  {
+    "sha": "ca5471fe496f00007727fd26db762d19519c2e8f",
+    "message": "fix(poetry-env): switch venv between poetry dirs (#12804)\n\nCo-authored-by: Carlo Sala <carlosalag@protonmail.com>",
+    "author": "katesullivan",
+    "committer": "web-flow",
+    "date": "2024-11-14T08:00:48+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/ca5471fe496f00007727fd26db762d19519c2e8f"
+  },
+  {
+    "sha": "7ed475cb589c9e82211f71b3a5d7083b69cea93c",
+    "message": "feat(autojump): add `termux` install path (#12791)",
+    "author": "drjaska",
+    "committer": "web-flow",
+    "date": "2024-11-03T14:35:58+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/7ed475cb589c9e82211f71b3a5d7083b69cea93c"
+  },
+  {
+    "sha": "c690f731618959cba3b85500acee20ebf43e51c1",
+    "message": "feat: add `devcontainers` configuration (#12783)\n\nCo-authored-by: Vatsal Gupta <40350810+gvatsal60@users.noreply.github.com>",
+    "author": "mcornella",
+    "committer": "web-flow",
+    "date": "2024-10-27T19:46:46+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/c690f731618959cba3b85500acee20ebf43e51c1"
+  },
+  {
+    "sha": "fa64758aeaeb17abdefca5d193c1002230048977",
+    "message": "fix(vagrant-prompt): make `vagrant_prompt_info` generic for any state (#12782)",
+    "author": "mcornella",
+    "committer": "web-flow",
+    "date": "2024-10-27T16:31:38+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/fa64758aeaeb17abdefca5d193c1002230048977"
+  },
+  {
+    "sha": "68d189cb35b9826dc186f1697a501314a63e6fe2",
+    "message": "fix(last-working-dir): save working directory more strictly (#11343)\n\nFixes #11343",
+    "author": "mcornella",
+    "committer": "mcornella",
+    "date": "2024-10-27T14:51:38+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/68d189cb35b9826dc186f1697a501314a63e6fe2"
+  },
+  {
+    "sha": "45516ca1d830fd21f75942bf414d540db1ab0db2",
+    "message": "docs(jsontools): document requirements\n\nFixes #10834",
+    "author": "mcornella",
+    "committer": "mcornella",
+    "date": "2024-10-27T14:13:05+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/45516ca1d830fd21f75942bf414d540db1ab0db2"
+  },
+  {
+    "sha": "eeb01c18c1d1edff0c2563764a998b2d30947844",
+    "message": "fix(websearch): allow multi-word parameters",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2024-10-23T10:37:25+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/eeb01c18c1d1edff0c2563764a998b2d30947844"
+  },
+  {
+    "sha": "7bbebcd520a113eb82e869aecca8f5c825540700",
+    "message": "feat(rclone): create completion plugin (#12754)",
+    "author": "nervo",
+    "committer": "web-flow",
+    "date": "2024-10-22T19:51:40+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/7bbebcd520a113eb82e869aecca8f5c825540700"
+  },
+  {
+    "sha": "a9e29fc12c856fd235b37c223feb8b3f05905b6f",
+    "message": "chore: fix note block in README",
+    "author": "mcornella",
+    "committer": "web-flow",
+    "date": "2024-10-20T08:48:00+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/a9e29fc12c856fd235b37c223feb8b3f05905b6f"
+  },
+  {
+    "sha": "4ada1541900539ce585a26642eecc7e8e56d16f6",
+    "message": "chore(installer): only serve installer in / and /install.sh\n\nThis avoids false positive detections on other bruteforced paths,\nsuch as .zsh_history or others, which eventually result in\nautomated false vulnerability submissions.",
+    "author": "mcornella",
+    "committer": "mcornella",
+    "date": "2024-10-18T12:27:54+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/4ada1541900539ce585a26642eecc7e8e56d16f6"
+  },
+  {
+    "sha": "067558da9274986d326533daca047bbcb01f2451",
+    "message": "docs(volta): fix typo (#12765)",
+    "author": "LinPr",
+    "committer": "web-flow",
+    "date": "2024-10-17T08:01:07+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/067558da9274986d326533daca047bbcb01f2451"
+  },
+  {
+    "sha": "8da75e390bbe3b64f01fa643cfab815a20bc48f6",
+    "message": "feat(buf): add completion plugin",
+    "author": "LinPr",
+    "committer": "web-flow",
+    "date": "2024-10-17T08:00:29+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/8da75e390bbe3b64f01fa643cfab815a20bc48f6"
+  },
+  {
+    "sha": "1b5af717a987a58deda1873cb28e4b05ba26bba8",
+    "message": "fix(pm2): update completion\n\nCloses #12733",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2024-10-16T19:09:31+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/1b5af717a987a58deda1873cb28e4b05ba26bba8"
+  },
+  {
+    "sha": "9ae155336f24dd459c1030b717e11489ababa624",
+    "message": "feat(scw): use official scw completion (#12755)",
+    "author": "nervo",
+    "committer": "web-flow",
+    "date": "2024-10-16T18:57:04+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/9ae155336f24dd459c1030b717e11489ababa624"
+  },
+  {
+    "sha": "09a94672003b21b8a3d8d15d31098641e7f3a4db",
+    "message": "Revert \"feat(ssh-agent): add keys regardless of filename (#12741)\" (#12761)\n\nThis reverts commit d2d5155d41cbe183ef172fef1e83a29d116a5af6.\r\n\r\nCloses #12743\r\nCloses #12745\r\nCloses #12758",
+    "author": "carlosala",
+    "committer": "web-flow",
+    "date": "2024-10-15T11:02:12+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/09a94672003b21b8a3d8d15d31098641e7f3a4db"
+  },
+  {
+    "sha": "b3ba8da4218c3b9e1e5e45e1d4c00d312ff7226b",
+    "message": "ci(dependencies): use tag version in git commit if available (#12756)\n\nRelated: https://github.com/ohmyzsh/ohmyzsh/pull/12747#issuecomment-2410440748",
+    "author": "mcornella",
+    "committer": "web-flow",
+    "date": "2024-10-14T11:15:39+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/b3ba8da4218c3b9e1e5e45e1d4c00d312ff7226b"
+  },
+  {
+    "sha": "9bfa3395f34f63d14945e01c45c72ec43d372dfa",
+    "message": "chore(deps): bump charset-normalizer in /.github/workflows/dependencies (#12749)\n\nBumps [charset-normalizer](https://github.com/Ousret/charset_normalizer) from 3.3.2 to 3.4.0.\n- [Release notes](https://github.com/Ousret/charset_normalizer/releases)\n- [Changelog](https://github.com/jawah/charset_normalizer/blob/master/CHANGELOG.md)\n- [Commits](https://github.com/Ousret/charset_normalizer/compare/3.3.2...3.4.0)\n\n---\nupdated-dependencies:\n- dependency-name: charset-normalizer\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2024-10-13T19:11:03+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/9bfa3395f34f63d14945e01c45c72ec43d372dfa"
+  },
+  {
+    "sha": "a82f6c79abdb888f6f63ee2ddc77742a84c28486",
+    "message": "feat(wd): update to f0f47b71 (#12747)\n\nCo-authored-by: ohmyzsh[bot] <54982679+ohmyzsh[bot]@users.noreply.github.com>",
+    "author": "ohmyzsh[bot]",
+    "committer": "web-flow",
+    "date": "2024-10-13T19:10:29+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/a82f6c79abdb888f6f63ee2ddc77742a84c28486"
+  },
+  {
+    "sha": "d2d5155d41cbe183ef172fef1e83a29d116a5af6",
+    "message": "feat(ssh-agent): add keys regardless of filename (#12741)\n\nCo-authored-by: Carlo Sala <carlosalag@protonmail.com>",
+    "author": "mikhailde",
+    "committer": "web-flow",
+    "date": "2024-10-10T11:39:07+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/d2d5155d41cbe183ef172fef1e83a29d116a5af6"
+  },
+  {
+    "sha": "61bacd95b285a9792a05d1c818d9cee15ebe53c6",
+    "message": "fix(gem): regression with gem completion (#12735)",
+    "author": "carlosala",
+    "committer": "web-flow",
+    "date": "2024-10-08T19:50:31+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/61bacd95b285a9792a05d1c818d9cee15ebe53c6"
+  },
+  {
+    "sha": "ba1732833b81c69df5135825d38ea9d889d1aa47",
+    "message": "feat(jonathan): add virtualenv support (#12705)\n\nCo-authored-by: paul <paul@MAINPC>",
+    "author": "kutukvpavel",
+    "committer": "web-flow",
+    "date": "2024-10-08T19:45:12+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/ba1732833b81c69df5135825d38ea9d889d1aa47"
+  },
+  {
+    "sha": "0987eee19034e36dda27887775fccfe7b8c0157e",
+    "message": "fix(poetry-env): only run `deactivate` if needed (#12701)\n\nCo-authored-by: Carlo Sala <carlosalag@protonmail.com>",
+    "author": "alexrosenfeld10",
+    "committer": "web-flow",
+    "date": "2024-10-08T19:44:18+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/0987eee19034e36dda27887775fccfe7b8c0157e"
+  },
+  {
+    "sha": "2a109d30afe4ab164a946c307abc3d2a444a42ad",
+    "message": "feat(git): add escape hatch to enable async prompt",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2024-10-08T18:26:23+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/2a109d30afe4ab164a946c307abc3d2a444a42ad"
+  },
+  {
+    "sha": "0a6f88ba0672f38d6925f8ffc8e7658e99f37489",
+    "message": "style: run prettier on main README",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2024-10-08T18:13:28+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/0a6f88ba0672f38d6925f8ffc8e7658e99f37489"
+  },
+  {
+    "sha": "6a10a4d6a3004b39e0bbcff530f97c95cad5127d",
+    "message": "feat(grep): exclude Python virtualenv from `grep` (#12685)\n\nThe convention to use `.venv` or `venv` directories for Python virtualenvs is widespread. \r\nThis directory is huge and gives very little value when grepping in a source code directory.\r\n\r\nCo-authored-by: Marc Cornellà <marc@mcornella.com>",
+    "author": "holmboe",
+    "committer": "web-flow",
+    "date": "2024-10-08T18:29:30+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/6a10a4d6a3004b39e0bbcff530f97c95cad5127d"
+  },
+  {
+    "sha": "4382288aeba14c58d8eab138fba39aeb5edcdbf6",
+    "message": "feat(k9s): add completion plugin for `k9s` (#12691)\n\nCo-authored-by: Marc Cornellà <marc@mcornella.com>",
+    "author": "shubhamrajvanshi",
+    "committer": "web-flow",
+    "date": "2024-10-08T18:25:20+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/4382288aeba14c58d8eab138fba39aeb5edcdbf6"
+  },
+  {
+    "sha": "29b81a38a4f1748830bb218363799022976562ac",
+    "message": "chore: assign owner for terraform and k8s-related plugins",
+    "author": "mcornella",
+    "committer": "mcornella",
+    "date": "2024-10-08T17:58:10+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/29b81a38a4f1748830bb218363799022976562ac"
+  },
+  {
+    "sha": "767c927a6dd2853439696a0ca229c5d78be249a1",
+    "message": "fix(cli): add plugins with indentation in `omz plugin enable`",
+    "author": "mcornella",
+    "committer": "mcornella",
+    "date": "2024-10-08T17:32:04+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/767c927a6dd2853439696a0ca229c5d78be249a1"
+  },
+  {
+    "sha": "d59f2fac36ac7d83d33c0054b1de33cce54e3210",
+    "message": "feat(uv): add `uv` plugin (#12702)\n\nThe uv plugin adds shell completions and many useful aliases.",
+    "author": "sebastian-correa",
+    "committer": "web-flow",
+    "date": "2024-10-07T19:50:56+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/d59f2fac36ac7d83d33c0054b1de33cce54e3210"
+  },
+  {
+    "sha": "62cf1201b031399e7251abeee859e895ee825a48",
+    "message": "feat(terraform): add `destroy -auto-approve` alias (#12704)",
+    "author": "So4resAlex",
+    "committer": "web-flow",
+    "date": "2024-10-03T12:34:30+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/62cf1201b031399e7251abeee859e895ee825a48"
+  },
+  {
+    "sha": "0c8ce9d6adf9982c2f024c42f13b9781fd9846f0",
+    "message": "fix(theme-chooser): use `env` in shebang (#12720)",
+    "author": "matifali",
+    "committer": "web-flow",
+    "date": "2024-10-03T08:47:33+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/0c8ce9d6adf9982c2f024c42f13b9781fd9846f0"
+  },
+  {
+    "sha": "7ce26a810d79fa65abdb6a9b47b64bed59f1eefc",
+    "message": "feat(opentofu): add `destroy -auto-approve` alias (#12719)",
+    "author": "za",
+    "committer": "web-flow",
+    "date": "2024-10-03T08:42:18+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/7ce26a810d79fa65abdb6a9b47b64bed59f1eefc"
+  },
+  {
+    "sha": "00b9b623858874c8b34c6f8dd72370e6ffa95dfc",
+    "message": "refactor(bzr): simplify and improve code (#12716)",
+    "author": "qxrein",
+    "committer": "web-flow",
+    "date": "2024-10-02T13:30:32+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/00b9b623858874c8b34c6f8dd72370e6ffa95dfc"
+  },
+  {
+    "sha": "dae5a4115917e2b9c65d9166c5d64df693f70dd4",
+    "message": "feat(opentofu): add `apply -auto-approve` alias (#12714)",
+    "author": "za",
+    "committer": "web-flow",
+    "date": "2024-10-02T08:49:31+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/dae5a4115917e2b9c65d9166c5d64df693f70dd4"
+  },
+  {
+    "sha": "f4423ebd09fbc7670815c3c20cc86c81b7319e5f",
+    "message": "feat(cli): style plugin README in `omz plugin info`",
+    "author": "mcornella",
+    "committer": "mcornella",
+    "date": "2024-09-26T11:12:53+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/f4423ebd09fbc7670815c3c20cc86c81b7319e5f"
+  },
+  {
+    "sha": "ec3cb127b2803712a1c19127f6a7382748675fcb",
+    "message": "fix(fastfile): use idiomatic expressions (#12708)",
+    "author": "gsspdev",
+    "committer": "web-flow",
+    "date": "2024-10-01T07:18:46+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/ec3cb127b2803712a1c19127f6a7382748675fcb"
+  },
+  {
+    "sha": "a72a26406ad3aa9a47c3f5227291bad23494bed0",
+    "message": "feat(chezmoi): add completion plugin (#12696)",
+    "author": "aschaber1",
+    "committer": "web-flow",
+    "date": "2024-09-27T11:58:56+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/a72a26406ad3aa9a47c3f5227291bad23494bed0"
+  },
+  {
+    "sha": "2a2f8ecb67674538b4b267f0796673f779f0ae5d",
+    "message": "fix(ssh-agent): use termux prefix for tmp (#12695)",
+    "author": null,
+    "committer": "web-flow",
+    "date": "2024-09-27T09:40:15+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/2a2f8ecb67674538b4b267f0796673f779f0ae5d"
+  },
+  {
+    "sha": "c1679a12f819f99dd5c6ca801e013e3be597d1a9",
+    "message": "feat(systemadmin): add `ping6` alias with count limit (#12697)",
+    "author": "aschaber1",
+    "committer": "web-flow",
+    "date": "2024-09-27T09:39:09+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/c1679a12f819f99dd5c6ca801e013e3be597d1a9"
+  },
+  {
+    "sha": "9114853500ea66cff7c803b0e951754833946f3d",
+    "message": "fix(aussiegeek): quote color sequences",
+    "author": "mcornella",
+    "committer": "mcornella",
+    "date": "2024-09-24T16:18:17+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/9114853500ea66cff7c803b0e951754833946f3d"
+  },
+  {
+    "sha": "367e9381dfae65e020cb5c439818e04ae1dd9423",
+    "message": "chore(git): fix typo",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2024-09-23T15:32:44+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/367e9381dfae65e020cb5c439818e04ae1dd9423"
+  },
+  {
+    "sha": "f11cc8fea190eb9a1638dc67877436d0b8475ff5",
+    "message": "chore(deps): bump idna in /.github/workflows/dependencies (#12688)\n\nBumps [idna](https://github.com/kjd/idna) from 3.9 to 3.10.\n- [Release notes](https://github.com/kjd/idna/releases)\n- [Changelog](https://github.com/kjd/idna/blob/master/HISTORY.rst)\n- [Commits](https://github.com/kjd/idna/compare/v3.9...v3.10)\n\n---\nupdated-dependencies:\n- dependency-name: idna\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2024-09-22T14:20:33+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/f11cc8fea190eb9a1638dc67877436d0b8475ff5"
+  },
+  {
+    "sha": "1514145a09140425b914e9cd98fc1d638a8c4003",
+    "message": "feat(nvm): add `_omz_nvm_load` function",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2024-09-19T09:44:51+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/1514145a09140425b914e9cd98fc1d638a8c4003"
+  },
+  {
+    "sha": "99e2c31484bba519925a65b442d0516fc6e01c94",
+    "message": "feat(git): add `git_previous_branch` function\n\nCloses #12538",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2024-09-18T19:05:45+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/99e2c31484bba519925a65b442d0516fc6e01c94"
+  },
+  {
+    "sha": "e52598a5cc3c73fa907f83c84f4270fdaee9c930",
+    "message": "feat(web-search): add `reddit` (#12664)",
+    "author": "FraCata00",
+    "committer": "web-flow",
+    "date": "2024-09-18T18:43:52+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/e52598a5cc3c73fa907f83c84f4270fdaee9c930"
+  },
+  {
+    "sha": "d91944d47e6f4163da16e6fa71a41e35e2af191e",
+    "message": "feat(gnzh): add virtualenv prompt (#12666)",
+    "author": "rakeshgm",
+    "committer": "web-flow",
+    "date": "2024-09-18T18:42:18+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/d91944d47e6f4163da16e6fa71a41e35e2af191e"
+  },
+  {
+    "sha": "865291cb7af2fef7e67128fd4294f3ffa9b08c3d",
+    "message": "feat (terraform): add `apply -auto-approve` alias (#12658)\n\nCloses #12591",
+    "author": "tusharmohod",
+    "committer": "web-flow",
+    "date": "2024-09-18T18:40:54+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/865291cb7af2fef7e67128fd4294f3ffa9b08c3d"
+  },
+  {
+    "sha": "9bcafe1c27f62f224c095cd2479763280336090b",
+    "message": "feat(functions): add `takezip` (#12670)",
+    "author": "eriktdesign",
+    "committer": "web-flow",
+    "date": "2024-09-18T18:26:38+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/9bcafe1c27f62f224c095cd2479763280336090b"
+  },
+  {
+    "sha": "3151c9c1a330cdea66dd7d1a24810fe805298711",
+    "message": "fix(git): re-add accidentally removed `gcn` (#12681)",
+    "author": "justerror",
+    "committer": "web-flow",
+    "date": "2024-09-18T10:58:00+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/3151c9c1a330cdea66dd7d1a24810fe805298711"
+  },
+  {
+    "sha": "ac325a7caba6630538c39e1c0ffa192d866cdcff",
+    "message": "feat(bgnotify): add config to pass extra args (#12679)",
+    "author": "Cryolitia",
+    "committer": "web-flow",
+    "date": "2024-09-15T21:20:59+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/ac325a7caba6630538c39e1c0ffa192d866cdcff"
+  },
+  {
+    "sha": "ec7d01faf837f17ccdc91249d0e63117ad0585af",
+    "message": "chore(deps): bump urllib3 in /.github/workflows/dependencies (#12677)\n\nBumps [urllib3](https://github.com/urllib3/urllib3) from 2.2.2 to 2.2.3.\n- [Release notes](https://github.com/urllib3/urllib3/releases)\n- [Changelog](https://github.com/urllib3/urllib3/blob/main/CHANGES.rst)\n- [Commits](https://github.com/urllib3/urllib3/compare/2.2.2...2.2.3)\n\n---\nupdated-dependencies:\n- dependency-name: urllib3\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2024-09-15T17:36:24+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/ec7d01faf837f17ccdc91249d0e63117ad0585af"
+  },
+  {
+    "sha": "8c13f021bf3f0315f516f73c8f2555bd7a4313d1",
+    "message": "chore(deps): bump idna in /.github/workflows/dependencies (#12678)\n\nBumps [idna](https://github.com/kjd/idna) from 3.8 to 3.9.\n- [Release notes](https://github.com/kjd/idna/releases)\n- [Changelog](https://github.com/kjd/idna/blob/master/HISTORY.rst)\n- [Commits](https://github.com/kjd/idna/compare/v3.8...v3.9)\n\n---\nupdated-dependencies:\n- dependency-name: idna\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2024-09-15T17:36:08+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/8c13f021bf3f0315f516f73c8f2555bd7a4313d1"
+  },
+  {
+    "sha": "e3e80b98b575ab75b9c7d182184faffc0b51c5f9",
+    "message": "chore(jsontools): change link to NDJSON spec (#12671)\n\nFixes #12671",
+    "author": "mcornella",
+    "committer": "mcornella",
+    "date": "2024-09-15T13:14:38+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/e3e80b98b575ab75b9c7d182184faffc0b51c5f9"
+  },
+  {
+    "sha": "a84bc2dadd9c0925c2f88e66a1796746e63fa427",
+    "message": "fix(python)!: remove harmful `ipython` alias (#12676)\n\nBREAKING CHANGE: the `ipython` alias was incorrectly trying to manually call\nipython from the installed module in the virtual environment, when actually\na command already exists when loading the virtual environment. This change\nremoves the unnecessary alias and allows calling the right command.\n\nFixes #12676",
+    "author": "mcornella",
+    "committer": "mcornella",
+    "date": "2024-09-15T13:06:47+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/a84bc2dadd9c0925c2f88e66a1796746e63fa427"
+  },
+  {
+    "sha": "33ac2ee30f92183565b30ef2ed847870d0b9b052",
+    "message": "fix(git): update prefix map for modified files (#12674)",
+    "author": "saravanaj",
+    "committer": "web-flow",
+    "date": "2024-09-15T06:17:43+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/33ac2ee30f92183565b30ef2ed847870d0b9b052"
+  },
+  {
+    "sha": "f709cd45484ff7a451414fcd53bca8529323512d",
+    "message": "feat(wd): update to 7054de2b (#12675)\n\nCo-authored-by: ohmyzsh[bot] <54982679+ohmyzsh[bot]@users.noreply.github.com>",
+    "author": "ohmyzsh[bot]",
+    "committer": "web-flow",
+    "date": "2024-09-15T06:16:50+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/f709cd45484ff7a451414fcd53bca8529323512d"
+  },
+  {
+    "sha": "f6cd6a776993b584f4abbdd204c6e4011b7d2f93",
+    "message": "feat(web-search): add chatgpt (#12660)",
+    "author": "heytulsiprasad",
+    "committer": "web-flow",
+    "date": "2024-09-10T13:23:37+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/f6cd6a776993b584f4abbdd204c6e4011b7d2f93"
+  },
+  {
+    "sha": "2abecedf67f47f0b39ee31b38705630eaa8dc21f",
+    "message": "feat(ssh-agent): support `id_ed25519_sk` (#12663)",
+    "author": "snaggen",
+    "committer": "web-flow",
+    "date": "2024-09-10T09:32:18+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/2abecedf67f47f0b39ee31b38705630eaa8dc21f"
+  },
+  {
+    "sha": "80fa5e137672a529f65a05e396b40f0d133b2432",
+    "message": "fix(1password): copy password properly in `opswd`\n\nCloses #12635",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2024-09-05T18:20:45+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/80fa5e137672a529f65a05e396b40f0d133b2432"
+  },
+  {
+    "sha": "95579e3ca181036af31c0c9039fe3edc65c231b4",
+    "message": "feat(1password): make completion loading async",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2024-09-05T18:20:06+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/95579e3ca181036af31c0c9039fe3edc65c231b4"
+  },
+  {
+    "sha": "bc42097900e296a20f979b4ab836d4fd07670778",
+    "message": "feat(kubectl): show labels in aliases `kgpsl` (get pod) and `kgnosl` (get node) (#12612)\n\nCo-authored-by: Marc Cornellà <marc@mcornella.com>",
+    "author": "PixiBixi",
+    "committer": "web-flow",
+    "date": "2024-09-05T17:57:11+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/bc42097900e296a20f979b4ab836d4fd07670778"
+  },
+  {
+    "sha": "e6380085f3bc917d913e2d9ddf79a03a09ad95fc",
+    "message": "feat(terraform): add `fmt -recursive` alias (#12637)",
+    "author": "michael-follmann",
+    "committer": "web-flow",
+    "date": "2024-09-05T17:52:39+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/e6380085f3bc917d913e2d9ddf79a03a09ad95fc"
+  },
+  {
+    "sha": "2acfe1aa0e0c6a9c316fbec508f43dcf9f292ce3",
+    "message": "feat(localstack): add plugin (#12595)",
+    "author": "eduardovilke",
+    "committer": "web-flow",
+    "date": "2024-09-05T17:40:19+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/2acfe1aa0e0c6a9c316fbec508f43dcf9f292ce3"
+  },
+  {
+    "sha": "e50dd3417c8b9e072593b6c14473e1360bd88b02",
+    "message": "feat(extract): add support for `.crx` (Chrome extension format) (#12652)",
+    "author": "mcornella",
+    "committer": "web-flow",
+    "date": "2024-09-05T10:07:18+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/e50dd3417c8b9e072593b6c14473e1360bd88b02"
+  },
+  {
+    "sha": "ab3d42a34cd0600b723de0accc248632f2dcf4e3",
+    "message": "Revert \"fix(awesomepanda): new line wrap\" (#12651)\n\nThis reverts commit 80c114cb3a64044ea50b623f96a35bc022db5e8d.",
+    "author": "mcornella",
+    "committer": "web-flow",
+    "date": "2024-09-03T21:35:22+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/ab3d42a34cd0600b723de0accc248632f2dcf4e3"
+  },
+  {
+    "sha": "b8c69d265257fae88fe504ea43cbcf2728bc1308",
+    "message": "chore(deps): bump certifi in /.github/workflows/dependencies (#12646)\n\nBumps [certifi](https://github.com/certifi/python-certifi) from 2024.7.4 to 2024.8.30.\n- [Commits](https://github.com/certifi/python-certifi/compare/2024.07.04...2024.08.30)\n\n---\nupdated-dependencies:\n- dependency-name: certifi\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2024-09-01T19:02:04+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/b8c69d265257fae88fe504ea43cbcf2728bc1308"
+  },
+  {
+    "sha": "d78275fdbb876cee9c55f5c2731b8c1fac7be6d2",
+    "message": "chore: fix typos (#12647)",
+    "author": "Sajjon",
+    "committer": "web-flow",
+    "date": "2024-09-01T19:01:27+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/d78275fdbb876cee9c55f5c2731b8c1fac7be6d2"
+  },
+  {
+    "sha": "c68ff8aeedc2b779ae42d745457ecd443e22e212",
+    "message": "feat(extract): add support for .vsix files (VS Code extension) (#12643)",
+    "author": "mcornella",
+    "committer": "web-flow",
+    "date": "2024-08-30T12:30:57+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/c68ff8aeedc2b779ae42d745457ecd443e22e212"
+  },
+  {
+    "sha": "ea8068aa3eeecc785249f2e83289e8a9294b9d6b",
+    "message": "fix(tailscale): make completion loading async",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2024-08-29T10:19:19+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/ea8068aa3eeecc785249f2e83289e8a9294b9d6b"
+  },
+  {
+    "sha": "e2ba73af6342fed58c1b26391f105a447110d520",
+    "message": "feat(tailscale): new tailscale plugin (#12523)",
+    "author": "lukeab",
+    "committer": "web-flow",
+    "date": "2024-08-28T22:01:36+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/e2ba73af6342fed58c1b26391f105a447110d520"
+  },
+  {
+    "sha": "c80050d6f538d6d8d8942068ea9bf1d4de2b14e8",
+    "message": "fix(scd): avoid hardcoded binary path (#12641)\n\nCo-authored-by: Carlo Sala <carlosalag@protonmail.com>",
+    "author": "bjsowa",
+    "committer": "web-flow",
+    "date": "2024-08-28T12:27:50+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/c80050d6f538d6d8d8942068ea9bf1d4de2b14e8"
+  },
+  {
+    "sha": "a3dfe290363c5f0ac6add41a1126d7c842a4d7c4",
+    "message": "feat(nvm): add `pnpx` as lazy cmd",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2024-08-28T08:34:25+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/a3dfe290363c5f0ac6add41a1126d7c842a4d7c4"
+  },
+  {
+    "sha": "efe21261d031b4836f64112a899706322acd26b0",
+    "message": "fix(grep): remove duplicate options (#12639)",
+    "author": "robertoaceves",
+    "committer": "web-flow",
+    "date": "2024-08-27T06:13:47+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/efe21261d031b4836f64112a899706322acd26b0"
+  },
+  {
+    "sha": "f622e6a6367b5142c868f554fda968982226e5df",
+    "message": "chore(deps): bump idna from 3.7 to 3.8 in /.github/workflows/dependencies (#12638)\n\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2024-08-25T15:15:23+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/f622e6a6367b5142c868f554fda968982226e5df"
+  },
+  {
+    "sha": "ebb479e5e2395d26fc368c9b9d534e935a292740",
+    "message": "feat(mix): add mix plugin test.watch (#10963)",
+    "author": "MMore",
+    "committer": "web-flow",
+    "date": "2024-08-21T15:50:42+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/ebb479e5e2395d26fc368c9b9d534e935a292740"
+  },
+  {
+    "sha": "c10a99406a779606fe32eb9b824c90a91f95c842",
+    "message": "chore: typo",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2024-08-20T14:34:08+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/c10a99406a779606fe32eb9b824c90a91f95c842"
+  },
+  {
+    "sha": "2056aeeeaddd977eb205619c6f236b94dac896be",
+    "message": "Revert \"feat(git)!: ask for confirmation in `gpf` alias (#10169)\"\n\nThis reverts commit c13795d4c40fe075ec8b4450bb78b65ecf8108b2.",
+    "author": "mcornella",
+    "committer": "mcornella",
+    "date": "2024-08-18T09:22:30+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/2056aeeeaddd977eb205619c6f236b94dac896be"
+  },
+  {
+    "sha": "b0204f78394d84771436a7717aafee6cad140319",
+    "message": "feat(git): add `gmff`, `gprum(i)`, `grbum` aliases to work with `upstream` remotes (#11428)",
+    "author": "whisperity",
+    "committer": "web-flow",
+    "date": "2024-08-15T15:53:03+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/b0204f78394d84771436a7717aafee6cad140319"
+  },
+  {
+    "sha": "f30df6c855d1df077adc6b226219629312015ec6",
+    "message": "docs: document disclaimer about theme appearance",
+    "author": "mcornella",
+    "committer": "mcornella",
+    "date": "2024-08-15T15:04:50+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/f30df6c855d1df077adc6b226219629312015ec6"
+  },
+  {
+    "sha": "c13795d4c40fe075ec8b4450bb78b65ecf8108b2",
+    "message": "feat(git)!: ask for confirmation in `gpf` alias (#10169)\n\n- Rename `git push --force-with-lease ...` to `gpff`\r\n- Add a y/n confirmation prompt to `gpf` before running `git push --force-with-lease ...`\r\n\r\nBREAKING CHANGE: this change adds a confirmation prompt to the `gpf` alias before\r\nrunning the potentially destructive `git push --force-with-lease` command. If you\r\nwant to force-run the command without having to confirm it, run `gpff`.",
+    "author": "mcornella",
+    "committer": "web-flow",
+    "date": "2024-08-15T14:48:03+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/c13795d4c40fe075ec8b4450bb78b65ecf8108b2"
+  },
+  {
+    "sha": "d26c4a276610445670fb71d415804625cebd7ccd",
+    "message": "chore(tmux): add link to iTerm2 integration docs",
+    "author": "mcornella",
+    "committer": "mcornella",
+    "date": "2024-08-15T14:26:46+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/d26c4a276610445670fb71d415804625cebd7ccd"
+  },
+  {
+    "sha": "9ba6daa1b5d0b60c89525d679eb30fe3ed9947de",
+    "message": "feat(conda): add `conda` aliases plugin\n\nCloses #7318\nClosed #9691\n\nCo-authored-by: garywei944 <33930674+garywei944@users.noreply.github.com>\nCo-authored-by: Marc Cornellà <marc@mcornella.com>",
+    "author": "sbmueller",
+    "committer": "mcornella",
+    "date": "2018-10-21T11:00:03+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/9ba6daa1b5d0b60c89525d679eb30fe3ed9947de"
+  },
+  {
+    "sha": "d6f84f3e7d2515cee8ba776d05ee2009ffd471d7",
+    "message": "fix(catimg): add support to `magick` binary (#12608)\n\nCo-authored-by: Carlo Sala <carlosalag@protonmail.com>",
+    "author": "maxutka99",
+    "committer": "web-flow",
+    "date": "2024-08-12T09:46:16+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/d6f84f3e7d2515cee8ba776d05ee2009ffd471d7"
+  },
+  {
+    "sha": "47767bd03cae60bc4b3d8ab4ba8e6b6c78bc17ed",
+    "message": "fix(colorize): support args when input is stdin (#11038)\n\nCo-authored-by: August Feng <au.fengster@gmail.com>",
+    "author": "augustfengd",
+    "committer": "web-flow",
+    "date": "2024-08-11T18:01:39+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/47767bd03cae60bc4b3d8ab4ba8e6b6c78bc17ed"
+  },
+  {
+    "sha": "f1764f8a569a84264ad5a6182721f6ae3bba835d",
+    "message": "chore(deps): bump pyyaml from 6.0.1 to 6.0.2 in /.github/workflows/dependencies (#12610)\n\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2024-08-11T17:51:32+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/f1764f8a569a84264ad5a6182721f6ae3bba835d"
+  },
+  {
+    "sha": "efafef8495f030501e0df59ccb76a598bbce3ae1",
+    "message": "docs: improve several plugin READMEs and add one for `ssh` plugin",
+    "author": "mcornella",
+    "committer": "mcornella",
+    "date": "2024-08-09T07:44:46+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/efafef8495f030501e0df59ccb76a598bbce3ae1"
+  },
+  {
+    "sha": "fccaaf2fc60149baab966acaeae35f55325e6f98",
+    "message": "fix(heroku-alias): fix loading `heroku-alias` plugin and rework docs",
+    "author": "mcornella",
+    "committer": "mcornella",
+    "date": "2024-08-08T18:43:20+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/fccaaf2fc60149baab966acaeae35f55325e6f98"
+  },
+  {
+    "sha": "ff62d39f023fbe2872078ce82ea9704b1bf09ea6",
+    "message": "refactor(docker-machine)!: remove plugin for unsupported Docker Machine\n\nBREAKING CHANGE: the `docker-machine` plugin is removed as it was deprecated\nand unsupported years ago. Use Docker Desktop instead.",
+    "author": "mcornella",
+    "committer": "mcornella",
+    "date": "2024-08-08T18:41:36+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/ff62d39f023fbe2872078ce82ea9704b1bf09ea6"
+  },
+  {
+    "sha": "f91dd252838ceceaa54da95ff6d335e07d335e3f",
+    "message": "refactor(vault)!: remove deprecated `vault` plugin in favor of official completion\n\nBREAKING CHANGE: the `vault` plugin added completion for the `vault` CLI. Since a while\nback there is already official completion. This change removes the deprecated plugin.",
+    "author": "mcornella",
+    "committer": "mcornella",
+    "date": "2024-08-08T18:40:13+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/f91dd252838ceceaa54da95ff6d335e07d335e3f"
+  },
+  {
+    "sha": "0ffcc3b68a1196e9164ff42fac8a5fdd4804abd0",
+    "message": "style(toolbox): use oneliner to extract and quote container name",
+    "author": "mcornella",
+    "committer": "mcornella",
+    "date": "2024-08-04T16:59:42+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/0ffcc3b68a1196e9164ff42fac8a5fdd4804abd0"
+  },
+  {
+    "sha": "e83c10e0a0737921b0ed26ce1ad64f366a6200b0",
+    "message": "chore(brew): duplicated alias (#12596)",
+    "author": "pheiduck",
+    "committer": "web-flow",
+    "date": "2024-08-04T10:58:43+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/e83c10e0a0737921b0ed26ce1ad64f366a6200b0"
+  },
+  {
+    "sha": "3b5f018f7025a347e4888408b566caeaef2fabd7",
+    "message": "fix(toolbox): avoid prompt injection",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2024-08-02T15:00:55+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/3b5f018f7025a347e4888408b566caeaef2fabd7"
+  },
+  {
+    "sha": "2cb403e89f618548b340181b5690639768305aad",
+    "message": "feat(toolbox): add function to show toolbox name (#12594)\n\nCo-authored-by: Carlo Sala <carlosalag@protonmail.com>",
+    "author": "SpeakinTelnet",
+    "committer": "web-flow",
+    "date": "2024-08-02T14:37:00+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/2cb403e89f618548b340181b5690639768305aad"
+  },
+  {
+    "sha": "0f752036988f7acc25c3ac87e1f6e268bb15e742",
+    "message": "feat(docker): add image prune alias (#12520)\n\nCo-authored-by: Carlo Sala <carlosalag@protonmail.com>",
+    "author": "alvincrespo",
+    "committer": "web-flow",
+    "date": "2024-08-01T18:35:49+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/0f752036988f7acc25c3ac87e1f6e268bb15e742"
+  },
+  {
+    "sha": "432596e9918dd0fea65af8c1788a54130a4fca6e",
+    "message": "feat(arduino-cli): add completion plugin (#12522)",
+    "author": "alessio-perugini",
+    "committer": "web-flow",
+    "date": "2024-08-01T18:30:25+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/432596e9918dd0fea65af8c1788a54130a4fca6e"
+  },
+  {
+    "sha": "5c532a85cf7c4f1d5bf6b9fd35e964b4545c8de3",
+    "message": "fix(pyenv)!: do not load if a virtualenv is present\n\nBREAKING CHANGE: `pyenv` will not be loaded at startup anymore if a\nvirtual env if found to avoid overwriting the expected python version.\n\nCloses #12589",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2024-08-01T18:07:55+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/5c532a85cf7c4f1d5bf6b9fd35e964b4545c8de3"
+  },
+  {
+    "sha": "2527959e79432bb28269840e5b8b81ef3acf187a",
+    "message": "fix(vi-mode): don't overwrite settings\n\nCloses #11673",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2024-08-01T17:55:05+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/2527959e79432bb28269840e5b8b81ef3acf187a"
+  },
+  {
+    "sha": "bc337e9a9e45d35d58d11c7ac2429ffc19cfbdd6",
+    "message": "docs(brew): remove reference to bubc (#12592)",
+    "author": "13steinj",
+    "committer": "web-flow",
+    "date": "2024-08-01T15:17:57+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/bc337e9a9e45d35d58d11c7ac2429ffc19cfbdd6"
+  },
+  {
+    "sha": "22bda7799b1e1500a701e1a55a189c77119e9e5f",
+    "message": "fix(kubectx): fix display of k8s contexts without double quotes (#12534)\n\nBREAKING CHANGE: the `kubectx` plugin now properly displays contexts from the\nkubectx_mapping array, without using double quotes. Please refer to the plugin\nREADME to see how to use it properly.\n\nCloses #12534\n\nCo-authored-by: Ken Kelly <ken@kenhkelly.us>",
+    "author": "mcornella",
+    "committer": "mcornella",
+    "date": "2024-08-01T08:00:58+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/22bda7799b1e1500a701e1a55a189c77119e9e5f"
+  },
+  {
+    "sha": "44ea99e7b9536a94da60397a2b0fc1a0c8457f96",
+    "message": "feat(git): fetch tags in `gfa` alias (#12558)",
+    "author": "jonas-grgt",
+    "committer": "web-flow",
+    "date": "2024-08-01T07:01:34+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/44ea99e7b9536a94da60397a2b0fc1a0c8457f96"
+  },
+  {
+    "sha": "d525e80355597d752f941edfe0415b3ae881a774",
+    "message": "chore: fix ordering of sections in README",
+    "author": "mcornella",
+    "committer": "web-flow",
+    "date": "2024-07-30T21:21:42+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/d525e80355597d752f941edfe0415b3ae881a774"
+  },
+  {
+    "sha": "01a955657408c8396fc947075a912ee868d5e2a7",
+    "message": "chore: use `uname` in ARCHFLAGS in .zshrc template (#12563)",
+    "author": "0x07CB",
+    "committer": "web-flow",
+    "date": "2024-07-28T09:06:44+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/01a955657408c8396fc947075a912ee868d5e2a7"
+  },
+  {
+    "sha": "0a9a80a524ca277ed6573e233204806f800a9292",
+    "message": "fix(brew): rename `bc` alias to `bcn` to avoid conflict with command (#12582)\n\nFixes #12582",
+    "author": "mcornella",
+    "committer": "mcornella",
+    "date": "2024-07-27T14:44:20+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/0a9a80a524ca277ed6573e233204806f800a9292"
+  },
+  {
+    "sha": "06ced8274de7c2edd19cd5be4642bb0ec0772437",
+    "message": "feat(dircycle): add bindings to go up or down in hierarchy (#12291)\n\nCo-authored-by: Marc Cornellà <marc@mcornella.com>",
+    "author": "kayhangultekin",
+    "committer": "web-flow",
+    "date": "2024-07-27T14:38:11+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/06ced8274de7c2edd19cd5be4642bb0ec0772437"
+  },
+  {
+    "sha": "f70e6916a1c9aca77e7bd1b976a3f6100752f0a5",
+    "message": "fix(lib): turn off `rematchpcre` option in `omz_urlencode` (#12388)\n\nFixes #12388",
+    "author": "mcornella",
+    "committer": "mcornella",
+    "date": "2024-07-27T12:28:24+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/f70e6916a1c9aca77e7bd1b976a3f6100752f0a5"
+  },
+  {
+    "sha": "5e957cdc1653dbdc15d48ef316917d80778da4e8",
+    "message": "chore: clarify order of preference for reporting vulnerabilities",
+    "author": "mcornella",
+    "committer": "mcornella",
+    "date": "2024-07-24T17:47:18+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/5e957cdc1653dbdc15d48ef316917d80778da4e8"
+  },
+  {
+    "sha": "7303385b1fc7030bef90589c32120f90eb57c3e1",
+    "message": "fix(safe-paste): properly test Zsh version number (#12565)",
+    "author": "adamhotep",
+    "committer": "web-flow",
+    "date": "2024-07-24T12:36:08+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/7303385b1fc7030bef90589c32120f90eb57c3e1"
+  },
+  {
+    "sha": "64c2c049aaa7b33673b4d15a69b02ec87b8dd9b8",
+    "message": "feat(brew): add `brew autoremove` alias (#12574)\n\nCloses #12574",
+    "author": "pheiduck",
+    "committer": "mcornella",
+    "date": "2024-07-22T21:21:02+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/64c2c049aaa7b33673b4d15a69b02ec87b8dd9b8"
+  },
+  {
+    "sha": "9a0e4f0acabbe3562e0ff1a33c4ac0064f3d196c",
+    "message": "feat(brew): add `brew install` alias (#10660)\n\nCloses #10660",
+    "author": "martinbeentjes",
+    "committer": "mcornella",
+    "date": "2022-02-07T08:26:12+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/9a0e4f0acabbe3562e0ff1a33c4ac0064f3d196c"
+  },
+  {
+    "sha": "8b6f0b1dfbe2634c5b35f8c03f88edf2fdf20b36",
+    "message": "feat(brew): add aliases for `brew services` (#10215)\n\nCloses #10215\n\nCo-authored-by: Marc Cornellà <marc@mcornella.com>",
+    "author": "tinogomes",
+    "committer": "mcornella",
+    "date": "2021-09-24T20:12:45+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/8b6f0b1dfbe2634c5b35f8c03f88edf2fdf20b36"
+  },
+  {
+    "sha": "944203aee3705c94dd6e0fa3469ed33009b1891e",
+    "message": "feat(brew): add aliases for cask and other commands (#8882)\n\nFixes #8871\n\nCo-authored-by: Marc Cornellà <marc@mcornella.com>",
+    "author": "aleagnelli",
+    "committer": "mcornella",
+    "date": "2020-05-04T13:46:27+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/944203aee3705c94dd6e0fa3469ed33009b1891e"
+  },
+  {
+    "sha": "51d71e650c369a5c3805a629c1efd314b5628921",
+    "message": "feat(brew)!: add `brew upgrade` alias (#7536)\n\nBREAKING CHANGE: the `bubc` alias has been removed, as `brew cleanup`\nis performed automatically. Instead, the `bup` alias is added to just\nrun `brew upgrade`.\n\nSee https://brew.sh/2019/02/02/homebrew-2.0.0\n\nCloses #7536",
+    "author": "katrinleinweber",
+    "committer": "mcornella",
+    "date": "2019-12-29T16:53:50+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/51d71e650c369a5c3805a629c1efd314b5628921"
+  },
+  {
+    "sha": "27ca0c915b4a6b29282502b2b36c7ffb4c56e32b",
+    "message": "chore(dependabot): remove automatic labels",
+    "author": "mcornella",
+    "committer": "mcornella",
+    "date": "2024-07-23T17:55:14+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/27ca0c915b4a6b29282502b2b36c7ffb4c56e32b"
+  },
+  {
+    "sha": "c7c11e110a738bbd34dc022fabe73f47c0f42b78",
+    "message": "refactor(fd): remove `fd` completion plugin (#12576)\n\nBREAKING CHANGE: the `fd` plugin has been removed, as it only shipped its\ncompletion, which is now already included in all the usual package managers.",
+    "author": "mcornella",
+    "committer": "mcornella",
+    "date": "2024-07-23T14:41:50+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/c7c11e110a738bbd34dc022fabe73f47c0f42b78"
+  },
+  {
+    "sha": "09a3eb69bbd16198fc4eb4f89b216f232ba15460",
+    "message": "refactor(ripgrep): remove `ripgrep` completion plugin (#12576)\n\nBREAKING CHANGE: the `ripgrep` plugin has been removed, as it only shipped its\ncompletion, which is now already included in all the usual package managers.",
+    "author": "mcornella",
+    "committer": "mcornella",
+    "date": "2024-07-23T14:40:42+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/09a3eb69bbd16198fc4eb4f89b216f232ba15460"
+  },
+  {
+    "sha": "18b86f2b72a9386739fac09b159369fa76e909ed",
+    "message": "refactor(ag): remove `ag` completion plugin (#12576)\n\nBREAKING CHANGE: the `ag` \"The Silver Searcher\" plugin has been removed, as it\nonly shipped its completion, which is now already included in all the usual\npackage managers.",
+    "author": "mcornella",
+    "committer": "mcornella",
+    "date": "2024-07-23T14:38:01+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/18b86f2b72a9386739fac09b159369fa76e909ed"
+  },
+  {
+    "sha": "3476148b19dc0771ec8df75fc29c3364bc90d013",
+    "message": "chore(dependencies): sort dependencies.yml",
+    "author": "mcornella",
+    "committer": "mcornella",
+    "date": "2024-07-23T14:16:19+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/3476148b19dc0771ec8df75fc29c3364bc90d013"
+  },
+  {
+    "sha": "a2bf5c7b99ef1c10d335ed79236dacbb78dd0639",
+    "message": "refactor(gem): favor built-in zsh completion for `gem` (#12576)\n\nCompletion for `gem` was included in zsh 5.5 and newer. This change\nonly uses the Oh My Zsh one if running an older version.\n\nReference: https://github.com/zsh-users/zsh/commit/9881778d48caf842f794d986bc9befebf0fb01c2",
+    "author": "mcornella",
+    "committer": "mcornella",
+    "date": "2024-07-23T13:59:38+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/a2bf5c7b99ef1c10d335ed79236dacbb78dd0639"
+  },
+  {
+    "sha": "25836e227c58f98af3136d0721ae8ee78271e1c5",
+    "message": "refactor(adb): remove outdated completion plugin `adb` (#12576)\n\nBREAKING CHANGE: the `adb` plugin has been removed in favor of the completion\nprovided out-of-the-box by zsh since 4.3.14.\n\nThis commit removes plugin `adb`, which bundles custom completion for the\n`adb` tool for Android. `adb` completion is already supported out of the\nbox in zsh 4.3.14 and older.\n\nReference: https://github.com/zsh-users/zsh/commit/d1a557d008b7fa7881327acbd6decdb50631cc9c",
+    "author": "mcornella",
+    "committer": "mcornella",
+    "date": "2024-07-22T11:08:29+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/25836e227c58f98af3136d0721ae8ee78271e1c5"
+  },
+  {
+    "sha": "8127e5838c24a7fbfaac5b9a02609e033cb3c5e2",
+    "message": "fix(kubectl): fix kubectl completion for `kj`, `kjx` and `ky` aliases (#12566)",
+    "author": "mcornella",
+    "committer": "web-flow",
+    "date": "2024-07-21T08:16:30+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/8127e5838c24a7fbfaac5b9a02609e033cb3c5e2"
+  },
+  {
+    "sha": "b1e3a82bb5a2545b495c667f8bf838c3e6033ce4",
+    "message": "docs(eza): typo in hyperlink variable (#12561)",
+    "author": "kriths",
+    "committer": "web-flow",
+    "date": "2024-07-17T13:51:37+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/b1e3a82bb5a2545b495c667f8bf838c3e6033ce4"
+  },
+  {
+    "sha": "be10a9127731e7c6a9a57f8c8c1789e233117ae9",
+    "message": "feat(bira): add `conda` env information (requires `conda-env` plugin) (#12546)\n\nCloses #10274\nCloses #12546\n\nCo-authored-by: elfisworking <zymustb@126.com>\nSigned-off-by: elfisworking <zymustb@126.com>",
+    "author": null,
+    "committer": "mcornella",
+    "date": "2024-07-08T14:23:29+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/be10a9127731e7c6a9a57f8c8c1789e233117ae9"
+  },
+  {
+    "sha": "3012c257bc2eaf4d330b43a4a16ff9bcf2efb0e5",
+    "message": "refactor(rtx): remove deprecated `rtx` plugin in favor of `mise`",
+    "author": "mcornella",
+    "committer": "mcornella",
+    "date": "2024-07-15T17:04:06+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/3012c257bc2eaf4d330b43a4a16ff9bcf2efb0e5"
+  },
+  {
+    "sha": "6b8f72e528c6bb648dcc8acb7268ac5dadd8edaa",
+    "message": "fix(python): avoid local packages load\n\nCloses #12535",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2024-07-15T17:01:58+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/6b8f72e528c6bb648dcc8acb7268ac5dadd8edaa"
+  },
+  {
+    "sha": "70cfff448d15933882526d3b12411b6a6b16abf0",
+    "message": "feat(conda-env): add plugin for conda prompt display (#10619)\n\nCo-authored-by: Jeonguk Choi <91456421+devj121@users.noreply.github.com>",
+    "author": "cjeonguk",
+    "committer": "web-flow",
+    "date": "2024-07-15T16:56:44+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/70cfff448d15933882526d3b12411b6a6b16abf0"
+  },
+  {
+    "sha": "379e974d2b54bcc7de0f1787a592957031616559",
+    "message": "fix(tmux): do not conflict with `rcExpandParam`\n\nCloses #12506",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2024-07-15T16:45:46+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/379e974d2b54bcc7de0f1787a592957031616559"
+  },
+  {
+    "sha": "4146c6be217fb3c57c60d74263808f85b1591a0a",
+    "message": "fix(docker-compose): fix test for `docker-compose` executable (#12555)",
+    "author": "den-is",
+    "committer": "web-flow",
+    "date": "2024-07-15T16:36:07+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/4146c6be217fb3c57c60d74263808f85b1591a0a"
+  },
+  {
+    "sha": "fd8f72b27614d48ec06421fb80aff2eb10674a69",
+    "message": "feat(opentofu): add plugin for OpenTofu (#12285)\n\n- Adds aliases\r\n- Sets up autocompletion\r\n- Adds promp functions to show workspace and `tofu` version\r\n\r\nCo-authored-by: Marc Cornellà <marc@mcornella.com>",
+    "author": "chenzejun",
+    "committer": "web-flow",
+    "date": "2024-07-13T17:31:32+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/fd8f72b27614d48ec06421fb80aff2eb10674a69"
+  },
+  {
+    "sha": "0b27b15d0b08645bd995e13b8d69fcbe2ef7e8eb",
+    "message": "fix(init): fix subscript flag in 11ca9e2a",
+    "author": "mcornella",
+    "committer": "mcornella",
+    "date": "2024-07-13T16:32:22+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/0b27b15d0b08645bd995e13b8d69fcbe2ef7e8eb"
+  },
+  {
+    "sha": "11ca9e2ac7c70b4682e6b7d1e50a1a1cb7c1a5d9",
+    "message": "fix(init): add cached completions directory only once (#12551)\n\nDouble quotes within the subscript test are interpreted literally, making the\ntest never match. On subsequent runs, the `$ZSH_CACHE_DIR/completions` directory\nis always prepended to `$fpath`, even if it is already there. This commit fixes\nthat.\n\nFixes #12551\n\nCo-authored-by: Adem Simsek <adem@simsek.dev>",
+    "author": "mcornella",
+    "committer": "mcornella",
+    "date": "2024-07-13T16:22:06+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/11ca9e2ac7c70b4682e6b7d1e50a1a1cb7c1a5d9"
+  },
+  {
+    "sha": "fa583cfb87b80e3f7d7577c8b62b7d1385c01337",
+    "message": "refactor(pygmalion): simplify theme logic and prompt sequences (#12550)\n\n* Simplify Pygmalion Theme\r\n\r\nThe Pygmalion theme previously had some logic for counting line length and taking action based on line length. The action was removed in c52441b624c0b1fa075bc6110032bd4e75311909, but the counting still needlessly happens. \r\n\r\nThis commit removes the code to count line length, and simplifies the Pygmalion theme by moving the \"precmd\" into the setup. \r\n\r\nAs a bonus unintended side effect, this makes the Pygmalion theme compatible with the current async prompting logic (i.e. after this change, Pygmalion is no longer affected by https://github.com/ohmyzsh/ohmyzsh/issues/12328)\r\n\r\n* refactor(pygmalion): redo and simplify prompt sequences\r\n\r\nWith this commit we put the minimal needed color resets, i.e. only\r\nwhen we don't control the previous text we need to do a full reset.\r\nOtherwise we can just use %F{} to change only the foreground color.\r\n\r\nCo-authored-by: Marc Cornellà <marc@mcornella.com>",
+    "author": "mnkhouri",
+    "committer": "web-flow",
+    "date": "2024-07-12T16:18:20+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/fa583cfb87b80e3f7d7577c8b62b7d1385c01337"
+  },
+  {
+    "sha": "5b37e218e5275c11cb5fecc61f943e6cea3e64bf",
+    "message": "feat(eza): add hyperlink option (#12545)",
+    "author": "bvolkmer",
+    "committer": "web-flow",
+    "date": "2024-07-08T18:19:15+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/5b37e218e5275c11cb5fecc61f943e6cea3e64bf"
+  },
+  {
+    "sha": "608d62b2a5ee7f3af62dd8f31d47c167bf04547f",
+    "message": "chore(deps): bump certifi in `dependencies` workflow (#12543)\n\nBumps [certifi](https://github.com/certifi/python-certifi) from 2024.6.2 to 2024.7.4.\r\n- [Commits](https://github.com/certifi/python-certifi/compare/2024.06.02...2024.07.04)\r\n\r\n---\r\nupdated-dependencies:\r\n- dependency-name: certifi\r\n  dependency-type: direct:production\r\n...\r\n\r\nSigned-off-by: dependabot[bot] <support@github.com>\r\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2024-07-06T18:51:57+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/608d62b2a5ee7f3af62dd8f31d47c167bf04547f"
+  },
+  {
+    "sha": "057f3ec67e65661d3c01b757ec5cad0a3718453e",
+    "message": "chore: replace all instances of twitter with X\n\nCloses #12536",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2024-07-03T06:51:19+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/057f3ec67e65661d3c01b757ec5cad0a3718453e"
+  },
+  {
+    "sha": "5acaa240d3dde98f2bc2354ad6201e6954254b2c",
+    "message": "feat(battery): support custom AC indicator (#12528)",
+    "author": "ryuujo1573",
+    "committer": "web-flow",
+    "date": "2024-07-02T15:22:58+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/5acaa240d3dde98f2bc2354ad6201e6954254b2c"
+  },
+  {
+    "sha": "bdd9ee3687ffcf2e6ba725a9ab1be62487b8d7e2",
+    "message": "docs(command-not-found): mention gentoo support (#12530)",
+    "author": "BluCobalt",
+    "committer": "web-flow",
+    "date": "2024-07-02T15:21:21+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/bdd9ee3687ffcf2e6ba725a9ab1be62487b8d7e2"
+  },
+  {
+    "sha": "35f1d362c1c3169aaaf3600886382661af1fc647",
+    "message": "docs: rename twitter to X, fix link (#12532)",
+    "author": "kopach",
+    "committer": "web-flow",
+    "date": "2024-07-02T15:15:22+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/35f1d362c1c3169aaaf3600886382661af1fc647"
+  },
+  {
+    "sha": "80ec8cd5295b923bf65671e249115dbff8dd4b30",
+    "message": "fix(bun): set `SHELL` when generating completions (#12533)",
+    "author": "BarbieroDB1",
+    "committer": "web-flow",
+    "date": "2024-07-02T15:14:17+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/80ec8cd5295b923bf65671e249115dbff8dd4b30"
+  },
+  {
+    "sha": "5233759206b447ffbce50847dcb032d7ebc3b31b",
+    "message": "feat(git): add `gclf` alias (#12508)",
+    "author": "ttytm",
+    "committer": "web-flow",
+    "date": "2024-07-02T11:30:39+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/5233759206b447ffbce50847dcb032d7ebc3b31b"
+  },
+  {
+    "sha": "dd4be1b6fb9973d63eba334d8bd92b3da30b3e72",
+    "message": "chore(deps): bump requests from 2.31.0 to 2.32.3 in /.github/workflows/dependencies (#12518)\n\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2024-06-28T09:53:03+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/dd4be1b6fb9973d63eba334d8bd92b3da30b3e72"
+  },
+  {
+    "sha": "a4313db16ab76cfb059d1ca716dae00278672c25",
+    "message": "chore(deps): bump certifi from 2024.2.2 to 2024.6.2 in /.github/workflows/dependencies (#12519)\n\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2024-06-28T09:52:47+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/a4313db16ab76cfb059d1ca716dae00278672c25"
+  },
+  {
+    "sha": "a87e9c715b2d3249681f9cc8f8d9718030674d50",
+    "message": "fix(init): fix definition order for `$ZSH_CUSTOM`\n\nTipped about this in https://github.com/ohmyzsh/ohmyzsh/commit/6754b7e67#commitcomment-143280115",
+    "author": "mcornella",
+    "committer": "mcornella",
+    "date": "2024-06-20T17:51:51+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/a87e9c715b2d3249681f9cc8f8d9718030674d50"
+  },
+  {
+    "sha": "c432ca09932bb0c2f2f7f8862b949b0875615724",
+    "message": "chore(deps): bump `urllib3` to 2.2.2 in `dependencies` workflow (#12516)\n\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2024-06-18T11:40:27+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/c432ca09932bb0c2f2f7f8862b949b0875615724"
+  },
+  {
+    "sha": "f2769acdfa283c663bb1bf2b98890766622e410c",
+    "message": "chore(history): show input in confirmation prompt\n\nFixes https://github.com/ohmyzsh/ohmyzsh/issues/12472#issuecomment-2175868971",
+    "author": "mcornella",
+    "committer": "mcornella",
+    "date": "2024-06-18T11:32:22+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/f2769acdfa283c663bb1bf2b98890766622e410c"
+  },
+  {
+    "sha": "c83ca51b1b2fce89c5eae0b0bc9600ee4df28e08",
+    "message": "fix(history): fix confirmation prompt to allow bypass\n\nSee https://github.com/ohmyzsh/ohmyzsh/issues/12472#issuecomment-2171461005",
+    "author": "mcornella",
+    "committer": "mcornella",
+    "date": "2024-06-18T05:26:38+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/c83ca51b1b2fce89c5eae0b0bc9600ee4df28e08"
+  },
+  {
+    "sha": "373a1fd585a09b680fec0fc3a3c22901d86c0a4d",
+    "message": "fix(essembeh): use async prompt (#12512)",
+    "author": "essembeh",
+    "committer": "web-flow",
+    "date": "2024-06-17T19:38:21+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/373a1fd585a09b680fec0fc3a3c22901d86c0a4d"
+  },
+  {
+    "sha": "7e4ee3a3cd9b8bb287ad334035002b4ce1cd332c",
+    "message": "fix(encode64): use proper encode file flags\n\nFixes #12509",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2024-06-17T18:37:21+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/7e4ee3a3cd9b8bb287ad334035002b4ce1cd332c"
+  },
+  {
+    "sha": "677f5010daf226509cc19d7244a689df82820c82",
+    "message": "feat(wd): update to 498695ff (#12507)\n\nCloses #12489\n\nCo-authored-by: ohmyzsh[bot] <54982679+ohmyzsh[bot]@users.noreply.github.com>",
+    "author": "ohmyzsh[bot]",
+    "committer": "web-flow",
+    "date": "2024-06-16T06:44:44+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/677f5010daf226509cc19d7244a689df82820c82"
+  },
+  {
+    "sha": "6fe78e06291bdf6fc62b805b0171e16a6b71eee1",
+    "message": "chore: better document top-level custom files for aliases (#12504)\n\nSee discussion in https://github.com/ohmyzsh/ohmyzsh/discussions/12504",
+    "author": "mcornella",
+    "committer": "mcornella",
+    "date": "2024-06-15T15:39:32+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/6fe78e06291bdf6fc62b805b0171e16a6b71eee1"
+  },
+  {
+    "sha": "0c9b42a863778d67aee22bbd43f296110fe1f047",
+    "message": "docs(alias-finder): add some examples (#12502)",
+    "author": "timabell",
+    "committer": "web-flow",
+    "date": "2024-06-13T16:08:14+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/0c9b42a863778d67aee22bbd43f296110fe1f047"
+  },
+  {
+    "sha": "8908e6d7207223d876b9a74f0be0f0ebb01b361f",
+    "message": "fix(history): fix logic error in prompt for `history -c` (#12500)\n\nLogic error in `history -c` when prompting for confirmation caused history\nto be deleted when typing anything but explicitly `n`, `N`, or sending `\\n`.\nNew logic prevents deletion by pressing wrong key and only deletes\nhistory when sending `y` or `Y`.\n\nCo-authored-by: Sargates <nicholas.g.glenn@gmail.com>",
+    "author": "Sargates",
+    "committer": "web-flow",
+    "date": "2024-06-13T07:26:17+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/8908e6d7207223d876b9a74f0be0f0ebb01b361f"
+  },
+  {
+    "sha": "6c021fd432aae13ef594342f9b3739ccaca4fcdc",
+    "message": "fix(timer): skip timer after running `clear` (#12370)\n\nCo-authored-by: Marc Cornellà <marc@mcornella.com>",
+    "author": "Nbelles",
+    "committer": "web-flow",
+    "date": "2024-06-12T17:07:01+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/6c021fd432aae13ef594342f9b3739ccaca4fcdc"
+  },
+  {
+    "sha": "11e84bf4f783100c162f2273d72fccc22eb2756d",
+    "message": "feat(shrink-path): allow for showing `N` last-full elements (#12481)\n\nThis commit allows specifying a number of last segments to be fully shown,\r\neither via `-l N` or with `zstyle`.",
+    "author": "gcharland1",
+    "committer": "web-flow",
+    "date": "2024-06-12T16:52:54+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/11e84bf4f783100c162f2273d72fccc22eb2756d"
+  },
+  {
+    "sha": "6754b7e67b71511c8c06b75be6d4d06a386acbda",
+    "message": "feat(init): add custom functions and completions to `$fpath` (#5644)\n\nCloses #5644\n\nCo-authored-by: Marc Cornellà <marc@mcornella.com>",
+    "author": "minacle",
+    "committer": "mcornella",
+    "date": "2024-06-12T10:28:13+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/6754b7e67b71511c8c06b75be6d4d06a386acbda"
+  },
+  {
+    "sha": "fee61a7c4731a1835dfc13f4e6ddc8482d5f1d01",
+    "message": "fix(screen): Prevent title being overwritten (#4633)\n\nlib/termsupport.zsh creates titles for screen which take precedence over\r\ntitles set by the screen plugin. Unsetting the title() function within\r\nthe screen plugin prevent this \"race-condition\".",
+    "author": "8191",
+    "committer": "web-flow",
+    "date": "2024-06-12T10:19:48+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/fee61a7c4731a1835dfc13f4e6ddc8482d5f1d01"
+  },
+  {
+    "sha": "35a6725970167278254ab11a996bf04d2186b009",
+    "message": "fix(history): add warning before deleting command history in `history -c` (#12472)",
+    "author": "mcornella",
+    "committer": "mcornella",
+    "date": "2024-06-12T09:04:05+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/35a6725970167278254ab11a996bf04d2186b009"
+  },
+  {
+    "sha": "59e8e028e179fc126d46254900946953072048e7",
+    "message": "fix(lib/git): turn off async prompt for zsh < 5.0.6\n\nWe removed this mitigation in 0c80a063 because of an assumption\nthat the issue had been fixed, but it looks like zsh < 5.0.6 has\nother issues (see #12360), so we need to disable it for real.\n\nFixes #12360",
+    "author": "mcornella",
+    "committer": "mcornella",
+    "date": "2024-06-12T08:32:30+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/59e8e028e179fc126d46254900946953072048e7"
+  },
+  {
+    "sha": "4295aed17b4b1180b7e42bd7debd7685686c1307",
+    "message": "feat(symfony6): Add plugin for native autocompletion from Symfony 6\n\nThis reverts commit 83014bd9458b870c93fd18642484b305d7e5340b.",
+    "author": "robbyrussell",
+    "committer": "web-flow",
+    "date": "2024-06-10T23:49:59+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/4295aed17b4b1180b7e42bd7debd7685686c1307"
+  },
+  {
+    "sha": "83014bd9458b870c93fd18642484b305d7e5340b",
+    "message": "Revert \"Add plugin for native autocompletion from Symfony 6 (#11999)\" (#12493)\n\nThis reverts commit 166b9dcfdc32c5ce3a2060c0c221e2df0b49fa37.",
+    "author": "robbyrussell",
+    "committer": "web-flow",
+    "date": "2024-06-10T23:47:55+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/83014bd9458b870c93fd18642484b305d7e5340b"
+  },
+  {
+    "sha": "166b9dcfdc32c5ce3a2060c0c221e2df0b49fa37",
+    "message": "Add plugin for native autocompletion from Symfony 6 (#11999)",
+    "author": "malteschlueter",
+    "committer": "web-flow",
+    "date": "2024-06-10T23:46:33+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/166b9dcfdc32c5ce3a2060c0c221e2df0b49fa37"
+  },
+  {
+    "sha": "b7e05f136640678539f90e0fa32475bd12c8d930",
+    "message": "feat(poetry): add aliases (#11858)",
+    "author": "baltic-tea",
+    "committer": "web-flow",
+    "date": "2024-06-10T23:45:09+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/b7e05f136640678539f90e0fa32475bd12c8d930"
+  },
+  {
+    "sha": "6ffdf8e008bb1bb052afdb56684917075424a056",
+    "message": "feat(swiftpm): update completion for Swift 5.9 (#12044)",
+    "author": "MarcoEidinger",
+    "committer": "web-flow",
+    "date": "2024-06-10T23:40:03+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/6ffdf8e008bb1bb052afdb56684917075424a056"
+  },
+  {
+    "sha": "a4304dd7e5826a2aeabb910a3966158897d55271",
+    "message": "feat(docker): add aliases for `docker ps` and `docker ps -a` (#12488)",
+    "author": "zhabinka",
+    "committer": "web-flow",
+    "date": "2024-06-10T23:31:26+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/a4304dd7e5826a2aeabb910a3966158897d55271"
+  },
+  {
+    "sha": "37f5203abe6b0f603172d86530f0e65029f4ac9c",
+    "message": "feat(terraform): add workspace aliases (#12171)\n\n* feat(terraform): add workspace aliases\r\n\r\n* chore: rm aliases in separate pending pr\r\n\r\n* docs: show tfiu alias in readme\r\n\r\n---------\r\n\r\nCo-authored-by: Robby Russell <robby@planetargon.com>",
+    "author": "nitrocode",
+    "committer": "web-flow",
+    "date": "2024-06-10T23:29:57+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/37f5203abe6b0f603172d86530f0e65029f4ac9c"
+  },
+  {
+    "sha": "5a5d5eb85b245e0c6bc561134fdb0fd0bf9bbe10",
+    "message": "feat(forklift): add support for ForkLift 4 (#12490) (#12491)",
+    "author": "misiektoja",
+    "committer": "web-flow",
+    "date": "2024-06-10T23:25:53+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/5a5d5eb85b245e0c6bc561134fdb0fd0bf9bbe10"
+  },
+  {
+    "sha": "cedbb9e22846eb4b1fff0c47c3c4dbafb73601f0",
+    "message": "feat(history-substring-search): update to 87ce96b1 (#12486)\n\nCo-authored-by: ohmyzsh[bot] <54982679+ohmyzsh[bot]@users.noreply.github.com>",
+    "author": "ohmyzsh[bot]",
+    "committer": "web-flow",
+    "date": "2024-06-09T06:43:02+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/cedbb9e22846eb4b1fff0c47c3c4dbafb73601f0"
+  },
+  {
+    "sha": "8510847ff38a142850e4a065dc3cf09555260ff7",
+    "message": "fix(bundler): add completion for `bundler` bin as well\n\nCloses #12482",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2024-06-08T11:32:27+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/8510847ff38a142850e4a065dc3cf09555260ff7"
+  },
+  {
+    "sha": "4e8099175ef2559f00e8ab5954adccd940a8fd4a",
+    "message": "feat(extract): add support for multi-part 7z (#12484)",
+    "author": "CaptainVincent",
+    "committer": "web-flow",
+    "date": "2024-06-08T08:48:33+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/4e8099175ef2559f00e8ab5954adccd940a8fd4a"
+  },
+  {
+    "sha": "e898de066473eb725d582a10483d9a2570d221f8",
+    "message": "fix(eza): icons tab completion (#12483)",
+    "author": "martinbjeldbak",
+    "committer": "web-flow",
+    "date": "2024-06-08T08:47:51+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/e898de066473eb725d582a10483d9a2570d221f8"
+  },
+  {
+    "sha": "efdfe2f29ac57a9de76391b4e5548edab6a43241",
+    "message": "feat(golang): add alias for `go mod tidy` (#12473)",
+    "author": "kbdharun",
+    "committer": "web-flow",
+    "date": "2024-06-04T13:57:08+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/efdfe2f29ac57a9de76391b4e5548edab6a43241"
+  },
+  {
+    "sha": "de2e3d9cd3840a1052132d502868aca263debc26",
+    "message": "docs: reword alternative installer mirror (#12474)",
+    "author": "kbdharun",
+    "committer": "web-flow",
+    "date": "2024-06-04T13:56:34+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/de2e3d9cd3840a1052132d502868aca263debc26"
+  },
+  {
+    "sha": "e53edd712f28170a0843ce1d2a61efe335484ad4",
+    "message": "fix(bgnotify): use terminal-notifier args properly (#12467)",
+    "author": "davidlj95",
+    "committer": "web-flow",
+    "date": "2024-06-04T13:55:08+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/e53edd712f28170a0843ce1d2a61efe335484ad4"
+  },
+  {
+    "sha": "228d44d55d812725c3c0c26655b28c72eddb4ba6",
+    "message": "feat(eza): add icons option (#12469)\n\nCo-authored-by: Computer <computer@MAI.local>",
+    "author": "EraPartner",
+    "committer": "web-flow",
+    "date": "2024-06-04T13:54:42+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/228d44d55d812725c3c0c26655b28c72eddb4ba6"
+  },
+  {
+    "sha": "695c7456d1a84697e9b86e11e839d5178cae743a",
+    "message": "docs(stripe): fix typo (#12470)",
+    "author": "MustCodeAl",
+    "committer": "web-flow",
+    "date": "2024-06-03T10:59:01+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/695c7456d1a84697e9b86e11e839d5178cae743a"
+  },
+  {
+    "sha": "56afe7b3685be8a1ddef25a742016dc76c0a5f8f",
+    "message": "fix(tmux): add completion for alias functions (#12468)",
+    "author": "moetayuko",
+    "committer": "web-flow",
+    "date": "2024-06-03T10:53:27+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/56afe7b3685be8a1ddef25a742016dc76c0a5f8f"
+  },
+  {
+    "sha": "e0c6cb147030350c8e27dbdeda6e8a4d367d1e66",
+    "message": "chore(yarn): remove unneeded line",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2024-05-31T06:55:53+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/e0c6cb147030350c8e27dbdeda6e8a4d367d1e66"
+  },
+  {
+    "sha": "189774c5d0d989ab45c0765f646803926e08e013",
+    "message": "feat(yarn)!: add optional support for yarn berry (#12374)\n\nBREAKING CHANGE: some `yarn` aliases changed . Please see README for further information.\r\n\r\nCo-authored-by: Carlo Sala <carlosalag@protonmail.com>",
+    "author": "favna",
+    "committer": "web-flow",
+    "date": "2024-05-30T18:31:39+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/189774c5d0d989ab45c0765f646803926e08e013"
+  },
+  {
+    "sha": "2c08d2b8423d6fc38d4d6e3be3aaebc3522b1555",
+    "message": "fix(kubectl): load completion properly in functions\n\nCloses #12427",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2024-05-30T18:21:17+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/2c08d2b8423d6fc38d4d6e3be3aaebc3522b1555"
+  },
+  {
+    "sha": "a4424dfefd68e4d23badb2f86087184f9e06fab4",
+    "message": "fix(pass): completion for multiple repositories (#12464)",
+    "author": "ombre8",
+    "committer": "web-flow",
+    "date": "2024-05-30T15:05:50+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/a4424dfefd68e4d23badb2f86087184f9e06fab4"
+  },
+  {
+    "sha": "071b8f8921cb2bbb1fcabbf3d271e77af0b12a7d",
+    "message": "feat(kitty): add plugin for the kitty terminal (#10994)\n\n* A plugin for the Kitty terminal\r\n\r\nProvides a handful of useful aliases for anyone working in a Kitty\r\nterminal. In particular, the kssh command is handy for ensuring that\r\nterminfo is set correctly on remote hosts when  you ssh to them.\r\n\r\n* Guard kitty configuration\r\n\r\nWe should only load these aliases into a terminal that's identifying\r\nitself as an xterm-kitty terminal. They're not useful in any other\r\nsituation.",
+    "author": "ianchesal",
+    "committer": "web-flow",
+    "date": "2024-05-28T21:40:30+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/071b8f8921cb2bbb1fcabbf3d271e77af0b12a7d"
+  },
+  {
+    "sha": "5e59d21e5465ec0694441f41ff0acf1ddf4de187",
+    "message": "Add Support for Tabby Terminal in Macos Plugin (#12451)\n\n* Added Support for Tabby in Macos-Plugin\r\n\r\n* Update README.md\r\n\r\nAdded Supported Terminal List\r\n\r\n* chore(macos): Update README to link to terminals\r\n\r\nLinking to the supported terminals, moving reference to the original author to the Acknowledgements section\r\n\r\n---------\r\n\r\nCo-authored-by: Robby Russell <robby@planetargon.com>",
+    "author": "theredcmdcraft",
+    "committer": "web-flow",
+    "date": "2024-05-26T19:53:03+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/5e59d21e5465ec0694441f41ff0acf1ddf4de187"
+  },
+  {
+    "sha": "1b29fd3a460e43d4a7581d6a6a7e5a1877a39068",
+    "message": "feat(git): support `stable` in `git_main_branch` (#12447)",
+    "author": "beni0888",
+    "committer": "web-flow",
+    "date": "2024-05-23T10:51:02+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/1b29fd3a460e43d4a7581d6a6a7e5a1877a39068"
+  },
+  {
+    "sha": "203369b0f9ec284e06b73f555a14fa5f02be5a0a",
+    "message": "ci(dependencies): run on sunday CET morning",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2024-05-22T13:36:03+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/203369b0f9ec284e06b73f555a14fa5f02be5a0a"
+  },
+  {
+    "sha": "41d2029dec256b9ef3869cb83699d88b94eb3c1d",
+    "message": "feat(laravel): add aliases laravel 11 (#12354)",
+    "author": "rizkyilhampra",
+    "committer": "web-flow",
+    "date": "2024-05-22T07:17:06+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/41d2029dec256b9ef3869cb83699d88b94eb3c1d"
+  },
+  {
+    "sha": "c77a01dbe28acaa13e53c7dc78d6b798f3f42fc2",
+    "message": "Revert \"feat(agnoster): add `anaconda` env information (#12434)\"\n\nThis reverts commit 309129f651eeeca62c3a3b7f6817f0ac601db9f0.",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2024-05-22T07:15:11+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/c77a01dbe28acaa13e53c7dc78d6b798f3f42fc2"
+  },
+  {
+    "sha": "bbfb9853591312c180a0c417226e4ef899d4cf3a",
+    "message": "chore(agnoster): typo (#12437)",
+    "author": "robinverduijn",
+    "committer": "web-flow",
+    "date": "2024-05-22T05:39:12+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/bbfb9853591312c180a0c417226e4ef899d4cf3a"
+  },
+  {
+    "sha": "dfb436b54a10c84156a548dded0506d474050a43",
+    "message": "feat(tldr): add tldr plugin (#12429)",
+    "author": "danielwerg",
+    "committer": "web-flow",
+    "date": "2024-05-21T18:58:43+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/dfb436b54a10c84156a548dded0506d474050a43"
+  },
+  {
+    "sha": "f6b3fc84d192274f245a7322c3994767c5e68691",
+    "message": "feat(wd): update to version v0.7.0 (#12436)\n\nCo-authored-by: ohmyzsh[bot] <54982679+ohmyzsh[bot]@users.noreply.github.com>",
+    "author": "ohmyzsh[bot]",
+    "committer": "web-flow",
+    "date": "2024-05-21T18:48:54+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/f6b3fc84d192274f245a7322c3994767c5e68691"
+  },
+  {
+    "sha": "04b66b230857fb9bc28af5e7590b09ff79f888fa",
+    "message": "chore(dependencies): PR wording",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2024-05-21T18:46:54+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/04b66b230857fb9bc28af5e7590b09ff79f888fa"
+  },
+  {
+    "sha": "0621944db50aec931850806644b673e39b650163",
+    "message": "fix(dependencies): only open PR if there are changes",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2024-05-21T18:43:26+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/0621944db50aec931850806644b673e39b650163"
+  },
+  {
+    "sha": "309129f651eeeca62c3a3b7f6817f0ac601db9f0",
+    "message": "feat(agnoster): add `anaconda` env information (#12434)",
+    "author": "Ochoja",
+    "committer": "web-flow",
+    "date": "2024-05-21T18:36:07+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/309129f651eeeca62c3a3b7f6817f0ac601db9f0"
+  },
+  {
+    "sha": "a779d6563ffb2f0093b4b74c8d5ff0982fa3e930",
+    "message": "chore(template): propose add `.local/bin` to PATH (#12417)",
+    "author": "lifeisfoo",
+    "committer": "web-flow",
+    "date": "2024-05-16T20:13:36+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/a779d6563ffb2f0093b4b74c8d5ff0982fa3e930"
+  },
+  {
+    "sha": "fb91ca27a2d65b834e98a3986cfee73ad82ea412",
+    "message": "feat(amuse): add whitespace before virtualenv (#12423)",
+    "author": "fiete201",
+    "committer": "web-flow",
+    "date": "2024-05-15T17:27:21+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/fb91ca27a2d65b834e98a3986cfee73ad82ea412"
+  },
+  {
+    "sha": "a8a747e18abe41b26de0b892e888ad5c386abc3f",
+    "message": "feat(fzf): add support for Fedora package (#12421)",
+    "author": "jukuisma",
+    "committer": "web-flow",
+    "date": "2024-05-15T17:14:11+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/a8a747e18abe41b26de0b892e888ad5c386abc3f"
+  },
+  {
+    "sha": "b1c5315a5fbc33624525e434ddbaec3bb30030e2",
+    "message": "feat(wd): update to version v0.6.1 (#12413)\n\nCo-authored-by: ohmyzsh[bot] <54982679+ohmyzsh[bot]@users.noreply.github.com>",
+    "author": "ohmyzsh[bot]",
+    "committer": "web-flow",
+    "date": "2024-05-12T10:42:59+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/b1c5315a5fbc33624525e434ddbaec3bb30030e2"
+  },
+  {
+    "sha": "0493eab8ce02c4988a16cbe27ad61a20ed8a89df",
+    "message": "fix(dependencies): check if repo is clean before committing",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2024-05-12T10:40:45+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/0493eab8ce02c4988a16cbe27ad61a20ed8a89df"
+  },
+  {
+    "sha": "1d31ff603706007e69aefe2c9ca198658e35b5dc",
+    "message": "ci(dependencies): fetch all branches",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2024-05-12T10:30:22+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/1d31ff603706007e69aefe2c9ca198658e35b5dc"
+  },
+  {
+    "sha": "eff648aab021df0407dcd86126d2ab9db950d0f2",
+    "message": "ci(dependencies): use `setup-python` and enable cron-based jobs",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2024-05-09T15:41:59+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/eff648aab021df0407dcd86126d2ab9db950d0f2"
+  },
+  {
+    "sha": "eb2ff84a2c8ae45b90d36e367c6bd6bc01f8464d",
+    "message": "fix(dependencies): avoid creating PR if it's already there",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2024-05-09T17:52:50+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/eb2ff84a2c8ae45b90d36e367c6bd6bc01f8464d"
+  },
+  {
+    "sha": "423b9a8ded10b0d4a81d6134c4045d0b7e077eb5",
+    "message": "feat(dependencies): add support for semver tags",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2024-05-09T17:20:11+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/423b9a8ded10b0d4a81d6134c4045d0b7e077eb5"
+  },
+  {
+    "sha": "a258eb4547e610899162526f754ce1bf88027112",
+    "message": "fix(dependencies): improve typing",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2024-05-09T16:27:01+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/a258eb4547e610899162526f754ce1bf88027112"
+  },
+  {
+    "sha": "13c8a10e39d60c078193d403b253270cdc4abc80",
+    "message": "style(dependencies): run `ruff` formatter",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2024-05-09T15:20:09+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/13c8a10e39d60c078193d403b253270cdc4abc80"
+  },
+  {
+    "sha": "83110e8ce16cd3c6bd85e7f96a920d114f598df1",
+    "message": "chore(dependencies): update requirements.txt",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2024-05-09T15:19:43+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/83110e8ce16cd3c6bd85e7f96a920d114f598df1"
+  },
+  {
+    "sha": "d91f4e83efc5759a3347a2e1ae919ce0a6dda07f",
+    "message": "fix(fzf): fix missing `is-at-least` error in setup (#12412)\n\nFixes #12412",
+    "author": "mcornella",
+    "committer": "mcornella",
+    "date": "2024-05-12T07:44:11+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/d91f4e83efc5759a3347a2e1ae919ce0a6dda07f"
+  },
+  {
+    "sha": "0fabd5f22f4e0378b09c92607789fdb17cab3c20",
+    "message": "fix(git): add checked-out branch support to `gbg*` (#12397)",
+    "author": "filariow",
+    "committer": "web-flow",
+    "date": "2024-05-10T17:17:18+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/0fabd5f22f4e0378b09c92607789fdb17cab3c20"
+  },
+  {
+    "sha": "d2cf10c29f2ebcbdbcc70ed3569aa3333d70d00d",
+    "message": "feat(procs): add completions plugin (#12406)",
+    "author": "Str1kez",
+    "committer": "web-flow",
+    "date": "2024-05-10T17:16:45+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/d2cf10c29f2ebcbdbcc70ed3569aa3333d70d00d"
+  },
+  {
+    "sha": "9af7ebcf36c20e1490a50fa5bab6319275859c17",
+    "message": "fix(nvm): use `command cat` to avoid alias (#12410)",
+    "author": "koiralakiran1",
+    "committer": "web-flow",
+    "date": "2024-05-10T10:08:35+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/9af7ebcf36c20e1490a50fa5bab6319275859c17"
+  },
+  {
+    "sha": "b1af78d64d81ade60d74f301c877d6a6394a12ab",
+    "message": "fix(nvm): use `nvm version` when needed (#12409)",
+    "author": "koiralakiran1",
+    "committer": "web-flow",
+    "date": "2024-05-10T07:27:47+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/b1af78d64d81ade60d74f301c877d6a6394a12ab"
+  },
+  {
+    "sha": "5947c3c3c91d04fa0bff45866938027b85b56c6e",
+    "message": "feat(dependencies): add `wd` (#12405)\n\nCo-authored-by: Carlo Sala <carlosalag@protonmail.com>",
+    "author": "alpha-tango-kilo",
+    "committer": "web-flow",
+    "date": "2024-05-09T14:57:30+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/5947c3c3c91d04fa0bff45866938027b85b56c6e"
+  },
+  {
+    "sha": "b0561d28b5a3efbbcca4700626fa32e62c23959b",
+    "message": "fix(cli): fix edge cases in `omz plugin disable` command (#12401)\n\nAlso introduces tests, which will be refactored into the proper\nplace when a test system is finally designed.\n\nFixes #12400",
+    "author": "mcornella",
+    "committer": "web-flow",
+    "date": "2024-05-08T20:20:42+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/b0561d28b5a3efbbcca4700626fa32e62c23959b"
+  },
+  {
+    "sha": "8c5f64cc2f0e75399a1e906e39713ed25b65ece1",
+    "message": "feat(nvm): add `corepack` to `lazy_cmd`",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2024-05-06T07:49:21+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/8c5f64cc2f0e75399a1e906e39713ed25b65ece1"
+  },
+  {
+    "sha": "22bbc233e90f18ad7a02625c66d1867a5486fcbb",
+    "message": "feat(python): autovenv keeps activated on subdirs (#12396)\n\nCo-authored-by: Carlo Sala <carlosalag@protonmail.com>",
+    "author": "Feasuro",
+    "committer": "web-flow",
+    "date": "2024-05-07T19:30:23+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/22bbc233e90f18ad7a02625c66d1867a5486fcbb"
+  },
+  {
+    "sha": "668ca3a32dae5ff5d164fc3be565f1e2ece248db",
+    "message": "fix(extract): `zst` now extracts as expected (#12395)",
+    "author": "shaicoleman",
+    "committer": "web-flow",
+    "date": "2024-05-03T19:43:53+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/668ca3a32dae5ff5d164fc3be565f1e2ece248db"
+  },
+  {
+    "sha": "529f77a344de5fd53ea2235547cefd5d15d02723",
+    "message": "feat(termsupport): support `alacritty*` TERM (#12392)\n\nCloses #12391",
+    "author": "mstfn",
+    "committer": "web-flow",
+    "date": "2024-05-02T13:11:18+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/529f77a344de5fd53ea2235547cefd5d15d02723"
+  },
+  {
+    "sha": "8581ecd462ab2714936398c54433ed1deddb2926",
+    "message": "feat(autojump): add `nix-darwin` install path (#12389)",
+    "author": "antoine",
+    "committer": "web-flow",
+    "date": "2024-05-01T09:04:12+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/8581ecd462ab2714936398c54433ed1deddb2926"
+  },
+  {
+    "sha": "21963f4f678e69fb3154a1d43a33d531a5b3566d",
+    "message": "fix(fzf): support old `fzf` versions\n\nCloses #12387",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2024-04-30T10:56:02+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/21963f4f678e69fb3154a1d43a33d531a5b3566d"
+  },
+  {
+    "sha": "803e1a784cd520f101d126b47deea3297e6a82fc",
+    "message": "fix(copybuffer): prevent `which` alias usage (#12379)",
+    "author": "mcornella",
+    "committer": "web-flow",
+    "date": "2024-04-25T06:04:18+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/803e1a784cd520f101d126b47deea3297e6a82fc"
+  },
+  {
+    "sha": "5d2d35cd1741af19553007fe0cc5324744fc58fa",
+    "message": "fix(poetry-env): do not deactivate in a subdir\n\nCloses #12377",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2024-04-23T14:21:21+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/5d2d35cd1741af19553007fe0cc5324744fc58fa"
+  },
+  {
+    "sha": "ee69c14beb24c652707b2f6b2a9db0fa8b238d05",
+    "message": "feat(fishy): add color to username (#12369)",
+    "author": "0x1dyze",
+    "committer": "web-flow",
+    "date": "2024-04-23T08:54:00+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/ee69c14beb24c652707b2f6b2a9db0fa8b238d05"
+  },
+  {
+    "sha": "67581c53c6458566e174620361e84b364b9034d2",
+    "message": "fix(ssh-agent): add identity only if identity exists (#12371)",
+    "author": null,
+    "committer": "web-flow",
+    "date": "2024-04-22T19:37:17+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/67581c53c6458566e174620361e84b364b9034d2"
+  },
+  {
+    "sha": "0c80a063c3ad9513b83589d377c501a8d85d63a6",
+    "message": "chore(async): reenable async prompt by default on zsh < 5.0.6 (#12358)\n\nFixes #12331",
+    "author": "mcornella",
+    "committer": "carlosala",
+    "date": "2024-04-19T16:47:21+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/0c80a063c3ad9513b83589d377c501a8d85d63a6"
+  },
+  {
+    "sha": "f78c6b90fc18e2d0bb119ff549207463ce1d57a5",
+    "message": "fix(async): fix crash on zsh < 5.0.6 (#12358)",
+    "author": "mcornella",
+    "committer": "carlosala",
+    "date": "2024-04-16T16:07:10+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/f78c6b90fc18e2d0bb119ff549207463ce1d57a5"
+  },
+  {
+    "sha": "1b5503a3eefeb3e248bbc07a2f4e4b7591924307",
+    "message": "feat(fzf): support fzf setup for 0.48.0 and older (#12367)\n\nFixes #12355",
+    "author": "mcornella",
+    "committer": "web-flow",
+    "date": "2024-04-19T19:57:46+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/1b5503a3eefeb3e248bbc07a2f4e4b7591924307"
+  },
+  {
+    "sha": "d17ca487a4357923d8b8681b9e40c2bb2d2fadea",
+    "message": "fix(history): add `t` option to history wrapper (#12365)\n\nThe `t` option takes a strftime format specification as argument. This\nfixes cases in which $HIST_STAMPS is set to a value other than\n`mm/dd/yyyy|dd.mm.yyyy|yyyy-mm-dd`.",
+    "author": "artnim",
+    "committer": "web-flow",
+    "date": "2024-04-18T08:49:34+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/d17ca487a4357923d8b8681b9e40c2bb2d2fadea"
+  },
+  {
+    "sha": "80a651a6dfafc40630b47ad2f173d326844d6925",
+    "message": "chore(updater): small typo",
+    "author": "mcornella",
+    "committer": "mcornella",
+    "date": "2024-04-18T05:48:33+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/80a651a6dfafc40630b47ad2f173d326844d6925"
+  },
+  {
+    "sha": "56cfcb44e7ff730c10c5a00b58f38c33c984c52e",
+    "message": "fix(updater): abort update if `$ZSH` is not a git repository\n\nFixes #12298",
+    "author": "mcornella",
+    "committer": "mcornella",
+    "date": "2024-04-18T05:33:13+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/56cfcb44e7ff730c10c5a00b58f38c33c984c52e"
+  },
+  {
+    "sha": "c262ffbb68e6dfc30b619e6ce6bdbd00f27b8a71",
+    "message": "fix(update): define `$ZSH` if undefined (#12273)\n\nFixes #12273\nFixes https://github.com/topgrade-rs/topgrade/issues/519",
+    "author": "mcornella",
+    "committer": "mcornella",
+    "date": "2024-04-18T05:16:42+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/c262ffbb68e6dfc30b619e6ce6bdbd00f27b8a71"
+  },
+  {
+    "sha": "eafa78217d836115a99f80bddfcd0a8901a15f77",
+    "message": "fix(history): fix `history -c` (#12362)\n\nFixes #12362",
+    "author": "mcornella",
+    "committer": "mcornella",
+    "date": "2024-04-18T05:12:32+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/eafa78217d836115a99f80bddfcd0a8901a15f77"
+  },
+  {
+    "sha": "1ed8d4b55530888bfa723e7dc6226a798260bdc8",
+    "message": "fix(git): turn off async prompt by default on zsh < 5.0.6 (#12331)\n\nSee https://github.com/ohmyzsh/ohmyzsh/issues/12331#issuecomment-2059460268",
+    "author": "mcornella",
+    "committer": "mcornella",
+    "date": "2024-04-17T18:21:18+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/1ed8d4b55530888bfa723e7dc6226a798260bdc8"
+  },
+  {
+    "sha": "7ef3f49f97ff34db3785b1cea444eb4972b1937b",
+    "message": "fix(agnoster): prevent accidental alias use",
+    "author": "mcornella",
+    "committer": "mcornella",
+    "date": "2024-04-16T18:04:25+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/7ef3f49f97ff34db3785b1cea444eb4972b1937b"
+  },
+  {
+    "sha": "efa8de0b52dda6b51bded60c0b26b6dce2dfa354",
+    "message": "fix(history): fix edge cases introduced in #12341 (#12357)",
+    "author": "artnim",
+    "committer": "web-flow",
+    "date": "2024-04-16T17:38:58+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/efa8de0b52dda6b51bded60c0b26b6dce2dfa354"
+  },
+  {
+    "sha": "b26000d1685fa61bddddea42e2a606b2a0d64e25",
+    "message": "feat(tmux): sessions named as current dir (#12351)",
+    "author": "jfpedroza",
+    "committer": "web-flow",
+    "date": "2024-04-16T07:52:12+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/b26000d1685fa61bddddea42e2a606b2a0d64e25"
+  },
+  {
+    "sha": "31f2025e0fa963788655fe197e0179c47588b175",
+    "message": "feat(poetry-env): support changing between two venv dirs (#12346)\n\nCo-authored-by: Carlo Sala <carlosalag@protonmail.com>",
+    "author": "katesullivan",
+    "committer": "web-flow",
+    "date": "2024-04-12T07:24:54+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/31f2025e0fa963788655fe197e0179c47588b175"
+  },
+  {
+    "sha": "6e9d57d5abdb33b0c22f8979dc529c1a046d7aa3",
+    "message": "fix(yarn): use `builtin cd` in completion (#12347)",
+    "author": "hwknsj",
+    "committer": "web-flow",
+    "date": "2024-04-11T17:27:29+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/6e9d57d5abdb33b0c22f8979dc529c1a046d7aa3"
+  },
+  {
+    "sha": "53c4c4671a931d9f7a3b39fe9131c6f84fe27ca5",
+    "message": "fix(shell-proxy): support ssh-proxy using http proxy in cygwin (#12340)",
+    "author": "tangruize",
+    "committer": "web-flow",
+    "date": "2024-04-10T13:39:19+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/53c4c4671a931d9f7a3b39fe9131c6f84fe27ca5"
+  },
+  {
+    "sha": "605d76616aa47b2e5abe25eb26c4c9c1554f93d5",
+    "message": "fix(history): revert to old behavior when no args passed (#12341)\n\n* Fixed a bug in *omz_history* where it would automatically create a file when run with the -p flag\r\n\r\n* Reverted old history behaviour while fixing parsing bug",
+    "author": "MoAlkhateeb",
+    "committer": "web-flow",
+    "date": "2024-04-09T16:09:26+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/605d76616aa47b2e5abe25eb26c4c9c1554f93d5"
+  },
+  {
+    "sha": "f85f501bcf3dc771c64f4b2ec7609fc542d4d031",
+    "message": "feat(macos): `ofd` now opens any directory (#12337)\n\nCo-authored-by: Carlo Sala <carlosalag@protonmail.com>",
+    "author": "bartekpacia",
+    "committer": "web-flow",
+    "date": "2024-04-09T10:19:14+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/f85f501bcf3dc771c64f4b2ec7609fc542d4d031"
+  },
+  {
+    "sha": "ef402864830ba2e23720e3a6ee6f6b4f0e05d692",
+    "message": "docs: fix typo (#12339)",
+    "author": "taekinkim",
+    "committer": "web-flow",
+    "date": "2024-04-09T10:18:05+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/ef402864830ba2e23720e3a6ee6f6b4f0e05d692"
+  },
+  {
+    "sha": "a8f7f9f707ca5fb9ac7bedb088748b09db2fd3bd",
+    "message": "fix(history)!: fix arg passing to `fc` for `history` command (#12338)\n\nBREAKING CHANGE: we have fixed a bug in the `history` wrapper for OMZ which means\r\nthat running just history will now not show all the history since the 1st command,\r\nbut only recent ones. To get the previous behavior, you can run `history 1` to get\r\nall the command history, or other commands such as `history -30` to get the last\r\n30 commands.",
+    "author": "MoAlkhateeb",
+    "committer": "web-flow",
+    "date": "2024-04-09T06:07:57+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/a8f7f9f707ca5fb9ac7bedb088748b09db2fd3bd"
+  },
+  {
+    "sha": "3e2a5742cdb4deae4d7f10351d59c7f2933e3555",
+    "message": "feat(git): add alias `gmc` for `git merge --continue` (#12326)\n\nCo-authored-by: PJ Kim <pj.0x08@kakaocorp.com>",
+    "author": "philipjkim",
+    "committer": "web-flow",
+    "date": "2024-04-08T20:40:15+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/3e2a5742cdb4deae4d7f10351d59c7f2933e3555"
+  },
+  {
+    "sha": "982ea721bde90c1fca233419e2c5b6e90fd10225",
+    "message": "feat(laravel): add `artisan test` alias (`pats`) (#12310)",
+    "author": "rezsk",
+    "committer": "web-flow",
+    "date": "2024-04-08T20:36:38+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/982ea721bde90c1fca233419e2c5b6e90fd10225"
+  },
+  {
+    "sha": "5bff59f78e607e77f2ed924c1e93ccc09a6ccb7e",
+    "message": "docs(git): add `gwipe` alias",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2024-04-08T20:05:23+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/5bff59f78e607e77f2ed924c1e93ccc09a6ccb7e"
+  },
+  {
+    "sha": "a6ce40df49e0b219372517273c4edce1d34e49a2",
+    "message": "feat(git): introduce `gwipe` alias (#12302)\n\n`gpristine` might be too much on several occasions, given that it removes all untracked files. This might not be ideal because it will delete important things like environment files and encryption keys.\r\n\r\nWith that in mind, this commit introduces `gwipe` as a way to get a \"clean slate\" but still have your dev environment working.",
+    "author": "MatheusRich",
+    "committer": "web-flow",
+    "date": "2024-04-08T15:48:57+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/a6ce40df49e0b219372517273c4edce1d34e49a2"
+  },
+  {
+    "sha": "bf713e2c112ee1f0daf10deffa1215c982513f9b",
+    "message": "Update README for git-prompt to clarify how to use (#10922)\n\n* Add note about need to customise theme.\r\n\r\nIt may not be obvious that the theme needs to be customised. See: https://github.com/ohmyzsh/ohmyzsh/issues/9395\r\n\r\n* Clarify type of theme customisation needed.",
+    "author": "prehensilecode",
+    "committer": "web-flow",
+    "date": "2024-04-06T17:23:19+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/bf713e2c112ee1f0daf10deffa1215c982513f9b"
+  },
+  {
+    "sha": "d893dd9b83d518f2b2bd4b9a5b6a92ca0e4e33e2",
+    "message": "fix(autojump): add macOS 'pkgsrc' installation location (#12329)",
+    "author": "deekej",
+    "committer": "web-flow",
+    "date": "2024-04-06T17:12:05+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/d893dd9b83d518f2b2bd4b9a5b6a92ca0e4e33e2"
+  },
+  {
+    "sha": "038931039030911852d456215d6f39385d5b7a6e",
+    "message": "fix(lib/git): fix detection of function use in prompt\n\nRPS1 and RPROMPT are not equivalent, though they have the same effect.\nAdded both to detect if `git_prompt_*` is used.\n\nFixes #12325",
+    "author": "mcornella",
+    "committer": "web-flow",
+    "date": "2024-04-05T05:38:36+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/038931039030911852d456215d6f39385d5b7a6e"
+  },
+  {
+    "sha": "9d529c41cc82580d0a947ce8bcf5ff7775585fe5",
+    "message": "perf(async): avoid executing `true` if not required (#12318)\n\nThe issue which required \"command true\" was fixed in zsh 5.8.",
+    "author": "hwti",
+    "committer": "web-flow",
+    "date": "2024-04-04T14:20:20+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/9d529c41cc82580d0a947ce8bcf5ff7775585fe5"
+  },
+  {
+    "sha": "114b58ed4e93faee352187779c7151f8580f24fe",
+    "message": "fix(git): disable locally `ksharrays`\n\nFixes #12321",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2024-04-04T09:58:43+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/114b58ed4e93faee352187779c7151f8580f24fe"
+  },
+  {
+    "sha": "6d0362ef2f355a05cf945fae882ad1fa95428991",
+    "message": "fix(archlinux): make `upgrade` work with non-english\n\nCloses #12316",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2024-04-04T08:08:28+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/6d0362ef2f355a05cf945fae882ad1fa95428991"
+  },
+  {
+    "sha": "04007a0e5d0a458efff23da896cf70dc40df585d",
+    "message": "feat(git): implement async completion for `git_prompt_status` (#12319)\n\nThis is important for themes using it, since it is usually a little slower than git_prompt_info.\n\nAlso two small fixes :\n - the handler for git_prompt_info was incorrectly named _omz_git_prompt_status\n - _defer_async_git_register was kept in precmd, there is no need to call it on each prompt",
+    "author": "hwti",
+    "committer": "web-flow",
+    "date": "2024-04-03T19:32:16+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/04007a0e5d0a458efff23da896cf70dc40df585d"
+  },
+  {
+    "sha": "ec1afe9dd683c36e6384db25fc1e95acbb0cbc7a",
+    "message": "feat(git)!: enable async git prompt (now for real)\n\nBREAKING CHANGE: the new async prompt feature will render prompt information\nasyncronously and degrade nicely when the calls take too long to finish, as\nthe prompt will already be first drawn and interactive. This is\nenabled by default for the git prompt and themes that use it (`git_prompt_info`).\nIf you find that it's not working for you, please open an issue if one is\nnot already opened, and see https://github.com/ohmyzsh/ohmyzsh#disable-async-git-prompt\nfor how to turn it off.",
+    "author": "mcornella",
+    "committer": "mcornella",
+    "date": "2024-04-03T17:55:46+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/ec1afe9dd683c36e6384db25fc1e95acbb0cbc7a"
+  },
+  {
+    "sha": "b43b84abc77850a3734c127c38afdd7cf7739dc6",
+    "message": "fix(async): avoid blocking the shell while waiting (#12304)\n\nCo-authored-by: Marc Cornellà <marc@mcornella.com>",
+    "author": "hwti",
+    "committer": "web-flow",
+    "date": "2024-04-03T17:42:47+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/b43b84abc77850a3734c127c38afdd7cf7739dc6"
+  },
+  {
+    "sha": "130002a79e8567befa409177990bb2724b8edefc",
+    "message": "feat(httpie): complete https command (#12314)",
+    "author": "ror6ax",
+    "committer": "web-flow",
+    "date": "2024-04-03T07:10:33+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/130002a79e8567befa409177990bb2724b8edefc"
+  },
+  {
+    "sha": "6dfa9507ce0eb0f4d386bd03268e33943ea55c0f",
+    "message": "feat(gcloud): add homebrew installation path (#12308)",
+    "author": "jasondamour",
+    "committer": "web-flow",
+    "date": "2024-03-30T07:26:14+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/6dfa9507ce0eb0f4d386bd03268e33943ea55c0f"
+  },
+  {
+    "sha": "62a76353ab73532c2681c6b168623f7f1e7d96ae",
+    "message": "fix(starship): keep `ZSH_THEME` if not installed (#12309)",
+    "author": "masaru-iritani",
+    "committer": "web-flow",
+    "date": "2024-03-30T07:25:34+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/62a76353ab73532c2681c6b168623f7f1e7d96ae"
+  },
+  {
+    "sha": "1d09c6bb0a950756a65b02457842933e3aa493eb",
+    "message": "style: remove trailing whitespace (#12303)",
+    "author": "vladdoster",
+    "committer": "web-flow",
+    "date": "2024-03-26T08:55:16+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/1d09c6bb0a950756a65b02457842933e3aa493eb"
+  },
+  {
+    "sha": "a168efe73e467c7164ef9b49dea61e9aefd27a48",
+    "message": "fix(poetry-env): activate only if env exists (#12301)",
+    "author": null,
+    "committer": "web-flow",
+    "date": "2024-03-26T08:54:04+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/a168efe73e467c7164ef9b49dea61e9aefd27a48"
+  },
+  {
+    "sha": "ecc3e9db8adba668f9109647bc9fbbdec513de8a",
+    "message": "feat(terraform): add `tft` (`terraform test`) (#12299)",
+    "author": "irLinja",
+    "committer": "web-flow",
+    "date": "2024-03-26T08:52:01+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/ecc3e9db8adba668f9109647bc9fbbdec513de8a"
+  },
+  {
+    "sha": "7647c79bae1542b5f4dddc85b16058df7f83fc6c",
+    "message": "feat(jira): add help/usage cmd (#12293)\n\nCo-authored-by: Carlo Sala <carlosalag@protonmail.com>",
+    "author": "jimweller",
+    "committer": "web-flow",
+    "date": "2024-03-26T08:48:14+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/7647c79bae1542b5f4dddc85b16058df7f83fc6c"
+  },
+  {
+    "sha": "3e05befaeee60a0f8522f470292c75046b05ceb9",
+    "message": "fix(ssh-agent): don't start new agent if screen/tmux symlink exists (#12297)",
+    "author": "alexschlueter",
+    "committer": "web-flow",
+    "date": "2024-03-25T11:27:21+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/3e05befaeee60a0f8522f470292c75046b05ceb9"
+  },
+  {
+    "sha": "d157fc60c93fa59e757921b503e9594bd23b422c",
+    "message": "fix(mise): update environment when loading the plugin (#12294)",
+    "author": "Sacro",
+    "committer": "web-flow",
+    "date": "2024-03-21T19:46:40+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/d157fc60c93fa59e757921b503e9594bd23b422c"
+  },
+  {
+    "sha": "0fed36688f9a60d8b1f2182f27de7fdc8a1e6b72",
+    "message": "fix(docker-compose): completion regression (#12288)",
+    "author": "colin-barnabas",
+    "committer": "web-flow",
+    "date": "2024-03-16T04:26:48+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/0fed36688f9a60d8b1f2182f27de7fdc8a1e6b72"
+  },
+  {
+    "sha": "d0bddee6e3703e78f588d037078606d41a4d6237",
+    "message": "feat(gradle): update completion to version 25da917c (#12287)\n\nCo-authored-by: ohmyzsh[bot] <54982679+ohmyzsh[bot]@users.noreply.github.com>",
+    "author": "ohmyzsh[bot]",
+    "committer": "web-flow",
+    "date": "2024-03-15T12:55:43+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/d0bddee6e3703e78f588d037078606d41a4d6237"
+  },
+  {
+    "sha": "8940fa29134e5b06bbe383e8f741dbe097244626",
+    "message": "fix(dependencies): copy gradle LICENSE",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2024-03-15T12:53:43+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/8940fa29134e5b06bbe383e8f741dbe097244626"
+  },
+  {
+    "sha": "fff9ab7619fc26341908f63b18341f113805967a",
+    "message": "feat(dependencies): enable gradle plugin",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2024-03-15T12:49:24+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/fff9ab7619fc26341908f63b18341f113805967a"
+  },
+  {
+    "sha": "c8ba08581dff43c18c1b0d9e7312ca32e6d97124",
+    "message": "docs: fix typos (#12284)",
+    "author": "shuangcui",
+    "committer": "web-flow",
+    "date": "2024-03-14T16:07:39+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/c8ba08581dff43c18c1b0d9e7312ca32e6d97124"
+  },
+  {
+    "sha": "6780b19329501b66bc87274928f0a65cc7e5f473",
+    "message": "docs(pyenv): fix typo (#12283)",
+    "author": "testwill",
+    "committer": "web-flow",
+    "date": "2024-03-14T10:37:06+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/6780b19329501b66bc87274928f0a65cc7e5f473"
+  },
+  {
+    "sha": "4ad09ab0b10adc90730476bd27f24f93d94728ad",
+    "message": "feat(extract): prefer using `pbzip2` instead of `bunzip2` (#12280)",
+    "author": "Pitel",
+    "committer": "web-flow",
+    "date": "2024-03-12T17:23:08+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/4ad09ab0b10adc90730476bd27f24f93d94728ad"
+  },
+  {
+    "sha": "1cc41576d4d2ffe2f63bb893a40ef864dc7f2c98",
+    "message": "docs(readme): add contributor list (#12236)",
+    "author": "Osub",
+    "committer": "web-flow",
+    "date": "2024-03-12T02:43:08+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/1cc41576d4d2ffe2f63bb893a40ef864dc7f2c98"
+  },
+  {
+    "sha": "4fd2af0a82e2826317d9551ecd8d5f44553828d7",
+    "message": "feat(fzf): add default fzf_base for msys2 (#12274)",
+    "author": "chuxubank",
+    "committer": "web-flow",
+    "date": "2024-03-10T02:16:16+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/4fd2af0a82e2826317d9551ecd8d5f44553828d7"
+  },
+  {
+    "sha": "06753e8146332aa787857fc5cc41caa2b5f753f0",
+    "message": "fix(async): register the git prompt async handler correctly (#12267)\n\nThis fix conditionally registers the git prompt async handler only\nif `git_prompt_info` is used anywhere in the prompt variables.\n\nThis is done in the proper order, so that the async request is\nprocessed once the handler has been registered.\n\nThis fix also passes the return value of the previous command\nto each of the async handlers, in case they are needed.",
+    "author": "mcornella",
+    "committer": "mcornella",
+    "date": "2024-03-09T17:22:35+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/06753e8146332aa787857fc5cc41caa2b5f753f0"
+  },
+  {
+    "sha": "32d4389aa6e896b27d9786d142a5c44163104056",
+    "message": "fix(git): disable temporarely async prompt",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2024-03-07T16:17:27+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/32d4389aa6e896b27d9786d142a5c44163104056"
+  },
+  {
+    "sha": "083cc2c8e8742bab8cce8c73a3e96f398e6b2da7",
+    "message": "feat(async)!: implement async prompt API and apply to git prompt (#12257)\n\nBREAKING CHANGE: the `git_prompt_info` prompt function has been\r\nreworked by default to use the new async prompt feature. If you're\r\nexperiencing issues see #12257.\r\n\r\nCo-authored-by: Carlo Sala <carlosalag@protonmail.com>",
+    "author": "mcornella",
+    "committer": "web-flow",
+    "date": "2024-03-07T13:39:05+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/083cc2c8e8742bab8cce8c73a3e96f398e6b2da7"
+  },
+  {
+    "sha": "4fca7ccb55eb4904f515806ffca51d27ee1cc670",
+    "message": "feat(tools): update `supports_hyperlinks` (#12258)\n\nUpdate to https://github.com/zkat/supports-hyperlinks/releases/tag/v3.0.0",
+    "author": "overhacked",
+    "committer": "web-flow",
+    "date": "2024-03-07T08:54:43+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/4fca7ccb55eb4904f515806ffca51d27ee1cc670"
+  },
+  {
+    "sha": "2a71aa50170db6892abb3e173ba425c554744b37",
+    "message": "chore(gitfast): remove update script (#12262)\n\nCo-authored-by: Carlo Sala <carlosalag@protonmail.com>",
+    "author": "felipec",
+    "committer": "web-flow",
+    "date": "2024-03-07T08:47:15+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/2a71aa50170db6892abb3e173ba425c554744b37"
+  },
+  {
+    "sha": "fd01fd66ce27c669e5ffaea94460a37423d1e134",
+    "message": "perf(nvm): don't call `nvm version` on every cd\n\nNow we only call `nvm version` in case we changed directory and we are\nnot anymore in a `.nvmrc` directory.\nSee https://github.com/nvm-sh/nvm/pull/2874",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2024-03-04T10:08:49+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/fd01fd66ce27c669e5ffaea94460a37423d1e134"
+  },
+  {
+    "sha": "94aa49c0b96fed98d2751107301c16f32de13383",
+    "message": "feat(nvm)!: make `lazy` and `autoload` options compatible\n\nBREAKING CHANGE: Prior to this commit, if `lazy` and `autoload` options\nwere enabled at the same time, `lazy` was getting overriden and only\n`autoload` was taken into account.\nNow they work together and `autoload` will be enabled after `nvm` has\nbeen lazy-loaded.\n\nCloses #11690",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2024-03-04T10:02:37+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/94aa49c0b96fed98d2751107301c16f32de13383"
+  },
+  {
+    "sha": "0ea0d14288d68aba026d47517009233846c7b409",
+    "message": "fix(nvm): remove zsh completion\n\nWe rely on official bash completion now on.",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2024-03-04T09:47:34+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/0ea0d14288d68aba026d47517009233846c7b409"
+  },
+  {
+    "sha": "da16258c5c261606d56836c0fce77188515a6c0e",
+    "message": "fix(terraform): fix completion repeating flags with value (#12256)",
+    "author": "maxbrunet",
+    "committer": "web-flow",
+    "date": "2024-03-04T07:28:00+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/da16258c5c261606d56836c0fce77188515a6c0e"
+  },
+  {
+    "sha": "f17aa2ffa8c12b71518f1b0233edca3a0dd7cade",
+    "message": "fix(terraform): pass `-chdir` to completion commands (#12254)",
+    "author": "maxbrunet",
+    "committer": "web-flow",
+    "date": "2024-03-03T20:22:41+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/f17aa2ffa8c12b71518f1b0233edca3a0dd7cade"
+  },
+  {
+    "sha": "12cd3b3e399d39b2b458fdd8f1f6286250253476",
+    "message": "feat(python): add auto venv activation (#12248)\n\nCo-authored-by: Carlo Sala <carlosalag@protonmail.com>",
+    "author": "rcrews",
+    "committer": "web-flow",
+    "date": "2024-03-03T12:04:19+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/12cd3b3e399d39b2b458fdd8f1f6286250253476"
+  },
+  {
+    "sha": "97a86ed1678022683d9f0113ada51f4ed8aa7375",
+    "message": "feat(terraform): update completion to `v1.7` (#12252)",
+    "author": "maxbrunet",
+    "committer": "web-flow",
+    "date": "2024-03-03T10:56:40+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/97a86ed1678022683d9f0113ada51f4ed8aa7375"
+  },
+  {
+    "sha": "70395a64637ad1a94b11f6007f29ee0c0d716884",
+    "message": "fix(git): do not use `+=` in sh script\n\nFixes #12251",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2024-03-03T10:22:25+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/70395a64637ad1a94b11f6007f29ee0c0d716884"
+  },
+  {
+    "sha": "458fc2e1df4757e64b036edee17ccdefdde41f73",
+    "message": "docs(git-commit): add warning",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2024-03-02T09:05:54+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/458fc2e1df4757e64b036edee17ccdefdde41f73"
+  },
+  {
+    "sha": "b6c1de87b01aaf5eb434b86b1d32b92cb37467bb",
+    "message": "fix(git-commit): add omz version check",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2024-03-02T09:05:44+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/b6c1de87b01aaf5eb434b86b1d32b92cb37467bb"
+  },
+  {
+    "sha": "2c62584b8389cb9510c12f7c28b5ca7970619277",
+    "message": "fix(tmux):  use full offset parameter (#12249)",
+    "author": "zhangtianze1997",
+    "committer": "web-flow",
+    "date": "2024-03-02T08:12:34+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/2c62584b8389cb9510c12f7c28b5ca7970619277"
+  },
+  {
+    "sha": "8e088ded8289a9db2a9f2c03cab618d6dd017dd7",
+    "message": "docs(git-commit): document attention flag",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2024-03-02T00:25:20+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/8e088ded8289a9db2a9f2c03cab618d6dd017dd7"
+  },
+  {
+    "sha": "3ee108ccb301dd4143080e8bfd8f9ae869957a2e",
+    "message": "feat(git-commit): add `-a | --attention` flag\n\nRefactor function as well to reduce flaws and increase stability\n\nCloses #12234\n\nCo-authored-by: Carlo Sala <carlosalag@protonmail.com>",
+    "author": "rejmann",
+    "committer": "carlosala",
+    "date": "2024-03-02T00:21:30+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/3ee108ccb301dd4143080e8bfd8f9ae869957a2e"
+  },
+  {
+    "sha": "e3216d15c2d2ee81716e4c2cbc999b4bed5694d9",
+    "message": "fix(git-commit)!: allow alias update\n\nBREAKING CHANGE: Prior to this commit, git aliases were not being\nupdated after every update of oh-my-zsh. In case you were using\ngit-commit plugin before this commit, please remove your git aliases to\nproceed.",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2024-03-01T23:57:26+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/e3216d15c2d2ee81716e4c2cbc999b4bed5694d9"
+  },
+  {
+    "sha": "0008534147a28eeeea52cfd92154ae2e801678ae",
+    "message": "fix(tmux): regression with detached sessions\n\nSee https://github.com/ohmyzsh/ohmyzsh/pull/12242#issuecomment-1973236605",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2024-03-01T15:44:20+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/0008534147a28eeeea52cfd92154ae2e801678ae"
+  },
+  {
+    "sha": "9730915910c6cc7640f8af6063ffb93becf0414a",
+    "message": "feat(kube-ps1): add symlink support (#12208)",
+    "author": null,
+    "committer": "web-flow",
+    "date": "2024-02-29T21:07:10+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/9730915910c6cc7640f8af6063ffb93becf0414a"
+  },
+  {
+    "sha": "50fd98e5a6c9d7c36b0cc678f577f7ce1d181bea",
+    "message": "fix(ssh): allow multiple definitions per host (#12227)",
+    "author": "Y3K",
+    "committer": "web-flow",
+    "date": "2024-02-29T20:59:27+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/50fd98e5a6c9d7c36b0cc678f577f7ce1d181bea"
+  },
+  {
+    "sha": "65b23a3328bfd7ddf3234de4538fa7c3e9644491",
+    "message": "fix(tmux): do not pass empty flags to aliases (#12232)\n\nThis enables compatibility with tmux >3.3a\r\n\r\nCo-authored-by: Carlo Sala <carlosalag@protonmail.com>",
+    "author": "detroyejr",
+    "committer": "web-flow",
+    "date": "2024-02-29T18:05:54+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/65b23a3328bfd7ddf3234de4538fa7c3e9644491"
+  },
+  {
+    "sha": "6a65ac90259d87f7549c581372403405ef01b7d2",
+    "message": "feat(eza): create plugin (#12237)\n\nCo-authored-by: Carlo Sala <carlosalag@protonmail.com>",
+    "author": "pepoluan",
+    "committer": "web-flow",
+    "date": "2024-02-29T08:40:40+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/6a65ac90259d87f7549c581372403405ef01b7d2"
+  },
+  {
+    "sha": "51bf9fc2def19f1d3059c15059df21ddddb518fd",
+    "message": "feat(tmux): prioritize `tmux` terminfo (#12243)\n\nCo-authored-by: Carlo Sala <carlosalag@protonmail.com>",
+    "author": "pepoluan",
+    "committer": "web-flow",
+    "date": "2024-02-28T09:52:09+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/51bf9fc2def19f1d3059c15059df21ddddb518fd"
+  },
+  {
+    "sha": "c891b7e6ada5427f4c8cca05c8ed1ae33cb49943",
+    "message": "feat(tmux): add option for detached mode (#12242)",
+    "author": null,
+    "committer": "web-flow",
+    "date": "2024-02-27T19:09:02+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/c891b7e6ada5427f4c8cca05c8ed1ae33cb49943"
+  },
+  {
+    "sha": "fcab8f161139d04fb1137be815d8130584a99713",
+    "message": "docs(ansible): remove duplicated alias entry (#12235)",
+    "author": "morete",
+    "committer": "web-flow",
+    "date": "2024-02-23T10:25:53+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/fcab8f161139d04fb1137be815d8130584a99713"
+  },
+  {
+    "sha": "40ff950fcd081078a8cd3de0eaab784f85c681d5",
+    "message": "fix(docker): support completion on snap installs (#12224)",
+    "author": "orens",
+    "committer": "web-flow",
+    "date": "2024-02-20T09:59:12+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/40ff950fcd081078a8cd3de0eaab784f85c681d5"
+  },
+  {
+    "sha": "15ffbdd346daa58de6701d3421787012420aa6cc",
+    "message": "feat(zoxide): add option to override cmd (#12218)",
+    "author": "naydichev",
+    "committer": "web-flow",
+    "date": "2024-02-19T09:29:37+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/15ffbdd346daa58de6701d3421787012420aa6cc"
+  },
+  {
+    "sha": "872b5cd4086a5547dbf788dda4e96ab3868cf59b",
+    "message": "docs(kubectx): add quoting to array keys (#12216)",
+    "author": "m90",
+    "committer": "web-flow",
+    "date": "2024-02-14T11:14:08+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/872b5cd4086a5547dbf788dda4e96ab3868cf59b"
+  },
+  {
+    "sha": "f9bbf6047b35ff00ea398857d2a09ffea5cd8bfa",
+    "message": "ci: bump `actions/checkout` version (#12210)",
+    "author": "boidolr",
+    "committer": "web-flow",
+    "date": "2024-02-13T16:32:44+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/f9bbf6047b35ff00ea398857d2a09ffea5cd8bfa"
+  },
+  {
+    "sha": "514d5736ea7b1af2cb2e6617048236aa9b34fc51",
+    "message": "ci: enable dependabot",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2024-02-13T16:25:16+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/514d5736ea7b1af2cb2e6617048236aa9b34fc51"
+  },
+  {
+    "sha": "8f22370af8bd390ea3b8610da1ccf388826d909d",
+    "message": "fix(key-bindings): bind default arrow keys to `beginning-search`\n\nFixes #12197",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2024-02-12T08:48:38+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/8f22370af8bd390ea3b8610da1ccf388826d909d"
+  },
+  {
+    "sha": "bdcb4d9d1f36d5d82720dfd53f0c95242ab62dae",
+    "message": "feat(bira): add support for `kube-ps1` prompt (#8437)",
+    "author": "SgtDaJim",
+    "committer": "web-flow",
+    "date": "2024-02-12T08:43:52+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/bdcb4d9d1f36d5d82720dfd53f0c95242ab62dae"
+  },
+  {
+    "sha": "fff073b55defed72a0a1aac4e853b165f208735b",
+    "message": "style(completion): remove extra space (#12206)",
+    "author": "vladdoster",
+    "committer": "web-flow",
+    "date": "2024-02-08T14:41:34+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/fff073b55defed72a0a1aac4e853b165f208735b"
+  },
+  {
+    "sha": "43613d7b710f9a06971fac48dea3301bbc15b579",
+    "message": "fix(web-search): use pattern instead of regex\n\nCloses #12202",
+    "author": "carlosala",
+    "committer": "carlosala",
+    "date": "2024-02-07T10:16:36+00:00",
+    "url": "https://github.com/ohmyzsh/ohmyzsh/commit/43613d7b710f9a06971fac48dea3301bbc15b579"
+  }
+]

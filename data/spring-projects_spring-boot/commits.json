@@ -1,0 +1,4002 @@
+[
+  {
+    "sha": "c0c66e2ac36313039809502043e7af092b757a66",
+    "message": "Update SNI test app to use spring-boot-starter-webmvc",
+    "author": "wilkinsona",
+    "committer": "wilkinsona",
+    "date": "2025-10-23T16:16:45+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/c0c66e2ac36313039809502043e7af092b757a66"
+  },
+  {
+    "sha": "8978d8c359b47f49cf145911ddb61c98e351bef9",
+    "message": "Avoid using deprecated spring-boot-starter-web",
+    "author": "wilkinsona",
+    "committer": "wilkinsona",
+    "date": "2025-10-23T15:34:05+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/8978d8c359b47f49cf145911ddb61c98e351bef9"
+  },
+  {
+    "sha": "fb2e89875baac330ea3d9dd4e488c166bdc2e5d3",
+    "message": "Merge branch '3.5.x'",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-23T13:12:53+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/fb2e89875baac330ea3d9dd4e488c166bdc2e5d3"
+  },
+  {
+    "sha": "ce6423e5651901ff424c9e8e60841ccc051125aa",
+    "message": "Next development version (v3.5.8-SNAPSHOT)",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-23T13:09:31+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/ce6423e5651901ff424c9e8e60841ccc051125aa"
+  },
+  {
+    "sha": "728cb95a1747b383068e4b16dcc5886e9c4ae1e4",
+    "message": "Fix formatting",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-23T12:12:50+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/728cb95a1747b383068e4b16dcc5886e9c4ae1e4"
+  },
+  {
+    "sha": "f409aca47156a4ba33fb376ead7586c0d86439bd",
+    "message": "Add missing modules to configuration metadata changelog generator\n\nCloses gh-47758",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-23T07:18:59+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/f409aca47156a4ba33fb376ead7586c0d86439bd"
+  },
+  {
+    "sha": "915750f63497fbac4241ee30ae4f6b8b5206107d",
+    "message": "Upgrade to Spring Framework 7.0.0-RC2\n\nCloses gh-47743",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-23T11:56:37+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/915750f63497fbac4241ee30ae4f6b8b5206107d"
+  },
+  {
+    "sha": "1275595f0b42dad2d47aa9fea1dde7ffa6434f73",
+    "message": "Make spring-boot-transaction an api dependency of spring-boot-jdbc\n\nCloses gh-47764",
+    "author": "wilkinsona",
+    "committer": "wilkinsona",
+    "date": "2025-10-23T11:54:37+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/1275595f0b42dad2d47aa9fea1dde7ffa6434f73"
+  },
+  {
+    "sha": "aa95282290e9d3cd1bdf827f5614bdafdb0e9676",
+    "message": "Polish `@since` tags\n\nCloses gh-47779",
+    "author": "wilkinsona",
+    "committer": "wilkinsona",
+    "date": "2025-10-23T11:07:00+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/aa95282290e9d3cd1bdf827f5614bdafdb0e9676"
+  },
+  {
+    "sha": "f5dbd8550f4991d736d411d3b24438c70f7aa261",
+    "message": "Stop Log4j2 configuration to hopefully close the log file\n\nSee gh-47424",
+    "author": "wilkinsona",
+    "committer": "wilkinsona",
+    "date": "2025-10-23T11:06:43+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/f5dbd8550f4991d736d411d3b24438c70f7aa261"
+  },
+  {
+    "sha": "2c563004d5fd76d06df6bf8f6eb858e33d0f30cd",
+    "message": "Clean up logging system properties to avoid test pollution\n\nSee gh-47424",
+    "author": "wilkinsona",
+    "committer": "wilkinsona",
+    "date": "2025-10-23T10:02:57+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/2c563004d5fd76d06df6bf8f6eb858e33d0f30cd"
+  },
+  {
+    "sha": "a120ed43834352bad7e04255ddd09d9f85235882",
+    "message": "Stop logger context so that file handlers are not leaked\n\nSee gh-47424",
+    "author": "wilkinsona",
+    "committer": "wilkinsona",
+    "date": "2025-10-23T09:35:44+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/a120ed43834352bad7e04255ddd09d9f85235882"
+  },
+  {
+    "sha": "b965ae1f9810e180c79e09cb3c787eec741d8e6c",
+    "message": "Add deprecation note for Jackson properties.\n\nThis commit adds metadata for spring.jackson.generator and\nspring.jackson.parser to hint at a partial replacement.\n\nCloses gh-47778",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-23T09:44:25+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/b965ae1f9810e180c79e09cb3c787eec741d8e6c"
+  },
+  {
+    "sha": "835cd9d720b13dd52e6cb541802a4122814d484f",
+    "message": "Merge pull request #47721 from quaff\n\n* pr/47721:\n  Polish \"Configure devtools to set trace probability to 100% by default\"\n  Configure devtools to set trace probability to 100% by default\n\nCloses gh-47721",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-23T09:30:15+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/835cd9d720b13dd52e6cb541802a4122814d484f"
+  },
+  {
+    "sha": "ebcb646efbe5c7a3b3fd993e1010f14a648320a8",
+    "message": "Polish \"Configure devtools to set trace probability to 100% by default\"\n\nSee gh-47721",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-23T09:28:15+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/ebcb646efbe5c7a3b3fd993e1010f14a648320a8"
+  },
+  {
+    "sha": "97e7753cdbcd4382794e4e6a432226cc9b2adc6e",
+    "message": "Configure devtools to set trace probability to 100% by default\n\nSee gh-47721\n\nSigned-off-by: Yanming Zhou <zhouyanming@gmail.com>",
+    "author": "quaff",
+    "committer": "snicoll",
+    "date": "2025-10-21T02:55:59+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/97e7753cdbcd4382794e4e6a432226cc9b2adc6e"
+  },
+  {
+    "sha": "ffc822d8529616b63708ce0e704740d87be823ec",
+    "message": "Revisit metrics and tracing test properties\n\nThis commit renames 'spring.test.metrics.auto-configure' and\n'spring.test.tracing.auto-configure' for consistency with the non-test\nproperties. It also adds a configuration metadata entry for\n'spring.test.observability.auto-configure' that's superseded by these\ntwo properties.\n\nCloses gh-47776",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-23T09:10:44+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/ffc822d8529616b63708ce0e704740d87be823ec"
+  },
+  {
+    "sha": "58d8b938ef672456b85bd174535c4176d7696a27",
+    "message": "Add dependency to spring-boot-starter-batch\n\nCloses gh-47777",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-23T09:08:48+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/58d8b938ef672456b85bd174535c4176d7696a27"
+  },
+  {
+    "sha": "26ea6b55ee318af30708fbe4cd87485939cd07ac",
+    "message": "Merge branch '3.5.x'",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-23T08:49:14+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/26ea6b55ee318af30708fbe4cd87485939cd07ac"
+  },
+  {
+    "sha": "af07358549ca23f95decb5f6d1ccb239d78f7ddc",
+    "message": "Merge branch '3.4.x' into 3.5.x\n\nCloses gh-47775",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-23T08:49:02+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/af07358549ca23f95decb5f6d1ccb239d78f7ddc"
+  },
+  {
+    "sha": "b0bef35478cfad7efcc3d065cd6b2652703ef1d6",
+    "message": "Document missing spring.test.* properties\n\nCloses gh-47236",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-23T07:39:27+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/b0bef35478cfad7efcc3d065cd6b2652703ef1d6"
+  },
+  {
+    "sha": "e4fbabd74dc1ac5d688cd2ef2cfbf85a4b942268",
+    "message": "Merge branch '3.5.x'",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-23T08:39:56+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/e4fbabd74dc1ac5d688cd2ef2cfbf85a4b942268"
+  },
+  {
+    "sha": "6683d0f49665a14821b5f6165a04d68bc29da755",
+    "message": "Merge branch '3.4.x' into 3.5.x",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-23T08:39:44+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/6683d0f49665a14821b5f6165a04d68bc29da755"
+  },
+  {
+    "sha": "5ba3642364fda0988902ac3456ba8c4530ae7ec5",
+    "message": "Next development version (v3.4.12-SNAPSHOT)",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-23T08:38:32+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/5ba3642364fda0988902ac3456ba8c4530ae7ec5"
+  },
+  {
+    "sha": "3b8a35f531f49264bee1ca697ea86b7dcc006923",
+    "message": "Remove configuration-properties plugin\n\nThe webflux-test module only has manual metadata so we shouldn't use\nthe plugin as it kicks of the annotation processor and that doesn't\ngenerate anything.",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-23T07:26:29+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/3b8a35f531f49264bee1ca697ea86b7dcc006923"
+  },
+  {
+    "sha": "08819f0b0dd3641ebcb4f43dfc669d13c2c3d9a6",
+    "message": "Merge pull request #47424 from ppkarwasz\n\n* pr/47424:\n  Polish 'Simplify Log4J2LoggingSystem'\n  Simplify Log4J2LoggingSystem\n\nCloses gh-47424",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-23T06:49:46+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/08819f0b0dd3641ebcb4f43dfc669d13c2c3d9a6"
+  },
+  {
+    "sha": "152635159cf2f90b08f005c0c32d209f527dd8c8",
+    "message": "Complete modules to be used for generating the changelog\n\nSee gh-47758",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-23T06:46:27+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/152635159cf2f90b08f005c0c32d209f527dd8c8"
+  },
+  {
+    "sha": "1a8402e93829871a9e7e347a1646f8af280ab9b3",
+    "message": "Polish 'Simplify Log4J2LoggingSystem'\n\nSee gh-47424",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-23T05:57:35+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/1a8402e93829871a9e7e347a1646f8af280ab9b3"
+  },
+  {
+    "sha": "7d34320401661a582f925886ce4eddeeaa537662",
+    "message": "Simplify Log4J2LoggingSystem\n\nStreamline and harden `Log4J2LoggingSystem` by delegating more\nfunctionality. The commit makes updates in two key areas:\n\nPreviously, each method fetched the `LoggerContext` directly from\n`LogManager` and cast it to `....core.LoggerContext`. This approach\nhas several issues:\n\n* ClassCastException risks:\n  - When Log4j Core is on the classpath but not the active implementation\n    (e.g. when `log4j-to-slf4j` is used).\n  - During shutdown, when `LogManager` may return a `SimpleLoggerContext`\n    (see spring-projects/spring-boot#26953).\n\n* Unexpected reinitialization:\n  - If the logger context had already been stopped, `Log4J2LoggingSystem`\n    would trigger creation of a new context, even mid-shutdown.\n\nConfiguration file detection was previously hardcoded in\n`Log4J2LoggingSystem`, which limited flexibility:\n\n* Harder to support additional configuration formats.\n\n* Coupled Spring Boot to internal Log4j Core classes such as\n  `AuthorizationProvider`.\n\nThis change now delegates configuration resolution to Log4j. This reduces\nreliance on internal APIs and allows Log4j Core to handle configuration\nformats and factories more naturally.\n\nSigned-off-by: Piotr P. Karwasz <piotr@github.copernik.eu>\n\nSee gh-47424",
+    "author": "ppkarwasz",
+    "committer": "philwebb",
+    "date": "2025-10-06T11:56:24+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/7d34320401661a582f925886ce4eddeeaa537662"
+  },
+  {
+    "sha": "debbec8ee1b9bb42a4f166cb84c45936dbd12c6f",
+    "message": "Merge branch '3.5.x'\n\nCloses gh-47772",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-23T05:10:32+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/debbec8ee1b9bb42a4f166cb84c45936dbd12c6f"
+  },
+  {
+    "sha": "59aba4e54d75bad73b744667dc08cfb19b7febfb",
+    "message": "Merge branch '3.4.x' into 3.5.x\n\nCloses gh-47771",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-23T05:06:30+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/59aba4e54d75bad73b744667dc08cfb19b7febfb"
+  },
+  {
+    "sha": "4525a0c3d4221aa26f0b5cedca56d282ae231ad1",
+    "message": "Merge pull request #47284 from DKARAGODIN\n\n* pr/47284:\n  Write signature files to uber wars for Oracle Java 17 verification\n\nCloses gh-47284",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-23T05:05:39+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/4525a0c3d4221aa26f0b5cedca56d282ae231ad1"
+  },
+  {
+    "sha": "43d91aee384e83b6e4d3a2195141547d8c1f315e",
+    "message": "Write signature files to uber wars for Oracle Java 17 verification\n\nExtend commit 33c5e126 to include uber Wars.\n\nSee gh-47284\n\nSigned-off-by: Dmitrii Karagodin <4319788@gmail.com>",
+    "author": "DKARAGODIN",
+    "committer": "philwebb",
+    "date": "2025-09-19T18:59:00+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/43d91aee384e83b6e4d3a2195141547d8c1f315e"
+  },
+  {
+    "sha": "770c94607c939bb509538205dfc70f2182d785eb",
+    "message": "Refine 'Introduce a shared abstraction for database initialization'\n\nUse test fixtures to keep getSettings() package-private\n\nSee gh-46213",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-23T02:34:00+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/770c94607c939bb509538205dfc70f2182d785eb"
+  },
+  {
+    "sha": "87954afe37145df94d53de9078bbf13b1f25e59e",
+    "message": "Upgrade to Spring Batch 6.0.0-RC1\n\nCloses gh-47484",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-22T23:55:06+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/87954afe37145df94d53de9078bbf13b1f25e59e"
+  },
+  {
+    "sha": "0789b07169378447d4d75d5b153318480f349efe",
+    "message": "Upgrade to Cassandra Driver 4.19.1\n\nCloses gh-47770",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-22T23:55:05+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/0789b07169378447d4d75d5b153318480f349efe"
+  },
+  {
+    "sha": "98e124df8fcc466278b34e9a1a575276ea8bed20",
+    "message": "Upgrade to ActiveMQ 6.1.8\n\nCloses gh-47769",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-22T23:55:01+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/98e124df8fcc466278b34e9a1a575276ea8bed20"
+  },
+  {
+    "sha": "4b3b9168be9f699570111fe0ea2d7250a862e8fd",
+    "message": "Merge branch '3.5.x'",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-22T23:50:25+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/4b3b9168be9f699570111fe0ea2d7250a862e8fd"
+  },
+  {
+    "sha": "eaad688dd253601e47b96746a4fe3d51dec1194d",
+    "message": "Upgrade to Spring Batch 5.2.4\n\nCloses gh-47487",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-22T23:49:57+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/eaad688dd253601e47b96746a4fe3d51dec1194d"
+  },
+  {
+    "sha": "edee2de8371dd8d2f25c1fec1121a80849959817",
+    "message": "Upgrade to Cassandra Driver 4.19.1\n\nCloses gh-47768",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-22T23:49:57+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/edee2de8371dd8d2f25c1fec1121a80849959817"
+  },
+  {
+    "sha": "2bfc31e696e4bd16e737f8709dc30bbd4b6e2f06",
+    "message": "Upgrade to ActiveMQ 6.1.8\n\nCloses gh-47767",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-22T23:49:53+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/2bfc31e696e4bd16e737f8709dc30bbd4b6e2f06"
+  },
+  {
+    "sha": "15dd5018e2a427dd6da344f51f59a46fb18305bd",
+    "message": "Merge branch '3.4.x' into 3.5.x",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-22T23:47:39+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/15dd5018e2a427dd6da344f51f59a46fb18305bd"
+  },
+  {
+    "sha": "b361a1f5e315f5813c4a7b567499c81a819e8986",
+    "message": "Upgrade to Spring Batch 5.2.4\n\nCloses gh-47486",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-22T23:40:13+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/b361a1f5e315f5813c4a7b567499c81a819e8986"
+  },
+  {
+    "sha": "923892860f46857e2ec337c4a2f4acb60ce54b03",
+    "message": "Upgrade to ActiveMQ 6.1.8\n\nCloses gh-47766",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-22T23:40:13+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/923892860f46857e2ec337c4a2f4acb60ce54b03"
+  },
+  {
+    "sha": "caf4e9b4173ca63b30e46dc98ac5df5db4f1e422",
+    "message": "Merge pull request #46213 from quaff\n\n* pr/46213:\n  Polish 'Introduce a shared abstraction for database initialization'\n  Introduce a shared abstraction for database initialization\n\nCloses gh-46213",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-22T20:37:57+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/caf4e9b4173ca63b30e46dc98ac5df5db4f1e422"
+  },
+  {
+    "sha": "84274a2b40b4928f4254576138b588928adfc7d2",
+    "message": "Polish 'Introduce a shared abstraction for database initialization'\n\nSee gh-46213",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-22T20:37:20+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/84274a2b40b4928f4254576138b588928adfc7d2"
+  },
+  {
+    "sha": "001230c38922466f948177b5ce96017a74d58b86",
+    "message": "Introduce a shared abstraction for database initialization\n\nAdd a new shared abstraction used by Spring Batch,\nSpring Integration, Spring Session and Quartz.\n\nSee gh-46213\n\nSigned-off-by: Yanming Zhou <zhouyanming@gmail.com>",
+    "author": "quaff",
+    "committer": "philwebb",
+    "date": "2025-05-06T19:28:46+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/001230c38922466f948177b5ce96017a74d58b86"
+  },
+  {
+    "sha": "cb976ba38d7f89c7ced5146820dcb63c32786f7e",
+    "message": "Remove @Primary for auto-configured CBORMapper\n\nCloses gh-47641",
+    "author": "wilkinsona",
+    "committer": "wilkinsona",
+    "date": "2025-10-22T15:26:54+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/cb976ba38d7f89c7ced5146820dcb63c32786f7e"
+  },
+  {
+    "sha": "85f330586a12e9ad7be93776239458da95b1dd1e",
+    "message": "Document properties that were removed without a deprecation period\n\nThis commit documents properties that are removed without being\ndeprecated first. Previously those properties were undocumented.\n\nCloses gh-47762",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-22T14:41:47+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/85f330586a12e9ad7be93776239458da95b1dd1e"
+  },
+  {
+    "sha": "d8be5ca7c30023f57f09afaad8604c33fd2eae84",
+    "message": "Document properties that were added as deprecated\n\nThis commit handles a corner case where we have to add properties in\na release that represents something we mean to remove but that's not\nready to go away just yet.\n\nThose properties are now considered in the changelog, but  marked as\ndeprecated.\n\nCloses gh-47759",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-22T11:33:26+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/d8be5ca7c30023f57f09afaad8604c33fd2eae84"
+  },
+  {
+    "sha": "1cfba0406eddb6215efdcd1ec452b42683cf9626",
+    "message": "Merge pull request #47706 from var4609\n\n* gh-47706:\n  Migrate from Dokkatoo to Dokka\n\nCloses gh-47706",
+    "author": "wilkinsona",
+    "committer": "wilkinsona",
+    "date": "2025-10-22T14:50:36+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/1cfba0406eddb6215efdcd1ec452b42683cf9626"
+  },
+  {
+    "sha": "f84b17c7519d48eed3f2b07504f48e0f83cc4d6e",
+    "message": "Migrate from Dokkatoo to Dokka\n\nThis commit migrates from Dokkatoo to Dokka for generation of Kotlin\nAPI documentation.\n\nSee gh-47706\n\nSigned-off-by: Varun Patni <varun.patni1@gmail.com>",
+    "author": "var4609",
+    "committer": "wilkinsona",
+    "date": "2025-10-19T18:35:40+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/f84b17c7519d48eed3f2b07504f48e0f83cc4d6e"
+  },
+  {
+    "sha": "918892fc1a7a1678e378ec1d4a1f1934179e5c4c",
+    "message": "Correct the contents of the Kotlin API documentation\n\nCloses gh-47761",
+    "author": "wilkinsona",
+    "committer": "wilkinsona",
+    "date": "2025-10-22T14:38:28+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/918892fc1a7a1678e378ec1d4a1f1934179e5c4c"
+  },
+  {
+    "sha": "0ffc4649a657655c8655011252633a4de9773754",
+    "message": "Polish",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-22T14:43:50+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/0ffc4649a657655c8655011252633a4de9773754"
+  },
+  {
+    "sha": "5862d70725a54cd8ce0caaa790c09788f4b25967",
+    "message": "Polish description of 'spring.http.converters.preferred-json-mapper'",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-22T14:43:12+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/5862d70725a54cd8ce0caaa790c09788f4b25967"
+  },
+  {
+    "sha": "4e94f2693568130739a7d394b3991dd9ee04374d",
+    "message": "Support JMX endpoints when only Jackson 2 is present\n\nCloses gh-47688",
+    "author": "wilkinsona",
+    "committer": "wilkinsona",
+    "date": "2025-10-22T13:40:59+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/4e94f2693568130739a7d394b3991dd9ee04374d"
+  },
+  {
+    "sha": "8292954076874062b89c83273a59d7f0962069e1",
+    "message": "Revert \"Use spring.restdocs as prefix for Spring REST Docs properties\"\n\nThis reverts commits a502f4d and 661574b.\n\nCloses gh-47481",
+    "author": "wilkinsona",
+    "committer": "wilkinsona",
+    "date": "2025-10-22T12:27:14+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/8292954076874062b89c83273a59d7f0962069e1"
+  },
+  {
+    "sha": "704456120a5319a10263c7f80f1ec659b826b4fb",
+    "message": "Merge branch '3.5.x'\n\nCloses gh-47670",
+    "author": "wilkinsona",
+    "committer": "wilkinsona",
+    "date": "2025-10-22T09:48:23+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/704456120a5319a10263c7f80f1ec659b826b4fb"
+  },
+  {
+    "sha": "41092f36e09a818ac054da05e90c7b70a7bf3238",
+    "message": "Merge branch '3.4.x' into 3.5.x\n\nCloses gh-47669",
+    "author": "wilkinsona",
+    "committer": "wilkinsona",
+    "date": "2025-10-22T09:48:09+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/41092f36e09a818ac054da05e90c7b70a7bf3238"
+  },
+  {
+    "sha": "c249d952abe2bb2fd18fbff69e5446c2403fd94c",
+    "message": "Omit properties deprecated at error level from new appendix\n\nCloses gh-47622",
+    "author": "wilkinsona",
+    "committer": "wilkinsona",
+    "date": "2025-10-22T09:46:35+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/c249d952abe2bb2fd18fbff69e5446c2403fd94c"
+  },
+  {
+    "sha": "635e766aaf4c3e47e4884daa96fbefffced91bff",
+    "message": "Make it easier to create executable and deployable war\n\nCloses gh-46944",
+    "author": "wilkinsona",
+    "committer": "wilkinsona",
+    "date": "2025-10-21T15:27:41+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/635e766aaf4c3e47e4884daa96fbefffced91bff"
+  },
+  {
+    "sha": "a3ca741c56d087acabef079199e748894dfc126a",
+    "message": "Merge branch '3.5.x'\n\nCloses gh-47757",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-22T08:14:03+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/a3ca741c56d087acabef079199e748894dfc126a"
+  },
+  {
+    "sha": "a57b796abf856ed33c63f0342fcbec1b937d622b",
+    "message": "Merge branch '3.4.x' into 3.5.x\n\nCloses gh-47756",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-22T08:13:54+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/a57b796abf856ed33c63f0342fcbec1b937d622b"
+  },
+  {
+    "sha": "92e61fd328da233cac170d36ff898d6d3bb6a375",
+    "message": "Merge pull request #47416 from dependabot[bot]\n\n* pr/47416:\n  Polish \"Bump gradle/actions from 4.4.4 to 5.0.0\"\n  Bump gradle/actions from 4.4.4 to 5.0.0\n\nCloses gh-47416",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-22T08:13:46+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/92e61fd328da233cac170d36ff898d6d3bb6a375"
+  },
+  {
+    "sha": "ba27452de040473ace1dff15dc84eb49edeef9f4",
+    "message": "Polish \"Bump gradle/actions from 4.4.4 to 5.0.0\"\n\nSee gh-47416",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-22T08:13:34+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/ba27452de040473ace1dff15dc84eb49edeef9f4"
+  },
+  {
+    "sha": "f44def32cae0a93e9e74ced927a7618858518df5",
+    "message": "Bump gradle/actions from 4.4.4 to 5.0.0\n\nBumps [gradle/actions](https://github.com/gradle/actions) from 4.4.4 to 5.0.0.\n- [Release notes](https://github.com/gradle/actions/releases)\n- [Commits](https://github.com/gradle/actions/compare/748248ddd2a24f49513d8f472f81c3a07d4d50e1...4d9f0ba0025fe599b4ebab900eb7f3a1d93ef4c2)\n\n---\nupdated-dependencies:\n- dependency-name: gradle/actions\n  dependency-version: 5.0.0\n  dependency-type: direct:production\n  update-type: version-update:semver-major\n...\n\nSee gh-47416\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+    "author": "dependabot[bot]",
+    "committer": "snicoll",
+    "date": "2025-10-14T13:44:33+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/f44def32cae0a93e9e74ced927a7618858518df5"
+  },
+  {
+    "sha": "95640adf5e0280bbbab0aa692018dc64d993cb11",
+    "message": "Merge branch '3.5.x'",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-22T07:28:32+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/95640adf5e0280bbbab0aa692018dc64d993cb11"
+  },
+  {
+    "sha": "250f418126bcd62c1a914738a2eb5c1d08ff0e9c",
+    "message": "Upgrade to GraphQL Java 24.3\n\nCloses gh-47755",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-22T07:22:50+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/250f418126bcd62c1a914738a2eb5c1d08ff0e9c"
+  },
+  {
+    "sha": "bdb7ab77ba11d17adaa20897303741dfdb34da94",
+    "message": "Merge branch '3.5.x'",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-22T07:15:50+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/bdb7ab77ba11d17adaa20897303741dfdb34da94"
+  },
+  {
+    "sha": "8569e2cccc7edace2b2ea9e60835c1cf16ff3e1f",
+    "message": "Merge branch '3.4.x' into 3.5.x",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-22T07:15:43+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/8569e2cccc7edace2b2ea9e60835c1cf16ff3e1f"
+  },
+  {
+    "sha": "8af6500c17a6af52ca0fbce7cb1c85d04aa74a51",
+    "message": "Upgrade to Spring Integration 6.5.3\n\nCloses gh-47615",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-22T07:15:08+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/8af6500c17a6af52ca0fbce7cb1c85d04aa74a51"
+  },
+  {
+    "sha": "bb57b713f2ee738decd9c062dced104def371a80",
+    "message": "Upgrade to Spring GraphQL 1.4.3\n\nCloses gh-47754",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-22T07:15:08+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/bb57b713f2ee738decd9c062dced104def371a80"
+  },
+  {
+    "sha": "67c25d9eb65f1d655f7628bf4918c753884b21d3",
+    "message": "Upgrade to Spring Integration 6.4.8\n\nCloses gh-47611",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-22T07:14:55+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/67c25d9eb65f1d655f7628bf4918c753884b21d3"
+  },
+  {
+    "sha": "e234684384493f7871fd643ab93aae2d68e3d3f5",
+    "message": "Upgrade to Spring Session 4.0.0-RC1\n\nCloses gh-47500",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-22T06:49:40+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/e234684384493f7871fd643ab93aae2d68e3d3f5"
+  },
+  {
+    "sha": "0bf9d3a37f4eb5df189f2172fde5dbd5c1db87b4",
+    "message": "Upgrade to Spring Pulsar 2.0.0-RC1\n\nCloses gh-47497",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-22T06:49:40+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/0bf9d3a37f4eb5df189f2172fde5dbd5c1db87b4"
+  },
+  {
+    "sha": "46a29e903a379901b67e2673512efc248f475263",
+    "message": "Upgrade to Spring Integration 7.0.0-RC1\n\nCloses gh-47494",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-22T06:49:40+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/46a29e903a379901b67e2673512efc248f475263"
+  },
+  {
+    "sha": "7fcfdfe351450cda7d24c0f4c8dea2421592d432",
+    "message": "Upgrade to Spring GraphQL 2.0.0-RC1\n\nCloses gh-47492",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-22T06:49:40+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/7fcfdfe351450cda7d24c0f4c8dea2421592d432"
+  },
+  {
+    "sha": "a7c4e9a049f53be61905f0c1e8eb4864444dd461",
+    "message": "Upgrade to Jackson Bom 3.0.1\n\nCloses gh-47753",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-22T06:49:39+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/a7c4e9a049f53be61905f0c1e8eb4864444dd461"
+  },
+  {
+    "sha": "2eca59c738997d247d4767ef1c18c930b6d72801",
+    "message": "Merge branch '3.5.x'",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-21T22:38:18+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/2eca59c738997d247d4767ef1c18c930b6d72801"
+  },
+  {
+    "sha": "55f00cf24cf1d3e675735b447c2ff8196ce6253e",
+    "message": "Fix merge issue causing checkArchitectureMain failure\n\nSee gh-47750",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-21T22:37:26+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/55f00cf24cf1d3e675735b447c2ff8196ce6253e"
+  },
+  {
+    "sha": "b6648fcaede432bd3e6a1324237907ae7a6e4f31",
+    "message": "Downgrade to GraphQL Java 2.4.3\n\nSee gh-47492",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-21T22:05:56+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/b6648fcaede432bd3e6a1324237907ae7a6e4f31"
+  },
+  {
+    "sha": "350179901ffd6bef044da0d45715ae5b8867b321",
+    "message": "Merge branch '3.5.x'\n\nCloses gh-47751",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-21T21:33:51+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/350179901ffd6bef044da0d45715ae5b8867b321"
+  },
+  {
+    "sha": "acaa93805045589a3193e9d37e35bcdde34c6276",
+    "message": "Merge branch '3.4.x' into 3.5.x\n\nCloses gh-47750",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-21T19:34:01+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/acaa93805045589a3193e9d37e35bcdde34c6276"
+  },
+  {
+    "sha": "a2b967177896b4a2dc9c1811ea49fc8abb41efa5",
+    "message": "Merge pull request #47429 from nosan\n\n* pr/47429:\n  Stop using @ConditionalOnClass on @Bean methods\n\nCloses gh-47429",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-21T19:28:04+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/a2b967177896b4a2dc9c1811ea49fc8abb41efa5"
+  },
+  {
+    "sha": "ba88ec7ed16bfead73feb58c07199f934969bd3b",
+    "message": "Stop using @ConditionalOnClass on @Bean methods\n\nSee gh-47429\n\nSigned-off-by: Dmytro Nosan <dimanosan@gmail.com>",
+    "author": "nosan",
+    "committer": "philwebb",
+    "date": "2025-10-07T10:27:25+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/ba88ec7ed16bfead73feb58c07199f934969bd3b"
+  },
+  {
+    "sha": "739cb529fbf9e59ad8350c717cb10db3d58faacb",
+    "message": "Merge branch '3.5.x'\n\nCloses gh-47749",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-21T18:29:19+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/739cb529fbf9e59ad8350c717cb10db3d58faacb"
+  },
+  {
+    "sha": "7c16f9ac20b321259ad31ff81f88f305d26fa2cd",
+    "message": "Merge branch '3.4.x' into 3.5.x\n\nCloses gh-47748",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-21T18:28:35+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/7c16f9ac20b321259ad31ff81f88f305d26fa2cd"
+  },
+  {
+    "sha": "4e4d3dafe3927cb4d1548424553249e41ee63803",
+    "message": "Merge pull request #47747 from ngocnhan-tran1996\n\n* pr/47747:\n  Fix typos\n\nCloses gh-47747",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-21T18:28:24+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/4e4d3dafe3927cb4d1548424553249e41ee63803"
+  },
+  {
+    "sha": "4bebd47c4ea60ec0a4c14d4a7405a559d94a0780",
+    "message": "Fix typos\n\nSee gh-47747",
+    "author": "ngocnhan-tran1996",
+    "committer": "philwebb",
+    "date": "2025-10-21T17:17:46+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/4bebd47c4ea60ec0a4c14d4a7405a559d94a0780"
+  },
+  {
+    "sha": "2210252c750d804ba2e4857d3fa5d5c203624d78",
+    "message": "Drop @TestAutoConfiguration annotation\n\nCloses gh-47746",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-21T17:33:14+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/2210252c750d804ba2e4857d3fa5d5c203624d78"
+  },
+  {
+    "sha": "9ff3bc0f97143e5d98a61cacc4f2e9dbc2cbfab2",
+    "message": "Merge branch '3.5.x'",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-21T16:37:42+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/9ff3bc0f97143e5d98a61cacc4f2e9dbc2cbfab2"
+  },
+  {
+    "sha": "5e53086e3e03a78fa79a89832a47ec6de1020c27",
+    "message": "Merge branch '3.4.x' into 3.5.x",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-21T16:37:36+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/5e53086e3e03a78fa79a89832a47ec6de1020c27"
+  },
+  {
+    "sha": "af8da21c20b254836b41cd87724de44298f32015",
+    "message": "Upgrade to Spring WS 5.0.0-RC1\n\nCloses gh-47501",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-21T16:37:29+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/af8da21c20b254836b41cd87724de44298f32015"
+  },
+  {
+    "sha": "b8e8da62d4e9e35f8595e804691051769e00b9d9",
+    "message": "Upgrade to Spring WS 4.1.2\n\nCloses gh-47467",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-21T16:35:35+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/b8e8da62d4e9e35f8595e804691051769e00b9d9"
+  },
+  {
+    "sha": "8e0f26c3a6fc2f240b8aa3395ae27843b2b200ec",
+    "message": "Upgrade to Spring Session 3.5.3\n\nCloses gh-47466",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-21T16:35:34+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/8e0f26c3a6fc2f240b8aa3395ae27843b2b200ec"
+  },
+  {
+    "sha": "8bd0078b3bd7098eb7bb4dd15183cce2767b4751",
+    "message": "Upgrade to Spring Pulsar 1.2.11\n\nCloses gh-47464",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-21T16:35:34+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/8bd0078b3bd7098eb7bb4dd15183cce2767b4751"
+  },
+  {
+    "sha": "33ad4a84346f08636232e2c1decb8b11aa145b62",
+    "message": "Upgrade to Spring Authorization Server 1.5.3\n\nCloses gh-47460",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-21T16:35:34+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/33ad4a84346f08636232e2c1decb8b11aa145b62"
+  },
+  {
+    "sha": "b1d863e968cf5341f548e2ed05bb4622ddea58bb",
+    "message": "Polish",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-21T16:35:18+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/b1d863e968cf5341f548e2ed05bb4622ddea58bb"
+  },
+  {
+    "sha": "f3465fefab977ecc41da31d79f5dd7945cd245b4",
+    "message": "Upgrade to Spring WS 4.0.16\n\nCloses gh-47456",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-21T16:32:21+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/f3465fefab977ecc41da31d79f5dd7945cd245b4"
+  },
+  {
+    "sha": "a1af560156fc954a31fc060b54469119b0dbce9c",
+    "message": "Upgrade to Spring Session 3.4.6\n\nCloses gh-47455",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-21T16:32:21+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/a1af560156fc954a31fc060b54469119b0dbce9c"
+  },
+  {
+    "sha": "d77748f96fc7d16e55099ad2121a91c6960de645",
+    "message": "Upgrade to Spring Pulsar 1.2.11\n\nCloses gh-47453",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-21T16:32:20+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/d77748f96fc7d16e55099ad2121a91c6960de645"
+  },
+  {
+    "sha": "d0af0fa9548a44cd9ee6a618683c063b0f3e7783",
+    "message": "Upgrade to Spring Authorization Server 1.4.6\n\nCloses gh-47449",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-21T16:32:20+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/d0af0fa9548a44cd9ee6a618683c063b0f3e7783"
+  },
+  {
+    "sha": "c094c98236da06a464cac369e75133291299d0e5",
+    "message": "Clarify that API versioning should be configured explicitly\n\nCloses gh-47373",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-21T13:46:22+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/c094c98236da06a464cac369e75133291299d0e5"
+  },
+  {
+    "sha": "509428cec7d4ab936b2762cc617db25f004f59bc",
+    "message": "Polish",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-21T13:43:46+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/509428cec7d4ab936b2762cc617db25f004f59bc"
+  },
+  {
+    "sha": "1b1ca89923c1cd52f6831022606825500df42d4d",
+    "message": "Merge branch '3.5.x'\n\nCloses gh-47745",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-21T13:25:42+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/1b1ca89923c1cd52f6831022606825500df42d4d"
+  },
+  {
+    "sha": "7caf80695f66001a00b6672bd15f1a462df3b5f3",
+    "message": "Merge branch '3.4.x' into 3.5.x\n\nCloses gh-47744",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-21T13:25:25+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/7caf80695f66001a00b6672bd15f1a462df3b5f3"
+  },
+  {
+    "sha": "38d7e8dd6ab87d0b416e3313d480ddae1fb318b0",
+    "message": "Provide links to release notes for the Maven AntRun Plugin\n\nCloses gh-47732",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-21T13:23:24+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/38d7e8dd6ab87d0b416e3313d480ddae1fb318b0"
+  },
+  {
+    "sha": "2ae72ecf4bc6953c92e7f5b7e9fc209b608073b1",
+    "message": "Drop some transitive starters\n\nThis commit removes the SQL and Reactive starters as their only usage\nis transitive.\n\nCloses gh-47378",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-21T12:56:42+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/2ae72ecf4bc6953c92e7f5b7e9fc209b608073b1"
+  },
+  {
+    "sha": "72c6fe8fe48286a7b82df81fbc32a7c94033156f",
+    "message": "Start building against Spring Framework 7.0.0-RC2 snapshots\n\nSee gh-47743",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-21T12:32:29+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/72c6fe8fe48286a7b82df81fbc32a7c94033156f"
+  },
+  {
+    "sha": "eca5bfc2042ab20a49eab94399ed9ff3c0c550fe",
+    "message": "Upgrade to Flyway 11.14.0\n\nThis commit also suppresses deprecations introduced in Flyway 11.13.3.\nA future release of Flyway should provide an alternative API to those\nthat are now deprecated and that we are still using.\n\nSee gh-47742\nCloses gh-47562",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-21T12:23:57+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/eca5bfc2042ab20a49eab94399ed9ff3c0c550fe"
+  },
+  {
+    "sha": "c069e924fc14bc90709024d92c209591496b1c7a",
+    "message": "Fix codec customization with AutoConfigureWebTestClient\n\nFixes gh-47697",
+    "author": "wilkinsona",
+    "committer": "wilkinsona",
+    "date": "2025-10-21T11:05:04+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/c069e924fc14bc90709024d92c209591496b1c7a"
+  },
+  {
+    "sha": "d4534eb0bee84f352750610f3a7acea0efe6c2a4",
+    "message": "Align test script names with test class name\n\nSee gh-47738",
+    "author": "wilkinsona",
+    "committer": "wilkinsona",
+    "date": "2025-10-21T10:52:53+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/d4534eb0bee84f352750610f3a7acea0efe6c2a4"
+  },
+  {
+    "sha": "df40af06091ae596c0e246e40ee2adb15df31438",
+    "message": "Merge branch '3.5.x'",
+    "author": "wilkinsona",
+    "committer": "wilkinsona",
+    "date": "2025-10-21T10:38:33+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/df40af06091ae596c0e246e40ee2adb15df31438"
+  },
+  {
+    "sha": "d70e18af25391942110e66b26f72aca1dae55ad6",
+    "message": "Limit tests to Gradle versions supported by CycloneDX plugin\n\nSee gh-47736",
+    "author": "wilkinsona",
+    "committer": "wilkinsona",
+    "date": "2025-10-21T10:38:19+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/d70e18af25391942110e66b26f72aca1dae55ad6"
+  },
+  {
+    "sha": "b7589a14713c4d7a9f451f85b20d158f423e2335",
+    "message": "Raise the minimum supported version of the CycloneDX plugin to 3.0.0\n\nCloses gh-47250",
+    "author": "wilkinsona",
+    "committer": "wilkinsona",
+    "date": "2025-10-06T14:31:52+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/b7589a14713c4d7a9f451f85b20d158f423e2335"
+  },
+  {
+    "sha": "2a9ad4bcb3eb938dfeadf8159b982027a1502dc0",
+    "message": "Merge branch '3.5.x'\n\nCloses gh-47738\nCloses gh-47739",
+    "author": "wilkinsona",
+    "committer": "wilkinsona",
+    "date": "2025-10-21T09:29:09+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/2a9ad4bcb3eb938dfeadf8159b982027a1502dc0"
+  },
+  {
+    "sha": "46440bf2d5ecc4b1e301b3350fef3f4b2e690278",
+    "message": "Merge branch '3.5.x'\n\nCloses gh-47738\nCloses gh-47739",
+    "author": "wilkinsona",
+    "committer": "wilkinsona",
+    "date": "2025-10-21T09:27:53+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/46440bf2d5ecc4b1e301b3350fef3f4b2e690278"
+  },
+  {
+    "sha": "aceaee89ee64d3fbcfb38c6224a33f62b2038733",
+    "message": "Polish \"Replace `BaseUrl` with `LocalTestWebServer`\"\n\nSee gh-47680",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-21T08:04:42+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/aceaee89ee64d3fbcfb38c6224a33f62b2038733"
+  },
+  {
+    "sha": "a17b0559ff89772d3ef33d09c29bdf634d3c518e",
+    "message": "Add missing page aliases\n\nSee gh-45201",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-21T09:08:36+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/a17b0559ff89772d3ef33d09c29bdf634d3c518e"
+  },
+  {
+    "sha": "5eb0dd1ff39c0199753b13f3a0948aa4752d6652",
+    "message": "Merge branch '3.4.x' into 3.5.x\n\nCloses gh-47407 in 3.5.x\nCloses gh-47737",
+    "author": "wilkinsona",
+    "committer": "wilkinsona",
+    "date": "2025-10-21T09:03:24+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/5eb0dd1ff39c0199753b13f3a0948aa4752d6652"
+  },
+  {
+    "sha": "43cbd9d90a304262d81a3a0b106d1292cf341dd3",
+    "message": "Correct Sbom-Location for wars, add integration tests\n\nCloses gh-47407\nFixes gh-47408",
+    "author": "wilkinsona",
+    "committer": "wilkinsona",
+    "date": "2025-10-09T08:33:42+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/43cbd9d90a304262d81a3a0b106d1292cf341dd3"
+  },
+  {
+    "sha": "a8331ad879a40e6e066e012cd9c2149a72dee274",
+    "message": "Rename CDS section in documentation to AOT cache\n\nCloses gh-45201",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-21T08:51:54+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/a8331ad879a40e6e066e012cd9c2149a72dee274"
+  },
+  {
+    "sha": "a68ff88ad2386dbb75b515758f2176398c976441",
+    "message": "Upgrade to H2 2.4.240\n\nCloses gh-47564",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-21T08:51:55+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/a68ff88ad2386dbb75b515758f2176398c976441"
+  },
+  {
+    "sha": "30440c5d937bb19a801eff1cb2974d1074f6f3f6",
+    "message": "Merge branch '3.5.x'",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-21T07:06:05+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/30440c5d937bb19a801eff1cb2974d1074f6f3f6"
+  },
+  {
+    "sha": "59c3d53f0455d60bda1a427f583b890ef567041c",
+    "message": "Merge branch '3.4.x' into 3.5.x",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-21T07:05:58+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/59c3d53f0455d60bda1a427f583b890ef567041c"
+  },
+  {
+    "sha": "4005d89e0458845f4c1489942be87bfe15fc71e9",
+    "message": "Upgrade to Spring Security 7.0.0-RC1\n\nCloses gh-47499",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-21T06:47:44+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/4005d89e0458845f4c1489942be87bfe15fc71e9"
+  },
+  {
+    "sha": "24d81687a1610ad19b58065269066afae3b48da6",
+    "message": "Upgrade to Spring RESTDocs 4.0.0-RC1\n\nCloses gh-47498",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-21T06:47:44+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/24d81687a1610ad19b58065269066afae3b48da6"
+  },
+  {
+    "sha": "bdf0567c411884e3be6673e1addabe9612ddfd46",
+    "message": "Upgrade to Spring Kafka 4.0.0-RC1\n\nCloses gh-47495",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-21T06:47:44+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/bdf0567c411884e3be6673e1addabe9612ddfd46"
+  },
+  {
+    "sha": "1a725f9bc8b3b8d8bb6b7e0804de301f8fe3b264",
+    "message": "Upgrade to Spring AMQP 4.0.0-RC1\n\nCloses gh-47491",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-21T06:47:43+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/1a725f9bc8b3b8d8bb6b7e0804de301f8fe3b264"
+  },
+  {
+    "sha": "1dd8108da56a3f15f294112b3ccbdca9b5396535",
+    "message": "Upgrade to R2DBC H2 1.1.0.RELEASE\n\nCloses gh-47658",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-21T06:47:43+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/1dd8108da56a3f15f294112b3ccbdca9b5396535"
+  },
+  {
+    "sha": "463dfebafcbb24cfb279661cd2ec137a9c4df55c",
+    "message": "Upgrade to Maven AntRun Plugin 3.2.0\n\nCloses gh-47731",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-21T06:47:43+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/463dfebafcbb24cfb279661cd2ec137a9c4df55c"
+  },
+  {
+    "sha": "c04a3372b86f1c14f11ef1c13727c0aa98bf1bef",
+    "message": "Upgrade to Jetty 12.1.3\n\nCloses gh-47730",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-21T06:47:39+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/c04a3372b86f1c14f11ef1c13727c0aa98bf1bef"
+  },
+  {
+    "sha": "6d32dafa66919295be11247baef41efaa1f463a7",
+    "message": "Upgrade to Spring Security 6.5.6\n\nCloses gh-47465",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-21T06:46:56+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/6d32dafa66919295be11247baef41efaa1f463a7"
+  },
+  {
+    "sha": "508886c1dd25f92085a19955b8bb5e7967b29a8e",
+    "message": "Upgrade to Spring AMQP 3.2.8\n\nCloses gh-47614",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-21T06:46:55+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/508886c1dd25f92085a19955b8bb5e7967b29a8e"
+  },
+  {
+    "sha": "c958ba4cbd1d14b33e0775dab98bc9d4410b6bc6",
+    "message": "Upgrade to R2DBC H2 1.0.1.RELEASE\n\nCloses gh-47729",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-21T06:46:55+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/c958ba4cbd1d14b33e0775dab98bc9d4410b6bc6"
+  },
+  {
+    "sha": "74d8aa6e4f38904b77fdf494d7d8dbb9f44eb881",
+    "message": "Upgrade to Jetty 12.0.29\n\nCloses gh-47728",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-21T06:46:51+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/74d8aa6e4f38904b77fdf494d7d8dbb9f44eb881"
+  },
+  {
+    "sha": "97ff64d37507932ebb3f405f0887a4c8abc22635",
+    "message": "Upgrade to Spring Security 6.4.12\n\nCloses gh-47454",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-21T06:46:45+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/97ff64d37507932ebb3f405f0887a4c8abc22635"
+  },
+  {
+    "sha": "5d5714c4b0ac16f1629fb7fbfdbd2211317fd926",
+    "message": "Upgrade to Spring AMQP 3.2.8\n\nCloses gh-47610",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-21T06:46:45+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/5d5714c4b0ac16f1629fb7fbfdbd2211317fd926"
+  },
+  {
+    "sha": "7edd76ce5560e95f3107741eae6abefaa66e0093",
+    "message": "Upgrade to R2DBC H2 1.0.1.RELEASE\n\nCloses gh-47727",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-21T06:46:45+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/7edd76ce5560e95f3107741eae6abefaa66e0093"
+  },
+  {
+    "sha": "9031f158400bad835ff91ac0c080d3b5e0e71367",
+    "message": "Upgrade to Jetty 12.0.29\n\nCloses gh-47726",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-21T06:46:41+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/9031f158400bad835ff91ac0c080d3b5e0e71367"
+  },
+  {
+    "sha": "44da28142274a9b073a763bbf6bc3966a01e3471",
+    "message": "Merge branch '3.5.x'\n\nCloses gh-47725",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-21T06:07:02+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/44da28142274a9b073a763bbf6bc3966a01e3471"
+  },
+  {
+    "sha": "a4eb32e3f35856e0b59c250c39662641be60742e",
+    "message": "Merge branch '3.4.x' into 3.5.x\n\nCloses gh-47724",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-21T06:06:21+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/a4eb32e3f35856e0b59c250c39662641be60742e"
+  },
+  {
+    "sha": "7841d401b6dbbaae2e6bf37a0820dc44eea67777",
+    "message": "Merge pull request #47720 from dependabot[bot]\n\n* pr/47720:\n  Polish \"Bump jfrog/setup-jfrog-cli from 4.7.0 to 4.8.0\"\n  Bump jfrog/setup-jfrog-cli from 4.7.0 to 4.8.0\n\nCloses gh-47720",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-21T06:06:12+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/7841d401b6dbbaae2e6bf37a0820dc44eea67777"
+  },
+  {
+    "sha": "d9ef3ffbc33aad78413cfc35ed88b65c123376d0",
+    "message": "Polish \"Bump jfrog/setup-jfrog-cli from 4.7.0 to 4.8.0\"\n\nSee gh-47720",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-21T06:05:56+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/d9ef3ffbc33aad78413cfc35ed88b65c123376d0"
+  },
+  {
+    "sha": "a92583878366ca4017731a64df120d978a9f0953",
+    "message": "Bump jfrog/setup-jfrog-cli from 4.7.0 to 4.8.0\n\nBumps [jfrog/setup-jfrog-cli](https://github.com/jfrog/setup-jfrog-cli) from 4.7.0 to 4.8.0.\n- [Release notes](https://github.com/jfrog/setup-jfrog-cli/releases)\n- [Commits](https://github.com/jfrog/setup-jfrog-cli/compare/c32bf10843e4071112c4ea3abf622d3b27cd8c17...e5d3afdd1d75e4aa14a4f217cca93a2a9b5b846d)\n\n---\nupdated-dependencies:\n- dependency-name: jfrog/setup-jfrog-cli\n  dependency-version: 4.8.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSee gh-47720\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+    "author": "dependabot[bot]",
+    "committer": "snicoll",
+    "date": "2025-10-20T19:04:01+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/a92583878366ca4017731a64df120d978a9f0953"
+  },
+  {
+    "sha": "f420aea3da965e4c79eea495a585952f6d2a315a",
+    "message": "Merge branch '3.5.x'\n\nCloses gh-47723",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-21T06:01:59+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/f420aea3da965e4c79eea495a585952f6d2a315a"
+  },
+  {
+    "sha": "dd1b3cf359b217eae03bd528cfa76f91dbf24b35",
+    "message": "Merge branch '3.4.x' into 3.5.x\n\nCloses gh-47722",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-21T06:01:45+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/dd1b3cf359b217eae03bd528cfa76f91dbf24b35"
+  },
+  {
+    "sha": "b9ce639a3da84c57ae1671474bf2a1a60903a2f6",
+    "message": "Merge pull request #47696 from Lublanski\n\n* pr/47696:\n  Polish \"Fix Homebrew formula to use libexec\"\n  Fix Homebrew formula to use libexec\n  Configure Jetty with VirtualThreadPool\n\nCloses gh-47696",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-21T06:01:40+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/b9ce639a3da84c57ae1671474bf2a1a60903a2f6"
+  },
+  {
+    "sha": "f8e04e0be29a1a0faa59188907443d9d0d683895",
+    "message": "Polish \"Fix Homebrew formula to use libexec\"\n\nSee gh-47696",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-20T09:03:38+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/f8e04e0be29a1a0faa59188907443d9d0d683895"
+  },
+  {
+    "sha": "aa3daddc9128adea218c372f82931deca4701ca9",
+    "message": "Merge pull request #47387 from vpavic\n\n* pr/47387:\n  Disable LiveReload server by default\n\nCloses gh-47387",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-21T01:10:56+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/aa3daddc9128adea218c372f82931deca4701ca9"
+  },
+  {
+    "sha": "b3133d4ec1277b53cbee5c1d0585a481f940673d",
+    "message": "Disable LiveReload server by default\n\nChange the default value of the configuration property\n`spring.devtools.livereload.enabled` to `false`.\n\nSee gh-47387\n\nSigned-off-by: Vedran Pavic <vedran@vedranpavic.com>",
+    "author": "vpavic",
+    "committer": "philwebb",
+    "date": "2025-10-01T18:56:09+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/b3133d4ec1277b53cbee5c1d0585a481f940673d"
+  },
+  {
+    "sha": "41a399c5ae52eba9ebf32e44195bb1d6aabaa960",
+    "message": "Replace `BaseUrl` with `LocalTestWebServer`\n\nReplace `BaseUrl` and `BaseUrlProvider` provider code with a more\ntargeted `LocalTestWebServer` class.\n\nThe `LocalTestWebServer` can be used to obtain the url of the locally\nrunning server, or provide `UriBuilderFactory` or `UriBuilder`\ninstances base on it.\n\nThis commit also updates the MockMVC HTML Unit auto-configuration to\ndirectly use `localhost` as the base URL.\n\nCloses gh-47680",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-19T17:58:16+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/41a399c5ae52eba9ebf32e44195bb1d6aabaa960"
+  },
+  {
+    "sha": "2b36c89e918ec0a49517a2afcac8c5b013da870d",
+    "message": "Remove some remnants of the embedded launch script support\n\nSee gh-47666",
+    "author": "wilkinsona",
+    "committer": "wilkinsona",
+    "date": "2025-10-20T21:02:24+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/2b36c89e918ec0a49517a2afcac8c5b013da870d"
+  },
+  {
+    "sha": "81aa674adb11b0155823d4a3575edfa0c6d72b9f",
+    "message": "Remove support for embedded launch scripts\n\nCloses gh-47666",
+    "author": "wilkinsona",
+    "committer": "wilkinsona",
+    "date": "2025-10-20T16:27:31+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/81aa674adb11b0155823d4a3575edfa0c6d72b9f"
+  },
+  {
+    "sha": "de39cc66598574e3b633750507b5adb4ab676f76",
+    "message": "Adapt to upstream Spring Security changes\n\nAdapt to https://github.com/spring-projects/spring-security/issues/16300\n\nSee gh-47499",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-20T18:21:24+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/de39cc66598574e3b633750507b5adb4ab676f76"
+  },
+  {
+    "sha": "6ff720d8f12d864fc4b89755349e6e0f7f6eb99e",
+    "message": "Merge pull request #47707 from onobc\n\n* pr/47707:\n  Polish \"Remove Spring Pulsar Reactive support\"\n  Remove Spring Pulsar Reactive support\n\nCloses gh-47707",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-20T16:15:45+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/6ff720d8f12d864fc4b89755349e6e0f7f6eb99e"
+  },
+  {
+    "sha": "9c969f91beb0d88ff9f90a9faaf87f4050248111",
+    "message": "Polish \"Remove Spring Pulsar Reactive support\"\n\nSee gh-47707",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-20T07:53:33+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/9c969f91beb0d88ff9f90a9faaf87f4050248111"
+  },
+  {
+    "sha": "4aaa1dfb5f0afa0b9d397cad721a80f620eb1740",
+    "message": "Remove Spring Pulsar Reactive support\n\nThis removes the auto-configuration for Spring Pulsar Reactive.\n\nConsolidates the PulsarConfiguration into the PulsarAutoConfiguration because\nthere is no longer a need to factor out the common components between Spring\nPulsar and Spring Pulsar Reactive.\n\nSee gh-47707\n\nSigned-off-by: onobc <chris.bono@gmail.com>",
+    "author": "onobc",
+    "committer": "snicoll",
+    "date": "2025-10-20T01:50:27+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/4aaa1dfb5f0afa0b9d397cad721a80f620eb1740"
+  },
+  {
+    "sha": "11f1c6c6d9ad83ace981d2da9b5fd6f6e1e361aa",
+    "message": "Add architecture rule to prevent public modifiers in imported configurations\n\nSee gh-47715",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-20T13:16:55+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/11f1c6c6d9ad83ace981d2da9b5fd6f6e1e361aa"
+  },
+  {
+    "sha": "72832b06d3b4b49de07a6e6c538573b8c8ad0946",
+    "message": "Fix Homebrew formula to use libexec\n\nSee gh-47696\n\nSigned-off-by: Vinicius Lublanski <vlublima@gmail.com>",
+    "author": "Lublanski",
+    "committer": "snicoll",
+    "date": "2025-10-01T14:43:45+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/72832b06d3b4b49de07a6e6c538573b8c8ad0946"
+  },
+  {
+    "sha": "64136a990196f56a41c808abb29f12c5b596036c",
+    "message": "Remove public modifier from referenced configurations in auto-configurations\n\nCloses gh-47715",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-20T13:16:23+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/64136a990196f56a41c808abb29f12c5b596036c"
+  },
+  {
+    "sha": "dfb4213f339188858579f0539531082586e0ea11",
+    "message": "Stop using LoggerContext#start\n\nCloses gh-46035",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-20T12:58:44+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/dfb4213f339188858579f0539531082586e0ea11"
+  },
+  {
+    "sha": "90c656c52946cfc4265d785396657e059fcf0c21",
+    "message": "Merge branch '3.5.x'\n\nCloses gh-47718",
+    "author": "bclozel",
+    "committer": "bclozel",
+    "date": "2025-10-20T12:32:35+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/90c656c52946cfc4265d785396657e059fcf0c21"
+  },
+  {
+    "sha": "128975945b724a02793d51c06da075d68768c4fa",
+    "message": "Merge branch '3.4.x' into 3.5.x\n\nCloses gh-47717",
+    "author": "bclozel",
+    "committer": "bclozel",
+    "date": "2025-10-20T12:29:21+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/128975945b724a02793d51c06da075d68768c4fa"
+  },
+  {
+    "sha": "9dda15a825c90b5e9b4f46f7388c3de04da9aa55",
+    "message": "Configure Jetty with VirtualThreadPool\n\nPrior to this commit, Spring Boot would auto-configure a\n`QueuedThreadPool` on the Jetty embedded server when the virtual threads\noption is enabled.\n\nThis commit configures instead the dedicated `VirtualThreadPool` that\nthe Jetty team recommends when Virtual Threads is supported.\n\nFixes gh-47690",
+    "author": "bclozel",
+    "committer": "bclozel",
+    "date": "2025-10-20T12:20:45+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/9dda15a825c90b5e9b4f46f7388c3de04da9aa55"
+  },
+  {
+    "sha": "fad9a6e23eec155b40daa9f6584f3c40d84526d4",
+    "message": "Merge branch '3.5.x'",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-20T11:56:38+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/fad9a6e23eec155b40daa9f6584f3c40d84526d4"
+  },
+  {
+    "sha": "01ff8f809575ecf3d9f2bd19457a31437e5da2d4",
+    "message": "Adapt assertions to recent changes in Spring Security\n\nSee https://github.com/spring-projects/spring-authorization-server/issues/2219",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-20T11:49:16+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/01ff8f809575ecf3d9f2bd19457a31437e5da2d4"
+  },
+  {
+    "sha": "1b1801adb16b929104b86c56e4a734467d70d8ee",
+    "message": "Polish",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-20T11:33:00+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/1b1801adb16b929104b86c56e4a734467d70d8ee"
+  },
+  {
+    "sha": "93039fb47211eb53967e914c915dd9cf9fbab019",
+    "message": "Merge pull request #47503 from quaff\n\n* pr/47503:\n  Polish \"Use JsonMapper instead of ObjectMapper where feasible\"\n  Use JsonMapper instead of ObjectMapper where feasible\n\nCloses gh-47503",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-20T11:32:51+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/93039fb47211eb53967e914c915dd9cf9fbab019"
+  },
+  {
+    "sha": "f1b1183098b6b20b6e27914f5d0ee0476b9c98d9",
+    "message": "Polish \"Use JsonMapper instead of ObjectMapper where feasible\"\n\nSee gh-47503",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-20T11:21:47+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/f1b1183098b6b20b6e27914f5d0ee0476b9c98d9"
+  },
+  {
+    "sha": "609b0b444e8e830871bfea4d901e810e47314ae4",
+    "message": "Use JsonMapper instead of ObjectMapper where feasible\n\nSee gh-47503\n\nSigned-off-by: Yanming Zhou <zhouyanming@gmail.com>",
+    "author": "quaff",
+    "committer": "snicoll",
+    "date": "2025-10-11T02:08:05+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/609b0b444e8e830871bfea4d901e810e47314ae4"
+  },
+  {
+    "sha": "f1178e6481b0506d7211a658d95bfd2ab894544e",
+    "message": "Remove management.observations.long-task-timer.enabled\n\nThis commit removes the m.observations.long-task-timer.enabled\nproperty in favor of the existing m.metrics.observations.ignored-meters\nproperty.\n\nCloses gh-45725",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-20T10:56:55+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/f1178e6481b0506d7211a658d95bfd2ab894544e"
+  },
+  {
+    "sha": "9c792bdbcd2dc0a71146daa5a5d25fac41ad005b",
+    "message": "Upgrade to Dokka 2.1.0\n\nCloses gh-47668",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-20T08:44:56+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/9c792bdbcd2dc0a71146daa5a5d25fac41ad005b"
+  },
+  {
+    "sha": "13cf6669489f1b858dbb0732b72bee4ea8cbf71e",
+    "message": "Merge branch '3.5.x'",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-20T06:16:25+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/13cf6669489f1b858dbb0732b72bee4ea8cbf71e"
+  },
+  {
+    "sha": "94585eaa7cb39da8566882aae5dcc87a544158dc",
+    "message": "Merge branch '3.4.x' into 3.5.x",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-20T06:16:18+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/94585eaa7cb39da8566882aae5dcc87a544158dc"
+  },
+  {
+    "sha": "f91dc0a62d454a3e018df6e6411d52b7794cf685",
+    "message": "Upgrade to Logback 1.5.20\n\nCloses gh-47714",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-20T05:56:20+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/f91dc0a62d454a3e018df6e6411d52b7794cf685"
+  },
+  {
+    "sha": "3e0050e95746fcb34c052b69c0cc52fd7d13c33d",
+    "message": "Upgrade to Groovy 4.0.29\n\nCloses gh-47713",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-20T05:56:15+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/3e0050e95746fcb34c052b69c0cc52fd7d13c33d"
+  },
+  {
+    "sha": "9f9c17806798518c18ea924f36f0c19d4a6a71ef",
+    "message": "Upgrade to Logback 1.5.20\n\nCloses gh-47712",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-20T05:56:13+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/9f9c17806798518c18ea924f36f0c19d4a6a71ef"
+  },
+  {
+    "sha": "4b31052d31cc4bc2b99e4a7cc1007a842b2074e5",
+    "message": "Upgrade to Groovy 4.0.29\n\nCloses gh-47711",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-20T05:56:08+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/4b31052d31cc4bc2b99e4a7cc1007a842b2074e5"
+  },
+  {
+    "sha": "f4507a2ae90fedef4b6b04ea517d377b02d64363",
+    "message": "Upgrade to XML Maven Plugin 1.2.0\n\nCloses gh-47710",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-20T05:53:32+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/f4507a2ae90fedef4b6b04ea517d377b02d64363"
+  },
+  {
+    "sha": "0c43c83932338f23848de9b0f876bff3d49deeaa",
+    "message": "Upgrade to Selenium 4.37.0\n\nCloses gh-47709",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-20T05:53:28+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/0c43c83932338f23848de9b0f876bff3d49deeaa"
+  },
+  {
+    "sha": "28c8a9ae3916967dd793a92eed54d533c57e1794",
+    "message": "Upgrade to Logback 1.5.20\n\nCloses gh-47708",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-20T05:53:23+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/28c8a9ae3916967dd793a92eed54d533c57e1794"
+  },
+  {
+    "sha": "90804c8c2b77d9edf64f32131e6fc89e5f21e789",
+    "message": "Adapt @AutoConfigureHttpGraphQlTester to new testing infrastructure\n\nThis commit adapts @AutoConfigureHttpGraphQlTester to rely on the\nauto-configured WebTestClient and stop triggering the configuration\nof MockMvc.\n\nCloses gh-47660",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-19T15:46:11+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/90804c8c2b77d9edf64f32131e6fc89e5f21e789"
+  },
+  {
+    "sha": "3561b9db3cf0de5cd1a45002a4928a7c134b988f",
+    "message": "Polish",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-19T15:27:07+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/3561b9db3cf0de5cd1a45002a4928a7c134b988f"
+  },
+  {
+    "sha": "cfe57624e61fbaaa85eced16704c499a9e6ccb57",
+    "message": "Merge branch '3.5.x'\n\nCloses gh-47704",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-19T14:48:52+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/cfe57624e61fbaaa85eced16704c499a9e6ccb57"
+  },
+  {
+    "sha": "c8a990f40a1603fef5778f9c6a527d3de08de0b5",
+    "message": "Merge branch '3.4.x' into 3.5.x\n\nCloses gh-47703",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-19T14:48:03+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/c8a990f40a1603fef5778f9c6a527d3de08de0b5"
+  },
+  {
+    "sha": "ebf9ab51320c0fa96b02318f6eb435df73b2838a",
+    "message": "Merge pull request #47694 from Pankraz76\n\n* pr/47694:\n  Remove unnused parameter\n\nCloses gh-47694",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-19T14:47:56+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/ebf9ab51320c0fa96b02318f6eb435df73b2838a"
+  },
+  {
+    "sha": "168fa858c50e6565afcd16532ca00ccba9e35c40",
+    "message": "Remove unnused parameter\n\nSee gh-47694\n\nSigned-off-by: Vincent Potucek <vpotucek@me.com>",
+    "author": null,
+    "committer": "snicoll",
+    "date": "2025-10-18T15:01:43+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/168fa858c50e6565afcd16532ca00ccba9e35c40"
+  },
+  {
+    "sha": "32c717b40c65a51c62176ec22a7767c8e5052e89",
+    "message": "Harmonize Hibernate dependency management\n\nCloses gh-47698",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-19T14:34:54+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/32c717b40c65a51c62176ec22a7767c8e5052e89"
+  },
+  {
+    "sha": "bf0f96457ace958169ffa7fbb97162d536794420",
+    "message": "Merge branch '3.5.x'\n\nCloses gh-47701",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-19T14:16:59+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/bf0f96457ace958169ffa7fbb97162d536794420"
+  },
+  {
+    "sha": "12a05384844c9a1ac8c15d017c3fe56811d9bfed",
+    "message": "Merge branch '3.4.x' into 3.5.x\n\nCloses gh-47700",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-19T14:15:38+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/12a05384844c9a1ac8c15d017c3fe56811d9bfed"
+  },
+  {
+    "sha": "5280f1ab8f520f017b247788483c3dab300ce173",
+    "message": "Refresh tools getting started section\n\nCloses gh-47699",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-19T14:15:13+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/5280f1ab8f520f017b247788483c3dab300ce173"
+  },
+  {
+    "sha": "ccb856fcbe05cd79a8127dcd6759acc30d2611ab",
+    "message": "Upgrade to Groovy 5.0.2\n\nCloses gh-47147",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-19T13:58:40+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/ccb856fcbe05cd79a8127dcd6759acc30d2611ab"
+  },
+  {
+    "sha": "1be6a54807ca559a6250158e684719f15bff88c8",
+    "message": "Remove support for spring-restdocs-restassured\n\nCloses gh-47685",
+    "author": "wilkinsona",
+    "committer": "wilkinsona",
+    "date": "2025-10-17T18:13:56+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/1be6a54807ca559a6250158e684719f15bff88c8"
+  },
+  {
+    "sha": "5d460bc602536934bc712c8343ef895bdfb6ae3a",
+    "message": "Use RestTestClient rather than REST Assured\n\nCloses gh-47686",
+    "author": "wilkinsona",
+    "committer": "wilkinsona",
+    "date": "2025-10-17T18:12:59+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/5d460bc602536934bc712c8343ef895bdfb6ae3a"
+  },
+  {
+    "sha": "069809505e6eec2314157b27089cba7d4633d724",
+    "message": "Drop SharedMetadataReaderFactoryContextInitializer\n\nCloses gh-47687",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-18T02:46:42+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/069809505e6eec2314157b27089cba7d4633d724"
+  },
+  {
+    "sha": "77f207a07957face97605baa200919e3fb5d2ac6",
+    "message": "Simplify BaseUrl code and cache resolved URLs\n\nSee gh-47680",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-18T02:28:18+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/77f207a07957face97605baa200919e3fb5d2ac6"
+  },
+  {
+    "sha": "d9fc89b0134e9d7764ff228226fd12be5b06d4f9",
+    "message": "Add Jackson 2 modules and support\n\nCloses gh-47688",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-17T20:19:02+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/d9fc89b0134e9d7764ff228226fd12be5b06d4f9"
+  },
+  {
+    "sha": "e7f3ae19f8bb86ad4be3dc0c5f732b0bf62713f6",
+    "message": "Add Jackson 2 smoke tests\n\nSee gh-47688\n\nCo-authored-by: Andy Wilkinson <andy.wilkinson@broadcom.com>",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-10T21:08:16+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/e7f3ae19f8bb86ad4be3dc0c5f732b0bf62713f6"
+  },
+  {
+    "sha": "ca37f4e972d1e4acebfe9295208df57983c924e9",
+    "message": "Document Jackson 2 support\n\nSee gh-47688",
+    "author": "wilkinsona",
+    "committer": "philwebb",
+    "date": "2025-10-14T08:47:47+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/ca37f4e972d1e4acebfe9295208df57983c924e9"
+  },
+  {
+    "sha": "00006a6924ca48190f6efa7cc493ec19aa983cac",
+    "message": "Consider Jackson 2 in WebSocket messaging auto-configuration\n\nSee gh-47688",
+    "author": "wilkinsona",
+    "committer": "philwebb",
+    "date": "2025-10-13T15:00:08+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/00006a6924ca48190f6efa7cc493ec19aa983cac"
+  },
+  {
+    "sha": "dee32e0914701258b11ea9324d5db1e1f7c1193b",
+    "message": "Consider Jackson 2 in RSocket auto-configuration\n\nSee gh-47688",
+    "author": "wilkinsona",
+    "committer": "philwebb",
+    "date": "2025-10-13T10:57:38+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/dee32e0914701258b11ea9324d5db1e1f7c1193b"
+  },
+  {
+    "sha": "2264b77c6f75718e3d4e882dce66470d68099fc7",
+    "message": "Consider Jackson 2 in GraphQL RSocket auto-configuration\n\nSee gh-47688",
+    "author": "wilkinsona",
+    "committer": "philwebb",
+    "date": "2025-10-13T10:34:32+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/2264b77c6f75718e3d4e882dce66470d68099fc7"
+  },
+  {
+    "sha": "50a73b8dfe2b9b4ccb092d5b836dc7c42bfec303",
+    "message": "Add Jackson2Tester support\n\nSee gh-47688",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-11T02:56:07+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/50a73b8dfe2b9b4ccb092d5b836dc7c42bfec303"
+  },
+  {
+    "sha": "183d765b4d4a9512b0506c02b43b0fe0fa5d6168",
+    "message": "Support actuator with Jackson 2 only\n\nSee gh-47688",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-10T21:08:39+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/183d765b4d4a9512b0506c02b43b0fe0fa5d6168"
+  },
+  {
+    "sha": "eb5cb2d4e15ae76a42a00900cab12591a842c594",
+    "message": "Consider Jackson 2 in HTTP codec auto-config\n\nSee gh-47688",
+    "author": "wilkinsona",
+    "committer": "philwebb",
+    "date": "2025-10-10T14:54:56+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/eb5cb2d4e15ae76a42a00900cab12591a842c594"
+  },
+  {
+    "sha": "7b60227f4156562bc0ae3347050bab63d6b8f20b",
+    "message": "Consider Jackson 2 in HTTP message converter auto-config\n\nSee gh-47688",
+    "author": "wilkinsona",
+    "committer": "philwebb",
+    "date": "2025-10-10T14:32:01+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/7b60227f4156562bc0ae3347050bab63d6b8f20b"
+  },
+  {
+    "sha": "e9084ddd862ba17f440c7f4184fcbc6e04c49c7a",
+    "message": "Provide auto-configuration for Jackson 2\n\nSee gh-47688",
+    "author": "wilkinsona",
+    "committer": "philwebb",
+    "date": "2025-10-09T20:31:38+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/e9084ddd862ba17f440c7f4184fcbc6e04c49c7a"
+  },
+  {
+    "sha": "63523c592ef38762059cfbbcbc646499f761a9ac",
+    "message": "Merge pull request #47664 from eddumelendez\n\n* pr/47664:\n  Polish \"Upgrade to Testcontainers 2.0.1\"\n  Upgrade to Testcontainers 2.0.1\n\nCloses gh-47664",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-17T15:34:39+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/63523c592ef38762059cfbbcbc646499f761a9ac"
+  },
+  {
+    "sha": "adb6481c62d94a14897ca50ed467cd617754fe09",
+    "message": "Polish \"Upgrade to Testcontainers 2.0.1\"\n\nSee gh-47664",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-17T15:23:35+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/adb6481c62d94a14897ca50ed467cd617754fe09"
+  },
+  {
+    "sha": "7f646156905d76fc9c0fdd7ea0add26fde409d93",
+    "message": "Upgrade to Testcontainers 2.0.1\n\n* Update dependencies name\n  Modules are prefixed with `testcontainers-`\n* Update container classes\n  Container classes are under `org.testcontainers.<module-name>` package\n\nSee gh-47664\n\nSigned-off-by: Eddú Meléndez <eddu.melendez@gmail.com>",
+    "author": "eddumelendez",
+    "committer": "snicoll",
+    "date": "2025-10-15T20:56:36+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/7f646156905d76fc9c0fdd7ea0add26fde409d93"
+  },
+  {
+    "sha": "8fc71a86b0a38ae89bba060f6f4615e5fe9f39cf",
+    "message": "Merge branch '3.5.x'",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-17T15:02:16+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/8fc71a86b0a38ae89bba060f6f4615e5fe9f39cf"
+  },
+  {
+    "sha": "7855c61ea06ec923919711c1d1804fffb89309dc",
+    "message": "Merge branch '3.4.x' into 3.5.x",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-17T15:02:05+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/7855c61ea06ec923919711c1d1804fffb89309dc"
+  },
+  {
+    "sha": "c2ec47c858922ee37298904350a3b05eb7dd52ce",
+    "message": "Upgrade to Rabbit AMQP Client 5.27.0\n\nCloses gh-47684",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-17T14:49:10+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/c2ec47c858922ee37298904350a3b05eb7dd52ce"
+  },
+  {
+    "sha": "68113b120f3ec263a1897f5e783d11332334cb8c",
+    "message": "Upgrade to Native Build Tools Plugin 0.11.2\n\nCloses gh-47683",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-17T14:49:05+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/68113b120f3ec263a1897f5e783d11332334cb8c"
+  },
+  {
+    "sha": "4d0228ba84675318f4967f7ac853da6bf2c1ae7d",
+    "message": "Upgrade to Artemis 2.43.0\n\nCloses gh-47681",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-17T14:48:56+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/4d0228ba84675318f4967f7ac853da6bf2c1ae7d"
+  },
+  {
+    "sha": "5d2e5da3b5167c2ad5a5dc3fd56cfe774dae2893",
+    "message": "Upgrade to Spring LDAP 3.2.15\n\nCloses gh-47452",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-17T14:44:00+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/5d2e5da3b5167c2ad5a5dc3fd56cfe774dae2893"
+  },
+  {
+    "sha": "91d65688e1833a31e605e68cca2870b05b79b493",
+    "message": "Upgrade to Spring Data Bom 2024.1.11\n\nCloses gh-47450",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-17T14:44:00+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/91d65688e1833a31e605e68cca2870b05b79b493"
+  },
+  {
+    "sha": "bbf3f6ff6b427bd45f6705a2be5e4517bc0b45e8",
+    "message": "Upgrade to Spring Data Bom 2025.0.5\n\nCloses gh-47461",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-17T14:43:53+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/bbf3f6ff6b427bd45f6705a2be5e4517bc0b45e8"
+  },
+  {
+    "sha": "46a3c95a5cd9ee314fd3d54575bbdf161e63187f",
+    "message": "Apply BaseUrl consistently\n\nThis commit updates BaseUrlBuilderFactory to reuse features of the\nSpring Framework to handle the base URL rather than duplicating it.\n\nAs a result, BaseUrl no longer resolves anything but rather provide\na standard component that is able to resolve the URI if needed.\n\nCloses gh-47674",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-17T12:05:05+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/46a3c95a5cd9ee314fd3d54575bbdf161e63187f"
+  },
+  {
+    "sha": "998a2fa7b4a4d4b149ac16fa301857914fe54e6c",
+    "message": "Fix configuration of HttpGraphQlTester with a running server\n\nThis commit restores the user of HttpGraphQlTester when it is configured\nagainst a running server. The logic that appends the graphQl path to\nthe HTTP url was lost while refactoring the HTTP clients infrastructure.\n\nTo work against the new API, BaseUrl has been updated to provide the\nability to append a path to its URL\n\nCloses gh-47659",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-16T14:30:23+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/998a2fa7b4a4d4b149ac16fa301857914fe54e6c"
+  },
+  {
+    "sha": "1da46813b88f351445232f645b665bfa02a2d330",
+    "message": "Merge branch '3.5.x'\n\nCloses gh-47679",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-17T12:46:40+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/1da46813b88f351445232f645b665bfa02a2d330"
+  },
+  {
+    "sha": "68670ef47c21fe42707c7628cf0980a81efc8f4c",
+    "message": "Merge branch '3.4.x' into 3.5.x\n\nCloses gh-47678",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-17T12:33:19+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/68670ef47c21fe42707c7628cf0980a81efc8f4c"
+  },
+  {
+    "sha": "d0e21b0b459bb02a9237a6851c29ac99429d292a",
+    "message": "Upgrade to Spring LDAP 4.0.0-RC1\n\nCloses gh-47496",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-17T12:26:49+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/d0e21b0b459bb02a9237a6851c29ac99429d292a"
+  },
+  {
+    "sha": "aa2bb4fd874b6ea0f57843514553d33195a15d1a",
+    "message": "Upgrade to Spring HATEOAS 3.0.0-RC1\n\nCloses gh-47493",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-17T12:26:49+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/aa2bb4fd874b6ea0f57843514553d33195a15d1a"
+  },
+  {
+    "sha": "a1f9210619cba036c6517e55aec337c72f93b98e",
+    "message": "Upgrade to Spring Data Bom 2025.1.0-RC1\n\nCloses gh-47394",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-17T12:26:49+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/a1f9210619cba036c6517e55aec337c72f93b98e"
+  },
+  {
+    "sha": "ce77c5ec4cc24328535d193d126fd7a287a73ec1",
+    "message": "Upgrade to Elasticsearch Client 9.1.5\n\nCloses gh-47677",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-17T12:26:49+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/ce77c5ec4cc24328535d193d126fd7a287a73ec1"
+  },
+  {
+    "sha": "66c112936eb52a71a7b5aec4ed95d4f836fa4d6d",
+    "message": "Add runtime hints for timeout methods with Duration overloads\n\nCloses gh-47675",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-17T12:26:48+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/66c112936eb52a71a7b5aec4ed95d4f836fa4d6d"
+  },
+  {
+    "sha": "157a07145c69c023d66dc2a73a81e08590e0b681",
+    "message": "Adapt to change in Spring Batch snapshots",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-17T12:09:02+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/157a07145c69c023d66dc2a73a81e08590e0b681"
+  },
+  {
+    "sha": "fe310fd1e3181d6b5c246cd787016bd812fc7245",
+    "message": "Remove unwanted dependency management from spring-boot-dependencies\n\nCloses gh-42522",
+    "author": "wilkinsona",
+    "committer": "wilkinsona",
+    "date": "2025-10-17T09:42:48+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/fe310fd1e3181d6b5c246cd787016bd812fc7245"
+  },
+  {
+    "sha": "1adead2de3e462469deebb904d015716f1ea64e3",
+    "message": "Remove superfluous NullAway suppressions",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-17T06:42:20+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/1adead2de3e462469deebb904d015716f1ea64e3"
+  },
+  {
+    "sha": "147e6c1c79f470a34e9c59cbedbd85231904356e",
+    "message": "Merge branch '3.5.x'",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-17T04:45:42+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/147e6c1c79f470a34e9c59cbedbd85231904356e"
+  },
+  {
+    "sha": "2b23fc8594b37738fb230ae23cb7bf533224ad67",
+    "message": "Upgrade to Spring LDAP 3.3.4\n\nCloses gh-47463",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-17T04:45:23+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/2b23fc8594b37738fb230ae23cb7bf533224ad67"
+  },
+  {
+    "sha": "d436c38b102b18d0a113740a5693199925d00d50",
+    "message": "Upgrade to Elasticsearch Client 8.18.8\n\nCloses gh-47671",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-17T04:45:23+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/d436c38b102b18d0a113740a5693199925d00d50"
+  },
+  {
+    "sha": "947ed6e48c1f9e6c9e082b5e2a6b334899b3a1b5",
+    "message": "Merge branch '3.5.x'\n\nCloses gh-47670",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-17T04:20:25+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/947ed6e48c1f9e6c9e082b5e2a6b334899b3a1b5"
+  },
+  {
+    "sha": "21d64003a5153022851208c626e32d5307176650",
+    "message": "Merge branch '3.4.x' into 3.5.x\n\nCloses gh-47669",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-17T03:55:51+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/21d64003a5153022851208c626e32d5307176650"
+  },
+  {
+    "sha": "bc6a92a1c912443c53a40442831213ca62d83e99",
+    "message": "Include deprecated configuration properties in reference documentation\n\nAdd a new appendix section to show deprecated properties and when\npossible their replacement or reason.\n\nCloses gh-47622",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-17T03:52:24+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/bc6a92a1c912443c53a40442831213ca62d83e99"
+  },
+  {
+    "sha": "c2e68c09115a96603293ff63fb2e4451ec872a15",
+    "message": "Refactor security auto-configuration package structure\n\nRefactor security auto-configuration package structure and classes to\ncreate distinct web configurations.\n\nCloses gh-14412",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-16T01:55:53+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/c2e68c09115a96603293ff63fb2e4451ec872a15"
+  },
+  {
+    "sha": "6c12521ad20f0bace7a903513c195a9f650cfb39",
+    "message": "Polish Spring Session removals\n\nSee gh-47661\nSee gh-47662",
+    "author": "wilkinsona",
+    "committer": "wilkinsona",
+    "date": "2025-10-16T14:56:51+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/6c12521ad20f0bace7a903513c195a9f650cfb39"
+  },
+  {
+    "sha": "61c8fa2e1c78c505463b7a618515c55fdaea8a26",
+    "message": "Remove support for Spring Session Hazelcast\n\nCloses gh-47661",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-16T17:42:14+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/61c8fa2e1c78c505463b7a618515c55fdaea8a26"
+  },
+  {
+    "sha": "c477d3b8b4148a16e2e8c4808343bed137c34ce0",
+    "message": "Remove support for Spring Session Data MongoDB\n\nCloses gh-47662",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-16T17:38:45+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/c477d3b8b4148a16e2e8c4808343bed137c34ce0"
+  },
+  {
+    "sha": "b88551a198b6abe414750cf47039c59242f1dcf1",
+    "message": "Remove Spock integration until it supports Groovy 5\n\nCloses gh-47650",
+    "author": "wilkinsona",
+    "committer": "wilkinsona",
+    "date": "2025-10-16T14:27:35+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/b88551a198b6abe414750cf47039c59242f1dcf1"
+  },
+  {
+    "sha": "2d68442939d48207b951fa3441fbd80a3b21c4d0",
+    "message": "Remove Jackson auto-config from DataElasticsearchTest\n\nCloses gh-47365",
+    "author": "wilkinsona",
+    "committer": "wilkinsona",
+    "date": "2025-10-16T13:19:16+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/2d68442939d48207b951fa3441fbd80a3b21c4d0"
+  },
+  {
+    "sha": "e221bfdd69b02c5d6c50875cd1d98cce778615af",
+    "message": "Rename Jackson-specific Json… classes to Jackson…\n\nCloses gh-47625",
+    "author": "wilkinsona",
+    "committer": "wilkinsona",
+    "date": "2025-10-16T11:29:53+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/e221bfdd69b02c5d6c50875cd1d98cce778615af"
+  },
+  {
+    "sha": "e2433fda5f6099b4e9ecaef11b0008ceaa19ab91",
+    "message": "Suppress NullAway checks in tests for Maven plugin\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T12:51:14+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/e2433fda5f6099b4e9ecaef11b0008ceaa19ab91"
+  },
+  {
+    "sha": "797f25f8844b95a6d0301e346afb877f9409c9d3",
+    "message": "Add nullability annotations to tests in loader/spring-boot-loader-tools\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T10:46:33+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/797f25f8844b95a6d0301e346afb877f9409c9d3"
+  },
+  {
+    "sha": "6f94129c857e0679d07c9fa7a483e74b6475c9be",
+    "message": "Add nullability annotations to tests in loader/spring-boot-jarmode-tools\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T10:34:56+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/6f94129c857e0679d07c9fa7a483e74b6475c9be"
+  },
+  {
+    "sha": "8108678bc5f726c8769fe5aa09997ba6240cfaff",
+    "message": "Add nullability annotations to tests in cli/spring-boot-cli\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T10:29:15+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/8108678bc5f726c8769fe5aa09997ba6240cfaff"
+  },
+  {
+    "sha": "039fd0fa9a4e672b830b8ce0c7765af9a675842c",
+    "message": "Add nullability annotations to tests in build-plugin/spring-boot-maven-plugin\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T10:23:14+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/039fd0fa9a4e672b830b8ce0c7765af9a675842c"
+  },
+  {
+    "sha": "e35028619660d5756101b40da3aa71cf0151995f",
+    "message": "Improve null-safety of loader/spring-boot-loader-tools\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T10:23:02+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/e35028619660d5756101b40da3aa71cf0151995f"
+  },
+  {
+    "sha": "c2548e204ec79ddfa1fa1c7baa7439fc91688f70",
+    "message": "Improve null-safety of build-plugin/spring-boot-maven-plugin\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T10:22:53+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/c2548e204ec79ddfa1fa1c7baa7439fc91688f70"
+  },
+  {
+    "sha": "ef6fa41dd13ce55060cb7e8121bc7267d57b7575",
+    "message": "Add nullability annotations to tests in build-plugin/spring-boot-gradle-plugin\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T09:24:33+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/ef6fa41dd13ce55060cb7e8121bc7267d57b7575"
+  },
+  {
+    "sha": "2850ba06c838599e58b6b27cadcc43963910ea27",
+    "message": "Add nullability annotations to tests in buildpack/spring-boot-buildpack-platform\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T08:45:27+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/2850ba06c838599e58b6b27cadcc43963910ea27"
+  },
+  {
+    "sha": "c2286abdf9b23dc6a9a64126553454a1d278f07e",
+    "message": "Improve null-safety of buildpack/spring-boot-buildpack-platform\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T08:45:12+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/c2286abdf9b23dc6a9a64126553454a1d278f07e"
+  },
+  {
+    "sha": "a5c8e2b7032a8bf6f05821784f31fc84eea002ef",
+    "message": "Add nullability annotations to tests in system-test/spring-boot-image-system-test\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T08:07:02+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/a5c8e2b7032a8bf6f05821784f31fc84eea002ef"
+  },
+  {
+    "sha": "fd1053ae5963d4a84e3dc18d6519f6de49ae0aca",
+    "message": "Add nullability annotations to tests in system-test/spring-boot-deployment-system-test\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T08:06:35+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/fd1053ae5963d4a84e3dc18d6519f6de49ae0aca"
+  },
+  {
+    "sha": "41dc036ac7e8ea61ba895fa82f10d341b47dc57d",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-xml\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T08:05:37+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/41dc036ac7e8ea61ba895fa82f10d341b47dc57d"
+  },
+  {
+    "sha": "ecd3566d5fc339eff95d73a498b5c3139a4d1bcb",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-websocket-tomcat\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T08:05:18+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/ecd3566d5fc339eff95d73a498b5c3139a4d1bcb"
+  },
+  {
+    "sha": "34ca46740d296524dfb7d3f12f7cd480967c559f",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-websocket-jetty\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T08:04:47+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/34ca46740d296524dfb7d3f12f7cd480967c559f"
+  },
+  {
+    "sha": "db1c0aa26f8031170ee1e498212cc399244bf8d5",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-webservices\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T08:03:44+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/db1c0aa26f8031170ee1e498212cc399244bf8d5"
+  },
+  {
+    "sha": "3818c21eb33a813599724abfc745c0a9f08b5fe9",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-webflux\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T08:03:12+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/3818c21eb33a813599724abfc745c0a9f08b5fe9"
+  },
+  {
+    "sha": "8fad79753c8e9a90901c4d1209396433d58279e0",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-web-thymeleaf\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T08:01:53+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/8fad79753c8e9a90901c4d1209396433d58279e0"
+  },
+  {
+    "sha": "9120da277c49e8c0f1b3b935e49a7aad7f5d9b95",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-web-static\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T08:00:45+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/9120da277c49e8c0f1b3b935e49a7aad7f5d9b95"
+  },
+  {
+    "sha": "68da06fe86bda618bf5e7592e164fb1f721a4d24",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-web-secure-jdbc\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T08:00:27+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/68da06fe86bda618bf5e7592e164fb1f721a4d24"
+  },
+  {
+    "sha": "34cad95638597b101e3014b5f5bd22ef792778c1",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-web-secure-custom\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:59:53+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/34cad95638597b101e3014b5f5bd22ef792778c1"
+  },
+  {
+    "sha": "a1a7d8d9891d27c389f4e2952cd047e146d4b5d7",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-web-secure\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:59:09+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/a1a7d8d9891d27c389f4e2952cd047e146d4b5d7"
+  },
+  {
+    "sha": "233c421de512fd53dc7504141e9cf80a36b7a43e",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-web-mustache\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:58:01+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/233c421de512fd53dc7504141e9cf80a36b7a43e"
+  },
+  {
+    "sha": "eab04ea2cd38757d5033bd1feecbe1712bc1806e",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-web-security-method\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:57:36+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/eab04ea2cd38757d5033bd1feecbe1712bc1806e"
+  },
+  {
+    "sha": "c40ba467764bb843a6df8f07f76504c598cd73ee",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-web-jsp\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:55:25+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/c40ba467764bb843a6df8f07f76504c598cd73ee"
+  },
+  {
+    "sha": "c9417eb2771cd77df93d5744001f7d4a6645af2c",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-web-groovy-templates\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:55:07+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/c9417eb2771cd77df93d5744001f7d4a6645af2c"
+  },
+  {
+    "sha": "34b1a89c824fdb1bf60010df030ae303ed534309",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-web-freemarker\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:54:37+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/34b1a89c824fdb1bf60010df030ae303ed534309"
+  },
+  {
+    "sha": "d394ef7fa0d2a0dd482a0189f87ba086f32165b6",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-web-application-type\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:54:17+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/d394ef7fa0d2a0dd482a0189f87ba086f32165b6"
+  },
+  {
+    "sha": "2d780f4e006a23e56a75038213556f6f005e7c1c",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-war\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:53:49+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/2d780f4e006a23e56a75038213556f6f005e7c1c"
+  },
+  {
+    "sha": "7a33978cca5253ee316f9677d5d8544231c64f34",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-traditional\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:53:14+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/7a33978cca5253ee316f9677d5d8544231c64f34"
+  },
+  {
+    "sha": "d007e932149b9a617c3a889cf7e0b995daa21692",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-tomcat-ssl\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:52:57+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/d007e932149b9a617c3a889cf7e0b995daa21692"
+  },
+  {
+    "sha": "60da9035962461052268ecaf01db489a2e9582a7",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-tomcat-multi-connectors\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:51:40+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/60da9035962461052268ecaf01db489a2e9582a7"
+  },
+  {
+    "sha": "c7ffb8adb8da0a4f2ade82e44825b04bf910107c",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-tomcat-jsp\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:51:06+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/c7ffb8adb8da0a4f2ade82e44825b04bf910107c"
+  },
+  {
+    "sha": "bdec5c14bbe791fc0b067cd6eb416ae32674bd27",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-tomcat\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:50:27+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/bdec5c14bbe791fc0b067cd6eb416ae32674bd27"
+  },
+  {
+    "sha": "43308f017a09e40386059158870026989b61cd9f",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-testng\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:49:50+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/43308f017a09e40386059158870026989b61cd9f"
+  },
+  {
+    "sha": "32a0c8c83d4fe587696e257fd6a451e559a98b7f",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-test-nomockito\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:49:30+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/32a0c8c83d4fe587696e257fd6a451e559a98b7f"
+  },
+  {
+    "sha": "628ceb1a42110f72486d81d6890f4a1c65630308",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-test\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:49:11+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/628ceb1a42110f72486d81d6890f4a1c65630308"
+  },
+  {
+    "sha": "be3cc3c3a06b63c354545c3c60afe0cc285ba2d2",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-logging-log4j2\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:46:38+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/be3cc3c3a06b63c354545c3c60afe0cc285ba2d2"
+  },
+  {
+    "sha": "440544e9bdeb838d8c9bed821f24674532f73559",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-logging\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:46:20+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/440544e9bdeb838d8c9bed821f24674532f73559"
+  },
+  {
+    "sha": "2693a66eb38293005b5ef684fb378b684a93bbc8",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-simple\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:46:01+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/2693a66eb38293005b5ef684fb378b684a93bbc8"
+  },
+  {
+    "sha": "341777b8f5971c45f627b8929903a722610e21b4",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-session-jdbc\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:45:32+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/341777b8f5971c45f627b8929903a722610e21b4"
+  },
+  {
+    "sha": "68bdd8673baa3e5d2fec0d1b490eb6ae1a2d1f54",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-session-hazelcast\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:44:03+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/68bdd8673baa3e5d2fec0d1b490eb6ae1a2d1f54"
+  },
+  {
+    "sha": "6f5e21d632b62499feb1e8254c0fe420387db49c",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-session-data-redis-webflux\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:43:13+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/6f5e21d632b62499feb1e8254c0fe420387db49c"
+  },
+  {
+    "sha": "a995c7589193a3adcd72ff0a6d4d995287e0cbb7",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-session-data-redis\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:42:24+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/a995c7589193a3adcd72ff0a6d4d995287e0cbb7"
+  },
+  {
+    "sha": "ef754f55fcb1a5d499320edaea6ccb4cb5741814",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-session-data-mongodb-webflux\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:41:20+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/ef754f55fcb1a5d499320edaea6ccb4cb5741814"
+  },
+  {
+    "sha": "5da9f14b32aa38809d21b1959d6227fe3748c1ea",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-session-data-mongodb\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:40:09+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/5da9f14b32aa38809d21b1959d6227fe3748c1ea"
+  },
+  {
+    "sha": "4e1f2056252eea84fb06a96085355c493e22e190",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-servlet\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:38:08+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/4e1f2056252eea84fb06a96085355c493e22e190"
+  },
+  {
+    "sha": "acef071a40e8a64b288ff8aa37f52c9772cee7b1",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-secure-webflux\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:37:50+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/acef071a40e8a64b288ff8aa37f52c9772cee7b1"
+  },
+  {
+    "sha": "bada9d9829fc4d0cd1ec2c52a37138fafa256a41",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-secure\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:37:21+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/bada9d9829fc4d0cd1ec2c52a37138fafa256a41"
+  },
+  {
+    "sha": "7ce8a518e1108ea6fe2cc18a30c340bda0ab66f3",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-saml2-service-provider\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:37:00+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/7ce8a518e1108ea6fe2cc18a30c340bda0ab66f3"
+  },
+  {
+    "sha": "f326b05273bae228facb0a93bb4378d372e9188a",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-rsocket\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:36:41+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/f326b05273bae228facb0a93bb4378d372e9188a"
+  },
+  {
+    "sha": "f6ec3825aec624361cff4c132703bc7430e3ece0",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-reactive-oauth2-resource-server\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:36:24+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/f6ec3825aec624361cff4c132703bc7430e3ece0"
+  },
+  {
+    "sha": "e4853cc609b8928b8741f2d817ed32841cb847b2",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-reactive-oauth2-client\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:36:09+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/e4853cc609b8928b8741f2d817ed32841cb847b2"
+  },
+  {
+    "sha": "70bacf4f53ebb5387710cd974fd19333a81209ad",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-quartz\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:35:46+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/70bacf4f53ebb5387710cd974fd19333a81209ad"
+  },
+  {
+    "sha": "56b24a8b99db9f703c755a7549a435ac322083a7",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-pulsar\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:35:06+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/56b24a8b99db9f703c755a7549a435ac322083a7"
+  },
+  {
+    "sha": "f0ec30fe4f1d7bcaf056eee885ce205851e690e2",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-property-validation\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:34:47+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/f0ec30fe4f1d7bcaf056eee885ce205851e690e2"
+  },
+  {
+    "sha": "1631e38768d7f3a88245a2a236918d7b9ed6c6c2",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-prometheus\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:34:31+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/1631e38768d7f3a88245a2a236918d7b9ed6c6c2"
+  },
+  {
+    "sha": "6baf13962b044d00ff9627af9d65708690be8fc4",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-profile\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:33:57+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/6baf13962b044d00ff9627af9d65708690be8fc4"
+  },
+  {
+    "sha": "4323ab679286e080f2f24fdc6f17dc2121d7129e",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-parent-context\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:33:41+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/4323ab679286e080f2f24fdc6f17dc2121d7129e"
+  },
+  {
+    "sha": "996e9d59594a4b2b9daf952d19f6a4cae47ad600",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-oauth2-resource-server\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:33:13+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/996e9d59594a4b2b9daf952d19f6a4cae47ad600"
+  },
+  {
+    "sha": "db4758ffc44a57a5d41a92aaf78449d762831699",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-oauth2-client\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:32:56+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/db4758ffc44a57a5d41a92aaf78449d762831699"
+  },
+  {
+    "sha": "18a70286880abe51f3572ddeeb0107469180aff6",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-oauth2-authorization-server\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:32:40+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/18a70286880abe51f3572ddeeb0107469180aff6"
+  },
+  {
+    "sha": "66ede5c82e3e23be203ca85865b8f4da6524f2b6",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-logback\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:32:21+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/66ede5c82e3e23be203ca85865b8f4da6524f2b6"
+  },
+  {
+    "sha": "e2c1c3727d89bfa5217cd0fea7408dfff2f3fe38",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-liquibase\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:32:05+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/e2c1c3727d89bfa5217cd0fea7408dfff2f3fe38"
+  },
+  {
+    "sha": "69cc9f8deab02691c1dab8c56db64a9c150bcaaa",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-kafka\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:30:54+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/69cc9f8deab02691c1dab8c56db64a9c150bcaaa"
+  },
+  {
+    "sha": "5e2414b2e3d4b87f6422195a9944e259176d8a45",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-jetty-ssl\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:30:37+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/5e2414b2e3d4b87f6422195a9944e259176d8a45"
+  },
+  {
+    "sha": "3d7357e0ce7e839b2274592842e3e9c40b4cc06f",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-jetty-jsp\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:30:03+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/3d7357e0ce7e839b2274592842e3e9c40b4cc06f"
+  },
+  {
+    "sha": "779aadbd2e6914ea5da082fc92d04cb45393513c",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-jetty\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:29:02+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/779aadbd2e6914ea5da082fc92d04cb45393513c"
+  },
+  {
+    "sha": "df566bc0319197ec90f61e65fba73be70610d913",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-integration\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:28:45+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/df566bc0319197ec90f61e65fba73be70610d913"
+  },
+  {
+    "sha": "973ade0bcd99dc16247729d0575ba3e2a538b5d1",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-hibernate\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:28:29+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/973ade0bcd99dc16247729d0575ba3e2a538b5d1"
+  },
+  {
+    "sha": "634b880f999f45a106c865dfdef751895b449932",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-hateoas\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:28:13+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/634b880f999f45a106c865dfdef751895b449932"
+  },
+  {
+    "sha": "739b9915d941393b812a21d345ff9122488611d1",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-graphql\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:27:58+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/739b9915d941393b812a21d345ff9122488611d1"
+  },
+  {
+    "sha": "245138997fd97851628c7713aa35bf1363700bb7",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-flyway\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:27:40+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/245138997fd97851628c7713aa35bf1363700bb7"
+  },
+  {
+    "sha": "6ae6c56dfd2ac723dab6ab1fd70f355bb5d7e8cf",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-devtools\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:27:24+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/6ae6c56dfd2ac723dab6ab1fd70f355bb5d7e8cf"
+  },
+  {
+    "sha": "c3ef78e829e1fc99c138041d972041cc25b7668f",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-data-rest\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:27:07+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/c3ef78e829e1fc99c138041d972041cc25b7668f"
+  },
+  {
+    "sha": "3f3b7a4523b9765dcdc3d3a73d2eb4ec71c51ada",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-data-redis\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:26:50+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/3f3b7a4523b9765dcdc3d3a73d2eb4ec71c51ada"
+  },
+  {
+    "sha": "e4077af691a02cdd423615260142c4cdbc26e56c",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-data-r2dbc-liquibase\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:26:15+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/e4077af691a02cdd423615260142c4cdbc26e56c"
+  },
+  {
+    "sha": "d770b17e2d3af0f5a097fa4e371cdec76b0a89fe",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-data-r2dbc-flyway\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:25:57+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/d770b17e2d3af0f5a097fa4e371cdec76b0a89fe"
+  },
+  {
+    "sha": "1277b758a57d7ef1aaa1cd3917f877b43930cd76",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-data-r2dbc\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:25:37+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/1277b758a57d7ef1aaa1cd3917f877b43930cd76"
+  },
+  {
+    "sha": "a0bef6031fd31f7e7015c6765a811163f501c5b6",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-data-mongodb\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:25:21+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/a0bef6031fd31f7e7015c6765a811163f501c5b6"
+  },
+  {
+    "sha": "a8ae4845b5b43252cffd61cd37fada0d6a1b14b2",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-data-ldap\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:24:51+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/a8ae4845b5b43252cffd61cd37fada0d6a1b14b2"
+  },
+  {
+    "sha": "fbbf82f399723ff75b3b2d9eb2a941a9be24cf85",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-data-jpa\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:24:33+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/fbbf82f399723ff75b3b2d9eb2a941a9be24cf85"
+  },
+  {
+    "sha": "bd4199e9c57b13ec0cf00eda1a294c38602aa678",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-data-jdbc\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:24:17+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/bd4199e9c57b13ec0cf00eda1a294c38602aa678"
+  },
+  {
+    "sha": "27ac6303de630ef4dfea8d9ed33a0241d376e0d5",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-elasticsearch\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:24:01+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/27ac6303de630ef4dfea8d9ed33a0241d376e0d5"
+  },
+  {
+    "sha": "af33233b1baa24ceded5c08f109f54ed2719464e",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-couchbase\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:23:37+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/af33233b1baa24ceded5c08f109f54ed2719464e"
+  },
+  {
+    "sha": "def99b16e6a0a875a24b0cf877e7613454696c13",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-cassandra\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:23:00+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/def99b16e6a0a875a24b0cf877e7613454696c13"
+  },
+  {
+    "sha": "10caa70ed80261f82312b9212663519c8ed04a10",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-config\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:22:40+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/10caa70ed80261f82312b9212663519c8ed04a10"
+  },
+  {
+    "sha": "4d476b1a666e540ac576fc382501a3a7d68e635f",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-cache\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:22:23+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/4d476b1a666e540ac576fc382501a3a7d68e635f"
+  },
+  {
+    "sha": "ad075ae2af09828b14ceeb515a469f897ed4e359",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-bootstrap-registry\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:20:49+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/ad075ae2af09828b14ceeb515a469f897ed4e359"
+  },
+  {
+    "sha": "dbbe2f6749392c639a6063546534301dada4a3e9",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-batch-jdbc\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:20:30+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/dbbe2f6749392c639a6063546534301dada4a3e9"
+  },
+  {
+    "sha": "a20bd8d2883bfa908a612b93b03f5fc77e7188b9",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-batch\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:20:15+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/a20bd8d2883bfa908a612b93b03f5fc77e7188b9"
+  },
+  {
+    "sha": "48daa81b59d727082ab1d85855135e390865e37d",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-autoconfigure-classic\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:20:00+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/48daa81b59d727082ab1d85855135e390865e37d"
+  },
+  {
+    "sha": "ea81e754da3db2c5d784f111ac8f695e1db83602",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-aspectj\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:19:40+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/ea81e754da3db2c5d784f111ac8f695e1db83602"
+  },
+  {
+    "sha": "a1206bbf75e7ff74aaa0eebdd48c299d10945061",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-artemis\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:19:23+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/a1206bbf75e7ff74aaa0eebdd48c299d10945061"
+  },
+  {
+    "sha": "44534e57b02a26da78ac08f520dfbaaf044a3c9b",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-amqp\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:18:53+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/44534e57b02a26da78ac08f520dfbaaf044a3c9b"
+  },
+  {
+    "sha": "b631b7164f25bcdd3793a634fdc48b058eabe6a9",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-actuator-ui\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:18:31+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/b631b7164f25bcdd3793a634fdc48b058eabe6a9"
+  },
+  {
+    "sha": "7e9c109a4fd9d954788da4d8669b56291f7194f9",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-actuator-noweb\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:18:15+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/7e9c109a4fd9d954788da4d8669b56291f7194f9"
+  },
+  {
+    "sha": "8c6e37614730873cab0b7850e82ad7abda7afb6a",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-log4j2\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:17:53+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/8c6e37614730873cab0b7850e82ad7abda7afb6a"
+  },
+  {
+    "sha": "dcdafa075009468314c2ceee8213b5f87eb1898d",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-actuator-extension\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:16:25+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/dcdafa075009468314c2ceee8213b5f87eb1898d"
+  },
+  {
+    "sha": "1b27de688ab89899ed2cd2c843b8148148e73ffc",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-actuator-custom-security\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:15:43+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/1b27de688ab89899ed2cd2c843b8148148e73ffc"
+  },
+  {
+    "sha": "15db7c51582348ebfd71b5a831dd294c2ed908e9",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-actuator\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:15:08+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/15db7c51582348ebfd71b5a831dd294c2ed908e9"
+  },
+  {
+    "sha": "b3177a4d7c32d7d3ac5d32278acd5c1f61c98b4f",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-activemq-embedded\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:12:47+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/b3177a4d7c32d7d3ac5d32278acd5c1f61c98b4f"
+  },
+  {
+    "sha": "eedcceaa8650f2f5a4463b52ec21469ea75e52a6",
+    "message": "Add nullability annotations to tests in smoke-test/spring-boot-smoke-test-activemq\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:12:24+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/eedcceaa8650f2f5a4463b52ec21469ea75e52a6"
+  },
+  {
+    "sha": "32e98c487193f9ddb17a78b53a2714011a3f59ff",
+    "message": "Add nullability annotations to tests in module/spring-boot-zipkin\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:11:37+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/32e98c487193f9ddb17a78b53a2714011a3f59ff"
+  },
+  {
+    "sha": "b0f503c24cbf207e85b4c4fc405a95bde6df87e7",
+    "message": "Add nullability annotations to tests in module/spring-boot-webtestclient\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:11:13+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/b0f503c24cbf207e85b4c4fc405a95bde6df87e7"
+  },
+  {
+    "sha": "a7bf5b3e13eb67742047af00c872ab124e6eebc2",
+    "message": "Add nullability annotations to tests in module/spring-boot-websocket\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:10:50+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/a7bf5b3e13eb67742047af00c872ab124e6eebc2"
+  },
+  {
+    "sha": "59aadced883c30421680963303199b2964c9c58e",
+    "message": "Add nullability annotations to tests in module/spring-boot-webservices-test\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:08:50+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/59aadced883c30421680963303199b2964c9c58e"
+  },
+  {
+    "sha": "ff83723d994f0fc92b041e24337bc3be0e875d99",
+    "message": "Add nullability annotations to tests in module/spring-boot-webservices\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:07:58+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/ff83723d994f0fc92b041e24337bc3be0e875d99"
+  },
+  {
+    "sha": "9d5c7a15f30f44a2b825b752e5f8a2399eb29873",
+    "message": "Add nullability annotations to tests in module/spring-boot-webmvc-test\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:04:39+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/9d5c7a15f30f44a2b825b752e5f8a2399eb29873"
+  },
+  {
+    "sha": "73aa73f50d1f631d3d92715278e335b93173361f",
+    "message": "Add nullability annotations to tests in module/spring-boot-webmvc\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T07:02:48+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/73aa73f50d1f631d3d92715278e335b93173361f"
+  },
+  {
+    "sha": "a76951114fc7a0a2f7dbfa04c9fa6dabdceb9329",
+    "message": "Merge branch '3.5.x'",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-16T09:06:40+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/a76951114fc7a0a2f7dbfa04c9fa6dabdceb9329"
+  },
+  {
+    "sha": "69fbc3804cfc8789b83b59cdec5642e1ad484c77",
+    "message": "Merge branch '3.4.x' into 3.5.x",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-16T09:06:29+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/69fbc3804cfc8789b83b59cdec5642e1ad484c77"
+  },
+  {
+    "sha": "a0310d65f5f1d856dbf932d9d6599f8df4ec95a8",
+    "message": "Upgrade to Spring Framework 7.0.0-RC1\n\nCloses gh-47382",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-16T09:06:23+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/a0310d65f5f1d856dbf932d9d6599f8df4ec95a8"
+  },
+  {
+    "sha": "db36195c3e38381904a364c19c4bbfaa35858dec",
+    "message": "Upgrade to Spring Framework 6.2.12\n\nCloses gh-47462",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-16T09:05:40+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/db36195c3e38381904a364c19c4bbfaa35858dec"
+  },
+  {
+    "sha": "764702909adb74400424f442df28044cd79e7bcb",
+    "message": "Upgrade to Spring Framework 6.2.12\n\nCloses gh-47451",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-16T09:05:35+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/764702909adb74400424f442df28044cd79e7bcb"
+  },
+  {
+    "sha": "99e356de19eab822eb75f7f99fcc4e3d2cec442d",
+    "message": "Polish \"Rename 'spring-boot-tx' module to 'spring-boot-transaction'\"\n\nSee gh-47603",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-16T07:46:19+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/99e356de19eab822eb75f7f99fcc4e3d2cec442d"
+  },
+  {
+    "sha": "3e41416af606b0c0693279d497f427b3f6de1238",
+    "message": "Add spring-boot-restdocs to managed dependencies\n\nCloses gh-47434",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-16T07:41:07+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/3e41416af606b0c0693279d497f427b3f6de1238"
+  },
+  {
+    "sha": "36c2432f69d89603beafe5f5dbf9ed17aab0b8ef",
+    "message": "Rename 'spring-boot-tx' module to 'spring-boot-transaction'\n\nCloses gh-47603",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-16T07:14:20+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/36c2432f69d89603beafe5f5dbf9ed17aab0b8ef"
+  },
+  {
+    "sha": "1f34e8dbb93c4b7cce8589883d7668070ee99e2c",
+    "message": "Merge pull request #47654 from izeye\n\n* pr/47654:\n  Polish \"Fix binding of spring.mongodb.representation.uuid\"\n  Fix binding of spring.mongodb.representation.uuid\n\nCloses gh-47654",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-16T07:09:52+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/1f34e8dbb93c4b7cce8589883d7668070ee99e2c"
+  },
+  {
+    "sha": "7bfeb7aab9ef6d84d913d15eddfdcac8307db99f",
+    "message": "Polish \"Fix binding of spring.mongodb.representation.uuid\"\n\nSee gh-47654",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-16T07:06:28+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/7bfeb7aab9ef6d84d913d15eddfdcac8307db99f"
+  },
+  {
+    "sha": "a10e4baa9ac738964a2892ba6ca09a686708c5db",
+    "message": "Fix binding of spring.mongodb.representation.uuid\n\nSee gh-47654\n\nSigned-off-by: Johnny Lim <izeye@naver.com>",
+    "author": "izeye",
+    "committer": "snicoll",
+    "date": "2025-10-16T05:48:24+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/a10e4baa9ac738964a2892ba6ca09a686708c5db"
+  },
+  {
+    "sha": "6cebe3aca4b9e5c48a14050e5afc12958e61a228",
+    "message": "Migrate test to Jackson 3",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-16T06:53:16+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/6cebe3aca4b9e5c48a14050e5afc12958e61a228"
+  },
+  {
+    "sha": "be8f538fa8b1a86dea3c5762c675dc64f00792f8",
+    "message": "Merge pull request #47637 from jonatan-ivanov\n\n* pr/47637:\n  Add support for @ObservationKeyValue\n\nCloses gh-47637",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-16T06:35:41+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/be8f538fa8b1a86dea3c5762c675dc64f00792f8"
+  },
+  {
+    "sha": "c3962e16ed7d7270d7b81262b9a9478f8f112ad3",
+    "message": "Add support for @ObservationKeyValue\n\nSee gh-47637",
+    "author": "jonatan-ivanov",
+    "committer": "mhalbritter",
+    "date": "2025-10-14T22:48:01+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/c3962e16ed7d7270d7b81262b9a9478f8f112ad3"
+  },
+  {
+    "sha": "69ca0e13bd02d4041e6ab71ae2d8aca58d416d24",
+    "message": "Suppress deprecated class warning",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-16T05:35:08+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/69ca0e13bd02d4041e6ab71ae2d8aca58d416d24"
+  },
+  {
+    "sha": "cba4f7ae21adf3ba8b382eb8dba5c1c53734c52b",
+    "message": "Consistently package mappings and exchanges classes\n\nMirror the package names used in actuator for classes to support\nmappings and exchanges in `spring-boot-servlet`, `spring-boot-webmvc`\nand `spring-boot-webflux`.\n\nCloses gh-46217",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-15T20:52:26+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/cba4f7ae21adf3ba8b382eb8dba5c1c53734c52b"
+  },
+  {
+    "sha": "94199a63fa7c6e7be62bbf3227804a461a5ae83e",
+    "message": "Change 'blocking' term to 'imperative'\n\nCloses gh-47398",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-15T19:26:31+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/94199a63fa7c6e7be62bbf3227804a461a5ae83e"
+  },
+  {
+    "sha": "55e7c834988ad2e3d080fe39c8451ebfa7ed2c16",
+    "message": "Allow modules to contribute to Devtools' default properties\n\nCloses gh-44792",
+    "author": "wilkinsona",
+    "committer": "wilkinsona",
+    "date": "2025-10-03T10:29:48+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/55e7c834988ad2e3d080fe39c8451ebfa7ed2c16"
+  },
+  {
+    "sha": "aab637570244223f7f689522bfe9e6b57d3b2865",
+    "message": "Revert \"Ignore deprecation warning caused by Framework\"\n\nThis reverts commit b23d7fe20359a2d27ddb388cbb6303c331bd0537.\n\nCloses gh-47364",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-15T16:20:20+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/aab637570244223f7f689522bfe9e6b57d3b2865"
+  },
+  {
+    "sha": "c478c13e665c344823bf6f4b64b499bb4cef89d6",
+    "message": "Upgrade to Netty 4.2.7.Final\n\nCloses gh-47652",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-15T16:19:40+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/c478c13e665c344823bf6f4b64b499bb4cef89d6"
+  },
+  {
+    "sha": "6db7fa6d468fbaf9fc36b3f60d05ecdc63cb5b89",
+    "message": "Add nullability annotations to tests in module/spring-boot-webflux-test\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-15T13:31:18+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/6db7fa6d468fbaf9fc36b3f60d05ecdc63cb5b89"
+  },
+  {
+    "sha": "8236fa2f422c1caf75c4bb5a2eef7bd125d01e5e",
+    "message": "Add nullability annotations to tests in module/spring-boot-webflux\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-15T13:30:25+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/8236fa2f422c1caf75c4bb5a2eef7bd125d01e5e"
+  },
+  {
+    "sha": "969c23f34ade6db974005f883fc9b6cb1ab18042",
+    "message": "Add nullability annotations to tests in module/spring-boot-webclient-test\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-15T13:22:48+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/969c23f34ade6db974005f883fc9b6cb1ab18042"
+  },
+  {
+    "sha": "a97975df2592a67ac7a5ea5a5e35fe7f989eede7",
+    "message": "Add nullability annotations to tests in module/spring-boot-webclient\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-15T13:21:15+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/a97975df2592a67ac7a5ea5a5e35fe7f989eede7"
+  },
+  {
+    "sha": "655de9b1c36b1e1546befd2b8c85b8455228c6ab",
+    "message": "Add nullability annotations to tests in module/spring-boot-web-server\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-15T13:20:40+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/655de9b1c36b1e1546befd2b8c85b8455228c6ab"
+  },
+  {
+    "sha": "866be19024c84dca7fa7922173b0af1c7c729cb4",
+    "message": "Add nullability annotations to tests in module/spring-boot-validation\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-15T12:26:27+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/866be19024c84dca7fa7922173b0af1c7c729cb4"
+  },
+  {
+    "sha": "885219b24b2a93b4d4922d150e06588c5633be2e",
+    "message": "Add nullability annotations to tests in module/spring-boot-tx\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-15T12:25:22+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/885219b24b2a93b4d4922d150e06588c5633be2e"
+  },
+  {
+    "sha": "1b59d4562140765b6302e2dc155389e736dbd9ad",
+    "message": "Add nullability annotations to tests in module/spring-boot-tomcat\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-15T12:20:41+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/1b59d4562140765b6302e2dc155389e736dbd9ad"
+  },
+  {
+    "sha": "5906185fd892e505f937adfbf53c443a9f289ceb",
+    "message": "Improve null-safety of module/spring-boot-web-server\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-15T12:20:27+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/5906185fd892e505f937adfbf53c443a9f289ceb"
+  },
+  {
+    "sha": "d849c884e4705a49afc389251c2ec8236b0f9685",
+    "message": "Add nullability annotations to tests in module/spring-boot-thymeleaf\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-15T12:13:21+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/d849c884e4705a49afc389251c2ec8236b0f9685"
+  },
+  {
+    "sha": "c629b83146dedb98f97784a7f1fe6202cdecf99f",
+    "message": "Add nullability annotations to tests in module/spring-boot-sql\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-15T12:12:37+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/c629b83146dedb98f97784a7f1fe6202cdecf99f"
+  },
+  {
+    "sha": "1c4e783f7422c1ae319223588a1afecc04091535",
+    "message": "Add nullability annotations to tests in module/spring-boot-session-jdbc\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-15T12:05:29+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/1c4e783f7422c1ae319223588a1afecc04091535"
+  },
+  {
+    "sha": "f8bceead265792cc0366fe2ae7dd03839b54cd4e",
+    "message": "Add nullability annotations to tests in module/spring-boot-session-hazelcast\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-15T12:05:11+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/f8bceead265792cc0366fe2ae7dd03839b54cd4e"
+  },
+  {
+    "sha": "2ff81ebf8076244f168057a284bed1c553050b99",
+    "message": "Add nullability annotations to tests in module/spring-boot-session-data-redis\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-15T11:58:07+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/2ff81ebf8076244f168057a284bed1c553050b99"
+  },
+  {
+    "sha": "e0c74f3b65799312eaf2ed238d377478d74fae0c",
+    "message": "Add nullability annotations to tests in module/spring-boot-session-data-mongodb\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-15T11:57:17+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/e0c74f3b65799312eaf2ed238d377478d74fae0c"
+  },
+  {
+    "sha": "07e9edee7d1816ee03ff8b48beb95d4d4e660e4f",
+    "message": "Add nullability annotations to tests in module/spring-boot-session\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-15T10:38:01+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/07e9edee7d1816ee03ff8b48beb95d4d4e660e4f"
+  },
+  {
+    "sha": "26d688099852969fc03769ddf0ad182c30389caa",
+    "message": "Add nullability annotations to tests in module/spring-boot-servlet\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-15T10:36:20+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/26d688099852969fc03769ddf0ad182c30389caa"
+  },
+  {
+    "sha": "6477657e437dc56e4414017d9842c85c149be8e2",
+    "message": "Add nullability annotations to tests in module/spring-boot-sendgrid\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-15T10:32:39+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/6477657e437dc56e4414017d9842c85c149be8e2"
+  },
+  {
+    "sha": "f51018fa29ec0e9ab42b87c2139fbbc66b8f8208",
+    "message": "Add nullability annotations to tests in module/spring-boot-security-test\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-15T10:30:56+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/f51018fa29ec0e9ab42b87c2139fbbc66b8f8208"
+  },
+  {
+    "sha": "969d1774ed2b2c1e28df2272212adeece492b971",
+    "message": "Add nullability annotations to tests in module/spring-boot-security-saml2\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-15T10:30:13+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/969d1774ed2b2c1e28df2272212adeece492b971"
+  },
+  {
+    "sha": "f78fa81e02e1685b2c84e62bfab8bf4f46760c59",
+    "message": "Merge branch '3.5.x'",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-15T14:29:56+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/f78fa81e02e1685b2c84e62bfab8bf4f46760c59"
+  },
+  {
+    "sha": "032a2424ab7d331f1ad631e80bb52ff0c31f2a4e",
+    "message": "Merge branch '3.4.x' into 3.5.x",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-15T14:29:45+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/032a2424ab7d331f1ad631e80bb52ff0c31f2a4e"
+  },
+  {
+    "sha": "b97af295437ba517301e10e189521bd534e3ba16",
+    "message": "Upgrade to Reactor Bom 2024.0.11\n\nCloses gh-47459",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-15T14:23:59+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/b97af295437ba517301e10e189521bd534e3ba16"
+  },
+  {
+    "sha": "b71626f06f9ea8b51e83fddc085dd6a2db55d959",
+    "message": "Upgrade to Netty 4.1.128.Final\n\nCloses gh-47649",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-15T14:23:59+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/b71626f06f9ea8b51e83fddc085dd6a2db55d959"
+  },
+  {
+    "sha": "6883373c4aac163e16718a91352b83eb4eb3643e",
+    "message": "Upgrade to MongoDB 5.5.2\n\nCloses gh-47648",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-15T14:23:55+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/6883373c4aac163e16718a91352b83eb4eb3643e"
+  },
+  {
+    "sha": "fdf1debe5267ff7971a06a4414ed65b486abd563",
+    "message": "Upgrade to Reactor Bom 2024.0.11\n\nCloses gh-47448",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-15T14:18:57+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/fdf1debe5267ff7971a06a4414ed65b486abd563"
+  },
+  {
+    "sha": "de7d50f78a388c1a4260549feee1a71ebe24656b",
+    "message": "Upgrade to Netty 4.1.128.Final\n\nCloses gh-47647",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-15T14:18:57+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/de7d50f78a388c1a4260549feee1a71ebe24656b"
+  },
+  {
+    "sha": "dee3dc4521ed04f3cf0e76cad47a01f6b6a52c59",
+    "message": "Upgrade to Reactor Bom 2025.0.0-RC1\n\nCloses gh-47490",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-15T09:44:19+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/dee3dc4521ed04f3cf0e76cad47a01f6b6a52c59"
+  },
+  {
+    "sha": "fe85b47b961bda888d21879fba8584920102cfa1",
+    "message": "Prevent upgrade to Hazelcast 5.6.0\n\nCloses gh-47642",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-15T09:41:18+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/fe85b47b961bda888d21879fba8584920102cfa1"
+  },
+  {
+    "sha": "57532c62bef9206f1c95308a2c490aebec0ed069",
+    "message": "Fix tests regarding Native Image baseline on JDKs < 25\n\nSee gh-47433",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-15T10:14:04+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/57532c62bef9206f1c95308a2c490aebec0ed069"
+  },
+  {
+    "sha": "2890bd838296bec55fc49937dd867a1f3f1bee92",
+    "message": "Add missing \"spring-boot-starter-batch-jdbc-test\" to the Gradle build",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-15T10:01:55+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/2890bd838296bec55fc49937dd867a1f3f1bee92"
+  },
+  {
+    "sha": "cde86d74c7705e855f718eec7eed9ad03c5ea3ae",
+    "message": "Upgrade to MongoDB 5.6.1\n\nCloses gh-47643",
+    "author": "wilkinsona",
+    "committer": "wilkinsona",
+    "date": "2025-10-15T09:39:12+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/cde86d74c7705e855f718eec7eed9ad03c5ea3ae"
+  },
+  {
+    "sha": "7224b550a3f9f58e2a4a31f5e762f687e102702c",
+    "message": "Add auto-configuration for Jackson's CBOR data format\n\nCloses gh-47641",
+    "author": "wilkinsona",
+    "committer": "wilkinsona",
+    "date": "2025-10-14T19:05:42+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/7224b550a3f9f58e2a4a31f5e762f687e102702c"
+  },
+  {
+    "sha": "e1f9116684d23cb7be0a5e1e2237a20aebfe3af8",
+    "message": "Raise GraalVM baseline to 25\n\nThis also removes the 'requiredVersion' setting from the\nnative-maven-plugin configuration, as this is deprecated in the native\nbuild tools.\n\nClose gh-47433",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-14T12:37:57+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/e1f9116684d23cb7be0a5e1e2237a20aebfe3af8"
+  },
+  {
+    "sha": "712389b2ea863c6f554eb19f4e3d77b8dcdf11a2",
+    "message": "Merge branch '3.5.x'",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-15T06:45:03+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/712389b2ea863c6f554eb19f4e3d77b8dcdf11a2"
+  },
+  {
+    "sha": "50f890bff2493e2b2088a7b7b2e5ca1e37a31128",
+    "message": "Use Java 25 in loader integration tests\n\nSee gh-47609",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-15T06:37:57+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/50f890bff2493e2b2088a7b7b2e5ca1e37a31128"
+  },
+  {
+    "sha": "b5a8d605d747f5c3efe415077536a06f00053ac0",
+    "message": "Merge pull request #47596 from nosan\n\n* pr/47596:\n  Extend ArchitectureCheck with NullMarkedExtension\n\nCloses gh-47596",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-15T06:26:42+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/b5a8d605d747f5c3efe415077536a06f00053ac0"
+  },
+  {
+    "sha": "bc2ca5b9fc6a5debee20769d02f68d05f7206b67",
+    "message": "Extend ArchitectureCheck with NullMarkedExtension\n\nIntroduce NullMarkedExtension for ArchitectureCheck, which provides\nfunctionality to configure packages to ignore in nullability checks and\nto enable or disable the extension.\n\nSee gh-47596\n\nSigned-off-by: Dmytro Nosan <dimanosan@gmail.com>",
+    "author": "nosan",
+    "committer": "snicoll",
+    "date": "2025-10-08T13:31:45+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/bc2ca5b9fc6a5debee20769d02f68d05f7206b67"
+  },
+  {
+    "sha": "a043867ae1d5c5dfeff93211fb4ebb488c56cf3d",
+    "message": "Merge pull request #47482 from vpavic\n\n* pr/47482:\n  Add AWS ECS to cloud platforms\n\nCloses gh-47482",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-15T06:19:44+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/a043867ae1d5c5dfeff93211fb4ebb488c56cf3d"
+  },
+  {
+    "sha": "c6397305bb257558c2d9bd4dc1b1f7f79ec25330",
+    "message": "Add AWS ECS to cloud platforms\n\nThis commit adds support for detecting AWS ECS to `CloudPlatform`. The\ndetection is based on presence of `AWS_EXECUTION_ENV` environment\nvariable with value starting with `AWS_ECS`.\n\nSee gh-47482\n\nSigned-off-by: Vedran Pavic <vedran@vedranpavic.com>",
+    "author": "vpavic",
+    "committer": "snicoll",
+    "date": "2025-10-10T13:25:22+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/c6397305bb257558c2d9bd4dc1b1f7f79ec25330"
+  },
+  {
+    "sha": "41b522dbd26148e24636cfbe0dd3794dc937d68d",
+    "message": "Merge pull request #47626 from injectives\n\n* pr/47626:\n  Polish \"Provide explicit order for neo4jObservationCustomizer\"\n  Provide explicit order for neo4jObservationCustomizer\n\nCloses gh-47626",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-15T06:14:00+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/41b522dbd26148e24636cfbe0dd3794dc937d68d"
+  },
+  {
+    "sha": "500d054f520f1e09baf798e3acf155a1e32db4c9",
+    "message": "Polish \"Provide explicit order for neo4jObservationCustomizer\"\n\nSee gh-47626",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-15T06:11:31+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/500d054f520f1e09baf798e3acf155a1e32db4c9"
+  },
+  {
+    "sha": "80e842d18c760f5b0d50137e0208aa0397fbc99b",
+    "message": "Provide explicit order for neo4jObservationCustomizer\n\nSee gh-47626\n\nSigned-off-by: Dmitriy Tverdiakov <dmitriy.tverdiakov@neo4j.com>",
+    "author": "injectives",
+    "committer": "snicoll",
+    "date": "2025-10-14T13:40:25+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/80e842d18c760f5b0d50137e0208aa0397fbc99b"
+  },
+  {
+    "sha": "8f89bd304fbec906ff801c62eaed2d7784f40bc9",
+    "message": "Polish code to fix warnings",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-15T04:33:27+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/8f89bd304fbec906ff801c62eaed2d7784f40bc9"
+  },
+  {
+    "sha": "34e038285873dc32f39ddb4ebd3919a0aaa595af",
+    "message": "Move actuator heath code to spring-boot-health\n\nCloses gh-46357",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-13T23:14:37+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/34e038285873dc32f39ddb4ebd3919a0aaa595af"
+  },
+  {
+    "sha": "5d21b822ab4d13392ac50b418fb363f28cc0a6d7",
+    "message": "Remove unnecessary spring-boot-http-converter dependency\n\nRemove unnecessary spring-boot-http-converter dependency from\n`spring-boot-actuator`.\n\nSee gh-46357",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-13T22:39:23+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/5d21b822ab4d13392ac50b418fb363f28cc0a6d7"
+  },
+  {
+    "sha": "1bad1b781a33784b5ae83e20b616f82bbda0e156",
+    "message": "Drop unnecessary jsonb dependency from spring-boot-actuator\n\nSee gh-46357",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-13T22:32:15+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/1bad1b781a33784b5ae83e20b616f82bbda0e156"
+  },
+  {
+    "sha": "229e9849a621014d5afceb9b6930fb647c2d272c",
+    "message": "Drop spring-boot-validation from spring-boot-actuator\n\nRemove the validation dependency since it was only used for tests and\nwe can wire things up directly instead.\n\nSee gh-46357",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-13T22:24:17+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/229e9849a621014d5afceb9b6930fb647c2d272c"
+  },
+  {
+    "sha": "03161bcbb89a0721e1d3ddfbc49fe22242090e96",
+    "message": "Move web-server to test fixtures dependency\n\nSee gh-46357",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-13T19:46:35+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/03161bcbb89a0721e1d3ddfbc49fe22242090e96"
+  },
+  {
+    "sha": "e147ff4b2f7046640112eb9e1d99dce7f0dc9334",
+    "message": "Polish",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-13T23:01:45+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/e147ff4b2f7046640112eb9e1d99dce7f0dc9334"
+  },
+  {
+    "sha": "a77b2ad90ec3cfc62f7bf2b2f885c0cec61ee098",
+    "message": "Fix Neo4j BOM dependency\n\nUpdate dependency to pass BOMR checks.\n\nSee gh-47623",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-15T00:31:43+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/a77b2ad90ec3cfc62f7bf2b2f885c0cec61ee098"
+  },
+  {
+    "sha": "5ce1438be6228e09a510d44fe64256104e1ad2ca",
+    "message": "Merge branch '3.5.x'",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-14T21:20:22+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/5ce1438be6228e09a510d44fe64256104e1ad2ca"
+  },
+  {
+    "sha": "1d6483c9e78a5daf45cf0098190a2ce39cf19289",
+    "message": "Merge branch '3.4.x' into 3.5.x",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-14T21:19:39+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/1d6483c9e78a5daf45cf0098190a2ce39cf19289"
+  },
+  {
+    "sha": "682ad665f51ede9d33bcb934e355f52b5e1ce218",
+    "message": "Fix 'Check scoped proxy target for isDefaultCandidate'\n\nFix accidental logic issue introduced in commit c14b57a3eb.\n\nSee gh-47633",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-14T21:18:38+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/682ad665f51ede9d33bcb934e355f52b5e1ce218"
+  },
+  {
+    "sha": "32ca67abc70e4d69129195b2473e812290f48029",
+    "message": "Merge branch '3.5.x'\n\nCloses gh-47636",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-14T19:07:09+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/32ca67abc70e4d69129195b2473e812290f48029"
+  },
+  {
+    "sha": "ae4a69a0f39a27580a593d26919c6c8fd22bf0dc",
+    "message": "Merge branch '3.4.x' into 3.5.x\n\nCloses gh-47635",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-14T19:05:48+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/ae4a69a0f39a27580a593d26919c6c8fd22bf0dc"
+  },
+  {
+    "sha": "c14b57a3eba14c10251afbfdbea221891b43259b",
+    "message": "Check scoped proxy target for isDefaultCandidate\n\nUpdate `OnBeanCondition` to check the scoped proxy target for\n`isDefaultCandidate`. This fixes an issue introduced by\nhttps://github.com/spring-projects/spring-framework/pull/35627.\n\nFixes gh-47633",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-14T19:03:06+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/c14b57a3eba14c10251afbfdbea221891b43259b"
+  },
+  {
+    "sha": "b2cc5a3a0b00a5b3ef14b01e2ce7a40edd59110c",
+    "message": "Add reactor-test to spring-boot-starter-webflux-test\n\nCloses gh-47632",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-14T15:59:52+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/b2cc5a3a0b00a5b3ef14b01e2ce7a40edd59110c"
+  },
+  {
+    "sha": "683d4568bea633bd6506d0696fa64a043ae666dd",
+    "message": "Use Neo4j Java Driver BOM\n\nCloses gh-47623",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-14T15:57:42+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/683d4568bea633bd6506d0696fa64a043ae666dd"
+  },
+  {
+    "sha": "39fd80302cd5fe9a27585b3a7313a147ac10ca50",
+    "message": "Merge branch '3.5.x'",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-14T15:19:02+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/39fd80302cd5fe9a27585b3a7313a147ac10ca50"
+  },
+  {
+    "sha": "fa62dc8df52aa5001f9b591ca3a98ef79c08bb9c",
+    "message": "Merge branch '3.4.x' into 3.5.x",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-14T15:18:21+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/fa62dc8df52aa5001f9b591ca3a98ef79c08bb9c"
+  },
+  {
+    "sha": "ef25b0503dd5d5e9bdfd997b121ff01c3381c024",
+    "message": "Restore use of jakarta.ee\n\nSee gh-47592",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-14T15:15:26+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/ef25b0503dd5d5e9bdfd997b121ff01c3381c024"
+  },
+  {
+    "sha": "c3e0e1b93d1d8810ceeb426abc9fbef736d96055",
+    "message": "Upgrade to Tomcat 11.0.13\n\nCloses gh-47589",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-14T14:02:42+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/c3e0e1b93d1d8810ceeb426abc9fbef736d96055"
+  },
+  {
+    "sha": "1c797792dbf57728a8777a9e03b2a070aa47ec61",
+    "message": "Upgrade to OpenTelemetry 1.55.0\n\nCloses gh-47630",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-14T14:02:42+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/1c797792dbf57728a8777a9e03b2a070aa47ec61"
+  },
+  {
+    "sha": "9e0f541c56dd3d1d5bdaf17111e06cdcd0f5b38d",
+    "message": "Upgrade to MSSQL JDBC 13.2.1.jre11\n\nCloses gh-47629",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-14T14:02:37+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/9e0f541c56dd3d1d5bdaf17111e06cdcd0f5b38d"
+  },
+  {
+    "sha": "83a048504d583ea4d379ac3e51e960a7d1306489",
+    "message": "Upgrade to Micrometer Tracing 1.6.0-RC1\n\nCloses gh-47489",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-14T14:02:32+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/83a048504d583ea4d379ac3e51e960a7d1306489"
+  },
+  {
+    "sha": "1c2540a1244397561ac08297c0206abfd563d7c8",
+    "message": "Upgrade to Micrometer 1.16.0-RC1\n\nCloses gh-47488",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-14T14:02:32+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/1c2540a1244397561ac08297c0206abfd563d7c8"
+  },
+  {
+    "sha": "84d7ab4378d0262703bfa23512c76fb9ac334837",
+    "message": "Upgrade to Kotlin 2.2.20\n\nCloses gh-47628",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-14T14:02:32+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/84d7ab4378d0262703bfa23512c76fb9ac334837"
+  },
+  {
+    "sha": "44b566b08f064f7a9aa5e2602b9965c80bbdb510",
+    "message": "Upgrade to Jetty Reactive HTTPClient 4.1.0\n\nCloses gh-47627",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-14T14:02:28+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/44b566b08f064f7a9aa5e2602b9965c80bbdb510"
+  },
+  {
+    "sha": "500fbec45673598a57286cedc91a440152ce0d70",
+    "message": "Use Java 25 in CI by default\n\nSee gh-47283",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-14T13:43:03+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/500fbec45673598a57286cedc91a440152ce0d70"
+  },
+  {
+    "sha": "0c7e49ebd1ee17f0ef8dbd0275c975081a51cd9f",
+    "message": "Merge branch '3.5.x'\n\nCloses gh-47621",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-14T10:40:47+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/0c7e49ebd1ee17f0ef8dbd0275c975081a51cd9f"
+  },
+  {
+    "sha": "8a1aceeaeb672983c7096a59e32c598d33feb1b2",
+    "message": "Merge branch '3.4.x' into 3.5.x\n\nCloses gh-47620",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-14T10:33:16+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/8a1aceeaeb672983c7096a59e32c598d33feb1b2"
+  },
+  {
+    "sha": "5ca677125cfbb72fb1b4680ca97cdf1ec28133fd",
+    "message": "Add runtime hints for JavaVersion detection\n\nCloses gh-47619",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-14T10:33:07+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/5ca677125cfbb72fb1b4680ca97cdf1ec28133fd"
+  },
+  {
+    "sha": "9bd5c1a3c27369f76dad1ebacb9eeef4481c530c",
+    "message": "Polish \"Bind WebTestClient to the default WebHandler\"\n\nSee gh-47617",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-14T09:33:03+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/9bd5c1a3c27369f76dad1ebacb9eeef4481c530c"
+  },
+  {
+    "sha": "54d60da47b5c2e0de5e59e91b64dea56fae2f222",
+    "message": "Merge branch '3.5.x'",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-14T09:30:00+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/54d60da47b5c2e0de5e59e91b64dea56fae2f222"
+  },
+  {
+    "sha": "a4f49bb423372a892e39f0555505e9d7619e1481",
+    "message": "Use methods on Reader to detect Java 25\n\nThis class resides in java.base, which is very unlikely to be not in\na custom built JDK.\n\nSee gh-47609",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-14T09:28:21+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/a4f49bb423372a892e39f0555505e9d7619e1481"
+  },
+  {
+    "sha": "285afe204084db443f9febd4f05ed182a79228a6",
+    "message": "Fix checkstyle",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-14T09:09:55+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/285afe204084db443f9febd4f05ed182a79228a6"
+  },
+  {
+    "sha": "85082ac8ae18969ec916bb2eb72f1e4d1a5d14db",
+    "message": "Merge branch '3.5.x'\n\nCloses gh-47616",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-14T09:07:18+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/85082ac8ae18969ec916bb2eb72f1e4d1a5d14db"
+  },
+  {
+    "sha": "879b7e6ccecb7a596f22ed6a69d6b20606757213",
+    "message": "Bind WebTestClient to the default WebHandler\n\nPreviously, if multiple WebHandler beans were present, the auto-config\nfor WebTestClient fail to identify a suitable candidate as it expects\nto only have such a bean.\n\nThis commit updates the logic to look for a well-known bean name that\nWebFlux uses, and clarify the exception message to state that a bean\nwith a given name is expected to be found.\n\nThe exception message has been further refined to mention that, if\nsuch a bean is not present, then a MockMVc-compatible ApplicationContext\nshould be available (i.e. WebApplicationContext).\n\nCloses gh-47617",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-14T08:41:33+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/879b7e6ccecb7a596f22ed6a69d6b20606757213"
+  },
+  {
+    "sha": "2b99049403ca09e484e6be4002c163399d032fa7",
+    "message": "Add TWENTY_FIVE to JavaVersion enum\n\nCloses gh-47609",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-14T08:01:06+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/2b99049403ca09e484e6be4002c163399d032fa7"
+  },
+  {
+    "sha": "c4d358379120200dd6e50e0ca741b4db371df6ec",
+    "message": "Polish",
+    "author": "wilkinsona",
+    "committer": "wilkinsona",
+    "date": "2025-10-14T08:34:03+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/c4d358379120200dd6e50e0ca741b4db371df6ec"
+  },
+  {
+    "sha": "71b5c762b848df38b0a8a6ae7396d5cb6e55dbda",
+    "message": "Merge branch '3.5.x'",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-14T08:13:43+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/71b5c762b848df38b0a8a6ae7396d5cb6e55dbda"
+  },
+  {
+    "sha": "257afb8d588f8cae847b43e6d1382306fe39c893",
+    "message": "Merge branch '3.4.x' into 3.5.x",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-14T08:12:43+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/257afb8d588f8cae847b43e6d1382306fe39c893"
+  },
+  {
+    "sha": "f89178ad6d8bd9ff4e40bf7b4a840b97b7e3319c",
+    "message": "Start building against Spring Integration 6.5.3 snapshots\n\nSee gh-47615",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-14T07:49:28+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/f89178ad6d8bd9ff4e40bf7b4a840b97b7e3319c"
+  },
+  {
+    "sha": "3ab994a0799c66c0883f0e9b5f4d86ff9b96cbd3",
+    "message": "Start building against Spring AMQP 3.2.8 snapshots\n\nSee gh-47614",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-14T07:49:24+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/3ab994a0799c66c0883f0e9b5f4d86ff9b96cbd3"
+  },
+  {
+    "sha": "6c32ffff9198f8986367b94a078fe54e6454531c",
+    "message": "Upgrade to Tomcat 10.1.48\n\nCloses gh-47613",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-14T07:48:46+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/6c32ffff9198f8986367b94a078fe54e6454531c"
+  },
+  {
+    "sha": "d36381880a8bd17973fbf91f0fc43715d723d246",
+    "message": "Upgrade to MSSQL JDBC 12.10.2.jre11\n\nCloses gh-47612",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-14T07:48:41+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/d36381880a8bd17973fbf91f0fc43715d723d246"
+  },
+  {
+    "sha": "95dd5f7fb602091ee1d474736cf67d2097503230",
+    "message": "Upgrade to Micrometer Tracing 1.5.5\n\nCloses gh-47458",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-14T07:48:37+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/95dd5f7fb602091ee1d474736cf67d2097503230"
+  },
+  {
+    "sha": "15df53e9fec3eaeb829de66d1430cbc9599c8387",
+    "message": "Upgrade to Micrometer 1.15.5\n\nCloses gh-47457",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-14T07:48:37+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/15df53e9fec3eaeb829de66d1430cbc9599c8387"
+  },
+  {
+    "sha": "9af4aeffd891193dbf79b68a9cdcea385fe1bd60",
+    "message": "Start building against Spring Integration 6.4.8 snapshots\n\nSee gh-47611",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-14T07:45:45+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/9af4aeffd891193dbf79b68a9cdcea385fe1bd60"
+  },
+  {
+    "sha": "4b02534e901c36fe9e3b55d5c695273f22a6521c",
+    "message": "Start building against Spring AMQP 3.2.8 snapshots\n\nSee gh-47610",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-14T07:45:41+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/4b02534e901c36fe9e3b55d5c695273f22a6521c"
+  },
+  {
+    "sha": "e58b776fc40e2c1e4097d582a16f00fd1fd25d28",
+    "message": "Upgrade to Tomcat 10.1.48\n\nCloses gh-47608",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-14T07:23:55+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/e58b776fc40e2c1e4097d582a16f00fd1fd25d28"
+  },
+  {
+    "sha": "fa6d5dbee522606a3d4dbaf8903566eaf5097113",
+    "message": "Upgrade to MSSQL JDBC 12.8.2.jre11\n\nCloses gh-47607",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-14T07:23:50+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/fa6d5dbee522606a3d4dbaf8903566eaf5097113"
+  },
+  {
+    "sha": "1254e6a8dec351a0242724ae21179a040413cd55",
+    "message": "Upgrade to Micrometer Tracing 1.4.11\n\nCloses gh-47447",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-14T07:23:46+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/1254e6a8dec351a0242724ae21179a040413cd55"
+  },
+  {
+    "sha": "62af7ada47b7e72e704ac22c74fb915115957ce0",
+    "message": "Upgrade to Micrometer 1.14.12\n\nCloses gh-47446",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-14T07:23:46+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/62af7ada47b7e72e704ac22c74fb915115957ce0"
+  },
+  {
+    "sha": "ddf26080d606caa441c7dd4480e7df2c6c1ff311",
+    "message": "Rationalize endpoint packages\n\nUse consistent packages for endpoints and endpoint\nauto-configuration.\n\nCloses gh-47606",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-14T01:12:22+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/ddf26080d606caa441c7dd4480e7df2c6c1ff311"
+  },
+  {
+    "sha": "80de606c5625f3373a9fa95287709e61734ac6fd",
+    "message": "Refactor spring-boot-cloudfoundry package structure\n\nUse package structure consistent with other modules.\n\nCloses gh-47605",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-14T01:12:17+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/80de606c5625f3373a9fa95287709e61734ac6fd"
+  },
+  {
+    "sha": "4587c823302fb585458c27a4ea745b41d39c477f",
+    "message": "Start building against Spring Security 7.0.0-RC1 snapshots\n\nSee gh-47499",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-13T21:09:24+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/4587c823302fb585458c27a4ea745b41d39c477f"
+  },
+  {
+    "sha": "581389aef4a7c716b49cc9c1899988c4377ba91f",
+    "message": "Start building against Reactor Bom 2025.0.0-RC1 snapshots\n\nSee gh-47490",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-13T21:09:24+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/581389aef4a7c716b49cc9c1899988c4377ba91f"
+  },
+  {
+    "sha": "c0c5f98f7c6413ddbb98f40593fca7b4cb523066",
+    "message": "Upgrade to Jedis 7.0.0\n\nCloses gh-47600",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-13T20:40:18+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/c0c5f98f7c6413ddbb98f40593fca7b4cb523066"
+  },
+  {
+    "sha": "3520290d74da14a62ffcd9d0975574dee6125da5",
+    "message": "Upgrade to Couchbase Client 3.9.2\n\nCloses gh-47599",
+    "author": "philwebb",
+    "committer": "philwebb",
+    "date": "2025-10-13T20:40:14+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/3520290d74da14a62ffcd9d0975574dee6125da5"
+  },
+  {
+    "sha": "c03b71ea4e83ba4a4a0d9fcd301f672943b29ea6",
+    "message": "Add nullability annotations to tests in module/spring-boot-security-oauth2-resource-server\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-13T12:31:17+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/c03b71ea4e83ba4a4a0d9fcd301f672943b29ea6"
+  },
+  {
+    "sha": "b0b5b1b4630d9976ef71402329ac699052ac09b1",
+    "message": "Add nullability annotations to tests in module/spring-boot-security-oauth2-client\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-13T12:23:01+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/b0b5b1b4630d9976ef71402329ac699052ac09b1"
+  },
+  {
+    "sha": "42744bdae921063e1495229d4f6fa41d2eb601fe",
+    "message": "Add nullability annotations to tests in module/spring-boot-security-oauth2-authorization-server\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-13T12:19:28+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/42744bdae921063e1495229d4f6fa41d2eb601fe"
+  },
+  {
+    "sha": "cddd8e3dd14f4bd5771a311fd44b878ce6a7c2b7",
+    "message": "Add nullability annotations to tests in module/spring-boot-security\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-13T12:11:25+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/cddd8e3dd14f4bd5771a311fd44b878ce6a7c2b7"
+  },
+  {
+    "sha": "1dbffbd591a085a0b8866ae3e9d598650e0cb783",
+    "message": "Upgrade to Neo4j Java Driver 6.0.1\n\nCloses gh-47597",
+    "author": "snicoll",
+    "committer": "snicoll",
+    "date": "2025-10-13T12:10:21+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/1dbffbd591a085a0b8866ae3e9d598650e0cb783"
+  },
+  {
+    "sha": "118bf1012796053361b9f68f42f13d2b144b67cd",
+    "message": "Add nullability annotations to tests in module/spring-boot-rsocket-test\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-13T10:14:00+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/118bf1012796053361b9f68f42f13d2b144b67cd"
+  },
+  {
+    "sha": "d0ae20fd946066862da6f3d084591f1e9b5457c5",
+    "message": "Add nullability annotations to tests in module/spring-boot-rsocket\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-13T10:12:41+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/d0ae20fd946066862da6f3d084591f1e9b5457c5"
+  },
+  {
+    "sha": "04aefab683157865f45a68ea7a7f47baae729e76",
+    "message": "Add nullability annotations to tests in module/spring-boot-resttestclient\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-13T10:08:41+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/04aefab683157865f45a68ea7a7f47baae729e76"
+  },
+  {
+    "sha": "56795f944af6930abb21a760150cf7efb69ed2d4",
+    "message": "Improve null-safety of module/spring-boot-resttestclient\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-13T10:08:31+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/56795f944af6930abb21a760150cf7efb69ed2d4"
+  },
+  {
+    "sha": "6806ce5211afd455f1c7271c4897eed3c09f1a66",
+    "message": "Add nullability annotations to tests in module/spring-boot-restdocs\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-13T10:06:09+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/6806ce5211afd455f1c7271c4897eed3c09f1a66"
+  },
+  {
+    "sha": "558183e0fe8a37b112dd3987174a08e1ce5bd3a1",
+    "message": "Add nullability annotations to tests in module/spring-boot-restclient-test\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-13T10:05:46+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/558183e0fe8a37b112dd3987174a08e1ce5bd3a1"
+  },
+  {
+    "sha": "b56d9c6b08e4e48afdfd20a88a9bf9a90e37550b",
+    "message": "Add nullability annotations to tests in module/spring-boot-restclient\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-13T10:02:13+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/b56d9c6b08e4e48afdfd20a88a9bf9a90e37550b"
+  },
+  {
+    "sha": "3c555a2f89bd5c7a4587e78fbe283fd88ae48377",
+    "message": "Add nullability annotations to tests in module/spring-boot-reactor-netty\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-13T09:57:50+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/3c555a2f89bd5c7a4587e78fbe283fd88ae48377"
+  },
+  {
+    "sha": "3466271f3567a45bc3506f05467edab1bde5f2bc",
+    "message": "Add nullability annotations to tests in module/spring-boot-reactor\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-13T09:53:54+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/3466271f3567a45bc3506f05467edab1bde5f2bc"
+  },
+  {
+    "sha": "190cb5133647e55c01624e878e88348660f9359f",
+    "message": "Add nullability annotations to tests in module/spring-boot-r2dbc\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-13T09:52:51+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/190cb5133647e55c01624e878e88348660f9359f"
+  },
+  {
+    "sha": "0635094c9182b2d8d9359dfa0d70de422bce006e",
+    "message": "Add nullability annotations to tests in module/spring-boot-quartz\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-13T09:45:11+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/0635094c9182b2d8d9359dfa0d70de422bce006e"
+  },
+  {
+    "sha": "d3ad25df8fd9c3b1d46452fe1e7b8e8ac046e57d",
+    "message": "Add nullability annotations to tests in module/spring-boot-pulsar\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-13T09:39:42+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/d3ad25df8fd9c3b1d46452fe1e7b8e8ac046e57d"
+  },
+  {
+    "sha": "7dd6f93e91bfb3267159dc9aed8f1581664d3245",
+    "message": "Add nullability annotations to tests in module/spring-boot-persistence\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-13T09:37:00+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/7dd6f93e91bfb3267159dc9aed8f1581664d3245"
+  },
+  {
+    "sha": "05b3f55049d7c145d7245bfecb3ac8bbf80b14bd",
+    "message": "Add nullability annotations to tests in module/spring-boot-opentelemetry\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-13T09:33:42+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/05b3f55049d7c145d7245bfecb3ac8bbf80b14bd"
+  },
+  {
+    "sha": "d9dd769d362921b5d8ff4d9e11b73ab5a4af3fa1",
+    "message": "Improve null-safety of module/spring-boot-opentelemetry\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-13T09:33:34+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/d9dd769d362921b5d8ff4d9e11b73ab5a4af3fa1"
+  },
+  {
+    "sha": "4a5c61a618103fdce58c8069bbda245a2be6eed2",
+    "message": "Add nullability annotations to tests in module/spring-boot-netty\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-13T09:27:54+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/4a5c61a618103fdce58c8069bbda245a2be6eed2"
+  },
+  {
+    "sha": "9217ad48bc9e5b24f7a1044d98cb3eeb09f5c197",
+    "message": "Add nullability annotations to tests in module/spring-boot-neo4j\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-13T09:24:29+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/9217ad48bc9e5b24f7a1044d98cb3eeb09f5c197"
+  },
+  {
+    "sha": "f9ce5d8e13e874e5f8e11e7cf27450836bb29388",
+    "message": "Remove superfluous version of jsr305",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-13T09:21:48+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/f9ce5d8e13e874e5f8e11e7cf27450836bb29388"
+  },
+  {
+    "sha": "45ea5b9071cf2a0d4d8bd7f804b596369a98b0bf",
+    "message": "Add nullability annotations to tests in module/spring-boot-mustache\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-13T09:21:27+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/45ea5b9071cf2a0d4d8bd7f804b596369a98b0bf"
+  },
+  {
+    "sha": "c06f2750f7d37bfad8f2ed6d4fd4b30dc0d80376",
+    "message": "Add nullability annotations to tests in module/spring-boot-mongodb\n\nSee gh-47263",
+    "author": "mhalbritter",
+    "committer": "mhalbritter",
+    "date": "2025-10-13T09:18:29+00:00",
+    "url": "https://github.com/spring-projects/spring-boot/commit/c06f2750f7d37bfad8f2ed6d4fd4b30dc0d80376"
+  }
+]

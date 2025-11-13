@@ -1,0 +1,1937 @@
+[
+  {
+    "number": 429,
+    "title": "[Training] Understand new llama3.1 405B RCPs which changed after v5.0",
+    "body": "In v5.0, llama3.1 405b benchmark was added and RCPs were generated for the same. For v5.1, the llama3.1 405B eval schedule changed by doing more frequent evaluations and skipping a few evaluations in the beginning: https://github.com/mlcommons/training_policies/pull/563. This lead to new RCPs https://github.com/mlcommons/logging/pull/424. \n\nThe aim of this issue is to understand how the new RCPs relate to the old ones and figure out if there is still a way to compare llama3.1 405b results from v5.0 that were scaled to the old RCPs to results from future rounds which would be scaled to the new RCPs. ",
+    "text": "[Training] Understand new llama3.1 405B RCPs which changed after v5.0 In v5.0, llama3.1 405b benchmark was added and RCPs were generated for the same. For v5.1, the llama3.1 405B eval schedule changed by doing more frequent evaluations and skipping a few evaluations in the beginning: https://github.com/mlcommons/training_policies/pull/563. This lead to new RCPs https://github.com/mlcommons/logging/pull/424. \n\nThe aim of this issue is to understand how the new RCPs relate to the old ones and figure out if there is still a way to compare llama3.1 405b results from v5.0 that were scaled to the old RCPs to results from future rounds which would be scaled to the new RCPs. ",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2025-08-12T18:43:22+00:00",
+    "closed_at": "2025-08-28T16:08:08+00:00",
+    "assignee": "pgmpablo157321",
+    "assignees": [
+      "pgmpablo157321"
+    ],
+    "comments": 6,
+    "url": "https://github.com/mlcommons/logging/issues/429"
+  },
+  {
+    "number": 419,
+    "title": "Can we have a simple script to compute training scores?",
+    "body": "Currently, the RCP checker scripts do not print the score but only state whether RCPs passed/failed/scaled. \nThe result summarizer generates scores but requires the full folder structure and many other pre-requisites. \n\nRequest from Training WG: Can we add functionality to the RCP checker or create a simple stand alone script that operates a folder of result logs to generate the score for just that folder?\n\n",
+    "text": "Can we have a simple script to compute training scores? Currently, the RCP checker scripts do not print the score but only state whether RCPs passed/failed/scaled. \nThe result summarizer generates scores but requires the full folder structure and many other pre-requisites. \n\nRequest from Training WG: Can we add functionality to the RCP checker or create a simple stand alone script that operates a folder of result logs to generate the score for just that folder?\n\n",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2025-04-24T16:09:41+00:00",
+    "closed_at": "2025-09-10T14:49:36+00:00",
+    "assignee": "ShriyaRishab",
+    "assignees": [
+      "pgmpablo157321",
+      "ShriyaRishab"
+    ],
+    "comments": 0,
+    "url": "https://github.com/mlcommons/logging/issues/419"
+  },
+  {
+    "number": 418,
+    "title": "System json extension to include networking information and firmware version",
+    "body": "Should we include networking information in the system json for multi node configs to make it possible to compare different networking setups?\nShould we also include firmware version information in system json as well?\n",
+    "text": "System json extension to include networking information and firmware version Should we include networking information in the system json for multi node configs to make it possible to compare different networking setups?\nShould we also include firmware version information in system json as well?\n",
+    "labels": [],
+    "state": "open",
+    "created_at": "2025-04-17T16:09:00+00:00",
+    "closed_at": null,
+    "assignee": null,
+    "assignees": [],
+    "comments": 2,
+    "url": "https://github.com/mlcommons/logging/issues/418"
+  },
+  {
+    "number": 405,
+    "title": "[llama3.1-405B model]wrong lr calculation matching",
+    "body": "This is the run for GBS=4096, lr is 0.0002844444444444445 according to 8e-5 * (4096/1152)\nit will need to be matched with  v['value'] / s['global_batch_size'] ==   8e-5  / 1152 instead of 8e-5 * 1152. \n```\nCHECK for 'opt_base_learning_rate' failed in line 23:\n:::MLLOG {\"namespace\": \"\", \"time_ms\": 1740263244351, \"event_type\": \"POINT_IN_TIME\", \"key\": \"opt_base_learning_rate\", \"value\": 0.0002844444444444445, \"metadata\": {\"file\": \"/app/MaxText/mllog_utils.py\", \"lineno\": 53}}\nfailed test:  v['value'] * s['global_batch_size'] == 1152 * 8e-5 \ncurrent context[s]={\n  \"global_batch_size\": 4096\n}\ncurrent line[v]={\n  \"metadata\": {\n    \"file\": \"/app/MaxText/mllog_utils.py\",\n    \"lineno\": 53\n  },\n  \"value\": 0.0002844444444444445\n}\nERROR - FAILED\n** Logging output also at compliance_checker.log\n```",
+    "text": "[llama3.1-405B model]wrong lr calculation matching This is the run for GBS=4096, lr is 0.0002844444444444445 according to 8e-5 * (4096/1152)\nit will need to be matched with  v['value'] / s['global_batch_size'] ==   8e-5  / 1152 instead of 8e-5 * 1152. \n```\nCHECK for 'opt_base_learning_rate' failed in line 23:\n:::MLLOG {\"namespace\": \"\", \"time_ms\": 1740263244351, \"event_type\": \"POINT_IN_TIME\", \"key\": \"opt_base_learning_rate\", \"value\": 0.0002844444444444445, \"metadata\": {\"file\": \"/app/MaxText/mllog_utils.py\", \"lineno\": 53}}\nfailed test:  v['value'] * s['global_batch_size'] == 1152 * 8e-5 \ncurrent context[s]={\n  \"global_batch_size\": 4096\n}\ncurrent line[v]={\n  \"metadata\": {\n    \"file\": \"/app/MaxText/mllog_utils.py\",\n    \"lineno\": 53\n  },\n  \"value\": 0.0002844444444444445\n}\nERROR - FAILED\n** Logging output also at compliance_checker.log\n```",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2025-02-27T20:21:15+00:00",
+    "closed_at": "2025-03-10T16:03:51+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 3,
+    "url": "https://github.com/mlcommons/logging/issues/405"
+  },
+  {
+    "number": 400,
+    "title": "Add submission checker for power submission",
+    "body": "- [x] Check folder structure\r\n- [x] Check file names + check no file is missing (#switches & #nodes)\r\n     - [x] Possibly check with system configuration files \r\n     - [x] Alternatively check that number of files (#switches & #nodes) is the same and from 1 to n\r\n- [ ] Check keys + format inside power log files",
+    "text": "Add submission checker for power submission - [x] Check folder structure\r\n- [x] Check file names + check no file is missing (#switches & #nodes)\r\n     - [x] Possibly check with system configuration files \r\n     - [x] Alternatively check that number of files (#switches & #nodes) is the same and from 1 to n\r\n- [ ] Check keys + format inside power log files",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2024-12-06T20:23:31+00:00",
+    "closed_at": "2025-02-18T18:41:10+00:00",
+    "assignee": "pgmpablo157321",
+    "assignees": [
+      "pgmpablo157321"
+    ],
+    "comments": 3,
+    "url": "https://github.com/mlcommons/logging/issues/400"
+  },
+  {
+    "number": 394,
+    "title": "Adding availability",
+    "body": "Can we add \"Preview cloud\" as an option?\r\n\r\nError:\r\nraise ValueError(f\"Specified availability {availability} is not valid, must be one of: {list(map_.keys())}\")\r\nValueError: Specified availability Preview cloud is not valid, must be one of: ['Available on-premise', 'available on-premise', 'onprem', 'available', 'Available onprem', 'available onprem', 'Available cloud', 'available cloud', 'cloud', 'Research, Development, or Internal (RDI)', 'research, development, or internal (rdi)', 'rdi', 'research', 'development', 'internal', 'preview']",
+    "text": "Adding availability Can we add \"Preview cloud\" as an option?\r\n\r\nError:\r\nraise ValueError(f\"Specified availability {availability} is not valid, must be one of: {list(map_.keys())}\")\r\nValueError: Specified availability Preview cloud is not valid, must be one of: ['Available on-premise', 'available on-premise', 'onprem', 'available', 'Available onprem', 'available onprem', 'Available cloud', 'available cloud', 'cloud', 'Research, Development, or Internal (RDI)', 'research, development, or internal (rdi)', 'rdi', 'research', 'development', 'internal', 'preview']",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2024-10-28T21:44:24+00:00",
+    "closed_at": "2024-10-30T00:42:04+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 1,
+    "url": "https://github.com/mlcommons/logging/issues/394"
+  },
+  {
+    "number": 393,
+    "title": "Invalid line error in log parser on Windows",
+    "body": "```\r\n File \"C:\\Users\\runneradmin\\CM\\repos\\local\\cache\\aba401c4fc5a4dee\\inference\\tools\\submission\\submission_checker.py\", line 1082, in get_performance_metric\r\n    mlperf_log = MLPerfLog(fname)\r\n                 ^^^^^^^^^^^^^^^^\r\n  File \"C:\\Users\\runneradmin\\CM\\repos\\local\\cache\\aba401c4fc5a4dee\\inference\\tools\\submission\\log_parser.py\", line 44, in __init__\r\n    raise RuntimeError(\"Encountered invalid line: {:}\".format(line))\r\nRuntimeError: Encountered invalid line: :::MLLOG {\"key\": \"error_invalid_config\", \"value\": \"can't open file D:\u0007inferenceinferenceloadgenmlperf.conf\", \"time_ms\": 18446744073708.008016, \"namespace\": \"mlperf::logging\", \"event_type\": \"POINT_IN_TIME\", \"metadata\": {\"is_error\": true, \"is_warning\": false, \"file\": \"test_settings_internal.cc\", \"line_no\": 592, \"pid\": 3172, \"tid\": 3284}}\r\n```",
+    "text": "Invalid line error in log parser on Windows ```\r\n File \"C:\\Users\\runneradmin\\CM\\repos\\local\\cache\\aba401c4fc5a4dee\\inference\\tools\\submission\\submission_checker.py\", line 1082, in get_performance_metric\r\n    mlperf_log = MLPerfLog(fname)\r\n                 ^^^^^^^^^^^^^^^^\r\n  File \"C:\\Users\\runneradmin\\CM\\repos\\local\\cache\\aba401c4fc5a4dee\\inference\\tools\\submission\\log_parser.py\", line 44, in __init__\r\n    raise RuntimeError(\"Encountered invalid line: {:}\".format(line))\r\nRuntimeError: Encountered invalid line: :::MLLOG {\"key\": \"error_invalid_config\", \"value\": \"can't open file D:\u0007inferenceinferenceloadgenmlperf.conf\", \"time_ms\": 18446744073708.008016, \"namespace\": \"mlperf::logging\", \"event_type\": \"POINT_IN_TIME\", \"metadata\": {\"is_error\": true, \"is_warning\": false, \"file\": \"test_settings_internal.cc\", \"line_no\": 592, \"pid\": 3172, \"tid\": 3284}}\r\n```",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2024-10-23T11:57:04+00:00",
+    "closed_at": "2024-10-23T12:59:42+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 1,
+    "url": "https://github.com/mlcommons/logging/issues/393"
+  },
+  {
+    "number": 389,
+    "title": "pip command fails to install logging",
+    "body": "I get the following error when trying to install logging:\r\n```\r\n$ git clone https://github.com/mlperf/logging.git mlperf-logging\r\nCloning into 'mlperf-logging'...\r\nremote: Enumerating objects: 2481, done.\r\nremote: Counting objects: 100% (1331/1331), done.\r\nremote: Compressing objects: 100% (462/462), done.\r\nremote: Total 2481 (delta 1036), reused 1031 (delta 862), pack-reused 1150 (from 1)\r\nReceiving objects: 100% (2481/2481), 536.67 KiB | 1.13 MiB/s, done.\r\nResolving deltas: 100% (1712/1712), done.\r\nUpdating files: 100% (408/408), done.\r\n$ cd mlperf-logging/\r\n$ pip3 install -e mlperf-logging\r\nmlperf-logging should either be a path to a local project or a VCS url beginning with svn+, git+, hg+, or bzr+\r\n```\r\nAny idea about that?",
+    "text": "pip command fails to install logging I get the following error when trying to install logging:\r\n```\r\n$ git clone https://github.com/mlperf/logging.git mlperf-logging\r\nCloning into 'mlperf-logging'...\r\nremote: Enumerating objects: 2481, done.\r\nremote: Counting objects: 100% (1331/1331), done.\r\nremote: Compressing objects: 100% (462/462), done.\r\nremote: Total 2481 (delta 1036), reused 1031 (delta 862), pack-reused 1150 (from 1)\r\nReceiving objects: 100% (2481/2481), 536.67 KiB | 1.13 MiB/s, done.\r\nResolving deltas: 100% (1712/1712), done.\r\nUpdating files: 100% (408/408), done.\r\n$ cd mlperf-logging/\r\n$ pip3 install -e mlperf-logging\r\nmlperf-logging should either be a path to a local project or a VCS url beginning with svn+, git+, hg+, or bzr+\r\n```\r\nAny idea about that?",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2024-10-09T12:00:17+00:00",
+    "closed_at": "2024-10-18T07:56:52+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 2,
+    "url": "https://github.com/mlcommons/logging/issues/389"
+  },
+  {
+    "number": 387,
+    "title": "Package checker and the compliance checker expect submission_status but have different allowed values",
+    "body": "Package checker looks at sysjson to verify that [submission_status is one of [ \"Available on-premise\",  \"Available cloud\", \"Research, Development, or Internal (RDI)\", \"Preview\"]](https://github.com/mlcommons/logging/blob/master/mlperf_logging/system_desc_checker/system_desc_checker.py#L99-L104)\r\n\r\nCompliance checker looks at individual logs to verify that [submission_status is one of ['cloud', 'onprem', 'preview', 'research']](https://github.com/mlcommons/logging/blob/master/mlperf_logging/compliance_checker/training_4.1.0/common.yaml#L47-L50)\r\n\r\nGiven that the check is the same, we could either drop the check in the compliance checker or rename the values to exactly match those expected in the sysjson. ",
+    "text": "Package checker and the compliance checker expect submission_status but have different allowed values Package checker looks at sysjson to verify that [submission_status is one of [ \"Available on-premise\",  \"Available cloud\", \"Research, Development, or Internal (RDI)\", \"Preview\"]](https://github.com/mlcommons/logging/blob/master/mlperf_logging/system_desc_checker/system_desc_checker.py#L99-L104)\r\n\r\nCompliance checker looks at individual logs to verify that [submission_status is one of ['cloud', 'onprem', 'preview', 'research']](https://github.com/mlcommons/logging/blob/master/mlperf_logging/compliance_checker/training_4.1.0/common.yaml#L47-L50)\r\n\r\nGiven that the check is the same, we could either drop the check in the compliance checker or rename the values to exactly match those expected in the sysjson. ",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2024-09-23T16:42:57+00:00",
+    "closed_at": "2024-09-30T22:17:59+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 1,
+    "url": "https://github.com/mlcommons/logging/issues/387"
+  },
+  {
+    "number": 380,
+    "title": "No support for v4.1 Training submission",
+    "body": "The RCP checker and the compliance checker need support for v4.1 round. Please add it",
+    "text": "No support for v4.1 Training submission The RCP checker and the compliance checker need support for v4.1 round. Please add it",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2024-09-03T19:34:32+00:00",
+    "closed_at": "2024-09-21T08:18:38+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 1,
+    "url": "https://github.com/mlcommons/logging/issues/380"
+  },
+  {
+    "number": 379,
+    "title": "Remove external dependencies from mlperf_logging so it can run in standard Python3",
+    "body": "It would be a major improvement in the usability of the `mlperf_logging` module if it had no external dependencies beyond those available in the Python 3 standard library. There will be no need for installation. Just clone the repo and run the checkers.\r\n\r\nI volunteer to work on this and create pull request if owners give it a green light.",
+    "text": "Remove external dependencies from mlperf_logging so it can run in standard Python3 It would be a major improvement in the usability of the `mlperf_logging` module if it had no external dependencies beyond those available in the Python 3 standard library. There will be no need for installation. Just clone the repo and run the checkers.\r\n\r\nI volunteer to work on this and create pull request if owners give it a green light.",
+    "labels": [],
+    "state": "open",
+    "created_at": "2024-08-21T09:31:45+00:00",
+    "closed_at": null,
+    "assignee": null,
+    "assignees": [],
+    "comments": 1,
+    "url": "https://github.com/mlcommons/logging/issues/379"
+  },
+  {
+    "number": 375,
+    "title": "Why are we using olympic scores stdev for RCP interpolation?",
+    "body": "The general idea of stdev is to get the variance of a population, but Olympic scoring drops the extreme values. So we should consider using stdev of the entire population for interpolation.\r\n\r\nNeed to analyze and fix for v4.1",
+    "text": "Why are we using olympic scores stdev for RCP interpolation? The general idea of stdev is to get the variance of a population, but Olympic scoring drops the extreme values. So we should consider using stdev of the entire population for interpolation.\r\n\r\nNeed to analyze and fix for v4.1",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2024-07-11T19:14:19+00:00",
+    "closed_at": "2024-08-29T15:35:56+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 7,
+    "url": "https://github.com/mlcommons/logging/issues/375"
+  },
+  {
+    "number": 368,
+    "title": "Correctly implement lower convex envelope in RCP pruning logic",
+    "body": "As the comment at https://github.com/mlcommons/logging/blob/master/mlperf_logging/rcp_checker/rcp_checker.py#L246 says, the loop does not correctly implement the \"lower convex envelope\" that was specified in the original RCP specification.  There is an off by one error.  If a point X needs to be pruned because it is greater than the interpolation of X-1 and X+1, then the point to the left of point X (X-1) needs to be retested against the interpolation of points X-2 and X+1.  The increment at line 256 should be in an else clause.\r\nThis bug leads to bad RCPs not getting pruned which leads to submissions getting either unfairly rejected or unfairly \"scaled\" when they have a global batch size near the bad RCP point",
+    "text": "Correctly implement lower convex envelope in RCP pruning logic As the comment at https://github.com/mlcommons/logging/blob/master/mlperf_logging/rcp_checker/rcp_checker.py#L246 says, the loop does not correctly implement the \"lower convex envelope\" that was specified in the original RCP specification.  There is an off by one error.  If a point X needs to be pruned because it is greater than the interpolation of X-1 and X+1, then the point to the left of point X (X-1) needs to be retested against the interpolation of points X-2 and X+1.  The increment at line 256 should be in an else clause.\r\nThis bug leads to bad RCPs not getting pruned which leads to submissions getting either unfairly rejected or unfairly \"scaled\" when they have a global batch size near the bad RCP point",
+    "labels": [],
+    "state": "open",
+    "created_at": "2024-05-10T04:08:19+00:00",
+    "closed_at": null,
+    "assignee": null,
+    "assignees": [],
+    "comments": 0,
+    "url": "https://github.com/mlcommons/logging/issues/368"
+  },
+  {
+    "number": 367,
+    "title": "Why is RCP pruned based on min instead of mean values?",
+    "body": "Analyze & fix before v4.1",
+    "text": "Why is RCP pruned based on min instead of mean values? Analyze & fix before v4.1",
+    "labels": [],
+    "state": "open",
+    "created_at": "2024-05-10T04:07:37+00:00",
+    "closed_at": null,
+    "assignee": null,
+    "assignees": [],
+    "comments": 7,
+    "url": "https://github.com/mlcommons/logging/issues/367"
+  },
+  {
+    "number": 366,
+    "title": "[training_4.0][gpt3][compliance checker] wrong `compile_time_mins` for gpt3 task",
+    "body": "The `compile_time_mins` is 60min in gpt3 training according to [the training rule](https://github.com/mlcommons/training_policies/blob/master/training_rules.adoc#181-large-language-model-gpt3).\r\n\r\nIt isn't yet reflected in the compliance checker:\r\nin [`mlperf_logging/compliance_checker/training_4.0.0/common.yaml`](https://github.com/mlcommons/logging/blob/master/mlperf_logging/compliance_checker/training_4.0.0/common.yaml#L45):\r\n```\r\n# `compile_time_mins` is 30min for all open tasks without covering the special case in gpt3\r\n\r\nenqueue_config('training_4.0.0/{}_common.yaml'.format(v['value'])); s['compile_time_mins'] = 240 if v['value'] == 'open' else 30 \r\n```",
+    "text": "[training_4.0][gpt3][compliance checker] wrong `compile_time_mins` for gpt3 task The `compile_time_mins` is 60min in gpt3 training according to [the training rule](https://github.com/mlcommons/training_policies/blob/master/training_rules.adoc#181-large-language-model-gpt3).\r\n\r\nIt isn't yet reflected in the compliance checker:\r\nin [`mlperf_logging/compliance_checker/training_4.0.0/common.yaml`](https://github.com/mlcommons/logging/blob/master/mlperf_logging/compliance_checker/training_4.0.0/common.yaml#L45):\r\n```\r\n# `compile_time_mins` is 30min for all open tasks without covering the special case in gpt3\r\n\r\nenqueue_config('training_4.0.0/{}_common.yaml'.format(v['value'])); s['compile_time_mins'] = 240 if v['value'] == 'open' else 30 \r\n```",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2024-04-18T17:18:23+00:00",
+    "closed_at": "2024-04-25T16:16:10+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 1,
+    "url": "https://github.com/mlcommons/logging/issues/366"
+  },
+  {
+    "number": 351,
+    "title": "[v4.0 improvement] fix Stable Diffusion RCPs to use epochs/samples instead of step",
+    "body": "Currently SD rcps are using steps which decrease with increasing batch-size.\r\nThis will break rcp-pruning logic.\r\n\r\nPlease use samples/epochs in RCP json",
+    "text": "[v4.0 improvement] fix Stable Diffusion RCPs to use epochs/samples instead of step Currently SD rcps are using steps which decrease with increasing batch-size.\r\nThis will break rcp-pruning logic.\r\n\r\nPlease use samples/epochs in RCP json",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2023-12-08T23:51:38+00:00",
+    "closed_at": "2024-05-09T15:06:22+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 1,
+    "url": "https://github.com/mlcommons/logging/issues/351"
+  },
+  {
+    "number": 350,
+    "title": "[v4.0 improvement] rcp-bypass should be a per benchmark option instead of being applied to the whole submission",
+    "body": "- Ability to add rcp-bypass param file in the results directory of the benchmark that needs rcp-bypass\r\n- benchmarks which dont have rcp-bypass flag file, should generate a scaling.json if rcp test passes but score is faster than rcp-mean\r\n\r\n2nd is already supported but it gets skipped for benchmarks if the submission has rcp-bypass.\r\nWe should skip normalization only for the benchmark which requests rcp-bypass but nromalize other benchmarks as usual",
+    "text": "[v4.0 improvement] rcp-bypass should be a per benchmark option instead of being applied to the whole submission - Ability to add rcp-bypass param file in the results directory of the benchmark that needs rcp-bypass\r\n- benchmarks which dont have rcp-bypass flag file, should generate a scaling.json if rcp test passes but score is faster than rcp-mean\r\n\r\n2nd is already supported but it gets skipped for benchmarks if the submission has rcp-bypass.\r\nWe should skip normalization only for the benchmark which requests rcp-bypass but nromalize other benchmarks as usual",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2023-12-08T23:40:37+00:00",
+    "closed_at": "2024-01-23T18:41:50+00:00",
+    "assignee": "pgmpablo157321",
+    "assignees": [
+      "pgmpablo157321"
+    ],
+    "comments": 0,
+    "url": "https://github.com/mlcommons/logging/issues/350"
+  },
+  {
+    "number": 349,
+    "title": "[v4.0 improvement] Add node count to output of results-summarizer",
+    "body": "Submitters requested node-count to be extracted from system-json and be displayed on results-summarizer output.",
+    "text": "[v4.0 improvement] Add node count to output of results-summarizer Submitters requested node-count to be extracted from system-json and be displayed on results-summarizer output.",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2023-12-08T23:37:23+00:00",
+    "closed_at": "2024-01-23T18:41:09+00:00",
+    "assignee": "pgmpablo157321",
+    "assignees": [
+      "pgmpablo157321"
+    ],
+    "comments": 0,
+    "url": "https://github.com/mlcommons/logging/issues/349"
+  },
+  {
+    "number": 348,
+    "title": "[v4.0 improvement] Power result summarizer for Training/HPC should also show perf.",
+    "body": "Power result summarizer currently only shows \"energy\" metric per benchmark.\r\n\r\nWe would like to show both performance metric and power metric on the results table e.g. in Inference Power results table.",
+    "text": "[v4.0 improvement] Power result summarizer for Training/HPC should also show perf. Power result summarizer currently only shows \"energy\" metric per benchmark.\r\n\r\nWe would like to show both performance metric and power metric on the results table e.g. in Inference Power results table.",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2023-12-08T23:35:47+00:00",
+    "closed_at": "2024-02-08T17:36:52+00:00",
+    "assignee": "pgmpablo157321",
+    "assignees": [
+      "pgmpablo157321"
+    ],
+    "comments": 1,
+    "url": "https://github.com/mlcommons/logging/issues/348"
+  },
+  {
+    "number": 347,
+    "title": "[v4.0 improvement] Restrict \"status\" in system.json",
+    "body": "Map status in system. json to one of the following allowed options so that the results table has uniform output:\r\n\r\n- preview\r\n- rdi\r\n- onprem\r\n- cloud\r\n\r\nShow error for terms entries which cannot be mapped to one of the above. \r\nLike always error msg should have hints on how to fix this compliance issue.\r\n",
+    "text": "[v4.0 improvement] Restrict \"status\" in system.json Map status in system. json to one of the following allowed options so that the results table has uniform output:\r\n\r\n- preview\r\n- rdi\r\n- onprem\r\n- cloud\r\n\r\nShow error for terms entries which cannot be mapped to one of the above. \r\nLike always error msg should have hints on how to fix this compliance issue.\r\n",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2023-12-08T23:33:53+00:00",
+    "closed_at": "2024-01-23T18:40:31+00:00",
+    "assignee": "pgmpablo157321",
+    "assignees": [
+      "pgmpablo157321"
+    ],
+    "comments": 0,
+    "url": "https://github.com/mlcommons/logging/issues/347"
+  },
+  {
+    "number": 343,
+    "title": "Data is very sparse on the website, can filter added",
+    "body": "I may put this in the wrong place, please let me know where the request belongs.\r\n\r\nThe idea is to enable filters on all the results table as there are a lot of data, hard to view in one screen and hard to compare as needed.\r\n\r\n![image](https://github.com/mlcommons/logging/assets/6924448/f9224917-db55-4085-9f6b-8e598ba89d6a)\r\n",
+    "text": "Data is very sparse on the website, can filter added I may put this in the wrong place, please let me know where the request belongs.\r\n\r\nThe idea is to enable filters on all the results table as there are a lot of data, hard to view in one screen and hard to compare as needed.\r\n\r\n![image](https://github.com/mlcommons/logging/assets/6924448/f9224917-db55-4085-9f6b-8e598ba89d6a)\r\n",
+    "labels": [],
+    "state": "open",
+    "created_at": "2023-10-06T22:48:43+00:00",
+    "closed_at": null,
+    "assignee": null,
+    "assignees": [],
+    "comments": 0,
+    "url": "https://github.com/mlcommons/logging/issues/343"
+  },
+  {
+    "number": 332,
+    "title": "Release of Training v3.1 package scripts",
+    "body": "Just checking to see if there is a timeline for releasing the latest package and repo checkers for Training v3.1.  The latest currently is v3.0:\r\n\r\nhttps://github.com/mlcommons/logging/tree/master/scripts\r\nhttps://github.com/mlcommons/logging/tree/master/mlperf_logging/package_checker",
+    "text": "Release of Training v3.1 package scripts Just checking to see if there is a timeline for releasing the latest package and repo checkers for Training v3.1.  The latest currently is v3.0:\r\n\r\nhttps://github.com/mlcommons/logging/tree/master/scripts\r\nhttps://github.com/mlcommons/logging/tree/master/mlperf_logging/package_checker",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2023-09-12T15:26:37+00:00",
+    "closed_at": "2023-09-14T16:50:53+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 1,
+    "url": "https://github.com/mlcommons/logging/issues/332"
+  },
+  {
+    "number": 318,
+    "title": "Exclude data staging from runtime in hpc_3.0.0/common.yaml checks",
+    "body": "[hpc_3.0.0/common.yaml](https://github.com/mlcommons/logging/blob/master/mlperf_logging/compliance_checker/hpc_3.0.0/common.yaml) doesn't exist yet,\r\nbut I want to remind in this issue the data staging has been excluded from measuring runtime in HPC, so this part:\r\n[hpc_2.0.0/common.yaml#L77-L87](https://github.com/mlcommons/logging/blob/master/mlperf_logging/compliance_checker/hpc_2.0.0/common.yaml#L77-L87)\r\nshould be updated accordingly.\r\n\r\nThe new expected order in the logs is:\r\n- init_start\r\n- staging_start\r\n- staging_stop\r\n- init_stop\r\n- run_start",
+    "text": "Exclude data staging from runtime in hpc_3.0.0/common.yaml checks [hpc_3.0.0/common.yaml](https://github.com/mlcommons/logging/blob/master/mlperf_logging/compliance_checker/hpc_3.0.0/common.yaml) doesn't exist yet,\r\nbut I want to remind in this issue the data staging has been excluded from measuring runtime in HPC, so this part:\r\n[hpc_2.0.0/common.yaml#L77-L87](https://github.com/mlcommons/logging/blob/master/mlperf_logging/compliance_checker/hpc_2.0.0/common.yaml#L77-L87)\r\nshould be updated accordingly.\r\n\r\nThe new expected order in the logs is:\r\n- init_start\r\n- staging_start\r\n- staging_stop\r\n- init_stop\r\n- run_start",
+    "labels": [],
+    "state": "open",
+    "created_at": "2023-05-26T16:31:05+00:00",
+    "closed_at": null,
+    "assignee": null,
+    "assignees": [],
+    "comments": 0,
+    "url": "https://github.com/mlcommons/logging/issues/318"
+  },
+  {
+    "number": 307,
+    "title": "RCP checker breaks if no RCP for batch size",
+    "body": "Currently, If the RCP checker is run on a results directory where the bs isn't present and cannot be interpolated, this causes it to error out with: \r\n`UnboundLocalError: local variable 'rcp_score_norm' referenced before assignment`\r\n\r\nThis is because `rcp_score_norm` is not assigned in this case. Solution would be to add a default value, which would be ignored in this case anyway.",
+    "text": "RCP checker breaks if no RCP for batch size Currently, If the RCP checker is run on a results directory where the bs isn't present and cannot be interpolated, this causes it to error out with: \r\n`UnboundLocalError: local variable 'rcp_score_norm' referenced before assignment`\r\n\r\nThis is because `rcp_score_norm` is not assigned in this case. Solution would be to add a default value, which would be ignored in this case anyway.",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2023-04-13T21:40:37+00:00",
+    "closed_at": "2023-04-18T17:56:18+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 0,
+    "url": "https://github.com/mlcommons/logging/issues/307"
+  },
+  {
+    "number": 299,
+    "title": "Remove weight init checking from compliance checker",
+    "body": "In the 17-November, 2022 Training WG meeting it was decided that weight init logging should no longer be required.\r\n\r\nFor the new benchmarks (LLM and DLRMv2) the mlperf_logging/compliance_checker/training_3.0.0/closed_*.yaml files simply won't include a KEY with NAME `weights_initialization`.\r\n\r\nFor the other benchmarks that are staying stable from v2.1 to v3.0 (bert, maskrcnn, resnet, rnnt, ssd, unet3d) we need to remember to remove the KEY with NAME `weights_initialization` from the training_3.0.0/closed_*.yaml files.",
+    "text": "Remove weight init checking from compliance checker In the 17-November, 2022 Training WG meeting it was decided that weight init logging should no longer be required.\r\n\r\nFor the new benchmarks (LLM and DLRMv2) the mlperf_logging/compliance_checker/training_3.0.0/closed_*.yaml files simply won't include a KEY with NAME `weights_initialization`.\r\n\r\nFor the other benchmarks that are staying stable from v2.1 to v3.0 (bert, maskrcnn, resnet, rnnt, ssd, unet3d) we need to remember to remove the KEY with NAME `weights_initialization` from the training_3.0.0/closed_*.yaml files.",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2023-02-10T19:44:42+00:00",
+    "closed_at": "2023-04-18T17:59:14+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 0,
+    "url": "https://github.com/mlcommons/logging/issues/299"
+  },
+  {
+    "number": 292,
+    "title": "New logging keys for LLM training benchmark",
+    "body": "Hi, we would like to add a few new logging keys for the LLM training benchmark:\r\n\r\n| No. | key | what is it | expected value |\r\n| --- | --- | --- | --- |\r\n| 1 | opt_adam_weight_decay | ADAM weight decay | 0.1 |\r\n| 2 | opt_learning_rate_decay_schedule | learning rate decay schedule | cosine with linear warmup |\r\n| 3 | opt_init_checkpoint_step | the step ckpt is loaded for, in the lr schedule | 4000 * 1536 / batch_size |\r\n| 4 | opt_adam_beta_1 | ADAM beta1 | 0.9 |\r\n| 5 | opt_adam_beta_2 | ADAM beta2 | 0.995 |\r\n| 6 | opt_adam_epsilon | ADAM epsilon | 0.1 |\r\n| 7 | sequence_length | input sequence length | 2048 |\r\n| 8 | trained_samples | number of train samples used to reach the target accuracy | |\r\n\r\n\r\nPlease advise on how to proceed or whether a full list of keys used by the LLM benchmark is required.\r\nThanks a lot.",
+    "text": "New logging keys for LLM training benchmark Hi, we would like to add a few new logging keys for the LLM training benchmark:\r\n\r\n| No. | key | what is it | expected value |\r\n| --- | --- | --- | --- |\r\n| 1 | opt_adam_weight_decay | ADAM weight decay | 0.1 |\r\n| 2 | opt_learning_rate_decay_schedule | learning rate decay schedule | cosine with linear warmup |\r\n| 3 | opt_init_checkpoint_step | the step ckpt is loaded for, in the lr schedule | 4000 * 1536 / batch_size |\r\n| 4 | opt_adam_beta_1 | ADAM beta1 | 0.9 |\r\n| 5 | opt_adam_beta_2 | ADAM beta2 | 0.995 |\r\n| 6 | opt_adam_epsilon | ADAM epsilon | 0.1 |\r\n| 7 | sequence_length | input sequence length | 2048 |\r\n| 8 | trained_samples | number of train samples used to reach the target accuracy | |\r\n\r\n\r\nPlease advise on how to proceed or whether a full list of keys used by the LLM benchmark is required.\r\nThanks a lot.",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2023-01-18T23:57:25+00:00",
+    "closed_at": "2023-05-18T19:26:09+00:00",
+    "assignee": "pgmpablo157321",
+    "assignees": [
+      "pgmpablo157321"
+    ],
+    "comments": 2,
+    "url": "https://github.com/mlcommons/logging/issues/292"
+  },
+  {
+    "number": 291,
+    "title": "Description errors for variable that changed names",
+    "body": "The training WG asked that we output a clearer error for variables that changed their names:\r\nFor example:\r\n- [Here](https://github.com/mlcommons/logging/pull/290): `opt_epsilon->opt_lamb_epsilon`\r\n- [Here](https://github.com/mlcommons/logging/issues/276): `train_samples->dataset_ train_samples` and `train_samples-> total_train_samples`\r\n",
+    "text": "Description errors for variable that changed names The training WG asked that we output a clearer error for variables that changed their names:\r\nFor example:\r\n- [Here](https://github.com/mlcommons/logging/pull/290): `opt_epsilon->opt_lamb_epsilon`\r\n- [Here](https://github.com/mlcommons/logging/issues/276): `train_samples->dataset_ train_samples` and `train_samples-> total_train_samples`\r\n",
+    "labels": [],
+    "state": "open",
+    "created_at": "2023-01-18T17:12:46+00:00",
+    "closed_at": null,
+    "assignee": null,
+    "assignees": [],
+    "comments": 0,
+    "url": "https://github.com/mlcommons/logging/issues/291"
+  },
+  {
+    "number": 288,
+    "title": "Score norm factor from RCP checker should be exported ",
+    "body": "Currently, the scaling factor to normalize scores if submission mean epochs is faster than the RCP is logged in the output of the RCP checker, but it should also be available if the RCP checker is used as a module, either from another method or through a return value.",
+    "text": "Score norm factor from RCP checker should be exported  Currently, the scaling factor to normalize scores if submission mean epochs is faster than the RCP is logged in the output of the RCP checker, but it should also be available if the RCP checker is used as a module, either from another method or through a return value.",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2022-11-10T00:55:34+00:00",
+    "closed_at": "2023-03-21T17:48:37+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 0,
+    "url": "https://github.com/mlcommons/logging/issues/288"
+  },
+  {
+    "number": 287,
+    "title": "RCP Checker functions used in other modules should be public",
+    "body": "Functions like `_check_directory()` and `_compute_rcp_stats()` in the RCP checker are called in other modules, but have a leading '_', indicating they are private or internal.",
+    "text": "RCP Checker functions used in other modules should be public Functions like `_check_directory()` and `_compute_rcp_stats()` in the RCP checker are called in other modules, but have a leading '_', indicating they are private or internal.",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2022-11-10T00:48:06+00:00",
+    "closed_at": "2023-01-27T15:39:29+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 0,
+    "url": "https://github.com/mlcommons/logging/issues/287"
+  },
+  {
+    "number": 286,
+    "title": "RCP Checker __main__.py inconsistent with other modules",
+    "body": "The RCP checker module should be refactored to be consistent with most other modules, by:\r\n- having a minimal `__main__.py`\r\n- a main method in `rcp_checker.py` that handles behavior when run as a script",
+    "text": "RCP Checker __main__.py inconsistent with other modules The RCP checker module should be refactored to be consistent with most other modules, by:\r\n- having a minimal `__main__.py`\r\n- a main method in `rcp_checker.py` that handles behavior when run as a script",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2022-11-10T00:40:59+00:00",
+    "closed_at": "2023-01-27T15:39:28+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 0,
+    "url": "https://github.com/mlcommons/logging/issues/286"
+  },
+  {
+    "number": 282,
+    "title": "Full CSV generation for MLPerf submission",
+    "body": "Format the output of the results summarizer as is displayed in the [website](https://mlcommons.org/en/training-normal-20/) ",
+    "text": "Full CSV generation for MLPerf submission Format the output of the results summarizer as is displayed in the [website](https://mlcommons.org/en/training-normal-20/) ",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2022-10-18T18:02:40+00:00",
+    "closed_at": "2023-04-04T17:54:16+00:00",
+    "assignee": "pgmpablo157321",
+    "assignees": [
+      "pgmpablo157321"
+    ],
+    "comments": 0,
+    "url": "https://github.com/mlcommons/logging/issues/282"
+  },
+  {
+    "number": 278,
+    "title": "package_checker creates file scaling.json in result directory",
+    "body": "When running the package checker to check for a valid MLPerf training submission, the package_checker leaves a file\r\nscaling.json in the results/.../maskrcnn directory. This file makes the submission directory invalid for submission it seems.\r\n\r\npython3 -m mlperf_logging.package_checker Final/Lenovo training 2.1.0 --rcp_bert_train_samples\r\n",
+    "text": "package_checker creates file scaling.json in result directory When running the package checker to check for a valid MLPerf training submission, the package_checker leaves a file\r\nscaling.json in the results/.../maskrcnn directory. This file makes the submission directory invalid for submission it seems.\r\n\r\npython3 -m mlperf_logging.package_checker Final/Lenovo training 2.1.0 --rcp_bert_train_samples\r\n",
+    "labels": [],
+    "state": "open",
+    "created_at": "2022-10-12T16:57:11+00:00",
+    "closed_at": null,
+    "assignee": null,
+    "assignees": [],
+    "comments": 2,
+    "url": "https://github.com/mlcommons/logging/issues/278"
+  },
+  {
+    "number": 277,
+    "title": "Bert checking fails on missing \"opt_epsilon\" - bug or feature?",
+    "body": "When checking the Bert run the checker complains that opt_epsilon is not present. We can not find opt_epsilon mentioned in any file in the /scripts directory. Is the check incorrect or have we missed something fundamental when running the benchmarks?\r\n\r\n```\r\nINFO - Running compliance on file: 221011111823961650440_5.log\r\nINFO -  Compliance checks: training_2.1.0/common.yaml\r\nINFO -  Compliance checks: training_2.1.0/closed_common.yaml\r\nINFO -  Compliance checks: training_2.1.0/closed_bert.yaml\r\nWARNING -  Required EXACTLY_ONE occurrence of 'opt_epsilon' but found 0\r\nERROR - FAILED\r\n** Logging output also at compliance_checker.log\r\n```",
+    "text": "Bert checking fails on missing \"opt_epsilon\" - bug or feature? When checking the Bert run the checker complains that opt_epsilon is not present. We can not find opt_epsilon mentioned in any file in the /scripts directory. Is the check incorrect or have we missed something fundamental when running the benchmarks?\r\n\r\n```\r\nINFO - Running compliance on file: 221011111823961650440_5.log\r\nINFO -  Compliance checks: training_2.1.0/common.yaml\r\nINFO -  Compliance checks: training_2.1.0/closed_common.yaml\r\nINFO -  Compliance checks: training_2.1.0/closed_bert.yaml\r\nWARNING -  Required EXACTLY_ONE occurrence of 'opt_epsilon' but found 0\r\nERROR - FAILED\r\n** Logging output also at compliance_checker.log\r\n```",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2022-10-11T17:45:59+00:00",
+    "closed_at": "2022-11-22T18:57:04+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 2,
+    "url": "https://github.com/mlcommons/logging/issues/277"
+  },
+  {
+    "number": 276,
+    "title": "Inconsistent definition of `train_samples`",
+    "body": "The `train_samples` definition, as used in practice, differs depending on the benchmark. Drawing from the NVIDIA results in `v2.0` as an example:\r\n\r\nFor the Image Classification benchmark, `train_samples` is the number of samples in the ImageNet dataset, and emitted before training starts (see [file](https://github.com/mlcommons/submissions_training_2.0/blob/main/NVIDIA/results/dgxa100_ngc22.04_mxnet/resnet/result_0.txt)):\r\n```\r\n:::MLLOG {\"namespace\": \"\", \"time_ms\": 1652653456890, \"event_type\": \"POINT_IN_TIME\", \"key\": \"train_samples\", \"value\": 1281167, \"metadata\": {\"file\": \"/workspace/image_classification/common/dali.py\", \"lineno\": 500}}\r\n:::MLLOG {\"namespace\": \"\", \"time_ms\": 1652653457111, \"event_type\": \"POINT_IN_TIME\", \"key\": \"eval_samples\", \"value\": 50000, \"metadata\": {\"file\": \"/workspace/image_classification/common/dali.py\", \"lineno\": 522}}\r\n```\r\n\r\nFor the BERT benchmark, `train_samples` is the number of total samples used during training, and emitted after training is completed (see [file](https://github.com/mlcommons/submissions_training_2.0/blob/main/NVIDIA/results/2xa30_ngc22.04_pytorch/bert/result_1.txt))\r\n```\r\n::MLLOG {\"namespace\": \"\", \"time_ms\": 1652778739285, \"event_type\": \"POINT_IN_TIME\", \"key\": \"train_samples\", \"value\": 3172256, \"metadata\": {\"file\": \"/workspace/bert/run_pretraining.py\", \"lineno\": 1868}}\r\n:::MLLOG {\"namespace\": \"\", \"time_ms\": 1652778739285, \"event_type\": \"POINT_IN_TIME\", \"key\": \"eval_samples\", \"value\": 10000, \"metadata\": {\"file\": \"/workspace/bert/run_pretraining.py\", \"lineno\": 1871}}\r\n```\r\n\r\nSince the former checks for mistakes in dataset prep, and the latter is useful in interpreting the benchmark, the suggest fix here is to split into two values:\r\n* `dataset_train_samples`: The number of samples in the train dataset\r\n* `total_train_samples`: Total number of samples consumed during training (e.g in the ResNet case, would be 1281167 * num_epochs)\r\n\r\n",
+    "text": "Inconsistent definition of `train_samples` The `train_samples` definition, as used in practice, differs depending on the benchmark. Drawing from the NVIDIA results in `v2.0` as an example:\r\n\r\nFor the Image Classification benchmark, `train_samples` is the number of samples in the ImageNet dataset, and emitted before training starts (see [file](https://github.com/mlcommons/submissions_training_2.0/blob/main/NVIDIA/results/dgxa100_ngc22.04_mxnet/resnet/result_0.txt)):\r\n```\r\n:::MLLOG {\"namespace\": \"\", \"time_ms\": 1652653456890, \"event_type\": \"POINT_IN_TIME\", \"key\": \"train_samples\", \"value\": 1281167, \"metadata\": {\"file\": \"/workspace/image_classification/common/dali.py\", \"lineno\": 500}}\r\n:::MLLOG {\"namespace\": \"\", \"time_ms\": 1652653457111, \"event_type\": \"POINT_IN_TIME\", \"key\": \"eval_samples\", \"value\": 50000, \"metadata\": {\"file\": \"/workspace/image_classification/common/dali.py\", \"lineno\": 522}}\r\n```\r\n\r\nFor the BERT benchmark, `train_samples` is the number of total samples used during training, and emitted after training is completed (see [file](https://github.com/mlcommons/submissions_training_2.0/blob/main/NVIDIA/results/2xa30_ngc22.04_pytorch/bert/result_1.txt))\r\n```\r\n::MLLOG {\"namespace\": \"\", \"time_ms\": 1652778739285, \"event_type\": \"POINT_IN_TIME\", \"key\": \"train_samples\", \"value\": 3172256, \"metadata\": {\"file\": \"/workspace/bert/run_pretraining.py\", \"lineno\": 1868}}\r\n:::MLLOG {\"namespace\": \"\", \"time_ms\": 1652778739285, \"event_type\": \"POINT_IN_TIME\", \"key\": \"eval_samples\", \"value\": 10000, \"metadata\": {\"file\": \"/workspace/bert/run_pretraining.py\", \"lineno\": 1871}}\r\n```\r\n\r\nSince the former checks for mistakes in dataset prep, and the latter is useful in interpreting the benchmark, the suggest fix here is to split into two values:\r\n* `dataset_train_samples`: The number of samples in the train dataset\r\n* `total_train_samples`: Total number of samples consumed during training (e.g in the ResNet case, would be 1281167 * num_epochs)\r\n\r\n",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2022-10-09T17:42:17+00:00",
+    "closed_at": "2023-08-08T17:42:24+00:00",
+    "assignee": "pgmpablo157321",
+    "assignees": [
+      "pgmpablo157321"
+    ],
+    "comments": 1,
+    "url": "https://github.com/mlcommons/logging/issues/276"
+  },
+  {
+    "number": 272,
+    "title": "Normalize score for submissions faster than RCP",
+    "body": "For submissions that have mean epochs lower than the RCP mean but within the maximum speedup range, normalize the score to RCP mean.\r\n\r\nDetails in [#503](https://github.com/mlcommons/training_policies/pull/503) of training_policies repo.",
+    "text": "Normalize score for submissions faster than RCP For submissions that have mean epochs lower than the RCP mean but within the maximum speedup range, normalize the score to RCP mean.\r\n\r\nDetails in [#503](https://github.com/mlcommons/training_policies/pull/503) of training_policies repo.",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2022-10-03T23:18:41+00:00",
+    "closed_at": "2022-10-04T17:57:40+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 0,
+    "url": "https://github.com/mlcommons/logging/issues/272"
+  },
+  {
+    "number": 268,
+    "title": "No tag for Training v2.1",
+    "body": "Similarly to https://github.com/mlcommons/logging/issues/260\r\n\r\nWe are approaching the v2.1 training submission and there's still no relevant tag.\r\nPlease add it at your earliest convenience ",
+    "text": "No tag for Training v2.1 Similarly to https://github.com/mlcommons/logging/issues/260\r\n\r\nWe are approaching the v2.1 training submission and there's still no relevant tag.\r\nPlease add it at your earliest convenience ",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2022-09-23T06:53:19+00:00",
+    "closed_at": "2022-09-29T05:53:19+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 0,
+    "url": "https://github.com/mlcommons/logging/issues/268"
+  },
+  {
+    "number": 265,
+    "title": "Update HPC RCPs",
+    "body": "Some RCPs for HPC should be updated for 2.0.0 submissions.\r\nCurrently, the RCPs that need to be updated are:\r\n- deepcam\r\n- cosmoflow",
+    "text": "Update HPC RCPs Some RCPs for HPC should be updated for 2.0.0 submissions.\r\nCurrently, the RCPs that need to be updated are:\r\n- deepcam\r\n- cosmoflow",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2022-09-13T17:51:21+00:00",
+    "closed_at": "2022-09-13T20:36:45+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 0,
+    "url": "https://github.com/mlcommons/logging/issues/265"
+  },
+  {
+    "number": 260,
+    "title": "No hpc-2.0.0-rc1 tag",
+    "body": "Hi we are ~2 weeks from the HPC submission and the submission tag is still missing. \r\nIs there a way you can create it sooner than later? People start to run their submission runs and having a moving target (as the hpc_config_2.0 branch got removed) is highly suboptimal",
+    "text": "No hpc-2.0.0-rc1 tag Hi we are ~2 weeks from the HPC submission and the submission tag is still missing. \r\nIs there a way you can create it sooner than later? People start to run their submission runs and having a moving target (as the hpc_config_2.0 branch got removed) is highly suboptimal",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2022-08-31T16:30:28+00:00",
+    "closed_at": "2022-09-23T06:53:43+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 6,
+    "url": "https://github.com/mlcommons/logging/issues/260"
+  },
+  {
+    "number": 258,
+    "title": "Automate results spreadsheet generation for Training v2.1",
+    "body": "This is beyond the scope of just the logging repo, but will put this here as a central place to record requirements for results spreadsheet automation.\r\n\r\n@pgmpablo157321 @ckt624 @xyhuang \r\n\r\nRequirements:\r\nAutomate spreadsheet generation\r\n- Create a github action\r\n- Generate results for each PR to submission repo using [results summarizer](https://github.com/mlcommons/logging/tree/master/mlperf_logging/result_summarizer)\r\n- Insert results to a spreadsheet (google sheets?) or display them on github through markdown table. \r\n- If gsheet, have to think about permissions (make a single gsheet, set up the allowed emails, and make new tabs on it every time)\r\n\r\nNice to haves:\r\n- Generate diff between PR branch and main branch results spreadsheet. This would show up in the form of two additional tables. One with lines deleted from main, and one with lines that are new relative to main. \r\n- Add a change to result summarizer so it automatically sorts the outputted results so the final table is sorted (I currently do this manually on google sheets through their sort function). \r\n",
+    "text": "Automate results spreadsheet generation for Training v2.1 This is beyond the scope of just the logging repo, but will put this here as a central place to record requirements for results spreadsheet automation.\r\n\r\n@pgmpablo157321 @ckt624 @xyhuang \r\n\r\nRequirements:\r\nAutomate spreadsheet generation\r\n- Create a github action\r\n- Generate results for each PR to submission repo using [results summarizer](https://github.com/mlcommons/logging/tree/master/mlperf_logging/result_summarizer)\r\n- Insert results to a spreadsheet (google sheets?) or display them on github through markdown table. \r\n- If gsheet, have to think about permissions (make a single gsheet, set up the allowed emails, and make new tabs on it every time)\r\n\r\nNice to haves:\r\n- Generate diff between PR branch and main branch results spreadsheet. This would show up in the form of two additional tables. One with lines deleted from main, and one with lines that are new relative to main. \r\n- Add a change to result summarizer so it automatically sorts the outputted results so the final table is sorted (I currently do this manually on google sheets through their sort function). \r\n",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2022-08-25T07:27:25+00:00",
+    "closed_at": "2022-10-24T22:11:08+00:00",
+    "assignee": "pgmpablo157321",
+    "assignees": [
+      "pgmpablo157321"
+    ],
+    "comments": 9,
+    "url": "https://github.com/mlcommons/logging/issues/258"
+  },
+  {
+    "number": 256,
+    "title": "Training: add rule set for 2.1",
+    "body": "",
+    "text": "Training: add rule set for 2.1 ",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2022-08-16T17:51:47+00:00",
+    "closed_at": "2022-10-24T22:11:25+00:00",
+    "assignee": "pgmpablo157321",
+    "assignees": [
+      "pgmpablo157321"
+    ],
+    "comments": 0,
+    "url": "https://github.com/mlcommons/logging/issues/256"
+  },
+  {
+    "number": 254,
+    "title": "RCP checker finds benchmark name in surprising, undocumented way",
+    "body": "The rcp checker needs to know which benchmark it should be checking the RCPs for.  It finds the benchmark name in a surprising and undocumented way: by [parsing it out of the FOLDER command line argument](https://github.com/mlcommons/logging/blob/0ed871fe6a566f156d801fe4793b01806daf5eeb/mlperf_logging/rcp_checker/rcp_checker.py#L401).  But this means that if you run the RCP checker to check some logs in the current working directory (or in a directory that isn't named exactly correctly), it will fail with the confusing log message:\r\n```\r\npython3 -m mlperf_logging.rcp_checker --rcp_usage=<usage> --rcp_version=<version> .\r\n...\r\nERROR - Cannot find any RCPs, RCP test FAILED`\r\n ```\r\n \r\nMy recommendation would be to find the benchmark name from the `submission_benchmark` log lines (`:::MLLOG ... \"key\": \"submission_benchmark\", \"value\": \"<benchmark_name>`).\r\n\r\nAnother possible solution would be to add a new command line option (`--benchmark <benchmark_name>`, or something like that).\r\n\r\nIn any case, if the benchmark_name can't be deduced, the error message should be that the benchmark_name can't be deduced, rather than `Cannot find any RCPs`.",
+    "text": "RCP checker finds benchmark name in surprising, undocumented way The rcp checker needs to know which benchmark it should be checking the RCPs for.  It finds the benchmark name in a surprising and undocumented way: by [parsing it out of the FOLDER command line argument](https://github.com/mlcommons/logging/blob/0ed871fe6a566f156d801fe4793b01806daf5eeb/mlperf_logging/rcp_checker/rcp_checker.py#L401).  But this means that if you run the RCP checker to check some logs in the current working directory (or in a directory that isn't named exactly correctly), it will fail with the confusing log message:\r\n```\r\npython3 -m mlperf_logging.rcp_checker --rcp_usage=<usage> --rcp_version=<version> .\r\n...\r\nERROR - Cannot find any RCPs, RCP test FAILED`\r\n ```\r\n \r\nMy recommendation would be to find the benchmark name from the `submission_benchmark` log lines (`:::MLLOG ... \"key\": \"submission_benchmark\", \"value\": \"<benchmark_name>`).\r\n\r\nAnother possible solution would be to add a new command line option (`--benchmark <benchmark_name>`, or something like that).\r\n\r\nIn any case, if the benchmark_name can't be deduced, the error message should be that the benchmark_name can't be deduced, rather than `Cannot find any RCPs`.",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2022-08-16T13:36:22+00:00",
+    "closed_at": "2023-02-09T22:20:05+00:00",
+    "assignee": "davidjurado",
+    "assignees": [
+      "davidjurado",
+      "pgmpablo157321"
+    ],
+    "comments": 0,
+    "url": "https://github.com/mlcommons/logging/issues/254"
+  },
+  {
+    "number": 251,
+    "title": "For loop in _prune_rcps not supporting HPC",
+    "body": "Right now in https://github.com/mlcommons/logging/blob/master/mlperf_logging/rcp_checker/rcp_checker.py#L159, the for loop iterates over `submission_runs['training'].keys()` and as a result HPC submissions are not supported. To fix that the for loop should iterate over `self.submission_runs`.",
+    "text": "For loop in _prune_rcps not supporting HPC Right now in https://github.com/mlcommons/logging/blob/master/mlperf_logging/rcp_checker/rcp_checker.py#L159, the for loop iterates over `submission_runs['training'].keys()` and as a result HPC submissions are not supported. To fix that the for loop should iterate over `self.submission_runs`.",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2022-08-09T13:26:02+00:00",
+    "closed_at": "2022-08-16T17:51:36+00:00",
+    "assignee": "pgmpablo157321",
+    "assignees": [
+      "pgmpablo157321"
+    ],
+    "comments": 0,
+    "url": "https://github.com/mlcommons/logging/issues/251"
+  },
+  {
+    "number": 246,
+    "title": "Result summarizer may produce broken details link",
+    "body": "When producing the final results table for v2.1, Eric Han discovered that many of the \"details\" links were broken.\r\n\r\nI believe the problem is that we try to rederive the base name of the .json file from the \"pretty name\" in the `system_name` field of the `system_desc` when we call [`_linkable_system_name()`](https://github.com/mlcommons/logging/blob/065e4ce9931347a3efab4bbff2815c913597292b/mlperf_logging/result_summarizer/result_summarizer.py#L52) from [line 51 of `_details_url()`](https://github.com/mlcommons/logging/blob/065e4ce9931347a3efab4bbff2815c913597292b/mlperf_logging/result_summarizer/result_summarizer.py#L91) rather than passing through the (non-pretty) `system` name we've already got on [line 454](https://github.com/mlcommons/logging/blob/065e4ce9931347a3efab4bbff2815c913597292b/mlperf_logging/result_summarizer/result_summarizer.py#L454).",
+    "text": "Result summarizer may produce broken details link When producing the final results table for v2.1, Eric Han discovered that many of the \"details\" links were broken.\r\n\r\nI believe the problem is that we try to rederive the base name of the .json file from the \"pretty name\" in the `system_name` field of the `system_desc` when we call [`_linkable_system_name()`](https://github.com/mlcommons/logging/blob/065e4ce9931347a3efab4bbff2815c913597292b/mlperf_logging/result_summarizer/result_summarizer.py#L52) from [line 51 of `_details_url()`](https://github.com/mlcommons/logging/blob/065e4ce9931347a3efab4bbff2815c913597292b/mlperf_logging/result_summarizer/result_summarizer.py#L91) rather than passing through the (non-pretty) `system` name we've already got on [line 454](https://github.com/mlcommons/logging/blob/065e4ce9931347a3efab4bbff2815c913597292b/mlperf_logging/result_summarizer/result_summarizer.py#L454).",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2022-06-29T21:55:29+00:00",
+    "closed_at": "2022-07-26T17:36:16+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 0,
+    "url": "https://github.com/mlcommons/logging/issues/246"
+  },
+  {
+    "number": 245,
+    "title": "Maskrcnn num_image_candidates compliance",
+    "body": "training rule described in https://github.com/mlcommons/training_policies/blob/master/training_rules.adoc#91-hyperparameters require num_image_candidates to be (1000 or 2000) or (1000 * batches per chip).\r\n\r\nCurrent check only looks for multiple of 1000: https://github.com/mlcommons/logging/blob/master/mlperf_logging/compliance_checker/training_2.0.0/closed_maskrcnn.yaml#L64\r\n\r\n",
+    "text": "Maskrcnn num_image_candidates compliance training rule described in https://github.com/mlcommons/training_policies/blob/master/training_rules.adoc#91-hyperparameters require num_image_candidates to be (1000 or 2000) or (1000 * batches per chip).\r\n\r\nCurrent check only looks for multiple of 1000: https://github.com/mlcommons/logging/blob/master/mlperf_logging/compliance_checker/training_2.0.0/closed_maskrcnn.yaml#L64\r\n\r\n",
+    "labels": [
+      "v2.1"
+    ],
+    "state": "open",
+    "created_at": "2022-06-16T23:18:30+00:00",
+    "closed_at": null,
+    "assignee": null,
+    "assignees": [],
+    "comments": 0,
+    "url": "https://github.com/mlcommons/logging/issues/245"
+  },
+  {
+    "number": 244,
+    "title": "Maintain log spec",
+    "body": "I was aware we had this doc, but we have not been maintaining it:\r\n\r\nhttps://docs.google.com/document/d/1VOwh8OS4W2Ev9GkO7o_fOruL4ODECsE3/edit#heading=h.gjdgxs",
+    "text": "Maintain log spec I was aware we had this doc, but we have not been maintaining it:\r\n\r\nhttps://docs.google.com/document/d/1VOwh8OS4W2Ev9GkO7o_fOruL4ODECsE3/edit#heading=h.gjdgxs",
+    "labels": [],
+    "state": "open",
+    "created_at": "2022-06-08T10:02:38+00:00",
+    "closed_at": null,
+    "assignee": "xyhuang",
+    "assignees": [
+      "xyhuang",
+      "ckt624"
+    ],
+    "comments": 0,
+    "url": "https://github.com/mlcommons/logging/issues/244"
+  },
+  {
+    "number": 243,
+    "title": "Check the existence of source code",
+    "body": "In the 2.1 round a submitter failed to provide any source code and the submission got accepted.\r\n\r\nThis should not happen as source code is critical to the review process.\r\n\r\nWe can add a simple check here: See file references in log lines and find them in the source code directory.\r\n\r\nAnother easier check is to make sure that the source code dirs are just not empty.",
+    "text": "Check the existence of source code In the 2.1 round a submitter failed to provide any source code and the submission got accepted.\r\n\r\nThis should not happen as source code is critical to the review process.\r\n\r\nWe can add a simple check here: See file references in log lines and find them in the source code directory.\r\n\r\nAnother easier check is to make sure that the source code dirs are just not empty.",
+    "labels": [
+      "v2.1"
+    ],
+    "state": "open",
+    "created_at": "2022-06-08T09:57:14+00:00",
+    "closed_at": null,
+    "assignee": "xyhuang",
+    "assignees": [
+      "xyhuang",
+      "ckt624"
+    ],
+    "comments": 0,
+    "url": "https://github.com/mlcommons/logging/issues/243"
+  },
+  {
+    "number": 242,
+    "title": "Handle cases where it takes too long to process logs.",
+    "body": "\r\nI believe this happens mainly when the submission_division field is many times in the log. It can appear as many times as the number of accelerators. \r\n\r\nThis can be fixed by enforcing submission_* log lines to appear exactly once, or by processing them just once. \r\n\r\nAlso we could add a timer to the logging infra to flag cases where it takes too long to process the submission package.\r\nThe submission-ui has a timeout, probably we should flag the submission before having it submitted.\r\n\r\nThis is quite important as one submitter (Dell) caused the submission_ui to timeout, and they did not get an answer for their submission and did not know what to do. The problem was fixed by increasing the timeout of the submission-ui to a large value.",
+    "text": "Handle cases where it takes too long to process logs. \r\nI believe this happens mainly when the submission_division field is many times in the log. It can appear as many times as the number of accelerators. \r\n\r\nThis can be fixed by enforcing submission_* log lines to appear exactly once, or by processing them just once. \r\n\r\nAlso we could add a timer to the logging infra to flag cases where it takes too long to process the submission package.\r\nThe submission-ui has a timeout, probably we should flag the submission before having it submitted.\r\n\r\nThis is quite important as one submitter (Dell) caused the submission_ui to timeout, and they did not get an answer for their submission and did not know what to do. The problem was fixed by increasing the timeout of the submission-ui to a large value.",
+    "labels": [
+      "v2.1"
+    ],
+    "state": "closed",
+    "created_at": "2022-06-08T09:42:13+00:00",
+    "closed_at": "2022-08-23T17:54:51+00:00",
+    "assignee": "xyhuang",
+    "assignees": [
+      "xyhuang",
+      "ckt624"
+    ],
+    "comments": 1,
+    "url": "https://github.com/mlcommons/logging/issues/242"
+  },
+  {
+    "number": 241,
+    "title": "Logs submission_* fields should match system description files",
+    "body": "\r\nThis has been motivated by the recurring problem that OEMs using code of another submitter do not bother to change the submission_org, submission_platform, submission_division, and submission_status in their logs. This creates inconsistent submissions and can be confusing for people looking into logs after results are published.\r\n\r\nWe can fix that by adding a compliance check to make sure these fields match to the system description file that matches with the log directory the compliance checker / package checker is processing.\r\n\r\nNit sure yet where exactly in the codebase this should be added.",
+    "text": "Logs submission_* fields should match system description files \r\nThis has been motivated by the recurring problem that OEMs using code of another submitter do not bother to change the submission_org, submission_platform, submission_division, and submission_status in their logs. This creates inconsistent submissions and can be confusing for people looking into logs after results are published.\r\n\r\nWe can fix that by adding a compliance check to make sure these fields match to the system description file that matches with the log directory the compliance checker / package checker is processing.\r\n\r\nNit sure yet where exactly in the codebase this should be added.",
+    "labels": [
+      "v2.1"
+    ],
+    "state": "open",
+    "created_at": "2022-06-08T09:30:18+00:00",
+    "closed_at": null,
+    "assignee": "xyhuang",
+    "assignees": [
+      "xyhuang",
+      "ckt624"
+    ],
+    "comments": 0,
+    "url": "https://github.com/mlcommons/logging/issues/241"
+  },
+  {
+    "number": 240,
+    "title": "Finding log file",
+    "body": "Hello,\r\nI see some logging statements but I am not able to find the file containing them. For example, I see:\r\n\r\n```\r\nlogging.info('[MPI Init] rank %d of (%d) host is %s', rank, size, socket.gethostname())\r\n```\r\nbut when I grep for `[MPI Init]` in all files, I don't see any match. \r\nAny idea about that?",
+    "text": "Finding log file Hello,\r\nI see some logging statements but I am not able to find the file containing them. For example, I see:\r\n\r\n```\r\nlogging.info('[MPI Init] rank %d of (%d) host is %s', rank, size, socket.gethostname())\r\n```\r\nbut when I grep for `[MPI Init]` in all files, I don't see any match. \r\nAny idea about that?",
+    "labels": [],
+    "state": "open",
+    "created_at": "2022-05-24T11:30:52+00:00",
+    "closed_at": null,
+    "assignee": null,
+    "assignees": [],
+    "comments": 0,
+    "url": "https://github.com/mlcommons/logging/issues/240"
+  },
+  {
+    "number": 236,
+    "title": "Results summarizer fails when results folder is empty",
+    "body": "This error occurs:\r\n```\r\nTraceback (most recent call last):\r\nFile \"/opt/python3.9/lib/python3.9/runpy.py\", line 197, in _run_module_as_main\r\nreturn _run_code(code, main_globals, None,\r\nFile \"/opt/python3.9/lib/python3.9/runpy.py\", line 87, in _run_code\r\nexec(code, run_globals)\r\nFile \"/layers/google.python.pip/pip/lib/python3.9/site-packages/mlperf_logging/result_summarizer/__main__.py\", line 3, in <module>\r\nresult_summarizer.main()\r\nFile \"/layers/google.python.pip/pip/lib/python3.9/site-packages/mlperf_logging/result_summarizer/result_summarizer.py\", line 626, in main\r\n_update_summaries(args.folder)\r\nFile \"/layers/google.python.pip/pip/lib/python3.9/site-packages/mlperf_logging/result_summarizer/result_summarizer.py\", line 597, in _update_summaries\r\nstrong_scaling_summary, weak_scaling_summary = summarize_results(\r\nFile \"/layers/google.python.pip/pip/lib/python3.9/site-packages/mlperf_logging/result_summarizer/result_summarizer.py\", line 517, in summarize_results\r\nstrong_scaling_scores = _compute_strong_scaling_scores(\r\nFile \"/layers/google.python.pip/pip/lib/python3.9/site-packages/mlperf_logging/result_summarizer/result_summarizer.py\", line 330, in _compute_strong_scaling_scores\r\nbenchmark_scores[benchmark] = _compute_olympic_average(\r\nFile \"/layers/google.python.pip/pip/lib/python3.9/site-packages/mlperf_logging/result_summarizer/result_summarizer.py\", line 185, in _compute_olympic_average\r\nreturn sum_of_scores * 1.0 / len(countable_scores)\r\nZeroDivisionError: float division by zero\r\n```\r\nA suggested solution would be to add a previous check in package checker to avoid this \"ugly\" error",
+    "text": "Results summarizer fails when results folder is empty This error occurs:\r\n```\r\nTraceback (most recent call last):\r\nFile \"/opt/python3.9/lib/python3.9/runpy.py\", line 197, in _run_module_as_main\r\nreturn _run_code(code, main_globals, None,\r\nFile \"/opt/python3.9/lib/python3.9/runpy.py\", line 87, in _run_code\r\nexec(code, run_globals)\r\nFile \"/layers/google.python.pip/pip/lib/python3.9/site-packages/mlperf_logging/result_summarizer/__main__.py\", line 3, in <module>\r\nresult_summarizer.main()\r\nFile \"/layers/google.python.pip/pip/lib/python3.9/site-packages/mlperf_logging/result_summarizer/result_summarizer.py\", line 626, in main\r\n_update_summaries(args.folder)\r\nFile \"/layers/google.python.pip/pip/lib/python3.9/site-packages/mlperf_logging/result_summarizer/result_summarizer.py\", line 597, in _update_summaries\r\nstrong_scaling_summary, weak_scaling_summary = summarize_results(\r\nFile \"/layers/google.python.pip/pip/lib/python3.9/site-packages/mlperf_logging/result_summarizer/result_summarizer.py\", line 517, in summarize_results\r\nstrong_scaling_scores = _compute_strong_scaling_scores(\r\nFile \"/layers/google.python.pip/pip/lib/python3.9/site-packages/mlperf_logging/result_summarizer/result_summarizer.py\", line 330, in _compute_strong_scaling_scores\r\nbenchmark_scores[benchmark] = _compute_olympic_average(\r\nFile \"/layers/google.python.pip/pip/lib/python3.9/site-packages/mlperf_logging/result_summarizer/result_summarizer.py\", line 185, in _compute_olympic_average\r\nreturn sum_of_scores * 1.0 / len(countable_scores)\r\nZeroDivisionError: float division by zero\r\n```\r\nA suggested solution would be to add a previous check in package checker to avoid this \"ugly\" error",
+    "labels": [],
+    "state": "open",
+    "created_at": "2022-05-18T18:34:43+00:00",
+    "closed_at": null,
+    "assignee": null,
+    "assignees": [],
+    "comments": 0,
+    "url": "https://github.com/mlcommons/logging/issues/236"
+  },
+  {
+    "number": 235,
+    "title": "Set requirement for SW packages needed to run logging infra",
+    "body": "\r\nOpening this per the discussion we had in the meeting. Setting this as a 2.1 issue.\r\n\r\nWe need to see all the packages needed by the logging infra (python, numpy, ...) and set the requirements.",
+    "text": "Set requirement for SW packages needed to run logging infra \r\nOpening this per the discussion we had in the meeting. Setting this as a 2.1 issue.\r\n\r\nWe need to see all the packages needed by the logging infra (python, numpy, ...) and set the requirements.",
+    "labels": [
+      "v2.1"
+    ],
+    "state": "open",
+    "created_at": "2022-05-12T00:44:52+00:00",
+    "closed_at": null,
+    "assignee": "ckt624",
+    "assignees": [
+      "ckt624"
+    ],
+    "comments": 0,
+    "url": "https://github.com/mlcommons/logging/issues/235"
+  },
+  {
+    "number": 232,
+    "title": "Incompatibility with python versions < 3.7",
+    "body": "Recent changes in the logging have broken compatibility with older python versions (<3.7) due to use of new features in sub-process api.\r\n\r\nfrom [https://docs.python.org/3/library/subprocess.html](https://docs.python.org/3/library/subprocess.html):\r\n  Changed in version 3.7: Added the text parameter, as a more understandable alias of universal_newlines. Added the capture_output parameter.\r\n\r\nhere is the patch to restore support for python < 3.7:\r\n```\r\ndiff --git a/mlperf_logging/repo_checker/repo_checker.py b/mlperf_logging/repo_checker/repo_checker.py\r\nindex 1f7791e..e53834b 100644\r\n--- a/mlperf_logging/repo_checker/repo_checker.py\r\n+++ b/mlperf_logging/repo_checker/repo_checker.py\r\n@@ -37,8 +37,9 @@ def _check_file_sizes(submission_dir):\r\n             \"-size\",\r\n             \"+50M\",\r\n         ],\r\n-        capture_output=True,\r\n-        text=True,\r\n+        stdout=subprocess.PIPE,\r\n+        stderr=subprocess.PIPE,\r\n+        universal_newlines=True,\r\n     )\r\n     if len(out.stdout) != 0:\r\n         logging.error('Files > 50MB: %s', out.stdout)\r\n```\r\n\r\n",
+    "text": "Incompatibility with python versions < 3.7 Recent changes in the logging have broken compatibility with older python versions (<3.7) due to use of new features in sub-process api.\r\n\r\nfrom [https://docs.python.org/3/library/subprocess.html](https://docs.python.org/3/library/subprocess.html):\r\n  Changed in version 3.7: Added the text parameter, as a more understandable alias of universal_newlines. Added the capture_output parameter.\r\n\r\nhere is the patch to restore support for python < 3.7:\r\n```\r\ndiff --git a/mlperf_logging/repo_checker/repo_checker.py b/mlperf_logging/repo_checker/repo_checker.py\r\nindex 1f7791e..e53834b 100644\r\n--- a/mlperf_logging/repo_checker/repo_checker.py\r\n+++ b/mlperf_logging/repo_checker/repo_checker.py\r\n@@ -37,8 +37,9 @@ def _check_file_sizes(submission_dir):\r\n             \"-size\",\r\n             \"+50M\",\r\n         ],\r\n-        capture_output=True,\r\n-        text=True,\r\n+        stdout=subprocess.PIPE,\r\n+        stderr=subprocess.PIPE,\r\n+        universal_newlines=True,\r\n     )\r\n     if len(out.stdout) != 0:\r\n         logging.error('Files > 50MB: %s', out.stdout)\r\n```\r\n\r\n",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2022-05-09T10:31:47+00:00",
+    "closed_at": "2022-08-12T20:18:06+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 2,
+    "url": "https://github.com/mlcommons/logging/issues/232"
+  },
+  {
+    "number": 224,
+    "title": "Add repository checking support and include in the verify script",
+    "body": "\r\nWe need to add the repository checker developed by Pablo into the repo, call it from the top-level verify script, and include its return value to whether the submission package passes or fails.",
+    "text": "Add repository checking support and include in the verify script \r\nWe need to add the repository checker developed by Pablo into the repo, call it from the top-level verify script, and include its return value to whether the submission package passes or fails.",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2022-04-08T17:33:41+00:00",
+    "closed_at": "2022-04-26T17:39:13+00:00",
+    "assignee": "emizan76",
+    "assignees": [
+      "emizan76"
+    ],
+    "comments": 1,
+    "url": "https://github.com/mlcommons/logging/issues/224"
+  },
+  {
+    "number": 218,
+    "title": "PyPI package for mllogger",
+    "body": "We are working on adding MLPerf logging to our open source library released recently (https://github.com/mosaicml/composer), however, the recommended install for this package is via:\r\n```\r\npip install git+https://github.com/mlperf/logging.git\r\n```\r\nHowever, PyPI does not support direct dependencies when uploading the package, see: https://stackoverflow.com/a/54894359\r\n\r\nCan this package be uploaded to PyPI and made available via `pip install mlperf-mllogger` or a similar name?\r\n",
+    "text": "PyPI package for mllogger We are working on adding MLPerf logging to our open source library released recently (https://github.com/mosaicml/composer), however, the recommended install for this package is via:\r\n```\r\npip install git+https://github.com/mlperf/logging.git\r\n```\r\nHowever, PyPI does not support direct dependencies when uploading the package, see: https://stackoverflow.com/a/54894359\r\n\r\nCan this package be uploaded to PyPI and made available via `pip install mlperf-mllogger` or a similar name?\r\n",
+    "labels": [],
+    "state": "open",
+    "created_at": "2022-03-23T00:58:18+00:00",
+    "closed_at": null,
+    "assignee": null,
+    "assignees": [],
+    "comments": 7,
+    "url": "https://github.com/mlcommons/logging/issues/218"
+  },
+  {
+    "number": 216,
+    "title": "Modify compile time for open submissions",
+    "body": "\r\nBased on training meeting discussions, we have decided to relax compile time for OPEN submissions only from 30mins to 4h.\r\n\r\nClosed submissions will remain the same at 30 mins.\r\n",
+    "text": "Modify compile time for open submissions \r\nBased on training meeting discussions, we have decided to relax compile time for OPEN submissions only from 30mins to 4h.\r\n\r\nClosed submissions will remain the same at 30 mins.\r\n",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2022-03-16T22:23:50+00:00",
+    "closed_at": "2022-04-01T22:58:02+00:00",
+    "assignee": "emizan76",
+    "assignees": [
+      "emizan76"
+    ],
+    "comments": 0,
+    "url": "https://github.com/mlcommons/logging/issues/216"
+  },
+  {
+    "number": 214,
+    "title": "Use original RCP for RCP test if batch size and ALL hparams of submission match the RCP, otherwise used pruned RCPs.",
+    "body": "This is a comment made by the training committee, related to issue #206.\r\n\r\nIf the submission hyperparams match exactly to an RCP in the database, then we should compare against this RCP only.\r\n\r\nIf not, then we should compare to the pruned RCPs.\r\n\r\nThis is doable, but given the timeline, we may decide to implement it for the 2.1 round.",
+    "text": "Use original RCP for RCP test if batch size and ALL hparams of submission match the RCP, otherwise used pruned RCPs. This is a comment made by the training committee, related to issue #206.\r\n\r\nIf the submission hyperparams match exactly to an RCP in the database, then we should compare against this RCP only.\r\n\r\nIf not, then we should compare to the pruned RCPs.\r\n\r\nThis is doable, but given the timeline, we may decide to implement it for the 2.1 round.",
+    "labels": [
+      "v2.1"
+    ],
+    "state": "open",
+    "created_at": "2022-03-16T00:18:54+00:00",
+    "closed_at": null,
+    "assignee": "shangw-nvidia",
+    "assignees": [
+      "shangw-nvidia"
+    ],
+    "comments": 1,
+    "url": "https://github.com/mlcommons/logging/issues/214"
+  },
+  {
+    "number": 213,
+    "title": "Parameter rcp_bypass should cover case where RCP is missing",
+    "body": "Right now we allow rcp_bypass to help a failed RCP checker pass only when the RCP is found.\r\n\r\nAn RCP is NOT found when \r\n(i) The submission batch size is larger than the max batch size of RCPs OR\r\n(ii) The submission batch size is smaller than the min batch size of RCPs and submission convergence in epochs/samples is faster than the RCP faster convergence.\r\n\r\nIn these two cases the submitter is required to submit a new RCP to match their submission.\r\n\r\nSince these RCP submissions typically happen at submission time, and now we will use an automatic script to accept/reject submissions, we have decided to allo rcp_bypass to include the above NOT found cases. So instead of failing the check and asking for the submitter to provide for a new RCP, the submission will pass and at review period the committee will make sure the submitter has submitted the missing RCP at submission time.",
+    "text": "Parameter rcp_bypass should cover case where RCP is missing Right now we allow rcp_bypass to help a failed RCP checker pass only when the RCP is found.\r\n\r\nAn RCP is NOT found when \r\n(i) The submission batch size is larger than the max batch size of RCPs OR\r\n(ii) The submission batch size is smaller than the min batch size of RCPs and submission convergence in epochs/samples is faster than the RCP faster convergence.\r\n\r\nIn these two cases the submitter is required to submit a new RCP to match their submission.\r\n\r\nSince these RCP submissions typically happen at submission time, and now we will use an automatic script to accept/reject submissions, we have decided to allo rcp_bypass to include the above NOT found cases. So instead of failing the check and asking for the submitter to provide for a new RCP, the submission will pass and at review period the committee will make sure the submitter has submitted the missing RCP at submission time.",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2022-03-16T00:14:47+00:00",
+    "closed_at": "2022-04-07T23:45:02+00:00",
+    "assignee": "emizan76",
+    "assignees": [
+      "emizan76"
+    ],
+    "comments": 1,
+    "url": "https://github.com/mlcommons/logging/issues/213"
+  },
+  {
+    "number": 212,
+    "title": "Enable weight initialization",
+    "body": "The weight initialization rule should be enabled in 2.0.\r\n\r\nRight now it is a warning. For 2.0 any missing tensors should cause a compliance error.\r\n\r\nBascially the code that made this a warning should be undone / reverted.",
+    "text": "Enable weight initialization The weight initialization rule should be enabled in 2.0.\r\n\r\nRight now it is a warning. For 2.0 any missing tensors should cause a compliance error.\r\n\r\nBascially the code that made this a warning should be undone / reverted.",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2022-03-16T00:07:59+00:00",
+    "closed_at": "2022-04-01T22:31:30+00:00",
+    "assignee": "emizan76",
+    "assignees": [
+      "emizan76"
+    ],
+    "comments": 0,
+    "url": "https://github.com/mlcommons/logging/issues/212"
+  },
+  {
+    "number": 210,
+    "title": "Allow applying a scaling-factor to results for automated RCP normalization",
+    "body": "In the past few rounds we have come across instances where the final results had to be scaled to account for RCP failure.\r\n\r\nIt will be convenient to have an ability to pass a scaling-factor (default-1.0) argument to result summarizer for automatic scaling of results when needed.\r\n\r\nFor example it can be an additional mllog key-value appended to the end of result logs or a json input to result-summarizer script.",
+    "text": "Allow applying a scaling-factor to results for automated RCP normalization In the past few rounds we have come across instances where the final results had to be scaled to account for RCP failure.\r\n\r\nIt will be convenient to have an ability to pass a scaling-factor (default-1.0) argument to result summarizer for automatic scaling of results when needed.\r\n\r\nFor example it can be an additional mllog key-value appended to the end of result logs or a json input to result-summarizer script.",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2022-03-09T22:28:29+00:00",
+    "closed_at": "2022-04-01T22:58:17+00:00",
+    "assignee": "emizan76",
+    "assignees": [
+      "emizan76"
+    ],
+    "comments": 2,
+    "url": "https://github.com/mlcommons/logging/issues/210"
+  },
+  {
+    "number": 207,
+    "title": "Updating repo for training v2.0 submission",
+    "body": "It's about the time of the year when we need to update this repo for the new training submission again.\r\n- [ ] compliance checker\r\n- [ ] package checker\r\n- [ ] RCP checker\r\n- [ ] result summarizer\r\n- [ ] system description checker",
+    "text": "Updating repo for training v2.0 submission It's about the time of the year when we need to update this repo for the new training submission again.\r\n- [ ] compliance checker\r\n- [ ] package checker\r\n- [ ] RCP checker\r\n- [ ] result summarizer\r\n- [ ] system description checker",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2022-02-23T16:45:38+00:00",
+    "closed_at": "2022-04-07T23:48:25+00:00",
+    "assignee": "xyhuang",
+    "assignees": [
+      "xyhuang"
+    ],
+    "comments": 1,
+    "url": "https://github.com/mlcommons/logging/issues/207"
+  },
+  {
+    "number": 206,
+    "title": "Relax RCP checking rules",
+    "body": "\r\nThis work has been initiated after discussions related to: https://github.com/mlcommons/training_policies/issues/451\r\n\r\nWe have found that some RCPs do not follow the expected trend of the RCP curves. \r\n\r\nEpochs (or training samples) to converge should increase monotonically with batch size, and the rate of increase should also go up. There are quite a few violations to that rule in the current RCPs, and we have decided it is more efficient to have the checker be aware, handle and possibly accept these violations instead of spending all our time running the references for better RCPs.\r\n\r\nI can see 3 approaches to this problem -- as I am thinking about it right now the best is (3), but I am not sure what I am going to do yet because the devil is in the details.\r\n\r\n(1) Prune RCPs that violate the above rules.\r\n     Step 1: Find the RCP with faster convergence (min mean epochs to converge) and prune all RCPs with lower batch size that have slower convergence.\r\n     Step 2: Get the RCP with the largest batch size and prune all RCPs with smaller batch size that have slower convergence.\r\n     Step 3: Go through the remaining RCPs and remove the ones that have slower convergence than if they were interpolated. Tentative algorithm for my own sanity\r\n```\r\nfor i = 1..N-2\r\n  if RCP[i+1] has slower convergence than interpolation(RCP[i], RCP[i+2]):\r\n    remove it\r\n    decrement i,N\r\n```\r\n\r\n(2) Do not change RCPs at all, but when there is an RCP failure, then run all possible interpolations between existing RCPs.\r\nTentative algorithm for my own sanity.\r\n```\r\nif RCP[i] failure\r\n  Best_convergence = RCP[i] or interpolated(RCP[i-1], RCP[i+1])\r\n  for prev = i-1 .. 1\r\n    for next = i+1 .. N\r\n      if interpolation(RCP[prev], RCP[next]) < Best_Convergence:\r\n        Best_Convergence = interpolation(RCP[prev], RCP[next])\r\n  If submission_convergence >= Best_Convergence\r\n     Passed // keep track also of Best _Convergence so we can improve RCPs in the future.\r\n  else\r\n     Failed\r\n```\r\n\r\n(3) Do the pruning, and then run convergence test in non-pruned RCPs, and if failed run it on pruned RCPs. Keep track of where the submission passes the RCPs, so we can improve RCPs in the future.",
+    "text": "Relax RCP checking rules \r\nThis work has been initiated after discussions related to: https://github.com/mlcommons/training_policies/issues/451\r\n\r\nWe have found that some RCPs do not follow the expected trend of the RCP curves. \r\n\r\nEpochs (or training samples) to converge should increase monotonically with batch size, and the rate of increase should also go up. There are quite a few violations to that rule in the current RCPs, and we have decided it is more efficient to have the checker be aware, handle and possibly accept these violations instead of spending all our time running the references for better RCPs.\r\n\r\nI can see 3 approaches to this problem -- as I am thinking about it right now the best is (3), but I am not sure what I am going to do yet because the devil is in the details.\r\n\r\n(1) Prune RCPs that violate the above rules.\r\n     Step 1: Find the RCP with faster convergence (min mean epochs to converge) and prune all RCPs with lower batch size that have slower convergence.\r\n     Step 2: Get the RCP with the largest batch size and prune all RCPs with smaller batch size that have slower convergence.\r\n     Step 3: Go through the remaining RCPs and remove the ones that have slower convergence than if they were interpolated. Tentative algorithm for my own sanity\r\n```\r\nfor i = 1..N-2\r\n  if RCP[i+1] has slower convergence than interpolation(RCP[i], RCP[i+2]):\r\n    remove it\r\n    decrement i,N\r\n```\r\n\r\n(2) Do not change RCPs at all, but when there is an RCP failure, then run all possible interpolations between existing RCPs.\r\nTentative algorithm for my own sanity.\r\n```\r\nif RCP[i] failure\r\n  Best_convergence = RCP[i] or interpolated(RCP[i-1], RCP[i+1])\r\n  for prev = i-1 .. 1\r\n    for next = i+1 .. N\r\n      if interpolation(RCP[prev], RCP[next]) < Best_Convergence:\r\n        Best_Convergence = interpolation(RCP[prev], RCP[next])\r\n  If submission_convergence >= Best_Convergence\r\n     Passed // keep track also of Best _Convergence so we can improve RCPs in the future.\r\n  else\r\n     Failed\r\n```\r\n\r\n(3) Do the pruning, and then run convergence test in non-pruned RCPs, and if failed run it on pruned RCPs. Keep track of where the submission passes the RCPs, so we can improve RCPs in the future.",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2022-02-17T20:14:55+00:00",
+    "closed_at": "2022-04-13T04:47:32+00:00",
+    "assignee": "emizan76",
+    "assignees": [
+      "emizan76"
+    ],
+    "comments": 3,
+    "url": "https://github.com/mlcommons/logging/issues/206"
+  },
+  {
+    "number": 205,
+    "title": "Pass checker parameters in config file",
+    "body": "\r\nSince we are going to have an automated submission starting from the 2.0 round, it is a very good idea for all submitters to run the checkers with the same command line parameters.\r\n\r\nIn the previous 2 submissions submitters varied \"at least\" the --rcp_bypass and the --rcp_bert_train_samples parameters. So these two should be placed in a config file that will be made part of the submission. The package checker will look for the config file and if it is found, then it will apply the param values specified there.  The config file will likely be a json file.",
+    "text": "Pass checker parameters in config file \r\nSince we are going to have an automated submission starting from the 2.0 round, it is a very good idea for all submitters to run the checkers with the same command line parameters.\r\n\r\nIn the previous 2 submissions submitters varied \"at least\" the --rcp_bypass and the --rcp_bert_train_samples parameters. So these two should be placed in a config file that will be made part of the submission. The package checker will look for the config file and if it is found, then it will apply the param values specified there.  The config file will likely be a json file.",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2022-02-17T19:44:58+00:00",
+    "closed_at": "2022-04-13T04:47:46+00:00",
+    "assignee": "ckt624",
+    "assignees": [
+      "ckt624",
+      "emizan76"
+    ],
+    "comments": 1,
+    "url": "https://github.com/mlcommons/logging/issues/205"
+  },
+  {
+    "number": 204,
+    "title": "BERT tensor name for weight initialization not clear (`cls/predictions/decoder/kernel`)",
+    "body": "@emizan76 - As we were looking at adding weight-initialization logs, we could not figure out what the tensor `cls/predictions/decoder/kernel` for BERT is related to? Is this a mistake?\r\n\r\nhttps://github.com/mlcommons/logging/blob/master/mlperf_logging/compliance_checker/training_1.1.0/closed_bert.yaml#L412\r\n\r\nThe BERT model does not have decoders.",
+    "text": "BERT tensor name for weight initialization not clear (`cls/predictions/decoder/kernel`) @emizan76 - As we were looking at adding weight-initialization logs, we could not figure out what the tensor `cls/predictions/decoder/kernel` for BERT is related to? Is this a mistake?\r\n\r\nhttps://github.com/mlcommons/logging/blob/master/mlperf_logging/compliance_checker/training_1.1.0/closed_bert.yaml#L412\r\n\r\nThe BERT model does not have decoders.",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2022-02-07T22:16:51+00:00",
+    "closed_at": "2022-03-08T18:40:43+00:00",
+    "assignee": "mwawrzos",
+    "assignees": [
+      "mwawrzos",
+      "sgpyc"
+    ],
+    "comments": 4,
+    "url": "https://github.com/mlcommons/logging/issues/204"
+  },
+  {
+    "number": 203,
+    "title": "Address 1.1 review period issues",
+    "body": "The 1.1 review period was problematic. From the perspective of someone who has worked on the logger, we were too lenient and a lot of submissions that failed compliance (single-file, number of files, RCP) were eventually accepted. Here I am proposing two changes so that such problems are minimized in the future. These changes are orthogonal, so we can have either or both.\r\n\r\n(1) Establish an automatic way of submission. This will likely have minimal to impact to our infra. Submitters will be submitting an encrypted tarball, probably in a GCS bucket plus the decryption key. They will be able to do that way ahead of the submission deadline. Submission may be made through a web-page. When the submitter clicks a \"submit\" button, a backend script will decrypt, untar and run the checkers on the submission package. If there is an error the whole package will be rejected. This mechanism will likely be implemented by a contractor, so we will not need to be actively involved.\r\n\r\n(2) Instead of addressing submission failures post-submission, we will be doing this pre-submission. Ideally the logger should be frozen 1 month prior to submission and the logger tutorials will happen 3-4 week prior to submission. The last 2 times they happened 2 weeks before submission, and there were changes added to the logger very close to the deadline. After the tutorials, the submitters will be allowed to make questions on log files / dirs that fail the checkers. To hide the actual submission, we may need to provide them a script that scrambles the logger, e.g. it changes the timestamps or hides info such as number of accelerators. After the deadline we will not provide any help unless forced by the committee. The burden on us will be to have even more work prior to submission and be able to see other submitters submissions well before the deadline.\r\n\r\nThese proposals need to pass from the training committee, and I have my doubts that submitters will accept revealing their logs pre-submission. But I would like to know what the infra group thinks.",
+    "text": "Address 1.1 review period issues The 1.1 review period was problematic. From the perspective of someone who has worked on the logger, we were too lenient and a lot of submissions that failed compliance (single-file, number of files, RCP) were eventually accepted. Here I am proposing two changes so that such problems are minimized in the future. These changes are orthogonal, so we can have either or both.\r\n\r\n(1) Establish an automatic way of submission. This will likely have minimal to impact to our infra. Submitters will be submitting an encrypted tarball, probably in a GCS bucket plus the decryption key. They will be able to do that way ahead of the submission deadline. Submission may be made through a web-page. When the submitter clicks a \"submit\" button, a backend script will decrypt, untar and run the checkers on the submission package. If there is an error the whole package will be rejected. This mechanism will likely be implemented by a contractor, so we will not need to be actively involved.\r\n\r\n(2) Instead of addressing submission failures post-submission, we will be doing this pre-submission. Ideally the logger should be frozen 1 month prior to submission and the logger tutorials will happen 3-4 week prior to submission. The last 2 times they happened 2 weeks before submission, and there were changes added to the logger very close to the deadline. After the tutorials, the submitters will be allowed to make questions on log files / dirs that fail the checkers. To hide the actual submission, we may need to provide them a script that scrambles the logger, e.g. it changes the timestamps or hides info such as number of accelerators. After the deadline we will not provide any help unless forced by the committee. The burden on us will be to have even more work prior to submission and be able to see other submitters submissions well before the deadline.\r\n\r\nThese proposals need to pass from the training committee, and I have my doubts that submitters will accept revealing their logs pre-submission. But I would like to know what the infra group thinks.",
+    "labels": [],
+    "state": "open",
+    "created_at": "2021-11-16T18:17:40+00:00",
+    "closed_at": null,
+    "assignee": null,
+    "assignees": [],
+    "comments": 2,
+    "url": "https://github.com/mlcommons/logging/issues/203"
+  },
+  {
+    "number": 199,
+    "title": "Use of constants in constants.py",
+    "body": "A list of ML Perf log constants is listed in file\r\nhttps://github.com/mlcommons/logging/blob/master/mlperf_logging/mllog/constants.py. \r\n\r\nRight now the list of constants is at least incomplete and we should figure out if and how it should be used. ",
+    "text": "Use of constants in constants.py A list of ML Perf log constants is listed in file\r\nhttps://github.com/mlcommons/logging/blob/master/mlperf_logging/mllog/constants.py. \r\n\r\nRight now the list of constants is at least incomplete and we should figure out if and how it should be used. ",
+    "labels": [],
+    "state": "open",
+    "created_at": "2021-10-19T18:11:32+00:00",
+    "closed_at": null,
+    "assignee": "xyhuang",
+    "assignees": [
+      "xyhuang"
+    ],
+    "comments": 0,
+    "url": "https://github.com/mlcommons/logging/issues/199"
+  },
+  {
+    "number": 197,
+    "title": "[package checker] weights initialization log fails ",
+    "body": "@emizan76 \r\nHi Elias - Eventhough the weights initialization is optional we are seeing errors like this:\r\n```\r\nFailed executing code POST code triggered by line :\r\n:::MLLOG {\"namespace\": \"resnet\", \"time_ms\": 1634275681487, \"event_type\": \"POINT_IN_TIME\", \"key\": \"weights_initialization\", \"value\": null, \"metadata\": {\"file\": \"train.py\", \"lineno\": 662}}\r\n```\r\n\r\nWe think its because of this check here:\r\nhttps://github.com/mlcommons/logging/blob/master/mlperf_logging/compliance_checker/training_1.1.0/closed_resnet.yaml#L10\r\n\r\nIf we add an entry `\"tensor\": \"all\"` to the metadata, the compliance check passes. We just wanted to make sure if this is an acceptable workaround if we do not log all individual weight initializations. ",
+    "text": "[package checker] weights initialization log fails  @emizan76 \r\nHi Elias - Eventhough the weights initialization is optional we are seeing errors like this:\r\n```\r\nFailed executing code POST code triggered by line :\r\n:::MLLOG {\"namespace\": \"resnet\", \"time_ms\": 1634275681487, \"event_type\": \"POINT_IN_TIME\", \"key\": \"weights_initialization\", \"value\": null, \"metadata\": {\"file\": \"train.py\", \"lineno\": 662}}\r\n```\r\n\r\nWe think its because of this check here:\r\nhttps://github.com/mlcommons/logging/blob/master/mlperf_logging/compliance_checker/training_1.1.0/closed_resnet.yaml#L10\r\n\r\nIf we add an entry `\"tensor\": \"all\"` to the metadata, the compliance check passes. We just wanted to make sure if this is an acceptable workaround if we do not log all individual weight initializations. ",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2021-10-15T16:26:20+00:00",
+    "closed_at": "2021-10-19T17:41:22+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 2,
+    "url": "https://github.com/mlcommons/logging/issues/197"
+  },
+  {
+    "number": 190,
+    "title": "[compliance checker] logging features from Python 3.9",
+    "body": "In recent changes, the `logging encoding` argument is used:\r\nhttps://github.com/mlcommons/logging/blob/4c57bc2aae30229b095cc24999e1d89404619bc8/mlperf_logging/compliance_checker/__main__.py#L9\r\nAccording to the documentation, it was added in Python 3.9:\r\nhttps://docs.python.org/3/library/logging.html\r\nOur README claims to support Python 3.6.8:\r\nhttps://github.com/mlcommons/logging/blob/4c57bc2aae30229b095cc24999e1d89404619bc8/mlperf_logging/compliance_checker/README.md#tested-software-versions\r\nWe need to make a fix or update README.",
+    "text": "[compliance checker] logging features from Python 3.9 In recent changes, the `logging encoding` argument is used:\r\nhttps://github.com/mlcommons/logging/blob/4c57bc2aae30229b095cc24999e1d89404619bc8/mlperf_logging/compliance_checker/__main__.py#L9\r\nAccording to the documentation, it was added in Python 3.9:\r\nhttps://docs.python.org/3/library/logging.html\r\nOur README claims to support Python 3.6.8:\r\nhttps://github.com/mlcommons/logging/blob/4c57bc2aae30229b095cc24999e1d89404619bc8/mlperf_logging/compliance_checker/README.md#tested-software-versions\r\nWe need to make a fix or update README.",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2021-10-11T14:36:04+00:00",
+    "closed_at": "2021-10-19T17:40:09+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 10,
+    "url": "https://github.com/mlcommons/logging/issues/190"
+  },
+  {
+    "number": 172,
+    "title": "[HPC-1.0.0 | compliance checker] Error for open division results",
+    "body": "@sparticlesteve @azrael417 \r\nCompliance checker shows FileNotFoundError for open division results. This error disappears by adding `open_common.yaml`. \r\n\r\n```\r\n$ python3 -m mlperf_logging.package_checker $1 hpc 1.0.0\r\n...\r\nRun 1\r\nTraceback (most recent call last):\r\n  File \"/home/shirahata/miniconda3/envs/pytorch/lib/python3.7/runpy.py\", line 193, in _run_module_as_main\r\n    \"__main__\", mod_spec)\r\n  File \"/home/shirahata/miniconda3/envs/pytorch/lib/python3.7/runpy.py\", line 85, in _run_code\r\n    exec(code, run_globals)\r\n  File \"/home/shirahata/mlperf-logging/mlperf_logging/package_checker/__main__.py\", line 3, in <module>\r\n    package_checker.main()\r\n  File \"/home/shirahata/mlperf-logging/mlperf_logging/package_checker/package_checker.py\", line 269, in main\r\n    check_training_package(args.folder, args.usage, args.ruleset, args.quiet, args.werror, args.rcp_bypass, args.rcp_bert_train_samples)\r\n  File \"/home/shirahata/mlperf-logging/mlperf_logging/package_checker/package_checker.py\", line 213, in check_training_package\r\n    check_training_result_files(folder, usage, ruleset, quiet, werror, rcp_bypass, rcp_bert_train_samples)\r\n  File \"/home/shirahata/mlperf-logging/mlperf_logging/package_checker/package_checker.py\", line 145, in check_training_result_files\r\n    checker,\r\n  File \"/home/shirahata/mlperf-logging/mlperf_logging/compliance_checker/mlp_compliance.py\", line 326, in main\r\n    valid = checker.check_file(filename, config_file)\r\n  File \"/home/shirahata/mlperf-logging/mlperf_logging/compliance_checker/mlp_compliance.py\", line 277, in check_file\r\n    self.check_loglines(loglines, config_file)\r\n  File \"/home/shirahata/mlperf-logging/mlperf_logging/compliance_checker/mlp_compliance.py\", line 262, in check_loglines\r\n    self.configured_checks(loglines,  config_file)\r\n  File \"/home/shirahata/mlperf-logging/mlperf_logging/compliance_checker/mlp_compliance.py\", line 151, in configured_checks\r\n    with open(config_file) as f:\r\nFileNotFoundError: [Errno 2] No such file or directory: '/home/shirahata/mlperf-logging/mlperf_logging/compliance_checker/hpc_1.0.0/open_common.yaml'\r\n```",
+    "text": "[HPC-1.0.0 | compliance checker] Error for open division results @sparticlesteve @azrael417 \r\nCompliance checker shows FileNotFoundError for open division results. This error disappears by adding `open_common.yaml`. \r\n\r\n```\r\n$ python3 -m mlperf_logging.package_checker $1 hpc 1.0.0\r\n...\r\nRun 1\r\nTraceback (most recent call last):\r\n  File \"/home/shirahata/miniconda3/envs/pytorch/lib/python3.7/runpy.py\", line 193, in _run_module_as_main\r\n    \"__main__\", mod_spec)\r\n  File \"/home/shirahata/miniconda3/envs/pytorch/lib/python3.7/runpy.py\", line 85, in _run_code\r\n    exec(code, run_globals)\r\n  File \"/home/shirahata/mlperf-logging/mlperf_logging/package_checker/__main__.py\", line 3, in <module>\r\n    package_checker.main()\r\n  File \"/home/shirahata/mlperf-logging/mlperf_logging/package_checker/package_checker.py\", line 269, in main\r\n    check_training_package(args.folder, args.usage, args.ruleset, args.quiet, args.werror, args.rcp_bypass, args.rcp_bert_train_samples)\r\n  File \"/home/shirahata/mlperf-logging/mlperf_logging/package_checker/package_checker.py\", line 213, in check_training_package\r\n    check_training_result_files(folder, usage, ruleset, quiet, werror, rcp_bypass, rcp_bert_train_samples)\r\n  File \"/home/shirahata/mlperf-logging/mlperf_logging/package_checker/package_checker.py\", line 145, in check_training_result_files\r\n    checker,\r\n  File \"/home/shirahata/mlperf-logging/mlperf_logging/compliance_checker/mlp_compliance.py\", line 326, in main\r\n    valid = checker.check_file(filename, config_file)\r\n  File \"/home/shirahata/mlperf-logging/mlperf_logging/compliance_checker/mlp_compliance.py\", line 277, in check_file\r\n    self.check_loglines(loglines, config_file)\r\n  File \"/home/shirahata/mlperf-logging/mlperf_logging/compliance_checker/mlp_compliance.py\", line 262, in check_loglines\r\n    self.configured_checks(loglines,  config_file)\r\n  File \"/home/shirahata/mlperf-logging/mlperf_logging/compliance_checker/mlp_compliance.py\", line 151, in configured_checks\r\n    with open(config_file) as f:\r\nFileNotFoundError: [Errno 2] No such file or directory: '/home/shirahata/mlperf-logging/mlperf_logging/compliance_checker/hpc_1.0.0/open_common.yaml'\r\n```",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2021-10-04T08:23:48+00:00",
+    "closed_at": "2021-10-05T17:41:31+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 2,
+    "url": "https://github.com/mlcommons/logging/issues/172"
+  },
+  {
+    "number": 165,
+    "title": "[Result Summarizer] result summarizer returns instance_scale=0.0 for logs from CPU-based systems",
+    "body": "@azrael417 \r\nIn result_summarizer.py, `_query_instance_scale` in `_compute_weak_scaling_scores` returns 0 for CPU-based systems. This is because the function assumes positive integer for `accelerators_per_node`, but a CPU-based system has no accelerators and `accelerators_per_node` is set to 0. \r\nA possible workaround is to add some lines setting `accelerators_per_node=1` when `accelerators_per_node` in a log is 0, just before the following line: \r\nhttps://github.com/mlcommons/logging/blob/master/mlperf_logging/result_summarizer/result_summarizer.py#L165",
+    "text": "[Result Summarizer] result summarizer returns instance_scale=0.0 for logs from CPU-based systems @azrael417 \r\nIn result_summarizer.py, `_query_instance_scale` in `_compute_weak_scaling_scores` returns 0 for CPU-based systems. This is because the function assumes positive integer for `accelerators_per_node`, but a CPU-based system has no accelerators and `accelerators_per_node` is set to 0. \r\nA possible workaround is to add some lines setting `accelerators_per_node=1` when `accelerators_per_node` in a log is 0, just before the following line: \r\nhttps://github.com/mlcommons/logging/blob/master/mlperf_logging/result_summarizer/result_summarizer.py#L165",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2021-09-27T16:26:19+00:00",
+    "closed_at": "2021-09-30T19:07:28+00:00",
+    "assignee": "shangw-nvidia",
+    "assignees": [
+      "shangw-nvidia"
+    ],
+    "comments": 3,
+    "url": "https://github.com/mlcommons/logging/issues/165"
+  },
+  {
+    "number": 162,
+    "title": "[RCP Checker|HPC] Package checker not working for CosmoFlow and OpenCatalyst",
+    "body": "@sparticlesteve @azrael417 \r\nPackage checker for CosmoFlow fails due to an error in rcp_checker.py. I found this failure can be solved by replacing `eval_accuracy` to `eval_error` in the following line. \r\nhttps://github.com/mlcommons/logging/blob/master/mlperf_logging/rcp_checker/rcp_checker.py#L62\r\n\r\nI guess the cause of the problem is that CosmoFlow logs `eval_error` instead of `eval_accuracy`. (Therefore I guess the same failure occurs for OpenCatalyst as well.)\r\nCould you consider updating rcp_checker.py to be compatible with CosmoFlow (and OpenCatalyst)?",
+    "text": "[RCP Checker|HPC] Package checker not working for CosmoFlow and OpenCatalyst @sparticlesteve @azrael417 \r\nPackage checker for CosmoFlow fails due to an error in rcp_checker.py. I found this failure can be solved by replacing `eval_accuracy` to `eval_error` in the following line. \r\nhttps://github.com/mlcommons/logging/blob/master/mlperf_logging/rcp_checker/rcp_checker.py#L62\r\n\r\nI guess the cause of the problem is that CosmoFlow logs `eval_error` instead of `eval_accuracy`. (Therefore I guess the same failure occurs for OpenCatalyst as well.)\r\nCould you consider updating rcp_checker.py to be compatible with CosmoFlow (and OpenCatalyst)?",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2021-09-16T08:30:27+00:00",
+    "closed_at": "2021-09-28T18:08:19+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 12,
+    "url": "https://github.com/mlcommons/logging/issues/162"
+  },
+  {
+    "number": 160,
+    "title": "[Result Summarizer] FOLDER's multi-org input does not work",
+    "body": "```bash\r\npython3 -m mlperf_logging.result_summarizer ../training_results_v1.0/{*} training 1.0.0 --csv out.csv\r\n```\r\nworks but\r\n```bash\r\n(mlperf-logging) shangw@shangw-dt:~/workspace/logging$ python3 -m mlperf_logging.result_summarizer ../training_results_v1.0/{Google,NVIDIA,Graphcore} training 1.0.0 --csv out.csv\r\nusage: mlperf_logging.result_summarizer [-h] [--werror] [--quiet] [-csv CSV] folder {training,hpc} {0.6.0,0.7.0,1.0.0}\r\nmlperf_logging.result_summarizer: error: argument usage: invalid choice: '../training_results_v1.0/NVIDIA' (choose from 'training', 'hpc')\r\n(mlperf-logging) shangw@shangw-dt:~/workspace/logging$ python3 -m mlperf_logging.result_summarizer ../training_results_v1.0/{*} training 1.0.0 --csv out.csv\r\n```\r\ndoes not work.",
+    "text": "[Result Summarizer] FOLDER's multi-org input does not work ```bash\r\npython3 -m mlperf_logging.result_summarizer ../training_results_v1.0/{*} training 1.0.0 --csv out.csv\r\n```\r\nworks but\r\n```bash\r\n(mlperf-logging) shangw@shangw-dt:~/workspace/logging$ python3 -m mlperf_logging.result_summarizer ../training_results_v1.0/{Google,NVIDIA,Graphcore} training 1.0.0 --csv out.csv\r\nusage: mlperf_logging.result_summarizer [-h] [--werror] [--quiet] [-csv CSV] folder {training,hpc} {0.6.0,0.7.0,1.0.0}\r\nmlperf_logging.result_summarizer: error: argument usage: invalid choice: '../training_results_v1.0/NVIDIA' (choose from 'training', 'hpc')\r\n(mlperf-logging) shangw@shangw-dt:~/workspace/logging$ python3 -m mlperf_logging.result_summarizer ../training_results_v1.0/{*} training 1.0.0 --csv out.csv\r\n```\r\ndoes not work.",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2021-09-16T04:44:12+00:00",
+    "closed_at": "2021-09-30T19:08:01+00:00",
+    "assignee": "shangw-nvidia",
+    "assignees": [
+      "shangw-nvidia"
+    ],
+    "comments": 3,
+    "url": "https://github.com/mlcommons/logging/issues/160"
+  },
+  {
+    "number": 159,
+    "title": "[Result Summarizer] details_url and code_url are broken.",
+    "body": "https://github.com/mlcommons/logging/blob/master/mlperf_logging/result_summarizer/result_summarizer.py#L79\r\nThe current outputs are, for example:\r\n```bash\r\nhttps://github.com/mlperf/training_results_v1/blob/master/NVIDIA/benchmarks\r\n```\r\nwhich is no longer valid.",
+    "text": "[Result Summarizer] details_url and code_url are broken. https://github.com/mlcommons/logging/blob/master/mlperf_logging/result_summarizer/result_summarizer.py#L79\r\nThe current outputs are, for example:\r\n```bash\r\nhttps://github.com/mlperf/training_results_v1/blob/master/NVIDIA/benchmarks\r\n```\r\nwhich is no longer valid.",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2021-09-16T01:32:17+00:00",
+    "closed_at": "2021-09-21T17:42:08+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 1,
+    "url": "https://github.com/mlcommons/logging/issues/159"
+  },
+  {
+    "number": 158,
+    "title": "[Package Checker] Incorrect log naming convention check",
+    "body": "https://github.com/mlcommons/logging/blob/master/mlperf_logging/package_checker/package_checker.py#L94\r\n\r\nThe check should be `if len(all_files) > len(result_files)` and it should be outside of the `if len(result_files) != benchmark_file_counts[benchmark]:` scope.",
+    "text": "[Package Checker] Incorrect log naming convention check https://github.com/mlcommons/logging/blob/master/mlperf_logging/package_checker/package_checker.py#L94\r\n\r\nThe check should be `if len(all_files) > len(result_files)` and it should be outside of the `if len(result_files) != benchmark_file_counts[benchmark]:` scope.",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2021-09-14T05:33:07+00:00",
+    "closed_at": "2021-09-21T17:41:57+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 6,
+    "url": "https://github.com/mlcommons/logging/issues/158"
+  },
+  {
+    "number": 157,
+    "title": "[Result Summarizer] Incorrect \"host_processor_core_count\" reporting",
+    "body": "https://github.com/mlcommons/logging/blob/master/mlperf_logging/result_summarizer/result_summarizer.py#L211 to line 215 seems incorrect. The csv_header is recording `host_processor_core_count`, however, the value being recorded is `int(desc['host_processors_per_node']) * int(desc['number_of_nodes'])` which should be the total number of processors instead of \"core count\".",
+    "text": "[Result Summarizer] Incorrect \"host_processor_core_count\" reporting https://github.com/mlcommons/logging/blob/master/mlperf_logging/result_summarizer/result_summarizer.py#L211 to line 215 seems incorrect. The csv_header is recording `host_processor_core_count`, however, the value being recorded is `int(desc['host_processors_per_node']) * int(desc['number_of_nodes'])` which should be the total number of processors instead of \"core count\".",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2021-09-14T04:51:43+00:00",
+    "closed_at": "2021-09-21T17:41:45+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 1,
+    "url": "https://github.com/mlcommons/logging/issues/157"
+  },
+  {
+    "number": 156,
+    "title": "New directory structure proposal.",
+    "body": "\r\nHere is a proposal by Peter to change the submission directory structure.\r\n\r\nThe first objective is to have inference and training submission directories as similar as possible.\r\n\r\nThe second is that it enables deterministic mapping between source code directories and log directories.\r\n\r\nTake a look. I would like to discuss whether you agree or not, and mainly whether you think it is possible to make this change for 1.1. \r\n\r\nhttps://docs.google.com/document/d/1IguUgw7InzG-wp1-GxfvxQuD13WIlLFhB2Umw8MUfnU/edit?resourcekey=0-8QzVJ7_ZNFaTEuDUe_ZcgA\r\n",
+    "text": "New directory structure proposal. \r\nHere is a proposal by Peter to change the submission directory structure.\r\n\r\nThe first objective is to have inference and training submission directories as similar as possible.\r\n\r\nThe second is that it enables deterministic mapping between source code directories and log directories.\r\n\r\nTake a look. I would like to discuss whether you agree or not, and mainly whether you think it is possible to make this change for 1.1. \r\n\r\nhttps://docs.google.com/document/d/1IguUgw7InzG-wp1-GxfvxQuD13WIlLFhB2Umw8MUfnU/edit?resourcekey=0-8QzVJ7_ZNFaTEuDUe_ZcgA\r\n",
+    "labels": [],
+    "state": "open",
+    "created_at": "2021-09-13T18:06:46+00:00",
+    "closed_at": null,
+    "assignee": null,
+    "assignees": [],
+    "comments": 2,
+    "url": "https://github.com/mlcommons/logging/issues/156"
+  },
+  {
+    "number": 152,
+    "title": "Better logging proposal",
+    "body": "\r\nTo improve logging I want to make the following proposal:\r\n\r\n- Every top-level script / checker we can invoke at the command line should have a comprehensive logging.\r\n\r\n- These scripts are the package_checker, result_summarizer, system_desc_checker, RCP checker, single file compliance checker.\r\n\r\nMost of these checker now return unclear information which is acceptable for experienced users but troublesome for new submitters.\r\n\r\nHere are the logging changes I would like to have in:\r\n- Single file compliance checker: Print the name of the file and a success / failure message. When there is a failure list the failed compliance checked as now. Avoid the current True/False/None... output\r\n- For the RCP checker, keep the current e-line success message, but for failures print the related RCP point together with the submission convergence. Also make the verbose option less verbose, no need to print RCPs for benchmark A when we test benchmark B.\r\n- System description checker: Remove the \"Table CSV prefix/postfix messages\"\r\n- Result summarizer: More comprehensive reporting of dropped results\r\n- Package checker: Remove all the \"Run 0...n\" strings. Replace them probably with some progress string. Print only a success or failure and send detailed comprehensive report to a file. There it should say for all errors, which file/dir the failure was at and what checker. Remove assertion when the package checker fails.\r\n\r\n",
+    "text": "Better logging proposal \r\nTo improve logging I want to make the following proposal:\r\n\r\n- Every top-level script / checker we can invoke at the command line should have a comprehensive logging.\r\n\r\n- These scripts are the package_checker, result_summarizer, system_desc_checker, RCP checker, single file compliance checker.\r\n\r\nMost of these checker now return unclear information which is acceptable for experienced users but troublesome for new submitters.\r\n\r\nHere are the logging changes I would like to have in:\r\n- Single file compliance checker: Print the name of the file and a success / failure message. When there is a failure list the failed compliance checked as now. Avoid the current True/False/None... output\r\n- For the RCP checker, keep the current e-line success message, but for failures print the related RCP point together with the submission convergence. Also make the verbose option less verbose, no need to print RCPs for benchmark A when we test benchmark B.\r\n- System description checker: Remove the \"Table CSV prefix/postfix messages\"\r\n- Result summarizer: More comprehensive reporting of dropped results\r\n- Package checker: Remove all the \"Run 0...n\" strings. Replace them probably with some progress string. Print only a success or failure and send detailed comprehensive report to a file. There it should say for all errors, which file/dir the failure was at and what checker. Remove assertion when the package checker fails.\r\n\r\n",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2021-09-01T00:21:27+00:00",
+    "closed_at": "2021-10-19T17:52:48+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 1,
+    "url": "https://github.com/mlcommons/logging/issues/152"
+  },
+  {
+    "number": 150,
+    "title": "REQ conditioned on context values",
+    "body": "Hi all,\r\n\r\nI am wondering if it is possible to create checks which are conditional on context values. For example for the HPC deepcam benchmark, the optimizers which can be chosen are LAMB and Adam(W). LAMB has more parameters than Adam so I require those to be logged and checked but only if opt_name == LAMB. Is there a way to achieve this with the current EXACTLY_ONE, AT_LEAST_ONE and AT_LEAST_ONE_OR? It would be sufficient to have a requirement checking which marks it optional depending on the context dict.\r\n\r\nBest\r\nThorsten",
+    "text": "REQ conditioned on context values Hi all,\r\n\r\nI am wondering if it is possible to create checks which are conditional on context values. For example for the HPC deepcam benchmark, the optimizers which can be chosen are LAMB and Adam(W). LAMB has more parameters than Adam so I require those to be logged and checked but only if opt_name == LAMB. Is there a way to achieve this with the current EXACTLY_ONE, AT_LEAST_ONE and AT_LEAST_ONE_OR? It would be sufficient to have a requirement checking which marks it optional depending on the context dict.\r\n\r\nBest\r\nThorsten",
+    "labels": [],
+    "state": "open",
+    "created_at": "2021-08-11T05:48:43+00:00",
+    "closed_at": null,
+    "assignee": null,
+    "assignees": [],
+    "comments": 1,
+    "url": "https://github.com/mlcommons/logging/issues/150"
+  },
+  {
+    "number": 148,
+    "title": "[BERT|RNNT] Verify vocab size in compliance checker",
+    "body": "The compliance checker should verify the vocab size for the bert and rnnt benchmarks.",
+    "text": "[BERT|RNNT] Verify vocab size in compliance checker The compliance checker should verify the vocab size for the bert and rnnt benchmarks.",
+    "labels": [],
+    "state": "open",
+    "created_at": "2021-08-03T16:45:44+00:00",
+    "closed_at": null,
+    "assignee": "shangw-nvidia",
+    "assignees": [
+      "shangw-nvidia"
+    ],
+    "comments": 3,
+    "url": "https://github.com/mlcommons/logging/issues/148"
+  },
+  {
+    "number": 147,
+    "title": "Add missing RCPs for RNN-T",
+    "body": "In https://github.com/mlcommons/logging/pull/146 only BS=2048 RCPs are updated. We need to update new numbers for reminder configs.",
+    "text": "Add missing RCPs for RNN-T In https://github.com/mlcommons/logging/pull/146 only BS=2048 RCPs are updated. We need to update new numbers for reminder configs.",
+    "labels": [
+      "v1.1"
+    ],
+    "state": "closed",
+    "created_at": "2021-07-12T10:49:02+00:00",
+    "closed_at": "2024-07-03T20:13:13+00:00",
+    "assignee": "mwawrzos",
+    "assignees": [
+      "mwawrzos"
+    ],
+    "comments": 3,
+    "url": "https://github.com/mlcommons/logging/issues/147"
+  },
+  {
+    "number": 143,
+    "title": "Add hparams and compliance checks for training and eval samples for all benchmarks",
+    "body": "\r\nAccording to issue https://github.com/mlcommons/submission_training_1.0/issues/39, the number of training samples is 117266. Many submissions do hardcode this value, even though the reference does not. On that specific issue the submission in question used a different value.\r\n\r\nThe decision was to add train_samples, and eval_samples as hyperparameters + the related compliance checker rules so we avoid such issues in the future.",
+    "text": "Add hparams and compliance checks for training and eval samples for all benchmarks \r\nAccording to issue https://github.com/mlcommons/submission_training_1.0/issues/39, the number of training samples is 117266. Many submissions do hardcode this value, even though the reference does not. On that specific issue the submission in question used a different value.\r\n\r\nThe decision was to add train_samples, and eval_samples as hyperparameters + the related compliance checker rules so we avoid such issues in the future.",
+    "labels": [],
+    "state": "open",
+    "created_at": "2021-06-14T18:06:33+00:00",
+    "closed_at": null,
+    "assignee": "shangw-nvidia",
+    "assignees": [
+      "shangw-nvidia"
+    ],
+    "comments": 3,
+    "url": "https://github.com/mlcommons/logging/issues/143"
+  },
+  {
+    "number": 142,
+    "title": "missing model_bn_span in schema for rcp_checker resnet hyperparams",
+    "body": "In Submission 1.0 there are examples of various competitors having trouble reproducing various RCPs on the resnet reference code.  The problem is that the list of Hyperparameters in https://github.com/mlcommons/logging/blob/master/mlperf_logging/rcp_checker/1.0.0/rcps_resnet.json is missing the hyperparameter `model_bn_span`, which impacts convergence.  To make the RCPs reproducible, this information should be added. \r\n\r\nAdditional info:\r\n`model_bn_span` is one of the hyperparameters listed in https://github.com/mlcommons/training_policies/blob/master/training_rules.adoc#91-hyperparameters.\r\n\r\nThe reproduction issues are:\r\n\r\nat global batch 3264:\r\n* https://github.com/mlcommons/submission_training_1.0/issues/112\r\n* https://github.com/mlcommons/submission_training_1.0/issues/118\r\n\r\nat global batch 32768:\r\n* https://github.com/mlcommons/submission_training_1.0/issues/88\r\n* https://github.com/mlcommons/submission_training_1.0/issues/117\r\n",
+    "text": "missing model_bn_span in schema for rcp_checker resnet hyperparams In Submission 1.0 there are examples of various competitors having trouble reproducing various RCPs on the resnet reference code.  The problem is that the list of Hyperparameters in https://github.com/mlcommons/logging/blob/master/mlperf_logging/rcp_checker/1.0.0/rcps_resnet.json is missing the hyperparameter `model_bn_span`, which impacts convergence.  To make the RCPs reproducible, this information should be added. \r\n\r\nAdditional info:\r\n`model_bn_span` is one of the hyperparameters listed in https://github.com/mlcommons/training_policies/blob/master/training_rules.adoc#91-hyperparameters.\r\n\r\nThe reproduction issues are:\r\n\r\nat global batch 3264:\r\n* https://github.com/mlcommons/submission_training_1.0/issues/112\r\n* https://github.com/mlcommons/submission_training_1.0/issues/118\r\n\r\nat global batch 32768:\r\n* https://github.com/mlcommons/submission_training_1.0/issues/88\r\n* https://github.com/mlcommons/submission_training_1.0/issues/117\r\n",
+    "labels": [
+      "v1.1"
+    ],
+    "state": "closed",
+    "created_at": "2021-06-11T17:07:45+00:00",
+    "closed_at": "2021-10-19T17:52:42+00:00",
+    "assignee": "matthew-frank",
+    "assignees": [
+      "matthew-frank"
+    ],
+    "comments": 4,
+    "url": "https://github.com/mlcommons/logging/issues/142"
+  },
+  {
+    "number": 141,
+    "title": "Should we just use -csv with result summarizer?",
+    "body": "After https://github.com/mlcommons/logging/pull/127, we MUST use -csv. Is that the assumption? Or shall I fix that and allow this to run w/o csv file?\r\n\r\nemizan@emizan2:~/emizan_logging$ python3 -m mlperf_logging.result_summarizer ~/submission_training_1.0/Google/ training 1.0.0\r\nTraceback (most recent call last):\r\n  File \"/usr/lib/python3.9/runpy.py\", line 197, in _run_module_as_main\r\n    return _run_code(code, main_globals, None,\r\n  File \"/usr/lib/python3.9/runpy.py\", line 87, in _run_code\r\n    exec(code, run_globals)\r\n  File \"/usr/local/google/home/emizan/emizan_logging/mlperf_logging/result_summarizer/__main__.py\", line 3, in <module>\r\n    result_summarizer.main()\r\n  File \"/usr/local/google/home/emizan/emizan_logging/mlperf_logging/result_summarizer/result_summarizer.py\", line 376, in main\r\n    summarize_results(args.folder, args.ruleset, csv_file)\r\nUnboundLocalError: local variable 'csv_file' referenced before assignment\r\n\r\n",
+    "text": "Should we just use -csv with result summarizer? After https://github.com/mlcommons/logging/pull/127, we MUST use -csv. Is that the assumption? Or shall I fix that and allow this to run w/o csv file?\r\n\r\nemizan@emizan2:~/emizan_logging$ python3 -m mlperf_logging.result_summarizer ~/submission_training_1.0/Google/ training 1.0.0\r\nTraceback (most recent call last):\r\n  File \"/usr/lib/python3.9/runpy.py\", line 197, in _run_module_as_main\r\n    return _run_code(code, main_globals, None,\r\n  File \"/usr/lib/python3.9/runpy.py\", line 87, in _run_code\r\n    exec(code, run_globals)\r\n  File \"/usr/local/google/home/emizan/emizan_logging/mlperf_logging/result_summarizer/__main__.py\", line 3, in <module>\r\n    result_summarizer.main()\r\n  File \"/usr/local/google/home/emizan/emizan_logging/mlperf_logging/result_summarizer/result_summarizer.py\", line 376, in main\r\n    summarize_results(args.folder, args.ruleset, csv_file)\r\nUnboundLocalError: local variable 'csv_file' referenced before assignment\r\n\r\n",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2021-06-08T00:06:37+00:00",
+    "closed_at": "2021-06-15T17:51:03+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 1,
+    "url": "https://github.com/mlcommons/logging/issues/141"
+  },
+  {
+    "number": 138,
+    "title": "Detect results/<system>/<benchmark>/result*.log in addition to results/<system>/<benchmark>/result*.txt",
+    "body": "Many submitters in the v1.0 round made the mistake of naming their result logs\r\n`results/<system>/<benchmark>/result*.log`\r\ninstead of\r\n`results/<system>/<benchmark>/result*.txt`\r\n\r\nBut the .log files are silently ignored by the checkers and the result summarizer, making it look like the submitter didn't submit a benchmark result for that system.\r\n\r\nEither (a) every file in `results/<system>/<benchmark>/*` should be treated as a result file or (b) the checker should issue an error for every file that doesn't belong in the `results/<system>/<benchmark>/*` directory.  At the very least, we should be more flexible about the extension on the results files to accommodate this very common difference.",
+    "text": "Detect results/<system>/<benchmark>/result*.log in addition to results/<system>/<benchmark>/result*.txt Many submitters in the v1.0 round made the mistake of naming their result logs\r\n`results/<system>/<benchmark>/result*.log`\r\ninstead of\r\n`results/<system>/<benchmark>/result*.txt`\r\n\r\nBut the .log files are silently ignored by the checkers and the result summarizer, making it look like the submitter didn't submit a benchmark result for that system.\r\n\r\nEither (a) every file in `results/<system>/<benchmark>/*` should be treated as a result file or (b) the checker should issue an error for every file that doesn't belong in the `results/<system>/<benchmark>/*` directory.  At the very least, we should be more flexible about the extension on the results files to accommodate this very common difference.",
+    "labels": [
+      "v1.1"
+    ],
+    "state": "closed",
+    "created_at": "2021-05-27T19:19:13+00:00",
+    "closed_at": "2021-08-10T17:51:54+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 5,
+    "url": "https://github.com/mlcommons/logging/issues/138"
+  },
+  {
+    "number": 137,
+    "title": "Make README.md more useful to new users",
+    "body": "The top level README.md should describe how to run (or at least find) package checker and result summarizer, instead of having pointers to compliance checker and system_desc_checker (which are both invoked through package checker).",
+    "text": "Make README.md more useful to new users The top level README.md should describe how to run (or at least find) package checker and result summarizer, instead of having pointers to compliance checker and system_desc_checker (which are both invoked through package checker).",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2021-05-27T19:11:54+00:00",
+    "closed_at": "2021-07-20T17:55:20+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 3,
+    "url": "https://github.com/mlcommons/logging/issues/137"
+  },
+  {
+    "number": 131,
+    "title": "bug in BERT-sepcific progress reporting",
+    "body": "When I use the master branch updated with #126 to check my logs, it complains with RCP. The reason is that the new code parses the wrong converge epochs (or rather training samples). Given the log below:\r\n\r\n```bash\r\n... \"key\": \"eval_accuracy\", \"value\": 0.720, \"metadata\": {\"file\": \"/home/work/run_pretrain.py\", \"lineno\": 340, \"train_samples\": 123456789, \"epoch_num\": 20}}\r\n```\r\n\r\nA small fix makes it working well,\r\n\r\n```bash\r\n@@ -57,7 +57,7 @@ def get_submission_epochs(result_files, benchmark, bert_train_samples):\r\n                         conv_epoch = json.loads(eval_accuracy_str)[\"metadata\"][\"epoch_num\"]\r\n                     if use_train_samples and \"train_samples\" in str:\r\n                         eval_accuracy_str = str\r\n-                        conv_epoch = json.loads(eval_accuracy_str)[\"value\"]\r\n+                        conv_epoch = json.loads(eval_accuracy_str)[\"metadata\"][\"train_samples\"]\r\n                     if \"run_stop\" in str:\r\n                         # Epochs to converge is the the last epochs value on\r\n                         # eval_accuracy line before run_stop\r\n@@ -67,6 +67,7 @@ def get_submission_epochs(result_files, benchmark, bert_train_samples):\r\n                         else:\r\n                             subm_epochs.append(1e9)\r\n                             not_converged = not_converged + 1\r\n+                        break\r\n     if (not_converged > 1 and benchmark != 'unet3d') or (not_converged > 4 and benchmark == 'unet3d'):\r\n         subm_epochs = None\r\n     return bs, subm_epochs\r\n```\r\n\r\n",
+    "text": "bug in BERT-sepcific progress reporting When I use the master branch updated with #126 to check my logs, it complains with RCP. The reason is that the new code parses the wrong converge epochs (or rather training samples). Given the log below:\r\n\r\n```bash\r\n... \"key\": \"eval_accuracy\", \"value\": 0.720, \"metadata\": {\"file\": \"/home/work/run_pretrain.py\", \"lineno\": 340, \"train_samples\": 123456789, \"epoch_num\": 20}}\r\n```\r\n\r\nA small fix makes it working well,\r\n\r\n```bash\r\n@@ -57,7 +57,7 @@ def get_submission_epochs(result_files, benchmark, bert_train_samples):\r\n                         conv_epoch = json.loads(eval_accuracy_str)[\"metadata\"][\"epoch_num\"]\r\n                     if use_train_samples and \"train_samples\" in str:\r\n                         eval_accuracy_str = str\r\n-                        conv_epoch = json.loads(eval_accuracy_str)[\"value\"]\r\n+                        conv_epoch = json.loads(eval_accuracy_str)[\"metadata\"][\"train_samples\"]\r\n                     if \"run_stop\" in str:\r\n                         # Epochs to converge is the the last epochs value on\r\n                         # eval_accuracy line before run_stop\r\n@@ -67,6 +67,7 @@ def get_submission_epochs(result_files, benchmark, bert_train_samples):\r\n                         else:\r\n                             subm_epochs.append(1e9)\r\n                             not_converged = not_converged + 1\r\n+                        break\r\n     if (not_converged > 1 and benchmark != 'unet3d') or (not_converged > 4 and benchmark == 'unet3d'):\r\n         subm_epochs = None\r\n     return bs, subm_epochs\r\n```\r\n\r\n",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2021-05-20T08:22:23+00:00",
+    "closed_at": "2021-06-01T17:47:58+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 3,
+    "url": "https://github.com/mlcommons/logging/issues/131"
+  },
+  {
+    "number": 130,
+    "title": "How to use compliance_checker",
+    "body": "I'm new to this. \r\n\r\nWhen i use the command as below\r\n\r\npython -m mlperf_logging.compliance_checker --config ./1.0.0/common.yaml --ruleset ./mlp_parset/ruleset_060.py /home/gigabyte/submissions_training_v1.0/GIGABYTE/results/G492-ZD2_A100_20210517.mxnet/resnet/result_0.txt\r\n\r\n==========================================================================\r\n![image](https://user-images.githubusercontent.com/4994259/118923870-d2da6000-b96e-11eb-82f7-b4497dab8553.png)\r\n\r\nAnyone can tell me how to fix ?\r\n\r\nIn the document no any example and also no description for ruleset\r\nRefer: \r\nhttps://github.com/mlcommons/logging/tree/master/mlperf_logging/compliance_checker",
+    "text": "How to use compliance_checker I'm new to this. \r\n\r\nWhen i use the command as below\r\n\r\npython -m mlperf_logging.compliance_checker --config ./1.0.0/common.yaml --ruleset ./mlp_parset/ruleset_060.py /home/gigabyte/submissions_training_v1.0/GIGABYTE/results/G492-ZD2_A100_20210517.mxnet/resnet/result_0.txt\r\n\r\n==========================================================================\r\n![image](https://user-images.githubusercontent.com/4994259/118923870-d2da6000-b96e-11eb-82f7-b4497dab8553.png)\r\n\r\nAnyone can tell me how to fix ?\r\n\r\nIn the document no any example and also no description for ruleset\r\nRefer: \r\nhttps://github.com/mlcommons/logging/tree/master/mlperf_logging/compliance_checker",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2021-05-20T05:28:56+00:00",
+    "closed_at": "2021-06-01T17:46:14+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 3,
+    "url": "https://github.com/mlcommons/logging/issues/130"
+  },
+  {
+    "number": 129,
+    "title": "Seed checker gets confused when handling multiple implementations",
+    "body": "There is a bug in the seed checker:\r\n\r\nOn this line we see that\r\nhttps://github.com/mlcommons/logging/blob/9ede9c6f2d1c8e6c02b6442ee15c64b29c8ecebb/mlperf_logging/package_checker/package_checker.py#L123\r\n\r\nthe seed checker checks all source directories under implementation. So if we have two implementations, one in TF, and one in PyT for the same benchmark, then the following scenario is possible:\r\n\r\nAssume the TF implementation reports the seed and the PyT does not. Then for the logs of the TF implementation the PyT source code will also be checked and will give a warning. This is rather confusing.\r\n\r\nThe solution is to have ONLY one implementation to be checked as each log file comes only from one implementation.",
+    "text": "Seed checker gets confused when handling multiple implementations There is a bug in the seed checker:\r\n\r\nOn this line we see that\r\nhttps://github.com/mlcommons/logging/blob/9ede9c6f2d1c8e6c02b6442ee15c64b29c8ecebb/mlperf_logging/package_checker/package_checker.py#L123\r\n\r\nthe seed checker checks all source directories under implementation. So if we have two implementations, one in TF, and one in PyT for the same benchmark, then the following scenario is possible:\r\n\r\nAssume the TF implementation reports the seed and the PyT does not. Then for the logs of the TF implementation the PyT source code will also be checked and will give a warning. This is rather confusing.\r\n\r\nThe solution is to have ONLY one implementation to be checked as each log file comes only from one implementation.",
+    "labels": [
+      "v1.1"
+    ],
+    "state": "open",
+    "created_at": "2021-05-19T21:06:04+00:00",
+    "closed_at": null,
+    "assignee": "emizan76",
+    "assignees": [
+      "emizan76"
+    ],
+    "comments": 8,
+    "url": "https://github.com/mlcommons/logging/issues/129"
+  },
+  {
+    "number": 120,
+    "title": "BERT compliance checker: please change opt_epsilon to opt_lamb_epsilon ",
+    "body": "[Line 13 in compliance_checker -> closed_bert.yaml](https://github.com/mlcommons/logging/blob/master/mlperf_logging/compliance_checker/1.0.0/closed_bert.yaml#L13) should be changed from opt_epsilon to opt_lamb_epsilon as defined in the [constants.py file](https://github.com/mlcommons/logging/blob/master/mlperf_logging/mllog/constants.py#L113). ",
+    "text": "BERT compliance checker: please change opt_epsilon to opt_lamb_epsilon  [Line 13 in compliance_checker -> closed_bert.yaml](https://github.com/mlcommons/logging/blob/master/mlperf_logging/compliance_checker/1.0.0/closed_bert.yaml#L13) should be changed from opt_epsilon to opt_lamb_epsilon as defined in the [constants.py file](https://github.com/mlcommons/logging/blob/master/mlperf_logging/mllog/constants.py#L113). ",
+    "labels": [
+      "v1.1"
+    ],
+    "state": "closed",
+    "created_at": "2021-05-09T11:44:16+00:00",
+    "closed_at": "2021-10-19T18:10:14+00:00",
+    "assignee": "emizan76",
+    "assignees": [
+      "emizan76"
+    ],
+    "comments": 4,
+    "url": "https://github.com/mlcommons/logging/issues/120"
+  },
+  {
+    "number": 116,
+    "title": "Document RCPs method of production",
+    "body": "It would be useful if each RCP point also notes the method of production that was used to generate it, in the RCP jsons.\r\nIntention would be to have a path of reproducibility if needed or record for future reference- especially when at submission time we will have few PRs for different submitters with new RCPs, probably run on different HW platforms & different framework versions. \r\n\r\nMethod of production can be noted via additional fields per RCP point such as:\r\n\r\n- \"hw_notes\": for example tpuv3-128 or DGXA100 etc.\r\n- \"framework\": for example TF2.1.1, pytorch etc\r\n- \"reference git commit hash\": To note the reference commit that was used to generate the RCP\r\n- \"notes\": For optional details, for example if a rcp is from a submission code repo vs the reference repo for temporary reasons\r\n\r\nThis would avoid us all scratching our heads post v1.0 about different RCP points.",
+    "text": "Document RCPs method of production It would be useful if each RCP point also notes the method of production that was used to generate it, in the RCP jsons.\r\nIntention would be to have a path of reproducibility if needed or record for future reference- especially when at submission time we will have few PRs for different submitters with new RCPs, probably run on different HW platforms & different framework versions. \r\n\r\nMethod of production can be noted via additional fields per RCP point such as:\r\n\r\n- \"hw_notes\": for example tpuv3-128 or DGXA100 etc.\r\n- \"framework\": for example TF2.1.1, pytorch etc\r\n- \"reference git commit hash\": To note the reference commit that was used to generate the RCP\r\n- \"notes\": For optional details, for example if a rcp is from a submission code repo vs the reference repo for temporary reasons\r\n\r\nThis would avoid us all scratching our heads post v1.0 about different RCP points.",
+    "labels": [
+      "v1.1"
+    ],
+    "state": "open",
+    "created_at": "2021-05-07T16:24:46+00:00",
+    "closed_at": null,
+    "assignee": "nv-rborkar",
+    "assignees": [
+      "nv-rborkar"
+    ],
+    "comments": 6,
+    "url": "https://github.com/mlcommons/logging/issues/116"
+  },
+  {
+    "number": 106,
+    "title": "Missing MLPERF BERT training hyperparameters in mlperf-logging's constants.py",
+    "body": "Hello, although there are multiple hyper-parameters required by mlperf training rules for BERT model (https://github.com/mlcommons/training_policies/blob/master/training_rules.adoc#91-hyperparameters),\r\nwe do not see bert in the list of benchmark names, and we do not see bert's hyperparameters such as opt_learning_rate_training_steps, num_warmup_steps, start_warmup_step, opt_lamb_weight_decay_rate, etc in the list in https://github.com/mlcommons/logging/blob/master/mlperf_logging/mllog/constants.py. \r\n\r\n\r\n\r\n",
+    "text": "Missing MLPERF BERT training hyperparameters in mlperf-logging's constants.py Hello, although there are multiple hyper-parameters required by mlperf training rules for BERT model (https://github.com/mlcommons/training_policies/blob/master/training_rules.adoc#91-hyperparameters),\r\nwe do not see bert in the list of benchmark names, and we do not see bert's hyperparameters such as opt_learning_rate_training_steps, num_warmup_steps, start_warmup_step, opt_lamb_weight_decay_rate, etc in the list in https://github.com/mlcommons/logging/blob/master/mlperf_logging/mllog/constants.py. \r\n\r\n\r\n\r\n",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2021-05-03T18:11:21+00:00",
+    "closed_at": "2021-07-27T17:50:28+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 1,
+    "url": "https://github.com/mlcommons/logging/issues/106"
+  },
+  {
+    "number": 104,
+    "title": "Inference directory structure is out of date",
+    "body": "The directory structure in 5.6 for inference doesn't conform with the de facto structure in the inference submission repo.",
+    "text": "Inference directory structure is out of date The directory structure in 5.6 for inference doesn't conform with the de facto structure in the inference submission repo.",
+    "labels": [],
+    "state": "open",
+    "created_at": "2021-04-29T00:22:00+00:00",
+    "closed_at": null,
+    "assignee": null,
+    "assignees": [],
+    "comments": 0,
+    "url": "https://github.com/mlcommons/logging/issues/104"
+  },
+  {
+    "number": 98,
+    "title": "Package checker's dependencies not installed with `pip install`",
+    "body": "The package checker doesn't install its dependencies with\r\n\r\n```\r\npip install https://github.com/mlcommons/logging/archive/refs/heads/master.zip\r\n```\r\n\r\n@mwawrzos ",
+    "text": "Package checker's dependencies not installed with `pip install` The package checker doesn't install its dependencies with\r\n\r\n```\r\npip install https://github.com/mlcommons/logging/archive/refs/heads/master.zip\r\n```\r\n\r\n@mwawrzos ",
+    "labels": [
+      "v1.1"
+    ],
+    "state": "closed",
+    "created_at": "2021-04-19T20:29:34+00:00",
+    "closed_at": "2021-10-05T18:12:33+00:00",
+    "assignee": "shangw-nvidia",
+    "assignees": [
+      "shangw-nvidia"
+    ],
+    "comments": 3,
+    "url": "https://github.com/mlcommons/logging/issues/98"
+  },
+  {
+    "number": 91,
+    "title": "Validate number of logging entries",
+    "body": "The MLPerf v7.0 logging was described by a [MLPerf Training Logging Spec v0.7](https://docs.google.com/document/d/1oq3-FNcBtm1vbWi2UvQpqwWMITnjJW5P34ePYz1Z4Ck/edit#) document, which includes a definition of the number of expected logs.\r\n\r\nThe committee decided to drop support for this document, and the checkers should be the only source of logging rules.\r\nWith this decision, we lost the definition of required logs, and submitters don't know, what is expected.\r\n\r\nI propose to update verifiers to add support for log entries count validation. This test should be a part of the tool, that has knowledge about a number of nodes/accelerators in the submission. The package checker may be the right choice.",
+    "text": "Validate number of logging entries The MLPerf v7.0 logging was described by a [MLPerf Training Logging Spec v0.7](https://docs.google.com/document/d/1oq3-FNcBtm1vbWi2UvQpqwWMITnjJW5P34ePYz1Z4Ck/edit#) document, which includes a definition of the number of expected logs.\r\n\r\nThe committee decided to drop support for this document, and the checkers should be the only source of logging rules.\r\nWith this decision, we lost the definition of required logs, and submitters don't know, what is expected.\r\n\r\nI propose to update verifiers to add support for log entries count validation. This test should be a part of the tool, that has knowledge about a number of nodes/accelerators in the submission. The package checker may be the right choice.",
+    "labels": [],
+    "state": "open",
+    "created_at": "2021-03-22T12:43:00+00:00",
+    "closed_at": null,
+    "assignee": null,
+    "assignees": [],
+    "comments": 1,
+    "url": "https://github.com/mlcommons/logging/issues/91"
+  },
+  {
+    "number": 90,
+    "title": "Implementation proposal for RCPs",
+    "body": "Here is a doc:\r\n\r\nhttps://docs.google.com/document/d/1w-3sAnfH5mO0jfpPv-Dv9WeO8DsBIDTH7VPaE2P4u_Q/edit?resourcekey=0-qqQ_-JT5cNtkLT9EH0jNEw",
+    "text": "Implementation proposal for RCPs Here is a doc:\r\n\r\nhttps://docs.google.com/document/d/1w-3sAnfH5mO0jfpPv-Dv9WeO8DsBIDTH7VPaE2P4u_Q/edit?resourcekey=0-qqQ_-JT5cNtkLT9EH0jNEw",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2021-03-15T17:51:51+00:00",
+    "closed_at": "2021-07-27T17:58:13+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 0,
+    "url": "https://github.com/mlcommons/logging/issues/90"
+  },
+  {
+    "number": 89,
+    "title": "system_description_checker is not called in package_checker",
+    "body": "It would simplify submitters verifying their work, reduce potential oversights.",
+    "text": "system_description_checker is not called in package_checker It would simplify submitters verifying their work, reduce potential oversights.",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2021-03-10T22:47:10+00:00",
+    "closed_at": "2021-04-27T17:49:19+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 1,
+    "url": "https://github.com/mlcommons/logging/issues/89"
+  },
+  {
+    "number": 88,
+    "title": "Outdated checkers",
+    "body": "[package_checker](https://github.com/mlcommons/logging/tree/master/mlperf_logging/package_checker) and [system_desc_checker](https://github.com/mlcommons/logging/tree/master/mlperf_logging/system_desc_checker) don't support 1.0.0 ruleset.",
+    "text": "Outdated checkers [package_checker](https://github.com/mlcommons/logging/tree/master/mlperf_logging/package_checker) and [system_desc_checker](https://github.com/mlcommons/logging/tree/master/mlperf_logging/system_desc_checker) don't support 1.0.0 ruleset.",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2021-03-10T20:29:23+00:00",
+    "closed_at": "2021-07-27T17:58:35+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 0,
+    "url": "https://github.com/mlcommons/logging/issues/88"
+  },
+  {
+    "number": 85,
+    "title": "Seed verification",
+    "body": "Submitters are allowed to not log seed used for RNG (Random Number Generator) if RNGs are seeded with default methods (for example, initialized with `seed=None`).\r\n\r\nWe propose that the package verifier validates that.\r\n1. If seeds are logged, the submission should be rejected if the same seed occurs more than once.\r\n2. If seeds are not logged, the verifier should raise a warning if the submission contains a source file with an occurrence of a `seed` word.\r\n3. In other cases, seed check passes.",
+    "text": "Seed verification Submitters are allowed to not log seed used for RNG (Random Number Generator) if RNGs are seeded with default methods (for example, initialized with `seed=None`).\r\n\r\nWe propose that the package verifier validates that.\r\n1. If seeds are logged, the submission should be rejected if the same seed occurs more than once.\r\n2. If seeds are not logged, the verifier should raise a warning if the submission contains a source file with an occurrence of a `seed` word.\r\n3. In other cases, seed check passes.",
+    "labels": [
+      "training"
+    ],
+    "state": "closed",
+    "created_at": "2021-02-16T10:22:10+00:00",
+    "closed_at": "2021-07-27T17:59:22+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 0,
+    "url": "https://github.com/mlcommons/logging/issues/85"
+  },
+  {
+    "number": 80,
+    "title": "Add info about initialization method in logging",
+    "body": "",
+    "text": "Add info about initialization method in logging ",
+    "labels": [
+      "training",
+      "v1.1"
+    ],
+    "state": "open",
+    "created_at": "2021-01-09T03:36:47+00:00",
+    "closed_at": null,
+    "assignee": "mwawrzos",
+    "assignees": [
+      "mwawrzos"
+    ],
+    "comments": 3,
+    "url": "https://github.com/mlcommons/logging/issues/80"
+  },
+  {
+    "number": 79,
+    "title": "Compliance checker: epoch number for evaluations should be validated against reference schedule",
+    "body": "",
+    "text": "Compliance checker: epoch number for evaluations should be validated against reference schedule ",
+    "labels": [
+      "training",
+      "v1.1"
+    ],
+    "state": "open",
+    "created_at": "2021-01-09T03:35:52+00:00",
+    "closed_at": null,
+    "assignee": "shangw-nvidia",
+    "assignees": [
+      "shangw-nvidia"
+    ],
+    "comments": 3,
+    "url": "https://github.com/mlcommons/logging/issues/79"
+  },
+  {
+    "number": 78,
+    "title": "Add info about gradient accumulation in logging",
+    "body": "",
+    "text": "Add info about gradient accumulation in logging ",
+    "labels": [
+      "training"
+    ],
+    "state": "closed",
+    "created_at": "2021-01-09T03:34:04+00:00",
+    "closed_at": "2021-08-03T17:48:07+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 2,
+    "url": "https://github.com/mlcommons/logging/issues/78"
+  },
+  {
+    "number": 77,
+    "title": "Include preprocessing script as part of the submission",
+    "body": "",
+    "text": "Include preprocessing script as part of the submission ",
+    "labels": [
+      "training"
+    ],
+    "state": "open",
+    "created_at": "2021-01-09T03:33:29+00:00",
+    "closed_at": null,
+    "assignee": null,
+    "assignees": [],
+    "comments": 0,
+    "url": "https://github.com/mlcommons/logging/issues/77"
+  },
+  {
+    "number": 76,
+    "title": "Pretrained model checkpoint validation",
+    "body": "If a pretrained model is used, have a list of approved checkpoints and make sure the submission uses the approved checkpoints.",
+    "text": "Pretrained model checkpoint validation If a pretrained model is used, have a list of approved checkpoints and make sure the submission uses the approved checkpoints.",
+    "labels": [
+      "training"
+    ],
+    "state": "open",
+    "created_at": "2021-01-09T03:32:42+00:00",
+    "closed_at": null,
+    "assignee": null,
+    "assignees": [],
+    "comments": 1,
+    "url": "https://github.com/mlcommons/logging/issues/76"
+  },
+  {
+    "number": 75,
+    "title": "Enable dataset validation",
+    "body": "potentially using md5 sums",
+    "text": "Enable dataset validation potentially using md5 sums",
+    "labels": [
+      "training"
+    ],
+    "state": "open",
+    "created_at": "2021-01-09T03:30:50+00:00",
+    "closed_at": null,
+    "assignee": null,
+    "assignees": [],
+    "comments": 0,
+    "url": "https://github.com/mlcommons/logging/issues/75"
+  },
+  {
+    "number": 74,
+    "title": "Compliance checker should check if the log shows correct line numbers",
+    "body": "",
+    "text": "Compliance checker should check if the log shows correct line numbers ",
+    "labels": [
+      "training",
+      "v1.1"
+    ],
+    "state": "open",
+    "created_at": "2021-01-09T03:29:26+00:00",
+    "closed_at": null,
+    "assignee": "shangw-nvidia",
+    "assignees": [
+      "shangw-nvidia"
+    ],
+    "comments": 1,
+    "url": "https://github.com/mlcommons/logging/issues/74"
+  },
+  {
+    "number": 72,
+    "title": "Create a github actions for publishing to pypa",
+    "body": "Mlcube project uses a github actions for publishing to pypa\r\nCopy the code here to automate the release.\r\nhttps://github.com/mlcommons/mlcube/blob/master/.github/workflows/python-publish.yml",
+    "text": "Create a github actions for publishing to pypa Mlcube project uses a github actions for publishing to pypa\r\nCopy the code here to automate the release.\r\nhttps://github.com/mlcommons/mlcube/blob/master/.github/workflows/python-publish.yml",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2020-12-07T19:38:47+00:00",
+    "closed_at": "2024-07-03T19:54:38+00:00",
+    "assignee": "sub-mod",
+    "assignees": [
+      "sub-mod"
+    ],
+    "comments": 0,
+    "url": "https://github.com/mlcommons/logging/issues/72"
+  },
+  {
+    "number": 65,
+    "title": " fatal errors  in result_summarizer if all reult logs failed mlp_compliance check",
+    "body": "\r\nAn error will happen at line 154 of result_summarizer.py when len(scores) ==0\r\nsum_of_scores -= min(scores)\r\n\r\nA similar error wii happen when len(scores)=1, and is droped by line 160. In this case, count =0 and an erroe will happen at line 162:\r\n return sum_of_scores * 1.0 / count\r\n\r\nA suggested replacment is ：\r\n\r\nif len(scores)>1 :\r\n        # Subtract off the min\r\n        sum_of_scores -= min(scores)\r\n        count -= 1\r\n    \r\n        # Subtract off the max, only if the max was not already dropped\r\n        if dropped_scores == 0:\r\n          sum_of_scores -= max(scores)\r\n          count -= 1    \r\n        return sum_of_scores * 1.0 / count\r\n    elif len(scores) == 1:\r\n        return sum_of_scores\r\n    else:\r\n        return -1 # no result",
+    "text": " fatal errors  in result_summarizer if all reult logs failed mlp_compliance check \r\nAn error will happen at line 154 of result_summarizer.py when len(scores) ==0\r\nsum_of_scores -= min(scores)\r\n\r\nA similar error wii happen when len(scores)=1, and is droped by line 160. In this case, count =0 and an erroe will happen at line 162:\r\n return sum_of_scores * 1.0 / count\r\n\r\nA suggested replacment is ：\r\n\r\nif len(scores)>1 :\r\n        # Subtract off the min\r\n        sum_of_scores -= min(scores)\r\n        count -= 1\r\n    \r\n        # Subtract off the max, only if the max was not already dropped\r\n        if dropped_scores == 0:\r\n          sum_of_scores -= max(scores)\r\n          count -= 1    \r\n        return sum_of_scores * 1.0 / count\r\n    elif len(scores) == 1:\r\n        return sum_of_scores\r\n    else:\r\n        return -1 # no result",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2020-08-04T08:27:03+00:00",
+    "closed_at": "2024-07-03T19:54:16+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 0,
+    "url": "https://github.com/mlcommons/logging/issues/65"
+  },
+  {
+    "number": 61,
+    "title": "package import problem",
+    "body": "The current import code:\r\n`from ..compliance_checker import mlp_compliance`\r\n\r\nIf we don't install the package and execute the python scripts directly, there will be an import error.\r\n\r\nI think we shoud import like this:\r\n```\r\nsys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), \"../compliance_checker\"))\r\nimport mlp_compliance\r\n```\r\n",
+    "text": "package import problem The current import code:\r\n`from ..compliance_checker import mlp_compliance`\r\n\r\nIf we don't install the package and execute the python scripts directly, there will be an import error.\r\n\r\nI think we shoud import like this:\r\n```\r\nsys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), \"../compliance_checker\"))\r\nimport mlp_compliance\r\n```\r\n",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2020-06-25T03:49:33+00:00",
+    "closed_at": "2024-07-03T19:52:38+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 1,
+    "url": "https://github.com/mlcommons/logging/issues/61"
+  },
+  {
+    "number": 60,
+    "title": "Wrong string in mlperf_logging/system_desc_checker/system_desc_checker.py",
+    "body": "mlperf_logging/system_desc_checker/system_desc_checker.py\r\nIt should be division, not divison.\r\n\r\n![image](https://user-images.githubusercontent.com/56216438/85644679-365dfe00-b6ca-11ea-8ef5-49abd4454e84.png)",
+    "text": "Wrong string in mlperf_logging/system_desc_checker/system_desc_checker.py mlperf_logging/system_desc_checker/system_desc_checker.py\r\nIt should be division, not divison.\r\n\r\n![image](https://user-images.githubusercontent.com/56216438/85644679-365dfe00-b6ca-11ea-8ef5-49abd4454e84.png)",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2020-06-25T01:58:00+00:00",
+    "closed_at": "2020-08-07T01:27:49+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 0,
+    "url": "https://github.com/mlcommons/logging/issues/60"
+  },
+  {
+    "number": 54,
+    "title": "[Training+Inference] Common lib for common logging format",
+    "body": "",
+    "text": "[Training+Inference] Common lib for common logging format ",
+    "labels": [
+      "training+inference"
+    ],
+    "state": "open",
+    "created_at": "2020-06-18T08:26:01+00:00",
+    "closed_at": null,
+    "assignee": null,
+    "assignees": [],
+    "comments": 0,
+    "url": "https://github.com/mlcommons/logging/issues/54"
+  },
+  {
+    "number": 53,
+    "title": "[Training+Inference] Spec of common format",
+    "body": "",
+    "text": "[Training+Inference] Spec of common format ",
+    "labels": [
+      "training+inference"
+    ],
+    "state": "open",
+    "created_at": "2020-06-18T08:25:08+00:00",
+    "closed_at": null,
+    "assignee": null,
+    "assignees": [],
+    "comments": 0,
+    "url": "https://github.com/mlcommons/logging/issues/53"
+  },
+  {
+    "number": 52,
+    "title": "[Training+Inference] Package checker",
+    "body": "",
+    "text": "[Training+Inference] Package checker ",
+    "labels": [
+      "training+inference"
+    ],
+    "state": "open",
+    "created_at": "2020-06-18T08:24:28+00:00",
+    "closed_at": null,
+    "assignee": null,
+    "assignees": [],
+    "comments": 0,
+    "url": "https://github.com/mlcommons/logging/issues/52"
+  },
+  {
+    "number": 51,
+    "title": "[Training] File level checker",
+    "body": "* hyperparams\r\n* sys description",
+    "text": "[Training] File level checker * hyperparams\r\n* sys description",
+    "labels": [
+      "training"
+    ],
+    "state": "open",
+    "created_at": "2020-06-18T08:23:44+00:00",
+    "closed_at": null,
+    "assignee": null,
+    "assignees": [],
+    "comments": 0,
+    "url": "https://github.com/mlcommons/logging/issues/51"
+  },
+  {
+    "number": 50,
+    "title": "[Inference] Logging performance",
+    "body": "",
+    "text": "[Inference] Logging performance ",
+    "labels": [
+      "inference"
+    ],
+    "state": "open",
+    "created_at": "2020-06-18T08:22:49+00:00",
+    "closed_at": null,
+    "assignee": null,
+    "assignees": [],
+    "comments": 0,
+    "url": "https://github.com/mlcommons/logging/issues/50"
+  },
+  {
+    "number": 49,
+    "title": "[Inference] Utility checkers",
+    "body": "",
+    "text": "[Inference] Utility checkers ",
+    "labels": [
+      "inference"
+    ],
+    "state": "open",
+    "created_at": "2020-06-18T08:22:17+00:00",
+    "closed_at": null,
+    "assignee": null,
+    "assignees": [],
+    "comments": 0,
+    "url": "https://github.com/mlcommons/logging/issues/49"
+  },
+  {
+    "number": 48,
+    "title": "[Inference] Change logging format to match training",
+    "body": "",
+    "text": "[Inference] Change logging format to match training ",
+    "labels": [
+      "inference"
+    ],
+    "state": "open",
+    "created_at": "2020-06-18T08:21:41+00:00",
+    "closed_at": null,
+    "assignee": null,
+    "assignees": [],
+    "comments": 0,
+    "url": "https://github.com/mlcommons/logging/issues/48"
+  },
+  {
+    "number": 47,
+    "title": "[Inference] Fuse logs to 1 file",
+    "body": "",
+    "text": "[Inference] Fuse logs to 1 file ",
+    "labels": [
+      "inference"
+    ],
+    "state": "open",
+    "created_at": "2020-06-18T08:20:47+00:00",
+    "closed_at": null,
+    "assignee": null,
+    "assignees": [],
+    "comments": 0,
+    "url": "https://github.com/mlcommons/logging/issues/47"
+  },
+  {
+    "number": 40,
+    "title": "Release Candidate 2 version of the logging library",
+    "body": "@xyhuang what do you think about tagging this commit https://github.com/mlperf/logging/commit/4b5b4ef52fbe8b17a9e06374d884811e2264e810\r\nas 0.7.0-rc2?",
+    "text": "Release Candidate 2 version of the logging library @xyhuang what do you think about tagging this commit https://github.com/mlperf/logging/commit/4b5b4ef52fbe8b17a9e06374d884811e2264e810\r\nas 0.7.0-rc2?",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2020-06-12T16:55:09+00:00",
+    "closed_at": "2020-06-13T01:11:20+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 2,
+    "url": "https://github.com/mlcommons/logging/issues/40"
+  },
+  {
+    "number": 29,
+    "title": "Minigo Logging",
+    "body": "This is a port of Training Policies issue #213, which may be obsolete.\r\n===\r\n\r\nSWG Notes:\r\n\r\nIt looks like there may be some differences or confusion in the minigo logging standard. We believe the review process should be accommodating and understanding of differences in minigo logging. For v0.7 we can revisit this.",
+    "text": "Minigo Logging This is a port of Training Policies issue #213, which may be obsolete.\r\n===\r\n\r\nSWG Notes:\r\n\r\nIt looks like there may be some differences or confusion in the minigo logging standard. We believe the review process should be accommodating and understanding of differences in minigo logging. For v0.7 we can revisit this.",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2020-05-30T00:24:16+00:00",
+    "closed_at": "2024-07-03T19:50:13+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 0,
+    "url": "https://github.com/mlcommons/logging/issues/29"
+  },
+  {
+    "number": 28,
+    "title": "Init time handling",
+    "body": "Moving Training Policies issue #212 here, not sure if this is now obsolete.\r\n\r\nSWG Notes:\r\n\r\nTo compute init time, we will subtract the init_stop and the minimum (earliest) init start. We always have exactly one init stop.\r\n\r\n",
+    "text": "Init time handling Moving Training Policies issue #212 here, not sure if this is now obsolete.\r\n\r\nSWG Notes:\r\n\r\nTo compute init time, we will subtract the init_stop and the minimum (earliest) init start. We always have exactly one init stop.\r\n\r\n",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2020-05-30T00:21:25+00:00",
+    "closed_at": "2024-07-03T19:50:25+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 0,
+    "url": "https://github.com/mlcommons/logging/issues/28"
+  },
+  {
+    "number": 21,
+    "title": "Please add release tags",
+    "body": "Having some version on which we can hook benchmark implementations would be very useful and it is more readable, than referring to a commit.",
+    "text": "Please add release tags Having some version on which we can hook benchmark implementations would be very useful and it is more readable, than referring to a commit.",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2020-05-22T10:22:14+00:00",
+    "closed_at": "2020-05-23T01:12:38+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 1,
+    "url": "https://github.com/mlcommons/logging/issues/21"
+  },
+  {
+    "number": 17,
+    "title": "MaskRCNN",
+    "body": "It looks like constants.py missed several const variables. I believe I need to add below:\r\n    mllogger.event(key=mllog_const.**MIN_IMAGE_SIZE**, value=cfg.INPUT.MIN_SIZE_TRAIN)\r\n    mllogger.event(key=mllog_const.**MAX_IMAGE_SIZE**, value=cfg.INPUT.MAX_SIZE_TRAIN)\r\n    mllogger.event(key=mllog_const.EVAL_ACCURACY, value=uncased_score,\r\n          metadata={mllog_const.**BBOX**: bbox_map, mllog_const.**SEGM**: segm_map})",
+    "text": "MaskRCNN It looks like constants.py missed several const variables. I believe I need to add below:\r\n    mllogger.event(key=mllog_const.**MIN_IMAGE_SIZE**, value=cfg.INPUT.MIN_SIZE_TRAIN)\r\n    mllogger.event(key=mllog_const.**MAX_IMAGE_SIZE**, value=cfg.INPUT.MAX_SIZE_TRAIN)\r\n    mllogger.event(key=mllog_const.EVAL_ACCURACY, value=uncased_score,\r\n          metadata={mllog_const.**BBOX**: bbox_map, mllog_const.**SEGM**: segm_map})",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2020-05-14T00:57:22+00:00",
+    "closed_at": "2020-06-11T18:05:23+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 2,
+    "url": "https://github.com/mlcommons/logging/issues/17"
+  },
+  {
+    "number": 14,
+    "title": "compliance checker: relax \"exactly once\" rules for some keys",
+    "body": "For many logging keys e.g. hyper-parameter keys the \"exactly once\" rule might be too strict. Depending on the location the information is logged, the corresponding logs might be triggered more than once.\r\nOne suggestion to relax this rule is that we allow \"at least once\" of those keys to be logged, we can have a warning for \"more than once but same value\" cases and an error for \"more than once and different values\" cases.",
+    "text": "compliance checker: relax \"exactly once\" rules for some keys For many logging keys e.g. hyper-parameter keys the \"exactly once\" rule might be too strict. Depending on the location the information is logged, the corresponding logs might be triggered more than once.\r\nOne suggestion to relax this rule is that we allow \"at least once\" of those keys to be logged, we can have a warning for \"more than once but same value\" cases and an error for \"more than once and different values\" cases.",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2020-04-20T10:05:27+00:00",
+    "closed_at": "2020-04-23T18:50:07+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 0,
+    "url": "https://github.com/mlcommons/logging/issues/14"
+  },
+  {
+    "number": 13,
+    "title": "compliance checker: change training_samples/evaluation_samples to train_samples/eval_samples",
+    "body": "the logging rules currently use \"train_*\", \"eval_*\" pattern for most keys, hence suggest to change the new keys \"training_samples\", \"evaluation_samples\" to follow the same pattern, i.e. \"train_samples\", \"eval_samples\".",
+    "text": "compliance checker: change training_samples/evaluation_samples to train_samples/eval_samples the logging rules currently use \"train_*\", \"eval_*\" pattern for most keys, hence suggest to change the new keys \"training_samples\", \"evaluation_samples\" to follow the same pattern, i.e. \"train_samples\", \"eval_samples\".",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2020-04-20T10:01:09+00:00",
+    "closed_at": "2020-04-23T18:50:07+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 0,
+    "url": "https://github.com/mlcommons/logging/issues/13"
+  },
+  {
+    "number": 12,
+    "title": "compliance checker: only one of epoch_start/stop and block_start/stop is required",
+    "body": "right now the compliance checker requires that both epoch_start/stop and block_start/stop are present, however we can allow either one of them to be optional (as long as the other exists) according to logging rule.",
+    "text": "compliance checker: only one of epoch_start/stop and block_start/stop is required right now the compliance checker requires that both epoch_start/stop and block_start/stop are present, however we can allow either one of them to be optional (as long as the other exists) according to logging rule.",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2020-04-20T09:57:22+00:00",
+    "closed_at": "2020-04-23T18:50:06+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 0,
+    "url": "https://github.com/mlcommons/logging/issues/12"
+  },
+  {
+    "number": 7,
+    "title": "Logging library casts bool to float",
+    "body": "Some values are required to have a boolean type (for example [cache_clear](https://docs.google.com/document/d/1u15ouRbvd2xZkMEHNtmtg-yGzw0Zs6KVxQG_5WjTz7o/edit#heading=h.nuhlgaeg1ncx)).\r\n\r\nLogging library casts everything possible to float:\r\nhttps://github.com/mlperf/training/blob/8ca84826610f0becce960b80b2ad5cce8ddd66d8/compliance/mllog/mllog.py#L103\r\n\r\nLogging spec and lib should be aligned.",
+    "text": "Logging library casts bool to float Some values are required to have a boolean type (for example [cache_clear](https://docs.google.com/document/d/1u15ouRbvd2xZkMEHNtmtg-yGzw0Zs6KVxQG_5WjTz7o/edit#heading=h.nuhlgaeg1ncx)).\r\n\r\nLogging library casts everything possible to float:\r\nhttps://github.com/mlperf/training/blob/8ca84826610f0becce960b80b2ad5cce8ddd66d8/compliance/mllog/mllog.py#L103\r\n\r\nLogging spec and lib should be aligned.",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2020-04-03T16:57:37+00:00",
+    "closed_at": "2020-04-23T18:50:21+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 0,
+    "url": "https://github.com/mlcommons/logging/issues/7"
+  },
+  {
+    "number": 5,
+    "title": "Calculating throughput from log",
+    "body": "Throughput information is useful for submitters, we need to support that in mlperf logs.\r\nThis can be implemented in log checker where throughput can be calculated from training samples and training time.",
+    "text": "Calculating throughput from log Throughput information is useful for submitters, we need to support that in mlperf logs.\r\nThis can be implemented in log checker where throughput can be calculated from training samples and training time.",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2020-02-24T20:42:03+00:00",
+    "closed_at": "2020-06-11T18:05:55+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 2,
+    "url": "https://github.com/mlcommons/logging/issues/5"
+  },
+  {
+    "number": 4,
+    "title": "Compliance log checker",
+    "body": "Check whether the logs printed in a benchmark experiment comply with the logging spec requirements.",
+    "text": "Compliance log checker Check whether the logs printed in a benchmark experiment comply with the logging spec requirements.",
+    "labels": [],
+    "state": "closed",
+    "created_at": "2020-02-24T20:38:30+00:00",
+    "closed_at": "2020-04-23T18:50:05+00:00",
+    "assignee": null,
+    "assignees": [],
+    "comments": 1,
+    "url": "https://github.com/mlcommons/logging/issues/4"
+  }
+]

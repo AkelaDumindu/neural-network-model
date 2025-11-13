@@ -1,0 +1,4002 @@
+[
+  {
+    "sha": "6d5e0d8dc4cc5ddf53211e19f48c5b5e9ee47b18",
+    "message": "Merge branch 'qrvd/fix-merge-conflicts'\n\nFixes #160\nFixes #615",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2025-10-12T10:18:33+00:00",
+    "url": "https://github.com/ranger/ranger/commit/6d5e0d8dc4cc5ddf53211e19f48c5b5e9ee47b18"
+  },
+  {
+    "sha": "6dfda7dd0d5a47ff2b502e3389ef8e920566abc5",
+    "message": "Add qrvd to AUTHORS",
+    "author": "qrvd",
+    "committer": "web-flow",
+    "date": "2025-10-11T16:43:24+00:00",
+    "url": "https://github.com/ranger/ranger/commit/6dfda7dd0d5a47ff2b502e3389ef8e920566abc5"
+  },
+  {
+    "sha": "f5322b8e1802e4ee89fe375eab549f45b2e7f0ce",
+    "message": "rifle: Move process exit handling to hook",
+    "author": "qrvd",
+    "committer": "toonn",
+    "date": "2025-06-27T13:01:10+00:00",
+    "url": "https://github.com/ranger/ranger/commit/f5322b8e1802e4ee89fe375eab549f45b2e7f0ce"
+  },
+  {
+    "sha": "0ad15fd95e566f03dea5f00c8bb5f51adb98e9d6",
+    "message": "fm: Hook into `rifle` instead of passing a ProcessSet",
+    "author": "qrvd",
+    "committer": "toonn",
+    "date": "2025-06-27T11:53:03+00:00",
+    "url": "https://github.com/ranger/ranger/commit/0ad15fd95e566f03dea5f00c8bb5f51adb98e9d6"
+  },
+  {
+    "sha": "04608eafe9fe98e3b807636446bc9e99fe30694e",
+    "message": "Check for live subprocesses in `fm_owns_terminal_mode()`",
+    "author": "qrvd",
+    "committer": "toonn",
+    "date": "2025-06-25T17:05:47+00:00",
+    "url": "https://github.com/ranger/ranger/commit/04608eafe9fe98e3b807636446bc9e99fe30694e"
+  },
+  {
+    "sha": "5eacfc326c6f66d210dc16e3f3b2d2baf673970e",
+    "message": "posix_signals: Simplify delay_signal documentation",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2025-06-25T14:37:07+00:00",
+    "url": "https://github.com/ranger/ranger/commit/5eacfc326c6f66d210dc16e3f3b2d2baf673970e"
+  },
+  {
+    "sha": "aeb502558f574be742ec56e1862bcf7b85448be0",
+    "message": "rename `pysignals` to `posix_signals`",
+    "author": "qrvd",
+    "committer": "toonn",
+    "date": "2025-06-17T18:46:30+00:00",
+    "url": "https://github.com/ranger/ranger/commit/aeb502558f574be742ec56e1862bcf7b85448be0"
+  },
+  {
+    "sha": "a6993ed1af4be5cf321321a4b87cd41829323fc9",
+    "message": "move `_delay_process_signals` to `pysignals`",
+    "author": "qrvd",
+    "committer": "toonn",
+    "date": "2025-06-17T18:25:33+00:00",
+    "url": "https://github.com/ranger/ranger/commit/a6993ed1af4be5cf321321a4b87cd41829323fc9"
+  },
+  {
+    "sha": "56d8edfd53e64bb66349fe5eff6b2265bb20f64c",
+    "message": "pysignals: Clarify documentation for `call_signal_handler`",
+    "author": "qrvd",
+    "committer": "toonn",
+    "date": "2025-06-17T18:25:22+00:00",
+    "url": "https://github.com/ranger/ranger/commit/56d8edfd53e64bb66349fe5eff6b2265bb20f64c"
+  },
+  {
+    "sha": "900f83205a21f726e2d259e05ce13e24b40a4bc1",
+    "message": "Revert to original design of `delay_process_signals`\n\nSignals such as `SIGTSTP` and `SIGCONT` may be raised by the user at\nany time, including while the function is doing its bookkeeping. And\nsuch signals are handled by both Ranger and its subprocesses. Depending\non the timing of the signals, Ranger may end up suspended while its\nsubprocesses are not, or vice versa. Because we can't control the timing\nof the signals or make sure our subprocesses are suspended only when we\nare, `_delay_process_signals` is inherently racy.\n\nThe previous fix (commit 1220a61cf4f769f32532b44ce3268914da7c9310)\nalso didn't truly address the underlying problem, so we lose little by\nreverting to the original simpler version.",
+    "author": "qrvd",
+    "committer": "toonn",
+    "date": "2025-06-15T21:06:09+00:00",
+    "url": "https://github.com/ranger/ranger/commit/900f83205a21f726e2d259e05ce13e24b40a4bc1"
+  },
+  {
+    "sha": "dc91bbf8c47698e446d0a0c2f897c37c1de85532",
+    "message": "disable `SIGCONT` signal",
+    "author": "qrvd",
+    "committer": "toonn",
+    "date": "2025-06-15T18:09:46+00:00",
+    "url": "https://github.com/ranger/ranger/commit/dc91bbf8c47698e446d0a0c2f897c37c1de85532"
+  },
+  {
+    "sha": "49f43679e9bbe99a387970047d0e4cd07347dc94",
+    "message": "runner: Require boolean value rather than identity",
+    "author": "qrvd",
+    "committer": "toonn",
+    "date": "2025-06-15T15:49:47+00:00",
+    "url": "https://github.com/ranger/ranger/commit/49f43679e9bbe99a387970047d0e4cd07347dc94"
+  },
+  {
+    "sha": "ff502caed1ae13b830a7145436ab5ef7eba4eed9",
+    "message": "pysignals: Move signal functions from `fm`",
+    "author": "qrvd",
+    "committer": "toonn",
+    "date": "2025-06-15T15:43:46+00:00",
+    "url": "https://github.com/ranger/ranger/commit/ff502caed1ae13b830a7145436ab5ef7eba4eed9"
+  },
+  {
+    "sha": "fb2a53f51b891b33cd749536b1938bfad20c1e0d",
+    "message": "`rifle`: fallback to `Popen` if `self.zombies` is `None`",
+    "author": "qrvd",
+    "committer": "toonn",
+    "date": "2025-06-15T15:31:45+00:00",
+    "url": "https://github.com/ranger/ranger/commit/fb2a53f51b891b33cd749536b1938bfad20c1e0d"
+  },
+  {
+    "sha": "63dba24955eb0c7cef4c0b9706d7dccfff425690",
+    "message": "simplify `fm_owns_terminal_mode`",
+    "author": "qrvd",
+    "committer": "toonn",
+    "date": "2025-06-15T14:17:15+00:00",
+    "url": "https://github.com/ranger/ranger/commit/63dba24955eb0c7cef4c0b9706d7dccfff425690"
+  },
+  {
+    "sha": "f2922da5418d7e31be11f929c9f612da568c1ea0",
+    "message": "add `ProcessSet.spawn()` to safely spawn processes for commands",
+    "author": "qrvd",
+    "committer": "toonn",
+    "date": "2025-06-15T14:07:35+00:00",
+    "url": "https://github.com/ranger/ranger/commit/f2922da5418d7e31be11f929c9f612da568c1ea0"
+  },
+  {
+    "sha": "d9c75206d1d2f1591b86d06a7e9bd310c1b2297e",
+    "message": "don't raise a pending `SIGTSTP` if we later received `SIGCONT`\n\nIn this particular situation, Ranger is suspended when it shouldn't be:\n\n```python\n with fm.delay_sigtstp(True):\n     process = Popen(...)\n     # (1) user hits Ctrl-Z, putting `process` to sleep.\n     # (2) user wakes the process `process` by somehow sending it a SIGCONT signal\n # (3) we exit the block, whereupon Ranger triggers the delayed SIGTSTP signal,\n #     putting Ranger to sleep although the process remains awake\n # (4) the user ends the process, leaving the user at a suspended terminal\n #     rather than in Ranger.\n```\n\nWe can solve this problem by also handling `SIGCONT`. If `SIGTSTP` is\nraised while the block is executing, we will raise `SIGTSTP` after the\nblock, unless there was also a later `SIGCONT` signal raised.",
+    "author": "qrvd",
+    "committer": "toonn",
+    "date": "2025-06-14T15:40:15+00:00",
+    "url": "https://github.com/ranger/ranger/commit/d9c75206d1d2f1591b86d06a7e9bd310c1b2297e"
+  },
+  {
+    "sha": "5ccc90d0d3dfead667d7d5a09a8d4480554f2345",
+    "message": "rifle: Fix `SIGTSTP` race condition",
+    "author": "qrvd",
+    "committer": "toonn",
+    "date": "2025-06-14T15:06:16+00:00",
+    "url": "https://github.com/ranger/ranger/commit/5ccc90d0d3dfead667d7d5a09a8d4480554f2345"
+  },
+  {
+    "sha": "c45b0a857fbb57d75b3e58c4709a256ac2eef565",
+    "message": "`runner`: do not handle `SIGTSTP` until the process is in the zombies set\n\nAdding processes to ProcessSet is how Runner avoids causing race\nconditions where both Ranger and a subprocess could concurrently modify\nthe terminal settings on Ctrl-Z. But in the time span between when\na process is spawned and when it is added to the ProcessSet, a race\ncondition is still possible.\n\nTo avoid that, Runner will delay handling of the SIGTSTP signal,\n\"atomically\" spawn the process *and* add it to the ProcessSet, and\nonly after that handle any incoming SIGTSTP signals. This way, only\nthe subprocess can modify the terminal mode while we're inside the\nblock on lines 273-275 in `runner.py`, avoiding the race condition.",
+    "author": "qrvd",
+    "committer": "toonn",
+    "date": "2025-06-14T14:35:16+00:00",
+    "url": "https://github.com/ranger/ranger/commit/c45b0a857fbb57d75b3e58c4709a256ac2eef565"
+  },
+  {
+    "sha": "c46741814f0a60e699fdf11d7c98745a2c72d87b",
+    "message": "Move the ProcessSet to `FM`",
+    "author": "qrvd",
+    "committer": "toonn",
+    "date": "2025-06-14T14:28:31+00:00",
+    "url": "https://github.com/ranger/ranger/commit/c46741814f0a60e699fdf11d7c98745a2c72d87b"
+  },
+  {
+    "sha": "cc4b5fb257112f11577fde69b4aeadcf5771aa3b",
+    "message": "catch KeyError instead of checking for membership",
+    "author": "qrvd",
+    "committer": "toonn",
+    "date": "2025-06-14T09:47:53+00:00",
+    "url": "https://github.com/ranger/ranger/commit/cc4b5fb257112f11577fde69b4aeadcf5771aa3b"
+  },
+  {
+    "sha": "1f132082655b97ed8a84dda8cb77cb52c60969f6",
+    "message": "switch to a genuine set wrapper",
+    "author": "qrvd",
+    "committer": "toonn",
+    "date": "2025-06-07T05:44:12+00:00",
+    "url": "https://github.com/ranger/ranger/commit/1f132082655b97ed8a84dda8cb77cb52c60969f6"
+  },
+  {
+    "sha": "f46187f284d50c60c0f0a0bdbf8892c2c52cbd17",
+    "message": "replace UI process count with a set wrapper",
+    "author": "qrvd",
+    "committer": "toonn",
+    "date": "2025-06-06T09:41:01+00:00",
+    "url": "https://github.com/ranger/ranger/commit/f46187f284d50c60c0f0a0bdbf8892c2c52cbd17"
+  },
+  {
+    "sha": "a9266ed195216773e692ef0391b5e5868cacb394",
+    "message": "add assertion because we assume toggle_ui is false for forked processes\n\nIf toggle_ui were True when we spawn a forked process,\nwe would have to make sure to track them in Runner's ProcessSet\nuntil they exit, exactly like we do with non-forked processes.\nTracking a forked process will require some refactoring because it's not\nas straightforward.\n\nWe have to track all `toggle_ui` processes in the ProcessSet, because `FM` will\ncheck this ProcessSet to know when it's allowed to modify the terminal\nmode. `FM` may only modify the terminal mode when ProcessSet's ui set is\nempty (no UI processes are running).",
+    "author": "qrvd",
+    "committer": "toonn",
+    "date": "2025-06-14T10:41:14+00:00",
+    "url": "https://github.com/ranger/ranger/commit/a9266ed195216773e692ef0391b5e5868cacb394"
+  },
+  {
+    "sha": "2796c8677555e7f1a4ae5f9bc5025bdf3b41ed00",
+    "message": "review (removed unnecessary code)\n\n- `fm`: We don't have to restore any previously installed sigtstp handler\n  since this is the only file where Ranger handles the signal.\n  So use `signal.SIG_DFL` directly instead of `prev_sigtstp_handler`.\n- `runner`: `toggle_ui` is always False in this branch,\n  so remove the redundant checks",
+    "author": "qrvd",
+    "committer": "toonn",
+    "date": "2025-06-06T08:45:35+00:00",
+    "url": "https://github.com/ranger/ranger/commit/2796c8677555e7f1a4ae5f9bc5025bdf3b41ed00"
+  },
+  {
+    "sha": "7b08a958a1a31f4048b4d1c6ddca96793c618047",
+    "message": "handle edge case where initial SIGTSTP handler is None",
+    "author": "qrvd",
+    "committer": "toonn",
+    "date": "2025-06-03T10:33:59+00:00",
+    "url": "https://github.com/ranger/ranger/commit/7b08a958a1a31f4048b4d1c6ddca96793c618047"
+  },
+  {
+    "sha": "bbf5c5fcbbe68cfcd45bd4c6b4b9da00dab351f9",
+    "message": "properly check for callable signal handler",
+    "author": "qrvd",
+    "committer": "toonn",
+    "date": "2025-06-03T10:33:18+00:00",
+    "url": "https://github.com/ranger/ranger/commit/bbf5c5fcbbe68cfcd45bd4c6b4b9da00dab351f9"
+  },
+  {
+    "sha": "ffdaefc1a5acde302a3f44ddf6e22cf6c71d2954",
+    "message": "runner: fix bug in process count",
+    "author": "qrvd",
+    "committer": "toonn",
+    "date": "2025-06-02T19:26:34+00:00",
+    "url": "https://github.com/ranger/ranger/commit/ffdaefc1a5acde302a3f44ddf6e22cf6c71d2954"
+  },
+  {
+    "sha": "7ab282b4c97bcb02220f1b52903973bb983b60e3",
+    "message": "fm: only handle SIGTSTP",
+    "author": "qrvd",
+    "committer": "toonn",
+    "date": "2025-05-30T06:23:28+00:00",
+    "url": "https://github.com/ranger/ranger/commit/7ab282b4c97bcb02220f1b52903973bb983b60e3"
+  },
+  {
+    "sha": "87c752a0ee296bb403537b5a9dfe41def548db7a",
+    "message": "simplify UIProcess code",
+    "author": "qrvd",
+    "committer": "toonn",
+    "date": "2025-05-30T06:08:48+00:00",
+    "url": "https://github.com/ranger/ranger/commit/87c752a0ee296bb403537b5a9dfe41def548db7a"
+  },
+  {
+    "sha": "e06fe4a0c119980a768fef0cd4c5a8d028fe0728",
+    "message": "Popen_forked: wait for the spawned child's pid\n\nWe avoid a bug where an older child exits,\nending the call to `os.wait()` before the\nnewly spawned child exits.",
+    "author": "qrvd",
+    "committer": "toonn",
+    "date": "2025-05-30T02:13:58+00:00",
+    "url": "https://github.com/ranger/ranger/commit/e06fe4a0c119980a768fef0cd4c5a8d028fe0728"
+  },
+  {
+    "sha": "c0e2f50b266309bfa46f02d75b68c93c20ae7960",
+    "message": "runner/fm: switch to process count instead of UUID",
+    "author": "qrvd",
+    "committer": "toonn",
+    "date": "2025-05-20T00:34:00+00:00",
+    "url": "https://github.com/ranger/ranger/commit/c0e2f50b266309bfa46f02d75b68c93c20ae7960"
+  },
+  {
+    "sha": "3fe3236de57188c06314ec5a1c864026305fb646",
+    "message": "runner: fix typo removing the wrong token from the set",
+    "author": "qrvd",
+    "committer": "toonn",
+    "date": "2025-05-19T20:35:52+00:00",
+    "url": "https://github.com/ranger/ranger/commit/3fe3236de57188c06314ec5a1c864026305fb646"
+  },
+  {
+    "sha": "254a3048ea8af8ec7cbca376c68d194184fbe19a",
+    "message": "FM: do not modify terminal mode while Runner runs a UI subprocess\n\nSimilarly to rifle, we have to ensure that FM does not\nmodify the terminal mode in response to SIGTSTP/SIGCONT\nwhile a subprocess is running. This seems to fix the\nUI glitches when CTRL-Z is used after launching a process with \":shell\".",
+    "author": "qrvd",
+    "committer": "toonn",
+    "date": "2025-05-19T05:25:06+00:00",
+    "url": "https://github.com/ranger/ranger/commit/254a3048ea8af8ec7cbca376c68d194184fbe19a"
+  },
+  {
+    "sha": "e93d52829dbe97c5387e4f5d40747ec44db63ba3",
+    "message": "rifle: set \"waiting\" flag before launching subprocess, to avoid race conditions\n\n(and fix merge conflict)",
+    "author": "qrvd",
+    "committer": "toonn",
+    "date": "2025-05-19T05:21:55+00:00",
+    "url": "https://github.com/ranger/ranger/commit/e93d52829dbe97c5387e4f5d40747ec44db63ba3"
+  },
+  {
+    "sha": "54cb8a68186589fe2f5e46e54e13d08fccff276b",
+    "message": "fm: port the signals fix to older Python versions",
+    "author": "qrvd",
+    "committer": "toonn",
+    "date": "2022-10-24T02:10:02+00:00",
+    "url": "https://github.com/ranger/ranger/commit/54cb8a68186589fe2f5e46e54e13d08fccff276b"
+  },
+  {
+    "sha": "ddc937d8c022120507d405b142a56f2c8743d739",
+    "message": "FM: don't modify UI while rifle is running\n\nWhen Rifle is running a child process, such as Vim, and the user presses\nCtrl-Z, both Vim and Ranger receive the signal to suspend. This is\nbecause they are both in the terminal's \"foreground process group\"\naccording to POSIX documentation:\n\n> If the ISIG flag is set, receipt of the [Ctrl-Z] character shall cause a SIGTSTP\n> signal to be sent to all processes in the foreground process group for which\n> the terminal is the controlling terminal ...\nhttps://archive.ph/YSNB3\n\nSince both Vim and Ranger have signal handlers, both of their signal\nhandlers will execute when their group receives a signal. This leads to problems\nwhen it comes to the signals SIGTSTP (suspend) and SIGCONT (resume).\nThe problem is that when Vim and Ranger receives SIGCONT/SIGTSTP,\nthey both try to modify the terminal settings simultaneously, which is a race condition.\nIn some situations the result can be a mixture of both terminal\nsettings, which messes up Vim's UI even while it is still running.\n\nTo avoid this, Ranger should not try to modify the UI while Rifle is\nrunning some other process in the foreground.",
+    "author": "qrvd",
+    "committer": "toonn",
+    "date": "2022-10-24T01:01:36+00:00",
+    "url": "https://github.com/ranger/ranger/commit/ddc937d8c022120507d405b142a56f2c8743d739"
+  },
+  {
+    "sha": "cc0ae484ca6dbb9c9e048fb2b03c953d3cbfa256",
+    "message": "Ensure UI is initialized/suspended when process receives corresponding signals\n\nThis appears to solve the problem without needing to change rifle",
+    "author": "qrvd",
+    "committer": "toonn",
+    "date": "2022-10-24T00:14:48+00:00",
+    "url": "https://github.com/ranger/ranger/commit/cc0ae484ca6dbb9c9e048fb2b03c953d3cbfa256"
+  },
+  {
+    "sha": "25f509550c0e5cb5f0246e8cf437c52444c4798f",
+    "message": "rifle: Finish refactor to contextmanager\n\nNeglected to rename the context manager at the use-site, dropped the\nobject argument left over from the class definition and appeased pylint.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-01-29T19:41:12+00:00",
+    "url": "https://github.com/ranger/ranger/commit/25f509550c0e5cb5f0246e8cf437c52444c4798f"
+  },
+  {
+    "sha": "ed65d9616ff92f78bb828c332d4035136478e63b",
+    "message": "rifle: Switch to contextmanager decorator\n\nFor the sake of consistency since we already use it in img_display.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-01-29T18:27:50+00:00",
+    "url": "https://github.com/ranger/ranger/commit/ed65d9616ff92f78bb828c332d4035136478e63b"
+  },
+  {
+    "sha": "42b9a3a3675e170fa3e05bee1b5664ab926001d1",
+    "message": "rifle: Use a context manager for SIGSTP\n\nBy using a context manager to temporarily replace the signal handler for\nSIGSTP we make sure the signal's still reset if exceptions occur and we\ncan use the nice `with` syntax.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-01-29T18:17:18+00:00",
+    "url": "https://github.com/ranger/ranger/commit/42b9a3a3675e170fa3e05bee1b5664ab926001d1"
+  },
+  {
+    "sha": "a3720bcca6f805fe07f2b47f7df921cb54666d6f",
+    "message": "rifle: use default handler for SIGTSTP while running a command (fixes Ctrl-Z bug)\n\nThe problem can be fixed (at least for using `vim`) by editing\n`ranger/core/ext/rifle.py`. I inserted a little patch to ignore\n`SIGTSTP` while the child process is running. Unsure of why this fixes\nit, I searched for people experiencing a similar bug and found [this\nStackOverflow answer](https://stackoverflow.com/a/31441709) from 2015 (!).\n\n> Saving and restoring the signal handler state as suggested by @lc2817\nwill work—but it is a workaround because it is not elegant. If\ncurses.wrapper were modified to add some state to it, to remember if\nit was called before, and to save/restore the signal-handlers, the\nworkaround would be unnecessary. To make it really portable, initscr\nshould be called on the first use, and refresh on subsequent uses.\n\nApparently it's an over 5-year old bug in Python's curses library that\nhasn't been fixed, which is why this workaround is needed. I'll submit\nthis workaround as a pull request for now, and see if they will fix this\nproblem upstream or not.",
+    "author": "qrvd",
+    "committer": "toonn",
+    "date": "2021-01-28T16:23:09+00:00",
+    "url": "https://github.com/ranger/ranger/commit/a3720bcca6f805fe07f2b47f7df921cb54666d6f"
+  },
+  {
+    "sha": "3f7a3546e59d52e5de5bbb13b9d9968bfaf6b659",
+    "message": "Merge pull request #3109 from toonn/non-ascii-ueberzug\n\nimg_display: Avoid unicode escape sequences for Ueberzug input",
+    "author": "toonn",
+    "committer": "web-flow",
+    "date": "2025-09-10T13:11:40+00:00",
+    "url": "https://github.com/ranger/ranger/commit/3f7a3546e59d52e5de5bbb13b9d9968bfaf6b659"
+  },
+  {
+    "sha": "ba2d70ff329cc674f5dddc22add3cffa3f721b02",
+    "message": "img_display: Avoid unicode escape sequences for Ueberzug input\n\nIn [ueber-devel/ueberzug#26](https://github.com/ueber-devel/ueberzug/pull/26) Ueberzug stopped accepting `\\` escape characters in input file names.\n\nWe should simply pass along the original filename rather than replace\nnon-ASCII characters with `\\uXXXX` escape sequences.\n\nFixes #3077\n\nCo-authored-by: vejkse <5213187+vejkse@users.noreply.github.com>",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2025-06-12T19:30:05+00:00",
+    "url": "https://github.com/ranger/ranger/commit/ba2d70ff329cc674f5dddc22add3cffa3f721b02"
+  },
+  {
+    "sha": "760fb03dccdfaeb2e08f3a7f4f867f913af2d74f",
+    "message": "Merge pull request #3126 from ranger/doc-fixes\n\nDoc fixes",
+    "author": "hut",
+    "committer": "web-flow",
+    "date": "2025-08-03T18:07:23+00:00",
+    "url": "https://github.com/ranger/ranger/commit/760fb03dccdfaeb2e08f3a7f4f867f913af2d74f"
+  },
+  {
+    "sha": "aa2144184e4233e1f17bef81cb978640bae2e775",
+    "message": "man: fix documentation of which license ranger uses exactly",
+    "author": "hut",
+    "committer": "hut",
+    "date": "2024-11-06T20:47:25+00:00",
+    "url": "https://github.com/ranger/ranger/commit/aa2144184e4233e1f17bef81cb978640bae2e775"
+  },
+  {
+    "sha": "67faf46fa5912485de279b9b474ec55f39fc1fbe",
+    "message": "rifle: fixed+clarified usage string",
+    "author": "hut",
+    "committer": "hut",
+    "date": "2025-08-03T17:56:41+00:00",
+    "url": "https://github.com/ranger/ranger/commit/67faf46fa5912485de279b9b474ec55f39fc1fbe"
+  },
+  {
+    "sha": "7e38143eaa91c82bed8f309aa167b1e6f2607576",
+    "message": "Merge branch 'dgshanee/master'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2025-06-04T14:53:44+00:00",
+    "url": "https://github.com/ranger/ranger/commit/7e38143eaa91c82bed8f309aa167b1e6f2607576"
+  },
+  {
+    "sha": "7cd2071cdb4b06c0c344c7a3f91023ef1ddd3c7c",
+    "message": "fixed bug with command info staying\n\nFixes #1774",
+    "author": "dgshanee",
+    "committer": "toonn",
+    "date": "2025-06-02T19:50:30+00:00",
+    "url": "https://github.com/ranger/ranger/commit/7cd2071cdb4b06c0c344c7a3f91023ef1ddd3c7c"
+  },
+  {
+    "sha": "5c6ed53fc473a142b6e39f665e23f3f3bad679f0",
+    "message": "Merge branch 'revert-image-clearing'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2025-06-02T14:22:38+00:00",
+    "url": "https://github.com/ranger/ranger/commit/5c6ed53fc473a142b6e39f665e23f3f3bad679f0"
+  },
+  {
+    "sha": "3b85d6372911d7143041a42b6f2e02466b478903",
+    "message": "Revert \"fixed open_with bugginess\"\n\nThis reverts commit 4031ee1564ab36fed1dfcb1c1e859a1d674ba007.\n\nFixes #3104",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2025-06-02T14:16:20+00:00",
+    "url": "https://github.com/ranger/ranger/commit/3b85d6372911d7143041a42b6f2e02466b478903"
+  },
+  {
+    "sha": "b00f923911090204139c9e19ba42e9d80aa0889f",
+    "message": "Merge branch 'dgshanee/master'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2025-05-23T19:05:09+00:00",
+    "url": "https://github.com/ranger/ranger/commit/b00f923911090204139c9e19ba42e9d80aa0889f"
+  },
+  {
+    "sha": "4031ee1564ab36fed1dfcb1c1e859a1d674ba007",
+    "message": "fixed open_with bugginess",
+    "author": "dgshanee",
+    "committer": "dgshanee",
+    "date": "2025-05-17T03:35:00+00:00",
+    "url": "https://github.com/ranger/ranger/commit/4031ee1564ab36fed1dfcb1c1e859a1d674ba007"
+  },
+  {
+    "sha": "fa812718c586cfc12c1a4b6237877c79f8b4a521",
+    "message": "Merge branch 'njthomas/unnarrow'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2025-05-20T13:58:20+00:00",
+    "url": "https://github.com/ranger/ranger/commit/fa812718c586cfc12c1a4b6237877c79f8b4a521"
+  },
+  {
+    "sha": "bb79b838d4b7a8338a41f753fc402c6e73c97e3f",
+    "message": "commands: Reword comment for brevity and accuracy",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2025-05-20T13:56:15+00:00",
+    "url": "https://github.com/ranger/ranger/commit/bb79b838d4b7a8338a41f753fc402c6e73c97e3f"
+  },
+  {
+    "sha": "5609992ee92225177f6baab937bbe1b39b669ef0",
+    "message": "Merge branch 'pylint'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2025-05-20T13:39:48+00:00",
+    "url": "https://github.com/ranger/ranger/commit/5609992ee92225177f6baab937bbe1b39b669ef0"
+  },
+  {
+    "sha": "d888df93b786460d0114d609d4e0d577ed85fb80",
+    "message": "GHActions: Pass config_files rather than boolean to flake8",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2025-05-20T13:36:01+00:00",
+    "url": "https://github.com/ranger/ranger/commit/d888df93b786460d0114d609d4e0d577ed85fb80"
+  },
+  {
+    "sha": "c15a82a06d332307d5ebddda74061e5edf7f3925",
+    "message": "commands: Disable invalid-name and too-many-lines pylints",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2025-05-20T13:29:27+00:00",
+    "url": "https://github.com/ranger/ranger/commit/c15a82a06d332307d5ebddda74061e5edf7f3925"
+  },
+  {
+    "sha": "adb3b7efb0563dca8ab421ecb561699883637558",
+    "message": "Pylint: Disable invalid-name and too-many-lines for commands.py",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2025-05-20T13:29:27+00:00",
+    "url": "https://github.com/ranger/ranger/commit/adb3b7efb0563dca8ab421ecb561699883637558"
+  },
+  {
+    "sha": "6228f4fee4f1768f97f3211e360ee8ed70293d15",
+    "message": "add :unnarrow to disable :narrow mode\n\n\":unnarrow\" is actually an alias for \":narrow False\".",
+    "author": null,
+    "committer": null,
+    "date": "2025-04-25T08:26:07+00:00",
+    "url": "https://github.com/ranger/ranger/commit/6228f4fee4f1768f97f3211e360ee8ed70293d15"
+  },
+  {
+    "sha": "b31db0f638118c103a35be5a57d1a0f3609838d6",
+    "message": "rifle: Update version",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2025-03-12T15:03:44+00:00",
+    "url": "https://github.com/ranger/ranger/commit/b31db0f638118c103a35be5a57d1a0f3609838d6"
+  },
+  {
+    "sha": "7ad50fadca91646d78a8d6cb3108a29b256df2b8",
+    "message": "Merge branch 'adam8157/7zz'\n\nRegenerate ranger man page.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2025-03-05T11:50:47+00:00",
+    "url": "https://github.com/ranger/ranger/commit/7ad50fadca91646d78a8d6cb3108a29b256df2b8"
+  },
+  {
+    "sha": "a8c2832fdcc8561a973f2362dea31ee190a1fc71",
+    "message": "7-zip now has an official Linux version (7zz)\n\np7zip (`7zr`, `7za`, `7z`) is unmaintained.\n\nref: https://news.ycombinator.com/item?id=31846317",
+    "author": "adam8157",
+    "committer": "toonn",
+    "date": "2025-03-05T07:12:46+00:00",
+    "url": "https://github.com/ranger/ranger/commit/a8c2832fdcc8561a973f2362dea31ee190a1fc71"
+  },
+  {
+    "sha": "900805e356b499fcef5c927e67641d75995a009e",
+    "message": "Merge branch 'prashantrahul141/master'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2025-03-03T13:53:57+00:00",
+    "url": "https://github.com/ranger/ranger/commit/900805e356b499fcef5c927e67641d75995a009e"
+  },
+  {
+    "sha": "d3e51aefce1e8caec7a0c011c8121d55d6307caa",
+    "message": "Merge branch 'LRitzdorf/kitty-images-in-ghostty'\n\nRegenerate ranger man page.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2025-03-03T13:43:28+00:00",
+    "url": "https://github.com/ranger/ranger/commit/d3e51aefce1e8caec7a0c011c8121d55d6307caa"
+  },
+  {
+    "sha": "43a40ec8d34378febf4174df2533b4a551c747f3",
+    "message": "add: support for tilde in bookmarks\n\nwe check if the path starts with `~` if it does then we replace only the\nfirst occurence of `~` with the current home directory.\n\nremove previous implementation\n\nadd original_path property which will store initial path string, and also userexpand given path.\n\nuse original_path instead of path property when saving bookmarks\n\nfix: use `original_path` property only when value is of type FileSystemObject",
+    "author": "prashantrahul141",
+    "committer": "prashantrahul141",
+    "date": "2025-02-11T10:41:45+00:00",
+    "url": "https://github.com/ranger/ranger/commit/43a40ec8d34378febf4174df2533b4a551c747f3"
+  },
+  {
+    "sha": "7c434a084ffb0b457abedcf44d89f0d608d0cbd2",
+    "message": "Merge pull request #3050 from Wolodia-M/master\n\nAdded ability to use environmental variables in preview_script option",
+    "author": "toonn",
+    "committer": "web-flow",
+    "date": "2025-02-27T16:17:29+00:00",
+    "url": "https://github.com/ranger/ranger/commit/7c434a084ffb0b457abedcf44d89f0d608d0cbd2"
+  },
+  {
+    "sha": "14d8d583358b586a7026d5e8c03d33a8d6efdf9b",
+    "message": "Merge branch 'master' into master",
+    "author": "Wolodia-M",
+    "committer": "web-flow",
+    "date": "2025-02-27T07:59:59+00:00",
+    "url": "https://github.com/ranger/ranger/commit/14d8d583358b586a7026d5e8c03d33a8d6efdf9b"
+  },
+  {
+    "sha": "c2b03431a2cf00c84cf81822b1e43bb4e1efe80c",
+    "message": "img_display: address PR feedback\n\nJust some minor formatting changes.",
+    "author": "LRitzdorf",
+    "committer": "LRitzdorf",
+    "date": "2025-02-26T23:29:17+00:00",
+    "url": "https://github.com/ranger/ranger/commit/c2b03431a2cf00c84cf81822b1e43bb4e1efe80c"
+  },
+  {
+    "sha": "3ae570351bbf1cf5e0404e8b4df6e93b30052bf0",
+    "message": "docs: kitty image previews are supported in other terminals now",
+    "author": "LRitzdorf",
+    "committer": "LRitzdorf",
+    "date": "2024-12-28T05:52:29+00:00",
+    "url": "https://github.com/ranger/ranger/commit/3ae570351bbf1cf5e0404e8b4df6e93b30052bf0"
+  },
+  {
+    "sha": "f60045a51d97c81e98eff7bec0af772b36a64600",
+    "message": "img_display: auto-detect support for kitty image previews\n\nThis uses the system described at\n<https://sw.kovidgoyal.net/kitty/graphics-protocol/#querying-support-and-available-transmission-mediums>\nto query the terminal for Kitty image support. This approach is far more\ngeneral, and incurs zero maintenance overhead, versus maintaining an\nallowlist of `$TERM` signatures.",
+    "author": "LRitzdorf",
+    "committer": "LRitzdorf",
+    "date": "2024-12-28T05:20:46+00:00",
+    "url": "https://github.com/ranger/ranger/commit/f60045a51d97c81e98eff7bec0af772b36a64600"
+  },
+  {
+    "sha": "23d1c13846d8508e3a0a5961ba379d8522f16766",
+    "message": "rifle(terminals): support auto-detecting ghostty terminal emulator",
+    "author": "LRitzdorf",
+    "committer": "LRitzdorf",
+    "date": "2024-12-28T05:59:46+00:00",
+    "url": "https://github.com/ranger/ranger/commit/23d1c13846d8508e3a0a5961ba379d8522f16766"
+  },
+  {
+    "sha": "e5b0f4ba11e1e75d6e71efc15f5c8f8d3a7521e2",
+    "message": "Modified order of expantions in peview_script",
+    "author": "Wolodia-M",
+    "committer": "Wolodia-M",
+    "date": "2025-02-20T16:40:28+00:00",
+    "url": "https://github.com/ranger/ranger/commit/e5b0f4ba11e1e75d6e71efc15f5c8f8d3a7521e2"
+  },
+  {
+    "sha": "207a0b123727d061bfb819e3b7813dce3a0105cb",
+    "message": "Merge pull request #3051 from septatrix/patch-1\n\nAdd GNOME papers to document viewers",
+    "author": "toonn",
+    "committer": "web-flow",
+    "date": "2025-02-20T15:48:02+00:00",
+    "url": "https://github.com/ranger/ranger/commit/207a0b123727d061bfb819e3b7813dce3a0105cb"
+  },
+  {
+    "sha": "d5df637afe046fbba8d7e4775387c77c10a24a4c",
+    "message": "Add GNOME papers to document viewers",
+    "author": "septatrix",
+    "committer": "web-flow",
+    "date": "2025-02-05T16:13:31+00:00",
+    "url": "https://github.com/ranger/ranger/commit/d5df637afe046fbba8d7e4775387c77c10a24a4c"
+  },
+  {
+    "sha": "da80230254ed147d54522c6bda9bd4c755d3d6b3",
+    "message": "Added ability to use environmental variables in preview_script option",
+    "author": "Wolodia-M",
+    "committer": "Wolodia-M",
+    "date": "2025-02-04T11:23:35+00:00",
+    "url": "https://github.com/ranger/ranger/commit/da80230254ed147d54522c6bda9bd4c755d3d6b3"
+  },
+  {
+    "sha": "c6465887bf77b9077e48805e2e548c01b54087fd",
+    "message": "Merge pull request #3029 from davidemanini/master\n\nAdd option confirm_on_trash",
+    "author": "toonn",
+    "committer": "web-flow",
+    "date": "2025-01-24T17:57:31+00:00",
+    "url": "https://github.com/ranger/ranger/commit/c6465887bf77b9077e48805e2e548c01b54087fd"
+  },
+  {
+    "sha": "cf504ebf1bf58369d655cd92ba7f945abf926c6f",
+    "message": "Merge pull request #2911 from klevvit/master\n\n#1182: Fix freeze for OS X (wrong signals to subprocesses)\n\nFixes #1182",
+    "author": "toonn",
+    "committer": "web-flow",
+    "date": "2025-01-15T14:18:31+00:00",
+    "url": "https://github.com/ranger/ranger/commit/cf504ebf1bf58369d655cd92ba7f945abf926c6f"
+  },
+  {
+    "sha": "5a3f24058c38210e08e99c43a14f5a193e84a6c4",
+    "message": "Merge branch 'master' into master",
+    "author": "toonn",
+    "committer": "web-flow",
+    "date": "2025-01-15T14:17:45+00:00",
+    "url": "https://github.com/ranger/ranger/commit/5a3f24058c38210e08e99c43a14f5a193e84a6c4"
+  },
+  {
+    "sha": "1e4483ec94ba4fffc2a4ff59a2520c26b42fea42",
+    "message": "Merge pull request #3041 from toonn/positional-args\n\nFix positional argument calls",
+    "author": "toonn",
+    "committer": "web-flow",
+    "date": "2025-01-13T23:04:38+00:00",
+    "url": "https://github.com/ranger/ranger/commit/1e4483ec94ba4fffc2a4ff59a2520c26b42fea42"
+  },
+  {
+    "sha": "db0c1a3da819b94f44f2b1cdc0eac07375066776",
+    "message": "Merge pull request #3043 from toonn/version-stragglers\n\nVersion stragglers",
+    "author": "toonn",
+    "committer": "web-flow",
+    "date": "2025-01-07T20:29:32+00:00",
+    "url": "https://github.com/ranger/ranger/commit/db0c1a3da819b94f44f2b1cdc0eac07375066776"
+  },
+  {
+    "sha": "8c26a68a9d7a83003e372847da6fdd25cb481f11",
+    "message": "doc: Regenerate man pages to have the proper version",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2025-01-07T13:32:40+00:00",
+    "url": "https://github.com/ranger/ranger/commit/8c26a68a9d7a83003e372847da6fdd25cb481f11"
+  },
+  {
+    "sha": "1bea6a0bda997f133171b8fe0500b0eb7ce2d4d6",
+    "message": "Makefile: Update version Grep since adding logo to README",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2025-01-07T13:32:18+00:00",
+    "url": "https://github.com/ranger/ranger/commit/1bea6a0bda997f133171b8fe0500b0eb7ce2d4d6"
+  },
+  {
+    "sha": "31b17a368dda87fc88811f7d2a169a89b045bed8",
+    "message": "ranger/__init__: Caught another unbumped version\n\nThis one's actually fairly important because it's the version Ranger\nactually reports if Git is unavailable.\n\nThe version reported when Git *is* available is still messed up on the\nmaster branch because the release commit that was tagged with v1.9.4 is\nnot part of the master branch : (",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2025-01-07T13:24:36+00:00",
+    "url": "https://github.com/ranger/ranger/commit/31b17a368dda87fc88811f7d2a169a89b045bed8"
+  },
+  {
+    "sha": "5f960154e31f6281a44a4903be28ef9c3055b920",
+    "message": "Merge pull request #3013 from algonell/master\n\nFix typos",
+    "author": "toonn",
+    "committer": "web-flow",
+    "date": "2025-01-07T13:23:27+00:00",
+    "url": "https://github.com/ranger/ranger/commit/5f960154e31f6281a44a4903be28ef9c3055b920"
+  },
+  {
+    "sha": "ec8c5d0a9cb1939802d3a95a661e3eb538282c72",
+    "message": "Merge pull request #3012 from Enzime/add/iina\n\nAdd IINA to rifle.conf",
+    "author": "toonn",
+    "committer": "web-flow",
+    "date": "2025-01-07T13:04:46+00:00",
+    "url": "https://github.com/ranger/ranger/commit/ec8c5d0a9cb1939802d3a95a661e3eb538282c72"
+  },
+  {
+    "sha": "b1d16d0cababf37f823f233740cb700962d68d88",
+    "message": "Merge pull request #3011 from tfed-trom/master\n\nFixed mistooks of nim scripts as a video aNIMations in rifle.conf",
+    "author": "toonn",
+    "committer": "web-flow",
+    "date": "2025-01-05T16:58:39+00:00",
+    "url": "https://github.com/ranger/ranger/commit/b1d16d0cababf37f823f233740cb700962d68d88"
+  },
+  {
+    "sha": "5dfb1cc34211e8e10b38a3f1d1c63bb95ed188ba",
+    "message": "mime.types: Add .nim extension for text/plain\n\nRanger users are more likely to overlap with Nim users than to\nfrequently deal with `video/vnd.nokia.interleaved-multimedia` files so\nwe add an exception.\n\nBinding it to `text/plain` corresponds to what `file(1)` reports. The\n`.nimscript` extension is already mapped to `text/plain`.\n\nFixes #3010",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2025-01-05T16:15:06+00:00",
+    "url": "https://github.com/ranger/ranger/commit/5dfb1cc34211e8e10b38a3f1d1c63bb95ed188ba"
+  },
+  {
+    "sha": "00cd479383d26c554e4dbf3b91899617d7fcdfdd",
+    "message": "Fixed mistooks of nim scripts as a video aNIMations in rifle.conf\n\nI've opened an issue for it: https://github.com/ranger/ranger/issues/3010",
+    "author": "tfed-trom",
+    "committer": "toonn",
+    "date": "2024-09-14T08:06:48+00:00",
+    "url": "https://github.com/ranger/ranger/commit/00cd479383d26c554e4dbf3b91899617d7fcdfdd"
+  },
+  {
+    "sha": "344d5c61a240b4763065441c7be06e52ba277768",
+    "message": "Merge pull request #3042 from toonn/gh-actions\n\nAvoid running older Pylint with Pypy",
+    "author": "toonn",
+    "committer": "web-flow",
+    "date": "2025-01-04T13:18:42+00:00",
+    "url": "https://github.com/ranger/ranger/commit/344d5c61a240b4763065441c7be06e52ba277768"
+  },
+  {
+    "sha": "b14eabc4ad446a94835f108e4a6f39fc78639ab2",
+    "message": "GHActions: Pypy don't run old Flake8/Pylint\n\nPypy 2.7 is stuck with old versions of Flake8 and Pylint.\nPython 2 era Flake8 errors on invalid (Python 3) syntax.\nPylint has changed sufficiently to make it impossible to satisfy both\nnew and old versions.\n\nAs a workaround, only run Flake8 if its version is 7.1.1 or later and\nonly run Pylint if its version is 3.3.1 or later.\n\nThe versions available for Pypy 3 will probably have recent enough\nFlake8 and Pylint to be compatible with the versions we run in the CI\naction for Python 3. If this assumption fails the bounds may have to be\nbumped manually.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2025-01-04T12:03:32+00:00",
+    "url": "https://github.com/ranger/ranger/commit/b14eabc4ad446a94835f108e4a6f39fc78639ab2"
+  },
+  {
+    "sha": "3fd202157d87d402fc44372b05b0478dd459927d",
+    "message": "GHActions: Use Pypy 3.10\n\nThis is currently the latest available Pypy.\n\nSadly it is still not possible to specify \"pypy3.x\" with the\n\"setup-python\" action, actions/setup-python#646. While specifying\n\"python3.x\" is considered useful, and \"pypy3.8-v7.x\" is considered\nuseful, that same logic does not seem to carry over to wanting whatever\nis the latest Pypy regardless of what version of CPython it is\ncompatible with.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2025-01-04T11:51:44+00:00",
+    "url": "https://github.com/ranger/ranger/commit/3fd202157d87d402fc44372b05b0478dd459927d"
+  },
+  {
+    "sha": "751441aa67f4e4d236ec1c98d0dbddc6c698413e",
+    "message": "Merge pull request #2445 from XuehaiPan/ansi-markup\n\nFeat: ANSI escape codes support for browsercolumn",
+    "author": "toonn",
+    "committer": "web-flow",
+    "date": "2025-01-03T20:20:03+00:00",
+    "url": "https://github.com/ranger/ranger/commit/751441aa67f4e4d236ec1c98d0dbddc6c698413e"
+  },
+  {
+    "sha": "c6a43fc3ea6500339f80e8e813d07431f402e0b2",
+    "message": "Merge branch 'master' into ansi-markup",
+    "author": "toonn",
+    "committer": "web-flow",
+    "date": "2025-01-03T20:14:33+00:00",
+    "url": "https://github.com/ranger/ranger/commit/c6a43fc3ea6500339f80e8e813d07431f402e0b2"
+  },
+  {
+    "sha": "7657fb18e0e47844a9cfaadc6ccc08cb035b530c",
+    "message": "actions: Use keywords for rifle.execute\n\nFixes #3040",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2025-01-03T20:02:24+00:00",
+    "url": "https://github.com/ranger/ranger/commit/7657fb18e0e47844a9cfaadc6ccc08cb035b530c"
+  },
+  {
+    "sha": "fc1abff56dcca22fd134df74333f67b0a3de2d43",
+    "message": "runner: Allow action as positional argument\n\n`run(\"some command\")` is too common a usecase to always require a\nkeyword.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2025-01-03T20:00:35+00:00",
+    "url": "https://github.com/ranger/ranger/commit/fc1abff56dcca22fd134df74333f67b0a3de2d43"
+  },
+  {
+    "sha": "0e90d0f3df4a6d52dad9f2044c5d13638f3bc37a",
+    "message": "Merge pull request #3039 from toonn/curses-endwin\n\nAdapt to NCurses endwin() error behavior",
+    "author": "toonn",
+    "committer": "web-flow",
+    "date": "2025-01-03T19:38:58+00:00",
+    "url": "https://github.com/ranger/ranger/commit/0e90d0f3df4a6d52dad9f2044c5d13638f3bc37a"
+  },
+  {
+    "sha": "7b0245d5daef80bd91d8e3b703be8b8ec578014b",
+    "message": "ui: Refresh window in initialize\n\nNCurses errors when `endwin()` is called twice in a row without the\nwindow being refreshed.\n\nRunner suspends the window (calling `endwin()` indirectly) and uses\n`initialize` to resume the curses window. The latter was originally\nenvisioned as more of a one-item setup and only refreshes the window the\nfirst time it is called. Refreshing unconditionally avoids the problem.\n\nFixes #2934\nCloses #2935\nFixes #3000\nFixes #3005",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2025-01-02T18:56:13+00:00",
+    "url": "https://github.com/ranger/ranger/commit/7b0245d5daef80bd91d8e3b703be8b8ec578014b"
+  },
+  {
+    "sha": "0e873ebd8a9302384186a51445382de5936944b9",
+    "message": "ui: endwin already sets cursor to normal visibility",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2025-01-02T13:27:03+00:00",
+    "url": "https://github.com/ranger/ranger/commit/0e873ebd8a9302384186a51445382de5936944b9"
+  },
+  {
+    "sha": "a21863c633cb1ba6334dc3e5ba9a04b309243cd9",
+    "message": "Merge pull request #3038 from toonn/gh-actions\n\nConform to updated Pylint",
+    "author": "toonn",
+    "committer": "web-flow",
+    "date": "2025-01-02T19:39:42+00:00",
+    "url": "https://github.com/ranger/ranger/commit/a21863c633cb1ba6334dc3e5ba9a04b309243cd9"
+  },
+  {
+    "sha": "c38818b95dfd7cd8501b3daeeadb5c002fca2647",
+    "message": "Merge pull request #3037 from toonn/README-version-url-header\n\nREADME: Update version, forge-agnostic URL and center logo",
+    "author": "toonn",
+    "committer": "web-flow",
+    "date": "2025-01-02T19:32:44+00:00",
+    "url": "https://github.com/ranger/ranger/commit/c38818b95dfd7cd8501b3daeeadb5c002fca2647"
+  },
+  {
+    "sha": "2d9fd227d723b91da7188358db426881ab40eba2",
+    "message": "requirements: Add setuptools",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2025-01-01T22:53:01+00:00",
+    "url": "https://github.com/ranger/ranger/commit/2d9fd227d723b91da7188358db426881ab40eba2"
+  },
+  {
+    "sha": "e7299590904862d86c63a80d2d357f32ce6808fe",
+    "message": "img_display: Silence no-member false positive",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2025-01-01T20:11:40+00:00",
+    "url": "https://github.com/ranger/ranger/commit/e7299590904862d86c63a80d2d357f32ce6808fe"
+  },
+  {
+    "sha": "b92cf55b5a31e55040528862901913019f6aade7",
+    "message": "core/main: Drop unused variable prefix_length",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2025-01-01T19:55:22+00:00",
+    "url": "https://github.com/ranger/ranger/commit/b92cf55b5a31e55040528862901913019f6aade7"
+  },
+  {
+    "sha": "d876b25e753eb52592d81e09183b4d517618cb5a",
+    "message": "core,ext: Avoid return in finally shadowing return value",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2025-01-01T19:54:57+00:00",
+    "url": "https://github.com/ranger/ranger/commit/d876b25e753eb52592d81e09183b4d517618cb5a"
+  },
+  {
+    "sha": "3aaf9b35d868ac2c17d5b8c5741bc13cb9ebc53b",
+    "message": "test_py2_compat: Prevent use of yield from",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2025-01-01T19:52:06+00:00",
+    "url": "https://github.com/ranger/ranger/commit/3aaf9b35d868ac2c17d5b8c5741bc13cb9ebc53b"
+  },
+  {
+    "sha": "86e86601d65930f7f056b8ba4452a6dc26834e78",
+    "message": "core,ext: Reduce positional arguments where possible",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2025-01-01T16:31:20+00:00",
+    "url": "https://github.com/ranger/ranger/commit/86e86601d65930f7f056b8ba4452a6dc26834e78"
+  },
+  {
+    "sha": "610173dce0acc345593e7ff951409ab134d7a34e",
+    "message": "pager,history: Replace branch with min/max builtins",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2025-01-01T14:33:31+00:00",
+    "url": "https://github.com/ranger/ranger/commit/610173dce0acc345593e7ff951409ab134d7a34e"
+  },
+  {
+    "sha": "038ec2bd9cb76a2d6b186c30a72f0017b94c3c18",
+    "message": "Pylint: Update custom checker for compatibility with 3.3.1",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2025-01-01T14:32:29+00:00",
+    "url": "https://github.com/ranger/ranger/commit/038ec2bd9cb76a2d6b186c30a72f0017b94c3c18"
+  },
+  {
+    "sha": "529c976ad8752414a71245a2efd772678ea00d66",
+    "message": "GHActions: Bump action versions",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2025-01-01T14:28:12+00:00",
+    "url": "https://github.com/ranger/ranger/commit/529c976ad8752414a71245a2efd772678ea00d66"
+  },
+  {
+    "sha": "c05e97b37f32f16eded7e1337cdf2c33ddf18827",
+    "message": "README: Use forge-agnostic URL",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2024-12-31T14:41:06+00:00",
+    "url": "https://github.com/ranger/ranger/commit/c05e97b37f32f16eded7e1337cdf2c33ddf18827"
+  },
+  {
+    "sha": "2631c19bbaad3c24a9c0d08c194a6e5acc1f7677",
+    "message": "README: Capitalize ranger",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2024-12-31T14:37:58+00:00",
+    "url": "https://github.com/ranger/ranger/commit/2631c19bbaad3c24a9c0d08c194a6e5acc1f7677"
+  },
+  {
+    "sha": "d42b850fdaba27f52ef6fa45be39f7fca5b0821b",
+    "message": "README: Bump version",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2024-12-31T14:37:07+00:00",
+    "url": "https://github.com/ranger/ranger/commit/d42b850fdaba27f52ef6fa45be39f7fca5b0821b"
+  },
+  {
+    "sha": "eb115fb658080a7df5b68c45753353ac38ae07af",
+    "message": "README: Replace Travis with GHActions badge",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2024-12-31T14:35:51+00:00",
+    "url": "https://github.com/ranger/ranger/commit/eb115fb658080a7df5b68c45753353ac38ae07af"
+  },
+  {
+    "sha": "98f4f37d582a23abf63fb9a3f2ba7e9ee6605732",
+    "message": "README: Center header\n\nCloses #1658\nCloses #1659\nCloses #1662",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2024-12-31T14:29:55+00:00",
+    "url": "https://github.com/ranger/ranger/commit/98f4f37d582a23abf63fb9a3f2ba7e9ee6605732"
+  },
+  {
+    "sha": "d81d03add2c1fa4f36051a795ceb6443238ee506",
+    "message": "make logo in readme wider",
+    "author": "hut",
+    "committer": "toonn",
+    "date": "2019-08-08T17:35:15+00:00",
+    "url": "https://github.com/ranger/ranger/commit/d81d03add2c1fa4f36051a795ceb6443238ee506"
+  },
+  {
+    "sha": "55049f4d857702890d73fd500034217a1ef8658a",
+    "message": "move the ranger logo to the very top",
+    "author": "hut",
+    "committer": "toonn",
+    "date": "2019-08-08T17:33:48+00:00",
+    "url": "https://github.com/ranger/ranger/commit/55049f4d857702890d73fd500034217a1ef8658a"
+  },
+  {
+    "sha": "d97b6fc1d8a99ca610bb8102f00ff9a607a93fd5",
+    "message": "Add option confirm_on_trash\n\nDefault value is \"like_delete\" for backwards compatibility.\n\nSigned-off-by: Davide Manini <davide@manini.cloud>",
+    "author": null,
+    "committer": null,
+    "date": "2024-11-26T16:51:06+00:00",
+    "url": "https://github.com/ranger/ranger/commit/d97b6fc1d8a99ca610bb8102f00ff9a607a93fd5"
+  },
+  {
+    "sha": "d011279b7c0f6be86e850dc70b5c8124b5a8f960",
+    "message": "Merge branch 'master' into master",
+    "author": "klevvit",
+    "committer": "web-flow",
+    "date": "2024-10-12T22:13:42+00:00",
+    "url": "https://github.com/ranger/ranger/commit/d011279b7c0f6be86e850dc70b5c8124b5a8f960"
+  },
+  {
+    "sha": "341f6ab3ab8376231d7362e371a0ef27e357688e",
+    "message": "Fix typos\n\nFix typos in documentation.",
+    "author": "algonell",
+    "committer": "algonell",
+    "date": "2024-09-21T16:00:05+00:00",
+    "url": "https://github.com/ranger/ranger/commit/341f6ab3ab8376231d7362e371a0ef27e357688e"
+  },
+  {
+    "sha": "db338c32dcaf2beacf26f414dfd2dfd3aec982f4",
+    "message": "Add IINA to rifle.conf\n\nWe prefer IINA over mpv as it's a native macOS app that uses libmpv as\nits backend. The `iina` command is provided by Homebrew Cask and the Nix\npackage rather than upstream.",
+    "author": "Enzime",
+    "committer": "Enzime",
+    "date": "2024-09-21T15:38:55+00:00",
+    "url": "https://github.com/ranger/ranger/commit/db338c32dcaf2beacf26f414dfd2dfd3aec982f4"
+  },
+  {
+    "sha": "3802f91a901a49d2c6dc8e65d45d4ba08a4fb29c",
+    "message": "browsercolumn: ANSI escape codes support",
+    "author": "XuehaiPan",
+    "committer": "XuehaiPan",
+    "date": "2021-09-09T13:48:43+00:00",
+    "url": "https://github.com/ranger/ranger/commit/3802f91a901a49d2c6dc8e65d45d4ba08a4fb29c"
+  },
+  {
+    "sha": "bd9b37faee9748798f3970468bd0d1dedbf0e99f",
+    "message": "properly decode file:// urls given to ranger as argument (fixes #2900)",
+    "author": "hut",
+    "committer": "hut",
+    "date": "2024-08-01T21:11:57+00:00",
+    "url": "https://github.com/ranger/ranger/commit/bd9b37faee9748798f3970468bd0d1dedbf0e99f"
+  },
+  {
+    "sha": "784c94fc3450ce3405c70a657db552c453e14bc9",
+    "message": "Merge pull request #2616 from zaeph/man-viewmode\n\nMention viewmode key binding in man",
+    "author": "hut",
+    "committer": "web-flow",
+    "date": "2024-08-01T20:58:13+00:00",
+    "url": "https://github.com/ranger/ranger/commit/784c94fc3450ce3405c70a657db552c453e14bc9"
+  },
+  {
+    "sha": "c16abd5b355586d71acb538a28350771b45f041b",
+    "message": "Merge branch 'master' into man-viewmode",
+    "author": "hut",
+    "committer": "web-flow",
+    "date": "2024-08-01T20:56:53+00:00",
+    "url": "https://github.com/ranger/ranger/commit/c16abd5b355586d71acb538a28350771b45f041b"
+  },
+  {
+    "sha": "c89fd19b42f61721b69f1e22cc1ea2dac26b73dd",
+    "message": "Merge pull request #2979 from DanilaBerezin/master\n\nLinemode option documentation fix",
+    "author": "hut",
+    "committer": "web-flow",
+    "date": "2024-08-01T20:46:37+00:00",
+    "url": "https://github.com/ranger/ranger/commit/c89fd19b42f61721b69f1e22cc1ea2dac26b73dd"
+  },
+  {
+    "sha": "e05556895ebb3bd63a2e0e655fab2e0c2552849b",
+    "message": "Merge pull request #2896 from 80KiloMett/update_title_crash_fix\n\nfix #2873 WM_NAME now shows \"not accessible\" in non-existent directories",
+    "author": "hut",
+    "committer": "web-flow",
+    "date": "2024-08-01T20:42:02+00:00",
+    "url": "https://github.com/ranger/ranger/commit/e05556895ebb3bd63a2e0e655fab2e0c2552849b"
+  },
+  {
+    "sha": "e312b2bf844fea137a9e6d1271cdbf0bd6825b3b",
+    "message": "fix #2873 WM_NAME now shows \"not accessible\" in non-existent directories",
+    "author": null,
+    "committer": "hut",
+    "date": "2023-09-10T11:15:52+00:00",
+    "url": "https://github.com/ranger/ranger/commit/e312b2bf844fea137a9e6d1271cdbf0bd6825b3b"
+  },
+  {
+    "sha": "c09e5f0aac38b74a8f8f91827428f34acfa0663a",
+    "message": "Fixed inconsistency in ranger documentation where it was stated that commanding 'linemode humanreadablesizemtime' changed the linemode to display human readable modification time and file size, but the correct command for this is 'linemode sizehumanreadablemtime'",
+    "author": "DanilaBerezin",
+    "committer": "DanilaBerezin",
+    "date": "2024-05-27T00:23:14+00:00",
+    "url": "https://github.com/ranger/ranger/commit/c09e5f0aac38b74a8f8f91827428f34acfa0663a"
+  },
+  {
+    "sha": "80baec602c32208fc3c8a979ce48db53ccdd6725",
+    "message": "README: fix link formatting on github's markdown renderer",
+    "author": "hut",
+    "committer": "hut",
+    "date": "2024-04-26T23:24:52+00:00",
+    "url": "https://github.com/ranger/ranger/commit/80baec602c32208fc3c8a979ce48db53ccdd6725"
+  },
+  {
+    "sha": "ad488910c8f75a2ba5aecdad34421254d11db06e",
+    "message": "README: add liberapay badge",
+    "author": "hut",
+    "committer": "hut",
+    "date": "2024-04-26T23:22:52+00:00",
+    "url": "https://github.com/ranger/ranger/commit/ad488910c8f75a2ba5aecdad34421254d11db06e"
+  },
+  {
+    "sha": "38bb8901004b75a407ffee4b9e176bc0a436cb15",
+    "message": "Don't crash on incomplete filter_stack input",
+    "author": "vifon",
+    "committer": "vifon",
+    "date": "2024-02-21T17:21:36+00:00",
+    "url": "https://github.com/ranger/ranger/commit/38bb8901004b75a407ffee4b9e176bc0a436cb15"
+  },
+  {
+    "sha": "f3d27e8de95f2a0c3353c5b9cb1858bd1835be49",
+    "message": "#1182: Fix signals for OS X",
+    "author": "klevvit",
+    "committer": "klevvit",
+    "date": "2023-10-24T01:28:11+00:00",
+    "url": "https://github.com/ranger/ranger/commit/f3d27e8de95f2a0c3353c5b9cb1858bd1835be49"
+  },
+  {
+    "sha": "136416c7e2ecc27315fe2354ecadfe09202df7dd",
+    "message": "Merge branch 'common-mime-types'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-08-23T11:05:18+00:00",
+    "url": "https://github.com/ranger/ranger/commit/136416c7e2ecc27315fe2354ecadfe09202df7dd"
+  },
+  {
+    "sha": "ac4ad637d80aee6cee7c9d3e538133985f11e114",
+    "message": "mime.types: Add common requests\n\nType `text/x-shellscript` to align with `file(1)` behavior.\n\nNo type added for JSON files because they officially have the\n`application/json` type.\n\nAdded several programming language extensions with type `text/plain`\nthis agrees with `file(1)` for most. Two exceptions are `.rs`, which\n`file(1)` assigns `text/x-c` and is less than ideal, and `.tsx` which\n`file(1)` assigns `text/x-c++` and is even further removed.\n\nFixes #1804",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-08-23T10:57:05+00:00",
+    "url": "https://github.com/ranger/ranger/commit/ac4ad637d80aee6cee7c9d3e538133985f11e114"
+  },
+  {
+    "sha": "3541095dc8e3dc07066b5a2e26160adeadee5540",
+    "message": "Merge branch 'jerch-fix_2883'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-08-23T10:22:05+00:00",
+    "url": "https://github.com/ranger/ranger/commit/3541095dc8e3dc07066b5a2e26160adeadee5540"
+  },
+  {
+    "sha": "59733effa2e05d687def891fd1c4d30a3807eaa2",
+    "message": "report file byte size in IIP",
+    "author": "jerch",
+    "committer": "jerch",
+    "date": "2023-08-22T10:59:48+00:00",
+    "url": "https://github.com/ranger/ranger/commit/59733effa2e05d687def891fd1c4d30a3807eaa2"
+  },
+  {
+    "sha": "f6c80e3c67edc7e61f75095d9b50c0689c774259",
+    "message": "Merge branch 'gh-actions'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-08-18T14:30:40+00:00",
+    "url": "https://github.com/ranger/ranger/commit/f6c80e3c67edc7e61f75095d9b50c0689c774259"
+  },
+  {
+    "sha": "686b4742a45ec2a9767489bfa301cbc338222cb8",
+    "message": "GHActions: Set TERM for test_py job",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-08-18T14:27:46+00:00",
+    "url": "https://github.com/ranger/ranger/commit/686b4742a45ec2a9767489bfa301cbc338222cb8"
+  },
+  {
+    "sha": "0e9ca525063bd529657c9d7653a4f4f35f999128",
+    "message": "Merge branch 'gh-actions'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-08-18T12:48:53+00:00",
+    "url": "https://github.com/ranger/ranger/commit/0e9ca525063bd529657c9d7653a4f4f35f999128"
+  },
+  {
+    "sha": "f3e93c79fb783af0490306625a879b175ab82509",
+    "message": "GHActions: Set TERM to avoid setupterm errors\n\nThe doctests and the man page completion check error due to setupterm\nnot finding the terminfo database when TERM is not set.\n\nThis also fixes warnings raised by `tput` in the other steps.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-08-18T11:43:44+00:00",
+    "url": "https://github.com/ranger/ranger/commit/f3e93c79fb783af0490306625a879b175ab82509"
+  },
+  {
+    "sha": "63950a0c018ad041ea7f6e6592898197a31df426",
+    "message": "GHActions: Fix step ID in indexing operations",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-08-18T10:05:49+00:00",
+    "url": "https://github.com/ranger/ranger/commit/63950a0c018ad041ea7f6e6592898197a31df426"
+  },
+  {
+    "sha": "27caaf21ea45ce7eaf9087d2f4854c5248ffdf74",
+    "message": "GHActions: Rename PR workflow job to reduce confusion",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-08-18T10:03:22+00:00",
+    "url": "https://github.com/ranger/ranger/commit/27caaf21ea45ce7eaf9087d2f4854c5248ffdf74"
+  },
+  {
+    "sha": "62b4aaf9fe9476ce3ed87c546fd5cbf169e6d6c0",
+    "message": "GHActions: Run complete PR workflow if changed",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-08-18T09:58:31+00:00",
+    "url": "https://github.com/ranger/ranger/commit/62b4aaf9fe9476ce3ed87c546fd5cbf169e6d6c0"
+  },
+  {
+    "sha": "33221439290296295bfe3aad28aabfad5a002ba4",
+    "message": "GHActions: Drop ${{ }} from if conditionals\n\nIn `if` conditionals the `${{ }}` syntax turns its contents into a\nstring and strings are truthy, so only the empty string would be false.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-08-18T09:01:50+00:00",
+    "url": "https://github.com/ranger/ranger/commit/33221439290296295bfe3aad28aabfad5a002ba4"
+  },
+  {
+    "sha": "cf1e81ac674488b3059967c69b5710edd5d7e58a",
+    "message": "GHActions: Run all Python tests on PRs too",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-08-17T14:37:52+00:00",
+    "url": "https://github.com/ranger/ranger/commit/cf1e81ac674488b3059967c69b5710edd5d7e58a"
+  },
+  {
+    "sha": "6ad8c7e17f74a8741afb27232fd9a51886274d41",
+    "message": "GHActions: Merge all Python tests and lints into one Action\n\nGitHub has dropped Python 2.7 so we can no longer have CI test it. This\nalso means we no longer need to worry about installing the latest\nPyLint. So we can merge all the Python lints and tests into a single\naction.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-08-17T14:28:14+00:00",
+    "url": "https://github.com/ranger/ranger/commit/6ad8c7e17f74a8741afb27232fd9a51886274d41"
+  },
+  {
+    "sha": "69a3d21fe4bbaa32e0677276316bc4507e6dea43",
+    "message": "shutil_generatorized: Add space to inline comment for PEP8",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-08-17T14:18:12+00:00",
+    "url": "https://github.com/ranger/ranger/commit/69a3d21fe4bbaa32e0677276316bc4507e6dea43"
+  },
+  {
+    "sha": "a0176eb96f7d3ffd5adcfbc5cde37684c336d51b",
+    "message": "Merge branch 'ayouknowwho-master'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-08-17T13:51:56+00:00",
+    "url": "https://github.com/ranger/ranger/commit/a0176eb96f7d3ffd5adcfbc5cde37684c336d51b"
+  },
+  {
+    "sha": "42b75f79a301b7ab73e108023d4cc6b5f6bd6825",
+    "message": "fixup! ext/shutil_generatorized: copy_file_range only on recent Linux",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-06-14T17:18:32+00:00",
+    "url": "https://github.com/ranger/ranger/commit/42b75f79a301b7ab73e108023d4cc6b5f6bd6825"
+  },
+  {
+    "sha": "1b47dad017443ac29fee485ce07a8e22a4c84fbb",
+    "message": "fixup! Shutil modified to use os.copy_file_range When passed the option to do so",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-06-14T17:11:14+00:00",
+    "url": "https://github.com/ranger/ranger/commit/1b47dad017443ac29fee485ce07a8e22a4c84fbb"
+  },
+  {
+    "sha": "dd6eaf894aa1bd7733a83b4efd67639310007557",
+    "message": "Revert \"CopyLoader has been modified\"\n\nThis reverts commit 4d039fda5a9db517c9ce4e524388f91981769959.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-06-14T17:09:25+00:00",
+    "url": "https://github.com/ranger/ranger/commit/dd6eaf894aa1bd7733a83b4efd67639310007557"
+  },
+  {
+    "sha": "6709c3010f6c6263a141bb3dd50b4b069a81870c",
+    "message": "Revert \"Default setting value for new copy on write setting\"\n\nThis reverts commit 5ce5df5c2c345de2b37754a00505cd62f27e9606.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-06-14T17:08:26+00:00",
+    "url": "https://github.com/ranger/ranger/commit/6709c3010f6c6263a141bb3dd50b4b069a81870c"
+  },
+  {
+    "sha": "8dfb57579c748e78936b1396db3c7f44c9ce4c13",
+    "message": "Revert \"Syntax adjustments to pass test suite\"\n\nThis reverts commit 15e188839e9b4b8529c00c8756b8cbce2f916c0d.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-06-14T17:04:22+00:00",
+    "url": "https://github.com/ranger/ranger/commit/8dfb57579c748e78936b1396db3c7f44c9ce4c13"
+  },
+  {
+    "sha": "b19a0f785dd5cdf677c86e8cea60c2f7d19b187d",
+    "message": "Revert \"Add new copy on write setting to ALLOWED_SETTINGS\"\n\nThis reverts commit c69b01a4d72638aa7ae67e64ee74a09d06116f70.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-06-14T17:03:14+00:00",
+    "url": "https://github.com/ranger/ranger/commit/b19a0f785dd5cdf677c86e8cea60c2f7d19b187d"
+  },
+  {
+    "sha": "165c5558564ed27ad56325d5983afebe425223f9",
+    "message": "Revert \"Updated man files for new setting which can be used to enable copy\"\n\nThis reverts commit 5dcc4e530c33b3d5c1fafb46ec0fdcbb9c709cd8.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-06-14T17:02:55+00:00",
+    "url": "https://github.com/ranger/ranger/commit/165c5558564ed27ad56325d5983afebe425223f9"
+  },
+  {
+    "sha": "4a5c9fd1f2cac3a40bb75b9e7140025f359c42fe",
+    "message": "ext/shutil_generatorized: copy_file_range only on recent Linux\n\nThe method is not defined on platforms that don't have the\n`copy_file_range` syscall, e.g., Linux before 5.3 or macOS.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-06-14T16:55:24+00:00",
+    "url": "https://github.com/ranger/ranger/commit/4a5c9fd1f2cac3a40bb75b9e7140025f359c42fe"
+  },
+  {
+    "sha": "1a007158cef1279df68d0e8567b126def6b68046",
+    "message": "Merge branch 'mingmingrr-master'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-05-31T12:16:27+00:00",
+    "url": "https://github.com/ranger/ranger/commit/1a007158cef1279df68d0e8567b126def6b68046"
+  },
+  {
+    "sha": "1a6379f0613c6291a559d8c1ffee51628bc3d04b",
+    "message": "Merge branch 'master' into master",
+    "author": "ayouknowwho",
+    "committer": "web-flow",
+    "date": "2023-05-31T07:52:20+00:00",
+    "url": "https://github.com/ranger/ranger/commit/1a6379f0613c6291a559d8c1ffee51628bc3d04b"
+  },
+  {
+    "sha": "4fbf8d854b0a7963d22db0e856bed1607f419977",
+    "message": "Remove duplicated function next_available_filename",
+    "author": "mingmingrr",
+    "committer": "mingmingrr",
+    "date": "2023-05-30T05:39:15+00:00",
+    "url": "https://github.com/ranger/ranger/commit/4fbf8d854b0a7963d22db0e856bed1607f419977"
+  },
+  {
+    "sha": "5c0cfb088ea345e4ce3c195a6c5a155b84f5d2ba",
+    "message": "Merge branch 'djvu-no-rotate'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-05-25T15:06:01+00:00",
+    "url": "https://github.com/ranger/ranger/commit/5c0cfb088ea345e4ce3c195a6c5a155b84f5d2ba"
+  },
+  {
+    "sha": "1c3e3f60f1415a8ef4df73585911b532c1bf60d5",
+    "message": "scope.sh: Enable DjVu previews by default\n\nImageMagick requires a large amount of memory to process DjVu files and\nis run on anything with a MIME type matching `image/*`. By enabling the\nspecial case for DjVu files by default, we either use `ddjvu` or we exit\ninstead of trying to run them through ImageMagick. Preventing this from\nhappening.\n\nPR #1947 tried to address this similarly. The difference is it uses\nImageMagick's convert on the ddjvu output to make sure it produces a\nJPEG. This shouldn't really be necessary and avoiding ImageMagick\naltogether seems nicer in this case.\n\nFixes #2366\nCloses #1947",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-11-18T20:24:31+00:00",
+    "url": "https://github.com/ranger/ranger/commit/1c3e3f60f1415a8ef4df73585911b532c1bf60d5"
+  },
+  {
+    "sha": "fb4aa3fea5ae8af7b46e010d0ed682543f3fe2da",
+    "message": "Sorted make test errors",
+    "author": null,
+    "committer": null,
+    "date": "2023-05-14T13:03:30+00:00",
+    "url": "https://github.com/ranger/ranger/commit/fb4aa3fea5ae8af7b46e010d0ed682543f3fe2da"
+  },
+  {
+    "sha": "ae6526858d91981b415b0323a2f467fb029577dd",
+    "message": "fix syntax errors\n\nPlease enter the commit message for your changes. Lines starting",
+    "author": null,
+    "committer": null,
+    "date": "2023-05-14T11:31:30+00:00",
+    "url": "https://github.com/ranger/ranger/commit/ae6526858d91981b415b0323a2f467fb029577dd"
+  },
+  {
+    "sha": "7aa8164bc67d9af4f4278128893963deccb16798",
+    "message": "Revert \"Fixed syntax error in shutil_generatorized.py\"\n\nThis reverts commit 29ead43b6627e2aaa60d23915d2d9629d1520ee9.",
+    "author": null,
+    "committer": null,
+    "date": "2023-05-14T11:21:35+00:00",
+    "url": "https://github.com/ranger/ranger/commit/7aa8164bc67d9af4f4278128893963deccb16798"
+  },
+  {
+    "sha": "29ead43b6627e2aaa60d23915d2d9629d1520ee9",
+    "message": "Fixed syntax error in shutil_generatorized.py",
+    "author": null,
+    "committer": null,
+    "date": "2023-05-14T11:04:22+00:00",
+    "url": "https://github.com/ranger/ranger/commit/29ead43b6627e2aaa60d23915d2d9629d1520ee9"
+  },
+  {
+    "sha": "77f99a76a3c15459a4faa90e9131270eaf14b932",
+    "message": "Revert \"Update shutil_generatorized.py\"\n\nThis reverts commit 040c944037dc344bb8d2a7c495016cd9c88b9b55.",
+    "author": null,
+    "committer": null,
+    "date": "2023-05-14T10:29:38+00:00",
+    "url": "https://github.com/ranger/ranger/commit/77f99a76a3c15459a4faa90e9131270eaf14b932"
+  },
+  {
+    "sha": "13e8da894d4045b87884536623c83dbac068b043",
+    "message": "Update shutil_generatorized.py\n\nsyntax error",
+    "author": "ayouknowwho",
+    "committer": "web-flow",
+    "date": "2023-05-14T10:12:21+00:00",
+    "url": "https://github.com/ranger/ranger/commit/13e8da894d4045b87884536623c83dbac068b043"
+  },
+  {
+    "sha": "09cc0f331e40d5ed6b25ec4e5b60b03380f20ab4",
+    "message": "Update shutil_generatorized.py\n\nfixed syntax error",
+    "author": "ayouknowwho",
+    "committer": "web-flow",
+    "date": "2023-05-14T09:51:43+00:00",
+    "url": "https://github.com/ranger/ranger/commit/09cc0f331e40d5ed6b25ec4e5b60b03380f20ab4"
+  },
+  {
+    "sha": "040c944037dc344bb8d2a7c495016cd9c88b9b55",
+    "message": "Update shutil_generatorized.py\n\nFix syntax error",
+    "author": "ayouknowwho",
+    "committer": "web-flow",
+    "date": "2023-05-14T09:46:12+00:00",
+    "url": "https://github.com/ranger/ranger/commit/040c944037dc344bb8d2a7c495016cd9c88b9b55"
+  },
+  {
+    "sha": "396a7c8fbe065d4cf36754b77e4e06702b31492e",
+    "message": "Update shutil_generatorized.py\n\nChanges to the way copy_file_range is called to enable it to fall back to the old copy method when an error is raised.",
+    "author": "ayouknowwho",
+    "committer": "web-flow",
+    "date": "2023-05-14T09:21:49+00:00",
+    "url": "https://github.com/ranger/ranger/commit/396a7c8fbe065d4cf36754b77e4e06702b31492e"
+  },
+  {
+    "sha": "dd345f2d895ad3e72cb98236f623669c1995ebbc",
+    "message": "Fixing syntax error in new os.copy_file_range code",
+    "author": null,
+    "committer": null,
+    "date": "2023-05-03T09:05:33+00:00",
+    "url": "https://github.com/ranger/ranger/commit/dd345f2d895ad3e72cb98236f623669c1995ebbc"
+  },
+  {
+    "sha": "15e188839e9b4b8529c00c8756b8cbce2f916c0d",
+    "message": "Syntax adjustments to pass test suite",
+    "author": null,
+    "committer": null,
+    "date": "2023-05-01T16:50:37+00:00",
+    "url": "https://github.com/ranger/ranger/commit/15e188839e9b4b8529c00c8756b8cbce2f916c0d"
+  },
+  {
+    "sha": "2e0d910aa59a21166c3ba816831e49866b4e809a",
+    "message": "Shutil modified to use os.copy_file_range\nWhen passed the option to do so",
+    "author": null,
+    "committer": null,
+    "date": "2023-05-01T15:53:38+00:00",
+    "url": "https://github.com/ranger/ranger/commit/2e0d910aa59a21166c3ba816831e49866b4e809a"
+  },
+  {
+    "sha": "4d039fda5a9db517c9ce4e524388f91981769959",
+    "message": "CopyLoader has been modified\nTo pass the new copy on write setting to shutil",
+    "author": null,
+    "committer": null,
+    "date": "2023-05-01T15:44:39+00:00",
+    "url": "https://github.com/ranger/ranger/commit/4d039fda5a9db517c9ce4e524388f91981769959"
+  },
+  {
+    "sha": "c69b01a4d72638aa7ae67e64ee74a09d06116f70",
+    "message": "Add new copy on write setting to ALLOWED_SETTINGS\nEnables setting to be used in code",
+    "author": null,
+    "committer": null,
+    "date": "2023-05-01T15:40:02+00:00",
+    "url": "https://github.com/ranger/ranger/commit/c69b01a4d72638aa7ae67e64ee74a09d06116f70"
+  },
+  {
+    "sha": "5ce5df5c2c345de2b37754a00505cd62f27e9606",
+    "message": "Default setting value for new copy on write setting\nEnsure setting is off by default",
+    "author": null,
+    "committer": null,
+    "date": "2023-05-01T15:32:51+00:00",
+    "url": "https://github.com/ranger/ranger/commit/5ce5df5c2c345de2b37754a00505cd62f27e9606"
+  },
+  {
+    "sha": "5dcc4e530c33b3d5c1fafb46ec0fdcbb9c709cd8",
+    "message": "Updated man files for new setting which can be used to enable copy\non write functionality.",
+    "author": null,
+    "committer": null,
+    "date": "2023-05-01T15:18:02+00:00",
+    "url": "https://github.com/ranger/ranger/commit/5dcc4e530c33b3d5c1fafb46ec0fdcbb9c709cd8"
+  },
+  {
+    "sha": "fe7c3b28067a00b0715399d811437545edb83e71",
+    "message": "Merge branch 'awerebea-remove-duplicate-tabs-on-startup'\n\nRegenerate Ranger man page because of conflicts.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-04-25T13:49:23+00:00",
+    "url": "https://github.com/ranger/ranger/commit/fe7c3b28067a00b0715399d811437545edb83e71"
+  },
+  {
+    "sha": "504d5ef2c1feb7d7514c0bd3d59699c8e87c88b5",
+    "message": "man: Document filter_dead_tabs_on_startup",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-04-25T13:48:12+00:00",
+    "url": "https://github.com/ranger/ranger/commit/504d5ef2c1feb7d7514c0bd3d59699c8e87c88b5"
+  },
+  {
+    "sha": "af9c5893e99a7e8e545bd48f84fc60f8a6942b27",
+    "message": "main: Refactor to avoid TOCTOU",
+    "author": "toonn",
+    "committer": "awerebea",
+    "date": "2023-04-18T12:57:58+00:00",
+    "url": "https://github.com/ranger/ranger/commit/af9c5893e99a7e8e545bd48f84fc60f8a6942b27"
+  },
+  {
+    "sha": "478d5b6226e82c097cea3a6ca32cf9237032d053",
+    "message": "Merge branch 'remi6397-feature/sixel'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-04-16T17:24:08+00:00",
+    "url": "https://github.com/ranger/ranger/commit/478d5b6226e82c097cea3a6ca32cf9237032d053"
+  },
+  {
+    "sha": "0283f4c2c6c0abae7f1279d3cc0b6e7bf313134e",
+    "message": "img_display, popen23: Appease lints",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-04-16T17:18:09+00:00",
+    "url": "https://github.com/ranger/ranger/commit/0283f4c2c6c0abae7f1279d3cc0b6e7bf313134e"
+  },
+  {
+    "sha": "e28e6a967458bc67ebbb898898ce65d2e736287e",
+    "message": "Merge branch 'sz-hankus-new-size-prefixes'\n\nCloses #1891",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-04-16T13:54:48+00:00",
+    "url": "https://github.com/ranger/ranger/commit/e28e6a967458bc67ebbb898898ce65d2e736287e"
+  },
+  {
+    "sha": "e53f89263406dade7c3be5a0919df205e41e46e7",
+    "message": "Move path to suffix=, add prefix=\"ranger\"",
+    "author": "remi6397",
+    "committer": "remi6397",
+    "date": "2023-04-13T13:52:57+00:00",
+    "url": "https://github.com/ranger/ranger/commit/e53f89263406dade7c3be5a0919df205e41e46e7"
+  },
+  {
+    "sha": "fa4ac263442982fbf8e4e3d5db41b19f29042e50",
+    "message": "Merge remote-tracking branch 'vifon/abc-compat-extract'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-04-11T18:00:35+00:00",
+    "url": "https://github.com/ranger/ranger/commit/fa4ac263442982fbf8e4e3d5db41b19f29042e50"
+  },
+  {
+    "sha": "56bc2fbe0ffc90c3e1421413e615ba4f1b95145c",
+    "message": "Merge branch 'gh-actions'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-04-10T15:48:51+00:00",
+    "url": "https://github.com/ranger/ranger/commit/56bc2fbe0ffc90c3e1421413e615ba4f1b95145c"
+  },
+  {
+    "sha": "ad51d9850f04d658b5c7abce4db78d7919e3460b",
+    "message": "GHActions: Update checkout and setup-python version",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-04-10T13:57:57+00:00",
+    "url": "https://github.com/ranger/ranger/commit/ad51d9850f04d658b5c7abce4db78d7919e3460b"
+  },
+  {
+    "sha": "fbafda0c9b2bdcd4c4cb5890c7b2c8e1c695dbb7",
+    "message": "GHActions: Change CI to run conditionally without remaining pending\n\nUsing the built-in paths filter means Actions will not be run at all.\nWhen they are set as \"required checks\" on PRs that means they will be\nmarked as pending forever. This is confusing for contributors and means\nmaintainers need to keep in mind when checks should actually complete or\nnot.\n\nUsing the paths-filter Action means we can use conditional execution of\nsteps, which results in things being marked as skipped, rather than\npending. This should make everything a bit less confusing.\n\nSome tests that are only run on push events, mostly for the master\nbranch, still use the built-in path filtering. These aren't used as\nrequired checks so they aren't as front and center.\n\nOne unfortunate consequence of the change is that more Action runs will\nbe spun up unnecessarily. Such senseless waste of resources is pretty\nsad and GitHub should fix this.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-04-10T13:38:46+00:00",
+    "url": "https://github.com/ranger/ranger/commit/fbafda0c9b2bdcd4c4cb5890c7b2c8e1c695dbb7"
+  },
+  {
+    "sha": "b7d103c03e349bd3a58ccfb2b175c36155b68d2a",
+    "message": "Fix the logic for determining the preview scale",
+    "author": "remi6397",
+    "committer": "remi6397",
+    "date": "2023-04-05T18:35:54+00:00",
+    "url": "https://github.com/ranger/ranger/commit/b7d103c03e349bd3a58ccfb2b175c36155b68d2a"
+  },
+  {
+    "sha": "fec67609cf4700ea7398ee86bf3753fce2bd7436",
+    "message": "Clean up the SIXEL documentation",
+    "author": "remi6397",
+    "committer": "remi6397",
+    "date": "2023-04-05T18:04:46+00:00",
+    "url": "https://github.com/ranger/ranger/commit/fec67609cf4700ea7398ee86bf3753fce2bd7436"
+  },
+  {
+    "sha": "3313d7be7d157b099c4444bd39e434c44d318c10",
+    "message": "Fix standard library misuse",
+    "author": "remi6397",
+    "committer": "remi6397",
+    "date": "2023-04-05T17:53:49+00:00",
+    "url": "https://github.com/ranger/ranger/commit/3313d7be7d157b099c4444bd39e434c44d318c10"
+  },
+  {
+    "sha": "abddd862d0067b455378a369f1d06303d250e427",
+    "message": "Tidy up Magick executable detection logic",
+    "author": "remi6397",
+    "committer": "remi6397",
+    "date": "2023-04-05T17:29:09+00:00",
+    "url": "https://github.com/ranger/ranger/commit/abddd862d0067b455378a369f1d06303d250e427"
+  },
+  {
+    "sha": "22d7493602178b19ce16198552184f9803548743",
+    "message": "Move the ABC compat wrapper to a separate file\n\nIt shouldn't be tied to the linemode module.  Now it can be reused\nanywhere just as easily.",
+    "author": "vifon",
+    "committer": "vifon",
+    "date": "2023-04-04T11:50:06+00:00",
+    "url": "https://github.com/ranger/ranger/commit/22d7493602178b19ce16198552184f9803548743"
+  },
+  {
+    "sha": "666ccc3c670bdf47b975bab12b33dd2f0c8d4451",
+    "message": "Tweaked human_readable\n\nRewritten the conditional expression to be more readable.\nRemoved the pylint comment (it's no longer applicable).",
+    "author": "sz-hankus",
+    "committer": "sz-hankus",
+    "date": "2023-04-03T17:15:27+00:00",
+    "url": "https://github.com/ranger/ranger/commit/666ccc3c670bdf47b975bab12b33dd2f0c8d4451"
+  },
+  {
+    "sha": "b8340db5e615842aa40c5572db89d469b8fe1c60",
+    "message": "Merge branch 'fix-pylint-blunder'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-04-03T10:41:48+00:00",
+    "url": "https://github.com/ranger/ranger/commit/b8340db5e615842aa40c5572db89d469b8fe1c60"
+  },
+  {
+    "sha": "454c2d14ca1e7b46b1b1288f76b1021ae289828c",
+    "message": "directory: Fix max call in mtimelevel\n\nPylint flagged a nested max call as redundant but it was a false\npositive. However, the nested max call materialized a generator as a\nlist and prepended `-1` because the function errors on an empty\nargument. Instead of nesting a max call we can drop the nesting and\nprepend the current value instead of passing it as a separate argument.\n\nFixes #2812",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-03-30T11:46:35+00:00",
+    "url": "https://github.com/ranger/ranger/commit/454c2d14ca1e7b46b1b1288f76b1021ae289828c"
+  },
+  {
+    "sha": "e93b85d00b91fb00e4398d7f52765b934924adde",
+    "message": "Added a default argument to the human_readable function",
+    "author": "sz-hankus",
+    "committer": "sz-hankus",
+    "date": "2023-04-01T17:32:37+00:00",
+    "url": "https://github.com/ranger/ranger/commit/e93b85d00b91fb00e4398d7f52765b934924adde"
+  },
+  {
+    "sha": "a953f8f3576b667b6f5d84cd9e41e8b079546f06",
+    "message": "Merge branch 'XuehaiPan-scope-sqlite'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-03-31T14:56:56+00:00",
+    "url": "https://github.com/ranger/ranger/commit/a953f8f3576b667b6f5d84cd9e41e8b079546f06"
+  },
+  {
+    "sha": "8b0639ac01cc4ca33e616d30c3180759804143c2",
+    "message": "Reduce unnecessary string concatination",
+    "author": "XuehaiPan",
+    "committer": "XuehaiPan",
+    "date": "2023-03-31T14:18:29+00:00",
+    "url": "https://github.com/ranger/ranger/commit/8b0639ac01cc4ca33e616d30c3180759804143c2"
+  },
+  {
+    "sha": "b604e8bd85379ea3ec424deb8596cdec78f6ec99",
+    "message": "Reformat script",
+    "author": "XuehaiPan",
+    "committer": "XuehaiPan",
+    "date": "2023-03-31T12:58:19+00:00",
+    "url": "https://github.com/ranger/ranger/commit/b604e8bd85379ea3ec424deb8596cdec78f6ec99"
+  },
+  {
+    "sha": "c7db94d5401b30f39f1962cbb48b923212b3224d",
+    "message": "scope: Reformat sqlite preview for width",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-03-31T12:18:49+00:00",
+    "url": "https://github.com/ranger/ranger/commit/c7db94d5401b30f39f1962cbb48b923212b3224d"
+  },
+  {
+    "sha": "6ca59f15a487f2bf75118abdbde13ebf08f30fee",
+    "message": "scope: Add missing parens in SQL OFFSET calculation",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-03-31T11:27:16+00:00",
+    "url": "https://github.com/ranger/ranger/commit/6ca59f15a487f2bf75118abdbde13ebf08f30fee"
+  },
+  {
+    "sha": "7a1f783ebba6351d371ed52c433605a98afb8729",
+    "message": "Initial version of dead-path tab switch control\n\nImplemented approach:\nGet \"not accessible\" message when going to a tab with \"dead\" path in\ncase we switched to this tab earlier during the current Ranger session,\nand it was \"live\".\n\nKnown drawbacks and limitations:\n1. If we start Ranger in a state where there is an open tab with a\n   \"dead\" path and switch to this tab, or this tab was \"live\" at startup\n   and became \"dead\" later, but we never visited it during the current\n   session while it was still \"alive\", we see only an empty space\n   without columns with any messages.\n2. If we try to create any file or directory in this \"dead\" tab, it will\n   be created at the path of the nearest previous \"live\" tab, from where\n   we came here.",
+    "author": "awerebea",
+    "committer": "awerebea",
+    "date": "2023-03-31T07:11:17+00:00",
+    "url": "https://github.com/ranger/ranger/commit/7a1f783ebba6351d371ed52c433605a98afb8729"
+  },
+  {
+    "sha": "b5c6dda39e17f386ee4c5fcb877d47b62bec2f6e",
+    "message": "Revert \"This is a combination of 6 commits\"\n\nThis reverts commit eeef4585ca5983773e592a9071309cbcd4bde15c.",
+    "author": "awerebea",
+    "committer": "awerebea",
+    "date": "2023-04-18T18:23:17+00:00",
+    "url": "https://github.com/ranger/ranger/commit/b5c6dda39e17f386ee4c5fcb877d47b62bec2f6e"
+  },
+  {
+    "sha": "690f1b1eb2e2481eae9e5974fb8dc02ceb611fb7",
+    "message": "Show ellipsis `...` when reaching row limits",
+    "author": "XuehaiPan",
+    "committer": "XuehaiPan",
+    "date": "2023-03-31T05:44:49+00:00",
+    "url": "https://github.com/ranger/ranger/commit/690f1b1eb2e2481eae9e5974fb8dc02ceb611fb7"
+  },
+  {
+    "sha": "cba68123df327d0b45de12a1bb7e64aa14427a81",
+    "message": "Reduce unnecessary variable assignment",
+    "author": "XuehaiPan",
+    "committer": "XuehaiPan",
+    "date": "2023-03-30T14:53:14+00:00",
+    "url": "https://github.com/ranger/ranger/commit/cba68123df327d0b45de12a1bb7e64aa14427a81"
+  },
+  {
+    "sha": "f8bd95d0dc308679ac94355a59014653664f909f",
+    "message": "Show row limits",
+    "author": "XuehaiPan",
+    "committer": "XuehaiPan",
+    "date": "2023-03-30T14:35:59+00:00",
+    "url": "https://github.com/ranger/ranger/commit/f8bd95d0dc308679ac94355a59014653664f909f"
+  },
+  {
+    "sha": "7223cc3f55fab2ce99d086676c1d1bc7f3d04366",
+    "message": "Merge branch 'fix-in-wsl'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-03-30T12:41:08+00:00",
+    "url": "https://github.com/ranger/ranger/commit/7223cc3f55fab2ce99d086676c1d1bc7f3d04366"
+  },
+  {
+    "sha": "e1f25c8c475b6b302e693403b6065ce7c6f2a5db",
+    "message": "Merge branch 'exprpapi-master'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-03-30T12:24:36+00:00",
+    "url": "https://github.com/ranger/ranger/commit/e1f25c8c475b6b302e693403b6065ce7c6f2a5db"
+  },
+  {
+    "sha": "bc30134000d3d8b6d215924a6d043282673e0f6c",
+    "message": "Merge branch 'too-many-colors'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-03-30T12:17:18+00:00",
+    "url": "https://github.com/ranger/ranger/commit/bc30134000d3d8b6d215924a6d043282673e0f6c"
+  },
+  {
+    "sha": "8dfec6dc19f17072e6eb6a45380bfce29a8a0ae6",
+    "message": "Pretty format SQL query",
+    "author": "XuehaiPan",
+    "committer": "XuehaiPan",
+    "date": "2023-03-30T11:48:13+00:00",
+    "url": "https://github.com/ranger/ranger/commit/8dfec6dc19f17072e6eb6a45380bfce29a8a0ae6"
+  },
+  {
+    "sha": "68b8099aef54552f0691fd393856525bd3beb0ed",
+    "message": "Merge branch 'master' into scope-sqlite",
+    "author": "XuehaiPan",
+    "committer": "XuehaiPan",
+    "date": "2023-03-30T11:47:32+00:00",
+    "url": "https://github.com/ranger/ranger/commit/68b8099aef54552f0691fd393856525bd3beb0ed"
+  },
+  {
+    "sha": "09d7af0300c48fbf6aa8045850ab3553d63184e4",
+    "message": "Keep duplicate tabs on startup\n\nPrevent duplicate tabs from being created on startup, but leave already\nexisting duplicates as is.",
+    "author": "awerebea",
+    "committer": "awerebea",
+    "date": "2023-03-29T18:02:21+00:00",
+    "url": "https://github.com/ranger/ranger/commit/09d7af0300c48fbf6aa8045850ab3553d63184e4"
+  },
+  {
+    "sha": "e34d4543f667be8a6c45198a9f6c85a6f98b7e3e",
+    "message": "Delete dead tabs on startup conditionally\n\nAdd a boolean setting `filter_dead_tabs_on_startup` to specify startup\nbehavior and remove tabs with dead paths according to this setting.",
+    "author": "awerebea",
+    "committer": "awerebea",
+    "date": "2023-04-18T18:20:42+00:00",
+    "url": "https://github.com/ranger/ranger/commit/e34d4543f667be8a6c45198a9f6c85a6f98b7e3e"
+  },
+  {
+    "sha": "7e1375d3d8f0a0921e484b53dec0a571ca08c6fe",
+    "message": "get_executables: Use platform instead of reading /proc\n\nNot every system has a `/proc` file system. We could catch the error but\nit is simpler to check `platform.release()`. This string contains `WSL2`\nfor WSL version 2 but the only common substring for version 1 is lower\ncase `microsoft`. On Windows this string should simply contain a major\nversion number and not include that substring.\n\nFixes #2815",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-03-29T17:38:50+00:00",
+    "url": "https://github.com/ranger/ranger/commit/7e1375d3d8f0a0921e484b53dec0a571ca08c6fe"
+  },
+  {
+    "sha": "1668fed0a8c2e93e3d832198891c9e5289c4779d",
+    "message": "Merge remote-tracking branch 'vifon/abc-meta'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-03-29T17:17:10+00:00",
+    "url": "https://github.com/ranger/ranger/commit/1668fed0a8c2e93e3d832198891c9e5289c4779d"
+  },
+  {
+    "sha": "6c1b356bab0f6ee3d55f67c89bfb345f2b813765",
+    "message": "Encourage ImageMagick to use OpenCL for processing",
+    "author": "remi6397",
+    "committer": "remi6397",
+    "date": "2023-02-19T17:22:35+00:00",
+    "url": "https://github.com/ranger/ranger/commit/6c1b356bab0f6ee3d55f67c89bfb345f2b813765"
+  },
+  {
+    "sha": "f8827271799632ffdcf937fa8714c8a30a6dc16c",
+    "message": "Implement the SIXEL image previewer",
+    "author": "remi6397",
+    "committer": "remi6397",
+    "date": "2023-02-06T11:11:24+00:00",
+    "url": "https://github.com/ranger/ranger/commit/f8827271799632ffdcf937fa8714c8a30a6dc16c"
+  },
+  {
+    "sha": "1a70e7f480ff05e6984a121a23c8120d7f49ae18",
+    "message": "Merge branch 'awerebea-disable-multiplexer-title-renaming-in-wsl'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-03-28T16:26:13+00:00",
+    "url": "https://github.com/ranger/ranger/commit/1a70e7f480ff05e6984a121a23c8120d7f49ae18"
+  },
+  {
+    "sha": "e856e4fa7bc70ae4f2eda19b9a7a7ac859e34c04",
+    "message": "Merge branch 'master' into new-size-prefixes",
+    "author": "sz-hankus",
+    "committer": "web-flow",
+    "date": "2023-03-28T14:49:30+00:00",
+    "url": "https://github.com/ranger/ranger/commit/e856e4fa7bc70ae4f2eda19b9a7a7ac859e34c04"
+  },
+  {
+    "sha": "9444d469421fa1d50263993f90478662c36bc240",
+    "message": "Merge branch 'master' into master",
+    "author": "662929",
+    "committer": "web-flow",
+    "date": "2023-03-28T10:37:39+00:00",
+    "url": "https://github.com/ranger/ranger/commit/9444d469421fa1d50263993f90478662c36bc240"
+  },
+  {
+    "sha": "5a1af5569ce996e5259205058f4376fe93273352",
+    "message": "Merge remote-tracking branch 'vifon/filter_overhaul'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-03-27T12:07:37+00:00",
+    "url": "https://github.com/ranger/ranger/commit/5a1af5569ce996e5259205058f4376fe93273352"
+  },
+  {
+    "sha": "1076b3dec44bd88331606a1e65e2a98195e51e11",
+    "message": "Support Expansion Of Environment Variables in cd command\n\nAdded an option to the `:cd` command.\r\nUsing `:cd -e $HOME` will do the expected thing.",
+    "author": "662929",
+    "committer": "web-flow",
+    "date": "2023-03-25T09:25:20+00:00",
+    "url": "https://github.com/ranger/ranger/commit/1076b3dec44bd88331606a1e65e2a98195e51e11"
+  },
+  {
+    "sha": "e268580bb334d59f0fd73307622548b3f6869b95",
+    "message": "Merge branch 'master' into scope-sqlite",
+    "author": "XuehaiPan",
+    "committer": "web-flow",
+    "date": "2023-03-22T05:33:04+00:00",
+    "url": "https://github.com/ranger/ranger/commit/e268580bb334d59f0fd73307622548b3f6869b95"
+  },
+  {
+    "sha": "8875ad2f62e2eedbb598b266097711786c60a200",
+    "message": "Merge branch 'soraxas-patch-1'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-03-21T13:26:12+00:00",
+    "url": "https://github.com/ranger/ranger/commit/8875ad2f62e2eedbb598b266097711786c60a200"
+  },
+  {
+    "sha": "dfdf903581caf69b97f8aeb48d1e59ccadc57cf9",
+    "message": "Merge branch 'eMPee584-fix-error-whilest-copying-dangling-symlinks'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-03-21T12:40:55+00:00",
+    "url": "https://github.com/ranger/ranger/commit/dfdf903581caf69b97f8aeb48d1e59ccadc57cf9"
+  },
+  {
+    "sha": "96e9063399f3e620ba98300803598557b90b2a5b",
+    "message": "shutil_generatorized: Float exists condition outwards\n\nWe never want to `follow_symlinks` on a path that does not exist/link\nwithout a target, even if both the `src` and `dst` are symlinks.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-03-21T12:31:50+00:00",
+    "url": "https://github.com/ranger/ranger/commit/96e9063399f3e620ba98300803598557b90b2a5b"
+  },
+  {
+    "sha": "ae40da74d50f1fc58e2a1ce86b8c22e038ef5aac",
+    "message": "Disable the pylint checks for this workaround",
+    "author": "vifon",
+    "committer": "vifon",
+    "date": "2023-03-20T12:57:45+00:00",
+    "url": "https://github.com/ranger/ranger/commit/ae40da74d50f1fc58e2a1ce86b8c22e038ef5aac"
+  },
+  {
+    "sha": "e941771bce76b477e4b3417cbe0c83e091f5111d",
+    "message": "Fix the ABC checks on Python 3\n\nThe previous solution used the ABCMeta metaclass directly as the ABC\nnon-meta class didn't exist in Python 2.\n\nPython 2 and 3 have different syntax for metaclasses.  The one used by\nPython 2 doesn't work on Python 3 but is not an error either.  The one\nused by Python 3 is an error in Python 2.  We used to use the Python 2\nsyntax while acknowledging it merely doesn't do anything on Python 3.\n\nThe regular class ABC allows to avoid using the metaclass syntax at\nall, but it's only available in Python 3.  This solution implements it\non our side (using the Python 2 metaclass syntax) if it's not\navailable, but otherwise uses the standard ABC class with\nregular inheritance.",
+    "author": "vifon",
+    "committer": "vifon",
+    "date": "2023-03-19T20:56:08+00:00",
+    "url": "https://github.com/ranger/ranger/commit/e941771bce76b477e4b3417cbe0c83e091f5111d"
+  },
+  {
+    "sha": "502cc58f1460f9df221a6fb693fc386aae529409",
+    "message": "Set COLOR_PAIRS only in the cases it's relevant\n\nAlternatively we could return directly from the first exception\nhandler, but I find this flow more intuitive, even with this little\nadded repetition.",
+    "author": "vifon",
+    "committer": "vifon",
+    "date": "2023-03-16T15:24:07+00:00",
+    "url": "https://github.com/ranger/ranger/commit/502cc58f1460f9df221a6fb693fc386aae529409"
+  },
+  {
+    "sha": "eeef4585ca5983773e592a9071309cbcd4bde15c",
+    "message": "This is a combination of 6 commits\n\nThis is the 1st commit message:\n\nClose with confirmation the \"dead\" tab when switching through it\n\nThis is the commit message #2:\n\nPrevent another tab_move call before answering the current question\n\nThis is the commit message #3:\n\nClose dead tabs with confirmation when switching through them\n\nAdd a boolean setting `confirm_to_close_dead_tab` to specify the\nbehavior when switching tabs through a tab with a \"dead\" path and delete\nthat tab with confirmation or skip it silently otherwise.\n\nThis is the commit message #4:\n\nManage mouse clicks on tabs with \"dead\" path\n\nThis is the commit message #5:\n\nRespect \"confirm_to_close_dead_tab\" setting for mouse events on dead tabs\n\nThis is the commit message #6:\n\nMove confirmation of closing a dead tab to a separate function\n\nTo reuse it in another module.",
+    "author": "awerebea",
+    "committer": "awerebea",
+    "date": "2023-03-12T18:02:27+00:00",
+    "url": "https://github.com/ranger/ranger/commit/eeef4585ca5983773e592a9071309cbcd4bde15c"
+  },
+  {
+    "sha": "3b45f7d77be4f601364b96272ea94ce63fdea67c",
+    "message": "Maintain tab order while filtering out duplicates and dead entries\n\nKeep only the first occurrence of a tab with a duplicate path, if a tab\nwith the current launch path already exists, switch to that tab after\nlaunch instead of creating a new one at the top of the list.",
+    "author": "awerebea",
+    "committer": "awerebea",
+    "date": "2023-03-11T08:13:05+00:00",
+    "url": "https://github.com/ranger/ranger/commit/3b45f7d77be4f601364b96272ea94ce63fdea67c"
+  },
+  {
+    "sha": "46660c277c2ceb7c7c41ffce794d68f8f559030f",
+    "message": "Merge branch 'eMPee584-fix-directory-size-display'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-03-10T22:13:26+00:00",
+    "url": "https://github.com/ranger/ranger/commit/46660c277c2ceb7c7c41ffce794d68f8f559030f"
+  },
+  {
+    "sha": "7e0f16f75cf5ac9ee66fe0af8b2f82a4cd21a9fa",
+    "message": "Merge branch 'polyzen-patch-1'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-03-10T18:01:53+00:00",
+    "url": "https://github.com/ranger/ranger/commit/7e0f16f75cf5ac9ee66fe0af8b2f82a4cd21a9fa"
+  },
+  {
+    "sha": "82eef55b1664a66c774df969673435eb7bc82091",
+    "message": "color: Catch Color number is greater than COLORS-1\n\nSome terminals do not support the number of color pairs we use. Python's\ncurses module used to throw a curses.error for this case but in Python\n3.10 this was changed to ValueError.\n\nApproximating the pair with the closest one that is already set up might\nbe a viable fix but very few terminals are so limited in their color\nsupport and it might make things subtly off but hard to put your finger\non. So we are falling back to the default white on black pair.\n\nFixes #2498\nCloses #2741\nFixes #2752\nFixes #2761\nFixes #2800",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-03-07T16:27:59+00:00",
+    "url": "https://github.com/ranger/ranger/commit/82eef55b1664a66c774df969673435eb7bc82091"
+  },
+  {
+    "sha": "aa870e9553098319091ce422937c044b85244ed9",
+    "message": "Skip WSL-related dirs from PATH in WSL\n\nChange the get_executables_uncached function to ignore WSL-related\ndirectories from PATH.",
+    "author": "awerebea",
+    "committer": "awerebea",
+    "date": "2023-03-07T18:41:51+00:00",
+    "url": "https://github.com/ranger/ranger/commit/aa870e9553098319091ce422937c044b85244ed9"
+  },
+  {
+    "sha": "d99cfab56c37be7488178a128085377440ade3d1",
+    "message": "Revert \"Disable multiplexer title renaming in Microsoft WSL\"\n\nThis reverts commit ddc7e375720ab12619df9038b0b8c2552739d490.",
+    "author": "awerebea",
+    "committer": "awerebea",
+    "date": "2023-03-07T18:37:42+00:00",
+    "url": "https://github.com/ranger/ranger/commit/d99cfab56c37be7488178a128085377440ade3d1"
+  },
+  {
+    "sha": "642d594b8328880d73d151852e4e41e7675ded6c",
+    "message": "gui.color: Change dummy key\n\nI believe \"10\" came from foreground white \"1\" and background black \"0\"\nbut the keys to this dictionary are pairs, not concatenated strings. So\nit seems more accurate to put the unchangeable pair in the dictionary.\nAdditionally, we don't want to waste a precious color pair on the\nwhite/black pair because that's always wired in as pair 0.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-03-07T16:11:03+00:00",
+    "url": "https://github.com/ranger/ranger/commit/642d594b8328880d73d151852e4e41e7675ded6c"
+  },
+  {
+    "sha": "9e9431487fb3bef3afa293e9a10cf94bbfa31c20",
+    "message": "doc: added binary_size_prefix option",
+    "author": "sz-hankus",
+    "committer": "sz-hankus",
+    "date": "2023-03-07T09:51:37+00:00",
+    "url": "https://github.com/ranger/ranger/commit/9e9431487fb3bef3afa293e9a10cf94bbfa31c20"
+  },
+  {
+    "sha": "66ea4050f5b8e4c6a5a42f4a4a17dec7fb8950c2",
+    "message": "Merge branch 'pnchinmay-feat/preview-syntax-highlighting'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-03-06T14:19:22+00:00",
+    "url": "https://github.com/ranger/ranger/commit/66ea4050f5b8e4c6a5a42f4a4a17dec7fb8950c2"
+  },
+  {
+    "sha": "8689989aab38811836fc53c34f16c1e245eeb3f1",
+    "message": "doc: Add BAT_STYLE",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-03-06T14:17:44+00:00",
+    "url": "https://github.com/ranger/ranger/commit/8689989aab38811836fc53c34f16c1e245eeb3f1"
+  },
+  {
+    "sha": "f09a3140991debb8f9a4ce8c04532bd290aa7208",
+    "message": "Feat: Make BAT_STYLE configurable",
+    "author": "pnchinmay",
+    "committer": "toonn",
+    "date": "2021-10-24T14:38:01+00:00",
+    "url": "https://github.com/ranger/ranger/commit/f09a3140991debb8f9a4ce8c04532bd290aa7208"
+  },
+  {
+    "sha": "fe80cbcfc0a43b55eb34011fd5f73d0452fc2018",
+    "message": "Changed the default unit prefixes for file sizes\n\nChanged the default size unit prefixes from binary to decimal and\nadded a global \"binary_size_prefix\" setting that lets the user\nswitch between binary (e.g. Mi) and decimal (e.g. M) prefixes.",
+    "author": "sz-hankus",
+    "committer": "sz-hankus",
+    "date": "2023-03-05T22:08:45+00:00",
+    "url": "https://github.com/ranger/ranger/commit/fe80cbcfc0a43b55eb34011fd5f73d0452fc2018"
+  },
+  {
+    "sha": "2eb3838cc7e6a35e73cceffc568147c990750102",
+    "message": "Change the import as per the pylint suggestion",
+    "author": "vifon",
+    "committer": "vifon",
+    "date": "2023-03-05T18:03:43+00:00",
+    "url": "https://github.com/ranger/ranger/commit/2eb3838cc7e6a35e73cceffc568147c990750102"
+  },
+  {
+    "sha": "965487aa998fcf3dac85d51209af0b7a92e19ec9",
+    "message": "Merge branch 'gandalf3-fix-indexed-transparent-png-display'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-03-05T15:36:44+00:00",
+    "url": "https://github.com/ranger/ranger/commit/965487aa998fcf3dac85d51209af0b7a92e19ec9"
+  },
+  {
+    "sha": "19c2af07a3d06bd34bc064503cc9254b0f59e987",
+    "message": "Don't reinvent the regex.pattern value",
+    "author": "vifon",
+    "committer": "vifon",
+    "date": "2023-02-28T12:01:37+00:00",
+    "url": "https://github.com/ranger/ranger/commit/19c2af07a3d06bd34bc064503cc9254b0f59e987"
+  },
+  {
+    "sha": "e7db834b975b8b10486a22375d0b990f70768caf",
+    "message": "Add the live previews for the filter stack name filters",
+    "author": "vifon",
+    "committer": "vifon",
+    "date": "2023-02-28T11:57:09+00:00",
+    "url": "https://github.com/ranger/ranger/commit/e7db834b975b8b10486a22375d0b990f70768caf"
+  },
+  {
+    "sha": "8263ed0f259bd1ab047d5439b822a059cb6af599",
+    "message": "Replace the legacy filter with a compatibility layer",
+    "author": "vifon",
+    "committer": "vifon",
+    "date": "2023-02-28T10:48:14+00:00",
+    "url": "https://github.com/ranger/ranger/commit/8263ed0f259bd1ab047d5439b822a059cb6af599"
+  },
+  {
+    "sha": "4d2c3413a55286f68d79b67f67cf992753cad8bb",
+    "message": "Merge branch 'KIP-tempfile-cleanup'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-03-05T12:40:55+00:00",
+    "url": "https://github.com/ranger/ranger/commit/4d2c3413a55286f68d79b67f67cf992753cad8bb"
+  },
+  {
+    "sha": "486fc8e083a384a071e499f833f253ef55162f27",
+    "message": "Merge branch 'drop-py3-exceptions'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-03-04T23:11:29+00:00",
+    "url": "https://github.com/ranger/ranger/commit/486fc8e083a384a071e499f833f253ef55162f27"
+  },
+  {
+    "sha": "f1444faf59bfd921e1b5dbb98d8b12c7af1cf371",
+    "message": "Fix Python 2 support related to Subprocess\n\nAccidentally introduced names that were introduced in Python 3.\nTimeoutExpired inherits from SubprocessError, which isn't in Python2\neither, which inherits from Exception. Way too broad but not really\nanother option.\n\nDEVNULL was also introduced to the subprocess module later. Passing in\n`os.devnull` should be more or less equivalent in behavior.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-03-04T18:11:43+00:00",
+    "url": "https://github.com/ranger/ranger/commit/f1444faf59bfd921e1b5dbb98d8b12c7af1cf371"
+  },
+  {
+    "sha": "ccaf898a923b91c8546ec7e95a656bf0dfb45efc",
+    "message": "Merge branch 'soraxas-fallback-with-mime'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-03-04T17:25:56+00:00",
+    "url": "https://github.com/ranger/ranger/commit/ccaf898a923b91c8546ec7e95a656bf0dfb45efc"
+  },
+  {
+    "sha": "ddab421c5d2ad636e11494965aeb17af0b020932",
+    "message": "img_display: Drop FileExistsError for COMPAT\n\nWe'll have to live with the TOCTOU race because Python 2.7 does not\ndefine FileExistsError. We *could* define it to be synonymous with\nOSError if we're running in 2.7 but that might get confusing because\nyou'd actually be capturing the broader OSError.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-03-04T16:06:46+00:00",
+    "url": "https://github.com/ranger/ranger/commit/ddab421c5d2ad636e11494965aeb17af0b020932"
+  },
+  {
+    "sha": "0501d8c2ec217becea3bd72b94158417abd7db46",
+    "message": "img_display: Adhere to snake_case naming\n\nAlso initialize every field used in __init__.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-03-04T15:52:13+00:00",
+    "url": "https://github.com/ranger/ranger/commit/0501d8c2ec217becea3bd72b94158417abd7db46"
+  },
+  {
+    "sha": "ca8442d1ecefe65e6ead0ba3cb53e32afe75700a",
+    "message": "img_display: Directory existing is not an error\n\nCaught in review by socksthefennec, os.mkdir issues a FileExistsError if\nthe path already exists. I'm ignoring the possibility that the path\nexists and points to a file for now.\n\nFor Python 2.7 an OSError is raised instead so we need to distinguish\nthat error in the except clause.\n\nAn alternative solution is to use os.makedirs, which is more like `mkdir\n-p` and has an `exists_ok` parameter, unfortunately that parameter was\nnot present in Python 2.7.\n\nFixes #2775",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-03-04T15:08:00+00:00",
+    "url": "https://github.com/ranger/ranger/commit/ca8442d1ecefe65e6ead0ba3cb53e32afe75700a"
+  },
+  {
+    "sha": "d187586d8a58a67688526e5a921874a1738f78d8",
+    "message": "img_display: Fix identifier for the error message",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-03-04T14:54:56+00:00",
+    "url": "https://github.com/ranger/ranger/commit/d187586d8a58a67688526e5a921874a1738f78d8"
+  },
+  {
+    "sha": "820fb3301a662378e8c1248b4bd3cc17f4579d25",
+    "message": "img_display: Restore cleanup of Kitty tempfiles\n\nKitty version 0.26.0 stopped removing temporary files used in the Kitty\nImage Protocol unless their full path contains the string\n\"tty-graphics-protocol,\" so we need to adapt to the new behavior.\n\nBy using a subdirectory of the directory used for temporary files with\nthe appropriate name, Kitty should again delete the temporary PNGs we\ngenerate. An added benefit of using a subdirectory is avoiding\ncluttering up the directory for temporary files. This subdirectory is\nnot cleaned up by Ranger and will remain as an empty directory (if\npreviews work correctly) until removed by other means.\n\nFixes #2699",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-11-23T11:49:39+00:00",
+    "url": "https://github.com/ranger/ranger/commit/820fb3301a662378e8c1248b4bd3cc17f4579d25"
+  },
+  {
+    "sha": "70b7f59d0507855874c7f92f2281c8da24a39c60",
+    "message": "Merge branch 'seebye-master'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-03-04T13:24:51+00:00",
+    "url": "https://github.com/ranger/ranger/commit/70b7f59d0507855874c7f92f2281c8da24a39c60"
+  },
+  {
+    "sha": "f28bb98ee5ab17bbecdf4c1bd5472e00816861d3",
+    "message": "img_display: Make formatting consistent\n\nThis is work from seebye, who stopped maintaining ueberzug because they\nwere overloaded with support requests. I don't want to bother them with\nnitpicks but the change does fix a problem so I do want to merge it.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-03-04T13:17:16+00:00",
+    "url": "https://github.com/ranger/ranger/commit/f28bb98ee5ab17bbecdf4c1bd5472e00816861d3"
+  },
+  {
+    "sha": "0cf0e73897c4fa7440e810dc4dbd606b8bb2fbf8",
+    "message": "Merge pull request #2795 from toonn/gh-actions\n\nGHActions: Only PyLint on latest and bump 3.5 to 3.7",
+    "author": "vifon",
+    "committer": "web-flow",
+    "date": "2023-03-03T13:05:40+00:00",
+    "url": "https://github.com/ranger/ranger/commit/0cf0e73897c4fa7440e810dc4dbd606b8bb2fbf8"
+  },
+  {
+    "sha": "8a6300380fe79ef9390cbc6a814fbeb36b7bb870",
+    "message": "actions: Implement custom notify exception\n\nReporting a notify call with `bad=True` as a stack trace is intentional\nbehavior when running with the `--debug` flag. So raising RuntimeError\nis not appropriate and we implement a custom exception that makes it\nclear to users that the cause is a bad level notification.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-03-03T12:44:11+00:00",
+    "url": "https://github.com/ranger/ranger/commit/8a6300380fe79ef9390cbc6a814fbeb36b7bb870"
+  },
+  {
+    "sha": "2a33fa2cae5aade777384135eff5afc73b13fb20",
+    "message": "actions: Replace SystemExit with RuntimeError\n\nSystemExit is treated specially by the Python interpreter, it silences\nthe usual behavior of printing a traceback for exceptions.\n\nRuntimeError is not quite appropriate as this is not an error, ending\nwith a stacktrace is the desired result. But other built-in exceptions\naren't more appropriate. A custom exception might be a nice indication\nbut we can refactor again if we decide it's desireable.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-03-03T11:40:17+00:00",
+    "url": "https://github.com/ranger/ranger/commit/2a33fa2cae5aade777384135eff5afc73b13fb20"
+  },
+  {
+    "sha": "db154ecaf56866443e90f7e49c194b61f33ed541",
+    "message": "Pylint: Replace f-strings in port checker for Py 2 compat",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-03-01T14:31:14+00:00",
+    "url": "https://github.com/ranger/ranger/commit/db154ecaf56866443e90f7e49c194b61f33ed541"
+  },
+  {
+    "sha": "f6d4ba261569b974c9139ee152c07dfd9c191406",
+    "message": "actions: Replace raising Exception with SystemExit\n\nThis exception is intended to stop execution of Ranger when running with\n`--debug`.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-03-01T13:46:56+00:00",
+    "url": "https://github.com/ranger/ranger/commit/f6d4ba261569b974c9139ee152c07dfd9c191406"
+  },
+  {
+    "sha": "4b5a289080aed69d1b8aa845d4aa94962f0edff6",
+    "message": "Pylint: Use dict literals instead of dict() calls\n\nSupposedly improves performance by almost 20%. Not going to matter in\nour case but no reason to stick with dict() calls either.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-03-01T13:08:07+00:00",
+    "url": "https://github.com/ranger/ranger/commit/4b5a289080aed69d1b8aa845d4aa94962f0edff6"
+  },
+  {
+    "sha": "49fc14d22e8a032f6768917cb6019f811dd9876e",
+    "message": "directory: Drop unnecessary nested max()",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-03-01T12:54:53+00:00",
+    "url": "https://github.com/ranger/ranger/commit/49fc14d22e8a032f6768917cb6019f811dd9876e"
+  },
+  {
+    "sha": "1f72b94e856bdec1cdd3f27e036168080ff84c72",
+    "message": "Pylint: Disable superfluous-parens\n\nJust because parentheses aren't necessary for an unambiguous parse\ndoesn't mean they're a hindrance to understanding code. Usually they're\nadded when someone's unsure or believes others may be unsure about how\nan expression parses.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-03-01T12:51:41+00:00",
+    "url": "https://github.com/ranger/ranger/commit/1f72b94e856bdec1cdd3f27e036168080ff84c72"
+  },
+  {
+    "sha": "924834d132fab8570b86b37d2bd9a49f2a66d16a",
+    "message": "Merge branch 'master' into scope-sqlite",
+    "author": "XuehaiPan",
+    "committer": "web-flow",
+    "date": "2023-03-01T08:56:38+00:00",
+    "url": "https://github.com/ranger/ranger/commit/924834d132fab8570b86b37d2bd9a49f2a66d16a"
+  },
+  {
+    "sha": "7e546bf1fd2a8c1a7cd73b5064e77ff3441ed821",
+    "message": "scope: Resolve unreachable exit\n\nThe `exit 1` at the end of handle_fallback makes the `exit 1` at the end\nof the file unreachable. Shellcheck recommends eliminating unreachable\ncode. We have two options here and opted to drop the exit at the end of\nhandle_fallback which means all the functions are semantically equal,\nthey exit in case of a match, fall through in case of no match.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-02-28T16:24:12+00:00",
+    "url": "https://github.com/ranger/ranger/commit/7e546bf1fd2a8c1a7cd73b5064e77ff3441ed821"
+  },
+  {
+    "sha": "255cd1474a3230576d4ef813fe5c8fea35f3fffd",
+    "message": "Pylint: Drop explicit IAstroidChecker implements\n\nThe interfaces were deprecated in Pylint. Instructions are to \"just\"\ninherit from the corresponding checker class but there's no\nAstroidChecker so I think BaseChecker is all we can do.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-02-28T16:16:16+00:00",
+    "url": "https://github.com/ranger/ranger/commit/255cd1474a3230576d4ef813fe5c8fea35f3fffd"
+  },
+  {
+    "sha": "9d1b42f544601eb2ff285cf313faa0134f94a000",
+    "message": "Pylint: Add Python 2/3 port checker\n\nPylint removed the port checker in 2.3.19, we still want it so we copy\nit here.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-02-28T15:27:37+00:00",
+    "url": "https://github.com/ranger/ranger/commit/9d1b42f544601eb2ff285cf313faa0134f94a000"
+  },
+  {
+    "sha": "6a0ef76b740f00c2594db0e043a913e1163d8847",
+    "message": "Pylint: Drop redefined-variable-type disable\n\nAnother optional module that needs to be explicitly enabled anyway.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-02-28T15:13:49+00:00",
+    "url": "https://github.com/ranger/ranger/commit/6a0ef76b740f00c2594db0e043a913e1163d8847"
+  },
+  {
+    "sha": "d1a65fd049882443ff0779b1a808782f5b529a1e",
+    "message": "Pylint: Drop disabling locally-enabled\n\nIt's no longer an option so there's nothing to disable.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-02-28T15:08:24+00:00",
+    "url": "https://github.com/ranger/ranger/commit/d1a65fd049882443ff0779b1a808782f5b529a1e"
+  },
+  {
+    "sha": "ad4b0c889b7c249c53d48d00917df6726a9cbfa6",
+    "message": "bookmarks: Drop no-self-use disable\n\nThe check has been moved to an optional module, there's no need to\ndisable it, since it needs to be enabled explicitly.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-02-28T14:35:04+00:00",
+    "url": "https://github.com/ranger/ranger/commit/ad4b0c889b7c249c53d48d00917df6726a9cbfa6"
+  },
+  {
+    "sha": "8a53196092a62aca21a421aeb7a7bc324ae5eaf8",
+    "message": "requirements.txt: Drop Pylint pin.\n\nThe pinned version reports slews of no-member warnings when paired with\nPython 3.10 or newer. So we give up on pinning.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-02-28T14:26:05+00:00",
+    "url": "https://github.com/ranger/ranger/commit/8a53196092a62aca21a421aeb7a7bc324ae5eaf8"
+  },
+  {
+    "sha": "9c0d3ba3495bac80142fad518e29b9061be94cc6",
+    "message": "img_display: Borrow implementation from imghdr\n\nimghdr is deprecated and will be dropped in Python 3.13. We only rely on\na very small part of it so we'll just carry that part.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-02-27T20:48:09+00:00",
+    "url": "https://github.com/ranger/ranger/commit/9c0d3ba3495bac80142fad518e29b9061be94cc6"
+  },
+  {
+    "sha": "4f8d36d27a026e83988b4abbdd6f96787c39c5ba",
+    "message": "browsercolumn: Avoid creating intermediate list for sum",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-02-27T18:51:27+00:00",
+    "url": "https://github.com/ranger/ranger/commit/4f8d36d27a026e83988b4abbdd6f96787c39c5ba"
+  },
+  {
+    "sha": "2a74ff7f4603279c26e808d69d31a11534f3b591",
+    "message": "Pylint: Tackle unnecessary-dunder-calls\n\ntest_fsobject: Setting the FM object doesn't need to happen in between\n               constructing and initializing the FS object.\n\nsettings: Use setattr built-in instead of __setattr__.\n\nkeybinding_parser: Refactor __init__ and clear so the former depends on\n                   the latter rather than the other way around.\n\nvcs: Refactor __init__ into a separate init_state function, called from\n     __init__ and elsewhere. This seems like a bit of a cop out to\n     please the Pylint overlords to me but it's not clear there is a\n     better substitute in this case.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-02-27T12:39:01+00:00",
+    "url": "https://github.com/ranger/ranger/commit/2a74ff7f4603279c26e808d69d31a11534f3b591"
+  },
+  {
+    "sha": "49dc66c62be4ece91b3fa42c7d21213675c8ab5d",
+    "message": "Pylint: Add MockFM to ignored-classes\n\nThis class is used to mock FM for a test and is missing most of the\nmembers but doesn't need them.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-02-25T22:29:48+00:00",
+    "url": "https://github.com/ranger/ranger/commit/49dc66c62be4ece91b3fa42c7d21213675c8ab5d"
+  },
+  {
+    "sha": "225222f2659fbaa43681552cb3a5ce52bda9ce57",
+    "message": "GHActions: Only PyLint on latest and bump 3.5 to 3.7\n\nGHActions refuses to install Python 3.5 now, oldest available seems to\nbe 3.7 despite what's on their list.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-02-22T16:09:23+00:00",
+    "url": "https://github.com/ranger/ranger/commit/225222f2659fbaa43681552cb3a5ce52bda9ce57"
+  },
+  {
+    "sha": "fb10fe6c9d5e99e352313dafeb4dc01ec6484990",
+    "message": "Make display of directory size in linemodes less misleading\n\n.. because when the cumulative size of a directory has not yet been\ndetermined, its size is actually the number of direct children.\nSo displaying byte suffixes in that case is incorrect.",
+    "author": "eMPee584",
+    "committer": "eMPee584",
+    "date": "2021-01-21T17:14:16+00:00",
+    "url": "https://github.com/ranger/ranger/commit/fb10fe6c9d5e99e352313dafeb4dc01ec6484990"
+  },
+  {
+    "sha": "51a7016f949d6017c58df7c9e1ab1bc4849739cd",
+    "message": "Merge branch 'master' into fix-error-whilest-copying-dangling-symlinks",
+    "author": "eMPee584",
+    "committer": "web-flow",
+    "date": "2023-02-26T16:18:28+00:00",
+    "url": "https://github.com/ranger/ranger/commit/51a7016f949d6017c58df7c9e1ab1bc4849739cd"
+  },
+  {
+    "sha": "e81adca37d5e0f0f97f9d2de31e397b0a181a9c0",
+    "message": "Merge branch 'add-nsxiv'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-02-22T18:29:07+00:00",
+    "url": "https://github.com/ranger/ranger/commit/e81adca37d5e0f0f97f9d2de31e397b0a181a9c0"
+  },
+  {
+    "sha": "579146bfb1a8b7286df020975d5dde92a0821988",
+    "message": "Fix nsxiv workaround\n\nCo-authored-by: gardockt <42496375+gardockt@users.noreply.github.com>",
+    "author": "toonn",
+    "committer": "web-flow",
+    "date": "2023-02-22T16:01:27+00:00",
+    "url": "https://github.com/ranger/ranger/commit/579146bfb1a8b7286df020975d5dde92a0821988"
+  },
+  {
+    "sha": "53cf383fcde533d249610d51bdeedf24f181091f",
+    "message": "Merge branch 'klieret-patch-1'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2023-02-22T15:58:10+00:00",
+    "url": "https://github.com/ranger/ranger/commit/53cf383fcde533d249610d51bdeedf24f181091f"
+  },
+  {
+    "sha": "07e1ca3eb59714ec105d6a365cba711cfb90f079",
+    "message": "Update actions.py",
+    "author": "soraxas",
+    "committer": "web-flow",
+    "date": "2023-02-15T02:50:24+00:00",
+    "url": "https://github.com/ranger/ranger/commit/07e1ca3eb59714ec105d6a365cba711cfb90f079"
+  },
+  {
+    "sha": "ddc7e375720ab12619df9038b0b8c2552739d490",
+    "message": "Disable multiplexer title renaming in Microsoft WSL\n\nModify the behavior of the _in_tmux and _in_screen functions added in\nhttps://github.com/ranger/ranger/commit/1cdcce0a44d031be13009a70e25cc4cf75789eac\nto detect if the current environment is not native Linux but Microsoft\nWSL and return False in this case to prevent calling the get_executables\nfunction, which extremely slows Ranger startup due to parsing `/mnt/c/*`\ndirectories from $PATH (for example, directories such as\n`/mnt/c/Users/`, `/mnt/c/WINDOWS/System32/`, '/mnt/c/Program Files/`,\netc. located on an NTFS Windows drive.)",
+    "author": "awerebea",
+    "committer": "awerebea",
+    "date": "2023-01-23T08:26:37+00:00",
+    "url": "https://github.com/ranger/ranger/commit/ddc7e375720ab12619df9038b0b8c2552739d490"
+  },
+  {
+    "sha": "fda686cd9600d575b1e2ba2f975a6cdf94f661b2",
+    "message": "Gracefully fallback when file(1) is not available",
+    "author": "soraxas",
+    "committer": "soraxas",
+    "date": "2022-12-01T14:59:44+00:00",
+    "url": "https://github.com/ranger/ranger/commit/fda686cd9600d575b1e2ba2f975a6cdf94f661b2"
+  },
+  {
+    "sha": "f8b304f74be20c56f8596e6ea312c7c041d0def4",
+    "message": "Merge branch 'hut/fix-contributing'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-11-24T11:48:11+00:00",
+    "url": "https://github.com/ranger/ranger/commit/f8b304f74be20c56f8596e6ea312c7c041d0def4"
+  },
+  {
+    "sha": "04129fbd8f9cc615db43d0201811529cf7442a59",
+    "message": "Merge branch 'jake-stewart/patch-1'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-11-23T12:57:23+00:00",
+    "url": "https://github.com/ranger/ranger/commit/04129fbd8f9cc615db43d0201811529cf7442a59"
+  },
+  {
+    "sha": "ed7f9e763b7d32055bf3eebf28392070658e296c",
+    "message": "Merge branch 'avalonv/master'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-11-22T11:51:35+00:00",
+    "url": "https://github.com/ranger/ranger/commit/ed7f9e763b7d32055bf3eebf28392070658e296c"
+  },
+  {
+    "sha": "a5681ceceb7fd5ebc0007cb1ff55d1703e3b156c",
+    "message": "img_display: Simplify RGB(A) conversion",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-11-21T13:07:45+00:00",
+    "url": "https://github.com/ranger/ranger/commit/a5681ceceb7fd5ebc0007cb1ff55d1703e3b156c"
+  },
+  {
+    "sha": "d9ff6d96507dd173f2e7663c660bbb85a47457cd",
+    "message": "doc: w3m preview compatible with Alacritty and tmux",
+    "author": "polyzen",
+    "committer": "web-flow",
+    "date": "2022-11-19T19:29:26+00:00",
+    "url": "https://github.com/ranger/ranger/commit/d9ff6d96507dd173f2e7663c660bbb85a47457cd"
+  },
+  {
+    "sha": "ae3af7cae4a4f652984adf88fb5f2d06f8decb85",
+    "message": "Merge branch 'vifon-vifon/rifle-exit-status'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-11-18T10:57:59+00:00",
+    "url": "https://github.com/ranger/ranger/commit/ae3af7cae4a4f652984adf88fb5f2d06f8decb85"
+  },
+  {
+    "sha": "7f37659f01ebce8fb4748a72310addf669233bab",
+    "message": "rifle: Format cmd in error for copying",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-11-17T13:01:40+00:00",
+    "url": "https://github.com/ranger/ranger/commit/7f37659f01ebce8fb4748a72310addf669233bab"
+  },
+  {
+    "sha": "ad97c134858064da77d000b98d6aab05d20ac7d9",
+    "message": "fm: Add nsxiv to sxiv workaround\n\nFixes #2671\n\nCo-authored-by: someApprentice <someApprentice@protonmail.com>",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-11-17T14:00:05+00:00",
+    "url": "https://github.com/ranger/ranger/commit/ad97c134858064da77d000b98d6aab05d20ac7d9"
+  },
+  {
+    "sha": "d1b132530da05949eb899b9c10772f801c24a20b",
+    "message": "Merge branch 'N-R-K-sxiv_rifle_stuff'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-11-17T11:51:42+00:00",
+    "url": "https://github.com/ranger/ranger/commit/d1b132530da05949eb899b9c10772f801c24a20b"
+  },
+  {
+    "sha": "98ae07b62f9e68c4658c34d432ff590db3e54f13",
+    "message": "rifle_sxiv: Update comments",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-11-17T11:49:25+00:00",
+    "url": "https://github.com/ranger/ranger/commit/98ae07b62f9e68c4658c34d432ff590db3e54f13"
+  },
+  {
+    "sha": "41903663a2d6806758a75715fb3c9cea5c0313e4",
+    "message": "Merge branch 'unsupported-terminfo-cap'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-11-17T11:10:25+00:00",
+    "url": "https://github.com/ranger/ranger/commit/41903663a2d6806758a75715fb3c9cea5c0313e4"
+  },
+  {
+    "sha": "64bfa17deb824cf517d7af6f2592a063abfe644c",
+    "message": "ui: Guard terminal capabalities\n\nWe call `decode` on the result of calls to `tigetstr` but that returns\n`None` if the current terminfo does not support the capability we ask\nfor.\n\nFixes #2587",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-06-15T14:49:20+00:00",
+    "url": "https://github.com/ranger/ranger/commit/64bfa17deb824cf517d7af6f2592a063abfe644c"
+  },
+  {
+    "sha": "0cbd8402789f40dbc30fd45f9e4ac01bd8d44059",
+    "message": "Merge branch 'kianmeng-fix-typos'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-11-16T14:57:56+00:00",
+    "url": "https://github.com/ranger/ranger/commit/0cbd8402789f40dbc30fd45f9e4ac01bd8d44059"
+  },
+  {
+    "sha": "e58366125228ca0ecebb9fec21566e795af57742",
+    "message": "changelog, commands: Fix typos\n\nTakes care of typos in user-facing files and elsewhere.",
+    "author": "kianmeng",
+    "committer": "toonn",
+    "date": "2022-06-14T11:08:42+00:00",
+    "url": "https://github.com/ranger/ranger/commit/e58366125228ca0ecebb9fec21566e795af57742"
+  },
+  {
+    "sha": "6df81f31c3148251febe0600873bb55ee627a5bb",
+    "message": "Recommend use of pipx over pip installation\n\npipx installs ranger in an isolated environment and `pipx run` commands will also not be \"distracted\" by conda or virtual environments (avoiding having to install ranger for every such environment)",
+    "author": "klieret",
+    "committer": "web-flow",
+    "date": "2022-11-15T17:22:12+00:00",
+    "url": "https://github.com/ranger/ranger/commit/6df81f31c3148251febe0600873bb55ee627a5bb"
+  },
+  {
+    "sha": "d4512efa351bba17804e4ae481df2bb95f1af7e4",
+    "message": "Remove non-existent paths from fm.start_paths",
+    "author": "awerebea",
+    "committer": "awerebea",
+    "date": "2022-11-10T13:58:32+00:00",
+    "url": "https://github.com/ranger/ranger/commit/d4512efa351bba17804e4ae481df2bb95f1af7e4"
+  },
+  {
+    "sha": "2bc4efdf0c18e8e5db0f3170a1a4cf33fba883fa",
+    "message": "Merge pull request #2619 from bryant/prevent-du-dupes\n\nCheck for --apparent-size before invoking on cwd.",
+    "author": "vifon",
+    "committer": "web-flow",
+    "date": "2022-11-01T23:45:34+00:00",
+    "url": "https://github.com/ranger/ranger/commit/2bc4efdf0c18e8e5db0f3170a1a4cf33fba883fa"
+  },
+  {
+    "sha": "264e343dfc34af68272b1a35c212d9008d80fab0",
+    "message": "Use `printf` instead of `echo`.\n\nPer vifon on IRC.",
+    "author": "bryant",
+    "committer": "bryant",
+    "date": "2022-11-01T23:36:23+00:00",
+    "url": "https://github.com/ranger/ranger/commit/264e343dfc34af68272b1a35c212d9008d80fab0"
+  },
+  {
+    "sha": "1b07cc233569f444e0a06ea0e62242dc21a4bcf5",
+    "message": "Check for --apparent-size before invoking on cwd.\n\nIn general, it is possible for du to emit output and still return failure.\n\nPreviously, this resulted in duplicate entries on systems that support both long\nand short options (since both parts of the AND-OR are run).\n\nHere, we prevent duplicates by only having one outputting du invocation, at the\ncost of extra assumptions:\n\n- /dev/null is readable and length 0.\n- Short options are always supported.",
+    "author": "bryant",
+    "committer": "bryant",
+    "date": "2022-05-04T11:09:38+00:00",
+    "url": "https://github.com/ranger/ranger/commit/1b07cc233569f444e0a06ea0e62242dc21a4bcf5"
+  },
+  {
+    "sha": "496da77f3bf369a83288eade78c84b1c36ca4c81",
+    "message": "Remove duplicate tabs on startup\n\nWith the `save_tabs_on_exit=true` option, every time Ranger is started\nwithout explicitly specifying which tabs to open, a new tab is first\ncreated for the current working directory, and then the previously saved\ntabs from the last session are added. So if the current directory was\nalready in the list from the previous session, then it was saved twice\non the next exit.\nTry opening multiple tabs in Ranger, and then opening and closing Ranger\nfrom the same path multiple times in a row. You will see that every time\nyou run it, a new tab will be created with the same path. Since it\ndoesn't make much sense to keep multiple tabs with the same path,\nI suggest removing duplicates from `fm.start_paths` at startup.",
+    "author": "awerebea",
+    "committer": "awerebea",
+    "date": "2022-10-25T20:29:20+00:00",
+    "url": "https://github.com/ranger/ranger/commit/496da77f3bf369a83288eade78c84b1c36ca4c81"
+  },
+  {
+    "sha": "7171fe43b7f3568fc8fcfc085077ae615010dc1a",
+    "message": "doc: Regenerate ranger man page",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-10-08T16:39:03+00:00",
+    "url": "https://github.com/ranger/ranger/commit/7171fe43b7f3568fc8fcfc085077ae615010dc1a"
+  },
+  {
+    "sha": "60cddc6944eaad37a16e3b0a42e9a908fd3fba56",
+    "message": "remove outdated information on security-relevant bugs",
+    "author": "hut",
+    "committer": "hut",
+    "date": "2022-10-08T16:28:01+00:00",
+    "url": "https://github.com/ranger/ranger/commit/60cddc6944eaad37a16e3b0a42e9a908fd3fba56"
+  },
+  {
+    "sha": "276301a00ad4f46f03254a63999e42225bbaefed",
+    "message": "Update ranger.pod\n\nAdd missing verb",
+    "author": "konlaasz",
+    "committer": "web-flow",
+    "date": "2022-09-22T06:51:30+00:00",
+    "url": "https://github.com/ranger/ranger/commit/276301a00ad4f46f03254a63999e42225bbaefed"
+  },
+  {
+    "sha": "09e0ac999095592536d62262bc05c7f5a48f8bcd",
+    "message": "Merge branch 'master' into patch-1",
+    "author": "jake-stewart",
+    "committer": "web-flow",
+    "date": "2022-09-15T07:40:06+00:00",
+    "url": "https://github.com/ranger/ranger/commit/09e0ac999095592536d62262bc05c7f5a48f8bcd"
+  },
+  {
+    "sha": "92e4c6a9b420526547eb9b5f67c2de169fc13785",
+    "message": "remove trailing and fix indent",
+    "author": "avalonv",
+    "committer": "avalonv",
+    "date": "2022-08-23T20:23:46+00:00",
+    "url": "https://github.com/ranger/ranger/commit/92e4c6a9b420526547eb9b5f67c2de169fc13785"
+  },
+  {
+    "sha": "775f8727c8760cfe32bc79f515e26a1fc0a6674d",
+    "message": "Fix case where info[\"transparent\"] could be equal to a falsey value and still trigger warning",
+    "author": null,
+    "committer": null,
+    "date": "2022-08-14T00:48:01+00:00",
+    "url": "https://github.com/ranger/ranger/commit/775f8727c8760cfe32bc79f515e26a1fc0a6674d"
+  },
+  {
+    "sha": "0ffcde7bd3733d8cd53d835578504dbac50bb417",
+    "message": "Fix image display for palette images with transparency\n\nEven if image is not in RGB or RGBA format, it could still contain\ntransparency information.\n\nFixes: https://github.com/ranger/ranger/issues/2690",
+    "author": null,
+    "committer": null,
+    "date": "2022-08-13T23:38:47+00:00",
+    "url": "https://github.com/ranger/ranger/commit/0ffcde7bd3733d8cd53d835578504dbac50bb417"
+  },
+  {
+    "sha": "fcf44f6f12506fa0096cb6468de6a2706bbfaf51",
+    "message": "Merge branch 'test-interpreter-directive'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-08-01T11:38:04+00:00",
+    "url": "https://github.com/ranger/ranger/commit/fcf44f6f12506fa0096cb6468de6a2706bbfaf51"
+  },
+  {
+    "sha": "5291b15d3a105c99aa2dc9f1fb46e8fd42f91cff",
+    "message": "manpage_completion_test: Change interpreter directive\n\nOn systems that do not put Python at `/usr/bin/python` the original\nshebang line causes a cryptic error from make saying the file doesn't\nexist but it's actually the interpreter not being found. `/usr/bin/env`\nshould be more pervasive and respect venvs and such.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-08-01T11:32:12+00:00",
+    "url": "https://github.com/ranger/ranger/commit/5291b15d3a105c99aa2dc9f1fb46e8fd42f91cff"
+  },
+  {
+    "sha": "b454d5d91e842d20f7d6c88c00669dfd3216b00c",
+    "message": "Merge branch 'anakimluke-patch-1'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-07-29T10:41:47+00:00",
+    "url": "https://github.com/ranger/ranger/commit/b454d5d91e842d20f7d6c88c00669dfd3216b00c"
+  },
+  {
+    "sha": "c5d29b9ae13b5388769e5f20a27d415de8924174",
+    "message": "Merge branch 'master' into patch-1",
+    "author": "jake-stewart",
+    "committer": "web-flow",
+    "date": "2022-06-20T00:39:06+00:00",
+    "url": "https://github.com/ranger/ranger/commit/c5d29b9ae13b5388769e5f20a27d415de8924174"
+  },
+  {
+    "sha": "7e2d1613c9c52b7c2090eb3db49c65a8ec42c219",
+    "message": "Merge branch 'victorbnl-viewnior-config'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-06-15T13:25:34+00:00",
+    "url": "https://github.com/ranger/ranger/commit/7e2d1613c9c52b7c2090eb3db49c65a8ec42c219"
+  },
+  {
+    "sha": "2cb29c2a2a602b1a62755cf7297f69cd323ccd44",
+    "message": "Merge branch 'jmcantrell-master'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-06-13T22:16:58+00:00",
+    "url": "https://github.com/ranger/ranger/commit/2cb29c2a2a602b1a62755cf7297f69cd323ccd44"
+  },
+  {
+    "sha": "814824e86d09cea267e6cdda07785fd99647fdc0",
+    "message": "Revert \"Merge branch 'jmcantrell-master'\"\n\nThis reverts commit ff909fab98f5941d9e59c983fed787256c35e12d, reversing\nchanges made to fb449326663baa91f5ce91b996778cfd5501030e.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-06-13T22:12:48+00:00",
+    "url": "https://github.com/ranger/ranger/commit/814824e86d09cea267e6cdda07785fd99647fdc0"
+  },
+  {
+    "sha": "913a1e4af12d88a29656c60f7ba2ed0cb5938148",
+    "message": "browsercolumn: Only add the separator when needed\n\nWhen predisplay_right is empty (which is the case when vcs_aware is\noff), the separator should be omitted. This fixes the error introduced\nby my last commit.",
+    "author": "jmcantrell",
+    "committer": "jmcantrell",
+    "date": "2022-06-13T22:08:51+00:00",
+    "url": "https://github.com/ranger/ranger/commit/913a1e4af12d88a29656c60f7ba2ed0cb5938148"
+  },
+  {
+    "sha": "d8311106abd2925e62650ca371f46bb7648463ca",
+    "message": "Merge branch 'pylint'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-06-13T13:50:28+00:00",
+    "url": "https://github.com/ranger/ranger/commit/d8311106abd2925e62650ca371f46bb7648463ca"
+  },
+  {
+    "sha": "9473bd0612d3ca6b3a2a62b8d9ea5a103503eadb",
+    "message": "GHActions: Refrain from installing PyLint for tests\n\nNot all versions of Python we test with support installing the PyLint\nversion we need and the tests don't require PyLint anyway, so no need to\ninstall any version of PyLint at all.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-06-13T13:22:09+00:00",
+    "url": "https://github.com/ranger/ranger/commit/9473bd0612d3ca6b3a2a62b8d9ea5a103503eadb"
+  },
+  {
+    "sha": "ff909fab98f5941d9e59c983fed787256c35e12d",
+    "message": "Merge branch 'jmcantrell-master'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-06-12T19:48:07+00:00",
+    "url": "https://github.com/ranger/ranger/commit/ff909fab98f5941d9e59c983fed787256c35e12d"
+  },
+  {
+    "sha": "7ef07526784ac289a4991f52c918b5456164c7af",
+    "message": "browsercolumn: Fix separator depth\n\nIt looks like the separator is being unexpectedly flattened by the list\nconcatenation.",
+    "author": "jmcantrell",
+    "committer": "jmcantrell",
+    "date": "2022-06-11T22:51:04+00:00",
+    "url": "https://github.com/ranger/ranger/commit/7ef07526784ac289a4991f52c918b5456164c7af"
+  },
+  {
+    "sha": "fb449326663baa91f5ce91b996778cfd5501030e",
+    "message": "Merge branch 'pylint'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-06-10T13:14:26+00:00",
+    "url": "https://github.com/ranger/ranger/commit/fb449326663baa91f5ce91b996778cfd5501030e"
+  },
+  {
+    "sha": "0368c26ecc1335c88c39befbd46c4826e09ffd55",
+    "message": "GHActions: Rerun PyLint when requirements.txt changes",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-06-10T13:13:45+00:00",
+    "url": "https://github.com/ranger/ranger/commit/0368c26ecc1335c88c39befbd46c4826e09ffd55"
+  },
+  {
+    "sha": "00c84187ece4cddd0299528b5c722d85ea129c90",
+    "message": "pylint: Pin to 2.13.9\n\nAs of 2.14.0 PyLint dropped the python3 port checker. This means many of\nthe features we want to disable, because we need syntax compatible with\nPython 2 are gone and we can no longer disable the checks.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-06-10T12:30:54+00:00",
+    "url": "https://github.com/ranger/ranger/commit/00c84187ece4cddd0299528b5c722d85ea129c90"
+  },
+  {
+    "sha": "1759b065335b5f1c97ba66b6a707e24ec3731a40",
+    "message": "Merge branch 'line-number-width'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-06-10T11:55:56+00:00",
+    "url": "https://github.com/ranger/ranger/commit/1759b065335b5f1c97ba66b6a707e24ec3731a40"
+  },
+  {
+    "sha": "1b8b77847b884d61ca693d0578344e6197fc1403",
+    "message": "Make pylint shush about indentation and simplify-boolean-expression",
+    "author": "eMPee584",
+    "committer": "eMPee584",
+    "date": "2022-06-06T20:27:06+00:00",
+    "url": "https://github.com/ranger/ranger/commit/1b8b77847b884d61ca693d0578344e6197fc1403"
+  },
+  {
+    "sha": "b7f12d6093221e18d3283be03c6608d0558fe3db",
+    "message": "Fix \"Loader work process failed\" error when copying dangling symlinks",
+    "author": "eMPee584",
+    "committer": "eMPee584",
+    "date": "2022-06-06T16:53:05+00:00",
+    "url": "https://github.com/ranger/ranger/commit/b7f12d6093221e18d3283be03c6608d0558fe3db"
+  },
+  {
+    "sha": "6cef19e07fe3dfe905d81fa134dcf5b4089f6780",
+    "message": "browsercolumn: Use number of items for width\n\nThe width of the widest line number, which is often the last one visible\nin the list is not always the same thing as the width of the item that\nwould be at the very bottom of the screen. When a directory contains\nfewer items than lines are available for display, the former can have\nfewer digits.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-05-27T12:07:21+00:00",
+    "url": "https://github.com/ranger/ranger/commit/6cef19e07fe3dfe905d81fa134dcf5b4089f6780"
+  },
+  {
+    "sha": "72dab6555185ce92e3fb50e7f857f981cc1a7f83",
+    "message": "browsercolumn: Take into account one_indexed setting\n\nLine number width calculation was ignoring the one_indexed setting. This\nmeant recalculating the width one line too late.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-05-27T11:57:58+00:00",
+    "url": "https://github.com/ranger/ranger/commit/72dab6555185ce92e3fb50e7f857f981cc1a7f83"
+  },
+  {
+    "sha": "2fbf622751e7abd97ba4843623eb549dfa789c31",
+    "message": "browsercolumn: Lowercase line_numbers in key\n\nThe `line_numbers` setting is a string but case shouldn't matter,\nespecially for caching, this is handled in branches already but the\ncaching key was overlooked.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-05-26T22:05:37+00:00",
+    "url": "https://github.com/ranger/ranger/commit/2fbf622751e7abd97ba4843623eb549dfa789c31"
+  },
+  {
+    "sha": "14ec178db8291cf14b5cff933f82e9de75092e90",
+    "message": "browsercolumn: Refactor linum_text_len\n\nThe calculation isn't difficult but the lines were long and there's\nseveral branches involved. Giving `len(str())` a name and introducing\nnames for intermediate results should make it easier to comprehend",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-05-26T22:02:48+00:00",
+    "url": "https://github.com/ranger/ranger/commit/14ec178db8291cf14b5cff933f82e9de75092e90"
+  },
+  {
+    "sha": "3461f24de6d816aa4eab5de4ed6a019f80a61b41",
+    "message": "browsercolumn: Fix relative line number width\n\nFor relative line numbers the width that actually matters is the width\nfor all the displayed line numbers. The width of the largest index of\nthe displayed files doesn't matter. Only the width of the relative\nindices and the width of the currently highlighted item's index, unless\n`relative_current_zero` is enabled.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-05-26T18:20:22+00:00",
+    "url": "https://github.com/ranger/ranger/commit/3461f24de6d816aa4eab5de4ed6a019f80a61b41"
+  },
+  {
+    "sha": "9b47c41a3717ebcb7deeccd0ba947eb50069634e",
+    "message": "browsercolumn: Include linum_text_len in key\n\nThe width of an item needs to be recalculated if the width of the line\nnumbers changes. This happens every time we get to another order of\nmagnitude (an additional digit).\n\nThis is based on [review\ncomments](https://github.com/ranger/ranger/pull/2346#issuecomment-1062257526)\nfrom markus-bauer. The solution opted for here is basically their second\nbullet point. I tried the third bullet point first, replacing\n`line_numbers` by `linum_text_len` in the key but this requires\nrecalculating `linum_text_len` to be zero when line numbers are\ndisabled, which feels like a somewhat clunky overloading while we have a\nperfectly usable boolean flag available.\n\nCloses #2346\n\nCo-authored-by: markus-bauer <mail.markus.bauer@gmail.com>",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-05-26T18:11:46+00:00",
+    "url": "https://github.com/ranger/ranger/commit/9b47c41a3717ebcb7deeccd0ba947eb50069634e"
+  },
+  {
+    "sha": "c9cb40d86bcfb7cff6453d99ba0ed70356203b5c",
+    "message": "browsercolumn: Remove off-by-one trailing space\n\nThe file size was always followed by a space in case it needed to be\nseparated from other trailing information but this should only happen if\nanything actually follows it.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-05-26T18:10:19+00:00",
+    "url": "https://github.com/ranger/ranger/commit/c9cb40d86bcfb7cff6453d99ba0ed70356203b5c"
+  },
+  {
+    "sha": "5db21cc02e10027bfc1148f85664c2c44b6b631d",
+    "message": "browsercolumn: Accept line_numbers case insensitively",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-05-26T18:07:47+00:00",
+    "url": "https://github.com/ranger/ranger/commit/5db21cc02e10027bfc1148f85664c2c44b6b631d"
+  },
+  {
+    "sha": "4d15badcccf029b9c400df56d4aaf865f7409456",
+    "message": "browsercolumn: Fix off-by-one in line number width\n\nThe status bar wasn't taken into account when calculating the width of\nthe visible line numbers. This meant the width would change right before\na number with an extra digit appeared or one later than when it\ndisappeared.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-05-26T15:15:51+00:00",
+    "url": "https://github.com/ranger/ranger/commit/4d15badcccf029b9c400df56d4aaf865f7409456"
+  },
+  {
+    "sha": "aaf032252e428a1f0d2f3c6f742811f7f4b880c2",
+    "message": "Merge branch 'pylint'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-05-26T14:05:30+00:00",
+    "url": "https://github.com/ranger/ranger/commit/aaf032252e428a1f0d2f3c6f742811f7f4b880c2"
+  },
+  {
+    "sha": "ff0d4852010bedbd19679c21f3729aeb1770f132",
+    "message": "test_py2_compat: Ignore error message positions",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-05-26T13:59:10+00:00",
+    "url": "https://github.com/ranger/ranger/commit/ff0d4852010bedbd19679c21f3729aeb1770f132"
+  },
+  {
+    "sha": "5514b1cf6d5e0fbed8c66e78c2446544325b409b",
+    "message": "runner: Initialize variables outside of try-except",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-05-26T13:28:44+00:00",
+    "url": "https://github.com/ranger/ranger/commit/5514b1cf6d5e0fbed8c66e78c2446544325b409b"
+  },
+  {
+    "sha": "4a1fc7eb92f11145e945d69e6dd6a0730b5c17c4",
+    "message": "accumulator: Make get_list an abstract method\n\nImplementations need the `self` parameter and PyLint complains when the\nnumber of arguments changes. Since it's never used without\nreimplementation, `@abstractmethod` is appropriate.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-05-26T13:22:44+00:00",
+    "url": "https://github.com/ranger/ranger/commit/4a1fc7eb92f11145e945d69e6dd6a0730b5c17c4"
+  },
+  {
+    "sha": "9252d69ede0b2a086fb7359706d7ef58b41e6561",
+    "message": "colorscheme: Make use an abstract method\n\nThe `use` method has always been decorated as being a `@staticmethod`.\nMany colorschemes use fields to store certain properties, these then\nneed to be accessed using `self`. This isn't possible with a static\nmethod so they override it with a regular method. This is fine as far as\nPython is concerned but PyLint doesn't like the `self` parameters adding\nan argument to the method.\n\nAll colorschemes should actually implement the `use` method anyway so\nmaking it an `@abstractmethod` seems appropriate and allows us to\ninclude the `self` argument.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-05-26T13:13:09+00:00",
+    "url": "https://github.com/ranger/ranger/commit/9252d69ede0b2a086fb7359706d7ef58b41e6561"
+  },
+  {
+    "sha": "b7d6a04a8fccf1786cdb69a891101985b093ed17",
+    "message": "Fix NAME not displaying in man pages",
+    "author": "jake-stewart",
+    "committer": "web-flow",
+    "date": "2022-05-10T07:47:07+00:00",
+    "url": "https://github.com/ranger/ranger/commit/b7d6a04a8fccf1786cdb69a891101985b093ed17"
+  },
+  {
+    "sha": "eba2fc39ef838213d9c9e3535d2403017089f840",
+    "message": "Mention viewmode key binding in man",
+    "author": "zaeph",
+    "committer": "zaeph",
+    "date": "2022-04-24T17:18:01+00:00",
+    "url": "https://github.com/ranger/ranger/commit/eba2fc39ef838213d9c9e3535d2403017089f840"
+  },
+  {
+    "sha": "391f061cb0b0cfa8266c0651f2a6d948f22e01dd",
+    "message": "Merge remote-tracking branch 'ferdinandyb/ipynb_preview'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-04-01T19:35:20+00:00",
+    "url": "https://github.com/ranger/ranger/commit/391f061cb0b0cfa8266c0651f2a6d948f22e01dd"
+  },
+  {
+    "sha": "404d766e80abc77faf7d54555f5c33ee205223ea",
+    "message": "make requested changes",
+    "author": "anakimluke",
+    "committer": "anakimluke",
+    "date": "2022-03-21T19:19:48+00:00",
+    "url": "https://github.com/ranger/ranger/commit/404d766e80abc77faf7d54555f5c33ee205223ea"
+  },
+  {
+    "sha": "cea4d7992a8c7abc71604d6a41ae113a0c15abb2",
+    "message": "rifle.conf: add xviewer for image mime type",
+    "author": "anakimluke",
+    "committer": "anakimluke",
+    "date": "2022-02-19T12:36:25+00:00",
+    "url": "https://github.com/ranger/ranger/commit/cea4d7992a8c7abc71604d6a41ae113a0c15abb2"
+  },
+  {
+    "sha": "89d3683e42f9d220e7e888edc5d82bdb29f423c3",
+    "message": "Merge branch 'SuperNici-drawioPreview'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-03-18T18:45:22+00:00",
+    "url": "https://github.com/ranger/ranger/commit/89d3683e42f9d220e7e888edc5d82bdb29f423c3"
+  },
+  {
+    "sha": "b54f694e99fa5eec0f6833f11a181d2ec96b5505",
+    "message": "doc: Add draw.io dependency to man page",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-03-18T18:34:27+00:00",
+    "url": "https://github.com/ranger/ranger/commit/b54f694e99fa5eec0f6833f11a181d2ec96b5505"
+  },
+  {
+    "sha": "7cd459fd764c77d3901f1b9303f5b41c4cee939a",
+    "message": "README: Add draw.io dependency",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-03-18T18:16:38+00:00",
+    "url": "https://github.com/ranger/ranger/commit/7cd459fd764c77d3901f1b9303f5b41c4cee939a"
+  },
+  {
+    "sha": "715b5aa0bc42fab32bf0389b971149280e54b594",
+    "message": "scope: Fix draw.io width and enable by default",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-03-18T17:55:00+00:00",
+    "url": "https://github.com/ranger/ranger/commit/715b5aa0bc42fab32bf0389b971149280e54b594"
+  },
+  {
+    "sha": "bdd90a730d0ca3e26376dc1247a6f5fc29011b4d",
+    "message": "scope: Move draw.io preview to handle_image",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-03-18T17:54:27+00:00",
+    "url": "https://github.com/ranger/ranger/commit/bdd90a730d0ca3e26376dc1247a6f5fc29011b4d"
+  },
+  {
+    "sha": "164c44c599daa814f9e5b773e074a97834554c5c",
+    "message": "Makefile: Drop README.md from man page requisites\n\nI believe at some point I added the `README.md` to the prerequisites for\nthe man pages so we wouldn't forget to update them whenever the README\nwas touched. This hasn't worked very well and it often makes\nparticularly the rifle man page regenerate when not needed.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-03-18T18:25:33+00:00",
+    "url": "https://github.com/ranger/ranger/commit/164c44c599daa814f9e5b773e074a97834554c5c"
+  },
+  {
+    "sha": "4f38c63ef0725f402a518b7f7c272bfefb8bd5d6",
+    "message": "doc: Split lines in man page",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-03-18T18:22:49+00:00",
+    "url": "https://github.com/ranger/ranger/commit/4f38c63ef0725f402a518b7f7c272bfefb8bd5d6"
+  },
+  {
+    "sha": "6ab96ec304f7aa5dabd47448908cccd5f0a55a1b",
+    "message": "doc: Add openscad dependency to man page",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-03-18T18:21:14+00:00",
+    "url": "https://github.com/ranger/ranger/commit/6ab96ec304f7aa5dabd47448908cccd5f0a55a1b"
+  },
+  {
+    "sha": "85050cc349f3893869f1f4e4a79263a234253b92",
+    "message": "doc: Fix manpage for name filter_stack filter\n\nFixes #2548",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-02-27T14:20:11+00:00",
+    "url": "https://github.com/ranger/ranger/commit/85050cc349f3893869f1f4e4a79263a234253b92"
+  },
+  {
+    "sha": "f52c7bef0528f03db0eb8947797c4cf3b6281b86",
+    "message": "Merge branch 'openscad-doc'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-03-18T18:30:06+00:00",
+    "url": "https://github.com/ranger/ranger/commit/f52c7bef0528f03db0eb8947797c4cf3b6281b86"
+  },
+  {
+    "sha": "bd94515a788a0f43d55132342a94a48cfb714f54",
+    "message": "Makefile: Drop README.md from man page requisites\n\nI believe at some point I added the `README.md` to the prerequisites for\nthe man pages so we wouldn't forget to update them whenever the README\nwas touched. This hasn't worked very well and it often makes\nparticularly the rifle man page regenerate when not needed.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-03-18T18:25:33+00:00",
+    "url": "https://github.com/ranger/ranger/commit/bd94515a788a0f43d55132342a94a48cfb714f54"
+  },
+  {
+    "sha": "8c7486798abb5f5d6b531e148b8bf54a36f5aa73",
+    "message": "doc: Split lines in man page",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-03-18T18:22:49+00:00",
+    "url": "https://github.com/ranger/ranger/commit/8c7486798abb5f5d6b531e148b8bf54a36f5aa73"
+  },
+  {
+    "sha": "6312c0e598076fa1fc6a2b7aecbffd650f4ce154",
+    "message": "doc: Add openscad dependency to man page",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-03-18T18:21:14+00:00",
+    "url": "https://github.com/ranger/ranger/commit/6312c0e598076fa1fc6a2b7aecbffd650f4ce154"
+  },
+  {
+    "sha": "6bfe12a92ca2d92ad29d0d2a4a2d30802b818faa",
+    "message": "rifle_sxiv: properly fallback on non-valid extensions\n\noriginally we checked the extension to make sure the argument is an\nimage to avoid edge cases like this:\n\n\t./a        # is a dir\n\t./a.jpg\n\nwhere running `rifle_sxiv a` would open up `a.jpg` instead of `a` the\ndirectory.\n\nhowever the is_img function was not correct as it would fail on upper\ncase extensions, such as `a.JPG`.\n\ninstead of doing extension check in two places, now we just have a\nis_img_extension() function which checks for extension\ncase-insensitively via grep.\n\nin short:\n\n* this checks the extension case-insensitively\n* reduces some code duplication\n* sxiv will print an error msg for invalid files instead of the script\n  silently exiting\n\nthis is probably a tad bit slower, but IMO worth the trade.",
+    "author": "N-R-K",
+    "committer": "N-R-K",
+    "date": "2022-03-12T09:02:13+00:00",
+    "url": "https://github.com/ranger/ranger/commit/6bfe12a92ca2d92ad29d0d2a4a2d30802b818faa"
+  },
+  {
+    "sha": "0dc9e130d0c3d4634e84b15e73c84537b2bdb813",
+    "message": "rifle_sxiv: add some more image extensions\n\nImlib2 v1.8.0 adds loaders for svg, heif and avif.\nico support seems to have been there for a while.\nadd all these to known image extensions.",
+    "author": "N-R-K",
+    "committer": "N-R-K",
+    "date": "2022-03-12T08:59:44+00:00",
+    "url": "https://github.com/ranger/ranger/commit/0dc9e130d0c3d4634e84b15e73c84537b2bdb813"
+  },
+  {
+    "sha": "57de700dd3c0ee2350c087ce949f3b72a63284cd",
+    "message": "Add viewnior in rifle config",
+    "author": null,
+    "committer": null,
+    "date": "2022-03-05T17:00:08+00:00",
+    "url": "https://github.com/ranger/ranger/commit/57de700dd3c0ee2350c087ce949f3b72a63284cd"
+  },
+  {
+    "sha": "e3ca4e75daa82d6fcf8d12406adf8e187e4750a1",
+    "message": "Merge branch 'doc-filterstack'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-02-27T17:45:58+00:00",
+    "url": "https://github.com/ranger/ranger/commit/e3ca4e75daa82d6fcf8d12406adf8e187e4750a1"
+  },
+  {
+    "sha": "9d1b31cd6c16e98e45e82d11c0cbdcba461e6a91",
+    "message": "doc: Fix manpage for name filter_stack filter\n\nFixes #2548",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-02-27T14:20:11+00:00",
+    "url": "https://github.com/ranger/ranger/commit/9d1b31cd6c16e98e45e82d11c0cbdcba461e6a91"
+  },
+  {
+    "sha": "8ebf5c329ad2cf9dddd0c3ab08b7d609e7dfab4d",
+    "message": "Acknowledge and report the exit status of the rifle'd commands",
+    "author": "vifon",
+    "committer": "vifon",
+    "date": "2022-02-21T12:42:56+00:00",
+    "url": "https://github.com/ranger/ranger/commit/8ebf5c329ad2cf9dddd0c3ab08b7d609e7dfab4d"
+  },
+  {
+    "sha": "49bb550cb2fbef22e2b10782d6aa2afe0dc61943",
+    "message": "fix indent",
+    "author": "NiciTheNici",
+    "committer": "NiciTheNici",
+    "date": "2022-02-13T18:14:34+00:00",
+    "url": "https://github.com/ranger/ranger/commit/49bb550cb2fbef22e2b10782d6aa2afe0dc61943"
+  },
+  {
+    "sha": "93ace2a4b6e9788adecd690020dc57e576c608cd",
+    "message": "add drawio Image-Preview",
+    "author": "NiciTheNici",
+    "committer": "NiciTheNici",
+    "date": "2022-02-13T17:50:30+00:00",
+    "url": "https://github.com/ranger/ranger/commit/93ace2a4b6e9788adecd690020dc57e576c608cd"
+  },
+  {
+    "sha": "7a5f820e760c7ce2f93e2a5f0e91677b46252ea9",
+    "message": "Merge branch 'pylint'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-02-05T18:31:22+00:00",
+    "url": "https://github.com/ranger/ranger/commit/7a5f820e760c7ce2f93e2a5f0e91677b46252ea9"
+  },
+  {
+    "sha": "e3c90e2f758ebd94de8cd228d27ef5e1e4cda817",
+    "message": "Actions: Pytests no longer compatible with Python <3.6\n\nWe need to test f-strings now and it's a bother making that compatible\nwith Python 2.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-02-05T18:23:10+00:00",
+    "url": "https://github.com/ranger/ranger/commit/e3c90e2f758ebd94de8cd228d27ef5e1e4cda817"
+  },
+  {
+    "sha": "bf51686396df97f4ebffae3d252b48569f970230",
+    "message": "vcs: Switch from deprecated isSet to is_set",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-02-05T18:11:47+00:00",
+    "url": "https://github.com/ranger/ranger/commit/bf51686396df97f4ebffae3d252b48569f970230"
+  },
+  {
+    "sha": "dc7c3a958f870dc13c9802eccf7878b58c2eda71",
+    "message": "test_py2_compat: Test f-string detection",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-02-05T18:05:45+00:00",
+    "url": "https://github.com/ranger/ranger/commit/dc7c3a958f870dc13c9802eccf7878b58c2eda71"
+  },
+  {
+    "sha": "9eaffdc8ca1e3c01fe9f209a9105dab691d236bc",
+    "message": "config.pylintrc: Don't consider f-strings",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-02-05T18:04:50+00:00",
+    "url": "https://github.com/ranger/ranger/commit/9eaffdc8ca1e3c01fe9f209a9105dab691d236bc"
+  },
+  {
+    "sha": "c8d21c6a9e33aacf936c52e8f400bd909b043e1a",
+    "message": "img_display: Use `in` Pythonism",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-02-05T18:03:54+00:00",
+    "url": "https://github.com/ranger/ranger/commit/c8d21c6a9e33aacf936c52e8f400bd909b043e1a"
+  },
+  {
+    "sha": "39ad2c3c56fe7725b7e635a5160cc60bacde13f8",
+    "message": "loader: Use `in` Pythonism",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-02-05T18:03:41+00:00",
+    "url": "https://github.com/ranger/ranger/commit/39ad2c3c56fe7725b7e635a5160cc60bacde13f8"
+  },
+  {
+    "sha": "4388a5e93a96cb71822424f3e172e4ddb923a4b2",
+    "message": "file: Use `in` Pythonism",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-02-05T18:03:01+00:00",
+    "url": "https://github.com/ranger/ranger/commit/4388a5e93a96cb71822424f3e172e4ddb923a4b2"
+  },
+  {
+    "sha": "0997b432d3c6bf532d66c26f10a9091d8da79a6b",
+    "message": "Trying to ban f-strings",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-02-05T17:17:14+00:00",
+    "url": "https://github.com/ranger/ranger/commit/0997b432d3c6bf532d66c26f10a9091d8da79a6b"
+  },
+  {
+    "sha": "c744128d0775e9de9db73a4f2185037d6a42a92c",
+    "message": "pylintrc: Disable consider-using-f-string\n\nThese were introduced in 3.6 so they're not an option. Otherwise they'd\nbe a good idea.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-02-05T17:01:23+00:00",
+    "url": "https://github.com/ranger/ranger/commit/c744128d0775e9de9db73a4f2185037d6a42a92c"
+  },
+  {
+    "sha": "796fd9c36750047949d1b22bd71bfbe2586a5717",
+    "message": "Revert \"convert_papermode_to_metadata: Drop disappeared Pylint options\"\n\nThis reverts commit 8372a7602d93eb7fc3d18c8ac071ea9cd6349501.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-02-05T18:29:58+00:00",
+    "url": "https://github.com/ranger/ranger/commit/796fd9c36750047949d1b22bd71bfbe2586a5717"
+  },
+  {
+    "sha": "0b9a9854d303ee2041ce32ee9b1073e5db73a973",
+    "message": "Revert \"manpage_completion_test: Drop disappeared Pylint options\"\n\nThis reverts commit abcdb9b6d76cf56be55c037d90b1c299468d006a.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-02-05T18:29:57+00:00",
+    "url": "https://github.com/ranger/ranger/commit/0b9a9854d303ee2041ce32ee9b1073e5db73a973"
+  },
+  {
+    "sha": "a4b70bbf8b5e37b68c82d5fc71087772944516a9",
+    "message": "Revert \"plugin_ipc: Drop disappeared Pylint options\"\n\nThis reverts commit 8110d6990ae12e4e55d2ceaefabdb63b39238b6c.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-02-05T18:29:57+00:00",
+    "url": "https://github.com/ranger/ranger/commit/a4b70bbf8b5e37b68c82d5fc71087772944516a9"
+  },
+  {
+    "sha": "c6b6cd73608257876f2e3b478c6183dc984181b4",
+    "message": "Revert \"vcs: Drop disappeared Pylint options\"\n\nThis reverts commit 8b462b245399af66bb2b7dd31ed360548804416b.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-02-05T18:29:56+00:00",
+    "url": "https://github.com/ranger/ranger/commit/c6b6cd73608257876f2e3b478c6183dc984181b4"
+  },
+  {
+    "sha": "27f783ef67c2204d538cebe0022a6580c8ea9c01",
+    "message": "Revert \"rifle: Drop disappeared Pylint options\"\n\nThis reverts commit 742d02c05890c9d2477cad6138853088a28a83e8.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-02-05T18:29:55+00:00",
+    "url": "https://github.com/ranger/ranger/commit/27f783ef67c2204d538cebe0022a6580c8ea9c01"
+  },
+  {
+    "sha": "a9f3980ff17a905791e78c1c47b263ca41f14c0c",
+    "message": "Revert \"popen_forked: Drop disappeared Pylint options\"\n\nThis reverts commit 90380564ca41429771441f1e3cb3cc606ca5e101.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-02-05T18:29:54+00:00",
+    "url": "https://github.com/ranger/ranger/commit/a9f3980ff17a905791e78c1c47b263ca41f14c0c"
+  },
+  {
+    "sha": "b17781fb22462d117d6a6336ac112321c5803e9e",
+    "message": "Revert \"macrodict: Drop disappeared Pylint options\"\n\nThis reverts commit ade69eb05c5791fe02736cf761d3162dd04fb412.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-02-05T18:29:54+00:00",
+    "url": "https://github.com/ranger/ranger/commit/b17781fb22462d117d6a6336ac112321c5803e9e"
+  },
+  {
+    "sha": "736eca593d9ddf381e36e60a8e2e8822bcaf67d3",
+    "message": "Revert \"img_display: Drop disappeared Pylint options\"\n\nThis reverts commit 7ae3f6e2ed2ff6648f4a13d276b6e6b586592720.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-02-05T18:29:53+00:00",
+    "url": "https://github.com/ranger/ranger/commit/736eca593d9ddf381e36e60a8e2e8822bcaf67d3"
+  },
+  {
+    "sha": "6d677bd512952b109ec0c53cceeaecdff695cb20",
+    "message": "Revert \"runner: Drop disappeared Pylint options\"\n\nThis reverts commit 05af3b99d87ade639cfb8dd33acda9c76d5e93e5.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-02-05T18:29:52+00:00",
+    "url": "https://github.com/ranger/ranger/commit/6d677bd512952b109ec0c53cceeaecdff695cb20"
+  },
+  {
+    "sha": "e7f2788571762a2bcda3aeaba51a9e843d887c64",
+    "message": "Revert \"loader: Drop disappeared Pylint options\"\n\nThis reverts commit c3824a59b28fa4895e44718edebc144859eac233.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-02-05T18:29:51+00:00",
+    "url": "https://github.com/ranger/ranger/commit/e7f2788571762a2bcda3aeaba51a9e843d887c64"
+  },
+  {
+    "sha": "9cd7ca98e324dd90cd7b650853f4f3ba22d9677b",
+    "message": "Revert \"actions: Drop disappeared Pylint options\"\n\nThis reverts commit 3f5cae584e56ca47e7460dd2634d0b10b3787a9d.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-02-05T18:29:50+00:00",
+    "url": "https://github.com/ranger/ranger/commit/9cd7ca98e324dd90cd7b650853f4f3ba22d9677b"
+  },
+  {
+    "sha": "71e23b227e8b018968b927a9e9f1837c4b4234ff",
+    "message": "Revert \"tags: Drop Pylint option that disappeared\"\n\nThis reverts commit aa98a9a39eb2c5df10bb19b94ade3a98863470c4.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-02-05T18:29:45+00:00",
+    "url": "https://github.com/ranger/ranger/commit/71e23b227e8b018968b927a9e9f1837c4b4234ff"
+  },
+  {
+    "sha": "fcd0d50f8b952cc70f65639742cee5e194d84401",
+    "message": "test_py2_compat: Message was renamed to MessageTest",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-02-05T15:43:36+00:00",
+    "url": "https://github.com/ranger/ranger/commit/fcd0d50f8b952cc70f65639742cee5e194d84401"
+  },
+  {
+    "sha": "035eecbcfb0f1812d695a53b0929b3c6500f83ed",
+    "message": "Merge branch 'pylint'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-02-05T15:41:02+00:00",
+    "url": "https://github.com/ranger/ranger/commit/035eecbcfb0f1812d695a53b0929b3c6500f83ed"
+  },
+  {
+    "sha": "8372a7602d93eb7fc3d18c8ac071ea9cd6349501",
+    "message": "convert_papermode_to_metadata: Drop disappeared Pylint options",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-02-05T15:12:20+00:00",
+    "url": "https://github.com/ranger/ranger/commit/8372a7602d93eb7fc3d18c8ac071ea9cd6349501"
+  },
+  {
+    "sha": "abcdb9b6d76cf56be55c037d90b1c299468d006a",
+    "message": "manpage_completion_test: Drop disappeared Pylint options",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-02-05T15:12:02+00:00",
+    "url": "https://github.com/ranger/ranger/commit/abcdb9b6d76cf56be55c037d90b1c299468d006a"
+  },
+  {
+    "sha": "8110d6990ae12e4e55d2ceaefabdb63b39238b6c",
+    "message": "plugin_ipc: Drop disappeared Pylint options",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-02-05T15:11:35+00:00",
+    "url": "https://github.com/ranger/ranger/commit/8110d6990ae12e4e55d2ceaefabdb63b39238b6c"
+  },
+  {
+    "sha": "8b462b245399af66bb2b7dd31ed360548804416b",
+    "message": "vcs: Drop disappeared Pylint options",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-02-05T15:11:18+00:00",
+    "url": "https://github.com/ranger/ranger/commit/8b462b245399af66bb2b7dd31ed360548804416b"
+  },
+  {
+    "sha": "742d02c05890c9d2477cad6138853088a28a83e8",
+    "message": "rifle: Drop disappeared Pylint options",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-02-05T15:11:01+00:00",
+    "url": "https://github.com/ranger/ranger/commit/742d02c05890c9d2477cad6138853088a28a83e8"
+  },
+  {
+    "sha": "90380564ca41429771441f1e3cb3cc606ca5e101",
+    "message": "popen_forked: Drop disappeared Pylint options",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-02-05T15:10:49+00:00",
+    "url": "https://github.com/ranger/ranger/commit/90380564ca41429771441f1e3cb3cc606ca5e101"
+  },
+  {
+    "sha": "ade69eb05c5791fe02736cf761d3162dd04fb412",
+    "message": "macrodict: Drop disappeared Pylint options",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-02-05T15:10:37+00:00",
+    "url": "https://github.com/ranger/ranger/commit/ade69eb05c5791fe02736cf761d3162dd04fb412"
+  },
+  {
+    "sha": "7ae3f6e2ed2ff6648f4a13d276b6e6b586592720",
+    "message": "img_display: Drop disappeared Pylint options",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-02-05T15:10:24+00:00",
+    "url": "https://github.com/ranger/ranger/commit/7ae3f6e2ed2ff6648f4a13d276b6e6b586592720"
+  },
+  {
+    "sha": "05af3b99d87ade639cfb8dd33acda9c76d5e93e5",
+    "message": "runner: Drop disappeared Pylint options",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-02-05T15:10:08+00:00",
+    "url": "https://github.com/ranger/ranger/commit/05af3b99d87ade639cfb8dd33acda9c76d5e93e5"
+  },
+  {
+    "sha": "c3824a59b28fa4895e44718edebc144859eac233",
+    "message": "loader: Drop disappeared Pylint options",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-02-05T15:09:56+00:00",
+    "url": "https://github.com/ranger/ranger/commit/c3824a59b28fa4895e44718edebc144859eac233"
+  },
+  {
+    "sha": "3f5cae584e56ca47e7460dd2634d0b10b3787a9d",
+    "message": "actions: Drop disappeared Pylint options",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-02-05T15:09:22+00:00",
+    "url": "https://github.com/ranger/ranger/commit/3f5cae584e56ca47e7460dd2634d0b10b3787a9d"
+  },
+  {
+    "sha": "aa98a9a39eb2c5df10bb19b94ade3a98863470c4",
+    "message": "tags: Drop Pylint option that disappeared",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-02-05T15:01:41+00:00",
+    "url": "https://github.com/ranger/ranger/commit/aa98a9a39eb2c5df10bb19b94ade3a98863470c4"
+  },
+  {
+    "sha": "6c21d145298da1e5a05bb220d1a3c1973ebefac3",
+    "message": "Merge branch 'kankaristo-patch-1'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-02-05T14:44:58+00:00",
+    "url": "https://github.com/ranger/ranger/commit/6c21d145298da1e5a05bb220d1a3c1973ebefac3"
+  },
+  {
+    "sha": "117420c48b8748424ba0589def31023fdc7d9c44",
+    "message": "doc: Add rsvg-convert to the man page",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-02-05T14:43:17+00:00",
+    "url": "https://github.com/ranger/ranger/commit/117420c48b8748424ba0589def31023fdc7d9c44"
+  },
+  {
+    "sha": "632586484dccca57082a46454f94fc70a4d8582e",
+    "message": "doc: Drop Imagemagick for SVG preview",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-02-05T14:36:19+00:00",
+    "url": "https://github.com/ranger/ranger/commit/632586484dccca57082a46454f94fc70a4d8582e"
+  },
+  {
+    "sha": "5cc6c7034f025fca41d2c63d0582407dc61ddec4",
+    "message": "README: Add link to librsvg\n\nI had a surprising amount of trouble finding the librsvg project so I\nfigured a link was welcome.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2022-02-05T14:34:46+00:00",
+    "url": "https://github.com/ranger/ranger/commit/5cc6c7034f025fca41d2c63d0582407dc61ddec4"
+  },
+  {
+    "sha": "ba78c45557405e68643ec429b86d63a5aa1a49d1",
+    "message": "better textual preview for jupyter notebooks",
+    "author": "ferdinandyb",
+    "committer": "ferdinandyb",
+    "date": "2021-12-29T17:10:00+00:00",
+    "url": "https://github.com/ranger/ranger/commit/ba78c45557405e68643ec429b86d63a5aa1a49d1"
+  },
+  {
+    "sha": "0f4278bbc1aed0c98e8adc9fd7c7f88144f65213",
+    "message": "Fix broken case statement (scope.sh does have tests, and they failed...)",
+    "author": "kankaristo",
+    "committer": "kankaristo",
+    "date": "2021-12-29T15:26:25+00:00",
+    "url": "https://github.com/ranger/ranger/commit/0f4278bbc1aed0c98e8adc9fd7c7f88144f65213"
+  },
+  {
+    "sha": "cbd679178cb1958477307206abd88c4cc2e60140",
+    "message": "Add mention of `rsvg-convert` in README.md",
+    "author": "kankaristo",
+    "committer": "kankaristo",
+    "date": "2021-12-29T15:18:05+00:00",
+    "url": "https://github.com/ranger/ranger/commit/cbd679178cb1958477307206abd88c4cc2e60140"
+  },
+  {
+    "sha": "512e4f8b259ea12808dc98a2f063906b9abd0dff",
+    "message": "Add rsvg-convert for SVG previews\n\n`rsvg-convert` works much more reliably for SVGs than ImageMagick's `convert`, which freezes with large SVGs (seems to convert formats first, and resize only after that), and can drop out text during the conversion. Support for SVGs isn't great in ImageMagick, since it's a raster graphics program.\r\n\r\n`rsvg-convert` only supports conversion to PNG. The image preview works fine with PNGs, but Ranger assumes/requires a .jpg extension, so the file is just renamed from `xxx.jpg.png` to `xxx.jpg`. It's a bit of an ugly hack, but it works, and it's faster than a second image conversion from PNG to JPEG (and vector graphics usually look better with PNG than with JPEG, which is meant more for photos).\r\n\r\nOn Ubuntu and Debian, `rsvg-convert` is in the `librsvg2-bin` package.",
+    "author": "kankaristo",
+    "committer": "web-flow",
+    "date": "2021-12-29T14:53:49+00:00",
+    "url": "https://github.com/ranger/ranger/commit/512e4f8b259ea12808dc98a2f063906b9abd0dff"
+  },
+  {
+    "sha": "7cbdd92a66e5f0d08672b4b9fc36492a7dc1eed6",
+    "message": "Merge remote-tracking branch 'shervinsahba/master'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-12-13T21:09:05+00:00",
+    "url": "https://github.com/ranger/ranger/commit/7cbdd92a66e5f0d08672b4b9fc36492a7dc1eed6"
+  },
+  {
+    "sha": "9da2b4c79323a3f34da8d54198364d549a29ff00",
+    "message": "broke up cases for OpenOffice docs, so ods/odp files would not use pandoc",
+    "author": "shervinsahba",
+    "committer": "shervinsahba",
+    "date": "2021-12-13T09:11:50+00:00",
+    "url": "https://github.com/ranger/ranger/commit/9da2b4c79323a3f34da8d54198364d549a29ff00"
+  },
+  {
+    "sha": "0b77fb8aba2da25ea452c14f6876fde6b50b3838",
+    "message": "Merge branch 'guillermogf-man-previews'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-11-13T17:30:37+00:00",
+    "url": "https://github.com/ranger/ranger/commit/0b77fb8aba2da25ea452c14f6876fde6b50b3838"
+  },
+  {
+    "sha": "eaa2d6bd1cc61dc80d96e85369a129142a35de06",
+    "message": "man: Regenerate ranger man page",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-11-13T17:29:31+00:00",
+    "url": "https://github.com/ranger/ranger/commit/eaa2d6bd1cc61dc80d96e85369a129142a35de06"
+  },
+  {
+    "sha": "f296876351f2b81d204e3c73dd6822ae63bf381d",
+    "message": "Fix wrong hotkeys in the manual",
+    "author": "guillermogf",
+    "committer": "guillermogf",
+    "date": "2021-11-12T18:41:05+00:00",
+    "url": "https://github.com/ranger/ranger/commit/f296876351f2b81d204e3c73dd6822ae63bf381d"
+  },
+  {
+    "sha": "f5a26370104a74861596e7b4a23087146f006101",
+    "message": "Merge branch 'pirate486743186-patch-3'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-11-11T12:07:35+00:00",
+    "url": "https://github.com/ranger/ranger/commit/f5a26370104a74861596e7b4a23087146f006101"
+  },
+  {
+    "sha": "922aba71d9bbb124c362c29b9abb34d34bd3ec2b",
+    "message": "scope: Remove exit to fallback in case of no thumbnail",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-11-11T12:05:49+00:00",
+    "url": "https://github.com/ranger/ranger/commit/922aba71d9bbb124c362c29b9abb34d34bd3ec2b"
+  },
+  {
+    "sha": "b1e42a36316b3f6d92c73ad22f94fa6741593e98",
+    "message": "thumbnail preview for audio",
+    "author": null,
+    "committer": "web-flow",
+    "date": "2021-11-11T09:31:36+00:00",
+    "url": "https://github.com/ranger/ranger/commit/b1e42a36316b3f6d92c73ad22f94fa6741593e98"
+  },
+  {
+    "sha": "1de6787c1c8bf5d33ad450bc81b1a0495da71422",
+    "message": "Merge branch 'update-hacking-md'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-09-20T20:54:16+00:00",
+    "url": "https://github.com/ranger/ranger/commit/1de6787c1c8bf5d33ad450bc81b1a0495da71422"
+  },
+  {
+    "sha": "20bdbe813691027b7a7d81e8f72e1306b8fc10da",
+    "message": "HACKING: Drop hut's email and PGP key\n\nHut no longer actively manages contributions so people should use Github\nor the mailing list. Unfortunately we don't have a good setup for\nPGP-based communication about security issues with all maintainers.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-09-18T20:36:55+00:00",
+    "url": "https://github.com/ranger/ranger/commit/20bdbe813691027b7a7d81e8f72e1306b8fc10da"
+  },
+  {
+    "sha": "ce1f692f8fc1c19a509e98d93c640488b8c88e1e",
+    "message": "Merge remote-tracking branch 'N-R-K/sxiv-rifle'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-09-18T20:24:12+00:00",
+    "url": "https://github.com/ranger/ranger/commit/ce1f692f8fc1c19a509e98d93c640488b8c88e1e"
+  },
+  {
+    "sha": "72a0cfefcfb349627f0d278cb1bc295f0a242bbc",
+    "message": "cleanup the comment",
+    "author": "N-R-K",
+    "committer": "N-R-K",
+    "date": "2021-09-18T19:59:29+00:00",
+    "url": "https://github.com/ranger/ranger/commit/72a0cfefcfb349627f0d278cb1bc295f0a242bbc"
+  },
+  {
+    "sha": "4451a87a2bf9b95afd566ddcaaa7ba548d1ec8dc",
+    "message": "dont hardcode /tmp",
+    "author": "N-R-K",
+    "committer": "N-R-K",
+    "date": "2021-09-18T19:54:00+00:00",
+    "url": "https://github.com/ranger/ranger/commit/4451a87a2bf9b95afd566ddcaaa7ba548d1ec8dc"
+  },
+  {
+    "sha": "d728452b0ffdb56de3ae642b848477a48f290740",
+    "message": "add more detailed implementation note",
+    "author": "N-R-K",
+    "committer": "N-R-K",
+    "date": "2021-09-18T19:30:12+00:00",
+    "url": "https://github.com/ranger/ranger/commit/d728452b0ffdb56de3ae642b848477a48f290740"
+  },
+  {
+    "sha": "0d783e17a461da481a4803e3cf970a15f1500bf5",
+    "message": "add an implementation note",
+    "author": "N-R-K",
+    "committer": "N-R-K",
+    "date": "2021-09-18T19:23:05+00:00",
+    "url": "https://github.com/ranger/ranger/commit/0d783e17a461da481a4803e3cf970a15f1500bf5"
+  },
+  {
+    "sha": "d1b803cdf3657e7bfa11f2aa102db8b565ff1f98",
+    "message": "-print explicitly for posix compliance",
+    "author": "N-R-K",
+    "committer": "N-R-K",
+    "date": "2021-09-18T18:10:56+00:00",
+    "url": "https://github.com/ranger/ranger/commit/d1b803cdf3657e7bfa11f2aa102db8b565ff1f98"
+  },
+  {
+    "sha": "8e4d2d396b9876c240c3a4d7a82296a57a358706",
+    "message": "use grep -iE instead of -iname",
+    "author": "N-R-K",
+    "committer": "N-R-K",
+    "date": "2021-09-18T17:53:53+00:00",
+    "url": "https://github.com/ranger/ranger/commit/8e4d2d396b9876c240c3a4d7a82296a57a358706"
+  },
+  {
+    "sha": "a9101682c1a6efb0a06ef1ccc334e3aa8e75bf1b",
+    "message": "switch to -iname",
+    "author": "N-R-K",
+    "committer": "N-R-K",
+    "date": "2021-09-13T17:27:55+00:00",
+    "url": "https://github.com/ranger/ranger/commit/a9101682c1a6efb0a06ef1ccc334e3aa8e75bf1b"
+  },
+  {
+    "sha": "6b674f2c89247c35065b2141c48a38ebeb4e55ad",
+    "message": "use more posix complaint flags",
+    "author": "N-R-K",
+    "committer": "N-R-K",
+    "date": "2021-09-13T17:09:25+00:00",
+    "url": "https://github.com/ranger/ranger/commit/6b674f2c89247c35065b2141c48a38ebeb4e55ad"
+  },
+  {
+    "sha": "8ca27cd891e7fb35b0c0f5e498e8f886bd053b1a",
+    "message": "cleanups\n\n- remove invalid/old comment\n- use func args instead of global var\n- offload image loading into it's own function",
+    "author": "N-R-K",
+    "committer": "N-R-K",
+    "date": "2021-09-13T12:19:44+00:00",
+    "url": "https://github.com/ranger/ranger/commit/8ca27cd891e7fb35b0c0f5e498e8f886bd053b1a"
+  },
+  {
+    "sha": "776dc63983c2b957363dde16ca668de5144fcaee",
+    "message": "rework the script\n\n- remove null seperator\n- store the result of listfiles into a tmp file\n- remove -m 1 from grep, it's not needed. (it also wasn't posix)\n- remove dep on xargs",
+    "author": "N-R-K",
+    "committer": "N-R-K",
+    "date": "2021-09-13T07:37:01+00:00",
+    "url": "https://github.com/ranger/ranger/commit/776dc63983c2b957363dde16ca668de5144fcaee"
+  },
+  {
+    "sha": "d617dd20819a0a3222f998b307705bad7ee0985e",
+    "message": "Merge remote-tracking branch 'marlyn-x86/feature/preview_elf_files'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-09-12T15:50:00+00:00",
+    "url": "https://github.com/ranger/ranger/commit/d617dd20819a0a3222f998b307705bad7ee0985e"
+  },
+  {
+    "sha": "b3a1da9d5b7f93fde88b745362e68217a43bb647",
+    "message": "Adds a preview for ELF files using readelf",
+    "author": "marlyn-x86",
+    "committer": "marlyn-x86",
+    "date": "2021-09-12T01:28:51+00:00",
+    "url": "https://github.com/ranger/ranger/commit/b3a1da9d5b7f93fde88b745362e68217a43bb647"
+  },
+  {
+    "sha": "08e1a5b2279c69aedd06eaec20240c8216b9bdb8",
+    "message": "sxiv-rifle: only list extensions",
+    "author": "N-R-K",
+    "committer": "N-R-K",
+    "date": "2021-09-07T21:51:51+00:00",
+    "url": "https://github.com/ranger/ranger/commit/08e1a5b2279c69aedd06eaec20240c8216b9bdb8"
+  },
+  {
+    "sha": "6f3a6006a0cd074a550e645383c7240d2d97f1ef",
+    "message": "Merge branch 'jakanaka-eva-setlocal'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-09-07T17:20:56+00:00",
+    "url": "https://github.com/ranger/ranger/commit/6f3a6006a0cd074a550e645383c7240d2d97f1ef"
+  },
+  {
+    "sha": "99771df4d7ec71b45976bdc85be66c30b725d14e",
+    "message": "commands: Fix off-by-one shift in setinpath/regex\n\nRather than complicating the matter by adding 1 to shift the specific\nset command (not sure why this works for me in testing, since\n`parse_setting_from_line` already drops the command) and then taking the\nminimum of the length of the path and 1 because of the \"path=\" bit\nthat's always present, even if the path is an empty string, we just\nrecreate the argument, substituting \"=\" for \"path=\", and iterate over\nthe whitespace seperated parts and shift once for each.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-09-06T20:26:10+00:00",
+    "url": "https://github.com/ranger/ranger/commit/99771df4d7ec71b45976bdc85be66c30b725d14e"
+  },
+  {
+    "sha": "46abf8c9fa439de921886a7aed2e4d2e8251b6fd",
+    "message": "commands: Do not call the _arg property",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-09-05T19:51:36+00:00",
+    "url": "https://github.com/ranger/ranger/commit/46abf8c9fa439de921886a7aed2e4d2e8251b6fd"
+  },
+  {
+    "sha": "1a4dfdd46bc554d9391a136c85183918135e9066",
+    "message": "commands: Drop unused variable, define as property\n\nWas overriding the _arg property as a method but it can just be a\nproperty.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-09-05T19:48:24+00:00",
+    "url": "https://github.com/ranger/ranger/commit/1a4dfdd46bc554d9391a136c85183918135e9066"
+  },
+  {
+    "sha": "0bfc8ef636936534b228557674b56a7fb5b84e07",
+    "message": "doc: Document setinpath and setinregex\n\nFixes #2355",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-09-05T19:35:57+00:00",
+    "url": "https://github.com/ranger/ranger/commit/0bfc8ef636936534b228557674b56a7fb5b84e07"
+  },
+  {
+    "sha": "c9483afe890ad3efb7c76212512aa0e587116ebf",
+    "message": "commands: Implement setinregex\n\nThe original behavior of `setlocal` allowed to pass in a regular\nexpression that would be matched to paths. This was confusing for some\nusers because many paths contain regular expression metacharacters and\nthese would affect in which directories the settings apply in unexpected\nways. To remedy this we decided to escape all metacharacters by default\nbut this came at the cost of being unable to specify precisely which\ndirectories would match, as this made use of the `$` metacharacter with\nthe original behavior.\n\nThe behavior has been fixed to never match subdirectories but changing\nback to the original behavior and introducing a second backwards\nincompatible change was deemed a bad idea. So we decided to make\n`setlocal` an alias for the new `setinpath` and implement a `setinregex`\nthat exhibits the original `setlocal` behavior, allowing for complex\nregular expressions.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-09-05T19:29:52+00:00",
+    "url": "https://github.com/ranger/ranger/commit/c9483afe890ad3efb7c76212512aa0e587116ebf"
+  },
+  {
+    "sha": "d75dd6971ee8f67eebedfc797ae57154ae1ffb69",
+    "message": "commands: Rename setlocal to setinpath\n\nThe `setlocal` name is hard to remember, `setintag` is much easier to\nrecall, so we will follow the same naming style. `setlocal` remains\navailable as an alias for `setinpath`.\n\nA new abstract class, `_setlocal`, is introduced as a basis for the\n`setinpath` command because we want to reuse it for the original\nbehavior of `setlocal`. Several bug fixes have been integrated in this\nnew base class. The shifting of arguments was only incidentally correct\nmost of the time. The matching of quoted arguments only worked in the\nabsence of nested quotes.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-09-05T19:25:25+00:00",
+    "url": "https://github.com/ranger/ranger/commit/d75dd6971ee8f67eebedfc797ae57154ae1ffb69"
+  },
+  {
+    "sha": "bb2734a3899aed931390ec16a64c5938cb68277c",
+    "message": "man: Regex chars have to be escaped in setlocal",
+    "author": "jakanakaevangeli",
+    "committer": "toonn",
+    "date": "2019-09-01T15:50:36+00:00",
+    "url": "https://github.com/ranger/ranger/commit/bb2734a3899aed931390ec16a64c5938cb68277c"
+  },
+  {
+    "sha": "4737c998eb562f014d005898e36a90c2c362d265",
+    "message": "Make setlocal path=... argument a regex again\n\nThe man page says that the path argument to the setlocal command is a\nregex. This commit fixes the regression in 5b0b73fc, which made it a\nnormal string.",
+    "author": "jakanakaevangeli",
+    "committer": "toonn",
+    "date": "2019-08-31T21:19:58+00:00",
+    "url": "https://github.com/ranger/ranger/commit/4737c998eb562f014d005898e36a90c2c362d265"
+  },
+  {
+    "sha": "7e6a0aa6a144f6733a8000a2822c107c93e60c1a",
+    "message": "Merge branch 'doc-deletion-confirmation'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-09-01T17:14:51+00:00",
+    "url": "https://github.com/ranger/ranger/commit/7e6a0aa6a144f6733a8000a2822c107c93e60c1a"
+  },
+  {
+    "sha": "6e3dc3ab39a302acaea211ebafed601764c47ffb",
+    "message": "Merge branch 'drop-open23'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-09-01T17:09:54+00:00",
+    "url": "https://github.com/ranger/ranger/commit/6e3dc3ab39a302acaea211ebafed601764c47ffb"
+  },
+  {
+    "sha": "8ff8a5984fd000179189e7a3f5b8d7d372ed16d4",
+    "message": "bookmarks: Drop str requirement for bookmarks\n\nIn Python 2 they could be unicode objects instead. And if they're not we\nneed to decode them before writing.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-09-01T16:18:11+00:00",
+    "url": "https://github.com/ranger/ranger/commit/8ff8a5984fd000179189e7a3f5b8d7d372ed16d4"
+  },
+  {
+    "sha": "896475350744d45f25de69c80e690fcddfad8dc2",
+    "message": "console: Force UTF-8 encoding",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-09-01T15:53:16+00:00",
+    "url": "https://github.com/ranger/ranger/commit/896475350744d45f25de69c80e690fcddfad8dc2"
+  },
+  {
+    "sha": "aa434db91977960b29bc10c8aa58c038d02fa6b8",
+    "message": "colorscheme: Force UTF-8 encoding",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-09-01T15:53:16+00:00",
+    "url": "https://github.com/ranger/ranger/commit/aa434db91977960b29bc10c8aa58c038d02fa6b8"
+  },
+  {
+    "sha": "cbf139e60e432a628ac82030126b9362435f44a9",
+    "message": "vcs: Force UTF-8 encoding",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-09-01T15:53:16+00:00",
+    "url": "https://github.com/ranger/ranger/commit/cbf139e60e432a628ac82030126b9362435f44a9"
+  },
+  {
+    "sha": "6d7f28a70d5e24ff7d67b6989fc2fa19453a4885",
+    "message": "spawn: Force UTF-8 encoding",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-09-01T15:53:16+00:00",
+    "url": "https://github.com/ranger/ranger/commit/6d7f28a70d5e24ff7d67b6989fc2fa19453a4885"
+  },
+  {
+    "sha": "bb16cc112613b23ad940d49df889b79c8061a337",
+    "message": "popen_forked: Force UTF-8 encoding",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-09-01T15:53:16+00:00",
+    "url": "https://github.com/ranger/ranger/commit/bb16cc112613b23ad940d49df889b79c8061a337"
+  },
+  {
+    "sha": "7c7f3902f61e41f0367643d2eaca9f3ca49d370e",
+    "message": "runner: Force UTF-8 encoding",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-09-01T15:53:16+00:00",
+    "url": "https://github.com/ranger/ranger/commit/7c7f3902f61e41f0367643d2eaca9f3ca49d370e"
+  },
+  {
+    "sha": "9bd3ccdda523168589d7ee4d5c1a9d4610371791",
+    "message": "metadata: Force UTF-8 encoding",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-09-01T15:53:15+00:00",
+    "url": "https://github.com/ranger/ranger/commit/9bd3ccdda523168589d7ee4d5c1a9d4610371791"
+  },
+  {
+    "sha": "cec7bd50aa61eabd1cd8b1da2f2c2115e7b23662",
+    "message": "main: Force UTF-8 encoding",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-09-01T15:53:15+00:00",
+    "url": "https://github.com/ranger/ranger/commit/cec7bd50aa61eabd1cd8b1da2f2c2115e7b23662"
+  },
+  {
+    "sha": "08ab6b9fd3c2beada39951576ebf017d5a65f3f7",
+    "message": "loader: Force UTF-8 encoding",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-09-01T15:53:15+00:00",
+    "url": "https://github.com/ranger/ranger/commit/08ab6b9fd3c2beada39951576ebf017d5a65f3f7"
+  },
+  {
+    "sha": "903f352beea83cc3ee9a6b62ccb735cf6b0ad02c",
+    "message": "fm: Force UTF-8 encoding",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-09-01T15:53:15+00:00",
+    "url": "https://github.com/ranger/ranger/commit/903f352beea83cc3ee9a6b62ccb735cf6b0ad02c"
+  },
+  {
+    "sha": "aa4502533cd0de6b82e8fa6851ddc5b4d3a310d1",
+    "message": "actions: Force UTF-8 encoding",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-09-01T15:53:15+00:00",
+    "url": "https://github.com/ranger/ranger/commit/aa4502533cd0de6b82e8fa6851ddc5b4d3a310d1"
+  },
+  {
+    "sha": "dac6f0857c61afced54435cac23971c60ce77fd5",
+    "message": "tags: Force UTF-8 encoding",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-09-01T15:53:15+00:00",
+    "url": "https://github.com/ranger/ranger/commit/dac6f0857c61afced54435cac23971c60ce77fd5"
+  },
+  {
+    "sha": "3f6a09f233cf12727be7405a52461dad3964dcf2",
+    "message": "bookmarks: Force UTF-8 encoding",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-09-01T15:53:15+00:00",
+    "url": "https://github.com/ranger/ranger/commit/3f6a09f233cf12727be7405a52461dad3964dcf2"
+  },
+  {
+    "sha": "74a470bc65b016c024fc6eb6b389cd4b3fc13767",
+    "message": "commands: Force UTF-8 encoding",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-09-01T15:53:02+00:00",
+    "url": "https://github.com/ranger/ranger/commit/74a470bc65b016c024fc6eb6b389cd4b3fc13767"
+  },
+  {
+    "sha": "ad082b831d87de2dd97d4a053a8a5e5d9ad7cc92",
+    "message": "open23: Drop in favor of io.open\n\nThe @contextmanager decorator wrapped the file object in a\n`_GeneratorContextManager` object. This means you cannot access the same\nmembers on such an object and the stdlib expects to be able to do so.\n\nFixes #2442",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-09-01T13:44:42+00:00",
+    "url": "https://github.com/ranger/ranger/commit/ad082b831d87de2dd97d4a053a8a5e5d9ad7cc92"
+  },
+  {
+    "sha": "5279ac8b9101f0778cc6f4859249685191c4923c",
+    "message": "actions: Fix source to encode lines to ASCII\n\nThe machinery behind `:source` expects \"str\"s everywhere so this is the\neasiest way to allow switching to `io.open()` without causing problems.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-09-01T14:52:54+00:00",
+    "url": "https://github.com/ranger/ranger/commit/5279ac8b9101f0778cc6f4859249685191c4923c"
+  },
+  {
+    "sha": "05b024b726ff79c46d0309c2f6f8bdd69c85f08d",
+    "message": "actions: Switch to io.open",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-09-01T12:59:48+00:00",
+    "url": "https://github.com/ranger/ranger/commit/05b024b726ff79c46d0309c2f6f8bdd69c85f08d"
+  },
+  {
+    "sha": "3001b0d5cf6942863300024944fa2ae6e7f671b3",
+    "message": "console: Switch to io.open",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-09-01T13:03:59+00:00",
+    "url": "https://github.com/ranger/ranger/commit/3001b0d5cf6942863300024944fa2ae6e7f671b3"
+  },
+  {
+    "sha": "bc8e136539f24081647a3e2a24556afcb59d9403",
+    "message": "colorscheme: Switch to io.open",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-09-01T13:03:47+00:00",
+    "url": "https://github.com/ranger/ranger/commit/bc8e136539f24081647a3e2a24556afcb59d9403"
+  },
+  {
+    "sha": "3a318f18d8064ab23f9bf89d075fa99e78ec63b6",
+    "message": "vcs: Switch to io.open",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-09-01T13:03:34+00:00",
+    "url": "https://github.com/ranger/ranger/commit/3a318f18d8064ab23f9bf89d075fa99e78ec63b6"
+  },
+  {
+    "sha": "05b46d256c4df731364fbd837d9d8d12c78743ac",
+    "message": "spawn: Switch to io.open",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-09-01T13:03:22+00:00",
+    "url": "https://github.com/ranger/ranger/commit/05b46d256c4df731364fbd837d9d8d12c78743ac"
+  },
+  {
+    "sha": "e789874138873789dd200d90c19bf6a62b6c6757",
+    "message": "popen_forked: Switch to io.open",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-09-01T13:02:22+00:00",
+    "url": "https://github.com/ranger/ranger/commit/e789874138873789dd200d90c19bf6a62b6c6757"
+  },
+  {
+    "sha": "5310a4fde3ba9a6b52badc5d27e045758e70b0b0",
+    "message": "runner: Switch to io.open",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-09-01T13:01:59+00:00",
+    "url": "https://github.com/ranger/ranger/commit/5310a4fde3ba9a6b52badc5d27e045758e70b0b0"
+  },
+  {
+    "sha": "9a76f49120f5ba32558313e73098fcafd490b211",
+    "message": "metadata: Switch to io.open",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-09-01T13:01:38+00:00",
+    "url": "https://github.com/ranger/ranger/commit/9a76f49120f5ba32558313e73098fcafd490b211"
+  },
+  {
+    "sha": "a84d909b80240d5a0e40cae5c6e433b428589ed6",
+    "message": "main: Switch to io.open",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-09-01T13:01:06+00:00",
+    "url": "https://github.com/ranger/ranger/commit/a84d909b80240d5a0e40cae5c6e433b428589ed6"
+  },
+  {
+    "sha": "334ed60a4ab56cf027e5a45d5c465f88c8e5a78d",
+    "message": "loader: Switch to io.open",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-09-01T13:00:21+00:00",
+    "url": "https://github.com/ranger/ranger/commit/334ed60a4ab56cf027e5a45d5c465f88c8e5a78d"
+  },
+  {
+    "sha": "555201fc86896724746a06b68b61b6715890693d",
+    "message": "fm: Switch to io.open",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-09-01T13:00:06+00:00",
+    "url": "https://github.com/ranger/ranger/commit/555201fc86896724746a06b68b61b6715890693d"
+  },
+  {
+    "sha": "10fc434a03317e6f04e7ffd21f85fa5cafcd905d",
+    "message": "tags: Switch to io.open",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-09-01T12:59:29+00:00",
+    "url": "https://github.com/ranger/ranger/commit/10fc434a03317e6f04e7ffd21f85fa5cafcd905d"
+  },
+  {
+    "sha": "a504d8987559091c735a9cbf681ce320f7c65325",
+    "message": "bookmarks: Switch to io.open",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-09-01T12:58:29+00:00",
+    "url": "https://github.com/ranger/ranger/commit/a504d8987559091c735a9cbf681ce320f7c65325"
+  },
+  {
+    "sha": "39baa7c9ca2b9d68c9a56c493ce1d53acdabd124",
+    "message": "commands: Switch to io.open",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-09-01T12:57:24+00:00",
+    "url": "https://github.com/ranger/ranger/commit/39baa7c9ca2b9d68c9a56c493ce1d53acdabd124"
+  },
+  {
+    "sha": "50f8971a6eccb43442bb53186fa83212d0763c01",
+    "message": "img_display: Fix comment formatting",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-08-29T11:43:30+00:00",
+    "url": "https://github.com/ranger/ranger/commit/50f8971a6eccb43442bb53186fa83212d0763c01"
+  },
+  {
+    "sha": "6b95edf319e6ba8c9b27d011000e9552ca018230",
+    "message": "Merge remote-tracking branch 'pirate486743186/fix-w3m-32bit'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-08-29T11:21:31+00:00",
+    "url": "https://github.com/ranger/ranger/commit/6b95edf319e6ba8c9b27d011000e9552ca018230"
+  },
+  {
+    "sha": "87d4beb5957cf55b4a19647dbd6a1c7a0fec0fd8",
+    "message": "Merge branch 'fix-tmux-fix'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-08-28T09:48:49+00:00",
+    "url": "https://github.com/ranger/ranger/commit/87d4beb5957cf55b4a19647dbd6a1c7a0fec0fd8"
+  },
+  {
+    "sha": "7954b2fa2341bd33c59a110959790134fc5f0a75",
+    "message": "ui: Fix crash when TMUX not in environment\n\nMade a mistake when merging #2201. If the \"TMUX\" key isn't in the\nenvironment dictionary we'll get a KeyError. Providing an empty string\ndefault should fix the problem.\n\nI applied the same logic to the check for screen because TERM isn't\nguaranteed to be in the environment either, though this verges os\nmalicious.",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-08-28T09:44:00+00:00",
+    "url": "https://github.com/ranger/ranger/commit/7954b2fa2341bd33c59a110959790134fc5f0a75"
+  },
+  {
+    "sha": "6333f398c4e93501dd9772f24622963712d21e3c",
+    "message": "Merge branch 'pylint3k'",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-08-27T18:31:01+00:00",
+    "url": "https://github.com/ranger/ranger/commit/6333f398c4e93501dd9772f24622963712d21e3c"
+  },
+  {
+    "sha": "1df7a7e4865790e907be86f84e52dc6125436b05",
+    "message": "tests: Ignore encoding in manpage test",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-08-27T18:25:59+00:00",
+    "url": "https://github.com/ranger/ranger/commit/1df7a7e4865790e907be86f84e52dc6125436b05"
+  },
+  {
+    "sha": "4b66f510daeb5d6914a0e1cd1dd0cad16057df9d",
+    "message": "config.commands: Switch to open23, forcing UTF-8",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-08-27T18:20:16+00:00",
+    "url": "https://github.com/ranger/ranger/commit/4b66f510daeb5d6914a0e1cd1dd0cad16057df9d"
+  },
+  {
+    "sha": "0fb602aadace2d15717ac50c6a92f7275123267a",
+    "message": "popen_forked: PEP8 fix",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-08-27T18:18:32+00:00",
+    "url": "https://github.com/ranger/ranger/commit/0fb602aadace2d15717ac50c6a92f7275123267a"
+  },
+  {
+    "sha": "b327adc7382f5253d2387d55b96b6296ff3961e6",
+    "message": "open23: Workaround Pylint bug",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-08-27T18:17:31+00:00",
+    "url": "https://github.com/ranger/ranger/commit/b327adc7382f5253d2387d55b96b6296ff3961e6"
+  },
+  {
+    "sha": "ae524006f419a029c604861bdb36aa472535bd2a",
+    "message": "api.commands: Use literals",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-08-27T18:09:48+00:00",
+    "url": "https://github.com/ranger/ranger/commit/ae524006f419a029c604861bdb36aa472535bd2a"
+  },
+  {
+    "sha": "512ffcc81aca3314e86d49537656cd569f39c619",
+    "message": "bookmarks: Switch to open23, forcing UTF-8",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-08-27T18:07:37+00:00",
+    "url": "https://github.com/ranger/ranger/commit/512ffcc81aca3314e86d49537656cd569f39c619"
+  },
+  {
+    "sha": "0156b1a9ea31df6335c2f1f7ead57ad2afd741d5",
+    "message": "settings: Switch to dict literals",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-08-27T18:06:28+00:00",
+    "url": "https://github.com/ranger/ranger/commit/0156b1a9ea31df6335c2f1f7ead57ad2afd741d5"
+  },
+  {
+    "sha": "18033b2d787be1108041c3e45991622e750107f6",
+    "message": "tags: Switch to open23 and dict literals",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-08-27T18:05:49+00:00",
+    "url": "https://github.com/ranger/ranger/commit/18033b2d787be1108041c3e45991622e750107f6"
+  },
+  {
+    "sha": "65c19aaa04ea5c9dcac8337a55c68315270a119c",
+    "message": "actions: Switch to open23, disable lint for source",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-08-27T18:04:57+00:00",
+    "url": "https://github.com/ranger/ranger/commit/65c19aaa04ea5c9dcac8337a55c68315270a119c"
+  },
+  {
+    "sha": "b8ef541acead63de1e6e77bde75cc5f25a818c5e",
+    "message": "fm: Switch to open23, forcing UTF-8",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-08-27T18:03:23+00:00",
+    "url": "https://github.com/ranger/ranger/commit/b8ef541acead63de1e6e77bde75cc5f25a818c5e"
+  },
+  {
+    "sha": "f0ad7a0fe9d371b6ba34ce4aaa725202d8ed5444",
+    "message": "loader: Switch to open23",
+    "author": "toonn",
+    "committer": "toonn",
+    "date": "2021-08-27T18:00:53+00:00",
+    "url": "https://github.com/ranger/ranger/commit/f0ad7a0fe9d371b6ba34ce4aaa725202d8ed5444"
+  }
+]

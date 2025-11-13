@@ -1,0 +1,11 @@
+{
+  "full_name": "denoland/deno",
+  "description": "A modern runtime for JavaScript and TypeScript.",
+  "language": "Rust",
+  "created_at": "2018-05-15T01:34:26+00:00",
+  "updated_at": "2025-10-22T08:08:44+00:00",
+  "stargazers": 104824,
+  "forks": 5748,
+  "url": "https://github.com/denoland/deno",
+  "organization": "denoland"
+}

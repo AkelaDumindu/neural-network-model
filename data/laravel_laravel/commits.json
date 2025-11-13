@@ -1,0 +1,4002 @@
+[
+  {
+    "sha": "56c833e61f7897950ea4078fcdbd95cc12eb82f8",
+    "message": "Update CHANGELOG",
+    "author": "taylorotwell",
+    "committer": "github-actions[bot]",
+    "date": "2025-10-21T15:28:22+00:00",
+    "url": "https://github.com/laravel/laravel/commit/56c833e61f7897950ea4078fcdbd95cc12eb82f8"
+  },
+  {
+    "sha": "8e93cae119abfab083041fa16ea38afd9c811df3",
+    "message": "add failover cache config",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2025-10-21T15:27:10+00:00",
+    "url": "https://github.com/laravel/laravel/commit/8e93cae119abfab083041fa16ea38afd9c811df3"
+  },
+  {
+    "sha": "9eb5825101843d6dd11c740408da875940be4cf1",
+    "message": "Update CHANGELOG",
+    "author": "taylorotwell",
+    "committer": "github-actions[bot]",
+    "date": "2025-10-21T15:25:04+00:00",
+    "url": "https://github.com/laravel/laravel/commit/9eb5825101843d6dd11c740408da875940be4cf1"
+  },
+  {
+    "sha": "473734f596a4ea9e411c4824fe14fc28f520df8d",
+    "message": "Makes test suite using broadcast's `null` driver (#6691)",
+    "author": "nunomaduro",
+    "committer": "web-flow",
+    "date": "2025-10-20T21:30:18+00:00",
+    "url": "https://github.com/laravel/laravel/commit/473734f596a4ea9e411c4824fe14fc28f520df8d"
+  },
+  {
+    "sha": "b8344c35ba40c1a84ad137539007c8a65a96d33d",
+    "message": "add deferred queue",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2025-10-17T12:10:07+00:00",
+    "url": "https://github.com/laravel/laravel/commit/b8344c35ba40c1a84ad137539007c8a65a96d33d"
+  },
+  {
+    "sha": "7db142b5c6f1529bf4d5ecca876772aa1ccf7790",
+    "message": "deferred queue config",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2025-10-17T10:14:52+00:00",
+    "url": "https://github.com/laravel/laravel/commit/7db142b5c6f1529bf4d5ecca876772aa1ccf7790"
+  },
+  {
+    "sha": "5dfbed80c0ccee5b46302cda13e16e0106c099e9",
+    "message": "Update CHANGELOG",
+    "author": "taylorotwell",
+    "committer": "github-actions[bot]",
+    "date": "2025-10-15T12:57:54+00:00",
+    "url": "https://github.com/laravel/laravel/commit/5dfbed80c0ccee5b46302cda13e16e0106c099e9"
+  },
+  {
+    "sha": "ce337914f36acd3983b7fd31b78dd3a899d50efb",
+    "message": "Update queue.php (#6688)",
+    "author": "sajjadhossainshohag",
+    "committer": "web-flow",
+    "date": "2025-10-15T12:56:37+00:00",
+    "url": "https://github.com/laravel/laravel/commit/ce337914f36acd3983b7fd31b78dd3a899d50efb"
+  },
+  {
+    "sha": "976c622ae9f1c3bba015319ec6fdcab6162b49bf",
+    "message": "update failover",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2025-10-15T12:54:42+00:00",
+    "url": "https://github.com/laravel/laravel/commit/976c622ae9f1c3bba015319ec6fdcab6162b49bf"
+  },
+  {
+    "sha": "741aa393f01cad6edbbced3a11766c00903771f8",
+    "message": "Update CHANGELOG",
+    "author": "taylorotwell",
+    "committer": "github-actions[bot]",
+    "date": "2025-10-14T14:11:55+00:00",
+    "url": "https://github.com/laravel/laravel/commit/741aa393f01cad6edbbced3a11766c00903771f8"
+  },
+  {
+    "sha": "e07246407226c1781f6f65b0bdafbaf305bf6bee",
+    "message": "add failover driver",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2025-10-14T01:17:40+00:00",
+    "url": "https://github.com/laravel/laravel/commit/e07246407226c1781f6f65b0bdafbaf305bf6bee"
+  },
+  {
+    "sha": "b45fe690bd673bab66a43c428ab4dabc2a25783a",
+    "message": "disable model events by default when seeding",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2025-10-07T19:49:27+00:00",
+    "url": "https://github.com/laravel/laravel/commit/b45fe690bd673bab66a43c428ab4dabc2a25783a"
+  },
+  {
+    "sha": "4cb927ab30b8725e509f99c719f38fcfd2299140",
+    "message": "Update CHANGELOG",
+    "author": "taylorotwell",
+    "committer": "github-actions[bot]",
+    "date": "2025-10-07T14:49:25+00:00",
+    "url": "https://github.com/laravel/laravel/commit/4cb927ab30b8725e509f99c719f38fcfd2299140"
+  },
+  {
+    "sha": "e297ded077ba849a15169a1b65fbab166f72fb37",
+    "message": "Fix setup script (#6682)",
+    "author": "goldmont",
+    "committer": "web-flow",
+    "date": "2025-10-02T07:30:14+00:00",
+    "url": "https://github.com/laravel/laravel/commit/e297ded077ba849a15169a1b65fbab166f72fb37"
+  },
+  {
+    "sha": "bd4a7dd9d8e6e94bf9ccb1411be01964d44f7f95",
+    "message": "reorder composer scripts",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2025-10-01T15:12:15+00:00",
+    "url": "https://github.com/laravel/laravel/commit/bd4a7dd9d8e6e94bf9ccb1411be01964d44f7f95"
+  },
+  {
+    "sha": "da94152d73fe9d167ceee8a739a6022b747954fb",
+    "message": "remove seed from setup",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2025-10-01T11:53:31+00:00",
+    "url": "https://github.com/laravel/laravel/commit/da94152d73fe9d167ceee8a739a6022b747954fb"
+  },
+  {
+    "sha": "782803367b230422671e738f2eccd8c003b86132",
+    "message": "ship setup script for cloning down new projects",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2025-10-01T09:16:06+00:00",
+    "url": "https://github.com/laravel/laravel/commit/782803367b230422671e738f2eccd8c003b86132"
+  },
+  {
+    "sha": "65712bd72d83a5e315f313f563a0d2737819b2b9",
+    "message": "Update CHANGELOG",
+    "author": "taylorotwell",
+    "committer": "github-actions[bot]",
+    "date": "2025-09-30T10:36:48+00:00",
+    "url": "https://github.com/laravel/laravel/commit/65712bd72d83a5e315f313f563a0d2737819b2b9"
+  },
+  {
+    "sha": "ed88ce021dc3d20b6f9f8688da677bbd03bee59e",
+    "message": "Add pre-package-uninstall script to composer.json (#6681)\n\n* Add pre-package-uninstall script to composer.json\n\n* Fix JSON formatting in composer.json",
+    "author": "cosmastech",
+    "committer": "web-flow",
+    "date": "2025-09-30T10:36:06+00:00",
+    "url": "https://github.com/laravel/laravel/commit/ed88ce021dc3d20b6f9f8688da677bbd03bee59e"
+  },
+  {
+    "sha": "af512c59e810872e7098ac7a08865d35c7427eb9",
+    "message": "Update .editorconfig to target compose.yaml instead of docker-compose.yml (#6679)",
+    "author": "fredikaputra",
+    "committer": "web-flow",
+    "date": "2025-09-25T15:53:28+00:00",
+    "url": "https://github.com/laravel/laravel/commit/af512c59e810872e7098ac7a08865d35c7427eb9"
+  },
+  {
+    "sha": "4d04f68ef9c8ca5b7907fd9e160ce673648660eb",
+    "message": "fix database",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2025-09-10T19:30:39+00:00",
+    "url": "https://github.com/laravel/laravel/commit/4d04f68ef9c8ca5b7907fd9e160ce673648660eb"
+  },
+  {
+    "sha": "eebb39cfbe70dd625409f57a3279d5185d4d8ac9",
+    "message": "Bump vite to ^7.0.7 (#6672)",
+    "author": "faissaloux",
+    "committer": "web-flow",
+    "date": "2025-09-10T00:07:32+00:00",
+    "url": "https://github.com/laravel/laravel/commit/eebb39cfbe70dd625409f57a3279d5185d4d8ac9"
+  },
+  {
+    "sha": "a696e5fd5169c99ea191adb1aeb746de797abe32",
+    "message": "Fix type casting for environment variables in config files (#6670)",
+    "author": "AhmedAlaa4611",
+    "committer": "web-flow",
+    "date": "2025-09-07T22:58:17+00:00",
+    "url": "https://github.com/laravel/laravel/commit/a696e5fd5169c99ea191adb1aeb746de797abe32"
+  },
+  {
+    "sha": "39072d072cc26c2866af276247c1cde125bcd7e4",
+    "message": "move some items into pragmas",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2025-09-07T22:40:40+00:00",
+    "url": "https://github.com/laravel/laravel/commit/39072d072cc26c2866af276247c1cde125bcd7e4"
+  },
+  {
+    "sha": "b3d686abdfecc4bf906a4b42f822b434f431529b",
+    "message": "Update CHANGELOG",
+    "author": "taylorotwell",
+    "committer": "github-actions[bot]",
+    "date": "2025-09-02T15:50:03+00:00",
+    "url": "https://github.com/laravel/laravel/commit/b3d686abdfecc4bf906a4b42f822b434f431529b"
+  },
+  {
+    "sha": "9905b67c7907392e5587902efd67b4a64f03d847",
+    "message": "[12.x] Add default Redis retry configuration (#6666)\n\n* first pass\n\n* first pass\n\n* Remove match\n\n* Update database.php",
+    "author": "mateusjatenee",
+    "committer": "web-flow",
+    "date": "2025-08-29T17:40:11+00:00",
+    "url": "https://github.com/laravel/laravel/commit/9905b67c7907392e5587902efd67b4a64f03d847"
+  },
+  {
+    "sha": "5b585a22783d9d528bf6d0c7160bb7ad11fbfba7",
+    "message": "deferred option",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2025-08-26T15:10:43+00:00",
+    "url": "https://github.com/laravel/laravel/commit/5b585a22783d9d528bf6d0c7160bb7ad11fbfba7"
+  },
+  {
+    "sha": "08ab2598baff4aef8b2525a3b1f196b2998062d9",
+    "message": "Update CHANGELOG",
+    "author": "taylorotwell",
+    "committer": "github-actions[bot]",
+    "date": "2025-08-21T14:55:30+00:00",
+    "url": "https://github.com/laravel/laravel/commit/08ab2598baff4aef8b2525a3b1f196b2998062d9"
+  },
+  {
+    "sha": "4aeb5602e8eb7dd414b4cb57913fcd92893dbee0",
+    "message": "revert (#6662)",
+    "author": "jasonvarga",
+    "committer": "web-flow",
+    "date": "2025-08-21T14:54:46+00:00",
+    "url": "https://github.com/laravel/laravel/commit/4aeb5602e8eb7dd414b4cb57913fcd92893dbee0"
+  },
+  {
+    "sha": "d9d449413dd458f031127085f82389ef18aa0079",
+    "message": "Use application name from configuration (#6655)",
+    "author": "AhmedAlaa4611",
+    "committer": "web-flow",
+    "date": "2025-08-15T13:59:00+00:00",
+    "url": "https://github.com/laravel/laravel/commit/d9d449413dd458f031127085f82389ef18aa0079"
+  },
+  {
+    "sha": "845011248bc692cc7b28d08c6bdceb72f151ce82",
+    "message": "Making sure all related processed are closed when terminating the currently command (#6654)",
+    "author": "AhmedAlaa4611",
+    "committer": "web-flow",
+    "date": "2025-08-14T17:39:27+00:00",
+    "url": "https://github.com/laravel/laravel/commit/845011248bc692cc7b28d08c6bdceb72f151ce82"
+  },
+  {
+    "sha": "730d9b5e3242fa07c00b0bb7cb036817bc6f4f40",
+    "message": "Bump Pint version (#6653)",
+    "author": "AhmedAlaa4611",
+    "committer": "web-flow",
+    "date": "2025-08-13T16:45:00+00:00",
+    "url": "https://github.com/laravel/laravel/commit/730d9b5e3242fa07c00b0bb7cb036817bc6f4f40"
+  },
+  {
+    "sha": "8d8d3b729afacce5632ca8b42e20e09f5433d2d6",
+    "message": "Update CHANGELOG",
+    "author": "taylorotwell",
+    "committer": "github-actions[bot]",
+    "date": "2025-08-07T17:46:49+00:00",
+    "url": "https://github.com/laravel/laravel/commit/8d8d3b729afacce5632ca8b42e20e09f5433d2d6"
+  },
+  {
+    "sha": "a4d121f5e4251f8056fb6e8ac2d9b28537b7ac36",
+    "message": "Change composer post-autoload-dump script to Artisan command (#6647)\n\n* Change composer post-autoload-dump script to optimize:clear\n\n* Changing to config:clear and clear-compiled",
+    "author": "lmjhs",
+    "committer": "web-flow",
+    "date": "2025-08-03T14:58:20+00:00",
+    "url": "https://github.com/laravel/laravel/commit/a4d121f5e4251f8056fb6e8ac2d9b28537b7ac36"
+  },
+  {
+    "sha": "902200e7aac4af7efff60ed7ee958932b83ff2e4",
+    "message": "Revert \"fix\" (#6646)\n\nThis reverts commit dd473eaddc824aeada037f0dc702a3b68a51946c.",
+    "author": "RobertBoes",
+    "committer": "web-flow",
+    "date": "2025-07-28T14:49:50+00:00",
+    "url": "https://github.com/laravel/laravel/commit/902200e7aac4af7efff60ed7ee958932b83ff2e4"
+  },
+  {
+    "sha": "efc90e285e032daf29158b5c162b48df31415334",
+    "message": "Fix Critical Security Vulnerability in form-data Dependency (#6645)",
+    "author": "izzygld",
+    "committer": "web-flow",
+    "date": "2025-07-23T14:16:56+00:00",
+    "url": "https://github.com/laravel/laravel/commit/efc90e285e032daf29158b5c162b48df31415334"
+  },
+  {
+    "sha": "85481fe44df1d6d8b9f0428b76713ce40a4fc862",
+    "message": "Update CHANGELOG",
+    "author": "taylorotwell",
+    "committer": "github-actions[bot]",
+    "date": "2025-07-22T15:57:04+00:00",
+    "url": "https://github.com/laravel/laravel/commit/85481fe44df1d6d8b9f0428b76713ce40a4fc862"
+  },
+  {
+    "sha": "624fb58ad893a29cdcbd1173e7db731a9d403971",
+    "message": "Add Vite 7 support (#6639)\n\n* Add Vite 7 support\n\n* Lock Vite version",
+    "author": "timacdonald",
+    "committer": "web-flow",
+    "date": "2025-07-11T09:25:51+00:00",
+    "url": "https://github.com/laravel/laravel/commit/624fb58ad893a29cdcbd1173e7db731a9d403971"
+  },
+  {
+    "sha": "a52070f6377faff3493a8be5514427b6baac8160",
+    "message": "Update CHANGELOG",
+    "author": "taylorotwell",
+    "committer": "github-actions[bot]",
+    "date": "2025-07-08T15:10:59+00:00",
+    "url": "https://github.com/laravel/laravel/commit/a52070f6377faff3493a8be5514427b6baac8160"
+  },
+  {
+    "sha": "4ab121576ed4f28dbeba9e58c949552b3913d60a",
+    "message": "[12.x] Fix type casting for environment variables in config files (#6637)\n\n* Update app.php\n\n* Update cache.php\n\n* Update database.php\n\n* Update logging.php\n\n* Update mail.php",
+    "author": "AhmedAlaa4611",
+    "committer": "web-flow",
+    "date": "2025-07-03T13:32:07+00:00",
+    "url": "https://github.com/laravel/laravel/commit/4ab121576ed4f28dbeba9e58c949552b3913d60a"
+  },
+  {
+    "sha": "dd473eaddc824aeada037f0dc702a3b68a51946c",
+    "message": "fix",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2025-07-02T22:42:49+00:00",
+    "url": "https://github.com/laravel/laravel/commit/dd473eaddc824aeada037f0dc702a3b68a51946c"
+  },
+  {
+    "sha": "9a177b073b00ed4873e8d1d74c4b186ee04be21f",
+    "message": "Change to hyphenate prefixes and cookie names (#6636)",
+    "author": "u01jmg3",
+    "committer": "web-flow",
+    "date": "2025-06-28T17:24:37+00:00",
+    "url": "https://github.com/laravel/laravel/commit/9a177b073b00ed4873e8d1d74c4b186ee04be21f"
+  },
+  {
+    "sha": "96164d15c04c775d8899fe6ce6575f4ecc2b86f5",
+    "message": "Reorder environment variables in phpunit.xml for logical grouping (#6634)",
+    "author": "AhmedAlaa4611",
+    "committer": "web-flow",
+    "date": "2025-06-22T23:27:42+00:00",
+    "url": "https://github.com/laravel/laravel/commit/96164d15c04c775d8899fe6ce6575f4ecc2b86f5"
+  },
+  {
+    "sha": "57b467f1662a3d79fdd3df13d8c3680578934e84",
+    "message": "disable nightwatch in testing (#6632)",
+    "author": "laserhybiz",
+    "committer": "web-flow",
+    "date": "2025-06-18T12:52:30+00:00",
+    "url": "https://github.com/laravel/laravel/commit/57b467f1662a3d79fdd3df13d8c3680578934e84"
+  },
+  {
+    "sha": "f7992fabd1ebbf2f6fec49d6aafd7e29ff18e446",
+    "message": "Update CHANGELOG",
+    "author": "taylorotwell",
+    "committer": "github-actions[bot]",
+    "date": "2025-06-17T17:13:09+00:00",
+    "url": "https://github.com/laravel/laravel/commit/f7992fabd1ebbf2f6fec49d6aafd7e29ff18e446"
+  },
+  {
+    "sha": "78600b89b7ffe70fce639b3c8af2b4b365856ce0",
+    "message": "Update CHANGELOG",
+    "author": "taylorotwell",
+    "committer": "github-actions[bot]",
+    "date": "2025-06-10T15:10:00+00:00",
+    "url": "https://github.com/laravel/laravel/commit/78600b89b7ffe70fce639b3c8af2b4b365856ce0"
+  },
+  {
+    "sha": "26ea0b697c18b0653e71795e7858801dbb25a242",
+    "message": "[12.x] Fix: Add void return type to withMiddleware and withExceptions to satisfy Rector analysis (#6628)",
+    "author": "Aluisio-Pires",
+    "committer": "web-flow",
+    "date": "2025-06-09T14:16:34+00:00",
+    "url": "https://github.com/laravel/laravel/commit/26ea0b697c18b0653e71795e7858801dbb25a242"
+  },
+  {
+    "sha": "2f8a5bf10d1db79740134f0fbb96bbb19c76a087",
+    "message": "Reduce redundancy and keeps the .gitignore file cleaner (#6629)",
+    "author": "AhmedAlaa4611",
+    "committer": "web-flow",
+    "date": "2025-06-09T14:04:36+00:00",
+    "url": "https://github.com/laravel/laravel/commit/2f8a5bf10d1db79740134f0fbb96bbb19c76a087"
+  },
+  {
+    "sha": "cd854afd59581e1a40b1023646467371b4bab98a",
+    "message": "fix alphabetical order (#6627)\n\nmove `resend` before `ses`",
+    "author": "Khuthaily",
+    "committer": "web-flow",
+    "date": "2025-06-06T15:09:38+00:00",
+    "url": "https://github.com/laravel/laravel/commit/cd854afd59581e1a40b1023646467371b4bab98a"
+  },
+  {
+    "sha": "047ed5add8cea8d36147b10cdc02a1a59c5e3495",
+    "message": "Update CHANGELOG",
+    "author": "taylorotwell",
+    "committer": "github-actions[bot]",
+    "date": "2025-05-27T16:03:59+00:00",
+    "url": "https://github.com/laravel/laravel/commit/047ed5add8cea8d36147b10cdc02a1a59c5e3495"
+  },
+  {
+    "sha": "66578278ee481c06dffb00da05910b2f99818154",
+    "message": "Enhance .gitignore to exclude common OS and log files (#6619)\n\n* refactor(gitignore): Update .gitignore to exclude OS-generated and log files\n\n* Update .gitignore\n\n---------\n\nCo-authored-by: Taylor Otwell <taylor@laravel.com>",
+    "author": "mohammadRezaei1380",
+    "committer": "web-flow",
+    "date": "2025-05-26T17:17:33+00:00",
+    "url": "https://github.com/laravel/laravel/commit/66578278ee481c06dffb00da05910b2f99818154"
+  },
+  {
+    "sha": "1c027454d9a1522b9e2ad86f41bb0b6980f2faf3",
+    "message": "Minor language update (#6615)\n\nPhpStorm's Natural Language module recommends this change to a countable noun, which happens to be exactly 6 characters long, so as to not affect the overall length of the line, while still making it ever-so-slightly more parseable.",
+    "author": "woganmay",
+    "committer": "web-flow",
+    "date": "2025-05-19T17:03:18+00:00",
+    "url": "https://github.com/laravel/laravel/commit/1c027454d9a1522b9e2ad86f41bb0b6980f2faf3"
+  },
+  {
+    "sha": "3731b09a43d40de17dfd3776a30754d4df1cdcbe",
+    "message": "Add JSON Schema to package.json (#6613)\n\nCo-authored-by: Martin Bean <martinbean@users.noreply.github.com>",
+    "author": "martinbean",
+    "committer": "web-flow",
+    "date": "2025-05-15T15:11:00+00:00",
+    "url": "https://github.com/laravel/laravel/commit/3731b09a43d40de17dfd3776a30754d4df1cdcbe"
+  },
+  {
+    "sha": "468d94583612c416bb9f113c9ef235a8f29f579b",
+    "message": "remove apc (#6611)",
+    "author": "AhmedAlaa4611",
+    "committer": "web-flow",
+    "date": "2025-05-15T15:09:47+00:00",
+    "url": "https://github.com/laravel/laravel/commit/468d94583612c416bb9f113c9ef235a8f29f579b"
+  },
+  {
+    "sha": "076415262619e367cff906276809369adf632512",
+    "message": "Update CHANGELOG",
+    "author": "taylorotwell",
+    "committer": "github-actions[bot]",
+    "date": "2025-05-13T14:47:36+00:00",
+    "url": "https://github.com/laravel/laravel/commit/076415262619e367cff906276809369adf632512"
+  },
+  {
+    "sha": "2d8f562092a376cf80d07e3e4583bb8463bb51bf",
+    "message": "remove apc",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2025-05-12T01:55:57+00:00",
+    "url": "https://github.com/laravel/laravel/commit/2d8f562092a376cf80d07e3e4583bb8463bb51bf"
+  },
+  {
+    "sha": "f6e4638ee6ca1cd40aa7c56311d89ea3d91a24f8",
+    "message": "Clean up URL formatting in README (#6601)",
+    "author": "AhmedAlaa4611",
+    "committer": "web-flow",
+    "date": "2025-04-16T11:37:18+00:00",
+    "url": "https://github.com/laravel/laravel/commit/f6e4638ee6ca1cd40aa7c56311d89ea3d91a24f8"
+  },
+  {
+    "sha": "126a6638bd9d559d790ecfed9434beac5946a5da",
+    "message": "Update CHANGELOG",
+    "author": "taylorotwell",
+    "committer": "github-actions[bot]",
+    "date": "2025-04-15T15:46:02+00:00",
+    "url": "https://github.com/laravel/laravel/commit/126a6638bd9d559d790ecfed9434beac5946a5da"
+  },
+  {
+    "sha": "e654bf366241d3777e6215d0283224693c61f971",
+    "message": "Premium partner changes (#6599)",
+    "author": "joshcirre",
+    "committer": "web-flow",
+    "date": "2025-04-15T15:24:16+00:00",
+    "url": "https://github.com/laravel/laravel/commit/e654bf366241d3777e6215d0283224693c61f971"
+  },
+  {
+    "sha": "43ad1946fc85a82ebe1ea124c646e91c38cacc4d",
+    "message": "Add `composer run test` command (#6598)\n\nThis prevents the application from running tests with cached config.",
+    "author": "crynobone",
+    "committer": "web-flow",
+    "date": "2025-04-11T15:21:14+00:00",
+    "url": "https://github.com/laravel/laravel/commit/43ad1946fc85a82ebe1ea124c646e91c38cacc4d"
+  },
+  {
+    "sha": "fc42b7132ae810a49b24fe599fe4a26f0c974578",
+    "message": "Update CHANGELOG",
+    "author": "taylorotwell",
+    "committer": "github-actions[bot]",
+    "date": "2025-04-08T18:50:46+00:00",
+    "url": "https://github.com/laravel/laravel/commit/fc42b7132ae810a49b24fe599fe4a26f0c974578"
+  },
+  {
+    "sha": "7a7015534e6cdde94a8d9e224b98a20735b11491",
+    "message": "use in memory database by default",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2025-04-08T18:50:02+00:00",
+    "url": "https://github.com/laravel/laravel/commit/7a7015534e6cdde94a8d9e224b98a20735b11491"
+  },
+  {
+    "sha": "14cec1e9a35f03bbfb7826a212ffbac29fe0fc1e",
+    "message": "Update CHANGELOG",
+    "author": "taylorotwell",
+    "committer": "github-actions[bot]",
+    "date": "2025-04-08T18:47:30+00:00",
+    "url": "https://github.com/laravel/laravel/commit/14cec1e9a35f03bbfb7826a212ffbac29fe0fc1e"
+  },
+  {
+    "sha": "6087e4fd3b7d5949297207d197054356a3f26638",
+    "message": "[12.x] Update `config/mail.php` to match the latest core configuration (#6594)\n\n* Update config/mail.php to match the latest core configuration\n\n* Update mail.php\n\n---------\n\nCo-authored-by: Taylor Otwell <taylor@laravel.com>",
+    "author": "AhmedAlaa4611",
+    "committer": "web-flow",
+    "date": "2025-04-02T17:34:19+00:00",
+    "url": "https://github.com/laravel/laravel/commit/6087e4fd3b7d5949297207d197054356a3f26638"
+  },
+  {
+    "sha": "f13915178de9c606053d5ab706a8f558befeacf6",
+    "message": "Update CHANGELOG",
+    "author": "taylorotwell",
+    "committer": "github-actions[bot]",
+    "date": "2025-04-01T14:59:10+00:00",
+    "url": "https://github.com/laravel/laravel/commit/f13915178de9c606053d5ab706a8f558befeacf6"
+  },
+  {
+    "sha": "f308c84b10fb0b620bb45f46d8956f9d99aeae03",
+    "message": "Bump vite from 6.2.3 to 6.2.4 (#6590)",
+    "author": "thinkverse",
+    "committer": "web-flow",
+    "date": "2025-03-31T14:06:07+00:00",
+    "url": "https://github.com/laravel/laravel/commit/f308c84b10fb0b620bb45f46d8956f9d99aeae03"
+  },
+  {
+    "sha": "4d9e70e45612bc16045413d2e777aeb657522978",
+    "message": "Bump vite from 6.0.11 to 6.2.3 - Vulnerability patch (#6586)",
+    "author": "abdel-aouby",
+    "committer": "web-flow",
+    "date": "2025-03-27T17:25:28+00:00",
+    "url": "https://github.com/laravel/laravel/commit/4d9e70e45612bc16045413d2e777aeb657522978"
+  },
+  {
+    "sha": "979202df1c2fe3547709a20a59a84bcefaf15f4f",
+    "message": "Update CHANGELOG",
+    "author": "taylorotwell",
+    "committer": "github-actions[bot]",
+    "date": "2025-03-18T14:01:53+00:00",
+    "url": "https://github.com/laravel/laravel/commit/979202df1c2fe3547709a20a59a84bcefaf15f4f"
+  },
+  {
+    "sha": "4d6a75b0ea02fef80878584191c5f8fbfd136e83",
+    "message": "[12.x] Remove Unnecessarily @source (#6584)\n\nI think that the `@source` for `.vue` is not important because if we need to use Vue we will use the Vue starter kit",
+    "author": "AhmedAlaa4611",
+    "committer": "web-flow",
+    "date": "2025-03-17T20:14:58+00:00",
+    "url": "https://github.com/laravel/laravel/commit/4d6a75b0ea02fef80878584191c5f8fbfd136e83"
+  },
+  {
+    "sha": "8402e5b6a253699a30c11491424a275f33c83bac",
+    "message": "Bump axios from 1.7.9 to 1.8.2 (#6572)",
+    "author": "abdel-aouby",
+    "committer": "web-flow",
+    "date": "2025-03-10T17:22:43+00:00",
+    "url": "https://github.com/laravel/laravel/commit/8402e5b6a253699a30c11491424a275f33c83bac"
+  },
+  {
+    "sha": "3549033ac7df3757d068b1eec339394514afbb52",
+    "message": "[12.x] Refactor: Structural improvement for clarity (#6574)\n\n* Structural improvement for clarity\n\n* Update logging.php\n\n---------\n\nCo-authored-by: Taylor Otwell <taylor@laravel.com>",
+    "author": "AhmedAlaa4611",
+    "committer": "web-flow",
+    "date": "2025-03-10T17:07:54+00:00",
+    "url": "https://github.com/laravel/laravel/commit/3549033ac7df3757d068b1eec339394514afbb52"
+  },
+  {
+    "sha": "7d1dcad7712eae57b9cb336294f6ae4b67ae6ca1",
+    "message": "Improves clarity in app.css file (#6569)",
+    "author": "AhmedAlaa4611",
+    "committer": "web-flow",
+    "date": "2025-03-07T15:13:31+00:00",
+    "url": "https://github.com/laravel/laravel/commit/7d1dcad7712eae57b9cb336294f6ae4b67ae6ca1"
+  },
+  {
+    "sha": "c1f2608e692668f3afeda4aba9418929e60c849d",
+    "message": "Remove reverted change from CHANGELOG.md (#6565)",
+    "author": "AJenbo",
+    "committer": "web-flow",
+    "date": "2025-03-05T16:07:53+00:00",
+    "url": "https://github.com/laravel/laravel/commit/c1f2608e692668f3afeda4aba9418929e60c849d"
+  },
+  {
+    "sha": "27348b7c9030388a2db7be57c3775fc9fd2a1ced",
+    "message": "remove change for now",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2025-03-04T22:07:15+00:00",
+    "url": "https://github.com/laravel/laravel/commit/27348b7c9030388a2db7be57c3775fc9fd2a1ced"
+  },
+  {
+    "sha": "661e56994d7b159c0525a894006246c50abb57b9",
+    "message": "Update CHANGELOG",
+    "author": "taylorotwell",
+    "committer": "github-actions[bot]",
+    "date": "2025-03-04T16:28:45+00:00",
+    "url": "https://github.com/laravel/laravel/commit/661e56994d7b159c0525a894006246c50abb57b9"
+  },
+  {
+    "sha": "139067230229d16805cf5bd865acb8a9b59ab6b9",
+    "message": "feat: add type hints for $this in routes/console.php (#6559)\n\n* feat: add type hints for $this in routes/console.php\n\n* Update console.php\n\n* Update console.php\n\n---------\n\nCo-authored-by: Taylor Otwell <taylor@laravel.com>",
+    "author": "AJenbo",
+    "committer": "web-flow",
+    "date": "2025-03-04T15:48:56+00:00",
+    "url": "https://github.com/laravel/laravel/commit/139067230229d16805cf5bd865acb8a9b59ab6b9"
+  },
+  {
+    "sha": "540728ed96d84896c6d8c3ad263d64af2db831af",
+    "message": "Switch to `php artisan test` to make it work out of the box (#6555)",
+    "author": "ndeblauw",
+    "committer": "web-flow",
+    "date": "2025-02-27T18:27:31+00:00",
+    "url": "https://github.com/laravel/laravel/commit/540728ed96d84896c6d8c3ad263d64af2db831af"
+  },
+  {
+    "sha": "bd44e4a0ce6e767a10c9b55a61feaaa255f1c75b",
+    "message": "Update CHANGELOG",
+    "author": "taylorotwell",
+    "committer": "github-actions[bot]",
+    "date": "2025-02-24T15:41:22+00:00",
+    "url": "https://github.com/laravel/laravel/commit/bd44e4a0ce6e767a10c9b55a61feaaa255f1c75b"
+  },
+  {
+    "sha": "c7e8fc4fda85fdff06f04239c64ae4f7df98f933",
+    "message": "[12.x] prefer stable stability (#6548)\n\nThis feels as a leftover from the dev branch. But if I'm wrong, feel free to close this PR.",
+    "author": "pataar",
+    "committer": "web-flow",
+    "date": "2025-02-24T15:40:17+00:00",
+    "url": "https://github.com/laravel/laravel/commit/c7e8fc4fda85fdff06f04239c64ae4f7df98f933"
+  },
+  {
+    "sha": "fd51890716808d984eb467cc668b5b3a247161da",
+    "message": "Apply fixes from StyleCI",
+    "author": "StyleCIBot",
+    "committer": "StyleCIBot",
+    "date": "2025-02-23T22:49:41+00:00",
+    "url": "https://github.com/laravel/laravel/commit/fd51890716808d984eb467cc668b5b3a247161da"
+  },
+  {
+    "sha": "1b8506b0a06807ef2354cd464762e3169824942e",
+    "message": "update fonts",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2025-02-23T22:49:25+00:00",
+    "url": "https://github.com/laravel/laravel/commit/1b8506b0a06807ef2354cd464762e3169824942e"
+  },
+  {
+    "sha": "ab101086b8fdcd669cd28d179a5c7b373ac47986",
+    "message": "Adding new laravel welcome (#6546)",
+    "author": "tnylea",
+    "committer": "web-flow",
+    "date": "2025-02-22T16:55:05+00:00",
+    "url": "https://github.com/laravel/laravel/commit/ab101086b8fdcd669cd28d179a5c7b373ac47986"
+  },
+  {
+    "sha": "2a19af7a6dc709ec7c88d4aabbe01045aa553218",
+    "message": "Merge branch '11.x'",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2025-02-20T20:53:58+00:00",
+    "url": "https://github.com/laravel/laravel/commit/2a19af7a6dc709ec7c88d4aabbe01045aa553218"
+  },
+  {
+    "sha": "ecf6de4992d70dd37c21676be6b8ba4743151e63",
+    "message": "Don't set CACHE_PREFIX to empty string by default (#6542)\n\nSetting this to an empty string by default overrides the default behaviour of using APP_NAME in the cache config file, this leads to unintended consequences if this has been blindly copied into the app's main .env file without setting a value",
+    "author": "Jamesking56",
+    "committer": "web-flow",
+    "date": "2025-02-18T15:12:59+00:00",
+    "url": "https://github.com/laravel/laravel/commit/ecf6de4992d70dd37c21676be6b8ba4743151e63"
+  },
+  {
+    "sha": "29037b320b343fa8e9b5616b7231d67763f9e9ef",
+    "message": "Merge branch '11.x'\n\nSigned-off-by: Mior Muhammad Zaki <crynobone@gmail.com>",
+    "author": "crynobone",
+    "committer": "crynobone",
+    "date": "2025-02-15T04:31:15+00:00",
+    "url": "https://github.com/laravel/laravel/commit/29037b320b343fa8e9b5616b7231d67763f9e9ef"
+  },
+  {
+    "sha": "8c396f12c8aba4f511d73a0d6c28acd05e0e2334",
+    "message": "Re-add nunomaduro/collision (#6539)\n\n* Re-add nunomaduro/collision\n\n* Update composer.json\n\n---------\n\nCo-authored-by: Taylor Otwell <taylor@laravel.com>",
+    "author": "jasonmccreary",
+    "committer": "web-flow",
+    "date": "2025-02-14T15:16:25+00:00",
+    "url": "https://github.com/laravel/laravel/commit/8c396f12c8aba4f511d73a0d6c28acd05e0e2334"
+  },
+  {
+    "sha": "79a94de4dd55e151987a1a7c69a161d3666fa889",
+    "message": "remove `APP_TIMEZONE` environment variable (#6536)\n\nforce the timezone to be defined in the config file, rather than deferring to an environment variable.\n\nIMO having the timezone dependent on an environment variable adds an unnecessary amount of risk for your average user who may be unaware of the effects from changing this value.\n\nsome scenarios where this could cause issues:\n\n- devs set this value to their local timezone on their local dev machines, and they are writing `Carbon:create()` commands or similar that now are working only under the assumption of that timezone value\n- you have multiple production servers setup across the country and each has their own timezone value according to their location, but they all talk to a central database. now the database is loaded with mixed timezone variables\n\nhaving an explicit value defined once for the application removes these risks.\n\nreverts part of #6188",
+    "author": "browner12",
+    "committer": "web-flow",
+    "date": "2025-02-12T16:13:57+00:00",
+    "url": "https://github.com/laravel/laravel/commit/79a94de4dd55e151987a1a7c69a161d3666fa889"
+  },
+  {
+    "sha": "6f1ebe26a49dc76cd922f7dde481acc56ab5e6f8",
+    "message": "chore: Update `update-changelog.yml`",
+    "author": "crynobone",
+    "committer": "web-flow",
+    "date": "2025-02-12T01:50:55+00:00",
+    "url": "https://github.com/laravel/laravel/commit/6f1ebe26a49dc76cd922f7dde481acc56ab5e6f8"
+  },
+  {
+    "sha": "55738c0c4e17e6eeff52f5486293e5f5e6be511c",
+    "message": "add REDIS_PERSISTENT env var",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2025-02-11T17:56:59+00:00",
+    "url": "https://github.com/laravel/laravel/commit/55738c0c4e17e6eeff52f5486293e5f5e6be511c"
+  },
+  {
+    "sha": "a8b5e075228a28344876ccedd09bc0ba850b621c",
+    "message": "chore: update changelog CI permission",
+    "author": "crynobone",
+    "committer": "web-flow",
+    "date": "2025-02-11T13:37:43+00:00",
+    "url": "https://github.com/laravel/laravel/commit/a8b5e075228a28344876ccedd09bc0ba850b621c"
+  },
+  {
+    "sha": "cf5aed8c2e7fe9ae038e76ccd0ac8de1cdc3dded",
+    "message": "Improve static analysis by adding type hints for $app in artisan and public/index.php (#6531)\n\n* feat: add type hints for $app in artisan and public/index.php\n\nAdded PHPDoc type hints for the $app variable to improve static analysis\nsupport in PHPStan and PHPStorm. This prevents tools from incorrectly\nflagging the variable and enhances developer experience.\n\nNo functional changes; only improves code readability and IDE support.\n\n* Update artisan\n\n* Update index.php\n\n---------\n\nCo-authored-by: Taylor Otwell <taylor@laravel.com>",
+    "author": "AJenbo",
+    "committer": "web-flow",
+    "date": "2025-02-05T11:01:25+00:00",
+    "url": "https://github.com/laravel/laravel/commit/cf5aed8c2e7fe9ae038e76ccd0ac8de1cdc3dded"
+  },
+  {
+    "sha": "d24cb962ce8cf59ba4cb1a0a061bd499a5050d11",
+    "message": "[12.x] Update skeleton dependencies (#6532)\n\nSigned-off-by: Mior Muhammad Zaki <crynobone@gmail.com>",
+    "author": "crynobone",
+    "committer": "web-flow",
+    "date": "2025-02-01T11:37:08+00:00",
+    "url": "https://github.com/laravel/laravel/commit/d24cb962ce8cf59ba4cb1a0a061bd499a5050d11"
+  },
+  {
+    "sha": "c6dcaf788c63387f6086cae6cba974f2b89e43a9",
+    "message": "Upgrade to Tailwind CSS v4.0 (#6523)\n\n* Upgrade to Tailwind CSS v4.0\n\n* Upgrade to Tailwind CSS 4\n\n* Upgrade to Tailwind CSS 4\n\n* Upgrade to Tailwind CSS 4\n\n* Upgrade to Tailwind CSS 4\n\n* Upgrade to Tailwind CSS v4.0\n\n* remove compatible styles\n\nCo-authored-by: Julius Kiekbusch <contact@julius-kiekbusch.de>\n\n* wip\n\n---------\n\nCo-authored-by: Julius Kiekbusch <contact@julius-kiekbusch.de>",
+    "author": "datlechin",
+    "committer": "web-flow",
+    "date": "2025-01-31T17:34:00+00:00",
+    "url": "https://github.com/laravel/laravel/commit/c6dcaf788c63387f6086cae6cba974f2b89e43a9"
+  },
+  {
+    "sha": "9edc9aad80f22bc5fb49ec211b5b997b6b67aa15",
+    "message": "Update CHANGELOG",
+    "author": "taylorotwell",
+    "committer": "github-actions[bot]",
+    "date": "2025-01-28T16:01:29+00:00",
+    "url": "https://github.com/laravel/laravel/commit/9edc9aad80f22bc5fb49ec211b5b997b6b67aa15"
+  },
+  {
+    "sha": "e417ebc95d76da3cbee761f0d2b77aebdf52cdc9",
+    "message": "Remove extra hourly() method in console.php (#6525)",
+    "author": "scajanus",
+    "committer": "web-flow",
+    "date": "2025-01-24T20:55:06+00:00",
+    "url": "https://github.com/laravel/laravel/commit/e417ebc95d76da3cbee761f0d2b77aebdf52cdc9"
+  },
+  {
+    "sha": "60269b27054a572c21b6fe6e38b42df9d95396b6",
+    "message": "Merge branch '11.x'\n\nSigned-off-by: Mior Muhammad Zaki <crynobone@gmail.com>",
+    "author": "crynobone",
+    "committer": "crynobone",
+    "date": "2025-01-24T11:30:01+00:00",
+    "url": "https://github.com/laravel/laravel/commit/60269b27054a572c21b6fe6e38b42df9d95396b6"
+  },
+  {
+    "sha": "4760fcd6c5a48c7012b7609048be5c5f9e52ae33",
+    "message": "Sync `session.lifetime` configuration (#6522)\n\nSee https://github.com/laravel/framework/blob/066b740f14461bb1a793ebb9742321ee00974060/config/session.php#L35\n\nSigned-off-by: Mior Muhammad Zaki <crynobone@gmail.com>",
+    "author": "crynobone",
+    "committer": "web-flow",
+    "date": "2025-01-23T14:05:06+00:00",
+    "url": "https://github.com/laravel/laravel/commit/4760fcd6c5a48c7012b7609048be5c5f9e52ae33"
+  },
+  {
+    "sha": "1f12f83de99d9d0874bd0b58b3c3163a096b3ec3",
+    "message": "Update composer.json",
+    "author": "crynobone",
+    "committer": "web-flow",
+    "date": "2025-01-23T07:18:52+00:00",
+    "url": "https://github.com/laravel/laravel/commit/1f12f83de99d9d0874bd0b58b3c3163a096b3ec3"
+  },
+  {
+    "sha": "c452e15d846c6d20d4e8b108b66797744bf38b62",
+    "message": "Update vite dependencies (#6521)",
+    "author": "laserhybiz",
+    "committer": "web-flow",
+    "date": "2025-01-22T16:46:57+00:00",
+    "url": "https://github.com/laravel/laravel/commit/c452e15d846c6d20d4e8b108b66797744bf38b62"
+  },
+  {
+    "sha": "3dd0323ef5069196a1743d943b66f1ae6ea4195d",
+    "message": "Update CHANGELOG",
+    "author": "taylorotwell",
+    "committer": "github-actions[bot]",
+    "date": "2025-01-21T15:08:46+00:00",
+    "url": "https://github.com/laravel/laravel/commit/3dd0323ef5069196a1743d943b66f1ae6ea4195d"
+  },
+  {
+    "sha": "91b409649007e77bb6f42f0db31641e2a2f9fd13",
+    "message": "update filesystem config",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2025-01-21T15:03:57+00:00",
+    "url": "https://github.com/laravel/laravel/commit/91b409649007e77bb6f42f0db31641e2a2f9fd13"
+  },
+  {
+    "sha": "f15301d18db084e131a0ce8d3e434ae521f00ee3",
+    "message": "Preserve X-Xsrf-Token header from .htaccess (#6520)\n\n* Preserve X-Xsrf-Token header from .htaccess\n\nPreserve X-Xsrf-Token header for session based authentication when building API in Laravel\n\n* Update .htaccess\n\n* Update .htaccess\n\n---------\n\nCo-authored-by: Taylor Otwell <taylor@laravel.com>",
+    "author": "thecodeholic",
+    "committer": "web-flow",
+    "date": "2025-01-14T20:03:16+00:00",
+    "url": "https://github.com/laravel/laravel/commit/f15301d18db084e131a0ce8d3e434ae521f00ee3"
+  },
+  {
+    "sha": "d4e9385fbbe4f25411554708d678ebe4b7747351",
+    "message": "Update CHANGELOG",
+    "author": "taylorotwell",
+    "committer": "github-actions[bot]",
+    "date": "2025-01-14T15:59:58+00:00",
+    "url": "https://github.com/laravel/laravel/commit/d4e9385fbbe4f25411554708d678ebe4b7747351"
+  },
+  {
+    "sha": "f9bedb320cac1c77d78052c1355ea37709cd464b",
+    "message": "Fix tailwindclass (#6518)",
+    "author": "Jubeki",
+    "committer": "web-flow",
+    "date": "2025-01-10T20:53:27+00:00",
+    "url": "https://github.com/laravel/laravel/commit/f9bedb320cac1c77d78052c1355ea37709cd464b"
+  },
+  {
+    "sha": "cb7ab6170b7b71174743f5556a599c97cee067ad",
+    "message": "fix css whitespace invalid-calc (#6517)",
+    "author": "tvarwig",
+    "committer": "web-flow",
+    "date": "2025-01-09T20:14:56+00:00",
+    "url": "https://github.com/laravel/laravel/commit/cb7ab6170b7b71174743f5556a599c97cee067ad"
+  },
+  {
+    "sha": "658a49a19e98a6059a543be7564d39dc2e6970e0",
+    "message": "Adding PHP 8.4 to the tests matrix (#6516)",
+    "author": "mathiasgrimm",
+    "committer": "web-flow",
+    "date": "2025-01-08T00:04:38+00:00",
+    "url": "https://github.com/laravel/laravel/commit/658a49a19e98a6059a543be7564d39dc2e6970e0"
+  },
+  {
+    "sha": "f08e4f8bc529ba913b6cdb6a8e3bc7657189d7dc",
+    "message": "Update .gitignore to not ignore auth.json lan file. (#6515)",
+    "author": "Tjoosten",
+    "committer": "web-flow",
+    "date": "2025-01-06T14:52:53+00:00",
+    "url": "https://github.com/laravel/laravel/commit/f08e4f8bc529ba913b6cdb6a8e3bc7657189d7dc"
+  },
+  {
+    "sha": "295bdfeee961c760425a392942273febe1eb6cc9",
+    "message": "fix merge conflict\n\nSigned-off-by: Mior Muhammad Zaki <crynobone@gmail.com>",
+    "author": "crynobone",
+    "committer": "crynobone",
+    "date": "2024-12-27T01:04:49+00:00",
+    "url": "https://github.com/laravel/laravel/commit/295bdfeee961c760425a392942273febe1eb6cc9"
+  },
+  {
+    "sha": "7e3c5bc23a62ef631fb5e65949eed848dea8ef63",
+    "message": "Merge branch '11.x'\n\nSigned-off-by: Mior Muhammad Zaki <crynobone@gmail.com>",
+    "author": "crynobone",
+    "committer": "crynobone",
+    "date": "2024-12-27T01:03:41+00:00",
+    "url": "https://github.com/laravel/laravel/commit/7e3c5bc23a62ef631fb5e65949eed848dea8ef63"
+  },
+  {
+    "sha": "657070ea8a95ec269d0ed4c801cead04976a871a",
+    "message": "Update CHANGELOG",
+    "author": "taylorotwell",
+    "committer": "github-actions[bot]",
+    "date": "2024-12-17T18:27:38+00:00",
+    "url": "https://github.com/laravel/laravel/commit/657070ea8a95ec269d0ed4c801cead04976a871a"
+  },
+  {
+    "sha": "eb8085cf77bc5165d1af0b90bd9cdfb406d65299",
+    "message": "[11.x] Update `config/mail.php` with supported configuration (#6506)\n\nSigned-off-by: Mior Muhammad Zaki <crynobone@gmail.com>",
+    "author": "crynobone",
+    "committer": "web-flow",
+    "date": "2024-12-13T13:57:40+00:00",
+    "url": "https://github.com/laravel/laravel/commit/eb8085cf77bc5165d1af0b90bd9cdfb406d65299"
+  },
+  {
+    "sha": "a39cb7cf585798485e3876acf3c6e84ab3f64f1e",
+    "message": "Update CHANGELOG",
+    "author": "taylorotwell",
+    "committer": "github-actions[bot]",
+    "date": "2024-12-10T16:20:39+00:00",
+    "url": "https://github.com/laravel/laravel/commit/a39cb7cf585798485e3876acf3c6e84ab3f64f1e"
+  },
+  {
+    "sha": "0993d09dc8206d0933628074036427344be16fc5",
+    "message": "Upgrade to Vite 6 (#6498)",
+    "author": "timacdonald",
+    "committer": "web-flow",
+    "date": "2024-12-02T22:11:41+00:00",
+    "url": "https://github.com/laravel/laravel/commit/0993d09dc8206d0933628074036427344be16fc5"
+  },
+  {
+    "sha": "8b67958f49054f3e6c9b61d2e0b0a1e5323f30f4",
+    "message": "Narrow down array types (#6497)",
+    "author": "DvDty",
+    "committer": "web-flow",
+    "date": "2024-11-21T14:54:46+00:00",
+    "url": "https://github.com/laravel/laravel/commit/8b67958f49054f3e6c9b61d2e0b0a1e5323f30f4"
+  },
+  {
+    "sha": "980ef58fdda4db1fca4b1c8f36cf404f69d8ab2f",
+    "message": "Update CHANGELOG",
+    "author": "taylorotwell",
+    "committer": "github-actions[bot]",
+    "date": "2024-11-19T20:51:59+00:00",
+    "url": "https://github.com/laravel/laravel/commit/980ef58fdda4db1fca4b1c8f36cf404f69d8ab2f"
+  },
+  {
+    "sha": "2eacb3d0f08a401ff70107c7a617e27478fb576d",
+    "message": "wip",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2024-11-18T14:18:44+00:00",
+    "url": "https://github.com/laravel/laravel/commit/2eacb3d0f08a401ff70107c7a617e27478fb576d"
+  },
+  {
+    "sha": "3b146114e2c5a494f1f0a74aaeedf97511ac1964",
+    "message": "match `HidesAttributes` docblocks (#6495)\n\nthe docblock in `HidesAttributes` was updated in #42512, so this child class should be using the same.\r\n\r\notherwise PHPStan throws a \"PHPDoc type array<int, string> of property App\\Models\\User::$hidden is not covariant with PHPDoc type list<string> of  property Illuminate\\Database\\Eloquent\\Model::$hidden\" error",
+    "author": "browner12",
+    "committer": "web-flow",
+    "date": "2024-11-18T14:18:13+00:00",
+    "url": "https://github.com/laravel/laravel/commit/3b146114e2c5a494f1f0a74aaeedf97511ac1964"
+  },
+  {
+    "sha": "3622d746fde67ebaff3dd3fdde3676599434692f",
+    "message": "Update composer.json (#6490)",
+    "author": "PerryvanderMeer",
+    "committer": "web-flow",
+    "date": "2024-11-14T15:30:38+00:00",
+    "url": "https://github.com/laravel/laravel/commit/3622d746fde67ebaff3dd3fdde3676599434692f"
+  },
+  {
+    "sha": "bc03c8d748da8a49e10d0ea405c438497fa8cfce",
+    "message": "Update .gitignore (#6486)\n\n* Update .gitignore\r\n\r\nAdded Panic's Nova Code Editor `dot` files\r\n\r\n* Update .gitignore\r\n\r\n---------\r\n\r\nCo-authored-by: Taylor Otwell <taylor@laravel.com>",
+    "author": "EmranMR",
+    "committer": "web-flow",
+    "date": "2024-11-07T21:55:36+00:00",
+    "url": "https://github.com/laravel/laravel/commit/bc03c8d748da8a49e10d0ea405c438497fa8cfce"
+  },
+  {
+    "sha": "70f437b6fc7801ef11d6627d9ab48d698ffe5f26",
+    "message": "Add $schema property to composer.json (#6484)",
+    "author": "octoper",
+    "committer": "web-flow",
+    "date": "2024-11-03T21:04:06+00:00",
+    "url": "https://github.com/laravel/laravel/commit/70f437b6fc7801ef11d6627d9ab48d698ffe5f26"
+  },
+  {
+    "sha": "2e6ac2c9d2e29d1631ad0c44d25ef2b1b5663211",
+    "message": "Inconsistency in Github action names (#6478)\n\n* Update pull-requests.yml\r\n\r\n* Update issues.yml\r\n\r\n* Update update-changelog.yml",
+    "author": "amirbabaeii",
+    "committer": "web-flow",
+    "date": "2024-10-23T13:02:59+00:00",
+    "url": "https://github.com/laravel/laravel/commit/2e6ac2c9d2e29d1631ad0c44d25ef2b1b5663211"
+  },
+  {
+    "sha": "61fec7b8981c8d4dec3351574a902701f2489d3c",
+    "message": "Update CHANGELOG",
+    "author": "taylorotwell",
+    "committer": "github-actions[bot]",
+    "date": "2024-10-22T14:23:02+00:00",
+    "url": "https://github.com/laravel/laravel/commit/61fec7b8981c8d4dec3351574a902701f2489d3c"
+  },
+  {
+    "sha": "82a83a698134278da35d67b102f3e985b2d2502b",
+    "message": "Fixes pail timing out after an hour (#6473)",
+    "author": "nunomaduro",
+    "committer": "web-flow",
+    "date": "2024-10-21T13:59:43+00:00",
+    "url": "https://github.com/laravel/laravel/commit/82a83a698134278da35d67b102f3e985b2d2502b"
+  },
+  {
+    "sha": "1c880c36e2fbb697a6892a469aebbea37fe096dc",
+    "message": "Update CHANGELOG",
+    "author": "taylorotwell",
+    "committer": "github-actions[bot]",
+    "date": "2024-10-15T20:04:27+00:00",
+    "url": "https://github.com/laravel/laravel/commit/1c880c36e2fbb697a6892a469aebbea37fe096dc"
+  },
+  {
+    "sha": "f9f5e3c3ae0b9e536ddc690aae14032557956449",
+    "message": "wip",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2024-10-15T20:03:43+00:00",
+    "url": "https://github.com/laravel/laravel/commit/f9f5e3c3ae0b9e536ddc690aae14032557956449"
+  },
+  {
+    "sha": "ea60b55f9c157fc5717efedc8269868033d5bb8e",
+    "message": "Update CHANGELOG",
+    "author": "taylorotwell",
+    "committer": "github-actions[bot]",
+    "date": "2024-10-15T14:29:07+00:00",
+    "url": "https://github.com/laravel/laravel/commit/ea60b55f9c157fc5717efedc8269868033d5bb8e"
+  },
+  {
+    "sha": "6c3d2fb4a0182355abc90972315a8caaab5aa435",
+    "message": "adjust colors",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2024-10-14T14:25:43+00:00",
+    "url": "https://github.com/laravel/laravel/commit/6c3d2fb4a0182355abc90972315a8caaab5aa435"
+  },
+  {
+    "sha": "2f17c9764108cac1c1799c21ac7ecb3fa8a21c4e",
+    "message": "remove retries",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2024-10-14T14:22:52+00:00",
+    "url": "https://github.com/laravel/laravel/commit/2f17c9764108cac1c1799c21ac7ecb3fa8a21c4e"
+  },
+  {
+    "sha": "0973f0a3365bb4a4611cbe1a14a0eaffc2a9dced",
+    "message": "add restart tries",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2024-10-11T21:57:35+00:00",
+    "url": "https://github.com/laravel/laravel/commit/0973f0a3365bb4a4611cbe1a14a0eaffc2a9dced"
+  },
+  {
+    "sha": "b378ce946a05b5ab80776c3b5e40fa84751084bd",
+    "message": "Add Tailwind, \"composer run dev\" (#6463)\n\nThis PR does two things...\r\n\r\nFirst, it adds a basic Tailwind configuration out of the box. This lets you start using Tailwind immediately without installing any starter kit. Useful if you just want to mess around or build things from scratch.\r\n\r\nSecond, it adds a composer run dev script, which starts php artisan serve, php artisan queue:listen --tries=1, php artisan pail (now a dev dependency by default), and npm run dev all in one command, with color coded output in the terminal using concurrently.",
+    "author": "taylorotwell",
+    "committer": "web-flow",
+    "date": "2024-10-10T19:21:56+00:00",
+    "url": "https://github.com/laravel/laravel/commit/b378ce946a05b5ab80776c3b5e40fa84751084bd"
+  },
+  {
+    "sha": "a61a6361ed7028c21a4a6b2bf4ce41f5b08e4499",
+    "message": "Update CHANGELOG",
+    "author": "taylorotwell",
+    "committer": "github-actions[bot]",
+    "date": "2024-10-08T16:08:41+00:00",
+    "url": "https://github.com/laravel/laravel/commit/a61a6361ed7028c21a4a6b2bf4ce41f5b08e4499"
+  },
+  {
+    "sha": "49bceac41ff34dd6df12760041ead73f8888dc6c",
+    "message": "Update welcome.blade.php to add missing alt tag (#6462)\n\nEvery image should have an alt tag for accessibility reasons, but this one did not, so this commit aims to add the missing one.",
+    "author": "mezotv",
+    "committer": "web-flow",
+    "date": "2024-10-08T13:34:41+00:00",
+    "url": "https://github.com/laravel/laravel/commit/49bceac41ff34dd6df12760041ead73f8888dc6c"
+  },
+  {
+    "sha": "c9c8fb9ee73266b2bb4183603b553b2ee9030252",
+    "message": "Refactor User model to use HasFactory trait and add type hint for UserFactory (#6453)",
+    "author": "MrPunyapal",
+    "committer": "web-flow",
+    "date": "2024-09-19T11:22:19+00:00",
+    "url": "https://github.com/laravel/laravel/commit/c9c8fb9ee73266b2bb4183603b553b2ee9030252"
+  },
+  {
+    "sha": "6e71b994e7a249c5f932b342c2d69c4e3591696f",
+    "message": "Update composer.json (#6454)",
+    "author": "amdad121",
+    "committer": "web-flow",
+    "date": "2024-09-18T16:21:54+00:00",
+    "url": "https://github.com/laravel/laravel/commit/6e71b994e7a249c5f932b342c2d69c4e3591696f"
+  },
+  {
+    "sha": "e0421a4ec94be0044217e83b9c839676337139ae",
+    "message": "Update CHANGELOG",
+    "author": "taylorotwell",
+    "committer": "github-actions[bot]",
+    "date": "2024-09-11T21:34:45+00:00",
+    "url": "https://github.com/laravel/laravel/commit/e0421a4ec94be0044217e83b9c839676337139ae"
+  },
+  {
+    "sha": "bab16982dd64e3f58bf2242d5ad0585f9a331e01",
+    "message": "private files (#6450)",
+    "author": "taylorotwell",
+    "committer": "web-flow",
+    "date": "2024-09-11T20:12:40+00:00",
+    "url": "https://github.com/laravel/laravel/commit/bab16982dd64e3f58bf2242d5ad0585f9a331e01"
+  },
+  {
+    "sha": "168e685936c3a78cccddae45c14a5103b9876901",
+    "message": "Update .gitignore with Zed Editor (#6449)",
+    "author": "fahadkhan1740",
+    "committer": "web-flow",
+    "date": "2024-09-05T20:04:18+00:00",
+    "url": "https://github.com/laravel/laravel/commit/168e685936c3a78cccddae45c14a5103b9876901"
+  },
+  {
+    "sha": "f0a12c6600d5c16a73e2bd5ce474ee1400af480b",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2024-09-03T15:32:25+00:00",
+    "url": "https://github.com/laravel/laravel/commit/f0a12c6600d5c16a73e2bd5ce474ee1400af480b"
+  },
+  {
+    "sha": "c12fd185e64b6fd652243e06f290f438164ddde5",
+    "message": "Update package.json (#6440)",
+    "author": "laserhybiz",
+    "committer": "web-flow",
+    "date": "2024-08-14T14:36:13+00:00",
+    "url": "https://github.com/laravel/laravel/commit/c12fd185e64b6fd652243e06f290f438164ddde5"
+  },
+  {
+    "sha": "6ebd9fed8a1724464e9c1138d94c882d12dfd61b",
+    "message": "Update CHANGELOG",
+    "author": "taylorotwell",
+    "committer": "github-actions[bot]",
+    "date": "2024-07-16T14:40:46+00:00",
+    "url": "https://github.com/laravel/laravel/commit/6ebd9fed8a1724464e9c1138d94c882d12dfd61b"
+  },
+  {
+    "sha": "2897a49c65a37e385d25d6606d8258e1afb39774",
+    "message": "add sqlite options",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2024-07-16T14:39:18+00:00",
+    "url": "https://github.com/laravel/laravel/commit/2897a49c65a37e385d25d6606d8258e1afb39774"
+  },
+  {
+    "sha": "4ef5e2f89e987f84b33b62f79e96485dcaa8f209",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2024-07-09T16:01:01+00:00",
+    "url": "https://github.com/laravel/laravel/commit/4ef5e2f89e987f84b33b62f79e96485dcaa8f209"
+  },
+  {
+    "sha": "69917ece2c1ad709b9dafb0ee7b4ee85b0432530",
+    "message": "[11.x] Comment maintenance store (#6429)",
+    "author": "timacdonald",
+    "committer": "web-flow",
+    "date": "2024-07-03T21:03:03+00:00",
+    "url": "https://github.com/laravel/laravel/commit/69917ece2c1ad709b9dafb0ee7b4ee85b0432530"
+  },
+  {
+    "sha": "3b239422d8657df11fe0c0092525efe9ecd3ec45",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2024-07-02T18:12:20+00:00",
+    "url": "https://github.com/laravel/laravel/commit/3b239422d8657df11fe0c0092525efe9ecd3ec45"
+  },
+  {
+    "sha": "47fb90a8caebb370fb6394cbedaeea5f15fdd0e3",
+    "message": "Apply fixes from StyleCI",
+    "author": "StyleCIBot",
+    "committer": "StyleCIBot",
+    "date": "2024-06-20T14:41:46+00:00",
+    "url": "https://github.com/laravel/laravel/commit/47fb90a8caebb370fb6394cbedaeea5f15fdd0e3"
+  },
+  {
+    "sha": "3fd8dd85397a6c1e91c541ad08164309569ab0b3",
+    "message": "Expose lock table name (#6423)\n\n* Expose lock table name\r\n\r\n* Update cache.php\r\n\r\n---------\r\n\r\nCo-authored-by: Taylor Otwell <taylor@laravel.com>",
+    "author": "nhedger",
+    "committer": "web-flow",
+    "date": "2024-06-20T14:41:28+00:00",
+    "url": "https://github.com/laravel/laravel/commit/3fd8dd85397a6c1e91c541ad08164309569ab0b3"
+  },
+  {
+    "sha": "3b3f9f13faab1753e7b7cad6a0e7098e54c8199f",
+    "message": "Update CHANGELOG",
+    "author": "taylorotwell",
+    "committer": "github-actions[bot]",
+    "date": "2024-06-04T13:56:47+00:00",
+    "url": "https://github.com/laravel/laravel/commit/3b3f9f13faab1753e7b7cad6a0e7098e54c8199f"
+  },
+  {
+    "sha": "ad38e564ac871505e2fa829004cc45848b8b85e5",
+    "message": "Format the first letter of `drivers` to lowercase (#6413)",
+    "author": "maru0914",
+    "committer": "web-flow",
+    "date": "2024-06-04T13:28:32+00:00",
+    "url": "https://github.com/laravel/laravel/commit/ad38e564ac871505e2fa829004cc45848b8b85e5"
+  },
+  {
+    "sha": "b6d55576d1c9fcf15adebc76bcb6d8cb476a4418",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2024-05-28T16:01:52+00:00",
+    "url": "https://github.com/laravel/laravel/commit/b6d55576d1c9fcf15adebc76bcb6d8cb476a4418"
+  },
+  {
+    "sha": "5d86ab4b729e23dcdaa3be2c2121c06d0677be61",
+    "message": "Removes `spatie/laravel-ignition` (#6406)",
+    "author": "nunomaduro",
+    "committer": "web-flow",
+    "date": "2024-05-28T16:01:13+00:00",
+    "url": "https://github.com/laravel/laravel/commit/5d86ab4b729e23dcdaa3be2c2121c06d0677be61"
+  },
+  {
+    "sha": "76510a70c5b13b3facb2300ea7b1787342a7e0b0",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2024-05-21T18:12:17+00:00",
+    "url": "https://github.com/laravel/laravel/commit/76510a70c5b13b3facb2300ea7b1787342a7e0b0"
+  },
+  {
+    "sha": "b651fb109c3e3a58e695cc0c0f332f370e648306",
+    "message": "updated mail config (#6402)",
+    "author": "rcerljenko",
+    "committer": "web-flow",
+    "date": "2024-05-16T21:36:21+00:00",
+    "url": "https://github.com/laravel/laravel/commit/b651fb109c3e3a58e695cc0c0f332f370e648306"
+  },
+  {
+    "sha": "564e04381f0c6d4dacf7e5d3e2c51f4ddb224c66",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2024-05-14T15:40:18+00:00",
+    "url": "https://github.com/laravel/laravel/commit/564e04381f0c6d4dacf7e5d3e2c51f4ddb224c66"
+  },
+  {
+    "sha": "043a454ab85e3bbfde1069da55a59d4acde68080",
+    "message": "Add .phpactor.json to .gitignore (#6400)\n\nLaravel Herd adds this file when opening up Tinkerwell from Herd",
+    "author": "princejohnsantillan",
+    "committer": "web-flow",
+    "date": "2024-05-13T17:07:32+00:00",
+    "url": "https://github.com/laravel/laravel/commit/043a454ab85e3bbfde1069da55a59d4acde68080"
+  },
+  {
+    "sha": "b3df041d860233e3d1cd325fea41abe6564e894c",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2024-05-07T14:18:25+00:00",
+    "url": "https://github.com/laravel/laravel/commit/b3df041d860233e3d1cd325fea41abe6564e894c"
+  },
+  {
+    "sha": "4b1588713d05830f7cdf88159fa3739831d167cb",
+    "message": "add resend",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2024-05-03T17:16:26+00:00",
+    "url": "https://github.com/laravel/laravel/commit/4b1588713d05830f7cdf88159fa3739831d167cb"
+  },
+  {
+    "sha": "e7cc5778a0547886a498c2cacdfe2b909675730d",
+    "message": "resend",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2024-05-03T17:14:37+00:00",
+    "url": "https://github.com/laravel/laravel/commit/e7cc5778a0547886a498c2cacdfe2b909675730d"
+  },
+  {
+    "sha": "cf0b40b878b5068ed710ee39a0e1d090a1f06d60",
+    "message": "Remove obsolete driver option (#6395)",
+    "author": "u01jmg3",
+    "committer": "web-flow",
+    "date": "2024-04-19T15:12:29+00:00",
+    "url": "https://github.com/laravel/laravel/commit/cf0b40b878b5068ed710ee39a0e1d090a1f06d60"
+  },
+  {
+    "sha": "0259455a1201b9019615f8bd1b1af6470747a4d5",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2024-04-09T15:50:21+00:00",
+    "url": "https://github.com/laravel/laravel/commit/0259455a1201b9019615f8bd1b1af6470747a4d5"
+  },
+  {
+    "sha": "3cb22426e1d78c69b7b6630b88a02d9934cac29d",
+    "message": "Add missing roundrobin transport driver config (#6392)",
+    "author": "u01jmg3",
+    "committer": "web-flow",
+    "date": "2024-04-09T14:13:45+00:00",
+    "url": "https://github.com/laravel/laravel/commit/3cb22426e1d78c69b7b6630b88a02d9934cac29d"
+  },
+  {
+    "sha": "708fdb1a36fd4567a2b7fd7557436536005fe4d2",
+    "message": "Fix PHPUnit constraint (#6389)\n\nthere was a BC break in PHPUnit https://github.com/sebastianbergmann/phpunit/issues/5690",
+    "author": "szepeviktor",
+    "committer": "web-flow",
+    "date": "2024-04-03T07:28:26+00:00",
+    "url": "https://github.com/laravel/laravel/commit/708fdb1a36fd4567a2b7fd7557436536005fe4d2"
+  },
+  {
+    "sha": "9e2d6f6498fcaab4dcd44b101f22f9e366c3275b",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2024-04-02T14:38:02+00:00",
+    "url": "https://github.com/laravel/laravel/commit/9e2d6f6498fcaab4dcd44b101f22f9e366c3275b"
+  },
+  {
+    "sha": "58baff2c70144c7cd4c04eecb51fee5a24e873a8",
+    "message": "[11.x] Use PHPUnit v11 (#6385)\n\nEverythings works with no changes needed.\r\n\r\nSee:\r\n* https://phpunit.de/announcements/phpunit-11.html\r\n* https://github.com/sebastianbergmann/phpunit/blob/11.0.0/ChangeLog-11.0.md",
+    "author": "philbates35",
+    "committer": "web-flow",
+    "date": "2024-03-26T17:50:37+00:00",
+    "url": "https://github.com/laravel/laravel/commit/58baff2c70144c7cd4c04eecb51fee5a24e873a8"
+  },
+  {
+    "sha": "93f660c173d94aac52d84a28bdc778e83343e53f",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2024-03-26T16:48:14+00:00",
+    "url": "https://github.com/laravel/laravel/commit/93f660c173d94aac52d84a28bdc778e83343e53f"
+  },
+  {
+    "sha": "441845d88dfc2a4fbf59f1e57d48889c8de664bb",
+    "message": "[11.x] Fix on hover animation and ring (#6376)\n\nFix the card of the Vibrant Ecosystem when the mouse hovers over the card",
+    "author": "michaelnabil230",
+    "committer": "web-flow",
+    "date": "2024-03-15T14:03:35+00:00",
+    "url": "https://github.com/laravel/laravel/commit/441845d88dfc2a4fbf59f1e57d48889c8de664bb"
+  },
+  {
+    "sha": "6f5d9b8888e9919ab966fae69a790a252c0c56f8",
+    "message": "Fix retry_after to be an integer (#6377)",
+    "author": "driesvints",
+    "committer": "web-flow",
+    "date": "2024-03-15T14:02:06+00:00",
+    "url": "https://github.com/laravel/laravel/commit/6f5d9b8888e9919ab966fae69a790a252c0c56f8"
+  },
+  {
+    "sha": "eb8f9dc2d661796a141b104c7f04dbde8d20ce7a",
+    "message": "[11.x] Removed useless null parameter for env helper (#6373)",
+    "author": "siarheipashkevich",
+    "committer": "web-flow",
+    "date": "2024-03-15T10:19:40+00:00",
+    "url": "https://github.com/laravel/laravel/commit/eb8f9dc2d661796a141b104c7f04dbde8d20ce7a"
+  },
+  {
+    "sha": "51c4166bfbf0556e808f8f583fb7d91ce0fe6efe",
+    "message": "[11.x] Removed useless null parameter for env helper (cache.php) (#6374)",
+    "author": "siarheipashkevich",
+    "committer": "web-flow",
+    "date": "2024-03-15T10:18:22+00:00",
+    "url": "https://github.com/laravel/laravel/commit/51c4166bfbf0556e808f8f583fb7d91ce0fe6efe"
+  },
+  {
+    "sha": "92720a575496ea313c5ae9c5ca7e86130e5cdf62",
+    "message": "Merge branch '11.x'",
+    "author": "driesvints",
+    "committer": "driesvints",
+    "date": "2024-03-14T13:52:15+00:00",
+    "url": "https://github.com/laravel/laravel/commit/92720a575496ea313c5ae9c5ca7e86130e5cdf62"
+  },
+  {
+    "sha": "a6ce688ad1a95e541e094571f363259e206d276b",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2024-03-14T13:52:07+00:00",
+    "url": "https://github.com/laravel/laravel/commit/a6ce688ad1a95e541e094571f363259e206d276b"
+  },
+  {
+    "sha": "087543a48c35787fa67e4b69b79ae301824adeec",
+    "message": "Revert collation change (#6372)",
+    "author": "driesvints",
+    "committer": "web-flow",
+    "date": "2024-03-14T13:51:29+00:00",
+    "url": "https://github.com/laravel/laravel/commit/087543a48c35787fa67e4b69b79ae301824adeec"
+  },
+  {
+    "sha": "eee001a3dfa9a3f518b2363d6c00de119f26d076",
+    "message": "Merge branch '11.x'\n\n# Conflicts:\n#\tCHANGELOG.md",
+    "author": "driesvints",
+    "committer": "driesvints",
+    "date": "2024-03-14T13:11:12+00:00",
+    "url": "https://github.com/laravel/laravel/commit/eee001a3dfa9a3f518b2363d6c00de119f26d076"
+  },
+  {
+    "sha": "881f890b991c15c00d1f93dff4b22b7586ddd377",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2024-03-13T16:44:03+00:00",
+    "url": "https://github.com/laravel/laravel/commit/881f890b991c15c00d1f93dff4b22b7586ddd377"
+  },
+  {
+    "sha": "075c38c9e7933b2a9e1dda6db1c7dece3c2e4617",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2024-03-13T16:43:01+00:00",
+    "url": "https://github.com/laravel/laravel/commit/075c38c9e7933b2a9e1dda6db1c7dece3c2e4617"
+  },
+  {
+    "sha": "79969c99c6456a6d6edfbe78d241575fe1f65594",
+    "message": "change mariadb default",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2024-03-13T16:41:41+00:00",
+    "url": "https://github.com/laravel/laravel/commit/79969c99c6456a6d6edfbe78d241575fe1f65594"
+  },
+  {
+    "sha": "52c6ce38da450c426ea97e578473c064d8f25cf9",
+    "message": "wip",
+    "author": "driesvints",
+    "committer": "driesvints",
+    "date": "2024-03-13T14:22:40+00:00",
+    "url": "https://github.com/laravel/laravel/commit/52c6ce38da450c426ea97e578473c064d8f25cf9"
+  },
+  {
+    "sha": "dd0bf5c5a6e7adc8d084c9f6cdc34f28d2097ea5",
+    "message": "Update welcome.blade.php (#6363)",
+    "author": "jrd-lewis",
+    "committer": "web-flow",
+    "date": "2024-03-13T12:31:34+00:00",
+    "url": "https://github.com/laravel/laravel/commit/dd0bf5c5a6e7adc8d084c9f6cdc34f28d2097ea5"
+  },
+  {
+    "sha": "d02116597843fe35c6f3e3b15f56c462dc8031c8",
+    "message": "Merge branch '11.x'\n\n# Conflicts:\n#\tcomposer.json",
+    "author": "driesvints",
+    "committer": "driesvints",
+    "date": "2024-03-13T09:45:30+00:00",
+    "url": "https://github.com/laravel/laravel/commit/d02116597843fe35c6f3e3b15f56c462dc8031c8"
+  },
+  {
+    "sha": "e7aa6346de365ce360f9d5c078139fa57c6f7b96",
+    "message": "Remove branch alias from composer.json (#6366)\n\nCleans up composer.json similar to https://github.com/laravel/laravel/pull/6103.",
+    "author": "zepfietje",
+    "committer": "web-flow",
+    "date": "2024-03-13T09:45:03+00:00",
+    "url": "https://github.com/laravel/laravel/commit/e7aa6346de365ce360f9d5c078139fa57c6f7b96"
+  },
+  {
+    "sha": "6ea57d766ffc7948adbf02b6ac63670d43580316",
+    "message": "[11.x] Fixes SQLite driver missing (#6361)\n\n* Fixes SQLite driver missing\r\n\r\n* Workaround missing SQLite extension\r\n\r\n* Adjusts command\r\n\r\n* Update composer.json",
+    "author": "nunomaduro",
+    "committer": "web-flow",
+    "date": "2024-03-12T18:20:16+00:00",
+    "url": "https://github.com/laravel/laravel/commit/6ea57d766ffc7948adbf02b6ac63670d43580316"
+  },
+  {
+    "sha": "b31cc1b7e19703d8fb84a805cc98243b4b1d9049",
+    "message": "[12.x] Prep Laravel v12 (#6357)\n\n* Prep Laravel v12\r\n\r\n* wip\r\n\r\n* wip\r\n\r\n* wip\r\n\r\n* wip\r\n\r\n* wip\r\n\r\n* wip",
+    "author": "driesvints",
+    "committer": "web-flow",
+    "date": "2024-03-12T14:36:08+00:00",
+    "url": "https://github.com/laravel/laravel/commit/b31cc1b7e19703d8fb84a805cc98243b4b1d9049"
+  },
+  {
+    "sha": "c1fc3a0e69be0a453cfce6bbb105b2b839b55bdb",
+    "message": "Adjusts minimum stability",
+    "author": "nunomaduro",
+    "committer": "web-flow",
+    "date": "2024-03-12T13:52:43+00:00",
+    "url": "https://github.com/laravel/laravel/commit/c1fc3a0e69be0a453cfce6bbb105b2b839b55bdb"
+  },
+  {
+    "sha": "ec8b74030fed39def7cfc735cdcfa1f3441366b1",
+    "message": "Prepare 11.x branch",
+    "author": "driesvints",
+    "committer": "driesvints",
+    "date": "2024-03-07T14:06:04+00:00",
+    "url": "https://github.com/laravel/laravel/commit/ec8b74030fed39def7cfc735cdcfa1f3441366b1"
+  },
+  {
+    "sha": "e28752328cf5bcb1d36f3404c17bd8a68b9f03d6",
+    "message": "Add Laravel Herd (#6356)",
+    "author": "mpociot",
+    "committer": "web-flow",
+    "date": "2024-03-06T16:09:00+00:00",
+    "url": "https://github.com/laravel/laravel/commit/e28752328cf5bcb1d36f3404c17bd8a68b9f03d6"
+  },
+  {
+    "sha": "512e86649e6aa9bef45f26e71cffaa603063eb89",
+    "message": "Merge branch '10.x'",
+    "author": "nunomaduro",
+    "committer": "nunomaduro",
+    "date": "2024-03-05T17:24:04+00:00",
+    "url": "https://github.com/laravel/laravel/commit/512e86649e6aa9bef45f26e71cffaa603063eb89"
+  },
+  {
+    "sha": "1ee78493898240a718d7d384811c3d2071924db4",
+    "message": "Add DB_CHARSET + DB_COLLATION (#6355)",
+    "author": "jasonmccreary",
+    "committer": "web-flow",
+    "date": "2024-03-05T16:36:39+00:00",
+    "url": "https://github.com/laravel/laravel/commit/1ee78493898240a718d7d384811c3d2071924db4"
+  },
+  {
+    "sha": "dd6777099d757eb714b2dd8b12709ed440e9a1d2",
+    "message": "Removes notes",
+    "author": "nunomaduro",
+    "committer": "web-flow",
+    "date": "2024-02-28T15:58:11+00:00",
+    "url": "https://github.com/laravel/laravel/commit/dd6777099d757eb714b2dd8b12709ed440e9a1d2"
+  },
+  {
+    "sha": "90a0a16e0a8159387f242d7f19d39957bc61b25f",
+    "message": "Recompile styles (#6354)",
+    "author": "jasonlbeggs",
+    "committer": "web-flow",
+    "date": "2024-02-28T13:30:00+00:00",
+    "url": "https://github.com/laravel/laravel/commit/90a0a16e0a8159387f242d7f19d39957bc61b25f"
+  },
+  {
+    "sha": "f76b09d21831e94194206bf1153e025107641022",
+    "message": "Implement L11 welcome page design (#6335)\n\n* Implement L11 welcome page design\r\n\r\n* wip\r\n\r\n* Remove shop and sponsor links and use more semantic elements\r\n\r\n* Update screenshots to simplified versions\r\n\r\n* Update images to use CDN versions and remove images from the repo\r\n\r\n* Update Home to Dashboard\r\n\r\n* Small tweaks to match Breeze",
+    "author": "jasonlbeggs",
+    "committer": "web-flow",
+    "date": "2024-02-28T02:10:21+00:00",
+    "url": "https://github.com/laravel/laravel/commit/f76b09d21831e94194206bf1153e025107641022"
+  },
+  {
+    "sha": "9ec283d28ee3d2fc78c3cdfbea25c60af1188e00",
+    "message": "Uses `env` on postmark email commented code as docs (#6350)",
+    "author": "nunomaduro",
+    "committer": "web-flow",
+    "date": "2024-02-25T14:09:51+00:00",
+    "url": "https://github.com/laravel/laravel/commit/9ec283d28ee3d2fc78c3cdfbea25c60af1188e00"
+  },
+  {
+    "sha": "f12dd8de265966397deeb7c0d2ca0d9c1997a3f2",
+    "message": "Removes broadcasting (#6351)",
+    "author": "nunomaduro",
+    "committer": "web-flow",
+    "date": "2024-02-25T14:08:58+00:00",
+    "url": "https://github.com/laravel/laravel/commit/f12dd8de265966397deeb7c0d2ca0d9c1997a3f2"
+  },
+  {
+    "sha": "f437205a5e11e6fd5ea64e4adc30ab155131c79f",
+    "message": "slim configuration",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2024-02-23T20:35:25+00:00",
+    "url": "https://github.com/laravel/laravel/commit/f437205a5e11e6fd5ea64e4adc30ab155131c79f"
+  },
+  {
+    "sha": "96508d43ec89ef08c30d155f8e3e81be9f52b17e",
+    "message": "wip",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2024-02-23T17:53:06+00:00",
+    "url": "https://github.com/laravel/laravel/commit/96508d43ec89ef08c30d155f8e3e81be9f52b17e"
+  },
+  {
+    "sha": "27907e0181afb84d87ae0f584850741dc2536b77",
+    "message": "update env example file",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2024-02-23T02:53:41+00:00",
+    "url": "https://github.com/laravel/laravel/commit/27907e0181afb84d87ae0f584850741dc2536b77"
+  },
+  {
+    "sha": "8172528d3db5804b37a708b96512e7f96f041b2a",
+    "message": "use empty cache prefix in env example",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2024-02-22T23:04:31+00:00",
+    "url": "https://github.com/laravel/laravel/commit/8172528d3db5804b37a708b96512e7f96f041b2a"
+  },
+  {
+    "sha": "151eac5c1aaa37071c152fcb1f72ed3c38b6db15",
+    "message": "remove comments",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2024-02-14T17:46:45+00:00",
+    "url": "https://github.com/laravel/laravel/commit/151eac5c1aaa37071c152fcb1f72ed3c38b6db15"
+  },
+  {
+    "sha": "bf1c2b7a17e3fed418bb6150d755054f5fc93ad7",
+    "message": "[11.x] Adds Reverb config (#6341)\n\n* update example env for reverb\r\n\r\n* remove broadcasting environment variables",
+    "author": "joedixon",
+    "committer": "web-flow",
+    "date": "2024-02-14T17:32:51+00:00",
+    "url": "https://github.com/laravel/laravel/commit/bf1c2b7a17e3fed418bb6150d755054f5fc93ad7"
+  },
+  {
+    "sha": "d2b3ab2455276e13e0086d02fcf5e869cc893d01",
+    "message": "Moves `withProviders` to configure internally (#6340)",
+    "author": "nunomaduro",
+    "committer": "web-flow",
+    "date": "2024-02-13T21:53:33+00:00",
+    "url": "https://github.com/laravel/laravel/commit/d2b3ab2455276e13e0086d02fcf5e869cc893d01"
+  },
+  {
+    "sha": "65cfa7188e28b7228d5f144c23b87eb55d5fba11",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2024-02-13T17:09:01+00:00",
+    "url": "https://github.com/laravel/laravel/commit/65cfa7188e28b7228d5f144c23b87eb55d5fba11"
+  },
+  {
+    "sha": "059f45ab9eea5c591953318ffa24d7ba5eb843f1",
+    "message": "Merge branch '10.x'",
+    "author": "nunomaduro",
+    "committer": "nunomaduro",
+    "date": "2024-02-13T10:24:09+00:00",
+    "url": "https://github.com/laravel/laravel/commit/059f45ab9eea5c591953318ffa24d7ba5eb843f1"
+  },
+  {
+    "sha": "d3287461e15862d1c7a8f10925988b4f1640d92b",
+    "message": "wip",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2024-02-13T02:23:26+00:00",
+    "url": "https://github.com/laravel/laravel/commit/d3287461e15862d1c7a8f10925988b4f1640d92b"
+  },
+  {
+    "sha": "dc4e89b652548491907fc5b61fe01924b6ea6a5e",
+    "message": "add bcrypt rounds to env example file",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2024-01-30T21:45:11+00:00",
+    "url": "https://github.com/laravel/laravel/commit/dc4e89b652548491907fc5b61fe01924b6ea6a5e"
+  },
+  {
+    "sha": "20261731467a6adc9393189d75b6e2362e1c31c0",
+    "message": "Update README.md",
+    "author": "driesvints",
+    "committer": "web-flow",
+    "date": "2024-01-29T14:39:12+00:00",
+    "url": "https://github.com/laravel/laravel/commit/20261731467a6adc9393189d75b6e2362e1c31c0"
+  },
+  {
+    "sha": "7df47a2604543788e2aeb8d6be3c05dbd8e26a0e",
+    "message": "simple health route",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2024-01-24T21:15:09+00:00",
+    "url": "https://github.com/laravel/laravel/commit/7df47a2604543788e2aeb8d6be3c05dbd8e26a0e"
+  },
+  {
+    "sha": "86c7c863d6b6e7c4de1365b84e178e08e4ead86e",
+    "message": "slim bootstrap file",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2024-01-24T18:57:48+00:00",
+    "url": "https://github.com/laravel/laravel/commit/86c7c863d6b6e7c4de1365b84e178e08e4ead86e"
+  },
+  {
+    "sha": "e1d396c6743630dbb5d6a2c31b41df38257e3f05",
+    "message": "add note to provider file",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2024-01-24T18:55:08+00:00",
+    "url": "https://github.com/laravel/laravel/commit/e1d396c6743630dbb5d6a2c31b41df38257e3f05"
+  },
+  {
+    "sha": "cde09e632c7d17ec7e690df3c6106e89cecb47be",
+    "message": "[11.x] Adjusts default mail environment variables (#6325)\n\n* Adjusts default mail environment variables\r\n\r\n* Update .env.example\r\n\r\n---------\r\n\r\nCo-authored-by: Taylor Otwell <taylor@laravel.com>",
+    "author": "nunomaduro",
+    "committer": "web-flow",
+    "date": "2024-01-24T15:01:05+00:00",
+    "url": "https://github.com/laravel/laravel/commit/cde09e632c7d17ec7e690df3c6106e89cecb47be"
+  },
+  {
+    "sha": "a186ebf4a9dee199d3e10a0ee42e1f674a422aa6",
+    "message": "wip",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2024-01-22T22:28:43+00:00",
+    "url": "https://github.com/laravel/laravel/commit/a186ebf4a9dee199d3e10a0ee42e1f674a422aa6"
+  },
+  {
+    "sha": "1f7e88072e6db0c04671dcde435886834fe5f462",
+    "message": "Requires Guzzle on `laravel/framework` (#6324)",
+    "author": "nunomaduro",
+    "committer": "web-flow",
+    "date": "2024-01-22T18:39:23+00:00",
+    "url": "https://github.com/laravel/laravel/commit/1f7e88072e6db0c04671dcde435886834fe5f462"
+  },
+  {
+    "sha": "29542470473f3ace357be4171e9592e6b274991f",
+    "message": "Fixes `APP_MAINTENANCE_DRIVER` value for testing",
+    "author": "nunomaduro",
+    "committer": "web-flow",
+    "date": "2024-01-22T16:29:40+00:00",
+    "url": "https://github.com/laravel/laravel/commit/29542470473f3ace357be4171e9592e6b274991f"
+  },
+  {
+    "sha": "3898059e00f9d855542956da14a2e0a1980148ca",
+    "message": "explicit directory",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2024-01-21T21:49:03+00:00",
+    "url": "https://github.com/laravel/laravel/commit/3898059e00f9d855542956da14a2e0a1980148ca"
+  },
+  {
+    "sha": "5955d2e4f97edbce0a26f806b93c7778152a0d67",
+    "message": "revert quietness",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2024-01-20T22:21:58+00:00",
+    "url": "https://github.com/laravel/laravel/commit/5955d2e4f97edbce0a26f806b93c7778152a0d67"
+  },
+  {
+    "sha": "27a4111fc212661dd37ee53bc9638bb9e588af0b",
+    "message": "run database migrations quietly on create project",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2024-01-20T22:18:36+00:00",
+    "url": "https://github.com/laravel/laravel/commit/27a4111fc212661dd37ee53bc9638bb9e588af0b"
+  },
+  {
+    "sha": "e23c0c1bfddf6b01d2dd3b190de9a86b25bfe7c4",
+    "message": "SQLite for local dev (#6322)\n\n* update values for a sqlite default world\r\n\r\n* migrate on post create project\r\n\r\n* touch database\r\n\r\n* fix typo",
+    "author": "taylorotwell",
+    "committer": "web-flow",
+    "date": "2024-01-20T22:02:54+00:00",
+    "url": "https://github.com/laravel/laravel/commit/e23c0c1bfddf6b01d2dd3b190de9a86b25bfe7c4"
+  },
+  {
+    "sha": "b1502f3c0732a5e30da71c0ee73e769138eb6a8a",
+    "message": "slim comments",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2024-01-17T22:44:19+00:00",
+    "url": "https://github.com/laravel/laravel/commit/b1502f3c0732a5e30da71c0ee73e769138eb6a8a"
+  },
+  {
+    "sha": "1ad4708ddb66d772dafda794aa73e8f25fbd75a5",
+    "message": "Merge branch '10.x'",
+    "author": "nunomaduro",
+    "committer": "nunomaduro",
+    "date": "2024-01-12T13:48:06+00:00",
+    "url": "https://github.com/laravel/laravel/commit/1ad4708ddb66d772dafda794aa73e8f25fbd75a5"
+  },
+  {
+    "sha": "dd60315e9ad725c99d883a668f35cfaa6a1aa8e3",
+    "message": "[11.x] Simplify PHP comments (#6316)\n\n* Simplifies comments\r\n\r\n* Apply fixes from StyleCI\r\n\r\n* Removes non used line\r\n\r\n* remove some comments\r\n\r\n---------\r\n\r\nCo-authored-by: StyleCI Bot <bot@styleci.io>\r\nCo-authored-by: Taylor Otwell <taylor@laravel.com>",
+    "author": "nunomaduro",
+    "committer": "web-flow",
+    "date": "2024-01-11T20:32:05+00:00",
+    "url": "https://github.com/laravel/laravel/commit/dd60315e9ad725c99d883a668f35cfaa6a1aa8e3"
+  },
+  {
+    "sha": "6292958a6b10e4c1edc63b89bf67896b82cc8ce3",
+    "message": "[11.x] Removed unused using in public/index.php (#6315)",
+    "author": "buismaarten",
+    "committer": "web-flow",
+    "date": "2024-01-09T21:33:38+00:00",
+    "url": "https://github.com/laravel/laravel/commit/6292958a6b10e4c1edc63b89bf67896b82cc8ce3"
+  },
+  {
+    "sha": "b726807a903cfc8166cbc47f236fdaedbbda760a",
+    "message": "Uses Tinker's stable branch",
+    "author": "nunomaduro",
+    "committer": "web-flow",
+    "date": "2024-01-09T18:23:03+00:00",
+    "url": "https://github.com/laravel/laravel/commit/b726807a903cfc8166cbc47f236fdaedbbda760a"
+  },
+  {
+    "sha": "2254e8e301cfcbf8983c2f7cfa8b7c63549b73c7",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2024-01-09T18:22:37+00:00",
+    "url": "https://github.com/laravel/laravel/commit/2254e8e301cfcbf8983c2f7cfa8b7c63549b73c7"
+  },
+  {
+    "sha": "f3b9740d560d93bf916a54606c2aa77889d7c485",
+    "message": "Move spatie/laravel-ignition to dev dependencies",
+    "author": "driesvints",
+    "committer": "web-flow",
+    "date": "2024-01-05T13:14:08+00:00",
+    "url": "https://github.com/laravel/laravel/commit/f3b9740d560d93bf916a54606c2aa77889d7c485"
+  },
+  {
+    "sha": "1a4d1dc81f7924259885250d011ffad24728cd86",
+    "message": "Update Axios to latest version (#6313)",
+    "author": "u01jmg3",
+    "committer": "web-flow",
+    "date": "2024-01-04T16:47:27+00:00",
+    "url": "https://github.com/laravel/laravel/commit/1a4d1dc81f7924259885250d011ffad24728cd86"
+  },
+  {
+    "sha": "14bc24d2361345b745180e9423edce056fea0791",
+    "message": "Adds Laravel Ignition (#6312)",
+    "author": "nunomaduro",
+    "committer": "web-flow",
+    "date": "2024-01-04T16:47:07+00:00",
+    "url": "https://github.com/laravel/laravel/commit/14bc24d2361345b745180e9423edce056fea0791"
+  },
+  {
+    "sha": "2529041f38cc92f073e12572684259a21a7dab08",
+    "message": "Merge branch '10.x'",
+    "author": "nunomaduro",
+    "committer": "nunomaduro",
+    "date": "2024-01-03T14:04:49+00:00",
+    "url": "https://github.com/laravel/laravel/commit/2529041f38cc92f073e12572684259a21a7dab08"
+  },
+  {
+    "sha": "13a81bf92100a7637bbb4727a9cbb6a7887088c0",
+    "message": "Removes `CreatesApplication` (#6310)",
+    "author": "nunomaduro",
+    "committer": "web-flow",
+    "date": "2024-01-03T13:52:33+00:00",
+    "url": "https://github.com/laravel/laravel/commit/13a81bf92100a7637bbb4727a9cbb6a7887088c0"
+  },
+  {
+    "sha": "1674895c04a28b9a179ba1d2ccfd5316727cc313",
+    "message": "[11.x] Bumps versions on `composer.json` (#6311)\n\n* Bumps minor versions\r\n\r\n* Uses minor pattern\r\n\r\n* Uses `1.6.3` for axious",
+    "author": "nunomaduro",
+    "committer": "web-flow",
+    "date": "2024-01-03T13:46:30+00:00",
+    "url": "https://github.com/laravel/laravel/commit/1674895c04a28b9a179ba1d2ccfd5316727cc313"
+  },
+  {
+    "sha": "6f6cfb020414bb084eaffeb910ac013095949e22",
+    "message": "Update Axios to latest version (#6306)",
+    "author": "u01jmg3",
+    "committer": "web-flow",
+    "date": "2023-12-28T16:37:47+00:00",
+    "url": "https://github.com/laravel/laravel/commit/6f6cfb020414bb084eaffeb910ac013095949e22"
+  },
+  {
+    "sha": "b191f9d08681d6b6cb090303649224bf5973408a",
+    "message": "Merge branch '10.x'",
+    "author": "nunomaduro",
+    "committer": "nunomaduro",
+    "date": "2023-12-27T16:52:21+00:00",
+    "url": "https://github.com/laravel/laravel/commit/b191f9d08681d6b6cb090303649224bf5973408a"
+  },
+  {
+    "sha": "0c8372a2e66595c7a8b9977cc9c145b9ce1df7ac",
+    "message": "Reverts `assertOk` change (#6303)",
+    "author": "nunomaduro",
+    "committer": "web-flow",
+    "date": "2023-12-27T16:47:30+00:00",
+    "url": "https://github.com/laravel/laravel/commit/0c8372a2e66595c7a8b9977cc9c145b9ce1df7ac"
+  },
+  {
+    "sha": "705f97c5c8a093b520e8ae5c50501ea6528c0be2",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2023-12-27T14:41:58+00:00",
+    "url": "https://github.com/laravel/laravel/commit/705f97c5c8a093b520e8ae5c50501ea6528c0be2"
+  },
+  {
+    "sha": "9e3fbaa56393d69926abde4e4e72cfda3c051e4d",
+    "message": "Uses `CACHE_STORE` instead of `CACHE_DRIVER` (#6302)",
+    "author": "nunomaduro",
+    "committer": "web-flow",
+    "date": "2023-12-27T14:16:46+00:00",
+    "url": "https://github.com/laravel/laravel/commit/9e3fbaa56393d69926abde4e4e72cfda3c051e4d"
+  },
+  {
+    "sha": "890835b7a13213d09c9f005d06be614204c2ef59",
+    "message": "[10.x] Add roundrobin transport driver config (#6301)\n\n* add roundrobin transport driver config\r\n\r\n* Update mail.php\r\n\r\n---------\r\n\r\nCo-authored-by: Taylor Otwell <taylor@laravel.com>",
+    "author": "me-shaon",
+    "committer": "web-flow",
+    "date": "2023-12-23T15:57:06+00:00",
+    "url": "https://github.com/laravel/laravel/commit/890835b7a13213d09c9f005d06be614204c2ef59"
+  },
+  {
+    "sha": "07fdfbc8d8d88440634bd1c42075653dbb5df402",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2023-12-19T15:18:17+00:00",
+    "url": "https://github.com/laravel/laravel/commit/07fdfbc8d8d88440634bd1c42075653dbb5df402"
+  },
+  {
+    "sha": "647c9bc29e7ff2dd5d3455e925c33445c8400b79",
+    "message": "Update version requirement (#6292)",
+    "author": "timacdonald",
+    "committer": "web-flow",
+    "date": "2023-12-19T14:44:37+00:00",
+    "url": "https://github.com/laravel/laravel/commit/647c9bc29e7ff2dd5d3455e925c33445c8400b79"
+  },
+  {
+    "sha": "5d93ebdb76383c11525714aa1fb06ab234ea8811",
+    "message": "Revert \"Fixes tests failing due database not available (#6297)\" (#6299)\n\nThis reverts commit e15fbbe5479c8ef1938b7145cfc28698eed8e7a8.",
+    "author": "driesvints",
+    "committer": "web-flow",
+    "date": "2023-12-18T16:17:36+00:00",
+    "url": "https://github.com/laravel/laravel/commit/5d93ebdb76383c11525714aa1fb06ab234ea8811"
+  },
+  {
+    "sha": "0071cc80c7a0f8087554ce8211579b0cec5c694a",
+    "message": "update drivers",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2023-12-18T16:14:00+00:00",
+    "url": "https://github.com/laravel/laravel/commit/0071cc80c7a0f8087554ce8211579b0cec5c694a"
+  },
+  {
+    "sha": "e15fbbe5479c8ef1938b7145cfc28698eed8e7a8",
+    "message": "Fixes tests failing due database not available (#6297)",
+    "author": "nunomaduro",
+    "committer": "web-flow",
+    "date": "2023-12-18T14:27:23+00:00",
+    "url": "https://github.com/laravel/laravel/commit/e15fbbe5479c8ef1938b7145cfc28698eed8e7a8"
+  },
+  {
+    "sha": "39532486beb2c861761c240ad887876261ac686e",
+    "message": "wip",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2023-12-18T14:27:09+00:00",
+    "url": "https://github.com/laravel/laravel/commit/39532486beb2c861761c240ad887876261ac686e"
+  },
+  {
+    "sha": "3f1426a55a56cd7187e8b96b82ff6e97dc0a603f",
+    "message": "Revert \"Rename migration tables (#6295)\" (#6298)\n\nThis reverts commit b86e53bc71c059c5652373ff83274fdf9a2b4736.",
+    "author": "taylorotwell",
+    "committer": "web-flow",
+    "date": "2023-12-18T14:26:07+00:00",
+    "url": "https://github.com/laravel/laravel/commit/3f1426a55a56cd7187e8b96b82ff6e97dc0a603f"
+  },
+  {
+    "sha": "b86e53bc71c059c5652373ff83274fdf9a2b4736",
+    "message": "Rename migration tables (#6295)",
+    "author": "Jubeki",
+    "committer": "web-flow",
+    "date": "2023-12-18T14:25:35+00:00",
+    "url": "https://github.com/laravel/laravel/commit/b86e53bc71c059c5652373ff83274fdf9a2b4736"
+  },
+  {
+    "sha": "db67662ca49c551527627beb969a44e1e470162f",
+    "message": "update maintenance defaults",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2023-12-16T20:39:31+00:00",
+    "url": "https://github.com/laravel/laravel/commit/db67662ca49c551527627beb969a44e1e470162f"
+  },
+  {
+    "sha": "feded74d9eea2cde9715b75412ae8e5a5342f52d",
+    "message": "wip",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2023-12-16T20:35:04+00:00",
+    "url": "https://github.com/laravel/laravel/commit/feded74d9eea2cde9715b75412ae8e5a5342f52d"
+  },
+  {
+    "sha": "4705136d1b90c708097d57f0959802772d65cb69",
+    "message": "disable pulse for testing",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2023-12-14T15:31:30+00:00",
+    "url": "https://github.com/laravel/laravel/commit/4705136d1b90c708097d57f0959802772d65cb69"
+  },
+  {
+    "sha": "3142d3feb916d93683c020189c00f4e89d6ab385",
+    "message": "Use `assertOk()` instead of `assertStatus(200)` (#6287)",
+    "author": "TENIOS",
+    "committer": "web-flow",
+    "date": "2023-12-11T08:17:19+00:00",
+    "url": "https://github.com/laravel/laravel/commit/3142d3feb916d93683c020189c00f4e89d6ab385"
+  },
+  {
+    "sha": "e57d15ac8f71ac65eb974b7a535804b6552bf4f1",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2023-12-05T19:45:52+00:00",
+    "url": "https://github.com/laravel/laravel/commit/e57d15ac8f71ac65eb974b7a535804b6552bf4f1"
+  },
+  {
+    "sha": "b7ae61bb43960f2539776742a2126963effb1fbd",
+    "message": "fix conflicts",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2023-11-30T22:36:08+00:00",
+    "url": "https://github.com/laravel/laravel/commit/b7ae61bb43960f2539776742a2126963effb1fbd"
+  },
+  {
+    "sha": "d6a2d8b837fc86af6ba9f57ea6bd2bac1e386e39",
+    "message": "[10.x] Add partitioned cookie config key (#6257)\n\n* [10.x] Add partitioned cookie config key\r\n\r\n* formatting\r\n\r\n---------\r\n\r\nCo-authored-by: Taylor Otwell <taylor@laravel.com>",
+    "author": "fabricecw",
+    "committer": "web-flow",
+    "date": "2023-11-30T22:35:41+00:00",
+    "url": "https://github.com/laravel/laravel/commit/d6a2d8b837fc86af6ba9f57ea6bd2bac1e386e39"
+  },
+  {
+    "sha": "428a190050866c53043900dee91c579b0fa40768",
+    "message": "[11.x] Slim skeleton (#6188)\n\nSee: https://github.com/laravel/framework/pull/47309\r\n\r\n# Laravel 11 Skeleton Overview\r\n\r\n### General Notes\r\n\r\nMore environment variables have been added to the `.env.example` file. \r\n\r\nThe default `QUEUE_CONNECTION` variable value has been updated to `database` instead of `sync`.\r\n\r\nThe `BROADCAST_DRIVER` and `CACHE_DRIVER` environment variables have been renamed to `BROADCAST_CONNECTION` and `CACHE_STORE`, respectively.\r\n\r\nThe HTTP Kernel has been removed. Configuration that was previously done in this file can be done in the `bootstrap/app.php` file, including registering / replacing middleware.\r\n\r\nThe console kernel has been removed. Schedules can be defined in the console “routes” file. Commands generated by `make:command` are automatically loaded and do not require registration. Additional command loading paths can be registered in the `bootstrap/app.php` file.\r\n\r\nThe exception handler has been removed. Exception handling behavior can be configured in the `bootstrap/app.php` file via `reportable`, `renderable`, `throttle`, and more. Callbacks received by these functions will have their type hints inspected to see if they handle a given exception.\r\n\r\nThe base HTTP controller no longer extends any other classes (requiring new middleware definition feature). No traits are included by default on the base controller. Authorization can be done using facades, or traits can be added manually.\r\n\r\nAll middleware has been removed. Configuration of these middleware’s behavior can be done via static methods on the middleware themselves (see framework notes).\r\n\r\nThe `User` model now utilizes a `casts` method instead of a property. The `HasApiTokens` trait has been removed by default since Sanctum is not installed by default.\r\n\r\nAll service providers except the `AppServiceProvider` have been removed. Policies are auto-discovered and gates can be registered in `AppServiceProvider`. Likewise, events can be registered in `AppServiceProvider`. Routing behavior is now determined / customized in the `bootstrap/app.php` file.\r\n\r\nNew `bootstrap/app.php` file can be used to customize core framework behavior like routing, container bindings, middleware, and exception handling.\r\n\r\nSanctum is no longer installed by default (see `install:api`).\r\n\r\nConfiguration files are not present by default. Can be published by `config:publish` command. Default values are present in the framework and application level configuration now cascades with framework definitions, so only customized values need be present in application level configuration files.\r\n\r\nMigration files have been re-dated to be evergreen. The `password_reset_tokens` table migration has been combined into the `users` table migration file. Likewise, the `jobs` table migration has been combined into a single migration with the `failed_jobs` table.\r\n\r\nEcho bootstrapping has been removed by default. It is re-inserted by new `install:broadcasting` command.\r\n\r\nAPI and channel routes files are not present by default, can be recreated by `install:api` and `install:broadcasting` respectively.",
+    "author": "taylorotwell",
+    "committer": "web-flow",
+    "date": "2023-11-28T20:28:15+00:00",
+    "url": "https://github.com/laravel/laravel/commit/428a190050866c53043900dee91c579b0fa40768"
+  },
+  {
+    "sha": "645e13d69041f8ec32d5e9804f4c59a2571af005",
+    "message": "fix conflicts",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2023-11-28T19:35:59+00:00",
+    "url": "https://github.com/laravel/laravel/commit/645e13d69041f8ec32d5e9804f4c59a2571af005"
+  },
+  {
+    "sha": "73cf5bc5bcbf8af21d70a41a00473b53e6cc04d4",
+    "message": "[10.x] Fixes missing property description (#6275)\n\n* Fixes missing property description\r\n\r\n* Update UserFactory.php\r\n\r\n---------\r\n\r\nCo-authored-by: Taylor Otwell <taylor@laravel.com>",
+    "author": "nunomaduro",
+    "committer": "web-flow",
+    "date": "2023-11-20T15:20:28+00:00",
+    "url": "https://github.com/laravel/laravel/commit/73cf5bc5bcbf8af21d70a41a00473b53e6cc04d4"
+  },
+  {
+    "sha": "4d3c3a130f5e46d3cbca2efa34dce0c714ccd963",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2023-11-14T18:50:10+00:00",
+    "url": "https://github.com/laravel/laravel/commit/4d3c3a130f5e46d3cbca2efa34dce0c714ccd963"
+  },
+  {
+    "sha": "a546b52b3bbbfd06361d9feada3932f95eb5ef82",
+    "message": "Update package.json (#6272)",
+    "author": "emargareten",
+    "committer": "web-flow",
+    "date": "2023-11-13T16:36:45+00:00",
+    "url": "https://github.com/laravel/laravel/commit/a546b52b3bbbfd06361d9feada3932f95eb5ef82"
+  },
+  {
+    "sha": "de6d4f58ccda1635c24e2bf7d7d69d84e885688d",
+    "message": "fixing conflicts",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2023-11-06T23:31:18+00:00",
+    "url": "https://github.com/laravel/laravel/commit/de6d4f58ccda1635c24e2bf7d7d69d84e885688d"
+  },
+  {
+    "sha": "40a7605dc1c5bea2d78fb31472e14b982252a5f2",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2023-11-02T13:49:26+00:00",
+    "url": "https://github.com/laravel/laravel/commit/40a7605dc1c5bea2d78fb31472e14b982252a5f2"
+  },
+  {
+    "sha": "024c86a24bdc8b02c38d41442f3908aae09f31a7",
+    "message": "Revert \"Let database handle default collation (#6241)\" (#6266)\n\nThis reverts commit 74c5a01b09b24950cfcffbbc3bad9c2749f7388b.",
+    "author": "taylorotwell",
+    "committer": "web-flow",
+    "date": "2023-11-02T13:42:28+00:00",
+    "url": "https://github.com/laravel/laravel/commit/024c86a24bdc8b02c38d41442f3908aae09f31a7"
+  },
+  {
+    "sha": "c7098938d3a2ee7c24c03b88652b1361d04671f9",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2023-10-31T15:25:43+00:00",
+    "url": "https://github.com/laravel/laravel/commit/c7098938d3a2ee7c24c03b88652b1361d04671f9"
+  },
+  {
+    "sha": "ad1c5fe4c2e60e35d123eb4361a0734d51776e45",
+    "message": "Redis maintenance store config example contains an excess space (#6264)\n\nBinary operators should be surrounded by space a single space.",
+    "author": "hedge-freek",
+    "committer": "web-flow",
+    "date": "2023-10-31T14:38:55+00:00",
+    "url": "https://github.com/laravel/laravel/commit/ad1c5fe4c2e60e35d123eb4361a0734d51776e45"
+  },
+  {
+    "sha": "21ad6d6915df7d8b3825e6d7a7f47f716600e87b",
+    "message": "Verify algo (#6258)",
+    "author": "timacdonald",
+    "committer": "web-flow",
+    "date": "2023-10-25T19:32:54+00:00",
+    "url": "https://github.com/laravel/laravel/commit/21ad6d6915df7d8b3825e6d7a7f47f716600e87b"
+  },
+  {
+    "sha": "b0b29e12963d286daaaa5f182d0471aa04fbcd79",
+    "message": "[10.x] Update minimum `laravel/sanctum` (#6261)\n\nPR #6234 updated the configuration but it depends on Sanctum 3.3. This PR avoids installing Sanctum 3.2 with the new config.",
+    "author": "crynobone",
+    "committer": "web-flow",
+    "date": "2023-10-25T14:29:35+00:00",
+    "url": "https://github.com/laravel/laravel/commit/b0b29e12963d286daaaa5f182d0471aa04fbcd79"
+  },
+  {
+    "sha": "424c99c5b92bc009753c4b97514c79d076abb128",
+    "message": "Set new Sail constraint (#6260)",
+    "author": "Jubeki",
+    "committer": "web-flow",
+    "date": "2023-10-24T17:03:22+00:00",
+    "url": "https://github.com/laravel/laravel/commit/424c99c5b92bc009753c4b97514c79d076abb128"
+  },
+  {
+    "sha": "7fe97a165af1b480eed172e7f38c1ca8de7eb2ff",
+    "message": "[10.x] Update fixture hash to match testing cost (#6259)\n\n* Update fixture hash to match testing cost\r\n\r\n* Conditionally use lower cost in tests\r\n\r\n* use hash facade and memoize\r\n\r\n* remove import\r\n\r\n---------\r\n\r\nCo-authored-by: Taylor Otwell <taylor@laravel.com>",
+    "author": "timacdonald",
+    "committer": "web-flow",
+    "date": "2023-10-24T14:11:07+00:00",
+    "url": "https://github.com/laravel/laravel/commit/7fe97a165af1b480eed172e7f38c1ca8de7eb2ff"
+  },
+  {
+    "sha": "036ea83da2afba28163a1f959a227cda7bd14a88",
+    "message": "Uses `actions/checkout@v4`",
+    "author": "nunomaduro",
+    "committer": "web-flow",
+    "date": "2023-10-17T13:17:21+00:00",
+    "url": "https://github.com/laravel/laravel/commit/036ea83da2afba28163a1f959a227cda7bd14a88"
+  },
+  {
+    "sha": "96fb350fb5bc7d57fd86f9a6e45b1e41bbf95824",
+    "message": "Re-adds tinker (#6254)",
+    "author": "nunomaduro",
+    "committer": "web-flow",
+    "date": "2023-10-13T19:51:55+00:00",
+    "url": "https://github.com/laravel/laravel/commit/96fb350fb5bc7d57fd86f9a6e45b1e41bbf95824"
+  },
+  {
+    "sha": "645ab9030f2598050d7a71d4dcdd1e496e70babd",
+    "message": "Fixes build of `dev-master` (#6252)",
+    "author": "nunomaduro",
+    "committer": "web-flow",
+    "date": "2023-10-12T14:39:09+00:00",
+    "url": "https://github.com/laravel/laravel/commit/645ab9030f2598050d7a71d4dcdd1e496e70babd"
+  },
+  {
+    "sha": "25070a3ffb175c15b59cd7f12289a9648165bba3",
+    "message": "Fix typo in the comment for token prefix (sanctum config) (#6248)",
+    "author": "yuters",
+    "committer": "web-flow",
+    "date": "2023-09-27T01:37:09+00:00",
+    "url": "https://github.com/laravel/laravel/commit/25070a3ffb175c15b59cd7f12289a9648165bba3"
+  },
+  {
+    "sha": "960ea7b325e3ec43c8e795da307f354e61941a66",
+    "message": "Update README.md",
+    "author": "taylorotwell",
+    "committer": "web-flow",
+    "date": "2023-09-25T21:38:15+00:00",
+    "url": "https://github.com/laravel/laravel/commit/960ea7b325e3ec43c8e795da307f354e61941a66"
+  },
+  {
+    "sha": "78243dda899443d478e2a555f8c94d023a2db633",
+    "message": "Update README.md",
+    "author": "taylorotwell",
+    "committer": "web-flow",
+    "date": "2023-09-25T21:29:45+00:00",
+    "url": "https://github.com/laravel/laravel/commit/78243dda899443d478e2a555f8c94d023a2db633"
+  },
+  {
+    "sha": "8e5f0e5d00c2398da45404fdcd052c9518a4622f",
+    "message": "Use 12 bcrypt rounds for password in UserFactory (#6247)",
+    "author": "Jubeki",
+    "committer": "web-flow",
+    "date": "2023-09-22T18:03:48+00:00",
+    "url": "https://github.com/laravel/laravel/commit/8e5f0e5d00c2398da45404fdcd052c9518a4622f"
+  },
+  {
+    "sha": "540cec038fe3b2ae6859e0f26d12caf839082d03",
+    "message": "Increase bcrypt rounds to 12 (#6245)",
+    "author": "valorin",
+    "committer": "web-flow",
+    "date": "2023-09-22T15:06:29+00:00",
+    "url": "https://github.com/laravel/laravel/commit/540cec038fe3b2ae6859e0f26d12caf839082d03"
+  },
+  {
+    "sha": "88695a7cf4b1fb2a248d129f8b53400ec65ddf8f",
+    "message": "Add PHP 8.3 to Tests Matrix (#6244)",
+    "author": "Jubeki",
+    "committer": "web-flow",
+    "date": "2023-09-20T13:58:12+00:00",
+    "url": "https://github.com/laravel/laravel/commit/88695a7cf4b1fb2a248d129f8b53400ec65ddf8f"
+  },
+  {
+    "sha": "74c5a01b09b24950cfcffbbc3bad9c2749f7388b",
+    "message": "Let database handle default collation (#6241)",
+    "author": "Jubeki",
+    "committer": "web-flow",
+    "date": "2023-09-19T14:15:38+00:00",
+    "url": "https://github.com/laravel/laravel/commit/74c5a01b09b24950cfcffbbc3bad9c2749f7388b"
+  },
+  {
+    "sha": "96d3ecf5c26577530306374eb8e164fdc7425978",
+    "message": "Revert \"Fix incorrect collation for MySQL 8 (#6239)\" (#6240)\n\nThis reverts commit c088b3b7655fd2bc8c53d883f90f53e65bacc3e7.",
+    "author": "Jubeki",
+    "committer": "web-flow",
+    "date": "2023-09-15T22:29:57+00:00",
+    "url": "https://github.com/laravel/laravel/commit/96d3ecf5c26577530306374eb8e164fdc7425978"
+  },
+  {
+    "sha": "c088b3b7655fd2bc8c53d883f90f53e65bacc3e7",
+    "message": "Fix incorrect collation for MySQL 8 (#6239)",
+    "author": "binaryfire",
+    "committer": "web-flow",
+    "date": "2023-09-15T13:18:41+00:00",
+    "url": "https://github.com/laravel/laravel/commit/c088b3b7655fd2bc8c53d883f90f53e65bacc3e7"
+  },
+  {
+    "sha": "8dc6ced55ba6cfea7e973b1edf9a6d49751b1d8d",
+    "message": "Merge branch '10.x'",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2023-09-13T21:03:34+00:00",
+    "url": "https://github.com/laravel/laravel/commit/8dc6ced55ba6cfea7e973b1edf9a6d49751b1d8d"
+  },
+  {
+    "sha": "bfead27a2880347b0b5bfcf456a3691e9ba54ac0",
+    "message": "[10.x] Update sanctum config file (#6234)\n\n* update sanctum config file\r\n\r\n* Update sanctum.php\r\n\r\n---------\r\n\r\nCo-authored-by: Taylor Otwell <taylor@laravel.com>",
+    "author": "ahmed-aliraqi",
+    "committer": "web-flow",
+    "date": "2023-09-07T15:48:35+00:00",
+    "url": "https://github.com/laravel/laravel/commit/bfead27a2880347b0b5bfcf456a3691e9ba54ac0"
+  },
+  {
+    "sha": "17f94e3081e3b399d76a0b809009f1767fec6756",
+    "message": "fix conflicts",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2023-08-31T17:06:32+00:00",
+    "url": "https://github.com/laravel/laravel/commit/17f94e3081e3b399d76a0b809009f1767fec6756"
+  },
+  {
+    "sha": "32ecad53a9a59d7ad33dbfd6352a5ea0fd0da2cf",
+    "message": "Postmark mailer configuraiton update. (#6228)\n\n* Update mail.php\r\n\r\nref https://github.com/craigpaul/laravel-postmark/issues/141\r\n\r\n* Update mail.php\r\n\r\n---------\r\n\r\nCo-authored-by: Taylor Otwell <taylor@laravel.com>",
+    "author": "ninjaparade",
+    "committer": "web-flow",
+    "date": "2023-08-21T19:34:28+00:00",
+    "url": "https://github.com/laravel/laravel/commit/32ecad53a9a59d7ad33dbfd6352a5ea0fd0da2cf"
+  },
+  {
+    "sha": "56c6f6b6b64a00c529e35e5af139cb3a5fc0ae21",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2023-08-15T15:27:37+00:00",
+    "url": "https://github.com/laravel/laravel/commit/56c6f6b6b64a00c529e35e5af139cb3a5fc0ae21"
+  },
+  {
+    "sha": "36047268f130477fa17270e26b1bb5991d781265",
+    "message": "Bump `laravel-vite-plugin` to latest version (#6224)",
+    "author": "adevade",
+    "committer": "web-flow",
+    "date": "2023-08-10T07:19:31+00:00",
+    "url": "https://github.com/laravel/laravel/commit/36047268f130477fa17270e26b1bb5991d781265"
+  },
+  {
+    "sha": "04a8e8553e6bf0ed54f5136949d7152df025dd91",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2023-07-11T14:38:41+00:00",
+    "url": "https://github.com/laravel/laravel/commit/04a8e8553e6bf0ed54f5136949d7152df025dd91"
+  },
+  {
+    "sha": "f419821bd8cbc736ac6f9b2fce75a4e373a4b49f",
+    "message": "shorten directories",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2023-06-30T15:18:14+00:00",
+    "url": "https://github.com/laravel/laravel/commit/f419821bd8cbc736ac6f9b2fce75a4e373a4b49f"
+  },
+  {
+    "sha": "6c1a39b5b38eebbb43f7a2ae28c73c155f506d21",
+    "message": "Omit default values for suffix in phpunit.xml (#6210)\n\nThe values specified for `suffix` are their respective defaults and can be omitted.",
+    "author": "spawnia",
+    "committer": "web-flow",
+    "date": "2023-06-30T15:16:51+00:00",
+    "url": "https://github.com/laravel/laravel/commit/6c1a39b5b38eebbb43f7a2ae28c73c155f506d21"
+  },
+  {
+    "sha": "e96d21dd2d655ed623ab7b0b4e07f9e9ee3418fd",
+    "message": "[11.x]: Use `ses-v2` as default `ses` mail transport (#6205)",
+    "author": "jacobmllr95",
+    "committer": "web-flow",
+    "date": "2023-06-26T21:40:07+00:00",
+    "url": "https://github.com/laravel/laravel/commit/e96d21dd2d655ed623ab7b0b4e07f9e9ee3418fd"
+  },
+  {
+    "sha": "3ac233abb21e29c94727c56c027067f3da9cbe32",
+    "message": "Allow accessing APP_NAME in Vite (#6204)",
+    "author": "domnantas",
+    "committer": "web-flow",
+    "date": "2023-06-21T23:07:13+00:00",
+    "url": "https://github.com/laravel/laravel/commit/3ac233abb21e29c94727c56c027067f3da9cbe32"
+  },
+  {
+    "sha": "f31772234895a7e317be2a87edc9a453aff474d1",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2023-06-20T15:53:51+00:00",
+    "url": "https://github.com/laravel/laravel/commit/f31772234895a7e317be2a87edc9a453aff474d1"
+  },
+  {
+    "sha": "84991f23011dfde4bc3ae3db04343c3afb3bc122",
+    "message": "Update Kernel.php (#6193)",
+    "author": "emargareten",
+    "committer": "web-flow",
+    "date": "2023-06-07T13:20:56+00:00",
+    "url": "https://github.com/laravel/laravel/commit/84991f23011dfde4bc3ae3db04343c3afb3bc122"
+  },
+  {
+    "sha": "a410a5af42385470fe9c5eec098acee4fb4de7fa",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2023-06-06T14:54:05+00:00",
+    "url": "https://github.com/laravel/laravel/commit/a410a5af42385470fe9c5eec098acee4fb4de7fa"
+  },
+  {
+    "sha": "a5fddf7bc3298d3987c7c94f597c68fa6a29c604",
+    "message": "fix conflicts",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2023-06-01T18:51:23+00:00",
+    "url": "https://github.com/laravel/laravel/commit/a5fddf7bc3298d3987c7c94f597c68fa6a29c604"
+  },
+  {
+    "sha": "b1011d168745b6087a8d8b2bb1e283684b339f60",
+    "message": "Laravel v11 compatible versions",
+    "author": "driesvints",
+    "committer": "taylorotwell",
+    "date": "2023-02-17T19:58:03+00:00",
+    "url": "https://github.com/laravel/laravel/commit/b1011d168745b6087a8d8b2bb1e283684b339f60"
+  },
+  {
+    "sha": "64173fbedfb96896b094e70be27a104249f2c22e",
+    "message": "dev stability",
+    "author": "driesvints",
+    "committer": "taylorotwell",
+    "date": "2023-02-14T15:52:25+00:00",
+    "url": "https://github.com/laravel/laravel/commit/64173fbedfb96896b094e70be27a104249f2c22e"
+  },
+  {
+    "sha": "64f3d149cb847ece61bbc67f3b4da3b528b74bd2",
+    "message": "Prepare v11",
+    "author": "driesvints",
+    "committer": "taylorotwell",
+    "date": "2023-02-14T15:50:55+00:00",
+    "url": "https://github.com/laravel/laravel/commit/64f3d149cb847ece61bbc67f3b4da3b528b74bd2"
+  },
+  {
+    "sha": "85203d687ebba72b2805b89bba7d18dfae8f95c8",
+    "message": "update description",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2023-06-01T16:12:25+00:00",
+    "url": "https://github.com/laravel/laravel/commit/85203d687ebba72b2805b89bba7d18dfae8f95c8"
+  },
+  {
+    "sha": "812bfb6911c225df3921c7874e6b373eb4c8ddae",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2023-05-24T13:24:31+00:00",
+    "url": "https://github.com/laravel/laravel/commit/812bfb6911c225df3921c7874e6b373eb4c8ddae"
+  },
+  {
+    "sha": "a6bfbc7f90e33fd6cae3cb23f106c9689858c3b5",
+    "message": "add lock path",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2023-05-23T21:45:40+00:00",
+    "url": "https://github.com/laravel/laravel/commit/a6bfbc7f90e33fd6cae3cb23f106c9689858c3b5"
+  },
+  {
+    "sha": "fb8e9cee79bc3cebff9ee20068d95eefbb281aa7",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2023-05-16T15:38:55+00:00",
+    "url": "https://github.com/laravel/laravel/commit/fb8e9cee79bc3cebff9ee20068d95eefbb281aa7"
+  },
+  {
+    "sha": "953eae29387eb962b5e308a29f9a6d95de837ab0",
+    "message": "Bring back cluster config option, as required by pusher-js v8.0. (#6174)",
+    "author": "jesseleite",
+    "committer": "web-flow",
+    "date": "2023-05-12T18:39:56+00:00",
+    "url": "https://github.com/laravel/laravel/commit/953eae29387eb962b5e308a29f9a6d95de837ab0"
+  },
+  {
+    "sha": "7e0a2db2e072436dd00a4fa129aebffb3c08d877",
+    "message": "Add hashed cast to user password (#6171)\n\n* Add `hashed` cast to user password\r\n\r\n* Update composer.json",
+    "author": "emargareten",
+    "committer": "web-flow",
+    "date": "2023-05-10T18:51:00+00:00",
+    "url": "https://github.com/laravel/laravel/commit/7e0a2db2e072436dd00a4fa129aebffb3c08d877"
+  },
+  {
+    "sha": "90acdfe92be3c471f3fa2b599f8cabda43dbf245",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2023-05-09T14:24:52+00:00",
+    "url": "https://github.com/laravel/laravel/commit/90acdfe92be3c471f3fa2b599f8cabda43dbf245"
+  },
+  {
+    "sha": "150e379ce2f2af2205ce87839565acb8ac6ace2e",
+    "message": "Update mail.php (#6170)",
+    "author": "chu121su12",
+    "committer": "web-flow",
+    "date": "2023-05-05T17:42:51+00:00",
+    "url": "https://github.com/laravel/laravel/commit/150e379ce2f2af2205ce87839565acb8ac6ace2e"
+  },
+  {
+    "sha": "d3b2eada8618f8608c755137acc1741ec74771dc",
+    "message": "Migrate to modules (#6090)",
+    "author": "timacdonald",
+    "committer": "web-flow",
+    "date": "2023-05-04T15:02:09+00:00",
+    "url": "https://github.com/laravel/laravel/commit/d3b2eada8618f8608c755137acc1741ec74771dc"
+  },
+  {
+    "sha": "d14bdeeb6db121cc7d181ce5497211612ce4bc10",
+    "message": "Update welcome.blade.php (#6163)\n\n\"Set z-index to 10 for Login/Register container to ensure it appears on top of other elements\"",
+    "author": "aymanatmeh",
+    "committer": "web-flow",
+    "date": "2023-04-26T13:39:12+00:00",
+    "url": "https://github.com/laravel/laravel/commit/d14bdeeb6db121cc7d181ce5497211612ce4bc10"
+  },
+  {
+    "sha": "5070934fc5fb8bea7a4c8eca44a6b0bd59571be7",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2023-04-18T16:22:10+00:00",
+    "url": "https://github.com/laravel/laravel/commit/5070934fc5fb8bea7a4c8eca44a6b0bd59571be7"
+  },
+  {
+    "sha": "ec38e3bf7618cda1b44c79f907590d4f97749d96",
+    "message": "Fix laravel/framework constraints for Default Service Providers (#6160)",
+    "author": "Jubeki",
+    "committer": "web-flow",
+    "date": "2023-04-18T16:21:20+00:00",
+    "url": "https://github.com/laravel/laravel/commit/ec38e3bf7618cda1b44c79f907590d4f97749d96"
+  },
+  {
+    "sha": "05a41f8a4bf428070cb5cbe0d4f94b85ee6d9bd7",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2023-04-18T14:05:48+00:00",
+    "url": "https://github.com/laravel/laravel/commit/05a41f8a4bf428070cb5cbe0d4f94b85ee6d9bd7"
+  },
+  {
+    "sha": "badcf92f91c90a43c6d559002a5be19cfce9eb97",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2023-04-18T14:05:26+00:00",
+    "url": "https://github.com/laravel/laravel/commit/badcf92f91c90a43c6d559002a5be19cfce9eb97"
+  },
+  {
+    "sha": "ebf9d30bf3cf41c376e5b2e1ba1b51882d200848",
+    "message": "[10.x] Minor skeleton slimming (#6159)\n\n* remove rate limiter from route provider by default\r\n\r\n* remove policy place holder\r\n\r\n* remove broadcast skeleton in favor of new provider in core\r\n\r\n* use default provider collection\r\n\r\n* Remove unnecessary properties from exception handler.\r\n\r\n* add back broadcast provider\r\n\r\n* update comment\r\n\r\n* add rate limiting\r\n\r\n* Apply fixes from StyleCI\r\n\r\n* fix formatting\r\n\r\n---------\r\n\r\nCo-authored-by: StyleCI Bot <bot@styleci.io>",
+    "author": "taylorotwell",
+    "committer": "web-flow",
+    "date": "2023-04-15T21:53:39+00:00",
+    "url": "https://github.com/laravel/laravel/commit/ebf9d30bf3cf41c376e5b2e1ba1b51882d200848"
+  },
+  {
+    "sha": "64685e6f206bed04d7785e90a5e2e59d14966232",
+    "message": "Adds `phpunit/phpunit@10.1` support (#6155)",
+    "author": "nunomaduro",
+    "committer": "web-flow",
+    "date": "2023-04-14T14:03:05+00:00",
+    "url": "https://github.com/laravel/laravel/commit/64685e6f206bed04d7785e90a5e2e59d14966232"
+  },
+  {
+    "sha": "7cc6699c3d118a5d258a9b23a91478352e26a7d8",
+    "message": "clean up comment",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2023-04-11T22:17:21+00:00",
+    "url": "https://github.com/laravel/laravel/commit/7cc6699c3d118a5d258a9b23a91478352e26a7d8"
+  },
+  {
+    "sha": "a25f40590b302b7673ca805eab83aaabfaee1b26",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2023-04-11T16:36:22+00:00",
+    "url": "https://github.com/laravel/laravel/commit/a25f40590b302b7673ca805eab83aaabfaee1b26"
+  },
+  {
+    "sha": "0bcd012dc0abf47e5eee45daa6bfc0222e2971f3",
+    "message": "Add job batching options to Queue configuration file (#6149)\n\n* add batching config options to queue config file\r\n\r\nThis adds the batching configuration options to the queue configuration skeleton, so everyone has a faster way of knowing that it's possible to customize the database connection and table options.\r\n\r\n* formatting\r\n\r\n---------\r\n\r\nCo-authored-by: Taylor Otwell <taylor@laravel.com>",
+    "author": "AnOlsen",
+    "committer": "web-flow",
+    "date": "2023-04-05T15:03:08+00:00",
+    "url": "https://github.com/laravel/laravel/commit/0bcd012dc0abf47e5eee45daa6bfc0222e2971f3"
+  },
+  {
+    "sha": "9184b212130a1eaf95513198f27569f6b9126602",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2023-03-28T18:05:26+00:00",
+    "url": "https://github.com/laravel/laravel/commit/9184b212130a1eaf95513198f27569f6b9126602"
+  },
+  {
+    "sha": "9ae75b58a1ffc00ad36bf1e877fe2bf9ec601b82",
+    "message": "[10.x] Add replace_placeholders to log channels (#6139)\n\n* add replace_placeholders to log channels\r\n\r\n* Update logging.php\r\n\r\n---------\r\n\r\nCo-authored-by: Taylor Otwell <taylor@laravel.com>",
+    "author": "alanpoulain",
+    "committer": "web-flow",
+    "date": "2023-03-08T16:57:09+00:00",
+    "url": "https://github.com/laravel/laravel/commit/9ae75b58a1ffc00ad36bf1e877fe2bf9ec601b82"
+  },
+  {
+    "sha": "d39fb35b4d1192e434b77240547c9a0896aae7e2",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2023-03-02T16:19:33+00:00",
+    "url": "https://github.com/laravel/laravel/commit/d39fb35b4d1192e434b77240547c9a0896aae7e2"
+  },
+  {
+    "sha": "22df611a2fe1e95e262643382d583ee0dbbca360",
+    "message": "Specify facility in the syslog driver config (#6130)",
+    "author": "nicolus",
+    "committer": "web-flow",
+    "date": "2023-02-27T18:37:48+00:00",
+    "url": "https://github.com/laravel/laravel/commit/22df611a2fe1e95e262643382d583ee0dbbca360"
+  },
+  {
+    "sha": "a337b99dfbc9e5c8d01d3358844cbd57adf6096a",
+    "message": "Fix typo (#6128)",
+    "author": "izzudin96",
+    "committer": "web-flow",
+    "date": "2023-02-25T18:07:54+00:00",
+    "url": "https://github.com/laravel/laravel/commit/a337b99dfbc9e5c8d01d3358844cbd57adf6096a"
+  },
+  {
+    "sha": "9507bf2b2ad9656eabbb7176b554791c5c402026",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2023-02-21T15:35:21+00:00",
+    "url": "https://github.com/laravel/laravel/commit/9507bf2b2ad9656eabbb7176b554791c5c402026"
+  },
+  {
+    "sha": "37ab32cf760406f767f6a278748546214585c93f",
+    "message": "Update CHANGELOG.md",
+    "author": "driesvints",
+    "committer": "web-flow",
+    "date": "2023-02-21T15:33:51+00:00",
+    "url": "https://github.com/laravel/laravel/commit/37ab32cf760406f767f6a278748546214585c93f"
+  },
+  {
+    "sha": "63202ceb0f735353cc8becf593200ced6e3b9ba8",
+    "message": "Update .gitignore (#6123)\n\nReorder",
+    "author": "TENIOS",
+    "committer": "web-flow",
+    "date": "2023-02-21T07:49:27+00:00",
+    "url": "https://github.com/laravel/laravel/commit/63202ceb0f735353cc8becf593200ced6e3b9ba8"
+  },
+  {
+    "sha": "e121424f90b3acc0358c5c94dace6524428f74a8",
+    "message": "Reverts #6089 (#6122)",
+    "author": "timacdonald",
+    "committer": "web-flow",
+    "date": "2023-02-20T11:05:45+00:00",
+    "url": "https://github.com/laravel/laravel/commit/e121424f90b3acc0358c5c94dace6524428f74a8"
+  },
+  {
+    "sha": "330995f6bdb8242963f8ef45ffbe866261ab1f38",
+    "message": "Remove redundant `@return` docblock in UserFactory (#6119)",
+    "author": "datlechin",
+    "committer": "web-flow",
+    "date": "2023-02-18T20:54:42+00:00",
+    "url": "https://github.com/laravel/laravel/commit/330995f6bdb8242963f8ef45ffbe866261ab1f38"
+  },
+  {
+    "sha": "589b36d041561209564a394fa1578cabefbb4179",
+    "message": "Laravel v11 compatible versions",
+    "author": "driesvints",
+    "committer": "driesvints",
+    "date": "2023-02-17T19:58:03+00:00",
+    "url": "https://github.com/laravel/laravel/commit/589b36d041561209564a394fa1578cabefbb4179"
+  },
+  {
+    "sha": "3c2609acb449b01265267ca1fbcaa325d86c6bb1",
+    "message": "Merge branch '10.x'\n\n# Conflicts:\n#\tCHANGELOG.md",
+    "author": "driesvints",
+    "committer": "driesvints",
+    "date": "2023-02-17T19:39:11+00:00",
+    "url": "https://github.com/laravel/laravel/commit/3c2609acb449b01265267ca1fbcaa325d86c6bb1"
+  },
+  {
+    "sha": "1bb530c6090fdc58aace03cf8eb382574bec8b2f",
+    "message": "Revert \"add ses-v2 mailer in config (#6112)\" (#6115)\n\nThis reverts commit a1ef009415003fe981fc0f4a60ce9c4faf35f9f1.",
+    "author": "taylorotwell",
+    "committer": "web-flow",
+    "date": "2023-02-17T14:38:44+00:00",
+    "url": "https://github.com/laravel/laravel/commit/1bb530c6090fdc58aace03cf8eb382574bec8b2f"
+  },
+  {
+    "sha": "a1ef009415003fe981fc0f4a60ce9c4faf35f9f1",
+    "message": "add ses-v2 mailer in config (#6112)",
+    "author": "ankurk91",
+    "committer": "web-flow",
+    "date": "2023-02-17T14:38:29+00:00",
+    "url": "https://github.com/laravel/laravel/commit/a1ef009415003fe981fc0f4a60ce9c4faf35f9f1"
+  },
+  {
+    "sha": "c909b037ae296a77d935005c554ffa145646eea7",
+    "message": "Missing comma (#6111)",
+    "author": "u01jmg3",
+    "committer": "web-flow",
+    "date": "2023-02-17T07:47:16+00:00",
+    "url": "https://github.com/laravel/laravel/commit/c909b037ae296a77d935005c554ffa145646eea7"
+  },
+  {
+    "sha": "4ca1a394f48ab695bedeb49ead619172a64cd281",
+    "message": "Update CHANGELOG",
+    "author": "taylorotwell",
+    "committer": "github-actions[bot]",
+    "date": "2023-02-16T19:40:10+00:00",
+    "url": "https://github.com/laravel/laravel/commit/4ca1a394f48ab695bedeb49ead619172a64cd281"
+  },
+  {
+    "sha": "3986d4c54041fd27af36f96cf11bd79ce7b1ee4e",
+    "message": "remove unneeded call",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2023-02-16T19:38:09+00:00",
+    "url": "https://github.com/laravel/laravel/commit/3986d4c54041fd27af36f96cf11bd79ce7b1ee4e"
+  },
+  {
+    "sha": "bdd61ef5eb38fe90914315a28d0c412a4347ebd8",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2023-02-16T10:04:00+00:00",
+    "url": "https://github.com/laravel/laravel/commit/bdd61ef5eb38fe90914315a28d0c412a4347ebd8"
+  },
+  {
+    "sha": "c5744721b0125805948e798a836981a9e34c3f18",
+    "message": "Merge branch '10.x'",
+    "author": "driesvints",
+    "committer": "driesvints",
+    "date": "2023-02-16T10:02:58+00:00",
+    "url": "https://github.com/laravel/laravel/commit/c5744721b0125805948e798a836981a9e34c3f18"
+  },
+  {
+    "sha": "ad279a61d1a5df6c98e8de667cd4ade18df52bed",
+    "message": "Allow php-http/discovery as a composer plugin (#6106)",
+    "author": "nicolas-grekas",
+    "committer": "web-flow",
+    "date": "2023-02-15T16:11:56+00:00",
+    "url": "https://github.com/laravel/laravel/commit/ad279a61d1a5df6c98e8de667cd4ade18df52bed"
+  },
+  {
+    "sha": "36202b20120956582f848c5b7ca46e2bac3bb763",
+    "message": "Add PHPUnit result cache to gitignore (#6105)",
+    "author": "itxshakil",
+    "committer": "web-flow",
+    "date": "2023-02-14T19:31:16+00:00",
+    "url": "https://github.com/laravel/laravel/commit/36202b20120956582f848c5b7ca46e2bac3bb763"
+  },
+  {
+    "sha": "9c4cef107f65f131d4c4ae7c0bbe17f37c83d979",
+    "message": "note ses-v2",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2023-02-14T19:04:43+00:00",
+    "url": "https://github.com/laravel/laravel/commit/9c4cef107f65f131d4c4ae7c0bbe17f37c83d979"
+  },
+  {
+    "sha": "d90ea8a79ad7a065c50544f58ae44433262fa14c",
+    "message": "Merge branch '10.x'\n\n# Conflicts:\n#\tcomposer.json",
+    "author": "driesvints",
+    "committer": "driesvints",
+    "date": "2023-02-14T15:57:40+00:00",
+    "url": "https://github.com/laravel/laravel/commit/d90ea8a79ad7a065c50544f58ae44433262fa14c"
+  },
+  {
+    "sha": "e4abd484e50c9c6858658f9d8dcfffb9466d425c",
+    "message": "Remove branch-alias from composer.json (#6103)\n\nCo-authored-by: s-damian <contact@damian-freelance.fr>",
+    "author": null,
+    "committer": "web-flow",
+    "date": "2023-02-14T15:57:14+00:00",
+    "url": "https://github.com/laravel/laravel/commit/e4abd484e50c9c6858658f9d8dcfffb9466d425c"
+  },
+  {
+    "sha": "f32a9d64b5105335a112c3910032eb78c8a4e6e9",
+    "message": "dev stability",
+    "author": "driesvints",
+    "committer": "driesvints",
+    "date": "2023-02-14T15:52:25+00:00",
+    "url": "https://github.com/laravel/laravel/commit/f32a9d64b5105335a112c3910032eb78c8a4e6e9"
+  },
+  {
+    "sha": "1df3be484654a545d063cf650523a1d6d0541cc8",
+    "message": "Prepare v11",
+    "author": "driesvints",
+    "committer": "driesvints",
+    "date": "2023-02-14T15:50:55+00:00",
+    "url": "https://github.com/laravel/laravel/commit/1df3be484654a545d063cf650523a1d6d0541cc8"
+  },
+  {
+    "sha": "674fbcceb93a917dbdf21ba9687678d60cc4fe43",
+    "message": "Update CHANGELOG.md",
+    "author": "driesvints",
+    "committer": "driesvints",
+    "date": "2023-02-14T15:37:02+00:00",
+    "url": "https://github.com/laravel/laravel/commit/674fbcceb93a917dbdf21ba9687678d60cc4fe43"
+  },
+  {
+    "sha": "acd0f29ac7699d9cc9fb279c435c158d117bd3cd",
+    "message": "update min stability",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2023-02-14T15:31:57+00:00",
+    "url": "https://github.com/laravel/laravel/commit/acd0f29ac7699d9cc9fb279c435c158d117bd3cd"
+  },
+  {
+    "sha": "f48a46bf20632932d9cdfb40383bcfe98313f836",
+    "message": "Merge branch '9.x' into 10.x",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2023-02-14T15:17:09+00:00",
+    "url": "https://github.com/laravel/laravel/commit/f48a46bf20632932d9cdfb40383bcfe98313f836"
+  },
+  {
+    "sha": "f19397bce048c3184598f2097124a6a584beba15",
+    "message": "Update package.json (#6100)",
+    "author": "emargareten",
+    "committer": "web-flow",
+    "date": "2023-02-13T19:59:03+00:00",
+    "url": "https://github.com/laravel/laravel/commit/f19397bce048c3184598f2097124a6a584beba15"
+  },
+  {
+    "sha": "4e957b29084b826c757e64a26cb8125b9b942337",
+    "message": "Tweaks Laravel description (#6099)",
+    "author": "nunomaduro",
+    "committer": "web-flow",
+    "date": "2023-02-13T18:07:51+00:00",
+    "url": "https://github.com/laravel/laravel/commit/4e957b29084b826c757e64a26cb8125b9b942337"
+  },
+  {
+    "sha": "6f4cea4114a49ab49fa67eaa08502497cb5d5143",
+    "message": "remove lodash (#6095)",
+    "author": "emargareten",
+    "committer": "web-flow",
+    "date": "2023-02-13T16:41:14+00:00",
+    "url": "https://github.com/laravel/laravel/commit/6f4cea4114a49ab49fa67eaa08502497cb5d5143"
+  },
+  {
+    "sha": "5b60b604c4167b30286a6e033723a6b274e8452d",
+    "message": "[9.x] Adds clarification to throttle auth setting (#6096)\n\n* adds clarification to throttle auth setting\r\n\r\n* Update auth.php\r\n\r\n---------\r\n\r\nCo-authored-by: Taylor Otwell <taylor@laravel.com>",
+    "author": "Arne1303",
+    "committer": "web-flow",
+    "date": "2023-02-12T20:06:25+00:00",
+    "url": "https://github.com/laravel/laravel/commit/5b60b604c4167b30286a6e033723a6b274e8452d"
+  },
+  {
+    "sha": "61a14cdcc4535c643e5b47a9c67107c3768d1617",
+    "message": "remove shop for now while store being redone",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2023-02-10T15:28:06+00:00",
+    "url": "https://github.com/laravel/laravel/commit/61a14cdcc4535c643e5b47a9c67107c3768d1617"
+  },
+  {
+    "sha": "d73651553b3286f3009c9c13c1c7879547165160",
+    "message": "[10.x] A fresh welcome page (#6093)\n\n* wip\r\n\r\n* minor tweaks\r\n\r\n* Use cool gray for dark mode\r\n\r\n* Use the same grays for light and dark\r\n\r\n* Improve dots bg\r\n\r\n* Add some red back into dark mode\r\n\r\n* Replace Tailwind CDN with compiled CSS\r\n\r\n* Remove unnecessary class\r\n\r\n* Restore font-display: swap\r\n\r\n---------\r\n\r\nCo-authored-by: Taylor Otwell <taylor@laravel.com>",
+    "author": "jessarcher",
+    "committer": "web-flow",
+    "date": "2023-02-10T15:26:37+00:00",
+    "url": "https://github.com/laravel/laravel/commit/d73651553b3286f3009c9c13c1c7879547165160"
+  },
+  {
+    "sha": "18c6b2b39aa5a68b60a5b20345afc4225ccb2586",
+    "message": "update change log",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2023-02-08T17:13:11+00:00",
+    "url": "https://github.com/laravel/laravel/commit/18c6b2b39aa5a68b60a5b20345afc4225ccb2586"
+  },
+  {
+    "sha": "135e35ba7c2cad2ca1e1a423b0fa8ed37ed17822",
+    "message": "fix conflicts",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2023-02-08T17:12:47+00:00",
+    "url": "https://github.com/laravel/laravel/commit/135e35ba7c2cad2ca1e1a423b0fa8ed37ed17822"
+  },
+  {
+    "sha": "842f511ec774a41ec13f08192d572693de4f9724",
+    "message": "remove lang directory by default",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2023-02-08T02:20:08+00:00",
+    "url": "https://github.com/laravel/laravel/commit/842f511ec774a41ec13f08192d572693de4f9724"
+  },
+  {
+    "sha": "99b1d97321c103c81d234598ffbbd50cb5d99c77",
+    "message": "[10.x] Adds PHPUnit 10 support (#6052)\n\n* Adds PHPUnit 10 support\r\n\r\n* Reverts `noNamespaceSchemaLocation`\r\n\r\n* Improves PHPUnit configuration file",
+    "author": "nunomaduro",
+    "committer": "web-flow",
+    "date": "2023-02-07T15:26:27+00:00",
+    "url": "https://github.com/laravel/laravel/commit/99b1d97321c103c81d234598ffbbd50cb5d99c77"
+  },
+  {
+    "sha": "5eb99fcae610c3c161e32d4857253763efb410a4",
+    "message": "sets ASSET_URL to use / as the default value (#6089)",
+    "author": "timacdonald",
+    "committer": "web-flow",
+    "date": "2023-02-06T15:07:12+00:00",
+    "url": "https://github.com/laravel/laravel/commit/5eb99fcae610c3c161e32d4857253763efb410a4"
+  },
+  {
+    "sha": "c0b60c0ac74e599122a6a417171798f609f16814",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2023-01-31T15:10:57+00:00",
+    "url": "https://github.com/laravel/laravel/commit/c0b60c0ac74e599122a6a417171798f609f16814"
+  },
+  {
+    "sha": "6092ff46b3d5e4436948b8d576894b51955f3a5e",
+    "message": "update example",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2023-01-31T15:05:09+00:00",
+    "url": "https://github.com/laravel/laravel/commit/6092ff46b3d5e4436948b8d576894b51955f3a5e"
+  },
+  {
+    "sha": "e0a5b0efbaf51e79158aaaa46683ced815684551",
+    "message": "document new options",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2023-01-31T15:00:17+00:00",
+    "url": "https://github.com/laravel/laravel/commit/e0a5b0efbaf51e79158aaaa46683ced815684551"
+  },
+  {
+    "sha": "a28ad2966df4488c873f793c6e5b03cbea547d1e",
+    "message": "rename password reset tokens table in skeleton",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2023-01-30T22:53:14+00:00",
+    "url": "https://github.com/laravel/laravel/commit/a28ad2966df4488c873f793c6e5b03cbea547d1e"
+  },
+  {
+    "sha": "edcbe6de7c3f17070bf0ccaa2e2b785158ae5ceb",
+    "message": "rename property for clarity",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2023-01-27T14:08:16+00:00",
+    "url": "https://github.com/laravel/laravel/commit/edcbe6de7c3f17070bf0ccaa2e2b785158ae5ceb"
+  },
+  {
+    "sha": "de868f0fc7d17331fb064b87c8c8263a09207e3b",
+    "message": "Use nullable typing (#6084)",
+    "author": "jasonmccreary",
+    "committer": "web-flow",
+    "date": "2023-01-27T11:53:58+00:00",
+    "url": "https://github.com/laravel/laravel/commit/de868f0fc7d17331fb064b87c8c8263a09207e3b"
+  },
+  {
+    "sha": "f62d260c765251427032c1a97aa9d26111ef1178",
+    "message": "remove dispatches job trait",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2023-01-25T18:08:59+00:00",
+    "url": "https://github.com/laravel/laravel/commit/f62d260c765251427032c1a97aa9d26111ef1178"
+  },
+  {
+    "sha": "cfe893dbf6c9bb8e78e6f7c82dcabb99dede30fe",
+    "message": "adjust wording",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2023-01-25T18:07:48+00:00",
+    "url": "https://github.com/laravel/laravel/commit/cfe893dbf6c9bb8e78e6f7c82dcabb99dede30fe"
+  },
+  {
+    "sha": "d0c8f49427fb4100a244af9beb7e4a3db3f87488",
+    "message": "Merge branch '9.x'\n\n# Conflicts:\n#\tCHANGELOG.md",
+    "author": "driesvints",
+    "committer": "driesvints",
+    "date": "2023-01-23T18:27:45+00:00",
+    "url": "https://github.com/laravel/laravel/commit/d0c8f49427fb4100a244af9beb7e4a3db3f87488"
+  },
+  {
+    "sha": "a55085b856b963988cf530e19899e6a4bb7eff0b",
+    "message": "Uses Laravel Ignition `v2.x` (#6079)",
+    "author": "nunomaduro",
+    "committer": "web-flow",
+    "date": "2023-01-23T18:25:20+00:00",
+    "url": "https://github.com/laravel/laravel/commit/a55085b856b963988cf530e19899e6a4bb7eff0b"
+  },
+  {
+    "sha": "9c26e612121be5cbc63efd9ec725d30d79233119",
+    "message": "Adds \"missing\" validation rule translations (#6078)",
+    "author": "timacdonald",
+    "committer": "web-flow",
+    "date": "2023-01-20T02:31:28+00:00",
+    "url": "https://github.com/laravel/laravel/commit/9c26e612121be5cbc63efd9ec725d30d79233119"
+  },
+  {
+    "sha": "6b7fc50985142f794b1513edf2e224365c543d1e",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2023-01-17T16:28:00+00:00",
+    "url": "https://github.com/laravel/laravel/commit/6b7fc50985142f794b1513edf2e224365c543d1e"
+  },
+  {
+    "sha": "1d0dad93867a41774f56a8fcba7c11d8fb4849a8",
+    "message": "Use dev stability for master",
+    "author": "driesvints",
+    "committer": "driesvints",
+    "date": "2023-01-13T14:01:10+00:00",
+    "url": "https://github.com/laravel/laravel/commit/1d0dad93867a41774f56a8fcba7c11d8fb4849a8"
+  },
+  {
+    "sha": "875e6f17e3264ad17c8f24714715fe8e258fafaf",
+    "message": "Merge branch '9.x'",
+    "author": "driesvints",
+    "committer": "driesvints",
+    "date": "2023-01-13T13:58:30+00:00",
+    "url": "https://github.com/laravel/laravel/commit/875e6f17e3264ad17c8f24714715fe8e258fafaf"
+  },
+  {
+    "sha": "5c7cc8eee40c4bf910f48244b3837100342d8b37",
+    "message": "Keeps `\"prefer-stable\": true`",
+    "author": "nunomaduro",
+    "committer": "web-flow",
+    "date": "2023-01-11T15:50:07+00:00",
+    "url": "https://github.com/laravel/laravel/commit/5c7cc8eee40c4bf910f48244b3837100342d8b37"
+  },
+  {
+    "sha": "75d22431af8b54da05526a305668a88b4dd67cf5",
+    "message": "Removes redundant composer setting",
+    "author": "nunomaduro",
+    "committer": "web-flow",
+    "date": "2023-01-11T15:21:12+00:00",
+    "url": "https://github.com/laravel/laravel/commit/75d22431af8b54da05526a305668a88b4dd67cf5"
+  },
+  {
+    "sha": "c1092ec084bb294a61b0f1c2149fddd662f1fc55",
+    "message": "use min stability stable",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2023-01-11T14:11:39+00:00",
+    "url": "https://github.com/laravel/laravel/commit/c1092ec084bb294a61b0f1c2149fddd662f1fc55"
+  },
+  {
+    "sha": "af241e157245de5013ea97aabdf3b5aa789bf01a",
+    "message": "Update composer.json",
+    "author": "driesvints",
+    "committer": "web-flow",
+    "date": "2023-01-10T18:06:40+00:00",
+    "url": "https://github.com/laravel/laravel/commit/af241e157245de5013ea97aabdf3b5aa789bf01a"
+  },
+  {
+    "sha": "8f5346e3afac39078a1cc1c97c1c77211e5a149e",
+    "message": "Merge branch '9.x'\n\n# Conflicts:\n#\tCHANGELOG.md",
+    "author": "driesvints",
+    "committer": "driesvints",
+    "date": "2023-01-10T16:13:01+00:00",
+    "url": "https://github.com/laravel/laravel/commit/8f5346e3afac39078a1cc1c97c1c77211e5a149e"
+  },
+  {
+    "sha": "28894568fd5a0bb847c121ea97e0d9271d3fb804",
+    "message": "Update composer.json",
+    "author": "driesvints",
+    "committer": "web-flow",
+    "date": "2023-01-06T13:35:53+00:00",
+    "url": "https://github.com/laravel/laravel/commit/28894568fd5a0bb847c121ea97e0d9271d3fb804"
+  },
+  {
+    "sha": "b4573d5cdefab25240f91a0348bfd86c0769aca7",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2023-01-03T17:20:21+00:00",
+    "url": "https://github.com/laravel/laravel/commit/b4573d5cdefab25240f91a0348bfd86c0769aca7"
+  },
+  {
+    "sha": "55af5469c31a2e251279952dc6c2990ac98b7f90",
+    "message": "[10.x] Uses PHP Native Type Declarations 🐘 (#6010)\n\n* Adds basic typing around method's arguments and return types\r\n\r\n* Adds missing `closure` type\r\n\r\n* Adds typing on tests\r\n\r\n* Fixes `RedirectIfAuthenticated`\r\n\r\n* Fixes `Authenticate`\r\n\r\n* Improves `RedirectIfAuthenticated` types\r\n\r\n* Fixes user factory `unverified` return type",
+    "author": "nunomaduro",
+    "committer": "web-flow",
+    "date": "2023-01-03T09:35:24+00:00",
+    "url": "https://github.com/laravel/laravel/commit/55af5469c31a2e251279952dc6c2990ac98b7f90"
+  },
+  {
+    "sha": "091aa7d8823cfd2b81b32344ea273120e442192d",
+    "message": "switch email to a primary key (#6064)\n\nswitching from a normal index here to a primary index works the same except for adding a `UNIQUE` constraint.\r\n\r\nThe `DatabaseTokenRepository` deletes existing records with an email first, before creating a new one, so this additional constraint will be okay.\r\n\r\nhttps://github.com/laravel/framework/blob/9.x/src/Illuminate/Auth/Passwords/DatabaseTokenRepository.php#L88",
+    "author": "browner12",
+    "committer": "web-flow",
+    "date": "2023-01-02T14:45:35+00:00",
+    "url": "https://github.com/laravel/laravel/commit/091aa7d8823cfd2b81b32344ea273120e442192d"
+  },
+  {
+    "sha": "21b826f3d3c0ba51ee806dc2d8d5b73de6b81422",
+    "message": "Updated git configuration to use LF line endings by default (#6061)",
+    "author": "WendellAdriel",
+    "committer": "web-flow",
+    "date": "2022-12-30T01:32:36+00:00",
+    "url": "https://github.com/laravel/laravel/commit/21b826f3d3c0ba51ee806dc2d8d5b73de6b81422"
+  },
+  {
+    "sha": "ca01443b96e02ca79ef138d615d5a36b7484a03c",
+    "message": "[9.x] Support pusher-js v8.0 (#6059)\n\n* Specify cluster for Pusher\r\n\r\n* Update bootstrap.js\r\n\r\nCo-authored-by: Taylor Otwell <taylor@laravel.com>",
+    "author": "balu-lt",
+    "committer": "web-flow",
+    "date": "2022-12-27T16:39:26+00:00",
+    "url": "https://github.com/laravel/laravel/commit/ca01443b96e02ca79ef138d615d5a36b7484a03c"
+  },
+  {
+    "sha": "1fd1e03fcc7070b172e0352648c87570f2f64661",
+    "message": "Update to Heroicons v2 (#6051)",
+    "author": "driesvints",
+    "committer": "web-flow",
+    "date": "2022-12-22T14:40:18+00:00",
+    "url": "https://github.com/laravel/laravel/commit/1fd1e03fcc7070b172e0352648c87570f2f64661"
+  },
+  {
+    "sha": "f1f20728ab853d362b2820626ba6284f4aab81e7",
+    "message": "Updated tests badge (#6050)\n\nThe old badge was still referencing Travis CI, last time it ran was 2 years ago.",
+    "author": "voidgraphics",
+    "committer": "web-flow",
+    "date": "2022-12-21T15:51:13+00:00",
+    "url": "https://github.com/laravel/laravel/commit/f1f20728ab853d362b2820626ba6284f4aab81e7"
+  },
+  {
+    "sha": "42f585783bb3970ee83ea6e46deef96a51d30573",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2022-12-20T17:15:30+00:00",
+    "url": "https://github.com/laravel/laravel/commit/42f585783bb3970ee83ea6e46deef96a51d30573"
+  },
+  {
+    "sha": "39f4830e92a7467b2a7fe6bc23d0ec14bc3b46a6",
+    "message": "add decimal translation",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2022-12-19T17:35:07+00:00",
+    "url": "https://github.com/laravel/laravel/commit/39f4830e92a7467b2a7fe6bc23d0ec14bc3b46a6"
+  },
+  {
+    "sha": "52b741c79b6a8a4a6b900231203561f48af35b1c",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2022-12-15T14:58:31+00:00",
+    "url": "https://github.com/laravel/laravel/commit/52b741c79b6a8a4a6b900231203561f48af35b1c"
+  },
+  {
+    "sha": "1b0d33cd8d6885bc3d97825d2733375f770e8abd",
+    "message": "Update package.json",
+    "author": "driesvints",
+    "committer": "web-flow",
+    "date": "2022-12-15T14:57:23+00:00",
+    "url": "https://github.com/laravel/laravel/commit/1b0d33cd8d6885bc3d97825d2733375f770e8abd"
+  },
+  {
+    "sha": "bc420da074db4e88168ab22317ee9da94a283fbc",
+    "message": "vite 4 support (#6043)",
+    "author": "timacdonald",
+    "committer": "web-flow",
+    "date": "2022-12-15T14:55:53+00:00",
+    "url": "https://github.com/laravel/laravel/commit/bc420da074db4e88168ab22317ee9da94a283fbc"
+  },
+  {
+    "sha": "d412d5bae85319ede43d4ba8eb60c3dc925077de",
+    "message": "Add ulid and ascii validation message (#6046)",
+    "author": "nshiro",
+    "committer": "web-flow",
+    "date": "2022-12-12T14:51:57+00:00",
+    "url": "https://github.com/laravel/laravel/commit/d412d5bae85319ede43d4ba8eb60c3dc925077de"
+  },
+  {
+    "sha": "9fb954fb909d1f742978efb3a08207ff45e37e91",
+    "message": "Merge branch '9.x'\n\n# Conflicts:\n#\tCHANGELOG.md",
+    "author": "driesvints",
+    "committer": "driesvints",
+    "date": "2022-11-23T10:33:07+00:00",
+    "url": "https://github.com/laravel/laravel/commit/9fb954fb909d1f742978efb3a08207ff45e37e91"
+  },
+  {
+    "sha": "88b2d177fcff54cc9356d29ba7d3b36efda800c6",
+    "message": "Create issues.yml",
+    "author": "driesvints",
+    "committer": "web-flow",
+    "date": "2022-11-23T09:05:05+00:00",
+    "url": "https://github.com/laravel/laravel/commit/88b2d177fcff54cc9356d29ba7d3b36efda800c6"
+  },
+  {
+    "sha": "71c77805deb2362199e2326bccd2d40e4516b591",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2022-11-22T16:33:48+00:00",
+    "url": "https://github.com/laravel/laravel/commit/71c77805deb2362199e2326bccd2d40e4516b591"
+  },
+  {
+    "sha": "8a8730c994849967db6fb493f524e42f66a05ab5",
+    "message": "bump vite plugin (#6038)",
+    "author": "timacdonald",
+    "committer": "web-flow",
+    "date": "2022-11-21T21:26:23+00:00",
+    "url": "https://github.com/laravel/laravel/commit/8a8730c994849967db6fb493f524e42f66a05ab5"
+  },
+  {
+    "sha": "040d548810dd2d517bbd5cc792818b5d0429a0fc",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2022-11-15T17:07:34+00:00",
+    "url": "https://github.com/laravel/laravel/commit/040d548810dd2d517bbd5cc792818b5d0429a0fc"
+  },
+  {
+    "sha": "21964ec81f4f71d63017fd6b19d1bf51ee6716f9",
+    "message": "validation rules sorting consistency (#6031)",
+    "author": "FaridAghili",
+    "committer": "web-flow",
+    "date": "2022-11-14T15:18:18+00:00",
+    "url": "https://github.com/laravel/laravel/commit/21964ec81f4f71d63017fd6b19d1bf51ee6716f9"
+  },
+  {
+    "sha": "69e2cce9cb81f2b18a22bcdad2f5ebdf8d14d455",
+    "message": "Update validation.php (#6029)",
+    "author": "michaelnabil230",
+    "committer": "web-flow",
+    "date": "2022-11-14T13:15:20+00:00",
+    "url": "https://github.com/laravel/laravel/commit/69e2cce9cb81f2b18a22bcdad2f5ebdf8d14d455"
+  },
+  {
+    "sha": "3762b41729b92fa263d942d0b650f0a5b78277d9",
+    "message": "Adds lowercase validation rule translation (#6028)\n\n* Adds lowercase validation rule translation\r\n\r\n* Update validation.php\r\n\r\nCo-authored-by: Dries Vints <dries@vints.io>",
+    "author": "timacdonald",
+    "committer": "web-flow",
+    "date": "2022-11-09T14:55:21+00:00",
+    "url": "https://github.com/laravel/laravel/commit/3762b41729b92fa263d942d0b650f0a5b78277d9"
+  },
+  {
+    "sha": "7b7823264b3e9d6a3133db3062abf623b985b7d4",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2022-11-01T17:24:48+00:00",
+    "url": "https://github.com/laravel/laravel/commit/7b7823264b3e9d6a3133db3062abf623b985b7d4"
+  },
+  {
+    "sha": "d938bfd0d0126f66581db5b26359101cb08cd897",
+    "message": "Changing .env to make Pusher work without editing the commented out part in the bootstrap.js (#6021)\n\n* edit file\r\n\r\n* This works for null, undefined and '', because it's JavaScript",
+    "author": "cveldman",
+    "committer": "web-flow",
+    "date": "2022-10-28T13:38:26+00:00",
+    "url": "https://github.com/laravel/laravel/commit/d938bfd0d0126f66581db5b26359101cb08cd897"
+  },
+  {
+    "sha": "48e3855963f867733c71fa494f329f55ddd869bf",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2022-10-25T16:29:19+00:00",
+    "url": "https://github.com/laravel/laravel/commit/48e3855963f867733c71fa494f329f55ddd869bf"
+  },
+  {
+    "sha": "720f7572dea5a9a7286668c27ac4efd2995cda5e",
+    "message": "Remove 8.0 build",
+    "author": "driesvints",
+    "committer": "driesvints",
+    "date": "2022-10-25T10:28:38+00:00",
+    "url": "https://github.com/laravel/laravel/commit/720f7572dea5a9a7286668c27ac4efd2995cda5e"
+  },
+  {
+    "sha": "53e2ce5ba54f1207d78f7b27c56b2274a90b1cbe",
+    "message": "Merge branch '9.x'\n\n# Conflicts:\n#\tCHANGELOG.md\n#\tcomposer.json",
+    "author": "driesvints",
+    "committer": "driesvints",
+    "date": "2022-10-25T10:26:31+00:00",
+    "url": "https://github.com/laravel/laravel/commit/53e2ce5ba54f1207d78f7b27c56b2274a90b1cbe"
+  },
+  {
+    "sha": "586b9e7bf5efef4d205552cc285a3f8498767578",
+    "message": "Add /.fleet directory to .gitignore (#6011)",
+    "author": "dominiq007",
+    "committer": "web-flow",
+    "date": "2022-10-17T14:18:45+00:00",
+    "url": "https://github.com/laravel/laravel/commit/586b9e7bf5efef4d205552cc285a3f8498767578"
+  },
+  {
+    "sha": "1f27a2245b59863ff5db5a8fec9a14932fe363fe",
+    "message": "Sort EditorConfig rules (#6012)",
+    "author": "zepfietje",
+    "committer": "web-flow",
+    "date": "2022-10-17T14:17:59+00:00",
+    "url": "https://github.com/laravel/laravel/commit/1f27a2245b59863ff5db5a8fec9a14932fe363fe"
+  },
+  {
+    "sha": "5daa02c70b27212aea4b2e302c4ac5ba65b1e789",
+    "message": "Shorten pusher host config (#6009)\n\n* Shorten pusher host config\r\n\r\n* Update broadcasting.php\r\n\r\nCo-authored-by: Taylor Otwell <taylor@laravel.com>",
+    "author": "buihanh2304",
+    "committer": "web-flow",
+    "date": "2022-10-11T13:43:53+00:00",
+    "url": "https://github.com/laravel/laravel/commit/5daa02c70b27212aea4b2e302c4ac5ba65b1e789"
+  },
+  {
+    "sha": "5fb72c0d92ca126f32bf1e850f25f35c48390209",
+    "message": "Upgrade axios to v1.x (#6008)\n\nhttps://github.com/axios/axios/releases/tag/v1.0.0",
+    "author": "ankurk91",
+    "committer": "web-flow",
+    "date": "2022-10-10T13:22:38+00:00",
+    "url": "https://github.com/laravel/laravel/commit/5fb72c0d92ca126f32bf1e850f25f35c48390209"
+  },
+  {
+    "sha": "7f62c14563d835ba6ce1b258a02abc5828083c54",
+    "message": "ignore .env.production (#6004)",
+    "author": "yasapurnama",
+    "committer": "web-flow",
+    "date": "2022-10-06T14:02:37+00:00",
+    "url": "https://github.com/laravel/laravel/commit/7f62c14563d835ba6ce1b258a02abc5828083c54"
+  },
+  {
+    "sha": "5138bc36dbc884098ea68942e805b2267e7a627f",
+    "message": "update colours (#6002)",
+    "author": "timacdonald",
+    "committer": "web-flow",
+    "date": "2022-10-05T02:26:47+00:00",
+    "url": "https://github.com/laravel/laravel/commit/5138bc36dbc884098ea68942e805b2267e7a627f"
+  },
+  {
+    "sha": "2f975d75278186498927f7d798af485789cab556",
+    "message": "Update tests.yml (#6000)",
+    "author": "driesvints",
+    "committer": "web-flow",
+    "date": "2022-10-04T13:48:17+00:00",
+    "url": "https://github.com/laravel/laravel/commit/2f975d75278186498927f7d798af485789cab556"
+  },
+  {
+    "sha": "b47c4bc20df5b8adc85c3017014937994fd41448",
+    "message": "PHP 8.2 build (#5999)\n\n* PHP 8.2 build\r\n\r\n* wip\r\n\r\n* wip",
+    "author": "driesvints",
+    "committer": "web-flow",
+    "date": "2022-10-04T13:30:48+00:00",
+    "url": "https://github.com/laravel/laravel/commit/b47c4bc20df5b8adc85c3017014937994fd41448"
+  },
+  {
+    "sha": "e87bfd60ed4ca30109aa73c4d23250c113fe75ff",
+    "message": "Update tests.yml",
+    "author": "driesvints",
+    "committer": "web-flow",
+    "date": "2022-09-20T15:01:46+00:00",
+    "url": "https://github.com/laravel/laravel/commit/e87bfd60ed4ca30109aa73c4d23250c113fe75ff"
+  },
+  {
+    "sha": "ff696f4a6619a398c715dc86142a6bffd15173ca",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2022-09-20T14:59:49+00:00",
+    "url": "https://github.com/laravel/laravel/commit/ff696f4a6619a398c715dc86142a6bffd15173ca"
+  },
+  {
+    "sha": "9725129d74ca465f1b27b20a561de3c133fb6a78",
+    "message": "GitHub Workflows security hardening (#5992)\n\n* build: harden update-changelog.yml permissions\r\nSigned-off-by: Alex <aleksandrosansan@gmail.com>\r\n\r\n* build: harden tests.yml permissions\r\nSigned-off-by: Alex <aleksandrosansan@gmail.com>\r\n\r\n* Update update-changelog.yml\r\n\r\n* Update tests.yml\r\n\r\nCo-authored-by: Dries Vints <dries@vints.io>",
+    "author": "sashashura",
+    "committer": "web-flow",
+    "date": "2022-09-20T13:19:54+00:00",
+    "url": "https://github.com/laravel/laravel/commit/9725129d74ca465f1b27b20a561de3c133fb6a78"
+  },
+  {
+    "sha": "4a73b5d57e518bd907875e97d5261c8546703e79",
+    "message": "Add Laravel Bootcamp to Learning Laravel (#5991)\n\n* Add Laravel Bootcamp to Learning Laravel\r\n\r\n* Update README.md",
+    "author": "Jubeki",
+    "committer": "web-flow",
+    "date": "2022-09-16T14:18:22+00:00",
+    "url": "https://github.com/laravel/laravel/commit/4a73b5d57e518bd907875e97d5261c8546703e79"
+  },
+  {
+    "sha": "1bec4f82cf934fe49f89ad7a5adc70cbd272637f",
+    "message": "Validation added `required_if_accepted` (#5987)\n\nAdded translation for new validation [`required_if_accepted`](https://github.com/laravel/framework/pull/44035) rule",
+    "author": "luisprmat",
+    "committer": "web-flow",
+    "date": "2022-09-15T13:15:04+00:00",
+    "url": "https://github.com/laravel/laravel/commit/1bec4f82cf934fe49f89ad7a5adc70cbd272637f"
+  },
+  {
+    "sha": "c1dc4199b83466a3a6a8c70953250b0e2ec70001",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2022-09-06T15:58:31+00:00",
+    "url": "https://github.com/laravel/laravel/commit/c1dc4199b83466a3a6a8c70953250b0e2ec70001"
+  },
+  {
+    "sha": "ad219e82aa5cb350bc3828d0515820e48210e300",
+    "message": "Make email unique (#5978)\n\nWhen seeding large amounts of users there is a chance for a duplicate entry SQL error because the email column is unique. https://github.com/laravel/laravel/blob/64e01753985749fab6626a370b27baa8431e74e6/database/migrations/2014_10_12_000000_create_users_table.php#L19",
+    "author": "martin-ro",
+    "committer": "web-flow",
+    "date": "2022-09-02T14:10:54+00:00",
+    "url": "https://github.com/laravel/laravel/commit/ad219e82aa5cb350bc3828d0515820e48210e300"
+  },
+  {
+    "sha": "64e01753985749fab6626a370b27baa8431e74e6",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2022-08-30T15:23:27+00:00",
+    "url": "https://github.com/laravel/laravel/commit/64e01753985749fab6626a370b27baa8431e74e6"
+  },
+  {
+    "sha": "8438ba5d219d2462f20a3dc0748e0a0842679d2b",
+    "message": "bump the Vite version (#5977)",
+    "author": "timacdonald",
+    "committer": "web-flow",
+    "date": "2022-08-29T13:54:18+00:00",
+    "url": "https://github.com/laravel/laravel/commit/8438ba5d219d2462f20a3dc0748e0a0842679d2b"
+  },
+  {
+    "sha": "e5e46b4293104e95afdceb973c1e660541259177",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2022-08-23T15:04:04+00:00",
+    "url": "https://github.com/laravel/laravel/commit/e5e46b4293104e95afdceb973c1e660541259177"
+  },
+  {
+    "sha": "d18332bdeffbb1f4bf0da620d01b3ff26b349623",
+    "message": "[9.x] feature: `max_digits` and `min_digits` validation translations (#5975)\n\n* feature: `max_digits` and `min_digits` validation translations\r\n\r\n* Update validation.php\r\n\r\nCo-authored-by: Taylor Otwell <taylor@laravel.com>",
+    "author": "danharrin",
+    "committer": "web-flow",
+    "date": "2022-08-22T13:26:36+00:00",
+    "url": "https://github.com/laravel/laravel/commit/d18332bdeffbb1f4bf0da620d01b3ff26b349623"
+  },
+  {
+    "sha": "e2e25f607a894427d6545f611ad3c8d94d022e9d",
+    "message": "use except",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2022-08-20T17:46:21+00:00",
+    "url": "https://github.com/laravel/laravel/commit/e2e25f607a894427d6545f611ad3c8d94d022e9d"
+  },
+  {
+    "sha": "7b17f5f32623c2ee75f2bff57a42bb8f180ac779",
+    "message": "use short closure",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2022-08-20T17:22:43+00:00",
+    "url": "https://github.com/laravel/laravel/commit/7b17f5f32623c2ee75f2bff57a42bb8f180ac779"
+  },
+  {
+    "sha": "c233957734b1353d8952e07c1dae462f8cddc3d4",
+    "message": "add alt to laravel logo image (#5973)",
+    "author": "sh1hab",
+    "committer": "web-flow",
+    "date": "2022-08-20T17:02:56+00:00",
+    "url": "https://github.com/laravel/laravel/commit/c233957734b1353d8952e07c1dae462f8cddc3d4"
+  },
+  {
+    "sha": "57400e95451524c81fae6945c2b63c534ead4a49",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2022-08-16T15:06:46+00:00",
+    "url": "https://github.com/laravel/laravel/commit/57400e95451524c81fae6945c2b63c534ead4a49"
+  },
+  {
+    "sha": "858a3ca66286d18144f8548692e8f4ad59338a77",
+    "message": "wip",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2022-08-15T15:21:08+00:00",
+    "url": "https://github.com/laravel/laravel/commit/858a3ca66286d18144f8548692e8f4ad59338a77"
+  },
+  {
+    "sha": "951c9c85019d211601465c93bf04d9e447626a59",
+    "message": "wip",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2022-08-15T15:20:30+00:00",
+    "url": "https://github.com/laravel/laravel/commit/951c9c85019d211601465c93bf04d9e447626a59"
+  },
+  {
+    "sha": "dbced6ac8c122280966e807ad93ba63d4798f8bc",
+    "message": "Add ValidateSignature middleware for ignore params (#5942)\n\n* Add ValidateSignature middleware for ignore params\r\n\r\n* Comment out query parameters by default\r\n\r\n* Remove leading slash\r\n\r\n* Update Kernel ValidateSignature middleware path",
+    "author": "valorin",
+    "committer": "web-flow",
+    "date": "2022-08-15T15:19:56+00:00",
+    "url": "https://github.com/laravel/laravel/commit/dbced6ac8c122280966e807ad93ba63d4798f8bc"
+  },
+  {
+    "sha": "4135d5834505e3253e6ff8a68180bf40dfb50112",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2022-08-09T15:36:37+00:00",
+    "url": "https://github.com/laravel/laravel/commit/4135d5834505e3253e6ff8a68180bf40dfb50112"
+  },
+  {
+    "sha": "74dfb6cec4d2c1f6d7e1a1e29e4bc9d610dc7031",
+    "message": "Validation added `doesnt_end_with` translation (#5962)\n\n* Validation added doesnt_end_with translation\r\n\r\n* fix order",
+    "author": "kichetof",
+    "committer": "web-flow",
+    "date": "2022-08-03T13:42:10+00:00",
+    "url": "https://github.com/laravel/laravel/commit/74dfb6cec4d2c1f6d7e1a1e29e4bc9d610dc7031"
+  },
+  {
+    "sha": "ba8ed9d65d77ce37ee94bd920ec353a0a8ca8c41",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2022-08-02T15:06:21+00:00",
+    "url": "https://github.com/laravel/laravel/commit/ba8ed9d65d77ce37ee94bd920ec353a0a8ca8c41"
+  },
+  {
+    "sha": "3ea3861e4bab0f39322e8ac2ac9ffd8c6481fbe6",
+    "message": "Update composer.json (#5959)",
+    "author": "driesvints",
+    "committer": "web-flow",
+    "date": "2022-08-01T13:54:38+00:00",
+    "url": "https://github.com/laravel/laravel/commit/3ea3861e4bab0f39322e8ac2ac9ffd8c6481fbe6"
+  },
+  {
+    "sha": "6e1103180b439bf6970b4a50e9e42cc5de9f9bf3",
+    "message": "Update laravel/sanctum version (#5957)",
+    "author": "suyar",
+    "committer": "web-flow",
+    "date": "2022-07-29T13:01:11+00:00",
+    "url": "https://github.com/laravel/laravel/commit/6e1103180b439bf6970b4a50e9e42cc5de9f9bf3"
+  },
+  {
+    "sha": "944c87da745bd7ee031d165af18177468d9ae207",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2022-07-26T15:27:11+00:00",
+    "url": "https://github.com/laravel/laravel/commit/944c87da745bd7ee031d165af18177468d9ae207"
+  },
+  {
+    "sha": "ce62296fa91534a394a4037b0fd2a775826c4fbf",
+    "message": "[9.x] Don't need to ignore vite config file (#5953)\n\n* Don't need to ignore vite config file\r\n\r\n* Apply fixes from StyleCI\r\n\r\nCo-authored-by: StyleCI Bot <bot@styleci.io>",
+    "author": "GrahamCampbell",
+    "committer": "web-flow",
+    "date": "2022-07-26T13:05:37+00:00",
+    "url": "https://github.com/laravel/laravel/commit/ce62296fa91534a394a4037b0fd2a775826c4fbf"
+  },
+  {
+    "sha": "551bbca3225970e06ca41b107b879f064f786e8a",
+    "message": "wip",
+    "author": "driesvints",
+    "committer": "driesvints",
+    "date": "2022-07-25T09:06:51+00:00",
+    "url": "https://github.com/laravel/laravel/commit/551bbca3225970e06ca41b107b879f064f786e8a"
+  },
+  {
+    "sha": "2bbb0ef6a033304f751bf71fc2fe16cb95c6d15b",
+    "message": "Merge branch '9.x'\n\n# Conflicts:\n#\tcomposer.json",
+    "author": "driesvints",
+    "committer": "driesvints",
+    "date": "2022-07-25T09:04:49+00:00",
+    "url": "https://github.com/laravel/laravel/commit/2bbb0ef6a033304f751bf71fc2fe16cb95c6d15b"
+  },
+  {
+    "sha": "52863d9e4aa41f63592e8c98e5fe717ee7f06a18",
+    "message": "Update font delivery (#5952)\n\nSeeing the non compliance of Google Fonts to GDPR I thought to update the CDN.\r\nMy non-designer eyes could see no difference on the site.",
+    "author": "abenerd",
+    "committer": "web-flow",
+    "date": "2022-07-24T00:02:13+00:00",
+    "url": "https://github.com/laravel/laravel/commit/52863d9e4aa41f63592e8c98e5fe717ee7f06a18"
+  },
+  {
+    "sha": "1e974481ad7cd643aef9ab0483b9afbeb8b14572",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2022-07-19T14:22:59+00:00",
+    "url": "https://github.com/laravel/laravel/commit/1e974481ad7cd643aef9ab0483b9afbeb8b14572"
+  },
+  {
+    "sha": "b124ab0fe6f3ab28e58a7aac1ce49095c144d4f7",
+    "message": "Vite 3 support (#5944)",
+    "author": "timacdonald",
+    "committer": "web-flow",
+    "date": "2022-07-19T14:03:41+00:00",
+    "url": "https://github.com/laravel/laravel/commit/b124ab0fe6f3ab28e58a7aac1ce49095c144d4f7"
+  },
+  {
+    "sha": "fa5e54a2ab6b1de8a4cef69b59bcfdecd07ab0cb",
+    "message": "[9.x] Uses `laravel/pint` for styling (#5945)\n\n* Uses `laravel/pint` for styling\r\n\r\n* Makes `.styleci.yml` ignored on export\r\n\r\n* Update composer.json\r\n\r\nCo-authored-by: Dries Vints <dries@vints.io>",
+    "author": "nunomaduro",
+    "committer": "web-flow",
+    "date": "2022-07-15T13:38:49+00:00",
+    "url": "https://github.com/laravel/laravel/commit/fa5e54a2ab6b1de8a4cef69b59bcfdecd07ab0cb"
+  },
+  {
+    "sha": "88419bfc583ecfa6f7ff0c563762fb5a7d70490b",
+    "message": "Bump axios version (#5946)",
+    "author": "ankurk91",
+    "committer": "web-flow",
+    "date": "2022-07-14T18:05:03+00:00",
+    "url": "https://github.com/laravel/laravel/commit/88419bfc583ecfa6f7ff0c563762fb5a7d70490b"
+  },
+  {
+    "sha": "df07877444cee31f1017ad1e57fb58f21ce8603f",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2022-07-13T14:23:03+00:00",
+    "url": "https://github.com/laravel/laravel/commit/df07877444cee31f1017ad1e57fb58f21ce8603f"
+  },
+  {
+    "sha": "3850b46cbe6ee13266abe43375d51980ecadba10",
+    "message": " Update to the latest version of laravel-vite-plugin (#5943)",
+    "author": "jessarcher",
+    "committer": "web-flow",
+    "date": "2022-07-13T13:57:43+00:00",
+    "url": "https://github.com/laravel/laravel/commit/3850b46cbe6ee13266abe43375d51980ecadba10"
+  },
+  {
+    "sha": "91f49543af088eedd2f1742623092f3b1b0ff7a0",
+    "message": "Update to the latest version of laravel-vite-plugin (#5932)\n\nThe `laravel-vite-plugin` had a pre-1.x major version bump due to a change in the plugin return type.",
+    "author": "jessarcher",
+    "committer": "web-flow",
+    "date": "2022-07-06T15:50:30+00:00",
+    "url": "https://github.com/laravel/laravel/commit/91f49543af088eedd2f1742623092f3b1b0ff7a0"
+  },
+  {
+    "sha": "1fa6b7dc52f9f7675ff1f8ca82a9a701e64249fa",
+    "message": "add default reloading to skeleton (#5927)",
+    "author": "timacdonald",
+    "committer": "web-flow",
+    "date": "2022-07-01T20:41:47+00:00",
+    "url": "https://github.com/laravel/laravel/commit/1fa6b7dc52f9f7675ff1f8ca82a9a701e64249fa"
+  },
+  {
+    "sha": "fa4c8c17e052bb864f75344dbb5e63857ee3fe3b",
+    "message": "Update bootstrap.js (#5929)\n\nBefore it was use `VITE_PUSHER_CLUSTER`, it should be `VITE_PUSHER_APP_CLUSTER`.",
+    "author": null,
+    "committer": "web-flow",
+    "date": "2022-07-01T20:37:51+00:00",
+    "url": "https://github.com/laravel/laravel/commit/fa4c8c17e052bb864f75344dbb5e63857ee3fe3b"
+  },
+  {
+    "sha": "3c0c7a0d17a89ce45e49fc2a75ea330051a0a26d",
+    "message": "bump actions/checkout (#5928)",
+    "author": "nbayramberdiyev",
+    "committer": "web-flow",
+    "date": "2022-07-01T16:28:34+00:00",
+    "url": "https://github.com/laravel/laravel/commit/3c0c7a0d17a89ce45e49fc2a75ea330051a0a26d"
+  },
+  {
+    "sha": "14719d097ab638e508009a9ae1a04bdb887fae32",
+    "message": "Update .gitignore (#5924)",
+    "author": "driesvints",
+    "committer": "web-flow",
+    "date": "2022-06-30T13:31:18+00:00",
+    "url": "https://github.com/laravel/laravel/commit/14719d097ab638e508009a9ae1a04bdb887fae32"
+  },
+  {
+    "sha": "b331e10aca58d771511cd3f03e762ca4dea9183e",
+    "message": "Merge branch '9.x'\n\n# Conflicts:\n#\tcomposer.json",
+    "author": "driesvints",
+    "committer": "driesvints",
+    "date": "2022-06-28T16:00:03+00:00",
+    "url": "https://github.com/laravel/laravel/commit/b331e10aca58d771511cd3f03e762ca4dea9183e"
+  },
+  {
+    "sha": "bb7320563888264e956294fb70ed07b017ddfef1",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2022-06-28T14:37:38+00:00",
+    "url": "https://github.com/laravel/laravel/commit/bb7320563888264e956294fb70ed07b017ddfef1"
+  },
+  {
+    "sha": "f46db07ef581dbda69dec3fee8064b87a1db2ead",
+    "message": "Update composer.json",
+    "author": "driesvints",
+    "committer": "web-flow",
+    "date": "2022-06-28T14:36:21+00:00",
+    "url": "https://github.com/laravel/laravel/commit/f46db07ef581dbda69dec3fee8064b87a1db2ead"
+  },
+  {
+    "sha": "d694bc06ccbf66f4f8ce432c39b71deea6766135",
+    "message": "[9.x] Added support for easy development configuration in bootstrap.js (#5900)\n\n* Added support for easy development configuration in bootstrap.js\r\n\r\n* Added extra variables for existing configuration in broadcasting\r\n\r\n* Update bootstrap.js\r\n\r\n* Setting default for empty variable\r\n\r\n* Update .env.example\r\n\r\n* Update .env.example\r\n\r\nCo-authored-by: Taylor Otwell <taylor@laravel.com>",
+    "author": "rennokki",
+    "committer": "web-flow",
+    "date": "2022-06-24T18:35:29+00:00",
+    "url": "https://github.com/laravel/laravel/commit/d694bc06ccbf66f4f8ce432c39b71deea6766135"
+  },
+  {
+    "sha": "86b4b1b65659a7b0f4b3dad1e753aa1efa5a7642",
+    "message": "[9.x] Vite (#5904)\n\n* Use Vite\r\n\r\n* Gitignore Vite build directory\r\n\r\n* Use CSS entry points\r\n\r\n* Update plugin\r\n\r\n* Linting\r\n\r\n* Update plugin",
+    "author": "jessarcher",
+    "committer": "web-flow",
+    "date": "2022-06-22T18:07:47+00:00",
+    "url": "https://github.com/laravel/laravel/commit/86b4b1b65659a7b0f4b3dad1e753aa1efa5a7642"
+  },
+  {
+    "sha": "0c3d1fabe5a9319131aa4e9d74b27f29e74a50fb",
+    "message": "use global functino",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2022-06-22T16:02:43+00:00",
+    "url": "https://github.com/laravel/laravel/commit/0c3d1fabe5a9319131aa4e9d74b27f29e74a50fb"
+  },
+  {
+    "sha": "1f9eee06ddb38abf86e2f7df37a20281cd774e3d",
+    "message": "Update update-changelog.yml",
+    "author": "driesvints",
+    "committer": "web-flow",
+    "date": "2022-06-08T09:02:46+00:00",
+    "url": "https://github.com/laravel/laravel/commit/1f9eee06ddb38abf86e2f7df37a20281cd774e3d"
+  },
+  {
+    "sha": "2e823dd31bed673730ab49382b305cffd7279c5d",
+    "message": "Update pull-requests.yml",
+    "author": "driesvints",
+    "committer": "web-flow",
+    "date": "2022-06-08T09:02:33+00:00",
+    "url": "https://github.com/laravel/laravel/commit/2e823dd31bed673730ab49382b305cffd7279c5d"
+  },
+  {
+    "sha": "3d7b0778d6c9f5573270aa1dda3974294cd2ce56",
+    "message": "Sorting (#5899)\n\nSort Alphabetically for newly added `doesnt_start_with`.",
+    "author": "FaridAghili",
+    "committer": "web-flow",
+    "date": "2022-06-07T16:15:24+00:00",
+    "url": "https://github.com/laravel/laravel/commit/3d7b0778d6c9f5573270aa1dda3974294cd2ce56"
+  },
+  {
+    "sha": "c5c731a8aa51dc146645c4024b0f34b9dc3a28ac",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2022-06-07T15:20:23+00:00",
+    "url": "https://github.com/laravel/laravel/commit/c5c731a8aa51dc146645c4024b0f34b9dc3a28ac"
+  },
+  {
+    "sha": "93cc51ed00dd84df64ff028bfc31be2165c3dcfe",
+    "message": "[9.x] Improve Pusher configuration for easy development (#5897)\n\n* Improve Pusher configuration for easy development\r\n\r\n* Fix style-ci",
+    "author": "oanhnn",
+    "committer": "web-flow",
+    "date": "2022-06-07T15:03:59+00:00",
+    "url": "https://github.com/laravel/laravel/commit/93cc51ed00dd84df64ff028bfc31be2165c3dcfe"
+  },
+  {
+    "sha": "b084aacc5ad105e39c2b058e9523e73655be8d1f",
+    "message": "add language line",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2022-06-07T15:03:18+00:00",
+    "url": "https://github.com/laravel/laravel/commit/b084aacc5ad105e39c2b058e9523e73655be8d1f"
+  },
+  {
+    "sha": "bb0de1f14803b7ad2c05914e03f2f439ef69c320",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2022-05-31T15:19:55+00:00",
+    "url": "https://github.com/laravel/laravel/commit/bb0de1f14803b7ad2c05914e03f2f439ef69c320"
+  },
+  {
+    "sha": "2e3563d9aa0ad4ff46412c51d70ab6b8c5e80068",
+    "message": "Switch to ESM imports (#5895)\n\nThis improves the transition for Vite users.",
+    "author": "jessarcher",
+    "committer": "web-flow",
+    "date": "2022-05-28T00:36:33+00:00",
+    "url": "https://github.com/laravel/laravel/commit/2e3563d9aa0ad4ff46412c51d70ab6b8c5e80068"
+  },
+  {
+    "sha": "ea6e4097f5a8c32652794f0b42cd7e2962949a71",
+    "message": "Merge branch '9.x'",
+    "author": "GrahamCampbell",
+    "committer": "GrahamCampbell",
+    "date": "2022-05-15T20:11:17+00:00",
+    "url": "https://github.com/laravel/laravel/commit/ea6e4097f5a8c32652794f0b42cd7e2962949a71"
+  },
+  {
+    "sha": "8d3a964edc67125f336f14ccfca31b62623bca65",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2022-05-10T15:38:08+00:00",
+    "url": "https://github.com/laravel/laravel/commit/8d3a964edc67125f336f14ccfca31b62623bca65"
+  },
+  {
+    "sha": "7216fa7e9a797227f303630d937a0722878b753b",
+    "message": "a few wording changes",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2022-05-05T19:52:23+00:00",
+    "url": "https://github.com/laravel/laravel/commit/7216fa7e9a797227f303630d937a0722878b753b"
+  },
+  {
+    "sha": "5c5a300bfd83cd3432eb342fdabf2b85bfaee4bd",
+    "message": "[9.x] Add specific test user in seeder (#5879)\n\n* Update DatabaseSeeder.php\r\n\r\n* formatting\r\n\r\nCo-authored-by: Taylor Otwell <taylor@laravel.com>",
+    "author": "driesvints",
+    "committer": "web-flow",
+    "date": "2022-05-05T13:53:49+00:00",
+    "url": "https://github.com/laravel/laravel/commit/5c5a300bfd83cd3432eb342fdabf2b85bfaee4bd"
+  },
+  {
+    "sha": "14b6505bbabe0a5dede5a853508ca61fa35781cd",
+    "message": "Update mail.php (#5877)\n\nAdd `local_domain` as an option to the smtp configuration. This can be used to change the domain that is used to send the `EHLO` command during the SMTP handshake.\r\n\r\n`null` is a sensible default since Symfony/Mailer will use it's own default (`127.0.0.1`) to send the mail.\r\n\r\nCo-authored-by: Bram in 't Zandt <bram@bigspark.com>",
+    "author": "bintzandt",
+    "committer": "web-flow",
+    "date": "2022-05-04T14:05:31+00:00",
+    "url": "https://github.com/laravel/laravel/commit/14b6505bbabe0a5dede5a853508ca61fa35781cd"
+  },
+  {
+    "sha": "ffd790eae1e0a5bf3e64ca1ef09005446a89d4d6",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2022-05-03T15:52:34+00:00",
+    "url": "https://github.com/laravel/laravel/commit/ffd790eae1e0a5bf3e64ca1ef09005446a89d4d6"
+  },
+  {
+    "sha": "5840c98d8fde042efd8652f053d8e879a736ed3b",
+    "message": "Bump minimum Laravel version",
+    "author": "driesvints",
+    "committer": "web-flow",
+    "date": "2022-05-03T15:51:16+00:00",
+    "url": "https://github.com/laravel/laravel/commit/5840c98d8fde042efd8652f053d8e879a736ed3b"
+  },
+  {
+    "sha": "62cb9052cdf0c399d1287ea38752864bc9a24f29",
+    "message": "Update logging.php (#5874)",
+    "author": "driesvints",
+    "committer": "web-flow",
+    "date": "2022-05-03T14:31:17+00:00",
+    "url": "https://github.com/laravel/laravel/commit/62cb9052cdf0c399d1287ea38752864bc9a24f29"
+  },
+  {
+    "sha": "f662352123ab7c52965726a8ecf78e034ec5b7cc",
+    "message": "[9.x] Run tests for skeleton (#5873)\n\n* Run tests for skeleton\r\n\r\n* wip\r\n\r\n* wip",
+    "author": "driesvints",
+    "committer": "web-flow",
+    "date": "2022-05-02T14:11:15+00:00",
+    "url": "https://github.com/laravel/laravel/commit/f662352123ab7c52965726a8ecf78e034ec5b7cc"
+  },
+  {
+    "sha": "17fbcaaa10342b42396518bf8647db4b9fff9ff0",
+    "message": "Merge branch '8.x' into 9.x\n\n# Conflicts:\n#\tCHANGELOG.md\n#\tserver.php",
+    "author": "driesvints",
+    "committer": "driesvints",
+    "date": "2022-04-29T13:51:16+00:00",
+    "url": "https://github.com/laravel/laravel/commit/17fbcaaa10342b42396518bf8647db4b9fff9ff0"
+  },
+  {
+    "sha": "52e99847d0e97ab87b53182d4beb1c091896b5c0",
+    "message": "Fix alphabetical order for password rules (#5872)",
+    "author": "adevade",
+    "committer": "web-flow",
+    "date": "2022-04-28T13:08:50+00:00",
+    "url": "https://github.com/laravel/laravel/commit/52e99847d0e97ab87b53182d4beb1c091896b5c0"
+  },
+  {
+    "sha": "d0603437cbbb478586979a3792d49e0d157ce554",
+    "message": "Bump laravel/framework version to latest (#5870)\n\nRequired for password rule translations to work properly (see https://github.com/laravel/framework/pull/42060)",
+    "author": "jnoordsij",
+    "committer": "web-flow",
+    "date": "2022-04-27T15:11:10+00:00",
+    "url": "https://github.com/laravel/laravel/commit/d0603437cbbb478586979a3792d49e0d157ce554"
+  },
+  {
+    "sha": "ba5f2dd26afb5d6af0dbd8f99341b277fef2865f",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "github-actions[bot]",
+    "date": "2022-04-27T13:42:49+00:00",
+    "url": "https://github.com/laravel/laravel/commit/ba5f2dd26afb5d6af0dbd8f99341b277fef2865f"
+  },
+  {
+    "sha": "9d39835571f813e6918eac01d4efbd5fc72cef02",
+    "message": " [9.x] Add missing maintenance to config (#5868)\n\n* [9.x] Add missing maintenance to config\r\n\r\n#40102\r\n\r\n* fix spacing\r\n\r\n* fix cache store for maintenance config\r\n\r\n* formatting\r\n\r\nCo-authored-by: Taylor Otwell <taylor@laravel.com>",
+    "author": "ibrunotome",
+    "committer": "web-flow",
+    "date": "2022-04-20T20:29:25+00:00",
+    "url": "https://github.com/laravel/laravel/commit/9d39835571f813e6918eac01d4efbd5fc72cef02"
+  },
+  {
+    "sha": "db0d052ece1c17c506633f4c9f5604b65e1cc3a4",
+    "message": "move password lines into main translation file",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2022-04-20T14:16:59+00:00",
+    "url": "https://github.com/laravel/laravel/commit/db0d052ece1c17c506633f4c9f5604b65e1cc3a4"
+  },
+  {
+    "sha": "ba23174f1cd12b92eca79e1b1f84069a1870317e",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "actions-user",
+    "date": "2022-04-12T15:23:51+00:00",
+    "url": "https://github.com/laravel/laravel/commit/ba23174f1cd12b92eca79e1b1f84069a1870317e"
+  },
+  {
+    "sha": "78ad150a947f6677d9cb4e3eb9a257d312fe14c3",
+    "message": "Update CHANGELOG.md",
+    "author": "driesvints",
+    "committer": "actions-user",
+    "date": "2022-04-12T15:09:15+00:00",
+    "url": "https://github.com/laravel/laravel/commit/78ad150a947f6677d9cb4e3eb9a257d312fe14c3"
+  },
+  {
+    "sha": "d5d2b67dcbefdee6b04da06bcb0e82e689193614",
+    "message": "fix docblock",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2022-04-12T14:34:17+00:00",
+    "url": "https://github.com/laravel/laravel/commit/d5d2b67dcbefdee6b04da06bcb0e82e689193614"
+  },
+  {
+    "sha": "a8cefc2dd15a7af467b17bd2c058054a76e39902",
+    "message": "update wording",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2022-04-12T14:31:23+00:00",
+    "url": "https://github.com/laravel/laravel/commit/a8cefc2dd15a7af467b17bd2c058054a76e39902"
+  },
+  {
+    "sha": "a507e1424339633ce423729ec0ac49b99f0e57d7",
+    "message": "add levels to handler",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2022-04-12T14:30:44+00:00",
+    "url": "https://github.com/laravel/laravel/commit/a507e1424339633ce423729ec0ac49b99f0e57d7"
+  },
+  {
+    "sha": "843a4f81eb25b88b225a89d75a2d3c274e81be6b",
+    "message": "Update server.php (#5863)",
+    "author": "driesvints",
+    "committer": "web-flow",
+    "date": "2022-04-12T13:37:49+00:00",
+    "url": "https://github.com/laravel/laravel/commit/843a4f81eb25b88b225a89d75a2d3c274e81be6b"
+  },
+  {
+    "sha": "b630eae0b31c8dbb87aefa46d66c1cdfa687911e",
+    "message": "Update RouteServiceProvider.php (#5862)",
+    "author": "osbre",
+    "committer": "web-flow",
+    "date": "2022-04-11T14:07:05+00:00",
+    "url": "https://github.com/laravel/laravel/commit/b630eae0b31c8dbb87aefa46d66c1cdfa687911e"
+  },
+  {
+    "sha": "039a99ad14dbb6cfebb6a04be4679f0916f639a4",
+    "message": "Create pull-requests.yml",
+    "author": "driesvints",
+    "committer": "web-flow",
+    "date": "2022-04-08T09:05:03+00:00",
+    "url": "https://github.com/laravel/laravel/commit/039a99ad14dbb6cfebb6a04be4679f0916f639a4"
+  },
+  {
+    "sha": "19272e0bd3a321ec38d8633ab661ff7948f8a157",
+    "message": "revert change - unnecessary :)",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2022-04-07T14:15:43+00:00",
+    "url": "https://github.com/laravel/laravel/commit/19272e0bd3a321ec38d8633ab661ff7948f8a157"
+  },
+  {
+    "sha": "9986d516f0b68c4fa10a43a0f592a98a8bf7e6dc",
+    "message": "remove packages file for a better experience",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2022-04-06T16:12:17+00:00",
+    "url": "https://github.com/laravel/laravel/commit/9986d516f0b68c4fa10a43a0f592a98a8bf7e6dc"
+  },
+  {
+    "sha": "d70eb3e1d1e97712623e4e1970832a72e0edacab",
+    "message": "wip",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2022-04-06T01:53:39+00:00",
+    "url": "https://github.com/laravel/laravel/commit/d70eb3e1d1e97712623e4e1970832a72e0edacab"
+  },
+  {
+    "sha": "61d1448ce90b312e43d7c477db02e2a75783a0bf",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "actions-user",
+    "date": "2022-04-05T15:28:45+00:00",
+    "url": "https://github.com/laravel/laravel/commit/61d1448ce90b312e43d7c477db02e2a75783a0bf"
+  },
+  {
+    "sha": "f7b982ebdf7bd31eda9f05f901bd92ed32446156",
+    "message": "add encryption configuration",
+    "author": "taylorotwell",
+    "committer": "taylorotwell",
+    "date": "2022-03-29T19:50:18+00:00",
+    "url": "https://github.com/laravel/laravel/commit/f7b982ebdf7bd31eda9f05f901bd92ed32446156"
+  },
+  {
+    "sha": "55db9d681a1420271ebba4053a2576854d7d42db",
+    "message": "Update CHANGELOG",
+    "author": "driesvints",
+    "committer": "actions-user",
+    "date": "2022-03-29T14:52:38+00:00",
+    "url": "https://github.com/laravel/laravel/commit/55db9d681a1420271ebba4053a2576854d7d42db"
+  },
+  {
+    "sha": "d650fa2a30270f016a406c2f53408d229d18165b",
+    "message": "[9.x] Make authenticate session a route middleware (#5842)\n\n* make authenticate session a route middleware\r\n\r\n* Update Kernel.php",
+    "author": "taylorotwell",
+    "committer": "web-flow",
+    "date": "2022-03-29T14:48:17+00:00",
+    "url": "https://github.com/laravel/laravel/commit/d650fa2a30270f016a406c2f53408d229d18165b"
+  },
+  {
+    "sha": "c532e14680c01fcdc6e9531046cc4bafe9073254",
+    "message": "Remove \"password\" validation key (#5856)",
+    "author": "mnastalski",
+    "committer": "web-flow",
+    "date": "2022-03-28T13:50:02+00:00",
+    "url": "https://github.com/laravel/laravel/commit/c532e14680c01fcdc6e9531046cc4bafe9073254"
+  },
+  {
+    "sha": "004b1319f46620aa23e15615c3238864fba2d11a",
+    "message": "Drop PHP 8.0 (#5854)",
+    "author": "GrahamCampbell",
+    "committer": "web-flow",
+    "date": "2022-03-26T15:06:24+00:00",
+    "url": "https://github.com/laravel/laravel/commit/004b1319f46620aa23e15615c3238864fba2d11a"
+  },
+  {
+    "sha": "23bf29014355dcc84a0351518dd2496ba2681cd5",
+    "message": "Merge branch '9.x'",
+    "author": "GrahamCampbell",
+    "committer": "GrahamCampbell",
+    "date": "2022-03-26T11:56:15+00:00",
+    "url": "https://github.com/laravel/laravel/commit/23bf29014355dcc84a0351518dd2496ba2681cd5"
+  },
+  {
+    "sha": "8594815f5e85a8e9d12519c5df1bbda6efb1ae95",
+    "message": "Add username in config to use with phpredis + ACL (#5851)\n\nLinked to https://github.com/laravel/framework/pull/41683/commits",
+    "author": "neoteknic",
+    "committer": "web-flow",
+    "date": "2022-03-25T15:38:42+00:00",
+    "url": "https://github.com/laravel/laravel/commit/8594815f5e85a8e9d12519c5df1bbda6efb1ae95"
+  },
+  {
+    "sha": "c4f8ed0915417fe668fb8d25b3f3c40b48d408c1",
+    "message": "Update update-changelog.yml",
+    "author": "driesvints",
+    "committer": "web-flow",
+    "date": "2022-03-23T12:33:54+00:00",
+    "url": "https://github.com/laravel/laravel/commit/c4f8ed0915417fe668fb8d25b3f3c40b48d408c1"
+  },
+  {
+    "sha": "9ffc18aa427450c14026596024f36155c93c4707",
+    "message": "The comment for cache key prefix needed an update (#5849)\n\n* The comment for cache key prefix needed an update\r\n\r\n* formatting\r\n\r\nCo-authored-by: Taylor Otwell <taylor@laravel.com>",
+    "author": "JackEllis",
+    "committer": "web-flow",
+    "date": "2022-03-21T22:35:38+00:00",
+    "url": "https://github.com/laravel/laravel/commit/9ffc18aa427450c14026596024f36155c93c4707"
+  },
+  {
+    "sha": "d8f0e93c561fac7b7c5ae988f566c220d4f88b24",
+    "message": "[9.x] Add an example to the class aliases (#5846)\n\n* Add an example to the class aliases\r\n\r\n* Update app.php\r\n\r\nCo-authored-by: Taylor Otwell <taylor@laravel.com>",
+    "author": "nshiro",
+    "committer": "web-flow",
+    "date": "2022-03-21T16:00:48+00:00",
+    "url": "https://github.com/laravel/laravel/commit/d8f0e93c561fac7b7c5ae988f566c220d4f88b24"
+  },
+  {
+    "sha": "222908f96f7369fe5039d6cda4b84d15cacc1fb6",
+    "message": "Update .styleci.yml",
+    "author": "driesvints",
+    "committer": "web-flow",
+    "date": "2022-03-17T10:05:03+00:00",
+    "url": "https://github.com/laravel/laravel/commit/222908f96f7369fe5039d6cda4b84d15cacc1fb6"
+  },
+  {
+    "sha": "b18216ad5de3886c6325afa238a67016af1db83e",
+    "message": "Update .styleci.yml (#5843)",
+    "author": "driesvints",
+    "committer": "web-flow",
+    "date": "2022-03-17T09:53:43+00:00",
+    "url": "https://github.com/laravel/laravel/commit/b18216ad5de3886c6325afa238a67016af1db83e"
+  },
+  {
+    "sha": "660417c9f7d236bb702ca3d1f9e26d1764493e7a",
+    "message": "Update CHANGELOG.md",
+    "author": "driesvints",
+    "committer": "actions-user",
+    "date": "2022-03-15T15:58:42+00:00",
+    "url": "https://github.com/laravel/laravel/commit/660417c9f7d236bb702ca3d1f9e26d1764493e7a"
+  },
+  {
+    "sha": "9605fb17a3263a7d95124589e17bcee34df60200",
+    "message": "The docker-compose.override.yml should not be ignored by default (#5838)\n\nWhile this file can be used for local overrides, that is not its\r\nonly intended usage. E.g. a common setup would be like this:\r\n\r\n- *docker-compose.yml*: services shared across builds\r\n- *docker-compose.override.yml*: services only used in development\r\n- *docker-compose.production.yml*: configuration needed for building production images.\r\n\r\nNow for regular development you just need to run `docker-compose up --build` and only\r\nin you CI you would build and run for production by explicitly naming the yml files.\r\n\r\nTL;DR: Excluding docker-compose.override.yml seems to be a personal preference of\r\nsomeone and they should do that in their global .gitignore if the are so inclined.",
+    "author": "dakira",
+    "committer": "web-flow",
+    "date": "2022-03-09T16:34:17+00:00",
+    "url": "https://github.com/laravel/laravel/commit/9605fb17a3263a7d95124589e17bcee34df60200"
+  },
+  {
+    "sha": "67be95196b9b980d251a53b614bb7f8d6889bb22",
+    "message": "Update CHANGELOG.md",
+    "author": "driesvints",
+    "committer": "actions-user",
+    "date": "2022-03-08T16:29:41+00:00",
+    "url": "https://github.com/laravel/laravel/commit/67be95196b9b980d251a53b614bb7f8d6889bb22"
+  },
+  {
+    "sha": "95fec9a3e8a98bc58f6a932875f84d62a1693308",
+    "message": "Update mail.php (#5836)",
+    "author": "driesvints",
+    "committer": "web-flow",
+    "date": "2022-03-08T14:38:39+00:00",
+    "url": "https://github.com/laravel/laravel/commit/95fec9a3e8a98bc58f6a932875f84d62a1693308"
+  }
+]

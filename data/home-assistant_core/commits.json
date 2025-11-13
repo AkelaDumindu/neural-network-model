@@ -1,0 +1,4002 @@
+[
+  {
+    "sha": "67a12dc0077ae7939a29eb5a2d4c97100bab6105",
+    "message": "Remove async-modbus exception from hassfest requirements check (#154988)",
+    "author": "cdce8p",
+    "committer": "web-flow",
+    "date": "2025-10-22T11:11:53+00:00",
+    "url": "https://github.com/home-assistant/core/commit/67a12dc0077ae7939a29eb5a2d4c97100bab6105"
+  },
+  {
+    "sha": "5783b3a576af2f5dc72e5575e11d87f6a7e00568",
+    "message": "Add engine start/stop buttons to Volvo integration (#154610)",
+    "author": "thomasddn",
+    "committer": "web-flow",
+    "date": "2025-10-22T08:57:15+00:00",
+    "url": "https://github.com/home-assistant/core/commit/5783b3a576af2f5dc72e5575e11d87f6a7e00568"
+  },
+  {
+    "sha": "7bc43039bd2d05a1dfa128e68003bb55a2ade40b",
+    "message": "Remove unneded pylint disable in devolo Home Network (#154927)",
+    "author": "Shutgun",
+    "committer": "web-flow",
+    "date": "2025-10-22T06:47:34+00:00",
+    "url": "https://github.com/home-assistant/core/commit/7bc43039bd2d05a1dfa128e68003bb55a2ade40b"
+  },
+  {
+    "sha": "23e2316c36cddd579aee6e4a1f7aaea5ad096ad4",
+    "message": "Add media_player and remote snapshot tests for Xbox integration (#154943)",
+    "author": "tr4nt0r",
+    "committer": "web-flow",
+    "date": "2025-10-22T06:26:37+00:00",
+    "url": "https://github.com/home-assistant/core/commit/23e2316c36cddd579aee6e4a1f7aaea5ad096ad4"
+  },
+  {
+    "sha": "9e9c8f5724cc0dfce74f6df6a3cc4ece2db03018",
+    "message": "SMA: add sensor availability and expand tests (#154953)",
+    "author": "erwindouna",
+    "committer": "web-flow",
+    "date": "2025-10-22T06:13:46+00:00",
+    "url": "https://github.com/home-assistant/core/commit/9e9c8f5724cc0dfce74f6df6a3cc4ece2db03018"
+  },
+  {
+    "sha": "11772dbc46315693107e61c47cd83ac3bfd7c983",
+    "message": "Bump bthome-ble to 3.15.0 (#154956)",
+    "author": "thecode",
+    "committer": "web-flow",
+    "date": "2025-10-21T21:10:03+00:00",
+    "url": "https://github.com/home-assistant/core/commit/11772dbc46315693107e61c47cd83ac3bfd7c983"
+  },
+  {
+    "sha": "c12df5d776cdd489b276a58e490a97ce8004c68c",
+    "message": "Replace duplicate strings with translation reference keys in Shelly integration (#154940)",
+    "author": "bieniu",
+    "committer": "web-flow",
+    "date": "2025-10-21T18:23:20+00:00",
+    "url": "https://github.com/home-assistant/core/commit/c12df5d776cdd489b276a58e490a97ce8004c68c"
+  },
+  {
+    "sha": "b57ca143e66dc2e61c65d2077e7d37c002c1fd2d",
+    "message": "Show underfloor heating devices in ViCare integration (#154541)",
+    "author": "CFenner",
+    "committer": "web-flow",
+    "date": "2025-10-21T16:39:27+00:00",
+    "url": "https://github.com/home-assistant/core/commit/b57ca143e66dc2e61c65d2077e7d37c002c1fd2d"
+  },
+  {
+    "sha": "b3e16bd4fa1a34f216e262912a51252a90887440",
+    "message": "Refactor the SMA integration to use a dedicated DataUpdateCoordinator (#154863)",
+    "author": "erwindouna",
+    "committer": "web-flow",
+    "date": "2025-10-21T16:26:22+00:00",
+    "url": "https://github.com/home-assistant/core/commit/b3e16bd4fa1a34f216e262912a51252a90887440"
+  },
+  {
+    "sha": "18d5035877f1a7ddb38413599b4a097f0abc7040",
+    "message": "Update syrupy to 5.0.0 (#154925)",
+    "author": "cdce8p",
+    "committer": "web-flow",
+    "date": "2025-10-21T15:50:29+00:00",
+    "url": "https://github.com/home-assistant/core/commit/18d5035877f1a7ddb38413599b4a097f0abc7040"
+  },
+  {
+    "sha": "d6db50fcc736109f3d74b125790fef2ed8ea54f2",
+    "message": "Add discovery support to Xbox integration (#154912)",
+    "author": "tr4nt0r",
+    "committer": "web-flow",
+    "date": "2025-10-21T13:29:49+00:00",
+    "url": "https://github.com/home-assistant/core/commit/d6db50fcc736109f3d74b125790fef2ed8ea54f2"
+  },
+  {
+    "sha": "84d9fa3bd76beddfc3b76ec4560c8bad967d2a91",
+    "message": "Refactor coordinator data update and exception handling in Xbox integration (#154848)",
+    "author": "tr4nt0r",
+    "committer": "web-flow",
+    "date": "2025-10-21T13:07:37+00:00",
+    "url": "https://github.com/home-assistant/core/commit/84d9fa3bd76beddfc3b76ec4560c8bad967d2a91"
+  },
+  {
+    "sha": "b08eb3a201f1f7346945443dbf125011ad5228f6",
+    "message": "Refactor NextDNS tests (#154901)",
+    "author": "bieniu",
+    "committer": "web-flow",
+    "date": "2025-10-21T12:45:10+00:00",
+    "url": "https://github.com/home-assistant/core/commit/b08eb3a201f1f7346945443dbf125011ad5228f6"
+  },
+  {
+    "sha": "c74c3179229e3ac481f176bdc1d0a8679bf619cb",
+    "message": "Update slixmpp to 1.12.0 (#154872)",
+    "author": "cdce8p",
+    "committer": "web-flow",
+    "date": "2025-10-21T10:06:40+00:00",
+    "url": "https://github.com/home-assistant/core/commit/c74c3179229e3ac481f176bdc1d0a8679bf619cb"
+  },
+  {
+    "sha": "9edc6249ca094afe002198d57ed3db8f9ee6075f",
+    "message": "YoLink remove unsupported remoters (#154918)",
+    "author": "matrixd2",
+    "committer": "web-flow",
+    "date": "2025-10-21T08:18:18+00:00",
+    "url": "https://github.com/home-assistant/core/commit/9edc6249ca094afe002198d57ed3db8f9ee6075f"
+  },
+  {
+    "sha": "4fbcb79889a180d8e39434e020fafe658d19fda1",
+    "message": "Update mcstatus to 12.0.6 (#154910)",
+    "author": "cdce8p",
+    "committer": "web-flow",
+    "date": "2025-10-21T06:59:15+00:00",
+    "url": "https://github.com/home-assistant/core/commit/4fbcb79889a180d8e39434e020fafe658d19fda1"
+  },
+  {
+    "sha": "68fd5bc67e3c46f83d0870198a5752b2c20d6e62",
+    "message": "Group URL options for Telegram bot actions (#154914)",
+    "author": "hanwg",
+    "committer": "web-flow",
+    "date": "2025-10-21T06:58:51+00:00",
+    "url": "https://github.com/home-assistant/core/commit/68fd5bc67e3c46f83d0870198a5752b2c20d6e62"
+  },
+  {
+    "sha": "882d047bb5f99fb2e1f0c8f78058116bb705f69a",
+    "message": "Bump aioautomower to 2.5.0 (#154900)",
+    "author": "Thomas55555",
+    "committer": "web-flow",
+    "date": "2025-10-21T06:52:49+00:00",
+    "url": "https://github.com/home-assistant/core/commit/882d047bb5f99fb2e1f0c8f78058116bb705f69a"
+  },
+  {
+    "sha": "5c070c8f0319c203c7b8fd9ccf61c40f31447abe",
+    "message": "Add new entities to Xbox integration (#154911)",
+    "author": "tr4nt0r",
+    "committer": "web-flow",
+    "date": "2025-10-21T06:51:30+00:00",
+    "url": "https://github.com/home-assistant/core/commit/5c070c8f0319c203c7b8fd9ccf61c40f31447abe"
+  },
+  {
+    "sha": "854882d612676826984788b125e175458091d8a0",
+    "message": "Fix Jewish calendar month semantic to \"standard order\"  (#154905)",
+    "author": "aviadlevy",
+    "committer": "web-flow",
+    "date": "2025-10-21T06:50:12+00:00",
+    "url": "https://github.com/home-assistant/core/commit/854882d612676826984788b125e175458091d8a0"
+  },
+  {
+    "sha": "b078c0ee7e1c10d86a4763c684fbc2dcfe7387db",
+    "message": "Use common variables in platform tests for UptimeRobot (#154909)",
+    "author": "chemelli74",
+    "committer": "web-flow",
+    "date": "2025-10-21T06:12:09+00:00",
+    "url": "https://github.com/home-assistant/core/commit/b078c0ee7e1c10d86a4763c684fbc2dcfe7387db"
+  },
+  {
+    "sha": "080b16a33da4d189c12d932d4923a8550cae6339",
+    "message": "Cleanup code for UptimeRobot (#154892)",
+    "author": "chemelli74",
+    "committer": "web-flow",
+    "date": "2025-10-20T18:42:15+00:00",
+    "url": "https://github.com/home-assistant/core/commit/080b16a33da4d189c12d932d4923a8550cae6339"
+  },
+  {
+    "sha": "6a1cf9827cc735574da664faa97000481f1d6770",
+    "message": "Add month order attributes to Jewish calendar sensor (#154809)",
+    "author": "aviadlevy",
+    "committer": "web-flow",
+    "date": "2025-10-20T17:06:31+00:00",
+    "url": "https://github.com/home-assistant/core/commit/6a1cf9827cc735574da664faa97000481f1d6770"
+  },
+  {
+    "sha": "23e7b14eae718b75f3e406f95e5fbcc4403b510f",
+    "message": "Update RestrictedPython to 8.1 (#154870)",
+    "author": "cdce8p",
+    "committer": "web-flow",
+    "date": "2025-10-20T12:46:41+00:00",
+    "url": "https://github.com/home-assistant/core/commit/23e7b14eae718b75f3e406f95e5fbcc4403b510f"
+  },
+  {
+    "sha": "2a5cf83f50c8d57b670ce325e3326ac9faa6e707",
+    "message": "Disable parallel updates for Nintendo Parental Controls (#154866)",
+    "author": "pantherale0",
+    "committer": "web-flow",
+    "date": "2025-10-20T12:45:15+00:00",
+    "url": "https://github.com/home-assistant/core/commit/2a5cf83f50c8d57b670ce325e3326ac9faa6e707"
+  },
+  {
+    "sha": "5dcb68cdf6cc60cf3abfe8f6dddc9f6714a497a7",
+    "message": "Add device model information for Nintendo Parental Controls (#154867)",
+    "author": "pantherale0",
+    "committer": "web-flow",
+    "date": "2025-10-20T12:27:50+00:00",
+    "url": "https://github.com/home-assistant/core/commit/5dcb68cdf6cc60cf3abfe8f6dddc9f6714a497a7"
+  },
+  {
+    "sha": "fedeca107a12f2caa198298a79616b756bbb6726",
+    "message": "Bump aioamazondevices to 6.4.6 (#154865)",
+    "author": "chemelli74",
+    "committer": "web-flow",
+    "date": "2025-10-20T12:20:02+00:00",
+    "url": "https://github.com/home-assistant/core/commit/fedeca107a12f2caa198298a79616b756bbb6726"
+  },
+  {
+    "sha": "4fef19c7bc7c1f7be827f6c489ad1df232e44906",
+    "message": "Bump bring-api to v1.1.1 (#154854)",
+    "author": "tr4nt0r",
+    "committer": "web-flow",
+    "date": "2025-10-20T09:56:27+00:00",
+    "url": "https://github.com/home-assistant/core/commit/4fef19c7bc7c1f7be827f6c489ad1df232e44906"
+  },
+  {
+    "sha": "8c953b0c4efacf0ebd167e631f6c0c34842406bb",
+    "message": "Bump github/codeql-action from 4.30.8 to 4.30.9 (#154858)\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-20T07:22:32+00:00",
+    "url": "https://github.com/home-assistant/core/commit/8c953b0c4efacf0ebd167e631f6c0c34842406bb"
+  },
+  {
+    "sha": "949544874f72b112d7bca5b828f300e8c5eb9e85",
+    "message": "Bump PyCync to 0.4.2 (#154856)",
+    "author": "Kinachi249",
+    "committer": "web-flow",
+    "date": "2025-10-20T05:02:10+00:00",
+    "url": "https://github.com/home-assistant/core/commit/949544874f72b112d7bca5b828f300e8c5eb9e85"
+  },
+  {
+    "sha": "237407010a2abe70fab59eacdf0601a8ef01835f",
+    "message": "Add number platform to nintendo_parental_controls integration (#154548)",
+    "author": "pantherale0",
+    "committer": "web-flow",
+    "date": "2025-10-20T05:00:29+00:00",
+    "url": "https://github.com/home-assistant/core/commit/237407010a2abe70fab59eacdf0601a8ef01835f"
+  },
+  {
+    "sha": "64e48816c7a4fa77f61d524a3f2cc531e72b9da0",
+    "message": "Rename Xbox Live to Xbox Network in NextDNS (#154855)",
+    "author": "tr4nt0r",
+    "committer": "web-flow",
+    "date": "2025-10-20T04:55:06+00:00",
+    "url": "https://github.com/home-assistant/core/commit/64e48816c7a4fa77f61d524a3f2cc531e72b9da0"
+  },
+  {
+    "sha": "6b76b3e729a20471d7eb619837cd38944e53d217",
+    "message": "Fix typos in exception translations of Xbox integration (#154849)",
+    "author": "tr4nt0r",
+    "committer": "web-flow",
+    "date": "2025-10-19T22:09:03+00:00",
+    "url": "https://github.com/home-assistant/core/commit/6b76b3e729a20471d7eb619837cd38944e53d217"
+  },
+  {
+    "sha": "4912280193f4b19f83c1ba4d964aed7e6e3914ba",
+    "message": "Portainer add endoint sensors (#154676)\n\nCo-authored-by: Franck Nijhof <git@frenck.dev>",
+    "author": "erwindouna",
+    "committer": "web-flow",
+    "date": "2025-10-19T20:19:57+00:00",
+    "url": "https://github.com/home-assistant/core/commit/4912280193f4b19f83c1ba4d964aed7e6e3914ba"
+  },
+  {
+    "sha": "d4e72ad2cf47118ece02f6cc4acefd7fe5af9219",
+    "message": "Refactor Xbox integration setup and exception handling (#154823)",
+    "author": "tr4nt0r",
+    "committer": "web-flow",
+    "date": "2025-10-19T20:18:56+00:00",
+    "url": "https://github.com/home-assistant/core/commit/d4e72ad2cf47118ece02f6cc4acefd7fe5af9219"
+  },
+  {
+    "sha": "711526fc6c91e87a4f69f1d9e3e0a77f3a9927d6",
+    "message": "Remove brackets from decorator in Husqvarna Automower (#154042)",
+    "author": "Thomas55555",
+    "committer": "web-flow",
+    "date": "2025-10-19T20:13:20+00:00",
+    "url": "https://github.com/home-assistant/core/commit/711526fc6c91e87a4f69f1d9e3e0a77f3a9927d6"
+  },
+  {
+    "sha": "4be428fce7fa85bdad9181df6a68168320b0c9af",
+    "message": "Set Pyright level as `basic` by default for VS Code (#154495)",
+    "author": "felipecrs",
+    "committer": "web-flow",
+    "date": "2025-10-19T20:04:01+00:00",
+    "url": "https://github.com/home-assistant/core/commit/4be428fce7fa85bdad9181df6a68168320b0c9af"
+  },
+  {
+    "sha": "ea226806a0eb209489886dd2622a07e68d2e7be9",
+    "message": "Tuya Alarm-Control: Ignore low-battery warnings (#152888)\n\nCo-authored-by: epenet <6771947+epenet@users.noreply.github.com>",
+    "author": "asafhas",
+    "committer": "web-flow",
+    "date": "2025-10-19T20:01:59+00:00",
+    "url": "https://github.com/home-assistant/core/commit/ea226806a0eb209489886dd2622a07e68d2e7be9"
+  },
+  {
+    "sha": "bc77daf2ce7a1b268214a445fe3402253b36e768",
+    "message": "OpenUV: Add protection window tests (#154498)",
+    "author": "wbyoung",
+    "committer": "web-flow",
+    "date": "2025-10-19T19:57:26+00:00",
+    "url": "https://github.com/home-assistant/core/commit/bc77daf2ce7a1b268214a445fe3402253b36e768"
+  },
+  {
+    "sha": "acead56bd52f11b9b85310896b361e18eea86b41",
+    "message": "Enhance `check_config` script with JSON output and fail on warnings (#152575)",
+    "author": "BenjaminMichaelis",
+    "committer": "web-flow",
+    "date": "2025-10-19T19:55:55+00:00",
+    "url": "https://github.com/home-assistant/core/commit/acead56bd52f11b9b85310896b361e18eea86b41"
+  },
+  {
+    "sha": "fd08c55b79555da4083f8f9c90e67a27ef0b1894",
+    "message": "declaraing typing fixes handling for agents (#154833)",
+    "author": "johnmschoonover",
+    "committer": "web-flow",
+    "date": "2025-10-19T19:53:44+00:00",
+    "url": "https://github.com/home-assistant/core/commit/fd08c55b79555da4083f8f9c90e67a27ef0b1894"
+  },
+  {
+    "sha": "0c342c47504bd7caf25558148fd58a2a479025c5",
+    "message": "vesync show fan speed for smart tower fans (#154842)",
+    "author": "cdnninja",
+    "committer": "web-flow",
+    "date": "2025-10-19T19:53:16+00:00",
+    "url": "https://github.com/home-assistant/core/commit/0c342c47504bd7caf25558148fd58a2a479025c5"
+  },
+  {
+    "sha": "da6986e58c7414ed492c9345b97b9277cd7e5245",
+    "message": "Allow overriding recipients per message in XMPP (#149375)\n\nCo-authored-by: Joost Lekkerkerker <joostlek@outlook.com>",
+    "author": "gaaf",
+    "committer": "web-flow",
+    "date": "2025-10-19T19:50:46+00:00",
+    "url": "https://github.com/home-assistant/core/commit/da6986e58c7414ed492c9345b97b9277cd7e5245"
+  },
+  {
+    "sha": "2f5fbc1f0e70d98d42ff28081fdbdf3c23ce46f7",
+    "message": "Add instance ID (mDNS) conflict detection and repair flow for zeroconf integration (#151487)\n\nCo-authored-by: J. Nick Koston <nick@koston.org>",
+    "author": "jpbede",
+    "committer": "web-flow",
+    "date": "2025-10-19T19:37:10+00:00",
+    "url": "https://github.com/home-assistant/core/commit/2f5fbc1f0e70d98d42ff28081fdbdf3c23ce46f7"
+  },
+  {
+    "sha": "e79c76cd3518ba18b282565b997f9a38f0f8181f",
+    "message": "Add reconfigure flow in SolarEdge (#154189)",
+    "author": "tronikos",
+    "committer": "web-flow",
+    "date": "2025-10-19T19:33:23+00:00",
+    "url": "https://github.com/home-assistant/core/commit/e79c76cd3518ba18b282565b997f9a38f0f8181f"
+  },
+  {
+    "sha": "6edafd8965bedff33d42648bdf5083040ebeaf72",
+    "message": "Fix incorrect forward header handling (#154793)",
+    "author": "0xFaul",
+    "committer": "web-flow",
+    "date": "2025-10-19T19:26:12+00:00",
+    "url": "https://github.com/home-assistant/core/commit/6edafd8965bedff33d42648bdf5083040ebeaf72"
+  },
+  {
+    "sha": "204ff5d45f0a69567bf48a7b51a83eb7332d3a65",
+    "message": "Add valve group support (#154749)\n\nCo-authored-by: Franck Nijhof <git@frenck.dev>",
+    "author": "thecode",
+    "committer": "web-flow",
+    "date": "2025-10-19T19:01:15+00:00",
+    "url": "https://github.com/home-assistant/core/commit/204ff5d45f0a69567bf48a7b51a83eb7332d3a65"
+  },
+  {
+    "sha": "591eb945152a48be87bf4406d815855acf3554c0",
+    "message": "Moved non-translatable URL out of strings.json for plex   (#154826)",
+    "author": "AJ-SM",
+    "committer": "web-flow",
+    "date": "2025-10-19T17:49:57+00:00",
+    "url": "https://github.com/home-assistant/core/commit/591eb945152a48be87bf4406d815855acf3554c0"
+  },
+  {
+    "sha": "0f3de627c5797e8093054aca89bf8e991521a6c9",
+    "message": "Refactor sensors and binary sensors in Xbox integration (#154719)",
+    "author": "tr4nt0r",
+    "committer": "web-flow",
+    "date": "2025-10-19T17:49:36+00:00",
+    "url": "https://github.com/home-assistant/core/commit/0f3de627c5797e8093054aca89bf8e991521a6c9"
+  },
+  {
+    "sha": "b2699d8a0374dd30374dd832540f09a7b81931d7",
+    "message": "Bump aioautomower to v2.3.1 (#151795)",
+    "author": "Thomas55555",
+    "committer": "web-flow",
+    "date": "2025-10-19T17:48:42+00:00",
+    "url": "https://github.com/home-assistant/core/commit/b2699d8a0374dd30374dd832540f09a7b81931d7"
+  },
+  {
+    "sha": "769a770cf12524ff5d511cc779420aa65e775692",
+    "message": "Code quality followup to Homee stale devices (#154741)\n\nCo-authored-by: Abílio Costa <abmantis@users.noreply.github.com>",
+    "author": "Taraman17",
+    "committer": "web-flow",
+    "date": "2025-10-19T17:42:45+00:00",
+    "url": "https://github.com/home-assistant/core/commit/769a770cf12524ff5d511cc779420aa65e775692"
+  },
+  {
+    "sha": "2d96e8ac4d55f5590acac31658205ea8896a2f94",
+    "message": "Bump OpenRGB to Silver (#154690)",
+    "author": "felipecrs",
+    "committer": "web-flow",
+    "date": "2025-10-19T17:42:20+00:00",
+    "url": "https://github.com/home-assistant/core/commit/2d96e8ac4d55f5590acac31658205ea8896a2f94"
+  },
+  {
+    "sha": "354cacdcaeb5179fdd26f4d9b42c82763f4aad34",
+    "message": "Fix pterodactyl server config link (#154758)",
+    "author": "electricsteve",
+    "committer": "web-flow",
+    "date": "2025-10-19T16:18:31+00:00",
+    "url": "https://github.com/home-assistant/core/commit/354cacdcaeb5179fdd26f4d9b42c82763f4aad34"
+  },
+  {
+    "sha": "d999dd05d197f81e891843c20be8c75b9b7815f7",
+    "message": "Improve bluesound conftest function (#154828)",
+    "author": "cdce8p",
+    "committer": "web-flow",
+    "date": "2025-10-19T15:20:16+00:00",
+    "url": "https://github.com/home-assistant/core/commit/d999dd05d197f81e891843c20be8c75b9b7815f7"
+  },
+  {
+    "sha": "81572c6a84a8d16e2a25503a48659e08da0d2a5a",
+    "message": "Build aarch64 wheels on ubuntu-arm (#154819)",
+    "author": "cdce8p",
+    "committer": "web-flow",
+    "date": "2025-10-19T12:15:21+00:00",
+    "url": "https://github.com/home-assistant/core/commit/81572c6a84a8d16e2a25503a48659e08da0d2a5a"
+  },
+  {
+    "sha": "8165ac196f44af60ed4d3947a866626d468f5969",
+    "message": "Move url out of nightscout strings and change to field descriptions (#154812)\n\nCo-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>",
+    "author": "andrew-codechimp",
+    "committer": "web-flow",
+    "date": "2025-10-19T11:18:49+00:00",
+    "url": "https://github.com/home-assistant/core/commit/8165ac196f44af60ed4d3947a866626d468f5969"
+  },
+  {
+    "sha": "41c95247ec4d8c4d65cfe1e9ae487d32f098d42b",
+    "message": "Fix typo in test function name for invalid URL (#154810)\n\nCo-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>",
+    "author": "ChrisCarini",
+    "committer": "web-flow",
+    "date": "2025-10-19T11:07:59+00:00",
+    "url": "https://github.com/home-assistant/core/commit/41c95247ec4d8c4d65cfe1e9ae487d32f098d42b"
+  },
+  {
+    "sha": "2eb3360e8c5ff3efdbd74e50e6f164337158df00",
+    "message": "Bump aioesphomeapi to 42.2.0 (#154803)",
+    "author": "bdraco",
+    "committer": "web-flow",
+    "date": "2025-10-19T11:04:23+00:00",
+    "url": "https://github.com/home-assistant/core/commit/2eb3360e8c5ff3efdbd74e50e6f164337158df00"
+  },
+  {
+    "sha": "fcd07902b0119384b72422e2e99f03d906b020fd",
+    "message": "Bump opower to 0.15.8 (#154811)",
+    "author": "tronikos",
+    "committer": "web-flow",
+    "date": "2025-10-19T10:55:54+00:00",
+    "url": "https://github.com/home-assistant/core/commit/fcd07902b0119384b72422e2e99f03d906b020fd"
+  },
+  {
+    "sha": "71f94cad975ba3d24987a81a0b554468088345b8",
+    "message": "Fix Todoist test failure (#154808)",
+    "author": "thecode",
+    "committer": "web-flow",
+    "date": "2025-10-19T10:54:25+00:00",
+    "url": "https://github.com/home-assistant/core/commit/71f94cad975ba3d24987a81a0b554468088345b8"
+  },
+  {
+    "sha": "05277aa708d39ae89d5b72c67e72818ff6a3d7b7",
+    "message": "Fix Shelly enum sensors (#154814)",
+    "author": "bieniu",
+    "committer": "web-flow",
+    "date": "2025-10-19T10:51:18+00:00",
+    "url": "https://github.com/home-assistant/core/commit/05277aa708d39ae89d5b72c67e72818ff6a3d7b7"
+  },
+  {
+    "sha": "9f74471d22ab47c3d45fefd298d4d533261bc52b",
+    "message": "Rename the Shelly switch from `Start Charging` to `Charging` (#154815)",
+    "author": "bieniu",
+    "committer": "web-flow",
+    "date": "2025-10-19T10:40:33+00:00",
+    "url": "https://github.com/home-assistant/core/commit/9f74471d22ab47c3d45fefd298d4d533261bc52b"
+  },
+  {
+    "sha": "1c8487a7e73a6828b8ea1ca354e5675cb6ad6d6d",
+    "message": "Fix wrong `in game` sensor state in Xbox integration (#154799)",
+    "author": "tr4nt0r",
+    "committer": "web-flow",
+    "date": "2025-10-19T06:44:11+00:00",
+    "url": "https://github.com/home-assistant/core/commit/1c8487a7e73a6828b8ea1ca354e5675cb6ad6d6d"
+  },
+  {
+    "sha": "3c8612b6fd944a9a25b9a55b8aac9a9f4fa48368",
+    "message": "Add responses for action calls from ESPHome devices (#153233)\n\nCo-authored-by: J. Nick Koston <nick@koston.org>\nCo-authored-by: J. Nick Koston <nick@home-assistant.io>",
+    "author": "jesserockz",
+    "committer": "web-flow",
+    "date": "2025-10-19T03:57:38+00:00",
+    "url": "https://github.com/home-assistant/core/commit/3c8612b6fd944a9a25b9a55b8aac9a9f4fa48368"
+  },
+  {
+    "sha": "f28892c52662650b613f85e794ad343faaaaab8e",
+    "message": "Bump aioesphomeapi to 42.1.0 (#154796)\n\nCo-authored-by: Franck Nijhof <git@frenck.dev>",
+    "author": "bdraco",
+    "committer": "web-flow",
+    "date": "2025-10-19T03:27:19+00:00",
+    "url": "https://github.com/home-assistant/core/commit/f28892c52662650b613f85e794ad343faaaaab8e"
+  },
+  {
+    "sha": "24b7cf261c2ff0bb75b344a34cd2f75c724cfc92",
+    "message": "Streamline template tests (#154586)",
+    "author": "akx",
+    "committer": "web-flow",
+    "date": "2025-10-18T23:24:58+00:00",
+    "url": "https://github.com/home-assistant/core/commit/24b7cf261c2ff0bb75b344a34cd2f75c724cfc92"
+  },
+  {
+    "sha": "ef69e6d54be8451bcbc64877e948642b6643748e",
+    "message": "Improve entity names for powered by Shelly devices (#154592)",
+    "author": "bieniu",
+    "committer": "web-flow",
+    "date": "2025-10-18T22:57:48+00:00",
+    "url": "https://github.com/home-assistant/core/commit/ef69e6d54be8451bcbc64877e948642b6643748e"
+  },
+  {
+    "sha": "ca31a279fa1321390e0c1f8018ec5d0ca2b5af45",
+    "message": "Remove opower violation from hassfest requirements check (#154797)",
+    "author": "cdce8p",
+    "committer": "web-flow",
+    "date": "2025-10-18T22:54:06+00:00",
+    "url": "https://github.com/home-assistant/core/commit/ca31a279fa1321390e0c1f8018ec5d0ca2b5af45"
+  },
+  {
+    "sha": "e50c4c47870ccb18e1be00f4d22ac6654fee06cd",
+    "message": "Fix units for Shelly TopAC EVE01-11 sensors (#154740)",
+    "author": "bieniu",
+    "committer": "web-flow",
+    "date": "2025-10-18T22:46:57+00:00",
+    "url": "https://github.com/home-assistant/core/commit/e50c4c47870ccb18e1be00f4d22ac6654fee06cd"
+  },
+  {
+    "sha": "3ecddda8dd216046ce2478a5255f6d235576b93c",
+    "message": "Build wheels for Python 3.14 (#154794)",
+    "author": "cdce8p",
+    "committer": "web-flow",
+    "date": "2025-10-18T22:42:39+00:00",
+    "url": "https://github.com/home-assistant/core/commit/3ecddda8dd216046ce2478a5255f6d235576b93c"
+  },
+  {
+    "sha": "af77f835a5721cdfc7c5137c4fd1b6cc66877502",
+    "message": "Add beufort as valid wind speed unit in weather (#153572)",
+    "author": "gjohansson-ST",
+    "committer": "web-flow",
+    "date": "2025-10-18T22:40:41+00:00",
+    "url": "https://github.com/home-assistant/core/commit/af77f835a5721cdfc7c5137c4fd1b6cc66877502"
+  },
+  {
+    "sha": "6de2016aa30c5d88d08272f73f04ce3b837aee7a",
+    "message": "Add Demo valves with position support (#154657)",
+    "author": "thecode",
+    "committer": "web-flow",
+    "date": "2025-10-18T21:54:02+00:00",
+    "url": "https://github.com/home-assistant/core/commit/6de2016aa30c5d88d08272f73f04ce3b837aee7a"
+  },
+  {
+    "sha": "f1e72c16166857c086d6e015e7aeb85d61baa6e8",
+    "message": "Add streaming to Elevenlabs TTS (#154663)",
+    "author": "ehendrix23",
+    "committer": "web-flow",
+    "date": "2025-10-18T21:50:01+00:00",
+    "url": "https://github.com/home-assistant/core/commit/f1e72c16166857c086d6e015e7aeb85d61baa6e8"
+  },
+  {
+    "sha": "7af3eb638b40efdf404372cdb6f9bdbbe98998d7",
+    "message": "[esphome] Implement feature_flags for `climate` (#153507)\n\nCo-authored-by: J. Nick Koston <nick@koston.org>",
+    "author": "kbx81",
+    "committer": "web-flow",
+    "date": "2025-10-18T21:47:11+00:00",
+    "url": "https://github.com/home-assistant/core/commit/7af3eb638b40efdf404372cdb6f9bdbbe98998d7"
+  },
+  {
+    "sha": "363e5f088c9d89259be9d557cc5807246d4e37d7",
+    "message": "Improve error message for unsupported hardware in Overkiz (#154314)",
+    "author": "iMicknl",
+    "committer": "web-flow",
+    "date": "2025-10-18T21:43:49+00:00",
+    "url": "https://github.com/home-assistant/core/commit/363e5f088c9d89259be9d557cc5807246d4e37d7"
+  },
+  {
+    "sha": "5b1e3ef574f8febe22d10d5489a50de8e0706e7a",
+    "message": "Set xuid as unique_id and gamertag as title in Xbox config flow (#154693)",
+    "author": "tr4nt0r",
+    "committer": "web-flow",
+    "date": "2025-10-18T21:25:44+00:00",
+    "url": "https://github.com/home-assistant/core/commit/5b1e3ef574f8febe22d10d5489a50de8e0706e7a"
+  },
+  {
+    "sha": "d60732373100fd8100fcaac5f9a86de560429449",
+    "message": "Add support for tracking stats of party members in Habitica integration (#151885)",
+    "author": "tr4nt0r",
+    "committer": "web-flow",
+    "date": "2025-10-18T21:24:34+00:00",
+    "url": "https://github.com/home-assistant/core/commit/d60732373100fd8100fcaac5f9a86de560429449"
+  },
+  {
+    "sha": "31f595a3f845821c2cb16a7fbf2061281d189b4c",
+    "message": "Set integration_type to service in Sleep as Android (#154765)",
+    "author": "tr4nt0r",
+    "committer": "web-flow",
+    "date": "2025-10-18T21:11:07+00:00",
+    "url": "https://github.com/home-assistant/core/commit/31f595a3f845821c2cb16a7fbf2061281d189b4c"
+  },
+  {
+    "sha": "9a27805349272c1cd7fef9d675bfbb4f01d465a9",
+    "message": "Correctly calculate average color for light groups in HS Color Mode (#154678)",
+    "author": "ogruendel",
+    "committer": "web-flow",
+    "date": "2025-10-18T21:04:00+00:00",
+    "url": "https://github.com/home-assistant/core/commit/9a27805349272c1cd7fef9d675bfbb4f01d465a9"
+  },
+  {
+    "sha": "477cdbb711774798995a93a639ffae71c58c3b37",
+    "message": "Use yaml anchors in ci workflow (2) (#154680)",
+    "author": "cdce8p",
+    "committer": "web-flow",
+    "date": "2025-10-18T20:45:43+00:00",
+    "url": "https://github.com/home-assistant/core/commit/477cdbb711774798995a93a639ffae71c58c3b37"
+  },
+  {
+    "sha": "62b39fdd109e23c2dbc8e314d7d2c4238aaaf040",
+    "message": "Remove unused repair string and update quality scale in Habitica integration (#154775)",
+    "author": "tr4nt0r",
+    "committer": "web-flow",
+    "date": "2025-10-18T19:32:54+00:00",
+    "url": "https://github.com/home-assistant/core/commit/62b39fdd109e23c2dbc8e314d7d2c4238aaaf040"
+  },
+  {
+    "sha": "f806cc8b4bd2cff675f79d11568bbf4003273322",
+    "message": "Move translatable URL out of strings.json for airnow integration (#154557)\n\nCo-authored-by: jbouwh <jan@jbsoft.nl>",
+    "author": "akanksha106-code",
+    "committer": "web-flow",
+    "date": "2025-10-18T18:58:29+00:00",
+    "url": "https://github.com/home-assistant/core/commit/f806cc8b4bd2cff675f79d11568bbf4003273322"
+  },
+  {
+    "sha": "b6108001e41ae0f059adfa76411562bfedb0e110",
+    "message": "Move URLs out of strings.json for auth (#154769)",
+    "author": "jbouwh",
+    "committer": "web-flow",
+    "date": "2025-10-18T18:54:54+00:00",
+    "url": "https://github.com/home-assistant/core/commit/b6108001e41ae0f059adfa76411562bfedb0e110"
+  },
+  {
+    "sha": "56f33a8a5f09156aef32c74621d5c942d455e39c",
+    "message": "Set integration_type to service in ntfy integration (#154767)",
+    "author": "tr4nt0r",
+    "committer": "web-flow",
+    "date": "2025-10-18T18:53:11+00:00",
+    "url": "https://github.com/home-assistant/core/commit/56f33a8a5f09156aef32c74621d5c942d455e39c"
+  },
+  {
+    "sha": "1e91ad6e230efaabaef3839711a6c31348700702",
+    "message": "Make sure user flow replace ignored in gardena_blueooth (#154778)",
+    "author": "elupus",
+    "committer": "web-flow",
+    "date": "2025-10-18T18:49:26+00:00",
+    "url": "https://github.com/home-assistant/core/commit/1e91ad6e230efaabaef3839711a6c31348700702"
+  },
+  {
+    "sha": "9032de4b263a8baf2070e8297c421509c570f092",
+    "message": "Make sure user flow replace ignored in togrill (#154780)",
+    "author": "elupus",
+    "committer": "web-flow",
+    "date": "2025-10-18T18:47:39+00:00",
+    "url": "https://github.com/home-assistant/core/commit/9032de4b263a8baf2070e8297c421509c570f092"
+  },
+  {
+    "sha": "553fcb515606a40cb42a7ef10aed7d431a43bb7e",
+    "message": "Move url out of FreedomPro strings.json (#154786)",
+    "author": "andrew-codechimp",
+    "committer": "web-flow",
+    "date": "2025-10-18T18:46:58+00:00",
+    "url": "https://github.com/home-assistant/core/commit/553fcb515606a40cb42a7ef10aed7d431a43bb7e"
+  },
+  {
+    "sha": "378295e1cc2cdcab02d8e4f4b295e8283ff71bd7",
+    "message": "Move url out of Flume strings.json (#154787)",
+    "author": "andrew-codechimp",
+    "committer": "web-flow",
+    "date": "2025-10-18T18:46:10+00:00",
+    "url": "https://github.com/home-assistant/core/commit/378295e1cc2cdcab02d8e4f4b295e8283ff71bd7"
+  },
+  {
+    "sha": "ff95c6235f9e62662f71673c09ef0f1151b0aa2b",
+    "message": "Move URLs out of strings.json for androidtv_remote (#154739)\n\nCo-authored-by: tronikos <tronikos@users.noreply.github.com>",
+    "author": "jbouwh",
+    "committer": "web-flow",
+    "date": "2025-10-18T18:38:45+00:00",
+    "url": "https://github.com/home-assistant/core/commit/ff95c6235f9e62662f71673c09ef0f1151b0aa2b"
+  },
+  {
+    "sha": "d398a13899ab9d8813445765c92767534991861c",
+    "message": "Set integration_type to service in Habitica (#154763)",
+    "author": "tr4nt0r",
+    "committer": "web-flow",
+    "date": "2025-10-18T18:38:27+00:00",
+    "url": "https://github.com/home-assistant/core/commit/d398a13899ab9d8813445765c92767534991861c"
+  },
+  {
+    "sha": "10b300e57360264e7ed87f09504b40ec2a78a86f",
+    "message": "Set integration_type to service in Uptime Kuma integration (#154764)",
+    "author": "tr4nt0r",
+    "committer": "web-flow",
+    "date": "2025-10-18T18:20:59+00:00",
+    "url": "https://github.com/home-assistant/core/commit/10b300e57360264e7ed87f09504b40ec2a78a86f"
+  },
+  {
+    "sha": "e95c0ef3a8bc437fc9fe7c42f325c3801368c91b",
+    "message": "Move translatable URL out of strings.json for compit (#154771)",
+    "author": "jbouwh",
+    "committer": "web-flow",
+    "date": "2025-10-18T17:54:27+00:00",
+    "url": "https://github.com/home-assistant/core/commit/e95c0ef3a8bc437fc9fe7c42f325c3801368c91b"
+  },
+  {
+    "sha": "3b09adb360de66b9a2aeb6c37590c875b0cd9302",
+    "message": "Remove workaround in togrill to trigger coordinator (#154784)",
+    "author": "elupus",
+    "committer": "web-flow",
+    "date": "2025-10-18T17:41:02+00:00",
+    "url": "https://github.com/home-assistant/core/commit/3b09adb360de66b9a2aeb6c37590c875b0cd9302"
+  },
+  {
+    "sha": "d2380608e12859c341c85ebb92bf3f9dfd184a8f",
+    "message": "Move url out of rachio strings.json (#154781)",
+    "author": "andrew-codechimp",
+    "committer": "web-flow",
+    "date": "2025-10-18T17:30:48+00:00",
+    "url": "https://github.com/home-assistant/core/commit/d2380608e12859c341c85ebb92bf3f9dfd184a8f"
+  },
+  {
+    "sha": "37188a08321954a41468105546f171b85b3fdc6f",
+    "message": "Move url out of motionblinds strings.json (#154777)",
+    "author": "andrew-codechimp",
+    "committer": "web-flow",
+    "date": "2025-10-18T17:29:47+00:00",
+    "url": "https://github.com/home-assistant/core/commit/37188a08321954a41468105546f171b85b3fdc6f"
+  },
+  {
+    "sha": "3134fd75e85e3b313eb144d899b5e32249c055f1",
+    "message": "Move url out of sensorpush_cloud strings.json (#154768)",
+    "author": "andrew-codechimp",
+    "committer": "web-flow",
+    "date": "2025-10-18T17:28:27+00:00",
+    "url": "https://github.com/home-assistant/core/commit/3134fd75e85e3b313eb144d899b5e32249c055f1"
+  },
+  {
+    "sha": "861f4a05786d3c129aaff3ff1ce4e869c5006455",
+    "message": "Move url out of orsoenergy strings.json (#154776)",
+    "author": "andrew-codechimp",
+    "committer": "web-flow",
+    "date": "2025-10-18T17:26:32+00:00",
+    "url": "https://github.com/home-assistant/core/commit/861f4a05786d3c129aaff3ff1ce4e869c5006455"
+  },
+  {
+    "sha": "a82c512472ac4a4f59e3cef2a2766d71a78ac11c",
+    "message": "Move url out of starline strings.json (#154773)",
+    "author": "andrew-codechimp",
+    "committer": "web-flow",
+    "date": "2025-10-18T17:25:07+00:00",
+    "url": "https://github.com/home-assistant/core/commit/a82c512472ac4a4f59e3cef2a2766d71a78ac11c"
+  },
+  {
+    "sha": "10392d9719607b7f4f8df24660f1ccaacbe58e88",
+    "message": "Move URL out of Tomorrow.io strings.json (#154759)",
+    "author": "andrew-codechimp",
+    "committer": "web-flow",
+    "date": "2025-10-18T16:54:11+00:00",
+    "url": "https://github.com/home-assistant/core/commit/10392d9719607b7f4f8df24660f1ccaacbe58e88"
+  },
+  {
+    "sha": "b7acc6615332233782e5cf2b8efe6ee5c6376232",
+    "message": "Move url out of simplisafe strings (#154762)",
+    "author": "andrew-codechimp",
+    "committer": "web-flow",
+    "date": "2025-10-18T16:51:01+00:00",
+    "url": "https://github.com/home-assistant/core/commit/b7acc6615332233782e5cf2b8efe6ee5c6376232"
+  },
+  {
+    "sha": "6249cabcba686b1ea3f0e1dfeb5c566805eddb2d",
+    "message": "Firefly III add diagnostics (#154743)\n\nCo-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>",
+    "author": "erwindouna",
+    "committer": "web-flow",
+    "date": "2025-10-18T16:02:50+00:00",
+    "url": "https://github.com/home-assistant/core/commit/6249cabcba686b1ea3f0e1dfeb5c566805eddb2d"
+  },
+  {
+    "sha": "84f2fd106dc9fbb1aa38715a65a095ac600a1c6a",
+    "message": "Move URL out of TheThingsNetwork strings.json (#154760)",
+    "author": "andrew-codechimp",
+    "committer": "web-flow",
+    "date": "2025-10-18T15:13:53+00:00",
+    "url": "https://github.com/home-assistant/core/commit/84f2fd106dc9fbb1aa38715a65a095ac600a1c6a"
+  },
+  {
+    "sha": "45cc68d3e46cc31693ef0969483732ac9b1abb99",
+    "message": "Set myuplink integration_type explicitly (#154742)",
+    "author": "astrandb",
+    "committer": "web-flow",
+    "date": "2025-10-18T14:22:17+00:00",
+    "url": "https://github.com/home-assistant/core/commit/45cc68d3e46cc31693ef0969483732ac9b1abb99"
+  },
+  {
+    "sha": "7fd75c7742fc35465bfaef4a30bac13d5590c422",
+    "message": "Fix bug where Roborock loading map in cleaning causes a crash (#153011)",
+    "author": "Lash-L",
+    "committer": "web-flow",
+    "date": "2025-10-18T14:08:56+00:00",
+    "url": "https://github.com/home-assistant/core/commit/7fd75c7742fc35465bfaef4a30bac13d5590c422"
+  },
+  {
+    "sha": "9522b110427d34ac484a98897483ab415d5647d4",
+    "message": "Portainer bump 1.0.4 (#154736)",
+    "author": "erwindouna",
+    "committer": "web-flow",
+    "date": "2025-10-18T09:26:43+00:00",
+    "url": "https://github.com/home-assistant/core/commit/9522b110427d34ac484a98897483ab415d5647d4"
+  },
+  {
+    "sha": "c874c4ac7300a6577ea2f5ff98ff74e64ea234a7",
+    "message": "Improve KNX config-UI group address labels and descriptions (#154716)",
+    "author": "farmio",
+    "committer": "web-flow",
+    "date": "2025-10-18T08:08:26+00:00",
+    "url": "https://github.com/home-assistant/core/commit/c874c4ac7300a6577ea2f5ff98ff74e64ea234a7"
+  },
+  {
+    "sha": "907ef8fa15ea243e62038def27ec843645653bfe",
+    "message": "Set integration type for feedreader (#154712)",
+    "author": "mib1185",
+    "committer": "web-flow",
+    "date": "2025-10-18T07:59:53+00:00",
+    "url": "https://github.com/home-assistant/core/commit/907ef8fa15ea243e62038def27ec843645653bfe"
+  },
+  {
+    "sha": "bc93153c40cabd4dd59cb3679725b42e6f1d205d",
+    "message": "Set integration type for FRITZ!Tools (#154711)",
+    "author": "mib1185",
+    "committer": "web-flow",
+    "date": "2025-10-18T07:59:27+00:00",
+    "url": "https://github.com/home-assistant/core/commit/bc93153c40cabd4dd59cb3679725b42e6f1d205d"
+  },
+  {
+    "sha": "69648296998e376cd538cb4988a94eda79a6961d",
+    "message": "Add the `dial` action to the FRITZ!Box Tools integration (#151095)\n\nCo-authored-by: Norbert Rittel <norbert@rittel.de>\nCo-authored-by: Michael <35783820+mib1185@users.noreply.github.com>",
+    "author": "Abestanis",
+    "committer": "web-flow",
+    "date": "2025-10-18T07:53:54+00:00",
+    "url": "https://github.com/home-assistant/core/commit/69648296998e376cd538cb4988a94eda79a6961d"
+  },
+  {
+    "sha": "62e59608b0173254b752ba7036dc1b81a264fabf",
+    "message": "Bump Adax-local to 0.2.0 (#154720)",
+    "author": "steinmn",
+    "committer": "web-flow",
+    "date": "2025-10-18T07:41:39+00:00",
+    "url": "https://github.com/home-assistant/core/commit/62e59608b0173254b752ba7036dc1b81a264fabf"
+  },
+  {
+    "sha": "9507b3f3aa973e444a48b57aa0a6e46b2d29f013",
+    "message": "Allow to remove OpenRGB devices that are disconnected (#154730)",
+    "author": "felipecrs",
+    "committer": "web-flow",
+    "date": "2025-10-18T07:30:53+00:00",
+    "url": "https://github.com/home-assistant/core/commit/9507b3f3aa973e444a48b57aa0a6e46b2d29f013"
+  },
+  {
+    "sha": "1d187abe100cae2e1e9c08f7c9d500d582322519",
+    "message": "Handle location scope in Tesla Fleet vehicle coordinator (#154731)",
+    "author": "Bre77",
+    "committer": "web-flow",
+    "date": "2025-10-18T07:28:14+00:00",
+    "url": "https://github.com/home-assistant/core/commit/1d187abe100cae2e1e9c08f7c9d500d582322519"
+  },
+  {
+    "sha": "0464cb8929d9076d0bcee7baff282e6595c4108f",
+    "message": "Add Matter fixture for Six buttons Haijai Switch from DK-AI (#154734)",
+    "author": "lboue",
+    "committer": "web-flow",
+    "date": "2025-10-18T07:12:06+00:00",
+    "url": "https://github.com/home-assistant/core/commit/0464cb8929d9076d0bcee7baff282e6595c4108f"
+  },
+  {
+    "sha": "f410d94f80cf90e2f3edb2f78b5ecf89f4e72866",
+    "message": "ESPHome to subscribe Z-Wave Proxy HOME ID changes (#154696)\n\nCo-authored-by: J. Nick Koston <nick@home-assistant.io>\nCo-authored-by: J. Nick Koston <nick@koston.org>\nCo-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>",
+    "author": "balloob",
+    "committer": "web-flow",
+    "date": "2025-10-18T06:46:43+00:00",
+    "url": "https://github.com/home-assistant/core/commit/f410d94f80cf90e2f3edb2f78b5ecf89f4e72866"
+  },
+  {
+    "sha": "dee3c112036b23ee0afa858379d2bbee9b9e3cfc",
+    "message": "Bump aiohttp to 3.13.1 (#154723)",
+    "author": "bdraco",
+    "committer": "web-flow",
+    "date": "2025-10-18T05:28:57+00:00",
+    "url": "https://github.com/home-assistant/core/commit/dee3c112036b23ee0afa858379d2bbee9b9e3cfc"
+  },
+  {
+    "sha": "06e4b0a798cd44e8d67e00ad03ececf9ed632090",
+    "message": "Bump pyprobeplus to 1.1.1 (#154523)",
+    "author": "pantherale0",
+    "committer": "web-flow",
+    "date": "2025-10-18T04:45:02+00:00",
+    "url": "https://github.com/home-assistant/core/commit/06e4b0a798cd44e8d67e00ad03ececf9ed632090"
+  },
+  {
+    "sha": "2fd55a49cbe0f30ea6de9ea4787e23bbfb909805",
+    "message": "Update whirlpool-sixth-sense to 1.0.2 (#154704)",
+    "author": "vasililiev",
+    "committer": "web-flow",
+    "date": "2025-10-17T23:45:34+00:00",
+    "url": "https://github.com/home-assistant/core/commit/2fd55a49cbe0f30ea6de9ea4787e23bbfb909805"
+  },
+  {
+    "sha": "80d7224dcf5c9e7d9af167a345a87f72ee7e390f",
+    "message": "Set integration type for Synology DSM (#154714)",
+    "author": "mib1185",
+    "committer": "web-flow",
+    "date": "2025-10-17T21:41:01+00:00",
+    "url": "https://github.com/home-assistant/core/commit/80d7224dcf5c9e7d9af167a345a87f72ee7e390f"
+  },
+  {
+    "sha": "9d03b1b9b4d90e6c4e6c003a212a80813bc0f5be",
+    "message": "Set integration type for immich (#154710)",
+    "author": "mib1185",
+    "committer": "web-flow",
+    "date": "2025-10-17T21:25:10+00:00",
+    "url": "https://github.com/home-assistant/core/commit/9d03b1b9b4d90e6c4e6c003a212a80813bc0f5be"
+  },
+  {
+    "sha": "cecdf553f3ddf597ac5c678bfb087da830b8b00a",
+    "message": "Set integration type for nextcloud (#154709)",
+    "author": "mib1185",
+    "committer": "web-flow",
+    "date": "2025-10-17T21:24:52+00:00",
+    "url": "https://github.com/home-assistant/core/commit/cecdf553f3ddf597ac5c678bfb087da830b8b00a"
+  },
+  {
+    "sha": "54e6fbc042cc08e30dceadb4079cbf0ba915f5b3",
+    "message": "Set integration type for ecovacs (#154713)",
+    "author": "mib1185",
+    "committer": "web-flow",
+    "date": "2025-10-17T21:24:04+00:00",
+    "url": "https://github.com/home-assistant/core/commit/54e6fbc042cc08e30dceadb4079cbf0ba915f5b3"
+  },
+  {
+    "sha": "9c098d34710368abb70c9ac3a02ccc9c9acc1779",
+    "message": "Set integration type for tankerkoenig (#154715)",
+    "author": "mib1185",
+    "committer": "web-flow",
+    "date": "2025-10-17T21:23:33+00:00",
+    "url": "https://github.com/home-assistant/core/commit/9c098d34710368abb70c9ac3a02ccc9c9acc1779"
+  },
+  {
+    "sha": "394575e4f7358dd821f968d5c2ce8b6bb6ca4d4e",
+    "message": "Fix test cases in ViCare integration (#154687)",
+    "author": "CFenner",
+    "committer": "web-flow",
+    "date": "2025-10-17T18:34:00+00:00",
+    "url": "https://github.com/home-assistant/core/commit/394575e4f7358dd821f968d5c2ce8b6bb6ca4d4e"
+  },
+  {
+    "sha": "effc33d0d2fa96debd275729d02f68fd09408dea",
+    "message": "Add snapshot tests for binary_sensor platform of Xbox integration (#154694)",
+    "author": "tr4nt0r",
+    "committer": "web-flow",
+    "date": "2025-10-17T18:32:24+00:00",
+    "url": "https://github.com/home-assistant/core/commit/effc33d0d2fa96debd275729d02f68fd09408dea"
+  },
+  {
+    "sha": "7af4c337c629d69f44864f5e8dcd2c053aa9cb50",
+    "message": "Bump uiprotect to version 7.23.0 (#154692)",
+    "author": "RaHehl",
+    "committer": "web-flow",
+    "date": "2025-10-17T18:31:25+00:00",
+    "url": "https://github.com/home-assistant/core/commit/7af4c337c629d69f44864f5e8dcd2c053aa9cb50"
+  },
+  {
+    "sha": "4f222d7adf62dca6f04f02e60d45ae49a5671145",
+    "message": "Add Matter SwitchBot K11+ fixture (#154691)",
+    "author": "lboue",
+    "committer": "web-flow",
+    "date": "2025-10-17T18:03:31+00:00",
+    "url": "https://github.com/home-assistant/core/commit/4f222d7adf62dca6f04f02e60d45ae49a5671145"
+  },
+  {
+    "sha": "00f16812e4507161f664792451e6928fdbbf882a",
+    "message": "Add Matter fixture for Silabs light switch (#154701)",
+    "author": "lboue",
+    "committer": "web-flow",
+    "date": "2025-10-17T18:02:19+00:00",
+    "url": "https://github.com/home-assistant/core/commit/00f16812e4507161f664792451e6928fdbbf882a"
+  },
+  {
+    "sha": "0efaf7efe8b71834d2ab0ad98dc9cb30ccb425df",
+    "message": "OpenUV: Fix update by skipping when protection window is null (#154487)",
+    "author": "wbyoung",
+    "committer": "web-flow",
+    "date": "2025-10-17T16:26:27+00:00",
+    "url": "https://github.com/home-assistant/core/commit/0efaf7efe8b71834d2ab0ad98dc9cb30ccb425df"
+  },
+  {
+    "sha": "55643f0632fe607a491bec7f3789efdc453ebd0c",
+    "message": "Remove async_setup/async_setup_entry/async_unload_entry from __all__ (#154674)",
+    "author": "epenet",
+    "committer": "web-flow",
+    "date": "2025-10-17T14:37:16+00:00",
+    "url": "https://github.com/home-assistant/core/commit/55643f0632fe607a491bec7f3789efdc453ebd0c"
+  },
+  {
+    "sha": "36f4723f6e27bf769cad726434544b8178d1446c",
+    "message": "Component asuswrt: Improve get_bridge parameters typing in asuswrt (#154540)",
+    "author": "kennedyshead",
+    "committer": "web-flow",
+    "date": "2025-10-17T14:00:56+00:00",
+    "url": "https://github.com/home-assistant/core/commit/36f4723f6e27bf769cad726434544b8178d1446c"
+  },
+  {
+    "sha": "03bc6989363ddad62d0354119c39db4f85d3af53",
+    "message": "husqvarna_automower_ble: Log errors if the mower isn't pairable (#151768)\n\nSigned-off-by: Alistair Francis <alistair@alistair23.me>",
+    "author": "alistair23",
+    "committer": "web-flow",
+    "date": "2025-10-17T13:49:53+00:00",
+    "url": "https://github.com/home-assistant/core/commit/03bc6989363ddad62d0354119c39db4f85d3af53"
+  },
+  {
+    "sha": "0c1dc73422b9f9d90b2ff0872bca67d7c98d4404",
+    "message": "Add snapshot tests of sensor platform to Xbox integration (#154684)",
+    "author": "tr4nt0r",
+    "committer": "web-flow",
+    "date": "2025-10-17T13:46:51+00:00",
+    "url": "https://github.com/home-assistant/core/commit/0c1dc73422b9f9d90b2ff0872bca67d7c98d4404"
+  },
+  {
+    "sha": "c31537081b47ad5096273ea80c75559bed19e1e6",
+    "message": "Move translatable URLs out of strings.json for tautulli (#154681)",
+    "author": "sonianuj287",
+    "committer": "web-flow",
+    "date": "2025-10-17T13:35:05+00:00",
+    "url": "https://github.com/home-assistant/core/commit/c31537081b47ad5096273ea80c75559bed19e1e6"
+  },
+  {
+    "sha": "d13067abb3768bdb68b9566fb8717ba497154327",
+    "message": "Remove rest from _IGNORE_ROOT_IMPORT in pylint plugin (#154662)",
+    "author": "epenet",
+    "committer": "web-flow",
+    "date": "2025-10-17T13:21:53+00:00",
+    "url": "https://github.com/home-assistant/core/commit/d13067abb3768bdb68b9566fb8717ba497154327"
+  },
+  {
+    "sha": "64da32b5f9ba5c86026339f71790a33084ea7639",
+    "message": "Revert \"Adding __all__ export to device_tracker\" (#154675)",
+    "author": "epenet",
+    "committer": "web-flow",
+    "date": "2025-10-17T13:20:18+00:00",
+    "url": "https://github.com/home-assistant/core/commit/64da32b5f9ba5c86026339f71790a33084ea7639"
+  },
+  {
+    "sha": "3990fc6ab2b50ae44bdcbf062e3270265f966256",
+    "message": "LLM: skip local handling of search media query (#154496)",
+    "author": "balloob",
+    "committer": "web-flow",
+    "date": "2025-10-17T13:18:47+00:00",
+    "url": "https://github.com/home-assistant/core/commit/3990fc6ab2b50ae44bdcbf062e3270265f966256"
+  },
+  {
+    "sha": "e4071bd305f14e47abd158d1c1d6d3f47c0bd028",
+    "message": "Bump automower-ble to 0.2.8 (#154683)\n\nSigned-off-by: Alistair Francis <alistair@alistair23.me>",
+    "author": "alistair23",
+    "committer": "web-flow",
+    "date": "2025-10-17T13:08:11+00:00",
+    "url": "https://github.com/home-assistant/core/commit/e4071bd305f14e47abd158d1c1d6d3f47c0bd028"
+  },
+  {
+    "sha": "8dda26c227c081a993dffc828e702795928b255b",
+    "message": "Component asuswrt: Type hint for aioasuswrt returns (#154594)",
+    "author": "kennedyshead",
+    "committer": "web-flow",
+    "date": "2025-10-17T13:04:36+00:00",
+    "url": "https://github.com/home-assistant/core/commit/8dda26c227c081a993dffc828e702795928b255b"
+  },
+  {
+    "sha": "b182d5ce8708e0af452cf495ff091de229f5f5cd",
+    "message": "Add additional unit tests for Growatt Server integration (#154644)",
+    "author": "johanzander",
+    "committer": "web-flow",
+    "date": "2025-10-17T12:22:16+00:00",
+    "url": "https://github.com/home-assistant/core/commit/b182d5ce8708e0af452cf495ff091de229f5f5cd"
+  },
+  {
+    "sha": "175365bdea32b91041d79aee609fdc4efdaf650b",
+    "message": "Add integration_type to Husqvarna Automower (#154642)",
+    "author": "Thomas55555",
+    "committer": "web-flow",
+    "date": "2025-10-17T12:18:32+00:00",
+    "url": "https://github.com/home-assistant/core/commit/175365bdea32b91041d79aee609fdc4efdaf650b"
+  },
+  {
+    "sha": "cbe52cbfcaef7b4831dc7350aab7957ff15825b3",
+    "message": "Bump plugwise to v1.8.1 (#154679)",
+    "author": "bouwew",
+    "committer": "web-flow",
+    "date": "2025-10-17T12:13:35+00:00",
+    "url": "https://github.com/home-assistant/core/commit/cbe52cbfcaef7b4831dc7350aab7957ff15825b3"
+  },
+  {
+    "sha": "9251dde2c6e11145990f149847e9dde83243d2d4",
+    "message": "Add OpenRGB reconfiguration flow (#154478)",
+    "author": "felipecrs",
+    "committer": "web-flow",
+    "date": "2025-10-17T10:27:11+00:00",
+    "url": "https://github.com/home-assistant/core/commit/9251dde2c6e11145990f149847e9dde83243d2d4"
+  },
+  {
+    "sha": "24d77cc4530cabfc8692456958aa6f8c4b08f7ea",
+    "message": "Bump aiomealie to 1.0.1 (#154672)",
+    "author": "andrew-codechimp",
+    "committer": "web-flow",
+    "date": "2025-10-17T09:23:55+00:00",
+    "url": "https://github.com/home-assistant/core/commit/24d77cc4530cabfc8692456958aa6f8c4b08f7ea"
+  },
+  {
+    "sha": "a1f98abe49f46534720421beeaae795086806f80",
+    "message": "Add CODEOWNERS entry for Growatt Server integration (#154647)",
+    "author": "johanzander",
+    "committer": "web-flow",
+    "date": "2025-10-17T08:20:11+00:00",
+    "url": "https://github.com/home-assistant/core/commit/a1f98abe49f46534720421beeaae795086806f80"
+  },
+  {
+    "sha": "d25dde1d110dbd330e41f902eecdd3ff82af1040",
+    "message": "Bump pyvesync version to 3.1.2 (#154650)\n\nCo-authored-by: Franck Nijhof <git@frenck.dev>",
+    "author": "cdnninja",
+    "committer": "web-flow",
+    "date": "2025-10-17T08:19:48+00:00",
+    "url": "https://github.com/home-assistant/core/commit/d25dde1d110dbd330e41f902eecdd3ff82af1040"
+  },
+  {
+    "sha": "8ec483b38b0826b3e95385ce9e117a546d35b25b",
+    "message": "Fix Telegram bot bug where message is sent to wrong recipient (#154658)",
+    "author": "hanwg",
+    "committer": "web-flow",
+    "date": "2025-10-17T08:15:41+00:00",
+    "url": "https://github.com/home-assistant/core/commit/8ec483b38b0826b3e95385ce9e117a546d35b25b"
+  },
+  {
+    "sha": "bf14caca69c0c929b664793c16cf9b154b76430d",
+    "message": "Fix behavior spelling for public facing strings (#154665)",
+    "author": "epenet",
+    "committer": "web-flow",
+    "date": "2025-10-17T08:07:05+00:00",
+    "url": "https://github.com/home-assistant/core/commit/bf14caca69c0c929b664793c16cf9b154b76430d"
+  },
+  {
+    "sha": "e5fb6b2fb2cb957745aae8aa4547f419bcafaa6d",
+    "message": "Remove duplicated Matter powersource cluster from Mock device fixture files (#154668)",
+    "author": "lboue",
+    "committer": "web-flow",
+    "date": "2025-10-17T08:06:01+00:00",
+    "url": "https://github.com/home-assistant/core/commit/e5fb6b2fb2cb957745aae8aa4547f419bcafaa6d"
+  },
+  {
+    "sha": "7dfeb3a3f6d7672bffcce49de684e61d04119a46",
+    "message": "Improve metoffice typing (#154670)",
+    "author": "epenet",
+    "committer": "web-flow",
+    "date": "2025-10-17T08:05:27+00:00",
+    "url": "https://github.com/home-assistant/core/commit/7dfeb3a3f6d7672bffcce49de684e61d04119a46"
+  },
+  {
+    "sha": "9d3b1562c458c5064ba9c5530453a4e67a5f6495",
+    "message": "Remove more components from _IGNORE_ROOT_IMPORT in pylint plugin (#154667)",
+    "author": "epenet",
+    "committer": "web-flow",
+    "date": "2025-10-17T07:46:53+00:00",
+    "url": "https://github.com/home-assistant/core/commit/9d3b1562c458c5064ba9c5530453a4e67a5f6495"
+  },
+  {
+    "sha": "e14407f06608028f0fc71603134f4df011570d58",
+    "message": "Remove HomeAssistantRemoteScanner from __all__ in bluetooth (#154669)",
+    "author": "epenet",
+    "committer": "web-flow",
+    "date": "2025-10-17T07:31:30+00:00",
+    "url": "https://github.com/home-assistant/core/commit/e14407f06608028f0fc71603134f4df011570d58"
+  },
+  {
+    "sha": "67872e37469fbe838cc812d483287429b9d3babe",
+    "message": "Adjust onewire strings (#154664)",
+    "author": "epenet",
+    "committer": "web-flow",
+    "date": "2025-10-17T07:28:37+00:00",
+    "url": "https://github.com/home-assistant/core/commit/67872e37469fbe838cc812d483287429b9d3babe"
+  },
+  {
+    "sha": "06bd1a2003dba39ed8297397ba57be5dc4197085",
+    "message": "Migrate Xbox to runtime_data (#154652)",
+    "author": "tr4nt0r",
+    "committer": "web-flow",
+    "date": "2025-10-17T07:25:49+00:00",
+    "url": "https://github.com/home-assistant/core/commit/06bd1a2003dba39ed8297397ba57be5dc4197085"
+  },
+  {
+    "sha": "37ea360304d992cc8e963219af95004c4c10bcab",
+    "message": "Bump sigstore/cosign-installer from 3.10.0 to 4.0.0 (#154661)\n\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-17T07:15:41+00:00",
+    "url": "https://github.com/home-assistant/core/commit/37ea360304d992cc8e963219af95004c4c10bcab"
+  },
+  {
+    "sha": "25ce57424c072177f5eefce26f31c38c42c29fe9",
+    "message": "Remove more components from _IGNORE_ROOT_IMPORT in pylint plugin (#154660)",
+    "author": "epenet",
+    "committer": "web-flow",
+    "date": "2025-10-17T06:35:18+00:00",
+    "url": "https://github.com/home-assistant/core/commit/25ce57424c072177f5eefce26f31c38c42c29fe9"
+  },
+  {
+    "sha": "3d46ab549db47248d1deff0224823f063f90e6d0",
+    "message": "Add serial number to IPP (#154648)",
+    "author": "Thomas55555",
+    "committer": "web-flow",
+    "date": "2025-10-16T22:58:57+00:00",
+    "url": "https://github.com/home-assistant/core/commit/3d46ab549db47248d1deff0224823f063f90e6d0"
+  },
+  {
+    "sha": "567cc9f84271d883a81e35fa3861fa04e657f961",
+    "message": "Bump colorlog to 6.10.1 (#154643)",
+    "author": "Thomas55555",
+    "committer": "web-flow",
+    "date": "2025-10-16T22:57:24+00:00",
+    "url": "https://github.com/home-assistant/core/commit/567cc9f84271d883a81e35fa3861fa04e657f961"
+  },
+  {
+    "sha": "b5457a5abd8b8b12808b544bbf6fc820ec376b65",
+    "message": "Fix demo cover set position action (#154641)",
+    "author": "thecode",
+    "committer": "web-flow",
+    "date": "2025-10-16T18:21:32+00:00",
+    "url": "https://github.com/home-assistant/core/commit/b5457a5abd8b8b12808b544bbf6fc820ec376b65"
+  },
+  {
+    "sha": "e4b5e35d1d9cad57237f849423041d5b740c9126",
+    "message": "Update Pillow to 12.0.0 (#154637)",
+    "author": "cdce8p",
+    "committer": "web-flow",
+    "date": "2025-10-16T17:25:36+00:00",
+    "url": "https://github.com/home-assistant/core/commit/e4b5e35d1d9cad57237f849423041d5b740c9126"
+  },
+  {
+    "sha": "12023c33b5035663310bd7084aa6eb69e1f5ec3a",
+    "message": "Rename Mock Door Lock with unbolt fixture (#154627)",
+    "author": "lboue",
+    "committer": "web-flow",
+    "date": "2025-10-16T17:01:46+00:00",
+    "url": "https://github.com/home-assistant/core/commit/12023c33b5035663310bd7084aa6eb69e1f5ec3a"
+  },
+  {
+    "sha": "a28749937cf8de900776f241dacba8851f18c3a1",
+    "message": "Allow ignored rapt_ble devices to be set up from the user flow (#154606)",
+    "author": "sairon",
+    "committer": "web-flow",
+    "date": "2025-10-16T16:54:24+00:00",
+    "url": "https://github.com/home-assistant/core/commit/a28749937cf8de900776f241dacba8851f18c3a1"
+  },
+  {
+    "sha": "3fe37d651f2793ae0de17ef3b392fcd73cf95a2d",
+    "message": "Update Home Assistant base image to 2025.10.1 (#154609)\n\nCo-authored-by: Abílio Costa <abmantis@users.noreply.github.com>",
+    "author": "sairon",
+    "committer": "web-flow",
+    "date": "2025-10-16T16:53:25+00:00",
+    "url": "https://github.com/home-assistant/core/commit/3fe37d651f2793ae0de17ef3b392fcd73cf95a2d"
+  },
+  {
+    "sha": "cb3424cdf08f188a8a1c27c1ca602fc690371524",
+    "message": "Remove more components from _IGNORE_ROOT_IMPORT in pylint plugin (#154622)",
+    "author": "epenet",
+    "committer": "web-flow",
+    "date": "2025-10-16T16:52:51+00:00",
+    "url": "https://github.com/home-assistant/core/commit/cb3424cdf08f188a8a1c27c1ca602fc690371524"
+  },
+  {
+    "sha": "a799f7ff91029c93737c862c937b88041d28c0fb",
+    "message": "Add service warning sensor to Volvo integration (#154613)",
+    "author": "thomasddn",
+    "committer": "web-flow",
+    "date": "2025-10-16T16:52:12+00:00",
+    "url": "https://github.com/home-assistant/core/commit/a799f7ff91029c93737c862c937b88041d28c0fb"
+  },
+  {
+    "sha": "34ab725b7500676208bcb7f24127968c3db5e3be",
+    "message": "LLM prefix caching optimization using new GetDateTime tool (#152408)\n\nCo-authored-by: Paulus Schoutsen <balloob@gmail.com>\nCo-authored-by: Denis Shulyaka <Shulyaka@gmail.com>",
+    "author": "louis-pre",
+    "committer": "web-flow",
+    "date": "2025-10-16T16:47:12+00:00",
+    "url": "https://github.com/home-assistant/core/commit/34ab725b7500676208bcb7f24127968c3db5e3be"
+  },
+  {
+    "sha": "2dfc7f02bafbefbc10a975214930a68287b8ad81",
+    "message": "Bump habiticalib to v0.4.6 (#154566)",
+    "author": "tr4nt0r",
+    "committer": "web-flow",
+    "date": "2025-10-16T16:15:13+00:00",
+    "url": "https://github.com/home-assistant/core/commit/2dfc7f02bafbefbc10a975214930a68287b8ad81"
+  },
+  {
+    "sha": "c8919222bd585d143d49a8f1dbb8843ad71e1e3e",
+    "message": "Mock network calls in comfoconnect tests to fix timeouts (#154620)",
+    "author": "sairon",
+    "committer": "web-flow",
+    "date": "2025-10-16T15:42:04+00:00",
+    "url": "https://github.com/home-assistant/core/commit/c8919222bd585d143d49a8f1dbb8843ad71e1e3e"
+  },
+  {
+    "sha": "a888264d2fe0ddd89952a5542ba49bd86fa61bab",
+    "message": "Add Matter fixture for Aqara Smart Lock U200 (#154623)",
+    "author": "lboue",
+    "committer": "web-flow",
+    "date": "2025-10-16T14:25:16+00:00",
+    "url": "https://github.com/home-assistant/core/commit/a888264d2fe0ddd89952a5542ba49bd86fa61bab"
+  },
+  {
+    "sha": "ae84c7e15d70502c63f4c786486cb153d0b80aef",
+    "message": "Add subentries to WAQI (#148966)\n\nCo-authored-by: Abílio Costa <abmantis@users.noreply.github.com>",
+    "author": "joostlek",
+    "committer": "web-flow",
+    "date": "2025-10-16T13:11:52+00:00",
+    "url": "https://github.com/home-assistant/core/commit/ae84c7e15d70502c63f4c786486cb153d0b80aef"
+  },
+  {
+    "sha": "415c8b490b4f9a4c83ad4f83f0076ce113227949",
+    "message": "Add device diagnostics to onewire (#154617)\n\nCo-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>",
+    "author": "epenet",
+    "committer": "web-flow",
+    "date": "2025-10-16T12:56:19+00:00",
+    "url": "https://github.com/home-assistant/core/commit/415c8b490b4f9a4c83ad4f83f0076ce113227949"
+  },
+  {
+    "sha": "6038f1540671dc31d4d4ac924b42d5529d1d2212",
+    "message": "Add support for Telegram message attachments (#153216)",
+    "author": "aviadlevy",
+    "committer": "web-flow",
+    "date": "2025-10-16T12:54:50+00:00",
+    "url": "https://github.com/home-assistant/core/commit/6038f1540671dc31d4d4ac924b42d5529d1d2212"
+  },
+  {
+    "sha": "a8758253c425e8753d94a763d42844ff75127582",
+    "message": "Add config flow exceptions to IOMeter (#154604)\n\nCo-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>",
+    "author": "jukrebs",
+    "committer": "web-flow",
+    "date": "2025-10-16T12:52:51+00:00",
+    "url": "https://github.com/home-assistant/core/commit/a8758253c425e8753d94a763d42844ff75127582"
+  },
+  {
+    "sha": "fa4eb2e820131e07a8bdd60471dcd56031ba4e61",
+    "message": "The 1-wire integration has now reached silver on the quality scale (#154614)",
+    "author": "epenet",
+    "committer": "web-flow",
+    "date": "2025-10-16T12:52:11+00:00",
+    "url": "https://github.com/home-assistant/core/commit/fa4eb2e820131e07a8bdd60471dcd56031ba4e61"
+  },
+  {
+    "sha": "58f35d061434e7b467f319c8731fdbf2bfd9cd2d",
+    "message": "Add Matter Eve Energy 20ECN4101 fixture (#154608)",
+    "author": "lboue",
+    "committer": "web-flow",
+    "date": "2025-10-16T12:07:29+00:00",
+    "url": "https://github.com/home-assistant/core/commit/58f35d061434e7b467f319c8731fdbf2bfd9cd2d"
+  },
+  {
+    "sha": "f72a91ca29ef3fc68b70570005edb46433eb8b34",
+    "message": "Remove assist_pipeline from _IGNORE_ROOT_IMPORT in pylint plugin (#154600)",
+    "author": "epenet",
+    "committer": "web-flow",
+    "date": "2025-10-16T11:33:19+00:00",
+    "url": "https://github.com/home-assistant/core/commit/f72a91ca29ef3fc68b70570005edb46433eb8b34"
+  },
+  {
+    "sha": "5d99da6e1f253b3a4859e2d3a60cacf8445f29b6",
+    "message": "The Volvo integration has now reached platinum on the quality scale (#154015)\n\nCo-authored-by: Josef Zweck <josef@zweck.dev>",
+    "author": "thomasddn",
+    "committer": "web-flow",
+    "date": "2025-10-16T11:07:54+00:00",
+    "url": "https://github.com/home-assistant/core/commit/5d99da6e1f253b3a4859e2d3a60cacf8445f29b6"
+  },
+  {
+    "sha": "64746eb99c4d60d3a0373cda78b63b3636a1a000",
+    "message": "Add new Dryer fixture to SmartThings (#154607)",
+    "author": "joostlek",
+    "committer": "web-flow",
+    "date": "2025-10-16T10:55:30+00:00",
+    "url": "https://github.com/home-assistant/core/commit/64746eb99c4d60d3a0373cda78b63b3636a1a000"
+  },
+  {
+    "sha": "70fc6df5998e897120cfa943605dfbbf0e2ca09f",
+    "message": "Make Shelly deprecated firmware issue more general (#154539)",
+    "author": "bieniu",
+    "committer": "web-flow",
+    "date": "2025-10-16T10:50:43+00:00",
+    "url": "https://github.com/home-assistant/core/commit/70fc6df5998e897120cfa943605dfbbf0e2ca09f"
+  },
+  {
+    "sha": "8dc33ece7b6928a8141de633312592456b3b493c",
+    "message": "Remove sensor from _IGNORE_ROOT_IMPORT in pylint plugin (#154602)",
+    "author": "epenet",
+    "committer": "web-flow",
+    "date": "2025-10-16T10:28:29+00:00",
+    "url": "https://github.com/home-assistant/core/commit/8dc33ece7b6928a8141de633312592456b3b493c"
+  },
+  {
+    "sha": "3d4d8e7f207aa7c21ad14ae969677e13e3e2b30b",
+    "message": "Make Speed optional for GoToPreset ONVIF command (#149636)\n\nCo-authored-by: Abílio Costa <abmantis@users.noreply.github.com>",
+    "author": "carlos-sarmiento",
+    "committer": "web-flow",
+    "date": "2025-10-16T10:21:02+00:00",
+    "url": "https://github.com/home-assistant/core/commit/3d4d8e7f207aa7c21ad14ae969677e13e3e2b30b"
+  },
+  {
+    "sha": "c92d319e12c22ab8f8850a6d6b2adabc28e82fa8",
+    "message": "Bump hass-nabucasa from 1.3.0 to 1.4.0 (#154599)",
+    "author": "ludeeus",
+    "committer": "web-flow",
+    "date": "2025-10-16T10:18:55+00:00",
+    "url": "https://github.com/home-assistant/core/commit/c92d319e12c22ab8f8850a6d6b2adabc28e82fa8"
+  },
+  {
+    "sha": "1bdba7906ac61b878cb0a63672a12dc06fc20bd0",
+    "message": "Add new sensors for Zigbee based devices in ViCare (#154271)",
+    "author": "CFenner",
+    "committer": "web-flow",
+    "date": "2025-10-16T10:11:08+00:00",
+    "url": "https://github.com/home-assistant/core/commit/1bdba7906ac61b878cb0a63672a12dc06fc20bd0"
+  },
+  {
+    "sha": "aa8198d85209d00a8e1393e166658520e8129457",
+    "message": "Bump epson-projector to 0.6.0 (#154596)",
+    "author": "epenet",
+    "committer": "web-flow",
+    "date": "2025-10-16T10:06:30+00:00",
+    "url": "https://github.com/home-assistant/core/commit/aa8198d85209d00a8e1393e166658520e8129457"
+  },
+  {
+    "sha": "b7f30ec17fa935bf2619cfb0c54055050e16fca3",
+    "message": "Fix friendly names of zones with mobile_app (#149453)\n\nCo-authored-by: Franck Nijhof <git@frenck.dev>\nCo-authored-by: Erik Montnemery <erik@montnemery.com>",
+    "author": "Ashus",
+    "committer": "web-flow",
+    "date": "2025-10-16T09:27:59+00:00",
+    "url": "https://github.com/home-assistant/core/commit/b7f30ec17fa935bf2619cfb0c54055050e16fca3"
+  },
+  {
+    "sha": "2da1878f60da0dc8a5751075cd4ede4df3337b94",
+    "message": "Add Matter Inovelli VTM30 fixture (#154601)",
+    "author": "lboue",
+    "committer": "web-flow",
+    "date": "2025-10-16T09:20:29+00:00",
+    "url": "https://github.com/home-assistant/core/commit/2da1878f60da0dc8a5751075cd4ede4df3337b94"
+  },
+  {
+    "sha": "872b33a088b70776392967f160f7eed19507a2f3",
+    "message": "Move URL out of Nuheat strings.json (#154580)",
+    "author": "tstabrawa",
+    "committer": "web-flow",
+    "date": "2025-10-16T08:14:22+00:00",
+    "url": "https://github.com/home-assistant/core/commit/872b33a088b70776392967f160f7eed19507a2f3"
+  },
+  {
+    "sha": "e0faa36157d0421ef16c154a83b9df4a897562c6",
+    "message": "Bump pymonoprice to 0.5 (#146936)",
+    "author": "epenet",
+    "committer": "web-flow",
+    "date": "2025-10-16T08:07:52+00:00",
+    "url": "https://github.com/home-assistant/core/commit/e0faa36157d0421ef16c154a83b9df4a897562c6"
+  },
+  {
+    "sha": "14b270a2dbb19f39d4e7ead18216a7fce1c69afe",
+    "message": "Component asuswrt: handle_errors_and_zip._wrapper returns dict[str, str] (#154544)",
+    "author": "kennedyshead",
+    "committer": "web-flow",
+    "date": "2025-10-16T07:48:21+00:00",
+    "url": "https://github.com/home-assistant/core/commit/14b270a2dbb19f39d4e7ead18216a7fce1c69afe"
+  },
+  {
+    "sha": "8402bead4f73a4e4842b846dc4984435c1927837",
+    "message": "Component asuswrt: import of ConnectionState corrected (#154518)",
+    "author": "kennedyshead",
+    "committer": "web-flow",
+    "date": "2025-10-16T07:38:09+00:00",
+    "url": "https://github.com/home-assistant/core/commit/8402bead4f73a4e4842b846dc4984435c1927837"
+  },
+  {
+    "sha": "6bf7a4278e9e8003318363b1b3d9fdf5348c5b46",
+    "message": "Fix flaky playstation_network test (#154559)\n\nCo-authored-by: Joakim Plate <elupus@ecce.se>",
+    "author": "emontnemery",
+    "committer": "web-flow",
+    "date": "2025-10-16T07:35:53+00:00",
+    "url": "https://github.com/home-assistant/core/commit/6bf7a4278e9e8003318363b1b3d9fdf5348c5b46"
+  },
+  {
+    "sha": "3de62b2b4c2269e688753cbdb1ccd9c21d31880f",
+    "message": "Improve mobile_app device_tracker tests (#154584)\n\nCo-authored-by: Martin Hjelmare <marhje52@gmail.com>",
+    "author": "emontnemery",
+    "committer": "web-flow",
+    "date": "2025-10-16T07:15:35+00:00",
+    "url": "https://github.com/home-assistant/core/commit/3de62b2b4c2269e688753cbdb1ccd9c21d31880f"
+  },
+  {
+    "sha": "0d2558c0308a4c1087887f020f4b82263da298cb",
+    "message": "Implement cync reauth flow (#154257)",
+    "author": "Kinachi249",
+    "committer": "web-flow",
+    "date": "2025-10-16T06:48:31+00:00",
+    "url": "https://github.com/home-assistant/core/commit/0d2558c0308a4c1087887f020f4b82263da298cb"
+  },
+  {
+    "sha": "9efbcb2f82cf6e65b56672a90fdab48bdcbc35f3",
+    "message": "Add model information for probe_plus devices (#154262)",
+    "author": "pantherale0",
+    "committer": "web-flow",
+    "date": "2025-10-16T06:46:29+00:00",
+    "url": "https://github.com/home-assistant/core/commit/9efbcb2f82cf6e65b56672a90fdab48bdcbc35f3"
+  },
+  {
+    "sha": "f210bb35ed9a829d930b80ff2a821f872ffea3b4",
+    "message": "Bump aioesphomeapi to 42.0.0 (#154577)",
+    "author": "kbx81",
+    "committer": "web-flow",
+    "date": "2025-10-16T05:21:15+00:00",
+    "url": "https://github.com/home-assistant/core/commit/f210bb35ed9a829d930b80ff2a821f872ffea3b4"
+  },
+  {
+    "sha": "0581ceb77161d88cdeda0af836a8c6515b18df6c",
+    "message": "Add ability for CalDAV to create calendar events (#150030)",
+    "author": "grzesjam",
+    "committer": "web-flow",
+    "date": "2025-10-16T03:07:31+00:00",
+    "url": "https://github.com/home-assistant/core/commit/0581ceb77161d88cdeda0af836a8c6515b18df6c"
+  },
+  {
+    "sha": "7ba2e60af3b6adb55fd645cbeb3f71fdd170c80b",
+    "message": "Bump aiohomeconnect to version 0.22.0 (#154572)",
+    "author": "Diegorro98",
+    "committer": "web-flow",
+    "date": "2025-10-15T23:10:54+00:00",
+    "url": "https://github.com/home-assistant/core/commit/7ba2e60af3b6adb55fd645cbeb3f71fdd170c80b"
+  },
+  {
+    "sha": "75fa0ffd04029ef886d3fc9c2316225a66b3a63b",
+    "message": "Update onewire quality scale (#154515)",
+    "author": "epenet",
+    "committer": "web-flow",
+    "date": "2025-10-15T21:51:14+00:00",
+    "url": "https://github.com/home-assistant/core/commit/75fa0ffd04029ef886d3fc9c2316225a66b3a63b"
+  },
+  {
+    "sha": "01effb7ca68b0ec8f411309ac052f2e2eab9c396",
+    "message": "Remove hardware from _IGNORE_ROOT_IMPORT in pylint plugin (#154532)\n\nCo-authored-by: Abílio Costa <abmantis@users.noreply.github.com>",
+    "author": "epenet",
+    "committer": "web-flow",
+    "date": "2025-10-15T20:59:40+00:00",
+    "url": "https://github.com/home-assistant/core/commit/01effb7ca68b0ec8f411309ac052f2e2eab9c396"
+  },
+  {
+    "sha": "88d383962c24d8ac09a4fbbdd594767fadfa9a9d",
+    "message": "Fix lingering todoist  test by fixing its test time (#154511)",
+    "author": "jbouwh",
+    "committer": "web-flow",
+    "date": "2025-10-15T20:17:21+00:00",
+    "url": "https://github.com/home-assistant/core/commit/88d383962c24d8ac09a4fbbdd594767fadfa9a9d"
+  },
+  {
+    "sha": "3c001bd6edda29395b750c4a2da3e2224758a9a8",
+    "message": "Revert \"Expose the entity_id of an entity to LLMs\" (#154561)\n\nCo-authored-by: Michael Hansen <mike@rhasspy.org>",
+    "author": "balloob",
+    "committer": "web-flow",
+    "date": "2025-10-15T20:07:34+00:00",
+    "url": "https://github.com/home-assistant/core/commit/3c001bd6edda29395b750c4a2da3e2224758a9a8"
+  },
+  {
+    "sha": "ec5c4843d1a981135cdc6c9fb75ee2782e6125e5",
+    "message": "Fix typing issue in fritz (#154497)",
+    "author": "cdce8p",
+    "committer": "web-flow",
+    "date": "2025-10-15T19:27:50+00:00",
+    "url": "https://github.com/home-assistant/core/commit/ec5c4843d1a981135cdc6c9fb75ee2782e6125e5"
+  },
+  {
+    "sha": "e2c281549e360a14cc0035aa49f8444fa3af4a20",
+    "message": "Expose the entity_id of an entity to LLMs (#149428)",
+    "author": "jbkkd",
+    "committer": "web-flow",
+    "date": "2025-10-15T19:24:32+00:00",
+    "url": "https://github.com/home-assistant/core/commit/e2c281549e360a14cc0035aa49f8444fa3af4a20"
+  },
+  {
+    "sha": "051e4725370c66ed0cbe921cbe513957a59d741b",
+    "message": "Import device_tracker classes from component root (#154524)",
+    "author": "epenet",
+    "committer": "web-flow",
+    "date": "2025-10-15T18:57:38+00:00",
+    "url": "https://github.com/home-assistant/core/commit/051e4725370c66ed0cbe921cbe513957a59d741b"
+  },
+  {
+    "sha": "1e5910215d1077b446a3a0f421e3963c94e6fd46",
+    "message": "Update pylint to 4.0.1 (#154526)",
+    "author": "cdce8p",
+    "committer": "web-flow",
+    "date": "2025-10-15T18:54:15+00:00",
+    "url": "https://github.com/home-assistant/core/commit/1e5910215d1077b446a3a0f421e3963c94e6fd46"
+  },
+  {
+    "sha": "645089edbad536448ade3829089acdbbc9fe95f1",
+    "message": "Bump aio-ownet to 0.0.4 (#154520)\n\nCo-authored-by: Josef Zweck <josef@zweck.dev>",
+    "author": "epenet",
+    "committer": "web-flow",
+    "date": "2025-10-15T18:52:58+00:00",
+    "url": "https://github.com/home-assistant/core/commit/645089edbad536448ade3829089acdbbc9fe95f1"
+  },
+  {
+    "sha": "7abe2896813d79636218de5345eedaef74571686",
+    "message": "Add support for Python 3.14 (#153939)",
+    "author": "cdce8p",
+    "committer": "web-flow",
+    "date": "2025-10-15T18:50:16+00:00",
+    "url": "https://github.com/home-assistant/core/commit/7abe2896813d79636218de5345eedaef74571686"
+  },
+  {
+    "sha": "7829c2d03e2c42dbc03c448126baddb69b0a5734",
+    "message": "Align Shelly entity names with device classes (#154492)",
+    "author": "bieniu",
+    "committer": "web-flow",
+    "date": "2025-10-15T18:47:47+00:00",
+    "url": "https://github.com/home-assistant/core/commit/7829c2d03e2c42dbc03c448126baddb69b0a5734"
+  },
+  {
+    "sha": "148a13361f3dfb229c7ed36cb5962f89b7265680",
+    "message": "Firefly refactor entities (#153292)",
+    "author": "erwindouna",
+    "committer": "web-flow",
+    "date": "2025-10-15T18:33:38+00:00",
+    "url": "https://github.com/home-assistant/core/commit/148a13361f3dfb229c7ed36cb5962f89b7265680"
+  },
+  {
+    "sha": "57dccd1474aeac6b293d3a4142a6777644ff21d7",
+    "message": "Remove zha from _IGNORE_ROOT_IMPORT in pylint plugin (#154534)",
+    "author": "epenet",
+    "committer": "web-flow",
+    "date": "2025-10-15T18:12:11+00:00",
+    "url": "https://github.com/home-assistant/core/commit/57dccd1474aeac6b293d3a4142a6777644ff21d7"
+  },
+  {
+    "sha": "a3b0132299c56f482c60ac79ece6bc4e81eb2c63",
+    "message": "Move template-rendering test helpers to separate module (#154366)",
+    "author": "akx",
+    "committer": "web-flow",
+    "date": "2025-10-15T18:11:19+00:00",
+    "url": "https://github.com/home-assistant/core/commit/a3b0132299c56f482c60ac79ece6bc4e81eb2c63"
+  },
+  {
+    "sha": "fbd844374586f37174955f193814010ed8f00b49",
+    "message": "Simplify onewire entity descriptions (#154513)",
+    "author": "epenet",
+    "committer": "web-flow",
+    "date": "2025-10-15T18:09:51+00:00",
+    "url": "https://github.com/home-assistant/core/commit/fbd844374586f37174955f193814010ed8f00b49"
+  },
+  {
+    "sha": "cd7015c6b7175eb20662720f2276c787033db917",
+    "message": "Add integration type `device`  to IronOS manifest (#154533)",
+    "author": "tr4nt0r",
+    "committer": "web-flow",
+    "date": "2025-10-15T18:00:46+00:00",
+    "url": "https://github.com/home-assistant/core/commit/cd7015c6b7175eb20662720f2276c787033db917"
+  },
+  {
+    "sha": "1012c7bdf91794e9bb6a3fae600387f760545594",
+    "message": "Ensure psn wait more than coordinator tick (#154549)",
+    "author": "elupus",
+    "committer": "web-flow",
+    "date": "2025-10-15T17:54:53+00:00",
+    "url": "https://github.com/home-assistant/core/commit/1012c7bdf91794e9bb6a3fae600387f760545594"
+  },
+  {
+    "sha": "ca912906f5bbf7705bcea7f1fd31f60c9f7e9240",
+    "message": "Automatically removing stale devices in Homee (#152680)\n\nCo-authored-by: Abílio Costa <abmantis@users.noreply.github.com>",
+    "author": "Taraman17",
+    "committer": "web-flow",
+    "date": "2025-10-15T17:36:27+00:00",
+    "url": "https://github.com/home-assistant/core/commit/ca912906f5bbf7705bcea7f1fd31f60c9f7e9240"
+  },
+  {
+    "sha": "d0cad43a6ce961db7b6bf92b009952228762cf56",
+    "message": "Recalculate derivative unit correctly when source or options change (#147527)\n\nCo-authored-by: Erik Montnemery <erik@montnemery.com>",
+    "author": "karwosts",
+    "committer": "web-flow",
+    "date": "2025-10-15T16:17:41+00:00",
+    "url": "https://github.com/home-assistant/core/commit/d0cad43a6ce961db7b6bf92b009952228762cf56"
+  },
+  {
+    "sha": "751540e6060a31f6b2a00b5153a4f4e5036fe8d7",
+    "message": "Component asuswrt: Update SENSORS_DEFAULT in tests (#154547)",
+    "author": "kennedyshead",
+    "committer": "web-flow",
+    "date": "2025-10-15T15:53:22+00:00",
+    "url": "https://github.com/home-assistant/core/commit/751540e6060a31f6b2a00b5153a4f4e5036fe8d7"
+  },
+  {
+    "sha": "3d2ec712f1ece5009f584dc3f87e6672e7d76ffa",
+    "message": "Raise exceptions for Telegram bot when actions fail (#148140)",
+    "author": "hanwg",
+    "committer": "web-flow",
+    "date": "2025-10-15T15:49:57+00:00",
+    "url": "https://github.com/home-assistant/core/commit/3d2ec712f1ece5009f584dc3f87e6672e7d76ffa"
+  },
+  {
+    "sha": "e3a6c069972cc9a348053f6bfd94cbffded7f448",
+    "message": "Bump aiorussound to 4.9.0 (#154545)",
+    "author": "noahhusby",
+    "committer": "web-flow",
+    "date": "2025-10-15T15:14:38+00:00",
+    "url": "https://github.com/home-assistant/core/commit/e3a6c069972cc9a348053f6bfd94cbffded7f448"
+  },
+  {
+    "sha": "08b94e29e6e267534da36f685761c608609b098d",
+    "message": "Bump pynintendoparental to 1.1.2 (#154527)",
+    "author": "pantherale0",
+    "committer": "web-flow",
+    "date": "2025-10-15T15:08:06+00:00",
+    "url": "https://github.com/home-assistant/core/commit/08b94e29e6e267534da36f685761c608609b098d"
+  },
+  {
+    "sha": "79323189fb5fe887546d3aac6814dbbe1eb8e30a",
+    "message": "Bump aioamazondevices to 6.4.4 (#154538)",
+    "author": "chemelli74",
+    "committer": "web-flow",
+    "date": "2025-10-15T15:02:56+00:00",
+    "url": "https://github.com/home-assistant/core/commit/79323189fb5fe887546d3aac6814dbbe1eb8e30a"
+  },
+  {
+    "sha": "7508828518c17253958d36570bc92f4491d581a3",
+    "message": "Adding __all__ export to device_tracker (#154525)",
+    "author": "kennedyshead",
+    "committer": "web-flow",
+    "date": "2025-10-15T14:11:16+00:00",
+    "url": "https://github.com/home-assistant/core/commit/7508828518c17253958d36570bc92f4491d581a3"
+  },
+  {
+    "sha": "f257e89b2a8073751ae1dfa4cd37ef17335213b2",
+    "message": "Adjust import of ATTR_GPS_ACCURACY in device_tracker tests (#154531)",
+    "author": "kennedyshead",
+    "committer": "web-flow",
+    "date": "2025-10-15T11:55:10+00:00",
+    "url": "https://github.com/home-assistant/core/commit/f257e89b2a8073751ae1dfa4cd37ef17335213b2"
+  },
+  {
+    "sha": "a2e469eb287613b44c116b9bc7f6dc0f9e7f2682",
+    "message": "Adjust import of ATTR_GPS_ACCURACY in mobile_app.webhook (#154529)",
+    "author": "kennedyshead",
+    "committer": "web-flow",
+    "date": "2025-10-15T11:52:30+00:00",
+    "url": "https://github.com/home-assistant/core/commit/a2e469eb287613b44c116b9bc7f6dc0f9e7f2682"
+  },
+  {
+    "sha": "7c8049132514f2837bdee127278157dbe02a8942",
+    "message": "Adjust import of ATTR_GPS_ACCURACY in mobile_app (#154528)",
+    "author": "kennedyshead",
+    "committer": "web-flow",
+    "date": "2025-10-15T11:50:49+00:00",
+    "url": "https://github.com/home-assistant/core/commit/7c8049132514f2837bdee127278157dbe02a8942"
+  },
+  {
+    "sha": "adedf2037af51b76bbe04bb0a74474ef67a48f00",
+    "message": "Fix improv_ble provisioning futures type (#154530)",
+    "author": "bdraco",
+    "committer": "web-flow",
+    "date": "2025-10-15T11:46:23+00:00",
+    "url": "https://github.com/home-assistant/core/commit/adedf2037af51b76bbe04bb0a74474ef67a48f00"
+  },
+  {
+    "sha": "188459e3ff267d94402fb6ea0f573905d2b1106a",
+    "message": "Allow use of Selector in ObjectSelector fields (#147929)",
+    "author": "gjohansson-ST",
+    "committer": "web-flow",
+    "date": "2025-10-15T11:25:04+00:00",
+    "url": "https://github.com/home-assistant/core/commit/188459e3ff267d94402fb6ea0f573905d2b1106a"
+  },
+  {
+    "sha": "7324a12ada1c1da48b4bb66a7ab928390370c07e",
+    "message": "Add suggested units for Roborock Durations sensors (#153607)\n\nCo-authored-by: Abílio Costa <abmantis@users.noreply.github.com>",
+    "author": "Lash-L",
+    "committer": "web-flow",
+    "date": "2025-10-15T11:05:46+00:00",
+    "url": "https://github.com/home-assistant/core/commit/7324a12ada1c1da48b4bb66a7ab928390370c07e"
+  },
+  {
+    "sha": "fe07e9c840bc13126e026bcbf81309573dc32f4c",
+    "message": "Move out MQTT translation strings (#154406)\n\nCo-authored-by: Abílio Costa <abmantis@users.noreply.github.com>",
+    "author": "jbouwh",
+    "committer": "web-flow",
+    "date": "2025-10-15T10:25:21+00:00",
+    "url": "https://github.com/home-assistant/core/commit/fe07e9c840bc13126e026bcbf81309573dc32f4c"
+  },
+  {
+    "sha": "afeaf2409fd20b04815615c566de714423199795",
+    "message": "Add TEMPERATURE_DELTA device class to Number and Sensor entities (#147358)",
+    "author": "krahabb",
+    "committer": "web-flow",
+    "date": "2025-10-15T09:49:12+00:00",
+    "url": "https://github.com/home-assistant/core/commit/afeaf2409fd20b04815615c566de714423199795"
+  },
+  {
+    "sha": "69f9c0a6cc7a2e112fb564b6db695bf2a5af6ab7",
+    "message": "Typing for WrtDevice (#154514)",
+    "author": "kennedyshead",
+    "committer": "web-flow",
+    "date": "2025-10-15T09:08:54+00:00",
+    "url": "https://github.com/home-assistant/core/commit/69f9c0a6cc7a2e112fb564b6db695bf2a5af6ab7"
+  },
+  {
+    "sha": "46f52db87c08b70852d71f09424e2b4a5c9bb5e6",
+    "message": "Mark tempres configuration as disabled by default in onewire (#154517)",
+    "author": "epenet",
+    "committer": "web-flow",
+    "date": "2025-10-15T09:00:49+00:00",
+    "url": "https://github.com/home-assistant/core/commit/46f52db87c08b70852d71f09424e2b4a5c9bb5e6"
+  },
+  {
+    "sha": "d877761dbb800573f91c888dce0e7750a31f934f",
+    "message": "Cleanup model/model_id in onewire (#154509)",
+    "author": "epenet",
+    "committer": "web-flow",
+    "date": "2025-10-15T08:52:57+00:00",
+    "url": "https://github.com/home-assistant/core/commit/d877761dbb800573f91c888dce0e7750a31f934f"
+  },
+  {
+    "sha": "95da65f5526bd502395e3ec17d0e3344789031b5",
+    "message": "System Bridge to set unavailable entry state if host is not reachable (#154177)",
+    "author": "elnappo",
+    "committer": "web-flow",
+    "date": "2025-10-15T08:43:42+00:00",
+    "url": "https://github.com/home-assistant/core/commit/95da65f5526bd502395e3ec17d0e3344789031b5"
+  },
+  {
+    "sha": "6ec82d0b21cba17395a9b43e0b9e82933aa8b701",
+    "message": "Fix MQTT siren subentry translation string (#154483)",
+    "author": "jbouwh",
+    "committer": "web-flow",
+    "date": "2025-10-15T08:36:55+00:00",
+    "url": "https://github.com/home-assistant/core/commit/6ec82d0b21cba17395a9b43e0b9e82933aa8b701"
+  },
+  {
+    "sha": "f6a16f63a41b38d535a6f67eeafc0740eae28897",
+    "message": "Bump libpyfoscamcgi to 0.0.8 (#154505)",
+    "author": "Foscam-wangzhengyu",
+    "committer": "web-flow",
+    "date": "2025-10-15T08:36:20+00:00",
+    "url": "https://github.com/home-assistant/core/commit/f6a16f63a41b38d535a6f67eeafc0740eae28897"
+  },
+  {
+    "sha": "9ff2dab468b25cc6930c319effed43dd684d7e86",
+    "message": "set integration type for velux to hub (#154510)",
+    "author": "wollew",
+    "committer": "web-flow",
+    "date": "2025-10-15T08:35:03+00:00",
+    "url": "https://github.com/home-assistant/core/commit/9ff2dab468b25cc6930c319effed43dd684d7e86"
+  },
+  {
+    "sha": "9422703288d6670a757416aeab36a6ed973bd96b",
+    "message": "Add support for DS2401 (#154506)",
+    "author": "epenet",
+    "committer": "web-flow",
+    "date": "2025-10-15T06:47:28+00:00",
+    "url": "https://github.com/home-assistant/core/commit/9422703288d6670a757416aeab36a6ed973bd96b"
+  },
+  {
+    "sha": "d91eccb20916858e0f8814c7f3bc84265989cb4b",
+    "message": "Move translatable URLs out of strings.json for vera (#154475)",
+    "author": "sonianuj287",
+    "committer": "web-flow",
+    "date": "2025-10-15T05:51:52+00:00",
+    "url": "https://github.com/home-assistant/core/commit/d91eccb20916858e0f8814c7f3bc84265989cb4b"
+  },
+  {
+    "sha": "939cbc8644f5eaf0be288ce2f3191c782713eb97",
+    "message": "Bump uiprotect to 7.22.0 (#154494)",
+    "author": "bdraco",
+    "committer": "web-flow",
+    "date": "2025-10-14T23:07:27+00:00",
+    "url": "https://github.com/home-assistant/core/commit/939cbc8644f5eaf0be288ce2f3191c782713eb97"
+  },
+  {
+    "sha": "0f1d2a77cbdb9ab3a31fc1999262fd01dd02551e",
+    "message": "Add flow chaining from Improv BLE to integration config flows (#154415)\n\nCo-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>",
+    "author": "bdraco",
+    "committer": "web-flow",
+    "date": "2025-10-14T22:00:55+00:00",
+    "url": "https://github.com/home-assistant/core/commit/0f1d2a77cbdb9ab3a31fc1999262fd01dd02551e"
+  },
+  {
+    "sha": "385fc5b3d0696aaa6445f30432fa4e3c39a95098",
+    "message": "Add next_flow parameter to async_abort for flow chaining (#154416)\n\nCo-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>",
+    "author": "bdraco",
+    "committer": "web-flow",
+    "date": "2025-10-14T21:45:21+00:00",
+    "url": "https://github.com/home-assistant/core/commit/385fc5b3d0696aaa6445f30432fa4e3c39a95098"
+  },
+  {
+    "sha": "18c63e3b8ff34a3bb0232c8419a5197e4035f1fb",
+    "message": "Introduce the OpenRGB integration (#153373)\n\nCo-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>\nCo-authored-by: Manu <4445816+tr4nt0r@users.noreply.github.com>\nCo-authored-by: Joost Lekkerkerker <joostlek@outlook.com>\nCo-authored-by: Norbert Rittel <norbert@rittel.de>",
+    "author": "felipecrs",
+    "committer": "web-flow",
+    "date": "2025-10-14T17:03:58+00:00",
+    "url": "https://github.com/home-assistant/core/commit/18c63e3b8ff34a3bb0232c8419a5197e4035f1fb"
+  },
+  {
+    "sha": "cf477186aaeef44dbf5946eb7ffe689ceabead17",
+    "message": "Set assumed state to group if at least one child has assumed state (#154163)",
+    "author": "piitaya",
+    "committer": "web-flow",
+    "date": "2025-10-14T16:53:51+00:00",
+    "url": "https://github.com/home-assistant/core/commit/cf477186aaeef44dbf5946eb7ffe689ceabead17"
+  },
+  {
+    "sha": "0eef44be914bfa8c5b5d73ed8222c79933e04770",
+    "message": "Fix inconsistent use of StrEnum as index in MQTT subentry flow globals (#154210)",
+    "author": "jbouwh",
+    "committer": "web-flow",
+    "date": "2025-10-14T16:47:20+00:00",
+    "url": "https://github.com/home-assistant/core/commit/0eef44be914bfa8c5b5d73ed8222c79933e04770"
+  },
+  {
+    "sha": "e7ac56c59fb57b1b63b1679f40dfd0bd43dd8320",
+    "message": "Revisit list of OpenAI models for tool support (#154399)\n\nCo-authored-by: Joost Lekkerkerker <joostlek@outlook.com>",
+    "author": "Shulyaka",
+    "committer": "web-flow",
+    "date": "2025-10-14T16:37:18+00:00",
+    "url": "https://github.com/home-assistant/core/commit/e7ac56c59fb57b1b63b1679f40dfd0bd43dd8320"
+  },
+  {
+    "sha": "3cc4091f3176eb6008a36902999b851892b0fa8d",
+    "message": "Update airOS IQS (completing silver) (#153675)",
+    "author": "CoMPaTech",
+    "committer": "web-flow",
+    "date": "2025-10-14T16:36:55+00:00",
+    "url": "https://github.com/home-assistant/core/commit/3cc4091f3176eb6008a36902999b851892b0fa8d"
+  },
+  {
+    "sha": "00025c8f42e23a2f5d503b343402c38a7cc1dba6",
+    "message": "Move translatable URLs out of strings.json for isy994 (#154464)",
+    "author": "sonianuj287",
+    "committer": "web-flow",
+    "date": "2025-10-14T16:31:01+00:00",
+    "url": "https://github.com/home-assistant/core/commit/00025c8f42e23a2f5d503b343402c38a7cc1dba6"
+  },
+  {
+    "sha": "db48f8cb2817f8c609e7f1f4d114280c4b37bf04",
+    "message": "Add Matter Zemismart Roller Motor fixture (#154458)\n\nCo-authored-by: TheJulianJES <TheJulianJES@users.noreply.github.com>",
+    "author": "lboue",
+    "committer": "web-flow",
+    "date": "2025-10-14T16:19:25+00:00",
+    "url": "https://github.com/home-assistant/core/commit/db48f8cb2817f8c609e7f1f4d114280c4b37bf04"
+  },
+  {
+    "sha": "4fdbe82df23113ea811e5095b844c3f927817b53",
+    "message": "Bump pydantic to 2.12.2 (#154461)",
+    "author": "TheJulianJES",
+    "committer": "web-flow",
+    "date": "2025-10-14T15:46:41+00:00",
+    "url": "https://github.com/home-assistant/core/commit/4fdbe82df23113ea811e5095b844c3f927817b53"
+  },
+  {
+    "sha": "742f1b21572d29794adde85f07ff1424bdd1af50",
+    "message": "PushSafer: Handle empty data section properly (#154109)",
+    "author": "LennartC",
+    "committer": "web-flow",
+    "date": "2025-10-14T15:29:34+00:00",
+    "url": "https://github.com/home-assistant/core/commit/742f1b21572d29794adde85f07ff1424bdd1af50"
+  },
+  {
+    "sha": "681eb6b59449e6b84926ccfa3ad93ecae764d73c",
+    "message": "Add LED control for supported UniFi network devices (#152649)",
+    "author": "Sese-Schneider",
+    "committer": "web-flow",
+    "date": "2025-10-14T15:20:47+00:00",
+    "url": "https://github.com/home-assistant/core/commit/681eb6b59449e6b84926ccfa3ad93ecae764d73c"
+  },
+  {
+    "sha": "1d6c6628f42e4a6c1b6e3b18a901a7f58ac6879c",
+    "message": "Migrate onewire to async library (#154439)",
+    "author": "epenet",
+    "committer": "web-flow",
+    "date": "2025-10-14T15:18:25+00:00",
+    "url": "https://github.com/home-assistant/core/commit/1d6c6628f42e4a6c1b6e3b18a901a7f58ac6879c"
+  },
+  {
+    "sha": "b6337c07d6dd86394eb266d524f97073ecd4c2bb",
+    "message": "Update intellifire4py to 4.2.1 (#154454)",
+    "author": "cdce8p",
+    "committer": "web-flow",
+    "date": "2025-10-14T14:52:12+00:00",
+    "url": "https://github.com/home-assistant/core/commit/b6337c07d6dd86394eb266d524f97073ecd4c2bb"
+  },
+  {
+    "sha": "8b6fb05ee4efa3f72cd9e15a7b43975d00b107f6",
+    "message": "Add subentry support for MQTT siren device (#154220)",
+    "author": "jbouwh",
+    "committer": "web-flow",
+    "date": "2025-10-14T14:45:48+00:00",
+    "url": "https://github.com/home-assistant/core/commit/8b6fb05ee4efa3f72cd9e15a7b43975d00b107f6"
+  },
+  {
+    "sha": "28405e2b049a8419837d487d39b839b5ba4588e2",
+    "message": "Add model name to Lunatone devices (#154432)",
+    "author": "MoonDevLT",
+    "committer": "web-flow",
+    "date": "2025-10-14T14:40:48+00:00",
+    "url": "https://github.com/home-assistant/core/commit/28405e2b049a8419837d487d39b839b5ba4588e2"
+  },
+  {
+    "sha": "31857a03d6f6e7f2eac9e7d0e1802154a54f432a",
+    "message": "Remove Asuwrt device tracker last_time_reachable extra attribute (#154219)",
+    "author": "ollo69",
+    "committer": "web-flow",
+    "date": "2025-10-14T14:35:48+00:00",
+    "url": "https://github.com/home-assistant/core/commit/31857a03d6f6e7f2eac9e7d0e1802154a54f432a"
+  },
+  {
+    "sha": "97a0a4ea17583aa5239714d7a0eb6b3e4afd6891",
+    "message": "Add tyre pressure to Renault integration (#154377)",
+    "author": "kelyaenn",
+    "committer": "web-flow",
+    "date": "2025-10-14T14:33:43+00:00",
+    "url": "https://github.com/home-assistant/core/commit/97a0a4ea17583aa5239714d7a0eb6b3e4afd6891"
+  },
+  {
+    "sha": "b494074ee050ee8558d162a09c4f13fc28366a40",
+    "message": "Fix device registry arg docstring (#154453)",
+    "author": "abmantis",
+    "committer": "web-flow",
+    "date": "2025-10-14T14:32:31+00:00",
+    "url": "https://github.com/home-assistant/core/commit/b494074ee050ee8558d162a09c4f13fc28366a40"
+  },
+  {
+    "sha": "6aff1287dd70015aecadcee1abe9225eb3f4d54a",
+    "message": "Fix capitalization of RADIUS in Uptime Kuma (#154456)",
+    "author": "tr4nt0r",
+    "committer": "web-flow",
+    "date": "2025-10-14T14:29:50+00:00",
+    "url": "https://github.com/home-assistant/core/commit/6aff1287dd70015aecadcee1abe9225eb3f4d54a"
+  },
+  {
+    "sha": "655de3dfd2c65536a044730af017bd97615aef5d",
+    "message": "Use `async_schedule_reload` instead of `async_reload` for ZHA (#154397)",
+    "author": "puddly",
+    "committer": "web-flow",
+    "date": "2025-10-14T14:26:40+00:00",
+    "url": "https://github.com/home-assistant/core/commit/655de3dfd2c65536a044730af017bd97615aef5d"
+  },
+  {
+    "sha": "11ee7d63be6f63651053787b064d23ea192a101a",
+    "message": "Remove vesync unused extra attributes, refine enums (#153171)",
+    "author": "cdnninja",
+    "committer": "web-flow",
+    "date": "2025-10-14T14:23:29+00:00",
+    "url": "https://github.com/home-assistant/core/commit/11ee7d63be6f63651053787b064d23ea192a101a"
+  },
+  {
+    "sha": "080a7dcfa743531a84ec0956eb27574d07524c1d",
+    "message": "Allow more device types for Vodafone Station (#153990)",
+    "author": "chemelli74",
+    "committer": "web-flow",
+    "date": "2025-10-14T14:18:16+00:00",
+    "url": "https://github.com/home-assistant/core/commit/080a7dcfa743531a84ec0956eb27574d07524c1d"
+  },
+  {
+    "sha": "3e20c506f4fda6d096a91d7df2e7b068be350ec2",
+    "message": "Add gallons per hour as volume flow rate unit (#154246)\n\nCo-authored-by: Christopher Fenner <9592452+CFenner@users.noreply.github.com>",
+    "author": "autinerd",
+    "committer": "web-flow",
+    "date": "2025-10-14T14:16:48+00:00",
+    "url": "https://github.com/home-assistant/core/commit/3e20c506f4fda6d096a91d7df2e7b068be350ec2"
+  },
+  {
+    "sha": "2abc197dcdb61a8e079c6a22a9d28ad3cc3343bb",
+    "message": "Add extract_from_target websocket command (#150124)\n\nCo-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>\nCo-authored-by: Artur Pragacz <49985303+arturpragacz@users.noreply.github.com>",
+    "author": "abmantis",
+    "committer": "web-flow",
+    "date": "2025-10-14T14:16:00+00:00",
+    "url": "https://github.com/home-assistant/core/commit/2abc197dcdb61a8e079c6a22a9d28ad3cc3343bb"
+  },
+  {
+    "sha": "a3dec46d59bf3cb87d7a1b43a0fb9a431fc86a50",
+    "message": "Add derivative tests exhibiting unit issues (#153051)",
+    "author": "karwosts",
+    "committer": "web-flow",
+    "date": "2025-10-14T13:58:14+00:00",
+    "url": "https://github.com/home-assistant/core/commit/a3dec46d59bf3cb87d7a1b43a0fb9a431fc86a50"
+  },
+  {
+    "sha": "7a3630e6477d593061ef0ad92c348f17d05de009",
+    "message": "Add sensor description for switchbot cloud's device(plug)  small changes (#148551)\n\nCo-authored-by: Joost Lekkerkerker <joostlek@outlook.com>",
+    "author": "XiaoLing-git",
+    "committer": "web-flow",
+    "date": "2025-10-14T13:35:11+00:00",
+    "url": "https://github.com/home-assistant/core/commit/7a3630e6477d593061ef0ad92c348f17d05de009"
+  },
+  {
+    "sha": "2812d7c7125ba160e56e38e5552ef35730e49893",
+    "message": "Add the coordinator pattern to the NS integration (#154149)\n\nSigned-off-by: Heindrich Paul <heindrich.paul@gmail.com>\nCo-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>\nCo-authored-by: Joost Lekkerkerker <joostlek@outlook.com>",
+    "author": "heindrichpaul",
+    "committer": "web-flow",
+    "date": "2025-10-14T13:21:09+00:00",
+    "url": "https://github.com/home-assistant/core/commit/2812d7c7125ba160e56e38e5552ef35730e49893"
+  },
+  {
+    "sha": "c0fc7b66f0d971be0a6db17aadea939e6e16c4a6",
+    "message": "Move translatable URLs out of strings.json for huawei lte (#154368)\n\nCo-authored-by: Joost Lekkerkerker <joostlek@outlook.com>",
+    "author": "sonianuj287",
+    "committer": "web-flow",
+    "date": "2025-10-14T13:11:47+00:00",
+    "url": "https://github.com/home-assistant/core/commit/c0fc7b66f0d971be0a6db17aadea939e6e16c4a6"
+  },
+  {
+    "sha": "c6e334ca6038330d0e1df1d3e4a94a7868e84af8",
+    "message": "Skip adding Control4 rooms with no audio/video sources as media player devices (#154348)\n\nCo-authored-by: Joostlek <joostlek@outlook.com>",
+    "author": "davidrecordon",
+    "committer": "web-flow",
+    "date": "2025-10-14T13:09:04+00:00",
+    "url": "https://github.com/home-assistant/core/commit/c6e334ca6038330d0e1df1d3e4a94a7868e84af8"
+  },
+  {
+    "sha": "416f6b922ca9e18cdd7fa6e92c62e65b0cadd2d3",
+    "message": "Add reconfigure flow to airOS (#154447)",
+    "author": "CoMPaTech",
+    "committer": "web-flow",
+    "date": "2025-10-14T13:05:10+00:00",
+    "url": "https://github.com/home-assistant/core/commit/416f6b922ca9e18cdd7fa6e92c62e65b0cadd2d3"
+  },
+  {
+    "sha": "d2af875d631e165ddb6dea1537ded42a312fe70a",
+    "message": "Move igloohome API access URL into constant placeholders (#154430)",
+    "author": "DannyS95",
+    "committer": "web-flow",
+    "date": "2025-10-14T13:01:39+00:00",
+    "url": "https://github.com/home-assistant/core/commit/d2af875d631e165ddb6dea1537ded42a312fe70a"
+  },
+  {
+    "sha": "1237010b4a4c13f0578dd4f08c5137ea5322f259",
+    "message": "auth: add required issuer to OAuth (#152385)",
+    "author": "ptu14",
+    "committer": "web-flow",
+    "date": "2025-10-14T12:50:38+00:00",
+    "url": "https://github.com/home-assistant/core/commit/1237010b4a4c13f0578dd4f08c5137ea5322f259"
+  },
+  {
+    "sha": "26fec2fdcc8cd435f602c42e34ae185458f27b39",
+    "message": "Move Electricity Maps url out of strings.json (#154284)",
+    "author": "jpbede",
+    "committer": "web-flow",
+    "date": "2025-10-14T12:50:28+00:00",
+    "url": "https://github.com/home-assistant/core/commit/26fec2fdcc8cd435f602c42e34ae185458f27b39"
+  },
+  {
+    "sha": "13e828038dd8a8500a3a494507e8dd53d8082792",
+    "message": "Move developer url out of strings.json for coinbase setup flow (#154339)",
+    "author": "ogruendel",
+    "committer": "web-flow",
+    "date": "2025-10-14T12:50:12+00:00",
+    "url": "https://github.com/home-assistant/core/commit/13e828038dd8a8500a3a494507e8dd53d8082792"
+  },
+  {
+    "sha": "b517774be09f49f30eac74a56e0a1da6300fb0fb",
+    "message": "Move Ecobee authorization URL out of strings.json (#154332)",
+    "author": "ogruendel",
+    "committer": "web-flow",
+    "date": "2025-10-14T12:49:45+00:00",
+    "url": "https://github.com/home-assistant/core/commit/b517774be09f49f30eac74a56e0a1da6300fb0fb"
+  },
+  {
+    "sha": "6e515d4829a451d80bdb25dd8f33fe8caf36ddb8",
+    "message": "Move URL out of Mealie strings.json (#154230)",
+    "author": "andrew-codechimp",
+    "committer": "web-flow",
+    "date": "2025-10-14T12:48:36+00:00",
+    "url": "https://github.com/home-assistant/core/commit/6e515d4829a451d80bdb25dd8f33fe8caf36ddb8"
+  },
+  {
+    "sha": "7f5128eb154ba91b8866edd14bd45f9bdd7c1028",
+    "message": "Add description placeholders to pyLoad config flow (#154254)",
+    "author": "tr4nt0r",
+    "committer": "web-flow",
+    "date": "2025-10-14T12:48:11+00:00",
+    "url": "https://github.com/home-assistant/core/commit/7f5128eb154ba91b8866edd14bd45f9bdd7c1028"
+  },
+  {
+    "sha": "7ddfcd350b52d60209fda46fb91d2c63c8491f31",
+    "message": "Move URLs out of SABnzbd strings.json (#154333)\n\nCo-authored-by: Claude <noreply@anthropic.com>",
+    "author": "shaiu",
+    "committer": "web-flow",
+    "date": "2025-10-14T12:47:50+00:00",
+    "url": "https://github.com/home-assistant/core/commit/7ddfcd350b52d60209fda46fb91d2c63c8491f31"
+  },
+  {
+    "sha": "a92e73ff17d88445c0847569a7a73c6536552a97",
+    "message": "Move URL out of sfr_box strings.json (#154364)\n\nCo-authored-by: Joost Lekkerkerker <joostlek@outlook.com>",
+    "author": "epenet",
+    "committer": "web-flow",
+    "date": "2025-10-14T12:47:32+00:00",
+    "url": "https://github.com/home-assistant/core/commit/a92e73ff17d88445c0847569a7a73c6536552a97"
+  },
+  {
+    "sha": "ae3d32073c7f446f474f0feaceaa89b8ada77a5e",
+    "message": "Move URL out of Switcher strings.json (#154240)",
+    "author": "thecode",
+    "committer": "web-flow",
+    "date": "2025-10-14T12:47:22+00:00",
+    "url": "https://github.com/home-assistant/core/commit/ae3d32073c7f446f474f0feaceaa89b8ada77a5e"
+  },
+  {
+    "sha": "38d0299951dedaaeecc4585183d98f56fa53a6fc",
+    "message": "Remove URL from ViCare strings.json (#154243)",
+    "author": "CFenner",
+    "committer": "web-flow",
+    "date": "2025-10-14T12:47:12+00:00",
+    "url": "https://github.com/home-assistant/core/commit/38d0299951dedaaeecc4585183d98f56fa53a6fc"
+  },
+  {
+    "sha": "8dba1edbe55017fd9f62301972d27ecfa0b9721b",
+    "message": "Machine container: Remove codenotary configuration (#153855)\n\nCo-authored-by: Abílio Costa <abmantis@users.noreply.github.com>",
+    "author": "agners",
+    "committer": "web-flow",
+    "date": "2025-10-14T12:39:38+00:00",
+    "url": "https://github.com/home-assistant/core/commit/8dba1edbe55017fd9f62301972d27ecfa0b9721b"
+  },
+  {
+    "sha": "f3c42880267aa8f0a7360b871110e32e91a7f632",
+    "message": "Use contact header for outgoing call transport (#151847)",
+    "author": "jaminh",
+    "committer": "web-flow",
+    "date": "2025-10-14T12:36:31+00:00",
+    "url": "https://github.com/home-assistant/core/commit/f3c42880267aa8f0a7360b871110e32e91a7f632"
+  },
+  {
+    "sha": "8db6505a97214d6ef1177cff19430ecd0601e4a3",
+    "message": "Set initial integration_hub in manifest for Squeezebox (#154438)",
+    "author": "peteS-UK",
+    "committer": "web-flow",
+    "date": "2025-10-14T12:35:12+00:00",
+    "url": "https://github.com/home-assistant/core/commit/8db6505a97214d6ef1177cff19430ecd0601e4a3"
+  },
+  {
+    "sha": "61a9094d5f45329d9cd2785a1b33f6cfd4006bdd",
+    "message": "Update WLED Select Options after update (#154205)\n\nCo-authored-by: mik-laj <12058428+mik-laj@users.noreply.github.com>",
+    "author": "mik-laj",
+    "committer": "web-flow",
+    "date": "2025-10-14T12:23:41+00:00",
+    "url": "https://github.com/home-assistant/core/commit/61a9094d5f45329d9cd2785a1b33f6cfd4006bdd"
+  },
+  {
+    "sha": "d140eb4c765fe07f3b91836a46e143abef3c5429",
+    "message": "Protect internal coordinator state (#153685)",
+    "author": "elupus",
+    "committer": "web-flow",
+    "date": "2025-10-14T12:14:37+00:00",
+    "url": "https://github.com/home-assistant/core/commit/d140eb4c765fe07f3b91836a46e143abef3c5429"
+  },
+  {
+    "sha": "21f24c2f6a676ac38a35957f23eec074376b2b78",
+    "message": "Get Enphase_envoy collar grid status from admin_state_str rather then from grid_state (#153766)\n\nCo-authored-by: Abílio Costa <abmantis@users.noreply.github.com>",
+    "author": "catsmanac",
+    "committer": "web-flow",
+    "date": "2025-10-14T12:10:14+00:00",
+    "url": "https://github.com/home-assistant/core/commit/21f24c2f6a676ac38a35957f23eec074376b2b78"
+  },
+  {
+    "sha": "85b26479deecf02795e9947256949297997df0ff",
+    "message": "Shut down core event loop on unrecoverable errors (#144806)",
+    "author": "akx",
+    "committer": "web-flow",
+    "date": "2025-10-14T12:09:29+00:00",
+    "url": "https://github.com/home-assistant/core/commit/85b26479deecf02795e9947256949297997df0ff"
+  },
+  {
+    "sha": "bddbf9c73cb351a40a6cd4cd2a52a4a4a728a72d",
+    "message": "Simplify current ids callback in config entries (#154082)",
+    "author": "arturpragacz",
+    "committer": "web-flow",
+    "date": "2025-10-14T12:04:57+00:00",
+    "url": "https://github.com/home-assistant/core/commit/bddbf9c73cb351a40a6cd4cd2a52a4a4a728a72d"
+  },
+  {
+    "sha": "64f48564ff862417ab4ab81b68ab44fc1aa2fcd2",
+    "message": "Change device identifier and binary_sensor unique_id for airOS (#153085)\n\nCo-authored-by: G Johansson <goran.johansson@shiftit.se>",
+    "author": "CoMPaTech",
+    "committer": "web-flow",
+    "date": "2025-10-14T12:02:22+00:00",
+    "url": "https://github.com/home-assistant/core/commit/64f48564ff862417ab4ab81b68ab44fc1aa2fcd2"
+  },
+  {
+    "sha": "06e49220211d53bc25375365952063daf21fd1f3",
+    "message": "Fix state class for Overkiz water consumption (#154164)",
+    "author": "Yvan13120",
+    "committer": "web-flow",
+    "date": "2025-10-14T11:49:32+00:00",
+    "url": "https://github.com/home-assistant/core/commit/06e49220211d53bc25375365952063daf21fd1f3"
+  },
+  {
+    "sha": "cdc6c44a497f4e792e043f2755e31d301c61e2f4",
+    "message": "Fix reconfigure flow in esphome uses create_entry (#154107)",
+    "author": "gjohansson-ST",
+    "committer": "web-flow",
+    "date": "2025-10-14T11:46:53+00:00",
+    "url": "https://github.com/home-assistant/core/commit/cdc6c44a497f4e792e043f2755e31d301c61e2f4"
+  },
+  {
+    "sha": "106a74c9548977f41ff18d2dc7d626db72309785",
+    "message": "Prevent AttributeError in luci device tracker (#148357)\n\nCo-authored-by: Erik Montnemery <erik@montnemery.com>",
+    "author": "mmstano",
+    "committer": "web-flow",
+    "date": "2025-10-14T11:39:56+00:00",
+    "url": "https://github.com/home-assistant/core/commit/106a74c9548977f41ff18d2dc7d626db72309785"
+  },
+  {
+    "sha": "8464dad8e056cc69abe79d61ec886ced5bad89d0",
+    "message": "Add milliPascal (mPa) as unit of measurement for Pressure (#153087)",
+    "author": "Domochip",
+    "committer": "web-flow",
+    "date": "2025-10-14T11:38:14+00:00",
+    "url": "https://github.com/home-assistant/core/commit/8464dad8e056cc69abe79d61ec886ced5bad89d0"
+  },
+  {
+    "sha": "c3e2f0e19b411bb52a5b66d6d0c9bb019facf0fe",
+    "message": "Always run install of packages with same python as script (#154253)",
+    "author": "elupus",
+    "committer": "web-flow",
+    "date": "2025-10-14T11:35:00+00:00",
+    "url": "https://github.com/home-assistant/core/commit/c3e2f0e19b411bb52a5b66d6d0c9bb019facf0fe"
+  },
+  {
+    "sha": "fbf875b5af71bc76d8a5748ad3880550ae17ebd7",
+    "message": "Deprecate has_mean in favor of mean_type in recorder statistic API (#154093)",
+    "author": "emontnemery",
+    "committer": "web-flow",
+    "date": "2025-10-14T11:34:25+00:00",
+    "url": "https://github.com/home-assistant/core/commit/fbf875b5af71bc76d8a5748ad3880550ae17ebd7"
+  },
+  {
+    "sha": "fcea5e0da60b4356faf52cc6182793062bb66d1e",
+    "message": "Simplify DPType lookup in Tuya (#150117)",
+    "author": "epenet",
+    "committer": "web-flow",
+    "date": "2025-10-14T11:23:50+00:00",
+    "url": "https://github.com/home-assistant/core/commit/fcea5e0da60b4356faf52cc6182793062bb66d1e"
+  },
+  {
+    "sha": "81fd9e1c5a3e40b76031c0f42442d0b7a84ef131",
+    "message": "Move state conversion from library to nasweb integration code (#153208)",
+    "author": "nasWebio",
+    "committer": "web-flow",
+    "date": "2025-10-14T11:21:19+00:00",
+    "url": "https://github.com/home-assistant/core/commit/81fd9e1c5a3e40b76031c0f42442d0b7a84ef131"
+  },
+  {
+    "sha": "d108d5f1063616291b68b908062ab25b31e5e0db",
+    "message": "Use Shelly RPC cover methods from upstream and fix cover status update (#154345)\n\nCo-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>",
+    "author": "thecode",
+    "committer": "web-flow",
+    "date": "2025-10-14T11:07:37+00:00",
+    "url": "https://github.com/home-assistant/core/commit/d108d5f1063616291b68b908062ab25b31e5e0db"
+  },
+  {
+    "sha": "487940872efb3d272408c45f9aa7ba2f9d7ac4ad",
+    "message": "Dependency update py-melissa-climate to 3.0.2 (#154285)",
+    "author": "kennedyshead",
+    "committer": "web-flow",
+    "date": "2025-10-14T10:37:37+00:00",
+    "url": "https://github.com/home-assistant/core/commit/487940872efb3d272408c45f9aa7ba2f9d7ac4ad"
+  },
+  {
+    "sha": "aaf58075c6f23f314044bd3dd1bfc1b6cdb9e743",
+    "message": "Rename security panel to safety panel (#154435)",
+    "author": "piitaya",
+    "committer": "web-flow",
+    "date": "2025-10-14T10:08:41+00:00",
+    "url": "https://github.com/home-assistant/core/commit/aaf58075c6f23f314044bd3dd1bfc1b6cdb9e743"
+  },
+  {
+    "sha": "a23bed6f4d633a9a087b938148cc1d07400790c1",
+    "message": "Add missing`long_press` entry for trigger_type in strings.json for Hue (#154437)",
+    "author": "mvdwetering",
+    "committer": "web-flow",
+    "date": "2025-10-14T09:23:26+00:00",
+    "url": "https://github.com/home-assistant/core/commit/a23bed6f4d633a9a087b938148cc1d07400790c1"
+  },
+  {
+    "sha": "02e05643f15ecb26df3e0925b26d5d06084954af",
+    "message": "Add boost switches for Shelly cury component (#154387)",
+    "author": "bieniu",
+    "committer": "web-flow",
+    "date": "2025-10-14T09:21:55+00:00",
+    "url": "https://github.com/home-assistant/core/commit/02e05643f15ecb26df3e0925b26d5d06084954af"
+  },
+  {
+    "sha": "5f9b098c19f2c7a0f168738cd012ae53d7f518d2",
+    "message": "Add K11+ vacuum support to Switchbot Cloud  (#154363)",
+    "author": "XiaoLing-git",
+    "committer": "web-flow",
+    "date": "2025-10-14T08:52:40+00:00",
+    "url": "https://github.com/home-assistant/core/commit/5f9b098c19f2c7a0f168738cd012ae53d7f518d2"
+  },
+  {
+    "sha": "143f7df7fd441c11ed7b8d5ebe90ac1be10f78d8",
+    "message": "Use aioshelly methods for climate platform (#154384)",
+    "author": "chemelli74",
+    "committer": "web-flow",
+    "date": "2025-10-14T08:44:39+00:00",
+    "url": "https://github.com/home-assistant/core/commit/143f7df7fd441c11ed7b8d5ebe90ac1be10f78d8"
+  },
+  {
+    "sha": "9a28ee53781bda4b0c8c112d49968dc59e94ea58",
+    "message": "Update pydantic to 2.12.1 (#154424)",
+    "author": "cdce8p",
+    "committer": "web-flow",
+    "date": "2025-10-14T08:37:16+00:00",
+    "url": "https://github.com/home-assistant/core/commit/9a28ee53781bda4b0c8c112d49968dc59e94ea58"
+  },
+  {
+    "sha": "82f33fbc39ca60dc696b0d8bea5e75116b60a862",
+    "message": "Bump aioesphomeapi to 41.16.0 (#154427)",
+    "author": "bdraco",
+    "committer": "web-flow",
+    "date": "2025-10-14T07:00:27+00:00",
+    "url": "https://github.com/home-assistant/core/commit/82f33fbc39ca60dc696b0d8bea5e75116b60a862"
+  },
+  {
+    "sha": "6a632a71b69c8fa2cb77fb4753475a0be90f2b40",
+    "message": "Bump aioshelly to 13.14.0 (#154421)",
+    "author": "thecode",
+    "committer": "web-flow",
+    "date": "2025-10-14T06:28:26+00:00",
+    "url": "https://github.com/home-assistant/core/commit/6a632a71b69c8fa2cb77fb4753475a0be90f2b40"
+  },
+  {
+    "sha": "ae8678b2afcccba29223ac325653025939f5ef40",
+    "message": "Bump pyiCloud to 2.1.0 (#154365)",
+    "author": "PaulCavill",
+    "committer": "web-flow",
+    "date": "2025-10-13T22:36:40+00:00",
+    "url": "https://github.com/home-assistant/core/commit/ae8678b2afcccba29223ac325653025939f5ef40"
+  },
+  {
+    "sha": "b52ee6915abfcd7cf24273d2d7dfd78902557d99",
+    "message": "Make Snapcast snapshot action async (#153132)",
+    "author": "mill1000",
+    "committer": "web-flow",
+    "date": "2025-10-13T22:32:33+00:00",
+    "url": "https://github.com/home-assistant/core/commit/b52ee6915abfcd7cf24273d2d7dfd78902557d99"
+  },
+  {
+    "sha": "b0e1b00598e16c56685a8277716aa706456bb759",
+    "message": "Set integration_type explicitly in miele manifest (#154375)",
+    "author": "astrandb",
+    "committer": "web-flow",
+    "date": "2025-10-13T22:29:28+00:00",
+    "url": "https://github.com/home-assistant/core/commit/b0e1b00598e16c56685a8277716aa706456bb759"
+  },
+  {
+    "sha": "fd902af23b896d22d226ee6871b97f155aec5ee0",
+    "message": "VOIP Integration Type (#154418)",
+    "author": "jaminh",
+    "committer": "web-flow",
+    "date": "2025-10-13T22:21:27+00:00",
+    "url": "https://github.com/home-assistant/core/commit/fd902af23b896d22d226ee6871b97f155aec5ee0"
+  },
+  {
+    "sha": "07d6ebef4c7442cefc77eb51e81899a293a152ec",
+    "message": "Restore KNX sensor entity states (#154318)",
+    "author": "farmio",
+    "committer": "web-flow",
+    "date": "2025-10-13T22:18:41+00:00",
+    "url": "https://github.com/home-assistant/core/commit/07d6ebef4c7442cefc77eb51e81899a293a152ec"
+  },
+  {
+    "sha": "c9b9f05f4b4ddd97464fbc58d4f43b8c2737c289",
+    "message": "Google Assistant SDK: improve config flow tests (#153794)",
+    "author": "tronikos",
+    "committer": "web-flow",
+    "date": "2025-10-13T21:28:33+00:00",
+    "url": "https://github.com/home-assistant/core/commit/c9b9f05f4b4ddd97464fbc58d4f43b8c2737c289"
+  },
+  {
+    "sha": "90a02622173c7d01d6cf6f1498a310fa95aaf2bd",
+    "message": "Bump aioesphomeapi to 41.15.0 (#154407)",
+    "author": "bdraco",
+    "committer": "web-flow",
+    "date": "2025-10-13T20:56:24+00:00",
+    "url": "https://github.com/home-assistant/core/commit/90a02622173c7d01d6cf6f1498a310fa95aaf2bd"
+  },
+  {
+    "sha": "324aa09ebe7c34a600e920918af500a9df75fa83",
+    "message": "Update Improv BLE discovery notification when device name changes (#154352)\n\nCo-authored-by: Paulus Schoutsen <balloob@gmail.com>",
+    "author": "bdraco",
+    "committer": "web-flow",
+    "date": "2025-10-13T20:14:51+00:00",
+    "url": "https://github.com/home-assistant/core/commit/324aa09ebe7c34a600e920918af500a9df75fa83"
+  },
+  {
+    "sha": "663431fc80640aa954a52400284b8675fc98d05a",
+    "message": "Allow following of 302 redirects in generic camera (#154308)",
+    "author": "davet2001",
+    "committer": "web-flow",
+    "date": "2025-10-13T20:11:34+00:00",
+    "url": "https://github.com/home-assistant/core/commit/663431fc80640aa954a52400284b8675fc98d05a"
+  },
+  {
+    "sha": "610183c11b6e158b0e354a38210a98b6a24c9c6f",
+    "message": "Fix Improv BLE factory reset rediscovery (#154354)",
+    "author": "bdraco",
+    "committer": "web-flow",
+    "date": "2025-10-13T20:03:26+00:00",
+    "url": "https://github.com/home-assistant/core/commit/610183c11b6e158b0e354a38210a98b6a24c9c6f"
+  },
+  {
+    "sha": "b7718f6f0f88512d3a83f849871616e37c27e3da",
+    "message": "Bump aiocomelit to 1.1.2 (#154393)",
+    "author": "chemelli74",
+    "committer": "web-flow",
+    "date": "2025-10-13T20:01:46+00:00",
+    "url": "https://github.com/home-assistant/core/commit/b7718f6f0f88512d3a83f849871616e37c27e3da"
+  },
+  {
+    "sha": "5708f619646d67ead12b14acf43d12653ff7f3aa",
+    "message": "Prepare to move out URL's from MQTT translation strings (#154391)",
+    "author": "jbouwh",
+    "committer": "web-flow",
+    "date": "2025-10-13T19:48:01+00:00",
+    "url": "https://github.com/home-assistant/core/commit/5708f619646d67ead12b14acf43d12653ff7f3aa"
+  },
+  {
+    "sha": "4fb3c9fed277f446d084b768e6c539ae46399e7e",
+    "message": "Add async_update_and_abort method to config flow (#153146)\n\nCo-authored-by: Erik Montnemery <erik@montnemery.com>",
+    "author": "gjohansson-ST",
+    "committer": "web-flow",
+    "date": "2025-10-13T19:39:04+00:00",
+    "url": "https://github.com/home-assistant/core/commit/4fb3c9fed277f446d084b768e6c539ae46399e7e"
+  },
+  {
+    "sha": "1e5f5f4ad3228ab4c4bf44b47111ef6c16e2a820",
+    "message": "Enable pylint consider-math-not-float check (#154338)",
+    "author": "cdce8p",
+    "committer": "web-flow",
+    "date": "2025-10-13T19:14:57+00:00",
+    "url": "https://github.com/home-assistant/core/commit/1e5f5f4ad3228ab4c4bf44b47111ef6c16e2a820"
+  },
+  {
+    "sha": "82c536a4e90356b703ee57cec91801e304f167c7",
+    "message": "Migrate Matter descriptions to be `kw_only` (#154398)",
+    "author": "TheJulianJES",
+    "committer": "web-flow",
+    "date": "2025-10-13T18:18:05+00:00",
+    "url": "https://github.com/home-assistant/core/commit/82c536a4e90356b703ee57cec91801e304f167c7"
+  },
+  {
+    "sha": "97afec1912e6c37aadc0125cdb550c4a4c9bb071",
+    "message": "Record `last_reported` for KNX BinarySensor entitiy states (#154392)",
+    "author": "farmio",
+    "committer": "web-flow",
+    "date": "2025-10-13T18:12:13+00:00",
+    "url": "https://github.com/home-assistant/core/commit/97afec1912e6c37aadc0125cdb550c4a4c9bb071"
+  },
+  {
+    "sha": "0bfdd70730b75dd64eb106be33b8d5670334968c",
+    "message": "async_config_entry_first_refresh in update coordinator requires a config entry (#154114)",
+    "author": "gjohansson-ST",
+    "committer": "web-flow",
+    "date": "2025-10-13T17:47:07+00:00",
+    "url": "https://github.com/home-assistant/core/commit/0bfdd70730b75dd64eb106be33b8d5670334968c"
+  },
+  {
+    "sha": "01dee6507b0c8c319b6b316ae1bbe38e7d9cff37",
+    "message": "Add 14 additional sensor entities for Growatt TLX/MIN inverters (#153964)\n\nCo-authored-by: Joost Lekkerkerker <joostlek@outlook.com>\nCo-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>",
+    "author": "johanzander",
+    "committer": "web-flow",
+    "date": "2025-10-13T17:17:14+00:00",
+    "url": "https://github.com/home-assistant/core/commit/01dee6507b0c8c319b6b316ae1bbe38e7d9cff37"
+  },
+  {
+    "sha": "04f83bc0679faf98129d6f80358103b5d1e54d9d",
+    "message": "Add actron_air climate integration (#134740)\n\nCo-authored-by: Joost Lekkerkerker <joostlek@outlook.com>",
+    "author": "kclif9",
+    "committer": "web-flow",
+    "date": "2025-10-13T17:10:35+00:00",
+    "url": "https://github.com/home-assistant/core/commit/04f83bc0679faf98129d6f80358103b5d1e54d9d"
+  },
+  {
+    "sha": "f0756af52d47acbfb64d3bbf6b88bc1aadaaf8d2",
+    "message": "Add Python version file (#154267)",
+    "author": "balloob",
+    "committer": "web-flow",
+    "date": "2025-10-13T17:02:49+00:00",
+    "url": "https://github.com/home-assistant/core/commit/f0756af52d47acbfb64d3bbf6b88bc1aadaaf8d2"
+  },
+  {
+    "sha": "dd6bc715d8859c0dfff20d5a1c83f759bb7df38b",
+    "message": "Add switch platform and grid charge enable for Growatt Server integration (#153960)\n\nCo-authored-by: Joost Lekkerkerker <joostlek@outlook.com>",
+    "author": "johanzander",
+    "committer": "web-flow",
+    "date": "2025-10-13T15:54:30+00:00",
+    "url": "https://github.com/home-assistant/core/commit/dd6bc715d8859c0dfff20d5a1c83f759bb7df38b"
+  },
+  {
+    "sha": "1452aec47f259e84f3a5e5e19616d49fe798f647",
+    "message": "Add switch platform to Nintendo Parental controls integration (#154179)",
+    "author": "pantherale0",
+    "committer": "web-flow",
+    "date": "2025-10-13T15:52:06+00:00",
+    "url": "https://github.com/home-assistant/core/commit/1452aec47f259e84f3a5e5e19616d49fe798f647"
+  },
+  {
+    "sha": "6f8439de5b969e0c3d8fe5e5dfdf7b32fce005f2",
+    "message": "Fix switch platform for Comelit SimpleHome (#154227)",
+    "author": "chemelli74",
+    "committer": "web-flow",
+    "date": "2025-10-13T15:48:50+00:00",
+    "url": "https://github.com/home-assistant/core/commit/6f8439de5b969e0c3d8fe5e5dfdf7b32fce005f2"
+  },
+  {
+    "sha": "f649717372026e1d13d934389e0c76b480f785f9",
+    "message": "Add model_id support to airOS (#154388)",
+    "author": "CoMPaTech",
+    "committer": "web-flow",
+    "date": "2025-10-13T15:47:53+00:00",
+    "url": "https://github.com/home-assistant/core/commit/f649717372026e1d13d934389e0c76b480f785f9"
+  },
+  {
+    "sha": "bf273ef407b004d82faa3012c0d397d4052871e2",
+    "message": "Add integration_type to airOS (#154390)",
+    "author": "CoMPaTech",
+    "committer": "web-flow",
+    "date": "2025-10-13T15:47:44+00:00",
+    "url": "https://github.com/home-assistant/core/commit/bf273ef407b004d82faa3012c0d397d4052871e2"
+  },
+  {
+    "sha": "94d015e00ad2caf27c78e6202d07bda26c6c80b5",
+    "message": "Fix Bluetooth discovery for devices with alternating advertisement names (#154347)",
+    "author": "bdraco",
+    "committer": "web-flow",
+    "date": "2025-10-13T15:44:16+00:00",
+    "url": "https://github.com/home-assistant/core/commit/94d015e00ad2caf27c78e6202d07bda26c6c80b5"
+  },
+  {
+    "sha": "f185ffddf1acd4cd74805d2426381b1db8cab81f",
+    "message": "Set model_id on device for Volvo integration (#154385)",
+    "author": "thomasddn",
+    "committer": "web-flow",
+    "date": "2025-10-13T15:29:15+00:00",
+    "url": "https://github.com/home-assistant/core/commit/f185ffddf1acd4cd74805d2426381b1db8cab81f"
+  },
+  {
+    "sha": "2d0b4dd7e9a7e2d981a5ad7bf7395bfb9ca3838d",
+    "message": "New Foscam switch (#152732)",
+    "author": "Foscam-wangzhengyu",
+    "committer": "web-flow",
+    "date": "2025-10-13T15:23:27+00:00",
+    "url": "https://github.com/home-assistant/core/commit/2d0b4dd7e9a7e2d981a5ad7bf7395bfb9ca3838d"
+  },
+  {
+    "sha": "eab120582377c74ff87f830f8a848f3381f47618",
+    "message": "Add config flow title placeholder update infrastructure (#154353)",
+    "author": "bdraco",
+    "committer": "web-flow",
+    "date": "2025-10-13T15:15:28+00:00",
+    "url": "https://github.com/home-assistant/core/commit/eab120582377c74ff87f830f8a848f3381f47618"
+  },
+  {
+    "sha": "a991dcbe6a14fce39c3045fdff40228c70716661",
+    "message": "Add Bluetooth API to clear address from match history (#154355)",
+    "author": "bdraco",
+    "committer": "web-flow",
+    "date": "2025-10-13T14:56:39+00:00",
+    "url": "https://github.com/home-assistant/core/commit/a991dcbe6a14fce39c3045fdff40228c70716661"
+  },
+  {
+    "sha": "6f79a6576268b255e69cd526a214a53c71229f11",
+    "message": "AsusWRT: Pass only online clients to the device list from the API (#154322)",
+    "author": "Vaskivskyi",
+    "committer": "web-flow",
+    "date": "2025-10-13T14:55:28+00:00",
+    "url": "https://github.com/home-assistant/core/commit/6f79a6576268b255e69cd526a214a53c71229f11"
+  },
+  {
+    "sha": "ce1fdc6b75beefdcefcae1a05bf6e48a4afe900f",
+    "message": "Update xknx to 3.10.0 (#154361)",
+    "author": "farmio",
+    "committer": "web-flow",
+    "date": "2025-10-13T14:53:32+00:00",
+    "url": "https://github.com/home-assistant/core/commit/ce1fdc6b75beefdcefcae1a05bf6e48a4afe900f"
+  },
+  {
+    "sha": "d7aa0834c71e5d69d3bf2cc8669437cb2af2194a",
+    "message": "Bump airOS preparing for model_id matching (#154370)",
+    "author": "CoMPaTech",
+    "committer": "web-flow",
+    "date": "2025-10-13T14:48:32+00:00",
+    "url": "https://github.com/home-assistant/core/commit/d7aa0834c71e5d69d3bf2cc8669437cb2af2194a"
+  },
+  {
+    "sha": "31513848673185c21424ebf136153cf67b2db8a5",
+    "message": "Set integration type for Satel Integra to device (#154372)",
+    "author": "Tommatheussen",
+    "committer": "web-flow",
+    "date": "2025-10-13T14:47:57+00:00",
+    "url": "https://github.com/home-assistant/core/commit/31513848673185c21424ebf136153cf67b2db8a5"
+  },
+  {
+    "sha": "8aa5e7de91950cc12f9da29eb11424c407c91c7e",
+    "message": "Bump momonga to 0.2.0 (#154371)",
+    "author": "SeraphicRav",
+    "committer": "web-flow",
+    "date": "2025-10-13T14:43:44+00:00",
+    "url": "https://github.com/home-assistant/core/commit/8aa5e7de91950cc12f9da29eb11424c407c91c7e"
+  },
+  {
+    "sha": "cca5c807adf950192559066b07929639e686a808",
+    "message": "Store nmap tracker options as lists (#154378)",
+    "author": "emontnemery",
+    "committer": "web-flow",
+    "date": "2025-10-13T14:39:04+00:00",
+    "url": "https://github.com/home-assistant/core/commit/cca5c807adf950192559066b07929639e686a808"
+  },
+  {
+    "sha": "89433219ddddfdf2bde628644a261354506b014a",
+    "message": "Bump hass-nabucasa from 1.2.0 to 1.3.0 (#154376)",
+    "author": "klejejs",
+    "committer": "web-flow",
+    "date": "2025-10-13T14:37:48+00:00",
+    "url": "https://github.com/home-assistant/core/commit/89433219ddddfdf2bde628644a261354506b014a"
+  },
+  {
+    "sha": "694b169c797fae1c7e55b18f4e3e8e39054497a8",
+    "message": "Bump aioairq to 0.4.7 (#154386)",
+    "author": "Sibgatulin",
+    "committer": "web-flow",
+    "date": "2025-10-13T14:37:31+00:00",
+    "url": "https://github.com/home-assistant/core/commit/694b169c797fae1c7e55b18f4e3e8e39054497a8"
+  },
+  {
+    "sha": "f1e0954c6176e81ecfba2cd47ed621a778a4e485",
+    "message": "Automatically setup hardware integrations when firmware info is published by an integration (#154030)",
+    "author": "puddly",
+    "committer": "web-flow",
+    "date": "2025-10-13T14:26:01+00:00",
+    "url": "https://github.com/home-assistant/core/commit/f1e0954c6176e81ecfba2cd47ed621a778a4e485"
+  },
+  {
+    "sha": "3c3b4ef14a247704d9aa02822b2748da792f6a60",
+    "message": "Fix stale docstring in nmap_tracker (#154380)",
+    "author": "emontnemery",
+    "committer": "web-flow",
+    "date": "2025-10-13T13:45:33+00:00",
+    "url": "https://github.com/home-assistant/core/commit/3c3b4ef14a247704d9aa02822b2748da792f6a60"
+  },
+  {
+    "sha": "54ff49115c1f40cfb9fcc3a4a01e5d34c870d3ea",
+    "message": "Implement MAC address exclude list in nmap_tracker (#142724)\n\nCo-authored-by: Erik <erik@montnemery.com>",
+    "author": "tedvdb",
+    "committer": "web-flow",
+    "date": "2025-10-13T13:01:47+00:00",
+    "url": "https://github.com/home-assistant/core/commit/54ff49115c1f40cfb9fcc3a4a01e5d34c870d3ea"
+  },
+  {
+    "sha": "2512dad84333ddeded7f16a6dc02e99f87f9b8e3",
+    "message": "Set model_id in miele integration (#154367)",
+    "author": "astrandb",
+    "committer": "web-flow",
+    "date": "2025-10-13T12:31:22+00:00",
+    "url": "https://github.com/home-assistant/core/commit/2512dad84333ddeded7f16a6dc02e99f87f9b8e3"
+  },
+  {
+    "sha": "a3b67d5f288527b9f89e3d109f24ab97ff53eb35",
+    "message": "Add support to sensor statistics for changing unit_class (#154130)",
+    "author": "emontnemery",
+    "committer": "web-flow",
+    "date": "2025-10-13T11:35:10+00:00",
+    "url": "https://github.com/home-assistant/core/commit/a3b67d5f288527b9f89e3d109f24ab97ff53eb35"
+  },
+  {
+    "sha": "76a0b2d61632151335452c3c7ffb94523e5f19c5",
+    "message": "Bump renault-api to 0.4.4 (#154137)\n\nThanks!",
+    "author": "epenet",
+    "committer": "web-flow",
+    "date": "2025-10-13T09:23:33+00:00",
+    "url": "https://github.com/home-assistant/core/commit/76a0b2d61632151335452c3c7ffb94523e5f19c5"
+  },
+  {
+    "sha": "1182082c1fc4adf1d8220803917b69d4e9d655e4",
+    "message": "Bump actions/dependency-review-action from 4.8.0 to 4.8.1 (#154356)\n\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-13T09:12:30+00:00",
+    "url": "https://github.com/home-assistant/core/commit/1182082c1fc4adf1d8220803917b69d4e9d655e4"
+  },
+  {
+    "sha": "e0811558cb2f96d99444ffc6963227af3c5c712e",
+    "message": "update pysqueezebox lib to 0.13.0 (#154358)",
+    "author": "wollew",
+    "committer": "web-flow",
+    "date": "2025-10-13T09:05:33+00:00",
+    "url": "https://github.com/home-assistant/core/commit/e0811558cb2f96d99444ffc6963227af3c5c712e"
+  },
+  {
+    "sha": "d3894052184c0a899e8b2dce285e44e294d93fac",
+    "message": "Bump PyViCare to 2.54.0 (#154336)",
+    "author": "CFenner",
+    "committer": "web-flow",
+    "date": "2025-10-13T09:04:25+00:00",
+    "url": "https://github.com/home-assistant/core/commit/d3894052184c0a899e8b2dce285e44e294d93fac"
+  },
+  {
+    "sha": "3a71087c9c822eb32b7281b6eb45aeba35990b09",
+    "message": "Bump aioasuswrt to 1.5.1 (#153209)",
+    "author": "kennedyshead",
+    "committer": "web-flow",
+    "date": "2025-10-13T08:59:22+00:00",
+    "url": "https://github.com/home-assistant/core/commit/3a71087c9c822eb32b7281b6eb45aeba35990b09"
+  },
+  {
+    "sha": "c7d7cfa7ad98146320056ab394ce6da7e5ea1a9b",
+    "message": "Add Reolink IO input binary sensor (#154133)",
+    "author": "starkillerOG",
+    "committer": "web-flow",
+    "date": "2025-10-13T08:54:30+00:00",
+    "url": "https://github.com/home-assistant/core/commit/c7d7cfa7ad98146320056ab394ce6da7e5ea1a9b"
+  },
+  {
+    "sha": "e4ea79866d0f7b8c1835acccadfe439b14e2ce4b",
+    "message": "Add support for μg/m³ for Carbon Monoxide (#153158)",
+    "author": "wittypluck",
+    "committer": "web-flow",
+    "date": "2025-10-13T08:08:55+00:00",
+    "url": "https://github.com/home-assistant/core/commit/e4ea79866d0f7b8c1835acccadfe439b14e2ce4b"
+  },
+  {
+    "sha": "ddfa6f33d2fc694bfc7e68b6e122a9e2e3fbd27f",
+    "message": "Bump opower to 0.15.7 (#154351)",
+    "author": "tronikos",
+    "committer": "web-flow",
+    "date": "2025-10-13T07:07:20+00:00",
+    "url": "https://github.com/home-assistant/core/commit/ddfa6f33d2fc694bfc7e68b6e122a9e2e3fbd27f"
+  },
+  {
+    "sha": "15e99650aa9071ddac009077d26a1cf5c2cd1c3a",
+    "message": "Bump github/codeql-action from 4.30.7 to 4.30.8 (#154357)",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-13T06:32:24+00:00",
+    "url": "https://github.com/home-assistant/core/commit/15e99650aa9071ddac009077d26a1cf5c2cd1c3a"
+  },
+  {
+    "sha": "58bacbb84e1d870b18160cc67276515ce764e154",
+    "message": "Fix identifier generation for sub devices in ViCare (#154330)",
+    "author": "CFenner",
+    "committer": "web-flow",
+    "date": "2025-10-13T06:31:03+00:00",
+    "url": "https://github.com/home-assistant/core/commit/58bacbb84e1d870b18160cc67276515ce764e154"
+  },
+  {
+    "sha": "82758f76714b58cb32cc88564cc35df6431dfac5",
+    "message": "Update pyheos to 1.0.6 (#154346)",
+    "author": "cdce8p",
+    "committer": "web-flow",
+    "date": "2025-10-12T23:39:36+00:00",
+    "url": "https://github.com/home-assistant/core/commit/82758f76714b58cb32cc88564cc35df6431dfac5"
+  },
+  {
+    "sha": "7739cdc626f60562e3684a608fb1778428bc8d59",
+    "message": "Update pyControl4 to v1.5.0 (#154341)",
+    "author": "davidrecordon",
+    "committer": "web-flow",
+    "date": "2025-10-12T21:28:08+00:00",
+    "url": "https://github.com/home-assistant/core/commit/7739cdc626f60562e3684a608fb1778428bc8d59"
+  },
+  {
+    "sha": "4ca1ae61aabf101a62e2da0aa72710ff16583fbe",
+    "message": "Environment Canada station selector (#154307)\n\nCo-authored-by: Claude <noreply@anthropic.com>\nCo-authored-by: Joost Lekkerkerker <joostlek@outlook.com>",
+    "author": "michaeldavie",
+    "committer": "web-flow",
+    "date": "2025-10-12T20:34:16+00:00",
+    "url": "https://github.com/home-assistant/core/commit/4ca1ae61aabf101a62e2da0aa72710ff16583fbe"
+  },
+  {
+    "sha": "3d130a9bdf468d4959a8deff0d05b2f1038569cb",
+    "message": "Simplify generic camera tests (#154313)",
+    "author": "davet2001",
+    "committer": "web-flow",
+    "date": "2025-10-12T20:06:13+00:00",
+    "url": "https://github.com/home-assistant/core/commit/3d130a9bdf468d4959a8deff0d05b2f1038569cb"
+  },
+  {
+    "sha": "2b38f33d500dc9c45bfade432b5e3d8aff7f9acd",
+    "message": "Bump aioshelly to 13.13.0 (#154337)",
+    "author": "thecode",
+    "committer": "web-flow",
+    "date": "2025-10-12T20:01:22+00:00",
+    "url": "https://github.com/home-assistant/core/commit/2b38f33d500dc9c45bfade432b5e3d8aff7f9acd"
+  },
+  {
+    "sha": "19dedb038e1e8df84be5880bef44a20585590bfd",
+    "message": "Update nhc requirement to version 0.7.0 (#154250)",
+    "author": "VandeurenGlenn",
+    "committer": "web-flow",
+    "date": "2025-10-12T19:58:01+00:00",
+    "url": "https://github.com/home-assistant/core/commit/19dedb038e1e8df84be5880bef44a20585590bfd"
+  },
+  {
+    "sha": "59781422f78d36dbb0bd7243ea7d07c60233c310",
+    "message": "Update Snoo strings.json to include weaning_baseline (#154268)",
+    "author": "dschafer",
+    "committer": "web-flow",
+    "date": "2025-10-12T19:57:47+00:00",
+    "url": "https://github.com/home-assistant/core/commit/59781422f78d36dbb0bd7243ea7d07c60233c310"
+  },
+  {
+    "sha": "083277d1ff46c3754b56d0d3992d060543d16e96",
+    "message": "Add model_id to Husqvarna Automower (#154335)",
+    "author": "Thomas55555",
+    "committer": "web-flow",
+    "date": "2025-10-12T19:45:01+00:00",
+    "url": "https://github.com/home-assistant/core/commit/083277d1ff46c3754b56d0d3992d060543d16e96"
+  },
+  {
+    "sha": "9b9c55b37b2f91ba31cf575e23c2206551bcd2c5",
+    "message": "Updated prowlpy to 1.1.1 and changed the usage to do asynchronous calls (#154193)",
+    "author": "mgust",
+    "committer": "web-flow",
+    "date": "2025-10-12T19:17:43+00:00",
+    "url": "https://github.com/home-assistant/core/commit/9b9c55b37b2f91ba31cf575e23c2206551bcd2c5"
+  },
+  {
+    "sha": "c9d67d596b4566a809ddfd9d4d81e3a37f96ebd3",
+    "message": "Fix August integration to handle unavailable OAuth implementation at startup (#154244)",
+    "author": "bdraco",
+    "committer": "web-flow",
+    "date": "2025-10-12T19:16:22+00:00",
+    "url": "https://github.com/home-assistant/core/commit/c9d67d596b4566a809ddfd9d4d81e3a37f96ebd3"
+  },
+  {
+    "sha": "7948b352659b495e1f02d4742aa82e622d1d787a",
+    "message": "Fix Yale integration to handle unavailable OAuth implementation at startup (#154245)",
+    "author": "bdraco",
+    "committer": "web-flow",
+    "date": "2025-10-12T19:16:02+00:00",
+    "url": "https://github.com/home-assistant/core/commit/7948b352659b495e1f02d4742aa82e622d1d787a"
+  },
+  {
+    "sha": "be843970fded03c5ab2d8ad90bf08a5d4b164972",
+    "message": "bump tilt-ble to 1.0.1 (#154320)",
+    "author": "Ernst79",
+    "committer": "web-flow",
+    "date": "2025-10-12T18:38:27+00:00",
+    "url": "https://github.com/home-assistant/core/commit/be843970fded03c5ab2d8ad90bf08a5d4b164972"
+  },
+  {
+    "sha": "53b65b2fb4c9b7160ce0e9a787960f5c18449fde",
+    "message": "Bump env-canada to v0.12.1 (#154303)\n\nCo-authored-by: Claude <noreply@anthropic.com>",
+    "author": "michaeldavie",
+    "committer": "web-flow",
+    "date": "2025-10-12T18:31:02+00:00",
+    "url": "https://github.com/home-assistant/core/commit/53b65b2fb4c9b7160ce0e9a787960f5c18449fde"
+  },
+  {
+    "sha": "ac7be97245e61ff8e22b7ffc0ad96accf03ea757",
+    "message": "Bump aioamazondevices to 6.4.3 (#154293)",
+    "author": "chemelli74",
+    "committer": "web-flow",
+    "date": "2025-10-12T17:25:53+00:00",
+    "url": "https://github.com/home-assistant/core/commit/ac7be97245e61ff8e22b7ffc0ad96accf03ea757"
+  },
+  {
+    "sha": "09e539bf0e10bdf366067401d88e6cab4915cb86",
+    "message": "Fix home wiziard total increasing sensors returning 0 (#154264)",
+    "author": "jbouwh",
+    "committer": "web-flow",
+    "date": "2025-10-12T16:51:50+00:00",
+    "url": "https://github.com/home-assistant/core/commit/09e539bf0e10bdf366067401d88e6cab4915cb86"
+  },
+  {
+    "sha": "6ef1b3bad39c2ecf82c6eb964a3a175bec6d00e5",
+    "message": "Bump aioesphomeapi to 41.14.0 (#154275)",
+    "author": "bdraco",
+    "committer": "web-flow",
+    "date": "2025-10-12T16:51:05+00:00",
+    "url": "https://github.com/home-assistant/core/commit/6ef1b3bad39c2ecf82c6eb964a3a175bec6d00e5"
+  },
+  {
+    "sha": "38e46f7a53ddd14edf59914caf818be2333cd2f1",
+    "message": "Bump plugwise to v1.8.0 - add initial support for Emma (#154277)",
+    "author": "bouwew",
+    "committer": "web-flow",
+    "date": "2025-10-12T16:50:46+00:00",
+    "url": "https://github.com/home-assistant/core/commit/38e46f7a53ddd14edf59914caf818be2333cd2f1"
+  },
+  {
+    "sha": "ef60d16659a2932d5e04cbd88d0074117dd4efb0",
+    "message": "Fix Environment Canada camera entity initialization (#154302)\n\nCo-authored-by: Claude <noreply@anthropic.com>",
+    "author": "michaeldavie",
+    "committer": "web-flow",
+    "date": "2025-10-12T16:47:22+00:00",
+    "url": "https://github.com/home-assistant/core/commit/ef60d16659a2932d5e04cbd88d0074117dd4efb0"
+  },
+  {
+    "sha": "bf4f8b48a3d6eb5e05bc3b97d3028bc8015d843a",
+    "message": "Update pylint to 4.0.0 + astroid to 4.0.1 (#154311)",
+    "author": "cdce8p",
+    "committer": "web-flow",
+    "date": "2025-10-12T16:46:04+00:00",
+    "url": "https://github.com/home-assistant/core/commit/bf4f8b48a3d6eb5e05bc3b97d3028bc8015d843a"
+  },
+  {
+    "sha": "3c1496d2bbeecfde1cb53b4bcf50c3ab9471d357",
+    "message": "Add gpt-image-1-mini support (#154316)",
+    "author": "Shulyaka",
+    "committer": "web-flow",
+    "date": "2025-10-12T16:44:38+00:00",
+    "url": "https://github.com/home-assistant/core/commit/3c1496d2bbeecfde1cb53b4bcf50c3ab9471d357"
+  },
+  {
+    "sha": "d457787639154d871effbcf0f7e4e2a2615d9f0d",
+    "message": "Move URL out of Overkiz Config Flow descriptions (#154315)",
+    "author": "iMicknl",
+    "committer": "web-flow",
+    "date": "2025-10-12T16:23:24+00:00",
+    "url": "https://github.com/home-assistant/core/commit/d457787639154d871effbcf0f7e4e2a2615d9f0d"
+  },
+  {
+    "sha": "de4bfd6f05e813ade604c27e71e21882011af65d",
+    "message": "Bump pyOverkiz to 1.19.0 in Overkiz (#154310)",
+    "author": "iMicknl",
+    "committer": "web-flow",
+    "date": "2025-10-12T16:07:19+00:00",
+    "url": "https://github.com/home-assistant/core/commit/de4bfd6f05e813ade604c27e71e21882011af65d"
+  },
+  {
+    "sha": "34c5748132a93fb9d82d837565ccd71caea1277c",
+    "message": "Align Shelly `async_setup_entry` in platforms (#154142)\n\nCo-authored-by: Simone Chemelli <simone.chemelli@gmail.com>",
+    "author": "thecode",
+    "committer": "web-flow",
+    "date": "2025-10-12T15:41:54+00:00",
+    "url": "https://github.com/home-assistant/core/commit/34c5748132a93fb9d82d837565ccd71caea1277c"
+  },
+  {
+    "sha": "5bfd9620db03eef2ae408ebca05dc96a21ec902d",
+    "message": "Handle Wyoming config entries with missing info (#154186)",
+    "author": "synesthesiam",
+    "committer": "web-flow",
+    "date": "2025-10-12T15:23:09+00:00",
+    "url": "https://github.com/home-assistant/core/commit/5bfd9620db03eef2ae408ebca05dc96a21ec902d"
+  },
+  {
+    "sha": "6f8766e4bd8ae7c24c7957f274b69f818424a61f",
+    "message": "Update config flow strings for Environment Canada (#154242)",
+    "author": "michaeldavie",
+    "committer": "web-flow",
+    "date": "2025-10-12T09:49:29+00:00",
+    "url": "https://github.com/home-assistant/core/commit/6f8766e4bd8ae7c24c7957f274b69f818424a61f"
+  },
+  {
+    "sha": "d3b519846b747a2462d0f39eb05c2467e7c0dbcc",
+    "message": "Bump pyprobeplus to 1.1.0 (#154265)",
+    "author": "pantherale0",
+    "committer": "web-flow",
+    "date": "2025-10-12T08:06:00+00:00",
+    "url": "https://github.com/home-assistant/core/commit/d3b519846b747a2462d0f39eb05c2467e7c0dbcc"
+  },
+  {
+    "sha": "36d952800b46660c70f34040988a4bc9ae41893a",
+    "message": "Move url like strings to placeholders for nibe (#154249)",
+    "author": "elupus",
+    "committer": "web-flow",
+    "date": "2025-10-11T22:11:23+00:00",
+    "url": "https://github.com/home-assistant/core/commit/36d952800b46660c70f34040988a4bc9ae41893a"
+  },
+  {
+    "sha": "b832561e53d2f33475951b832a35e9947c2b9c30",
+    "message": "Move URL out of Mastodon strings.json (#154231)",
+    "author": "andrew-codechimp",
+    "committer": "web-flow",
+    "date": "2025-10-11T22:07:40+00:00",
+    "url": "https://github.com/home-assistant/core/commit/b832561e53d2f33475951b832a35e9947c2b9c30"
+  },
+  {
+    "sha": "c59d295bf2b5aa5aa9e3992a4e4b1475778beef5",
+    "message": "Add description placeholders in Uptime Kuma config flow (#154252)\n\nSigned-off-by: tr4nt0r <4445816+tr4nt0r@users.noreply.github.com>",
+    "author": "tr4nt0r",
+    "committer": "web-flow",
+    "date": "2025-10-11T22:06:29+00:00",
+    "url": "https://github.com/home-assistant/core/commit/c59d295bf2b5aa5aa9e3992a4e4b1475778beef5"
+  },
+  {
+    "sha": "6e28e3aed1a93f5acdf022d165f58e2df8316281",
+    "message": "Move developer registration url out of strings.json file (#154261)",
+    "author": "ogruendel",
+    "committer": "web-flow",
+    "date": "2025-10-11T22:04:59+00:00",
+    "url": "https://github.com/home-assistant/core/commit/6e28e3aed1a93f5acdf022d165f58e2df8316281"
+  },
+  {
+    "sha": "6d8944d37959eab3075ab6b9252c3ee6789a696a",
+    "message": "Fix multiple definition of DEFAULT_PORT and DEFAULT_RETAIN constants (#154255)",
+    "author": "kennedyshead",
+    "committer": "web-flow",
+    "date": "2025-10-11T21:47:18+00:00",
+    "url": "https://github.com/home-assistant/core/commit/6d8944d37959eab3075ab6b9252c3ee6789a696a"
+  },
+  {
+    "sha": "762fd6d241eaf964ae01f0cf59b249a76b565c38",
+    "message": "Move URL out of Aemet strings.json (#154225)",
+    "author": "joostlek",
+    "committer": "web-flow",
+    "date": "2025-10-11T17:52:51+00:00",
+    "url": "https://github.com/home-assistant/core/commit/762fd6d241eaf964ae01f0cf59b249a76b565c38"
+  },
+  {
+    "sha": "4c6500e7a413f40ef005f8ce0390561a80f786f0",
+    "message": "Bump aioamazondevices to 6.4.1 (#154228)",
+    "author": "chemelli74",
+    "committer": "web-flow",
+    "date": "2025-10-11T16:58:14+00:00",
+    "url": "https://github.com/home-assistant/core/commit/4c6500e7a413f40ef005f8ce0390561a80f786f0"
+  },
+  {
+    "sha": "cdc224715f426efdefa8983830ab60e7d5e3f989",
+    "message": "Fix inconsistent naming of MQTT test config globals (#154221)",
+    "author": "jbouwh",
+    "committer": "web-flow",
+    "date": "2025-10-11T14:29:13+00:00",
+    "url": "https://github.com/home-assistant/core/commit/cdc224715f426efdefa8983830ab60e7d5e3f989"
+  },
+  {
+    "sha": "648b250fc8451d2e4a7deda4d563599793ddbc0d",
+    "message": "Bump frontend 20251001.4 (#154218)",
+    "author": "piitaya",
+    "committer": "web-flow",
+    "date": "2025-10-11T13:33:06+00:00",
+    "url": "https://github.com/home-assistant/core/commit/648b250fc8451d2e4a7deda4d563599793ddbc0d"
+  },
+  {
+    "sha": "ba61562300a05cb55ad5a0f47740b781837f74e1",
+    "message": "Bump kegtron-ble to 1.0.2 (#154207)",
+    "author": "Ernst79",
+    "committer": "web-flow",
+    "date": "2025-10-11T13:27:25+00:00",
+    "url": "https://github.com/home-assistant/core/commit/ba61562300a05cb55ad5a0f47740b781837f74e1"
+  },
+  {
+    "sha": "8d67182e0ee70bc8cc05038da36abdf8718c3bce",
+    "message": "[ci] No longer install setuptools + wheel by default (#154212)",
+    "author": "cdce8p",
+    "committer": "web-flow",
+    "date": "2025-10-11T13:26:04+00:00",
+    "url": "https://github.com/home-assistant/core/commit/8d67182e0ee70bc8cc05038da36abdf8718c3bce"
+  },
+  {
+    "sha": "3ce1ef4c3f3d5c0ed3c3b0ef3d6494b13323de7d",
+    "message": "Use Entity Description in Shelly light platform (#154102)",
+    "author": "thecode",
+    "committer": "web-flow",
+    "date": "2025-10-11T13:15:48+00:00",
+    "url": "https://github.com/home-assistant/core/commit/3ce1ef4c3f3d5c0ed3c3b0ef3d6494b13323de7d"
+  },
+  {
+    "sha": "bde4eb50111a72f9717fe73ee5929e50eb06911b",
+    "message": "Rename Matter `SolarPower` fixture to `Solar inverter` (#154201)\n\nThe goal is to facilitate understanding for the introduction of Matter namespaces and tags:\n - https://github.com/home-assistant/core/pull/152754",
+    "author": "lboue",
+    "committer": "web-flow",
+    "date": "2025-10-11T10:16:37+00:00",
+    "url": "https://github.com/home-assistant/core/commit/bde4eb50111a72f9717fe73ee5929e50eb06911b"
+  },
+  {
+    "sha": "a58a7065b690bb1ec6eb3ca37fa22605d99acc2b",
+    "message": "Remove redudant state write in Smart Meter Texas (#154126)",
+    "author": "srirams",
+    "committer": "web-flow",
+    "date": "2025-10-11T08:32:10+00:00",
+    "url": "https://github.com/home-assistant/core/commit/a58a7065b690bb1ec6eb3ca37fa22605d99acc2b"
+  },
+  {
+    "sha": "0c9b72bf1dcdf55c4c04fd29245939ccf9db9c2a",
+    "message": "Update pylint to 3.3.9 (#154194)",
+    "author": "cdce8p",
+    "committer": "web-flow",
+    "date": "2025-10-11T07:31:36+00:00",
+    "url": "https://github.com/home-assistant/core/commit/0c9b72bf1dcdf55c4c04fd29245939ccf9db9c2a"
+  },
+  {
+    "sha": "541d94d8c6d4cf4f5b7832c889f9715a24556473",
+    "message": "Record `last_reported` for KNX sensor entitiy states (#154169)",
+    "author": "farmio",
+    "committer": "web-flow",
+    "date": "2025-10-11T06:21:51+00:00",
+    "url": "https://github.com/home-assistant/core/commit/541d94d8c6d4cf4f5b7832c889f9715a24556473"
+  },
+  {
+    "sha": "c370c86a4ff650a7a8c92a3bb697e3c9c22af6a8",
+    "message": "Use custom string for Oral-B no-devices-found message (#154183)",
+    "author": "abmantis",
+    "committer": "web-flow",
+    "date": "2025-10-10T21:08:38+00:00",
+    "url": "https://github.com/home-assistant/core/commit/c370c86a4ff650a7a8c92a3bb697e3c9c22af6a8"
+  },
+  {
+    "sha": "bc6accf4ae2df507f481e52175a3ee4ed5743177",
+    "message": "Add missing entity category and icons for smlight integration (#154131)",
+    "author": "piitaya",
+    "committer": "web-flow",
+    "date": "2025-10-10T19:30:32+00:00",
+    "url": "https://github.com/home-assistant/core/commit/bc6accf4ae2df507f481e52175a3ee4ed5743177"
+  },
+  {
+    "sha": "d40eeee42293328fb793d1b1a1764b49d842c5d8",
+    "message": "Remove deprecated ConfigSource from core (#154112)",
+    "author": "gjohansson-ST",
+    "committer": "web-flow",
+    "date": "2025-10-10T16:23:13+00:00",
+    "url": "https://github.com/home-assistant/core/commit/d40eeee42293328fb793d1b1a1764b49d842c5d8"
+  },
+  {
+    "sha": "c9d9730c4a26ae63c08f6bf9de18b003dd7a7310",
+    "message": "Change domain and name of Nintendo Switch parental controls integration (#153893)",
+    "author": "emontnemery",
+    "committer": "web-flow",
+    "date": "2025-10-10T15:11:10+00:00",
+    "url": "https://github.com/home-assistant/core/commit/c9d9730c4a26ae63c08f6bf9de18b003dd7a7310"
+  },
+  {
+    "sha": "d3a8f3191bb1aa8c7f1c161b277056aa5fd047c1",
+    "message": "Add Speech-to-Text (stt) to elevenlabs (#147838)\n\nCo-authored-by: Norbert Rittel <norbert@rittel.de>",
+    "author": "ehendrix23",
+    "committer": "web-flow",
+    "date": "2025-10-10T15:01:22+00:00",
+    "url": "https://github.com/home-assistant/core/commit/d3a8f3191bb1aa8c7f1c161b277056aa5fd047c1"
+  },
+  {
+    "sha": "cb3829ddeea1b6c62972b7bc77781e64183d8c47",
+    "message": "Add buttons to Volvo integration (#153272)\n\nCo-authored-by: Erwin Douna <e.douna@gmail.com>",
+    "author": "thomasddn",
+    "committer": "web-flow",
+    "date": "2025-10-10T14:51:35+00:00",
+    "url": "https://github.com/home-assistant/core/commit/cb3829ddeea1b6c62972b7bc77781e64183d8c47"
+  },
+  {
+    "sha": "73383e6c2667bb1f43115d455a1f6236ea4e4058",
+    "message": "Add reconfigure flow in Google Assistant SDK (#153802)",
+    "author": "tronikos",
+    "committer": "web-flow",
+    "date": "2025-10-10T14:24:46+00:00",
+    "url": "https://github.com/home-assistant/core/commit/73383e6c2667bb1f43115d455a1f6236ea4e4058"
+  },
+  {
+    "sha": "217894ee8ba2a1019f4c55634d7bc9ff809283bb",
+    "message": "Update knx-frontend to 2025.10.9.185845 (#154103)",
+    "author": "farmio",
+    "committer": "web-flow",
+    "date": "2025-10-10T14:24:14+00:00",
+    "url": "https://github.com/home-assistant/core/commit/217894ee8ba2a1019f4c55634d7bc9ff809283bb"
+  },
+  {
+    "sha": "c7321a337e78978f99dbdd9cbb33d9367973742d",
+    "message": "Add device_tracker platform to Volvo integration (#153437)",
+    "author": "thomasddn",
+    "committer": "web-flow",
+    "date": "2025-10-10T14:23:07+00:00",
+    "url": "https://github.com/home-assistant/core/commit/c7321a337e78978f99dbdd9cbb33d9367973742d"
+  },
+  {
+    "sha": "517124dfbe315a7d67cb728c4bcb0b672d7ec476",
+    "message": "Anthropic web search support (#153753)",
+    "author": "Shulyaka",
+    "committer": "web-flow",
+    "date": "2025-10-10T14:21:21+00:00",
+    "url": "https://github.com/home-assistant/core/commit/517124dfbe315a7d67cb728c4bcb0b672d7ec476"
+  },
+  {
+    "sha": "f49299b0098135ddb996bdf317d4b1e681df1ffb",
+    "message": "Add edit message media feature for Telegram bot (#151034)",
+    "author": "hanwg",
+    "committer": "web-flow",
+    "date": "2025-10-10T13:50:54+00:00",
+    "url": "https://github.com/home-assistant/core/commit/f49299b0098135ddb996bdf317d4b1e681df1ffb"
+  },
+  {
+    "sha": "1001da08f6860f9110b1b988cba04c00480976bb",
+    "message": "Fix Shelly RPC cover update when the device is not initialized (#154159)",
+    "author": "thecode",
+    "committer": "web-flow",
+    "date": "2025-10-10T13:50:45+00:00",
+    "url": "https://github.com/home-assistant/core/commit/1001da08f6860f9110b1b988cba04c00480976bb"
+  },
+  {
+    "sha": "0da019404c93476971ef02b5af88e56620877c87",
+    "message": "Remove deprecated extra attributes from fritzbox climate (#154152)",
+    "author": "flabbamann",
+    "committer": "web-flow",
+    "date": "2025-10-10T13:48:22+00:00",
+    "url": "https://github.com/home-assistant/core/commit/0da019404c93476971ef02b5af88e56620877c87"
+  },
+  {
+    "sha": "9a4280d0de8d6f341694cbb1130b63c1d4b44101",
+    "message": "Add attachments support to OpenRouter AI task (#154161)",
+    "author": "sairon",
+    "committer": "web-flow",
+    "date": "2025-10-10T13:44:33+00:00",
+    "url": "https://github.com/home-assistant/core/commit/9a4280d0de8d6f341694cbb1130b63c1d4b44101"
+  },
+  {
+    "sha": "c28e105df5623b4dc7a4fcaa969b86e6a7f6cadf",
+    "message": "Pooldose update api (#153497)\n\nCo-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>\nCo-authored-by: Joostlek <joostlek@outlook.com>",
+    "author": "lmaertin",
+    "committer": "web-flow",
+    "date": "2025-10-10T13:43:47+00:00",
+    "url": "https://github.com/home-assistant/core/commit/c28e105df5623b4dc7a4fcaa969b86e6a7f6cadf"
+  },
+  {
+    "sha": "68787248f6355b05edb0b81ae119ab685c45fbf3",
+    "message": "Update xknx to 3.9.1 (#154146)",
+    "author": "farmio",
+    "committer": "web-flow",
+    "date": "2025-10-10T13:42:38+00:00",
+    "url": "https://github.com/home-assistant/core/commit/68787248f6355b05edb0b81ae119ab685c45fbf3"
+  },
+  {
+    "sha": "36be6b6187a6203ff2cb4071988216a4b413f861",
+    "message": "Add configured number to Satel Integra subentry titles (#154155)",
+    "author": "Tommatheussen",
+    "committer": "web-flow",
+    "date": "2025-10-10T13:27:23+00:00",
+    "url": "https://github.com/home-assistant/core/commit/36be6b6187a6203ff2cb4071988216a4b413f861"
+  },
+  {
+    "sha": "42dea92c516bf8fcba0b3041860f2395c559236b",
+    "message": "Add time platform to nintendo_parental integration (#153866)\n\nCo-authored-by: Erik Montnemery <erik@montnemery.com>",
+    "author": "pantherale0",
+    "committer": "web-flow",
+    "date": "2025-10-10T13:20:59+00:00",
+    "url": "https://github.com/home-assistant/core/commit/42dea92c516bf8fcba0b3041860f2395c559236b"
+  },
+  {
+    "sha": "4b828d47536d57772cf2c75d67ca0374f8e3cac3",
+    "message": "IOmeter bump version v0.2.0 (#154150)",
+    "author": "jukrebs",
+    "committer": "web-flow",
+    "date": "2025-10-10T13:15:58+00:00",
+    "url": "https://github.com/home-assistant/core/commit/4b828d47536d57772cf2c75d67ca0374f8e3cac3"
+  },
+  {
+    "sha": "8e79c38f34ceb4bbbd9c3e765ed60870770c65a2",
+    "message": "Bump deebot-client to 15.1.0 (#154154)",
+    "author": "edenhaus",
+    "committer": "web-flow",
+    "date": "2025-10-10T13:07:45+00:00",
+    "url": "https://github.com/home-assistant/core/commit/8e79c38f34ceb4bbbd9c3e765ed60870770c65a2"
+  },
+  {
+    "sha": "c92107b8d4608e32e85298e264f006c9abb3180b",
+    "message": "Inherit `MatterEntityDescription` in Matter entities (#154083)",
+    "author": "jvmahon",
+    "committer": "web-flow",
+    "date": "2025-10-10T13:04:01+00:00",
+    "url": "https://github.com/home-assistant/core/commit/c92107b8d4608e32e85298e264f006c9abb3180b"
+  },
+  {
+    "sha": "b25622f40e8f4bd75be52bb76341a02fb11a3c97",
+    "message": "Use SI constants in CO unit converter (#153187)",
+    "author": "epenet",
+    "committer": "web-flow",
+    "date": "2025-10-10T12:59:20+00:00",
+    "url": "https://github.com/home-assistant/core/commit/b25622f40e8f4bd75be52bb76341a02fb11a3c97"
+  },
+  {
+    "sha": "e887d5e6ad1b44c1cde8e16ebb2d72448b2f3104",
+    "message": "Fix delay_on and auto_off with multiple triggers (#153839)",
+    "author": "Petro31",
+    "committer": "web-flow",
+    "date": "2025-10-10T12:21:11+00:00",
+    "url": "https://github.com/home-assistant/core/commit/e887d5e6ad1b44c1cde8e16ebb2d72448b2f3104"
+  },
+  {
+    "sha": "1f19e40cfe12a7f3b93afa72e3f0804a327fb971",
+    "message": "Adjust OTBR config entry name for ZBT-2 (#153940)",
+    "author": "TheJulianJES",
+    "committer": "web-flow",
+    "date": "2025-10-10T12:19:08+00:00",
+    "url": "https://github.com/home-assistant/core/commit/1f19e40cfe12a7f3b93afa72e3f0804a327fb971"
+  },
+  {
+    "sha": "3d2d2271d3bf1d485bbf56fc77cad91c6c47cce9",
+    "message": "Update frontend to 20251001.2 (#154143)",
+    "author": "bramkragten",
+    "committer": "web-flow",
+    "date": "2025-10-10T12:08:17+00:00",
+    "url": "https://github.com/home-assistant/core/commit/3d2d2271d3bf1d485bbf56fc77cad91c6c47cce9"
+  },
+  {
+    "sha": "d1dd5eecd641210de59c8bee0a2e6e2babd21f78",
+    "message": "use a consistent python version for `uv` (#154022)",
+    "author": "jkt628",
+    "committer": "web-flow",
+    "date": "2025-10-10T11:59:45+00:00",
+    "url": "https://github.com/home-assistant/core/commit/d1dd5eecd641210de59c8bee0a2e6e2babd21f78"
+  },
+  {
+    "sha": "cdec29ffb798ccf810a35d7cfeb4890df5e73849",
+    "message": "Add MQTT select subentry support (#153637)",
+    "author": "jbouwh",
+    "committer": "web-flow",
+    "date": "2025-10-10T11:46:21+00:00",
+    "url": "https://github.com/home-assistant/core/commit/cdec29ffb798ccf810a35d7cfeb4890df5e73849"
+  },
+  {
+    "sha": "07f3e00f1856f0fb8a38b96bec02c4f4b4a84b64",
+    "message": "Fix for multiple Lyrion Music Server on a single Home Assistant server for Squeezebox (#154081)",
+    "author": "peteS-UK",
+    "committer": "web-flow",
+    "date": "2025-10-10T11:36:46+00:00",
+    "url": "https://github.com/home-assistant/core/commit/07f3e00f1856f0fb8a38b96bec02c4f4b4a84b64"
+  },
+  {
+    "sha": "084d029168ddee66f3fc5e8e219097e1ebcd4bc3",
+    "message": "Add Reolink survaillance rule switch entities (#154132)\n\nCo-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>",
+    "author": "starkillerOG",
+    "committer": "web-flow",
+    "date": "2025-10-10T11:35:07+00:00",
+    "url": "https://github.com/home-assistant/core/commit/084d029168ddee66f3fc5e8e219097e1ebcd4bc3"
+  },
+  {
+    "sha": "17e997ee18d3e5c1d7eb0a976c1308db4a2fdddd",
+    "message": "Add module-level statistics to SolarEdge (#152581)",
+    "author": "tronikos",
+    "committer": "web-flow",
+    "date": "2025-10-10T11:07:39+00:00",
+    "url": "https://github.com/home-assistant/core/commit/17e997ee18d3e5c1d7eb0a976c1308db4a2fdddd"
+  },
+  {
+    "sha": "16d4c6c95a69379c58f17f67b4325050dc5260b9",
+    "message": "Add Spotless series features to Home Connect integration (#153016)",
+    "author": "Diegorro98",
+    "committer": "web-flow",
+    "date": "2025-10-10T11:00:17+00:00",
+    "url": "https://github.com/home-assistant/core/commit/16d4c6c95a69379c58f17f67b4325050dc5260b9"
+  },
+  {
+    "sha": "0205a636ef897ff35244b054715386e291a2f21e",
+    "message": "Filter out invalid Renault vehicles (#154070)\n\nCo-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>",
+    "author": "epenet",
+    "committer": "web-flow",
+    "date": "2025-10-10T10:52:21+00:00",
+    "url": "https://github.com/home-assistant/core/commit/0205a636ef897ff35244b054715386e291a2f21e"
+  },
+  {
+    "sha": "4707fd2f9465b25b72dc1433779c2af809f8829c",
+    "message": "Update quality scale for Telegram bot (#154122)",
+    "author": "hanwg",
+    "committer": "web-flow",
+    "date": "2025-10-10T10:47:55+00:00",
+    "url": "https://github.com/home-assistant/core/commit/4707fd2f9465b25b72dc1433779c2af809f8829c"
+  },
+  {
+    "sha": "ad3cadab8338613bea79ce45ed68b2f0531c63e2",
+    "message": "Bump propcache to 0.4.1 (#154033)",
+    "author": "bdraco",
+    "committer": "web-flow",
+    "date": "2025-10-10T10:45:58+00:00",
+    "url": "https://github.com/home-assistant/core/commit/ad3cadab8338613bea79ce45ed68b2f0531c63e2"
+  },
+  {
+    "sha": "3fce8154158aa95c25426dc9387b3b8d775cc07b",
+    "message": "Add reauthentication to Nintendo Switch Parental controls integration (#154077)",
+    "author": "pantherale0",
+    "committer": "web-flow",
+    "date": "2025-10-10T10:31:46+00:00",
+    "url": "https://github.com/home-assistant/core/commit/3fce8154158aa95c25426dc9387b3b8d775cc07b"
+  },
+  {
+    "sha": "ee67619cb1d9cd83aa628fa748a284a922821314",
+    "message": "Add mg/m³ as a valid UOM for sensor/number Carbon Monoxide device class (#154074)\n\nCo-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>\nCo-authored-by: Abílio Costa <abmantis@users.noreply.github.com>",
+    "author": "emontnemery",
+    "committer": "web-flow",
+    "date": "2025-10-10T10:31:31+00:00",
+    "url": "https://github.com/home-assistant/core/commit/ee67619cb1d9cd83aa628fa748a284a922821314"
+  },
+  {
+    "sha": "1a744a2c9184cf61c9cb561d9b72d19ada44c4e7",
+    "message": "Fix HA hardware configuration message for Thread without HAOS (#153933)",
+    "author": "TheJulianJES",
+    "committer": "web-flow",
+    "date": "2025-10-10T09:37:43+00:00",
+    "url": "https://github.com/home-assistant/core/commit/1a744a2c9184cf61c9cb561d9b72d19ada44c4e7"
+  },
+  {
+    "sha": "951978e4834472e643ff38042a8b2523915cbbb6",
+    "message": "Include unit class in `units_changed` statistics issue (#154069)",
+    "author": "emontnemery",
+    "committer": "web-flow",
+    "date": "2025-10-10T07:50:40+00:00",
+    "url": "https://github.com/home-assistant/core/commit/951978e4834472e643ff38042a8b2523915cbbb6"
+  },
+  {
+    "sha": "54d30377d35794268e62d2b12194d480fc204684",
+    "message": "Add ConfigFlow to Prowl integration (#133771)\n\nCo-authored-by: Norbert Rittel <norbert@rittel.de>",
+    "author": "mgust",
+    "committer": "web-flow",
+    "date": "2025-10-10T07:41:45+00:00",
+    "url": "https://github.com/home-assistant/core/commit/54d30377d35794268e62d2b12194d480fc204684"
+  },
+  {
+    "sha": "eb04dda19791c4a57fbf767fc70a99ac982a4bd4",
+    "message": "Use Entity Description in Shelly BLU TRV button (#154118)",
+    "author": "thecode",
+    "committer": "web-flow",
+    "date": "2025-10-10T07:24:08+00:00",
+    "url": "https://github.com/home-assistant/core/commit/eb04dda19791c4a57fbf767fc70a99ac982a4bd4"
+  },
+  {
+    "sha": "1e192aadfafa4218f8523db093168ad7b5255958",
+    "message": "`sharkiq` dependency bump to 1.4.2 (#153931)",
+    "author": "Freebien",
+    "committer": "web-flow",
+    "date": "2025-10-10T06:40:20+00:00",
+    "url": "https://github.com/home-assistant/core/commit/1e192aadfafa4218f8523db093168ad7b5255958"
+  },
+  {
+    "sha": "6f680f3d03c006bcba6af0bfdaf69fab114f716d",
+    "message": "Portainer fix offline endpoint (#154101)",
+    "author": "erwindouna",
+    "committer": "web-flow",
+    "date": "2025-10-10T06:14:49+00:00",
+    "url": "https://github.com/home-assistant/core/commit/6f680f3d03c006bcba6af0bfdaf69fab114f716d"
+  },
+  {
+    "sha": "f0663dc275fc1057d1e37cab47c54e63a31b5126",
+    "message": "Bump reolink-aio to 0.16.2 (#154117)",
+    "author": "starkillerOG",
+    "committer": "web-flow",
+    "date": "2025-10-09T23:20:11+00:00",
+    "url": "https://github.com/home-assistant/core/commit/f0663dc275fc1057d1e37cab47c54e63a31b5126"
+  },
+  {
+    "sha": "96bb67bef9400efb1ccc5abd60d627a191687d08",
+    "message": "Z-Wave: ESPHome discovery to update all options (#154113)",
+    "author": "balloob",
+    "committer": "web-flow",
+    "date": "2025-10-09T21:14:53+00:00",
+    "url": "https://github.com/home-assistant/core/commit/96bb67bef9400efb1ccc5abd60d627a191687d08"
+  },
+  {
+    "sha": "929d76e2367ff7fdb0fe8a6c5fd9c2293a169550",
+    "message": "Add validation for ObjectSelector (#153081)",
+    "author": "gjohansson-ST",
+    "committer": "web-flow",
+    "date": "2025-10-09T19:46:03+00:00",
+    "url": "https://github.com/home-assistant/core/commit/929d76e2367ff7fdb0fe8a6c5fd9c2293a169550"
+  },
+  {
+    "sha": "fe1ff083de53f263febc2b2f8a09a56e4b418c4b",
+    "message": "Improve comments in the core config (#154096)",
+    "author": "arturpragacz",
+    "committer": "web-flow",
+    "date": "2025-10-09T19:08:16+00:00",
+    "url": "https://github.com/home-assistant/core/commit/fe1ff083de53f263febc2b2f8a09a56e4b418c4b"
+  },
+  {
+    "sha": "90c68f8ad0a8aac692d04aa7a0a097c85da98b03",
+    "message": "Prevent reloading the ZHA integration while adapter firmware is being updated (#152626)",
+    "author": "puddly",
+    "committer": "web-flow",
+    "date": "2025-10-09T19:00:02+00:00",
+    "url": "https://github.com/home-assistant/core/commit/90c68f8ad0a8aac692d04aa7a0a097c85da98b03"
+  },
+  {
+    "sha": "6b79aa773867c9569995ee118a9081286933680c",
+    "message": "Use Entity Description in Shelly cover platform (#154085)",
+    "author": "thecode",
+    "committer": "web-flow",
+    "date": "2025-10-09T18:04:06+00:00",
+    "url": "https://github.com/home-assistant/core/commit/6b79aa773867c9569995ee118a9081286933680c"
+  },
+  {
+    "sha": "f6fb4c8d5a26d496ca0ebe790776bc208386e83d",
+    "message": "Add unique id to nederlandse spoorwegen (#154013)",
+    "author": "joostlek",
+    "committer": "web-flow",
+    "date": "2025-10-09T17:00:47+00:00",
+    "url": "https://github.com/home-assistant/core/commit/f6fb4c8d5a26d496ca0ebe790776bc208386e83d"
+  },
+  {
+    "sha": "a6e575ecfa5b1f4e4073083cfc4baae003cd44e4",
+    "message": "Add diagnostics for Telegram bot (#154016)",
+    "author": "hanwg",
+    "committer": "web-flow",
+    "date": "2025-10-09T16:20:00+00:00",
+    "url": "https://github.com/home-assistant/core/commit/a6e575ecfa5b1f4e4073083cfc4baae003cd44e4"
+  },
+  {
+    "sha": "85392ae16738d434b4b0628391b7363245f76f03",
+    "message": "Bump dependency for Volvo integration (#154084)",
+    "author": "thomasddn",
+    "committer": "web-flow",
+    "date": "2025-10-09T16:15:22+00:00",
+    "url": "https://github.com/home-assistant/core/commit/85392ae16738d434b4b0628391b7363245f76f03"
+  },
+  {
+    "sha": "9d124be491d2f3b2082deaecd0fe2ed41f750518",
+    "message": "Remove deprecated set state directly in alarmcontrolpanel (#154038)",
+    "author": "gjohansson-ST",
+    "committer": "web-flow",
+    "date": "2025-10-09T16:06:13+00:00",
+    "url": "https://github.com/home-assistant/core/commit/9d124be491d2f3b2082deaecd0fe2ed41f750518"
+  },
+  {
+    "sha": "8bca3931ab5484af90aa532311b0c59038977a44",
+    "message": "Remove deprecated cover state constants (#154037)",
+    "author": "gjohansson-ST",
+    "committer": "web-flow",
+    "date": "2025-10-09T16:05:49+00:00",
+    "url": "https://github.com/home-assistant/core/commit/8bca3931ab5484af90aa532311b0c59038977a44"
+  },
+  {
+    "sha": "0367a01287d37a9fe62eda12092cb4506f83b07b",
+    "message": "Enable strict typing for GitHub integration (#154048)",
+    "author": "HarlemSquirrel",
+    "committer": "web-flow",
+    "date": "2025-10-09T15:50:24+00:00",
+    "url": "https://github.com/home-assistant/core/commit/0367a01287d37a9fe62eda12092cb4506f83b07b"
+  },
+  {
+    "sha": "86e2c2f36182c1d770a55a595da07fa939d0ad80",
+    "message": "Add jet lag prevention event support to Sleep as Android integration (#154075)",
+    "author": "tr4nt0r",
+    "committer": "web-flow",
+    "date": "2025-10-09T15:48:44+00:00",
+    "url": "https://github.com/home-assistant/core/commit/86e2c2f36182c1d770a55a595da07fa939d0ad80"
+  },
+  {
+    "sha": "335c8e50a28bebcea1827912a151dd0dd30c5518",
+    "message": "Add switchbot_cloud climate TURN_OFF, TURN_ON support. (#154017)",
+    "author": "danada",
+    "committer": "web-flow",
+    "date": "2025-10-09T15:47:26+00:00",
+    "url": "https://github.com/home-assistant/core/commit/335c8e50a28bebcea1827912a151dd0dd30c5518"
+  },
+  {
+    "sha": "8152a9e5da2102a98b252d0032562842831d3aeb",
+    "message": "Update Citybikes component with third-party library and fields (#151009)",
+    "author": "eskerda",
+    "committer": "web-flow",
+    "date": "2025-10-09T15:27:31+00:00",
+    "url": "https://github.com/home-assistant/core/commit/8152a9e5da2102a98b252d0032562842831d3aeb"
+  },
+  {
+    "sha": "250e562caf004e66758039d8ae7c01e56367fec8",
+    "message": "Fix devcontainer mistakenly using Python 3.14 (#154046)",
+    "author": "felipecrs",
+    "committer": "web-flow",
+    "date": "2025-10-09T15:25:59+00:00",
+    "url": "https://github.com/home-assistant/core/commit/250e562caf004e66758039d8ae7c01e56367fec8"
+  },
+  {
+    "sha": "a3b641e53d571c73a8335c969d54aab31362ac5b",
+    "message": "Bump brother to version 5.1.1 (#154080)",
+    "author": "bieniu",
+    "committer": "web-flow",
+    "date": "2025-10-09T15:00:41+00:00",
+    "url": "https://github.com/home-assistant/core/commit/a3b641e53d571c73a8335c969d54aab31362ac5b"
+  },
+  {
+    "sha": "135ea4c02ef93bf40bec309336d526a364785ab7",
+    "message": "Fix Shelly orphaned entity removal logic (#154031)",
+    "author": "thecode",
+    "committer": "web-flow",
+    "date": "2025-10-09T13:21:58+00:00",
+    "url": "https://github.com/home-assistant/core/commit/135ea4c02ef93bf40bec309336d526a364785ab7"
+  },
+  {
+    "sha": "bc980c1212a61b85ea13d1e1cb4bae7f082af815",
+    "message": "Bump aioamazondevices to 6.4.0 (#154071)",
+    "author": "chemelli74",
+    "committer": "web-flow",
+    "date": "2025-10-09T13:20:25+00:00",
+    "url": "https://github.com/home-assistant/core/commit/bc980c1212a61b85ea13d1e1cb4bae7f082af815"
+  },
+  {
+    "sha": "59ca88a7e83a4cab2cb55b5feeccc60cd876dcef",
+    "message": "Update Shelly block valve platform to use entity description (#154068)",
+    "author": "thecode",
+    "committer": "web-flow",
+    "date": "2025-10-09T09:05:19+00:00",
+    "url": "https://github.com/home-assistant/core/commit/59ca88a7e83a4cab2cb55b5feeccc60cd876dcef"
+  },
+  {
+    "sha": "d45114cd11bcbb4512abab0325d4dc0ecbd4cf4c",
+    "message": "Improve unit handling in recorder (#153941)",
+    "author": "emontnemery",
+    "committer": "web-flow",
+    "date": "2025-10-09T08:29:42+00:00",
+    "url": "https://github.com/home-assistant/core/commit/d45114cd11bcbb4512abab0325d4dc0ecbd4cf4c"
+  },
+  {
+    "sha": "2eba650064334d2b36be711e997d8dce701786f6",
+    "message": "Mark Shelly docs-troubleshooting as done (#154066)",
+    "author": "davidrapan",
+    "committer": "web-flow",
+    "date": "2025-10-09T08:22:32+00:00",
+    "url": "https://github.com/home-assistant/core/commit/2eba650064334d2b36be711e997d8dce701786f6"
+  },
+  {
+    "sha": "de4adb8855ab68a0bfe55c2b070ba2213e7e0c5f",
+    "message": "Make sensor names translatable in OpenWeatherMap integration (#153872)",
+    "author": "CFenner",
+    "committer": "web-flow",
+    "date": "2025-10-09T07:47:25+00:00",
+    "url": "https://github.com/home-assistant/core/commit/de4adb8855ab68a0bfe55c2b070ba2213e7e0c5f"
+  },
+  {
+    "sha": "1d86c03b02ae5551518522768fb0c06384ea2284",
+    "message": "Migrate Nederlandse Spoorwegen sensor to timestamp (#154011)",
+    "author": "joostlek",
+    "committer": "web-flow",
+    "date": "2025-10-09T07:25:11+00:00",
+    "url": "https://github.com/home-assistant/core/commit/1d86c03b02ae5551518522768fb0c06384ea2284"
+  },
+  {
+    "sha": "77fb1036cc5efe685b03b4dd52e7cb4c4ea392c7",
+    "message": "Bump autarco to v3.2.0 (#154039)",
+    "author": "klaasnicolaas",
+    "committer": "web-flow",
+    "date": "2025-10-08T22:13:57+00:00",
+    "url": "https://github.com/home-assistant/core/commit/77fb1036cc5efe685b03b4dd52e7cb4c4ea392c7"
+  },
+  {
+    "sha": "b15b4e4888d4277a311d19b65e5b25a9ddb3cbe2",
+    "message": "Fix Shelly virtual components roles migration (#153987)",
+    "author": "thecode",
+    "committer": "web-flow",
+    "date": "2025-10-08T21:06:32+00:00",
+    "url": "https://github.com/home-assistant/core/commit/b15b4e4888d4277a311d19b65e5b25a9ddb3cbe2"
+  },
+  {
+    "sha": "dddf6d5f1a60292b09f90729362c0b38d920a302",
+    "message": "Add new ZBT-2 VID:PID pair for discovery (#154036)",
+    "author": "puddly",
+    "committer": "web-flow",
+    "date": "2025-10-08T20:59:49+00:00",
+    "url": "https://github.com/home-assistant/core/commit/dddf6d5f1a60292b09f90729362c0b38d920a302"
+  },
+  {
+    "sha": "66fb5f4d952d40b523a806967aa4770332802b10",
+    "message": "Simplify firing of trigger actions (#152772)\n\nCo-authored-by: Erik Montnemery <erik@montnemery.com>",
+    "author": "abmantis",
+    "committer": "web-flow",
+    "date": "2025-10-08T20:40:20+00:00",
+    "url": "https://github.com/home-assistant/core/commit/66fb5f4d952d40b523a806967aa4770332802b10"
+  },
+  {
+    "sha": "42a9d5d4e3f8c40916947db95de79634ba167ad0",
+    "message": "Add webhook tests for Telegram bot (#153998)",
+    "author": "hanwg",
+    "committer": "web-flow",
+    "date": "2025-10-08T18:58:15+00:00",
+    "url": "https://github.com/home-assistant/core/commit/42a9d5d4e3f8c40916947db95de79634ba167ad0"
+  },
+  {
+    "sha": "93fa1629133a30852374ec6a056e4d480724ccab",
+    "message": "Update IQS for IMGW-PIB integration (#153870)",
+    "author": "bieniu",
+    "committer": "web-flow",
+    "date": "2025-10-08T18:30:05+00:00",
+    "url": "https://github.com/home-assistant/core/commit/93fa1629133a30852374ec6a056e4d480724ccab"
+  },
+  {
+    "sha": "c432b1c8dae5e57d6e4f5472d2e345c733ee2c39",
+    "message": "Add entities for Shely cury component (#153918)",
+    "author": "bieniu",
+    "committer": "web-flow",
+    "date": "2025-10-08T18:26:29+00:00",
+    "url": "https://github.com/home-assistant/core/commit/c432b1c8dae5e57d6e4f5472d2e345c733ee2c39"
+  },
+  {
+    "sha": "00955b8e6af26d5a73386a2773a69486e50154dd",
+    "message": "Fix empty llm api list in chat log (#153996)",
+    "author": "arturpragacz",
+    "committer": "web-flow",
+    "date": "2025-10-08T15:39:56+00:00",
+    "url": "https://github.com/home-assistant/core/commit/00955b8e6af26d5a73386a2773a69486e50154dd"
+  },
+  {
+    "sha": "045b9d7f01f23eda887b118ca653eda28a9e9ef5",
+    "message": "Correct homeassistant.helpers.trigger._trigger_action_wrapper (#153983)",
+    "author": "emontnemery",
+    "committer": "web-flow",
+    "date": "2025-10-08T15:33:44+00:00",
+    "url": "https://github.com/home-assistant/core/commit/045b9d7f01f23eda887b118ca653eda28a9e9ef5"
+  },
+  {
+    "sha": "438c4c7871802d9055731eec608f3cfcf4b8f1f1",
+    "message": "Limit SimpliSafe websocket connection attempts during startup (#153853)\n\nCo-authored-by: Joost Lekkerkerker <joostlek@outlook.com>",
+    "author": "bachya",
+    "committer": "web-flow",
+    "date": "2025-10-08T14:32:17+00:00",
+    "url": "https://github.com/home-assistant/core/commit/438c4c7871802d9055731eec608f3cfcf4b8f1f1"
+  },
+  {
+    "sha": "abc360460c260f26155a1525242a5d945e63a181",
+    "message": "Add diagnostics to Volvo integration (#153997)",
+    "author": "thomasddn",
+    "committer": "web-flow",
+    "date": "2025-10-08T14:25:33+00:00",
+    "url": "https://github.com/home-assistant/core/commit/abc360460c260f26155a1525242a5d945e63a181"
+  },
+  {
+    "sha": "26437bb2537a5cea200a30a00acd7f3f19a2af6d",
+    "message": "Adds ConfigFlow for London Underground (#152050)\n\nCo-authored-by: Norbert Rittel <norbert@rittel.de>\nCo-authored-by: Joost Lekkerkerker <joostlek@outlook.com>",
+    "author": "HarvsG",
+    "committer": "web-flow",
+    "date": "2025-10-08T14:17:34+00:00",
+    "url": "https://github.com/home-assistant/core/commit/26437bb2537a5cea200a30a00acd7f3f19a2af6d"
+  },
+  {
+    "sha": "56d953ac1e9788f74f279030e11742176100719a",
+    "message": "Use contants in climate set_temperature (#154008)",
+    "author": "epenet",
+    "committer": "web-flow",
+    "date": "2025-10-08T14:15:01+00:00",
+    "url": "https://github.com/home-assistant/core/commit/56d953ac1e9788f74f279030e11742176100719a"
+  },
+  {
+    "sha": "fe4eb8766dabeef503284c66689b865937ef9e5e",
+    "message": "Don't mark ZHA coordinator as via_device with itself (#154004)",
+    "author": "joostlek",
+    "committer": "web-flow",
+    "date": "2025-10-08T14:05:54+00:00",
+    "url": "https://github.com/home-assistant/core/commit/fe4eb8766dabeef503284c66689b865937ef9e5e"
+  },
+  {
+    "sha": "2d9f14c40144aab32506f9a6f928fcd391fae3f8",
+    "message": "Add 3rd maintainer to `sharkiq` (#153961)",
+    "author": "funkybunch",
+    "committer": "web-flow",
+    "date": "2025-10-08T13:17:52+00:00",
+    "url": "https://github.com/home-assistant/core/commit/2d9f14c40144aab32506f9a6f928fcd391fae3f8"
+  },
+  {
+    "sha": "7b6ccb07fdb966fe4b6d276a1e8d1fa842d33432",
+    "message": "Bump github/codeql-action from 3.30.6 to 4.30.7 (#153979)\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-08T11:42:25+00:00",
+    "url": "https://github.com/home-assistant/core/commit/7b6ccb07fdb966fe4b6d276a1e8d1fa842d33432"
+  },
+  {
+    "sha": "2ba57280607051d71c6cf44594ea726e89db4b4c",
+    "message": "Enable Shelly binary input sensors by default (#154001)",
+    "author": "thecode",
+    "committer": "web-flow",
+    "date": "2025-10-08T11:41:53+00:00",
+    "url": "https://github.com/home-assistant/core/commit/2ba57280607051d71c6cf44594ea726e89db4b4c"
+  },
+  {
+    "sha": "b5f163cc853608b77fa15d5a4c6d50c3f954a30a",
+    "message": "Update Tuya fixture for product ID IAYz2WK1th0cMLmL (#154000)",
+    "author": "epenet",
+    "committer": "web-flow",
+    "date": "2025-10-08T11:28:11+00:00",
+    "url": "https://github.com/home-assistant/core/commit/b5f163cc853608b77fa15d5a4c6d50c3f954a30a"
+  },
+  {
+    "sha": "65540a3e0bca4e7b3a45674dbbc9d0d189017fa8",
+    "message": "Update mypy dev to 1.19.0a4 (#153995)",
+    "author": "cdce8p",
+    "committer": "web-flow",
+    "date": "2025-10-08T11:24:54+00:00",
+    "url": "https://github.com/home-assistant/core/commit/65540a3e0bca4e7b3a45674dbbc9d0d189017fa8"
+  },
+  {
+    "sha": "cbf1b39edba4cbd33fa365e83cfc16e51a61abce",
+    "message": "Portainer add sensor platform (#153059)\n\nCo-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>\nCo-authored-by: Manu <4445816+tr4nt0r@users.noreply.github.com>\nCo-authored-by: G Johansson <goran.johansson@shiftit.se>",
+    "author": "erwindouna",
+    "committer": "web-flow",
+    "date": "2025-10-08T09:02:20+00:00",
+    "url": "https://github.com/home-assistant/core/commit/cbf1b39edba4cbd33fa365e83cfc16e51a61abce"
+  },
+  {
+    "sha": "142daf5e49008707a0f24f1fab096d4ca11b3f60",
+    "message": "Call async_track_template_result with template without hass now fails (#153473)\n\nCo-authored-by: Joost Lekkerkerker <joostlek@outlook.com>",
+    "author": "gjohansson-ST",
+    "committer": "web-flow",
+    "date": "2025-10-08T08:14:51+00:00",
+    "url": "https://github.com/home-assistant/core/commit/142daf5e49008707a0f24f1fab096d4ca11b3f60"
+  },
+  {
+    "sha": "8bd0ff7cca6dc873c7af5de70ed5b8f2ca41d9b6",
+    "message": "Replace has_mean with mean_type in mill external statistics (#153985)",
+    "author": "emontnemery",
+    "committer": "web-flow",
+    "date": "2025-10-08T07:52:07+00:00",
+    "url": "https://github.com/home-assistant/core/commit/8bd0ff7cca6dc873c7af5de70ed5b8f2ca41d9b6"
+  },
+  {
+    "sha": "ac676e12f661869d270dcdfe48d0619263b9431b",
+    "message": "Remove has_mean from suez_water external statistics (#153986)",
+    "author": "emontnemery",
+    "committer": "web-flow",
+    "date": "2025-10-08T07:51:44+00:00",
+    "url": "https://github.com/home-assistant/core/commit/ac676e12f661869d270dcdfe48d0619263b9431b"
+  },
+  {
+    "sha": "c0ac3292cd733499bbf958e7b44eba99a2e0b450",
+    "message": "FIx brightness always 100% when toggling the light (#153765)\n\nCo-authored-by: Josef Zweck <josef@zweck.dev>",
+    "author": "VandeurenGlenn",
+    "committer": "web-flow",
+    "date": "2025-10-08T07:48:41+00:00",
+    "url": "https://github.com/home-assistant/core/commit/c0ac3292cd733499bbf958e7b44eba99a2e0b450"
+  },
+  {
+    "sha": "80fd07c12800caaf312208c8f795f10b35bfce22",
+    "message": "Add GPT-5 Pro and GPT-5 Codex support (#153936)",
+    "author": "Shulyaka",
+    "committer": "web-flow",
+    "date": "2025-10-08T07:48:07+00:00",
+    "url": "https://github.com/home-assistant/core/commit/80fd07c12800caaf312208c8f795f10b35bfce22"
+  },
+  {
+    "sha": "3701d8859acac49e4bb3a2d37dbcc0cbf0f6aaf8",
+    "message": "Bump env-canada to 0.11.3 (#153967)",
+    "author": "michaeldavie",
+    "committer": "web-flow",
+    "date": "2025-10-08T07:40:55+00:00",
+    "url": "https://github.com/home-assistant/core/commit/3701d8859acac49e4bb3a2d37dbcc0cbf0f6aaf8"
+  },
+  {
+    "sha": "6dd26bae886b949df9858a2db2e4af48f8609e9a",
+    "message": "Bump aioesphomeapi to 41.13.0 (#153974)",
+    "author": "jesserockz",
+    "committer": "web-flow",
+    "date": "2025-10-08T04:28:56+00:00",
+    "url": "https://github.com/home-assistant/core/commit/6dd26bae886b949df9858a2db2e4af48f8609e9a"
+  },
+  {
+    "sha": "1a0abe296cb02fd5b2aa51449e60a0f1e8cd884c",
+    "message": "Remove deprecated conductivity constants (#153942)",
+    "author": "davet2001",
+    "committer": "web-flow",
+    "date": "2025-10-07T22:20:36+00:00",
+    "url": "https://github.com/home-assistant/core/commit/1a0abe296cb02fd5b2aa51449e60a0f1e8cd884c"
+  },
+  {
+    "sha": "de6c61a4ab677499ea34760045ad7e21a6de4b5c",
+    "message": "Bump psutil 7.1.0 (#153954)",
+    "author": "gjohansson-ST",
+    "committer": "web-flow",
+    "date": "2025-10-07T22:16:49+00:00",
+    "url": "https://github.com/home-assistant/core/commit/de6c61a4ab677499ea34760045ad7e21a6de4b5c"
+  },
+  {
+    "sha": "33c677596e8c355f0dfc5cdfbd617ed57c666ceb",
+    "message": "Update nhc to 0.6.1 (#153962)",
+    "author": "VandeurenGlenn",
+    "committer": "web-flow",
+    "date": "2025-10-07T22:16:04+00:00",
+    "url": "https://github.com/home-assistant/core/commit/33c677596e8c355f0dfc5cdfbd617ed57c666ceb"
+  },
+  {
+    "sha": "e9b4b8e99bf0143fcc12a73abe907efb434e286e",
+    "message": "Modbus Fix message_wait_milliseconds is no longer applied (#153709)",
+    "author": "peetersch",
+    "committer": "web-flow",
+    "date": "2025-10-07T21:38:05+00:00",
+    "url": "https://github.com/home-assistant/core/commit/e9b4b8e99bf0143fcc12a73abe907efb434e286e"
+  }
+]

@@ -1,0 +1,4002 @@
+[
+  {
+    "sha": "4a3a907c5e254e7d001490fc7023298788a53743",
+    "message": "docs: fix props",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-10-20T19:22:39+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/4a3a907c5e254e7d001490fc7023298788a53743"
+  },
+  {
+    "sha": "b19be597d515c1830d8e6e8a3798f118fe608cbd",
+    "message": "docs: changelog v3.28",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-10-20T16:17:06+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/b19be597d515c1830d8e6e8a3798f118fe608cbd"
+  },
+  {
+    "sha": "b3eb13ae4d0fb629d6e4cb77d880b1c3da2a527a",
+    "message": "Version Packages (#10392)\n\nci(changesets): version packages\n\nCo-authored-by: Segun Adebayo <joseshegs@gmail.com>",
+    "author": "github-actions[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-20T16:02:29+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/b3eb13ae4d0fb629d6e4cb77d880b1c3da2a527a"
+  },
+  {
+    "sha": "cd59756ab408a092db61d2b9d8843913f8505c8e",
+    "message": "fix: eslint errors",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-10-20T15:44:45+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/cd59756ab408a092db61d2b9d8843913f8505c8e"
+  },
+  {
+    "sha": "0cc1c008dabbdf2255ea61524453a9428f3ff266",
+    "message": "refactor: collapsible",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-10-20T15:39:02+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/0cc1c008dabbdf2255ea61524453a9428f3ff266"
+  },
+  {
+    "sha": "540f2338d4961b865200315ab4571cc0e92d68cf",
+    "message": "fix: merge-ref warning",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-10-20T15:38:43+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/540f2338d4961b865200315ab4571cc0e92d68cf"
+  },
+  {
+    "sha": "0fea808aa0fdd6107201a3bc4ee0d9fff82f7c7f",
+    "message": "docs: update",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-10-20T13:37:44+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/0fea808aa0fdd6107201a3bc4ee0d9fff82f7c7f"
+  },
+  {
+    "sha": "bf31e2a9ddb2e72b25c44947d2aeb8c791281426",
+    "message": "chore: bump ark-ui",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-10-20T13:10:13+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/bf31e2a9ddb2e72b25c44947d2aeb8c791281426"
+  },
+  {
+    "sha": "2f4a78ba0dfa4077b60012a7af3c324658c3d2a6",
+    "message": "fix(deps): update panda to v1.4.3 (#10399)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-20T10:22:40+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/2f4a78ba0dfa4077b60012a7af3c324658c3d2a6"
+  },
+  {
+    "sha": "1b5a35f81f086e95d282655615e108920a4083e9",
+    "message": "refactor: tags-input",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-10-16T16:01:37+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/1b5a35f81f086e95d282655615e108920a4083e9"
+  },
+  {
+    "sha": "e210770352fea5d7c9c7ea5cc920f1bf05385282",
+    "message": "chore: bump deps",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-10-16T13:26:28+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/e210770352fea5d7c9c7ea5cc920f1bf05385282"
+  },
+  {
+    "sha": "f8255b50ca8f83df65fd5622847ee2faa305fd19",
+    "message": "chore(deps): update dependency ts-morph to v27 (#10384)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-16T11:04:25+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/f8255b50ca8f83df65fd5622847ee2faa305fd19"
+  },
+  {
+    "sha": "e62bae7b9af3a32cee5a2ff82dc5b00a9c6a468e",
+    "message": "feat: add TagsInput component (#10374)\n\n* feat: add tags-input slot recipe and anatomy\n\n* feat: add Tags Input component and slot recipe\n\n* feat: improve TagsInput item structure\n\n* style: update code formatting in tags-input component\n\n* feat: add new components for TagsInput in UI module\n\n* docs: remove tags input composition configuration\n\n* feat: add various examples of TagsInput component\n\n* style: remove unnecessary semicolon in TagsInput.Root opening tag\n\n* feat: add tags-input\n\n* chore: generate examples and compositions\n\n* refactor: examples and recipe\n\n* chore: update\n\n* docs: update\n\n* chore: update\n\n* chore: update example\n\n* docs: update\n\n---------\n\nCo-authored-by: Segun Adebayo <joseshegs@gmail.com>",
+    "author": "Adebesin-Cell",
+    "committer": "web-flow",
+    "date": "2025-10-16T11:03:55+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/e62bae7b9af3a32cee5a2ff82dc5b00a9c6a468e"
+  },
+  {
+    "sha": "a5d346af94b982f33e69d36232d171c5d2984af9",
+    "message": "fix(deps): update eslint (#10383)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-14T18:09:45+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/a5d346af94b982f33e69d36232d171c5d2984af9"
+  },
+  {
+    "sha": "8b7897dd33d232b04359d0bca274382f4d46aa85",
+    "message": "docs: update pnpm",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-10-12T18:12:58+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/8b7897dd33d232b04359d0bca274382f4d46aa85"
+  },
+  {
+    "sha": "c6609a3204284dc664715a55998636f112c0d0a3",
+    "message": "fix: correct typo in switch slot recipe key (#10381)\n\nfix: correct typo in slot recipe key",
+    "author": "Adebesin-Cell",
+    "committer": "web-flow",
+    "date": "2025-10-10T13:22:30+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/c6609a3204284dc664715a55998636f112c0d0a3"
+  },
+  {
+    "sha": "610180eec970ca63c092796f0be3bbd4cb794f72",
+    "message": "chore(deps): update actions/stale action to v10 (#10337)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-09T22:24:04+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/610180eec970ca63c092796f0be3bbd4cb794f72"
+  },
+  {
+    "sha": "6acf85df850c9279436a91dd25a5104ffd556e39",
+    "message": "chore: table examples and docs",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-10-08T12:35:42+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/6acf85df850c9279436a91dd25a5104ffd556e39"
+  },
+  {
+    "sha": "423eb0770fbde4677d447d19cfeece00785964cf",
+    "message": "docs: extend Component Explorer coverage across component docs (#10365)\n\n* feat(docs): add interactive Component Explorer for anatomy parts\n\n- Introduced ComponentExplorer and ComponentExplorerWrapper to render\n  component anatomy previews alongside an interactive sidebar\n- Simplified border styles, radius, and colors for a cleaner look\n- Sidebar lists available anatomy parts (from @chakra-ui/react/anatomy) and\n  highlights them in the preview on hover or click\n- Integrated into MDX as Explorer so it can be used in docs pages\n  (e.g. Avatar component page)\n- Ensures consistent layout: preview on the left, anatomy sidebar on the right\n\n* refactor(docs): simplify ComponentExplorer color handling with Chakra props\n\n- Removed borderColor prop drilling from ComponentExplorerSidebar\n- Now using Chakras borderColor and _dark props for light/dark mode styling\n- Keeps sidebar and preview layout consistent while reducing complexity\n- No change to functionality; only improves maintainability\n\n* style: improve component explorer UI and styling\n\n- Remove card wrapper for cleaner page integration\n- Replace hard-coded colors with semantic tokens\n- Update part names to use flex-wrap layout for better space utilization\n- Simplify color scheme using bg semantic tokens\n\n* fix: highlight all matching elements in component explorer\n\n* fix: use kebabCase conversion for anatomy part selectors\n\n* refactor: cleanup unused components, add visual toggle to parts on select\n\n* style: improve styling on the sidebar and visualize selection\n\n* fix: avatar explorer demo component\n\n* docs: update coponents to use explorer\n\n* docs: add Explorer sections to all component documentation files\n\n- Add interactive Explorer components to 87 component docs\n- Follow consistent naming pattern using {component-name}-basic\n- Ensure all 105 component files now have Explorer sections\n- Enable users to interactively explore component parts in sidebar\n\n* fix: reverts limit on file run\n\n* docs: update coponents to use explorer\n\n* docs: update absolute centre\n\n* refactor: improve component name normalization function\n\n* feat: add checkbox, code block, color picker, and editable explorers\n\n* feat: add fieldexplorer and fieldsetexplorer components\n\n* feat: add file upload, number input, pin input & radio card examples\n\n* fix: add null check for undefined anatomy in ComponentExplorerSidebar\n\nPrevents TypeError when processing components like Theme that don't have\nanatomy definitions during Next.js build.\n\n* feat: add combobox, hover card, menu, slider, tree view explorers\n\n* feat: add component explorers for alert, card, clipboard, progress, qr code, stat, tooltip\n\n* feat: add stepsexplorer component for onboarding steps\n\n* feat: add checkboxcardexplorer and initial items to listboxexplorer\n\n* feat: add blockquote explorer and enhance fileuploadexplorer\n\n* feat: add EditableLabel component for editable input areas\n\n* style: add styling to Editable.Textarea and include data-part\n\n* feat: remove CodeBlockExplorer component\n\n* style: improve sidebar layout and scrolling functionality",
+    "author": "Adebesin-Cell",
+    "committer": "web-flow",
+    "date": "2025-10-07T19:31:46+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/423eb0770fbde4677d447d19cfeece00785964cf"
+  },
+  {
+    "sha": "83c1641fc221822e522f492c7dfcda866397cf61",
+    "message": "Version Packages (#10341)\n\nci(changesets): version packages\n\nCo-authored-by: Segun Adebayo <joseshegs@gmail.com>",
+    "author": "github-actions[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-06T21:49:12+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/83c1641fc221822e522f492c7dfcda866397cf61"
+  },
+  {
+    "sha": "b0a936a1d2f18ce978e25f0ad237659233bef34d",
+    "message": "style: fix prettier",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-10-06T21:40:21+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/b0a936a1d2f18ce978e25f0ad237659233bef34d"
+  },
+  {
+    "sha": "34f6ab278c2912b83901d117be98cdb2acd2188f",
+    "message": "docs: next changelog",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-10-06T21:20:59+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/34f6ab278c2912b83901d117be98cdb2acd2188f"
+  },
+  {
+    "sha": "1dffb1052ae88212ec4844670b5af3e5d81a5e64",
+    "message": "fix: remove id attribute from SkipNavLink (#10363)\n\nfix: remove id attribute from skip-nav-link",
+    "author": "Spikatrix",
+    "committer": "web-flow",
+    "date": "2025-10-06T19:29:43+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/1dffb1052ae88212ec4844670b5af3e5d81a5e64"
+  },
+  {
+    "sha": "27af8d4e3029094f9068fdae7db89cbcf04a2efe",
+    "message": "fix(deps): update eslint (#10366)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-06T11:23:52+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/27af8d4e3029094f9068fdae7db89cbcf04a2efe"
+  },
+  {
+    "sha": "5cde2a909acc21f55c4611435ce543b36b0d49f6",
+    "message": "fix(deps): update react to v19.2.0 (#10367)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-06T11:01:26+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/5cde2a909acc21f55c4611435ce543b36b0d49f6"
+  },
+  {
+    "sha": "62260a5310dcdc3d61411700acd45d5ad012aa65",
+    "message": "fix(cli): remove documentation blocks filtering (#10368)\n\n* fix(cli): remove documentation blocks filtering\n\n* docs: changelog\n\n---------\n\nCo-authored-by: Segun Adebayo <joseshegs@gmail.com>",
+    "author": "tioluwani94",
+    "committer": "web-flow",
+    "date": "2025-10-06T09:28:04+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/62260a5310dcdc3d61411700acd45d5ad012aa65"
+  },
+  {
+    "sha": "260038993c67db615967394e88bb8d4f1e7cf399",
+    "message": "feat(docs): add interactive Component Explorer for anatomy parts (#10298)\n\n* feat(docs): add interactive Component Explorer for anatomy parts\n\n- Introduced ComponentExplorer and ComponentExplorerWrapper to render\n  component anatomy previews alongside an interactive sidebar\n- Simplified border styles, radius, and colors for a cleaner look\n- Sidebar lists available anatomy parts (from @chakra-ui/react/anatomy) and\n  highlights them in the preview on hover or click\n- Integrated into MDX as Explorer so it can be used in docs pages\n  (e.g. Avatar component page)\n- Ensures consistent layout: preview on the left, anatomy sidebar on the right\n\n* refactor(docs): simplify ComponentExplorer color handling with Chakra props\n\n- Removed borderColor prop drilling from ComponentExplorerSidebar\n- Now using Chakras borderColor and _dark props for light/dark mode styling\n- Keeps sidebar and preview layout consistent while reducing complexity\n- No change to functionality; only improves maintainability\n\n* style: improve component explorer UI and styling\n\n- Remove card wrapper for cleaner page integration\n- Replace hard-coded colors with semantic tokens\n- Update part names to use flex-wrap layout for better space utilization\n- Simplify color scheme using bg semantic tokens\n\n* fix: highlight all matching elements in component explorer\n\n* fix: use kebabCase conversion for anatomy part selectors\n\n* refactor: cleanup unused components, add visual toggle to parts on select\n\n* style: improve styling on the sidebar and visualize selection\n\n* fix: avatar explorer demo component\n\n* refactor(component-explorer): extract highlight logic and selection state\n\n- moved DOM highlight manipulation into applyHighlight utility\n- introduced useAnatomySelection hook to manage activePart and hover/select behavior\n- simplified ComponentExplorerSidebar rendering logic\n- kept all functions in a single file for clarity\n\n* refactor: update styling and improve layout\n\n* fix: add use client\n\n* fix: add use client\n\n* style(code-wrapper): adds border radius and color scheme\n\n* style(code-wrapper): adds border radius and color scheme\n\n* docs(text): update import statement\n\n* fix: resolve anatomy keys in ComponentCodeSnapshot instead of showing placeholder\n\n- Import anatomies and resolve actual keys array instead of displaying literal string\n- Use JSON.stringify to show resolved keys like [root, icon, spinner]\n- Matches anatomy lookup pattern used in sidebar component\n\n* style: pretty print code\n\n* fix: removes code comment\n\n* fix: adds spacing between components and also added typescript logo\n\n* feat(component-explorer): use TS printer with slots formatter\n\n- Replaced client-side Prettier with TypeScript printer to avoid bundling issues\n- Added stringifySlots helper for clean multiline formatting of long slot arrays\n- Preserved blank line between import and export using marker replacement\n- Improved readability of generated recipe snapshots\n\n* fix: improve code snapshot\n\n* fix: improve code snapshot\n\n* fix: adds edge case fallback to class names if data selector don't work as expected\n\n* fix: use table basic\n\n* style: removes extra layer of space and adds border for more distinction\n\n* fix: edge case with class selector and add table explorer to have more components\n\n* fix: add extra touch to accordions\n\n* docs: extend listbox component explorer\n\n* fix: update popover with more components\n\n* fix: mobile responsiveness\n\n* style: fix responsiveness on mobile\n\n* fix: mobile responsiveness\n\n* refactor: remove unused import\n\n* fix: remove unnecessary code and empty line in sidebar component",
+    "author": "Adebesin-Cell",
+    "committer": "web-flow",
+    "date": "2025-10-04T15:57:55+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/260038993c67db615967394e88bb8d4f1e7cf399"
+  },
+  {
+    "sha": "f26e863add1030514f1c60a33d63362e7a2d9069",
+    "message": "fix: cva normalize",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-09-30T16:46:39+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/f26e863add1030514f1c60a33d63362e7a2d9069"
+  },
+  {
+    "sha": "a786b8df99558453a74a282287503cbde8384cf0",
+    "message": "fix(deps): update eslint (#10354)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-29T19:35:48+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/a786b8df99558453a74a282287503cbde8384cf0"
+  },
+  {
+    "sha": "61fd539ae0a0ee127a26336439f4d7b648cd9bdf",
+    "message": "chore(deps): update dependency @vitejs/plugin-react to v5 (#10355)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-29T18:12:20+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/61fd539ae0a0ee127a26336439f4d7b648cd9bdf"
+  },
+  {
+    "sha": "abf2b7e349649c644b0ebc569477691cea8adc63",
+    "message": "fix(www): fix typo 'annoucement' -> 'announcement' (#10356)",
+    "author": "mkan0141",
+    "committer": "web-flow",
+    "date": "2025-09-29T18:11:01+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/abf2b7e349649c644b0ebc569477691cea8adc63"
+  },
+  {
+    "sha": "96edd4393be9b4116c53eaf9dd7079f2c0f5f7cc",
+    "message": "docs: password input example",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-09-29T18:01:05+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/96edd4393be9b4116c53eaf9dd7079f2c0f5f7cc"
+  },
+  {
+    "sha": "5b2bc851fc342ec332a1d27beda694019d999391",
+    "message": "fix(www): update showcase navigation (#10353)",
+    "author": "shpomp",
+    "committer": "web-flow",
+    "date": "2025-09-28T22:39:37+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/5b2bc851fc342ec332a1d27beda694019d999391"
+  },
+  {
+    "sha": "c58b205304d2b2ffd29f1b6f4ddbd767f31111e7",
+    "message": "docs: ai rules",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-09-27T19:03:04+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/c58b205304d2b2ffd29f1b6f4ddbd767f31111e7"
+  },
+  {
+    "sha": "e59f66e19d005d0fc73cb1ee40b70cf0e7a8e5f6",
+    "message": "docs: update focus ring",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-09-27T17:47:30+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/e59f66e19d005d0fc73cb1ee40b70cf0e7a8e5f6"
+  },
+  {
+    "sha": "451209e7564799cbf03b7a08b7839367c124447d",
+    "message": "fix(table): ensure stickyHeader works with outline variant (#10328)",
+    "author": "megos",
+    "committer": "web-flow",
+    "date": "2025-09-26T21:29:37+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/451209e7564799cbf03b7a08b7839367c124447d"
+  },
+  {
+    "sha": "abf6e7ae20c45b31cc7e17d559b050356eab51da",
+    "message": "refactor: docs config",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-09-26T21:04:38+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/abf6e7ae20c45b31cc7e17d559b050356eab51da"
+  },
+  {
+    "sha": "238f28502283ef4ffa8862236abe19ce3be4c54d",
+    "message": "fix: bump storybook",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-09-26T20:34:21+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/238f28502283ef4ffa8862236abe19ce3be4c54d"
+  },
+  {
+    "sha": "e1774c8c2e64db4996f936db761dc91786174378",
+    "message": "refactor(collapsible): add indicator component",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-09-25T20:46:47+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/e1774c8c2e64db4996f936db761dc91786174378"
+  },
+  {
+    "sha": "5425a94e3f9a652ca847bb4dcb3203195122b1ab",
+    "message": "fix(deps): update storybook to v9.1.8 (#10242)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-23T14:54:54+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/5425a94e3f9a652ca847bb4dcb3203195122b1ab"
+  },
+  {
+    "sha": "96030fcbcfc0a77996c5af2b67ed091d85c23412",
+    "message": "docs: responsive design",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-09-23T12:13:52+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/96030fcbcfc0a77996c5af2b67ed091d85c23412"
+  },
+  {
+    "sha": "3bcb56640688d4081dc891e0f7aaae16f0c5de00",
+    "message": "fix(deps): update eslint (#10336)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-22T22:34:27+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/3bcb56640688d4081dc891e0f7aaae16f0c5de00"
+  },
+  {
+    "sha": "56a450188b44fef495750aa249163f0c0811100f",
+    "message": "refactor: timeline recipe",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-09-22T16:46:10+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/56a450188b44fef495750aa249163f0c0811100f"
+  },
+  {
+    "sha": "c2f21ee0b2c2424ed4392ef761b995a5dea8edee",
+    "message": "refactor: input example",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-09-22T16:02:15+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/c2f21ee0b2c2424ed4392ef761b995a5dea8edee"
+  },
+  {
+    "sha": "9224921e1ea7299dd48723b38a80343b6a062070",
+    "message": "docs: update overlay manager",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-09-22T15:30:16+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/9224921e1ea7299dd48723b38a80343b6a062070"
+  },
+  {
+    "sha": "f9d66f431515bd7184cf02d872391f8d0f08a305",
+    "message": "refactor: codeblock theme",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-09-22T15:14:50+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/f9d66f431515bd7184cf02d872391f8d0f08a305"
+  },
+  {
+    "sha": "b11f00a9a3e9b60a15e28cd11d34b73f7711a41f",
+    "message": "fix: typecheck",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-09-22T14:53:40+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/b11f00a9a3e9b60a15e28cd11d34b73f7711a41f"
+  },
+  {
+    "sha": "61fe94bb4a70757872557ee0dc386087a3e38ddc",
+    "message": "docs: Fix Horizontal and Vertical margin CSS properties in spacing documentation (#10338)\n\nUpdate margin properties in spacing documentation",
+    "author": "k35o",
+    "committer": "web-flow",
+    "date": "2025-09-22T08:21:15+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/61fe94bb4a70757872557ee0dc386087a3e38ddc"
+  },
+  {
+    "sha": "3e6d1f7d52d61eccceeb0da3dee2b941e1718e87",
+    "message": "refactor(mergeRefs): enhance mergeRefs with cleanup function support (React 19 compatibility) (#10325)\n\n* refactor: enhance mergeRefs to support cleanup functions\n\n* docs: changelog\n\n---------\n\nCo-authored-by: Segun Adebayo <joseshegs@gmail.com>",
+    "author": "wo-o29",
+    "committer": "web-flow",
+    "date": "2025-09-17T09:55:08+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/3e6d1f7d52d61eccceeb0da3dee2b941e1718e87"
+  },
+  {
+    "sha": "547f68f5a4df64b8120aaa6639cad7ee9a62a790",
+    "message": "docs: add changelog link",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-09-16T18:38:47+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/547f68f5a4df64b8120aaa6639cad7ee9a62a790"
+  },
+  {
+    "sha": "94d1b4a730fc3b6445dfd6bb40ee990315709030",
+    "message": "docs: update popover",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-09-15T18:07:07+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/94d1b4a730fc3b6445dfd6bb40ee990315709030"
+  },
+  {
+    "sha": "d68f8341241bd931f378f93dc90d7e3a95a9b0aa",
+    "message": "fix(deps): update dependency eslint-plugin-testing-library to v7.7.0 (#10317)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-15T13:23:27+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/d68f8341241bd931f378f93dc90d7e3a95a9b0aa"
+  },
+  {
+    "sha": "ca64df44303a116592aa95aa0d16ef0ca5d7d347",
+    "message": "fix(deps): update dependency @changesets/cli to v2.29.7 (#10316)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-15T13:16:21+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/ca64df44303a116592aa95aa0d16ef0ca5d7d347"
+  },
+  {
+    "sha": "33e172d6d0825e574b3afbf5285efe96f3dde535",
+    "message": "docs: update listbox",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-09-15T12:29:31+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/33e172d6d0825e574b3afbf5285efe96f3dde535"
+  },
+  {
+    "sha": "87af6076983f5be457ad673109373b10a19e797c",
+    "message": "chore: add combobox snippet",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-09-15T11:19:03+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/87af6076983f5be457ad673109373b10a19e797c"
+  },
+  {
+    "sha": "c737ca5cd915c0cbec58db1554a0174bdd6d9b7f",
+    "message": "Version Packages (#10283)\n\nci(changesets): version packages\n\nCo-authored-by: Segun Adebayo <joseshegs@gmail.com>",
+    "author": "github-actions[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-14T20:29:01+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/c737ca5cd915c0cbec58db1554a0174bdd6d9b7f"
+  },
+  {
+    "sha": "5c6ca0d4ca5bdb70bba1ff6f9e827bed6312d23c",
+    "message": "fix: example",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-09-14T20:28:14+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/5c6ca0d4ca5bdb70bba1ff6f9e827bed6312d23c"
+  },
+  {
+    "sha": "d68ad2074c55325579a10c153e10f7631503d6e4",
+    "message": "docs: next changelog",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-09-14T19:48:51+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/d68ad2074c55325579a10c153e10f7631503d6e4"
+  },
+  {
+    "sha": "792708210c263704e99342659fee58f755eace48",
+    "message": "docs: add file upload example",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-09-14T19:48:35+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/792708210c263704e99342659fee58f755eace48"
+  },
+  {
+    "sha": "d3763d8e5dd9acd540c5e25b6ccd3e32c76d69d7",
+    "message": "chore(deps): update actions/setup-node action to v5 (#10302)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-14T19:36:00+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/d3763d8e5dd9acd540c5e25b6ccd3e32c76d69d7"
+  },
+  {
+    "sha": "618906897170f595321f597c32b6cfa25a6c1dba",
+    "message": "fix: code block overflowX (#10312)\n\n* fix: code block overflowX\n\n* docs: changelog\n\n---------\n\nCo-authored-by: Tushar Ramgirkar <tushramgirkar@gmail.com>\nCo-authored-by: Segun Adebayo <joseshegs@gmail.com>",
+    "author": "itushh",
+    "committer": "web-flow",
+    "date": "2025-09-14T19:32:44+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/618906897170f595321f597c32b6cfa25a6c1dba"
+  },
+  {
+    "sha": "9c7cbb3d2d0b64e18aab168cd267495342dedba9",
+    "message": "chore: update",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-09-14T19:18:20+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/9c7cbb3d2d0b64e18aab168cd267495342dedba9"
+  },
+  {
+    "sha": "34c10d864c31bb0030205ecd4e92ff7bb4fc81a4",
+    "message": "docs: update recipe",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-09-14T17:48:37+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/34c10d864c31bb0030205ecd4e92ff7bb4fc81a4"
+  },
+  {
+    "sha": "738b163068705e8d9860bbf1fcafd8477b2cb0a4",
+    "message": "chore: bump ark-ui",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-09-14T17:41:22+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/738b163068705e8d9860bbf1fcafd8477b2cb0a4"
+  },
+  {
+    "sha": "2cc2bd88582337de258521fbff294139cc3c490f",
+    "message": "fix(deps): update eslint (#10301)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-12T10:31:49+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/2cc2bd88582337de258521fbff294139cc3c490f"
+  },
+  {
+    "sha": "9972d7e94de4c557c57fdaea882b274245c001e0",
+    "message": "fix(docs): typo CheckboxCardGroup component on Checkbox Card/Group section (#10308)\n\nfix CheckboxGroup component typo on Checkbox Card/Group section\n\nFor grouping CheckboxCard components documentation mentions a non-existent component called CheckboxCardGroup. \r\n\r\nThe example correctly shows <CheckboxGroup /> instead",
+    "author": "ozgvr",
+    "committer": "web-flow",
+    "date": "2025-09-09T11:35:33+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/9972d7e94de4c557c57fdaea882b274245c001e0"
+  },
+  {
+    "sha": "b838044158994e01922a120b536f3683e2700589",
+    "message": "style: fix prettier",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-09-08T18:27:39+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/b838044158994e01922a120b536f3683e2700589"
+  },
+  {
+    "sha": "c741fe92dde5388d89e7d0ed2d38011752ce249a",
+    "message": "fix: code block + word wrap",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-09-08T17:59:48+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/c741fe92dde5388d89e7d0ed2d38011752ce249a"
+  },
+  {
+    "sha": "e5b0476d9351411610282826f59c50b0f12f7553",
+    "message": "docs(www): update links to ark ui",
+    "author": "cschroeter",
+    "committer": "cschroeter",
+    "date": "2025-09-07T07:33:40+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/e5b0476d9351411610282826f59c50b0f12f7553"
+  },
+  {
+    "sha": "27b920a859bff0899d4441e6c73a845d3ad10412",
+    "message": "feat(cli): implement blocks command (#10299)\n\n* chore: implement cli\n\n* docs: update",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-09-06T17:31:38+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/27b920a859bff0899d4441e6c73a845d3ad10412"
+  },
+  {
+    "sha": "148a8c3821141c3df4de30139f6dec3c4be90421",
+    "message": "fix: resolve CLS in color mode button (#10292) (#10293)\n\nfix: Resolve CLS in color mode button (#10292)",
+    "author": "pranav200408",
+    "committer": "web-flow",
+    "date": "2025-09-05T09:56:36+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/148a8c3821141c3df4de30139f6dec3c4be90421"
+  },
+  {
+    "sha": "98d7fb49bc26c93cadc680a2dc4fd4907dfeab00",
+    "message": "docs: tabs example",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-09-03T15:23:49+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/98d7fb49bc26c93cadc680a2dc4fd4907dfeab00"
+  },
+  {
+    "sha": "fe88af73613161cc720d5ce44c850b81b9c9f234",
+    "message": "docs: dialog example",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-09-03T15:15:05+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/fe88af73613161cc720d5ce44c850b81b9c9f234"
+  },
+  {
+    "sha": "12133ab67b97c411334b9663601e121b8426a11a",
+    "message": "docs: add mcp notice",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-09-01T17:13:49+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/12133ab67b97c411334b9663601e121b8426a11a"
+  },
+  {
+    "sha": "9dbb1d52e554fe27b8b965f0db00f796c60be7fb",
+    "message": "fix(docs): submit button in checkbox-with-form example (#10282)\n\nFix submit button in checkbox-with-form example\n\nFix to the composition example of the checkbox documentation:\r\nhttps://www.chakra-ui.com/docs/components/checkbox#composition\r\n\r\nIts form has `onSubmit` event defined so that it shows the elements in the console, but the submit button is missing the `type=\"submit\"` so that code was never triggered.",
+    "author": "protron",
+    "committer": "web-flow",
+    "date": "2025-09-01T16:48:12+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/9dbb1d52e554fe27b8b965f0db00f796c60be7fb"
+  },
+  {
+    "sha": "9b1d8f59ca87f05c330390e8df87759e642fc73c",
+    "message": "refactor: fix ref typings",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-09-01T16:47:27+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/9b1d8f59ca87f05c330390e8df87759e642fc73c"
+  },
+  {
+    "sha": "16fb3cc3ef658949fc1673cda913fb3b65ce1670",
+    "message": "chore: extend properties in text/layer style",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-09-01T14:33:09+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/16fb3cc3ef658949fc1673cda913fb3b65ce1670"
+  },
+  {
+    "sha": "f7583d5cbdbcd9f1e78c65be5c15caf81f7f4b88",
+    "message": "chore: rm unused",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-08-29T13:59:53+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/f7583d5cbdbcd9f1e78c65be5c15caf81f7f4b88"
+  },
+  {
+    "sha": "fe2c8018a9a727c0c050410f50c44895d1930415",
+    "message": "chore: update",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-08-29T13:56:05+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/fe2c8018a9a727c0c050410f50c44895d1930415"
+  },
+  {
+    "sha": "241b9326b3cdaa5f68552227985f94acae856532",
+    "message": "docs: blog post",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-08-29T12:55:14+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/241b9326b3cdaa5f68552227985f94acae856532"
+  },
+  {
+    "sha": "4974c0d6f9b6d3f2bdbadcb647edc11edbbbc1a9",
+    "message": "docs: listbox",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-08-29T12:14:48+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/4974c0d6f9b6d3f2bdbadcb647edc11edbbbc1a9"
+  },
+  {
+    "sha": "d17db11124904e12215213e2adc8e3a3871e9f48",
+    "message": "Version Packages (#10273)\n\nci(changesets): version packages\n\nCo-authored-by: Segun Adebayo <joseshegs@gmail.com>",
+    "author": "github-actions[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-29T00:07:47+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/d17db11124904e12215213e2adc8e3a3871e9f48"
+  },
+  {
+    "sha": "9e6ef41b09c60f40a5f1b9d07edfecd08b05a4e2",
+    "message": "docs: changelog",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-08-28T21:46:56+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/9e6ef41b09c60f40a5f1b9d07edfecd08b05a4e2"
+  },
+  {
+    "sha": "7742692d2eeeee66d5e4a24634fc317b6bf6d314",
+    "message": "feat(compositions): add contentProps to ToggleTip (#10280)",
+    "author": "ari-party",
+    "committer": "web-flow",
+    "date": "2025-08-28T20:35:09+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/7742692d2eeeee66d5e4a24634fc317b6bf6d314"
+  },
+  {
+    "sha": "a8ae90cb02044b54a2bb221d619b997793697244",
+    "message": "docs: scroll-area + menu",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-08-28T19:27:34+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/a8ae90cb02044b54a2bb221d619b997793697244"
+  },
+  {
+    "sha": "5dc39b9948c861984ec2e5ed463d9172657627c1",
+    "message": "docs: menu with overflow",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-08-28T19:26:08+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/5dc39b9948c861984ec2e5ed463d9172657627c1"
+  },
+  {
+    "sha": "51bf9f0747198d793075e35d09af4e6987410ff6",
+    "message": "chore: bump ark-ui",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-08-28T16:27:14+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/51bf9f0747198d793075e35d09af4e6987410ff6"
+  },
+  {
+    "sha": "5a33fb287d3af385525686a4d2ba33ab62cf67fe",
+    "message": "docs: add radiocard examples (#10279)\n\n* docs: update the example for the controlled radio card\n\n- updated the docs page with an example on how to use the RadioCard component in a controlled fashion\r\n- this aligns with the documentation in the Radio component\n\n* docs: add example file for controlled radio card\n\n- added an example file to show how to use the RadioCard component with a controlled value. This aligns with the example in the controlled RadioGroup\n\n* fix: use correct icon props\n\n- replaced the fontSize prop on the icon component with a size prop, which aligns with the documentation\n\n* docs: update radio-card prop types\n\n- added a description for the value and onValueChange props in the types table\r\n- this aligns with the use of those props in the radio group types table\n\n* docs: add use-client\n\n* chore: rm types\n\n* chore: update json\n\n* fix: use-state import\n\n---------\n\nCo-authored-by: Segun Adebayo <joseshegs@gmail.com>",
+    "author": "frittate",
+    "committer": "web-flow",
+    "date": "2025-08-28T16:04:40+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/5a33fb287d3af385525686a4d2ba33ab62cf67fe"
+  },
+  {
+    "sha": "42e115f55f041e56ed45126b1b4101fc8de0ca1e",
+    "message": "fix(pagination): export pagination types (#10277)\n\nfix: export pagination types",
+    "author": "isBatak",
+    "committer": "web-flow",
+    "date": "2025-08-28T10:11:43+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/42e115f55f041e56ed45126b1b4101fc8de0ca1e"
+  },
+  {
+    "sha": "2dd0617b2f8b7e416e6deaef3edafc6acac957b0",
+    "message": "docs: radiomark",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-08-26T21:49:17+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/2dd0617b2f8b7e416e6deaef3edafc6acac957b0"
+  },
+  {
+    "sha": "bf0dac499901d1ec70c1b911318307ba6484ae46",
+    "message": "docs: checkmark",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-08-26T21:45:23+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/bf0dac499901d1ec70c1b911318307ba6484ae46"
+  },
+  {
+    "sha": "15c47a2ba85baf24a14901d953e40f12ef0f6b16",
+    "message": "docs: group component sidebar",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-08-26T17:21:50+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/15c47a2ba85baf24a14901d953e40f12ef0f6b16"
+  },
+  {
+    "sha": "6bcda0d87c45e18d4639e1081ab7aa2031d8a035",
+    "message": "docs: update toast",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-08-26T12:16:16+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/6bcda0d87c45e18d4639e1081ab7aa2031d8a035"
+  },
+  {
+    "sha": "77bab2ac45b6ac2f071f1bedc3f412960a8e4045",
+    "message": "docs(toast): add Update example, fix offsets wording, add page idle note, and props tables (#10271)",
+    "author": "ibkay998",
+    "committer": "web-flow",
+    "date": "2025-08-26T12:14:34+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/77bab2ac45b6ac2f071f1bedc3f412960a8e4045"
+  },
+  {
+    "sha": "b9eede50a104bee4e74cb54704f121c973652a0b",
+    "message": "refactor: code block thems",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-08-26T12:07:13+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/b9eede50a104bee4e74cb54704f121c973652a0b"
+  },
+  {
+    "sha": "5be1e5aa3acf0a68bfaeac8c424f507717f332dd",
+    "message": "feat: listbox component (#10262)\n\n* chore: implement\n\n* chore: update\n\n* chore: rename\n\n* refactor: virtual example\n\n* build: use pkg range version\n\n* chore: update examples\n\n* chore: update examples\n\n* chore: update examples",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-08-25T18:54:52+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/5be1e5aa3acf0a68bfaeac8c424f507717f332dd"
+  },
+  {
+    "sha": "012320cde9e6fb9dc4e89b2c74678ad7e7b694bb",
+    "message": "fix(deps): update eslint (#10266)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-25T14:37:58+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/012320cde9e6fb9dc4e89b2c74678ad7e7b694bb"
+  },
+  {
+    "sha": "a719c60be5f949533aa9899f2ecfc2154281f728",
+    "message": "chore(deps): update actions/checkout action to v5 (#10267)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-25T09:17:11+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/a719c60be5f949533aa9899f2ecfc2154281f728"
+  },
+  {
+    "sha": "9129871a8db8e769ebb567a2ea9f482300a28c68",
+    "message": "fix(docs): Update drawer offset docs to match examples (#10256)\n\nfix: update drawer offset docs to match examples\n\nCo-authored-by: Tresor Muco <tresormuco@gmail.com>",
+    "author": "muco-rolle",
+    "committer": "web-flow",
+    "date": "2025-08-20T18:58:29+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/9129871a8db8e769ebb567a2ea9f482300a28c68"
+  },
+  {
+    "sha": "699a147df7aae41f10c56ffd3147a94569add454",
+    "message": "docs: changelog",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-08-20T14:39:53+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/699a147df7aae41f10c56ffd3147a94569add454"
+  },
+  {
+    "sha": "9aef935cfce4121b457b008197396bdf8a7b2f76",
+    "message": "Version Packages (#10245)\n\nci(changesets): version packages\n\nCo-authored-by: Segun Adebayo <joseshegs@gmail.com>",
+    "author": "github-actions[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-20T14:48:09+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/9aef935cfce4121b457b008197396bdf8a7b2f76"
+  },
+  {
+    "sha": "3fb9d7c045ec948088fe3a669d8839cd5de79f1b",
+    "message": "feat: scroll area component (#10254)\n\n* chore: implement examples and docs\n\n* docs: changeset\n\n* fix: update ark-ui",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-08-20T14:37:32+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/3fb9d7c045ec948088fe3a669d8839cd5de79f1b"
+  },
+  {
+    "sha": "27c53fd849d26d4ab6e8c199fb4d064e4a70c7ed",
+    "message": "docs: fix sponsor section",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-08-20T13:05:37+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/27c53fd849d26d4ab6e8c199fb4d064e4a70c7ed"
+  },
+  {
+    "sha": "95f3da120f7707b0db02034fdc01398aafae5d4f",
+    "message": "chore: bump ark-ui",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-08-19T12:28:51+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/95f3da120f7707b0db02034fdc01398aafae5d4f"
+  },
+  {
+    "sha": "d3a10648adb6fc1c811549a23813b92df05a35e1",
+    "message": "refactor: token merging",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-08-18T20:09:04+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/d3a10648adb6fc1c811549a23813b92df05a35e1"
+  },
+  {
+    "sha": "831d221d9852c134874e31eb586f38360698b102",
+    "message": "fix(deps): update dependency @changesets/cli to v2.29.6 (#10252)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-18T17:39:24+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/831d221d9852c134874e31eb586f38360698b102"
+  },
+  {
+    "sha": "c289001db8689cfbc9698c877305be94541cfa42",
+    "message": "fix(deps): update eslint (#10253)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-18T09:20:43+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/c289001db8689cfbc9698c877305be94541cfa42"
+  },
+  {
+    "sha": "743cc97ee56541213121c26e155b65ab30a7263b",
+    "message": "chore: release @chakra-ui/react-mcp v2.1.0",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-08-14T19:34:53+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/743cc97ee56541213121c26e155b65ab30a7263b"
+  },
+  {
+    "sha": "9405df80f080ffefc80c49edb28572b8342f91d3",
+    "message": "docs: changelog",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-08-14T19:34:27+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/9405df80f080ffefc80c49edb28572b8342f91d3"
+  },
+  {
+    "sha": "744a1f134274056be6ffd52e01fea2da1746677e",
+    "message": "fix(mcp): update headers",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-08-14T19:32:49+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/744a1f134274056be6ffd52e01fea2da1746677e"
+  },
+  {
+    "sha": "d8a7ccb16ac21b29460d643c2fc0671867ac2407",
+    "message": "chore(combobox): add more examples",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-08-14T16:29:28+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/d8a7ccb16ac21b29460d643c2fc0671867ac2407"
+  },
+  {
+    "sha": "7b12408168ab65c2c02259a741e5b096d2d8adbe",
+    "message": "chore: bump ark-ui",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-08-14T15:37:52+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/7b12408168ab65c2c02259a741e5b096d2d8adbe"
+  },
+  {
+    "sha": "13527511212cd2f679555502a170142cd2772b47",
+    "message": "docs: update mcp",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-08-14T15:34:20+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/13527511212cd2f679555502a170142cd2772b47"
+  },
+  {
+    "sha": "f1b0f0c29e1268bb1fe74f7e843edeefcbb64503",
+    "message": "fix(deps): update eslint (#10241)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-11T12:39:05+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/f1b0f0c29e1268bb1fe74f7e843edeefcbb64503"
+  },
+  {
+    "sha": "9501179fc4b1962622672a7f16bd30901d5bf8f9",
+    "message": "feat(table): border spacing preset (#10244)\n\n* feat: implement borderSpacing prop on table\n\n* chore: changeset",
+    "author": "isBatak",
+    "committer": "web-flow",
+    "date": "2025-08-11T12:38:05+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/9501179fc4b1962622672a7f16bd30901d5bf8f9"
+  },
+  {
+    "sha": "e8e477c0e3e80ea05d9a4b758f7720b776c71e5a",
+    "message": "docs: update",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-08-08T09:33:04+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/e8e477c0e3e80ea05d9a4b758f7720b776c71e5a"
+  },
+  {
+    "sha": "99c00a4d51cf847e3c979a09447a32c16972b908",
+    "message": "docs: changelog",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-08-06T18:46:07+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/99c00a4d51cf847e3c979a09447a32c16972b908"
+  },
+  {
+    "sha": "00dc934e37285592acea51d113227195a88bcab9",
+    "message": "Version Packages (#10229)\n\nci(changesets): version packages\n\nCo-authored-by: Segun Adebayo <joseshegs@gmail.com>",
+    "author": "github-actions[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-06T18:44:37+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/00dc934e37285592acea51d113227195a88bcab9"
+  },
+  {
+    "sha": "d51043f1de6b0f90d4a83c1d8db29a85a59f169e",
+    "message": "fix(docs): fix typos and grammar corrections (#10228)\n\nfix: made a few typo and grammar corrections in the V3 release blog post\n\nCo-authored-by: Tresor Muco <tresormuco@gmail.com>",
+    "author": "muco-rolle",
+    "committer": "web-flow",
+    "date": "2025-08-06T17:07:55+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/d51043f1de6b0f90d4a83c1d8db29a85a59f169e"
+  },
+  {
+    "sha": "333b0636230ec83a51e50dd74896117b60b32cda",
+    "message": "fix(factory): valid element check",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-08-06T17:01:20+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/333b0636230ec83a51e50dd74896117b60b32cda"
+  },
+  {
+    "sha": "d09fcefa630b0559ea6f3d04e4f29c061e4e080b",
+    "message": "chore: installation tool",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-08-05T19:06:38+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/d09fcefa630b0559ea6f3d04e4f29c061e4e080b"
+  },
+  {
+    "sha": "8f3d59cd146da137f12f4e71ef65d1f5049b227e",
+    "message": "docs: next changelog",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-08-05T13:02:23+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/8f3d59cd146da137f12f4e71ef65d1f5049b227e"
+  },
+  {
+    "sha": "17ac9f539e08e24ffc80961b00c5d54bcecfec37",
+    "message": "Version Packages (#10217)\n\nci(changesets): version packages\n\nCo-authored-by: Segun Adebayo <joseshegs@gmail.com>",
+    "author": "github-actions[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-05T13:02:37+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/17ac9f539e08e24ffc80961b00c5d54bcecfec37"
+  },
+  {
+    "sha": "e81a6aedfddbf76ee152fd545f9157b5de1988a4",
+    "message": "refactor: prose component",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-08-05T12:50:03+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/e81a6aedfddbf76ee152fd545f9157b5de1988a4"
+  },
+  {
+    "sha": "ac6c2ac49e46febb8b3dfb67b4cf0761f45f0115",
+    "message": "fix(deps): update eslint (#10218)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-04T10:29:53+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/ac6c2ac49e46febb8b3dfb67b4cf0761f45f0115"
+  },
+  {
+    "sha": "d71ec6db897639dfcc500ef771bcbcde6ad77a34",
+    "message": "fix(deps): update react to v19.1.1 (#10219)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-04T10:29:34+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/d71ec6db897639dfcc500ef771bcbcde6ad77a34"
+  },
+  {
+    "sha": "9b7bf1dcab47686db6ef42416dc91d613df1d5a0",
+    "message": "fix: fullscreen selector",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-08-03T15:38:49+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/9b7bf1dcab47686db6ef42416dc91d613df1d5a0"
+  },
+  {
+    "sha": "729c844f01e4e06d787c244cb5957c9a17d9a040",
+    "message": "docs: add day 3 (#10215)\n\nfeat: add Community Day details and live stream image\n\nCo-authored-by: Esther Agbaje <folasadeagbaje@gmail.com>",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-08-01T18:46:40+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/729c844f01e4e06d787c244cb5957c9a17d9a040"
+  },
+  {
+    "sha": "4f61b0a9cef45f628e476ad81b4a16d6313785e4",
+    "message": "Version Packages (#10200)\n\nci(changesets): version packages\n\nCo-authored-by: Segun Adebayo <joseshegs@gmail.com>",
+    "author": "github-actions[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-31T16:39:43+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/4f61b0a9cef45f628e476ad81b4a16d6313785e4"
+  },
+  {
+    "sha": "295cdbd36667a286694bbebfe3e4276dd0ac8c08",
+    "message": "docs: update",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-31T16:38:07+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/295cdbd36667a286694bbebfe3e4276dd0ac8c08"
+  },
+  {
+    "sha": "c420b6452ed72d228aa82d97b5def423a8acb3b0",
+    "message": "docs: update",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-31T16:12:33+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/c420b6452ed72d228aa82d97b5def423a8acb3b0"
+  },
+  {
+    "sha": "d8f6b347d3c5095d8b306dce49268abccd509964",
+    "message": "chore: bump pnpm",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-31T16:11:50+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/d8f6b347d3c5095d8b306dce49268abccd509964"
+  },
+  {
+    "sha": "707526fb098f27947f0431babde852bf1d28f27b",
+    "message": "docs: next changelog",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-31T16:11:22+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/707526fb098f27947f0431babde852bf1d28f27b"
+  },
+  {
+    "sha": "79971c0d1ccac7921e5e5c65faa93e3fe8456bca",
+    "message": "feat: Codeblock component (#10164)\n\n* chore: init\n\n* chore: update examples\n\n* chore: export line length\n\n* chore: shiki themes example\n\n* refactor: code block recipe and types\n\n* chore: rename stories\n\n* chore: add tab sync example\n\n* docs: add changeset\n\n* fix: eslint\n\n* refactor: adapters\n\n* refactor: prefer async for highlight.js\n\n* refactor: docs\n\n* docs: update\n\n* docs: add plain text example\n\n* docs: update\n\n* docs: update\n\n* docs: update\n\n* chore: mv recipe\n\n* fix: code block recipe",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-07-31T16:07:24+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/79971c0d1ccac7921e5e5c65faa93e3fe8456bca"
+  },
+  {
+    "sha": "fdf4af2707eea04d56e37875e54511c38d7cfaab",
+    "message": "docs: day-2 annoucement (#10212)\n\n* feat: enhance developer experience with new tools and documentation updates\n\n* docs: add image\n\n* docs: reword\n\n---------\n\nCo-authored-by: Segun Adebayo <joseshegs@gmail.com>",
+    "author": "estheragbaje",
+    "committer": "web-flow",
+    "date": "2025-07-31T16:04:44+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/fdf4af2707eea04d56e37875e54511c38d7cfaab"
+  },
+  {
+    "sha": "64f959a748899df845537b0fb731cbe34b8b490a",
+    "message": "docs: refactor sponsor",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-31T15:30:30+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/64f959a748899df845537b0fb731cbe34b8b490a"
+  },
+  {
+    "sha": "a55d91aa719d98d933fd0b82d4e486c2ed09d827",
+    "message": "docs: add middleware",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-31T15:01:33+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/a55d91aa719d98d933fd0b82d4e486c2ed09d827"
+  },
+  {
+    "sha": "2366099257afb181fc815e26d21d5c526f6e9f97",
+    "message": "docs: fix example route",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-31T14:36:26+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/2366099257afb181fc815e26d21d5c526f6e9f97"
+  },
+  {
+    "sha": "f39b98c18a9332837858fcec12e4b6bf41568926",
+    "message": "refactor: api routes",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-31T14:24:02+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/f39b98c18a9332837858fcec12e4b6bf41568926"
+  },
+  {
+    "sha": "5bd22bbd7e545c21648fd5ccc1b4a443c1aa4659",
+    "message": "docs: fix stackblitz",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-31T13:42:59+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/5bd22bbd7e545c21648fd5ccc1b4a443c1aa4659"
+  },
+  {
+    "sha": "3c2658019a167287ac2f104c1b92e2c0f18d058b",
+    "message": "chore: update readme",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-30T17:29:10+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/3c2658019a167287ac2f104c1b92e2c0f18d058b"
+  },
+  {
+    "sha": "96b7ae49326b4565abaf0506fa01ec0c03543826",
+    "message": "docs(launch-week): add new page (#10209)\n\n* docs: add new page\n\n* refactor: page\n\n* chore: update\n\n* fix: key prop\n\n---------\n\nCo-authored-by: Esther Agbaje <folasadeagbaje@gmail.com>",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-07-30T16:04:31+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/96b7ae49326b4565abaf0506fa01ec0c03543826"
+  },
+  {
+    "sha": "d626eb137d85f722b59f1ca12db51c2430f73f52",
+    "message": "docs: mcp server (#10207)\n\n* docs: add new pages to docs cofig\n\n* docs: update with mcp client instructions\n\n* chore: update\n\n* docs: add announcement blog\n\n* docs: update\n\n* chore: update\n\n* chore: update\n\n* docs: add redirect\n\n---------\n\nCo-authored-by: Esther Agbaje <folasadeagbaje@gmail.com>",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-07-30T15:34:41+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/d626eb137d85f722b59f1ca12db51c2430f73f52"
+  },
+  {
+    "sha": "cbfa0123105064131628a932a2d3d0473074f339",
+    "message": "docs: more migration",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-29T14:29:49+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/cbfa0123105064131628a932a2d3d0473074f339"
+  },
+  {
+    "sha": "3ede447d02a982c5de52c5026d6d776b3b1a2a02",
+    "message": "refactor: use api types",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-29T13:51:10+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/3ede447d02a982c5de52c5026d6d776b3b1a2a02"
+  },
+  {
+    "sha": "fc737007a649a5bc7202469a8d0ac29160c071d4",
+    "message": "docs: force rebuild",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-29T13:42:33+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/fc737007a649a5bc7202469a8d0ac29160c071d4"
+  },
+  {
+    "sha": "9d87724d2fd4c8f86cb3a8726f2dc1f4bae8b0c4",
+    "message": "chore: refactor skip nav stories",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-29T13:32:15+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/9d87724d2fd4c8f86cb3a8726f2dc1f4bae8b0c4"
+  },
+  {
+    "sha": "d6d74bd63ccd36d40b44d3c7191e6538872472b1",
+    "message": "docs: refactor",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-29T13:30:13+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/d6d74bd63ccd36d40b44d3c7191e6538872472b1"
+  },
+  {
+    "sha": "43f1608bcadd1abadb28dba590c6cd3b0799f757",
+    "message": "docs: refactor sponsored section",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-29T13:17:52+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/43f1608bcadd1abadb28dba590c6cd3b0799f757"
+  },
+  {
+    "sha": "c6e361f886be611b5ab2105405ee51a783225f12",
+    "message": "docs: update r",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-29T12:51:59+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/c6e361f886be611b5ab2105405ee51a783225f12"
+  },
+  {
+    "sha": "5213ca36306abfa748260bd91f83bd34a60b074a",
+    "message": "docs: add skip nav",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-29T12:50:00+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/5213ca36306abfa748260bd91f83bd34a60b074a"
+  },
+  {
+    "sha": "57e7ad65ec0442fdec11056e7c45967475106b0b",
+    "message": "docs: types api",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-29T12:37:59+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/57e7ad65ec0442fdec11056e7c45967475106b0b"
+  },
+  {
+    "sha": "557f2fb1e27b5c0c74ca4f3496582142aa86e502",
+    "message": "docs: include stack components",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-29T12:27:30+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/557f2fb1e27b5c0c74ca4f3496582142aa86e502"
+  },
+  {
+    "sha": "74957b4ed7c8d1fbfde10166b750ab2c39f153e6",
+    "message": "refactor: isolate simple-grid",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-29T12:05:58+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/74957b4ed7c8d1fbfde10166b750ab2c39f153e6"
+  },
+  {
+    "sha": "af852756799e4201d548e94deff3921faf5637c1",
+    "message": "chore: update links",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-29T11:50:09+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/af852756799e4201d548e94deff3921faf5637c1"
+  },
+  {
+    "sha": "407a285597176ab607a4cf67e4b70b87a5a6de4e",
+    "message": "docs: flex with spacer",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-29T11:49:46+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/407a285597176ab607a4cf67e4b70b87a5a6de4e"
+  },
+  {
+    "sha": "bf285098fddcaa542396a3abf79fab068aaa17e1",
+    "message": "refactor: isolate absolute center",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-29T11:43:29+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/bf285098fddcaa542396a3abf79fab068aaa17e1"
+  },
+  {
+    "sha": "5e7831f97c84fd50a084fae82039d7dc8e851b24",
+    "message": "fix: check if `separator` is a valid React element (#10199)\n\n* fix: check if `separator` is a valid React element\n\n* docs: update\n\n---------\n\nCo-authored-by: Segun Adebayo <joseshegs@gmail.com>",
+    "author": "ponharu",
+    "committer": "web-flow",
+    "date": "2025-07-29T09:25:19+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/5e7831f97c84fd50a084fae82039d7dc8e851b24"
+  },
+  {
+    "sha": "d1f6cc1fed291642fbe68b2402b78c2936498cf0",
+    "message": "chore: release @chakra-ui/react-mcp v2.0.5",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-28T22:39:17+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/d1f6cc1fed291642fbe68b2402b78c2936498cf0"
+  },
+  {
+    "sha": "cdc4bfbf689ac14d71af18d286dd3d9532944877",
+    "message": "docs: fix example",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-28T22:07:00+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/cdc4bfbf689ac14d71af18d286dd3d9532944877"
+  },
+  {
+    "sha": "523caf563253fbd7d7e0e3bd21b5691e8a5a4f29",
+    "message": "chore: release @chakra-ui/react-mcp v2.0.4",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-28T22:05:09+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/523caf563253fbd7d7e0e3bd21b5691e8a5a4f29"
+  },
+  {
+    "sha": "d5930be1470108940138f8d2a54041a618c02b96",
+    "message": "chore: restructure",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-28T22:04:07+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/d5930be1470108940138f8d2a54041a618c02b96"
+  },
+  {
+    "sha": "d9bcd3a7783a694133953a88a5f29d5003a684ba",
+    "message": "docs: improve migration",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-28T21:50:24+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/d9bcd3a7783a694133953a88a5f29d5003a684ba"
+  },
+  {
+    "sha": "ea7394edf51c8231a1a9255c403a2f8e3b8de4c8",
+    "message": "chore: migration updates",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-28T21:02:40+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/ea7394edf51c8231a1a9255c403a2f8e3b8de4c8"
+  },
+  {
+    "sha": "323f52b0aebdc19a7504402b6737a74fd701d133",
+    "message": "chore: table examples",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-28T20:59:58+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/323f52b0aebdc19a7504402b6737a74fd701d133"
+  },
+  {
+    "sha": "9ebf3552072b5095be993316af09ef7ce6cf9d1f",
+    "message": "chore: rm unused",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-28T18:41:36+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/9ebf3552072b5095be993316af09ef7ce6cf9d1f"
+  },
+  {
+    "sha": "d8f616b62df4d15f6cbd2930840ed089c95fe5f8",
+    "message": "fix: mcp deploy",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-28T18:40:43+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/d8f616b62df4d15f6cbd2930840ed089c95fe5f8"
+  },
+  {
+    "sha": "feeec3fb4d13f503b3e01205deaa1b8ee4cc0811",
+    "message": "chore: release @chakra-ui/react-mcp v2.0.3",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-28T17:09:18+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/feeec3fb4d13f503b3e01205deaa1b8ee4cc0811"
+  },
+  {
+    "sha": "7f8f331f7ff393f92949533c54425a21374513a4",
+    "message": "chore: update migration tool",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-28T17:09:04+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/7f8f331f7ff393f92949533c54425a21374513a4"
+  },
+  {
+    "sha": "071b727da5304e8a2b82daeedfefabf5a6227476",
+    "message": "docs: improve migration",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-28T17:06:33+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/071b727da5304e8a2b82daeedfefabf5a6227476"
+  },
+  {
+    "sha": "b3d69b0b8a5e1b9491224a05465816c8da65d0c7",
+    "message": "chore: rm duplicates",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-28T16:39:19+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/b3d69b0b8a5e1b9491224a05465816c8da65d0c7"
+  },
+  {
+    "sha": "e256804c01bb9d5c0f0f2ffd15f41b4a5c60677f",
+    "message": "chore: release @chakra-ui/react-mcp v2.0.2",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-28T16:38:55+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/e256804c01bb9d5c0f0f2ffd15f41b4a5c60677f"
+  },
+  {
+    "sha": "eace6126ddda15d420087fad284a831f46eedb0f",
+    "message": "chore: release @chakra-ui/react-mcp v2.0.1",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-28T16:34:16+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/eace6126ddda15d420087fad284a831f46eedb0f"
+  },
+  {
+    "sha": "29c526c609fed2e777eee41150a69c6d767ab126",
+    "message": "chore: update readme",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-28T16:27:00+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/29c526c609fed2e777eee41150a69c6d767ab126"
+  },
+  {
+    "sha": "4390f0ffd17b94fff2ce4674c31f6b9a0057e2c5",
+    "message": "chore: release @chakra-ui/react-mcp v2.0.0",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-28T16:22:40+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/4390f0ffd17b94fff2ce4674c31f6b9a0057e2c5"
+  },
+  {
+    "sha": "9b29abb1f257f822a0baaf87d9c15879f00fcd1b",
+    "message": "chore: tweak release",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-28T16:19:49+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/9b29abb1f257f822a0baaf87d9c15879f00fcd1b"
+  },
+  {
+    "sha": "69537db4320e32b02c8a5cd3b216444e014ce4cc",
+    "message": "docs: changelog format",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-28T16:12:07+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/69537db4320e32b02c8a5cd3b216444e014ce4cc"
+  },
+  {
+    "sha": "f3275ad98600e6ef9d9777a7c10b0ec1a103beeb",
+    "message": "chore: update scripts",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-28T16:11:08+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/f3275ad98600e6ef9d9777a7c10b0ec1a103beeb"
+  },
+  {
+    "sha": "4f9d138e74d06284e69e3165da6d54aa9030ebcc",
+    "message": "chore: update scripts",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-28T16:09:36+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/4f9d138e74d06284e69e3165da6d54aa9030ebcc"
+  },
+  {
+    "sha": "9ddee120ac539e8302d800c15c0e35d109cb7f80",
+    "message": "refactor: release-it",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-28T16:07:58+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/9ddee120ac539e8302d800c15c0e35d109cb7f80"
+  },
+  {
+    "sha": "a361808fe08683320a0705026ad91186953369f6",
+    "message": "docs: changelog",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-28T16:06:36+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/a361808fe08683320a0705026ad91186953369f6"
+  },
+  {
+    "sha": "e22ef0574185710722c92bd879107470ea5095b7",
+    "message": "build(mcp): migrate to release-it",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-28T16:00:23+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/e22ef0574185710722c92bd879107470ea5095b7"
+  },
+  {
+    "sha": "22416ad4bf30aea430abfc438b735d4c5aa1f8c0",
+    "message": "refactor: fetch ops",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-28T15:18:09+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/22416ad4bf30aea430abfc438b735d4c5aa1f8c0"
+  },
+  {
+    "sha": "740895d8380a4a721295cc14dd2cf6328f432141",
+    "message": "feat(mcp): support stdio mcp server (#10194)\n\n* chore: chakr ui mcp init\n\n* feat: add docgen package for generating doc types\n\n* feat: add get semantic token, get recipe and get example mcp tools\n\n* feat: enhance get_component_props tool to combine all props\n\n* feat: add get component list mcp tool\n\n* feat: add text styles tool\n\n* chore: change fetch URL for get_component_props mcp tool\n\n* feat: add list blocks tool\n\n* feat: add get_component_templates toold\n\n* chore: remove sensitive keys from branch\n\n* chore: remove .vscode/mcp.json from version control\n\n* chore: update .gitignore file\n\n* feat: add migration tool\n\n* refactor: restructure tools\n\n* docs: better readme\n\n* chore: add inspector\n\n* chore: more migration stuff\n\n* chore: trim migration\n\n* chore: add migration scenario\n\n* chore: remove components.json file and fetch component list from remote URL\n\n* chore: refactor tool initialization to separate base and pro tools\n\n* chore: integrate CHART_COMPONENTS into getComponentPropsTool for filtering\n\n* feat: add getTokenTool and themeCustomizationTool for token management\n\n* refactor: rework mcp fns\n\n* chore: update bg gradient migration\n\n* refactor: fetch url\n\n* docs: update\n\n* feat: implement HTTP server for mcp\n\n* refactor: tools and server\n\n* chore: expose prompts\n\n* chore: setup vc deployment\n\n* chore: rm unused\n\n* refactor: streamline theme tools\n\n* chore: update\n\n* docs: update readme\n\n* docs: changeset\n\n---------\n\nCo-authored-by: Tioluwani Kolawole <kolawole8tiolu@gmail.com>",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-07-28T15:11:48+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/740895d8380a4a721295cc14dd2cf6328f432141"
+  },
+  {
+    "sha": "cf049feda0e766d1c1c6455a992d61af1a87b6b6",
+    "message": "refactor: fix duplicated ref (#10188)\n\nfix: fix duplicated ref",
+    "author": "exKAZUu",
+    "committer": "web-flow",
+    "date": "2025-07-28T14:15:38+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/cf049feda0e766d1c1c6455a992d61af1a87b6b6"
+  },
+  {
+    "sha": "151698d34320d03e9ce30085d9fe86d3cc28aa5d",
+    "message": "fix(deps): update storybook to v9.0.18 (#10189)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-28T14:15:17+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/151698d34320d03e9ce30085d9fe86d3cc28aa5d"
+  },
+  {
+    "sha": "e8826dc7118da7911a061386ff6995aa9b4bf5b6",
+    "message": "fix(deps): update eslint (#10190)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-28T14:14:46+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/e8826dc7118da7911a061386ff6995aa9b4bf5b6"
+  },
+  {
+    "sha": "4ec69e0551ded11a1c7e985040e5130dbdd5b7aa",
+    "message": "Version Packages (#10145)\n\nci(changesets): version packages\n\nCo-authored-by: Segun Adebayo <joseshegs@gmail.com>",
+    "author": "github-actions[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-26T18:59:40+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/4ec69e0551ded11a1c7e985040e5130dbdd5b7aa"
+  },
+  {
+    "sha": "45ecad899fdb653f3689807d14da384c5802d607",
+    "message": "docs: add dialog nested example",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-26T18:42:02+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/45ecad899fdb653f3689807d14da384c5802d607"
+  },
+  {
+    "sha": "4f718f1d59c76c9ca9b381c37a0db59353d5acfb",
+    "message": "fix: dialog backdrop",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-26T18:34:10+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/4f718f1d59c76c9ca9b381c37a0db59353d5acfb"
+  },
+  {
+    "sha": "90954e0b3aceef83aed775b58717f66975d0ba30",
+    "message": "docs: next changelog",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-26T17:02:54+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/90954e0b3aceef83aed775b58717f66975d0ba30"
+  },
+  {
+    "sha": "675b923baed7140f026a6ab46d9662e383a48558",
+    "message": "docs: tweak other",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-26T13:54:59+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/675b923baed7140f026a6ab46d9662e383a48558"
+  },
+  {
+    "sha": "4487b6d36d3e210e669f4e8057c303eb8cddb7a6",
+    "message": "docs(registry): expose theme",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-26T13:51:36+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/4487b6d36d3e210e669f4e8057c303eb8cddb7a6"
+  },
+  {
+    "sha": "ae3b508f71494d866128bfd5e95aa10ac377a95c",
+    "message": "fix(TS): update type definitions for onChange and shouldUpdate in useControllableProp hook (#10184)\n\nfix: update type definitions for onChange and shouldUpdate in useControllableStateProps",
+    "author": "isBatak",
+    "committer": "web-flow",
+    "date": "2025-07-26T09:46:12+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/ae3b508f71494d866128bfd5e95aa10ac377a95c"
+  },
+  {
+    "sha": "2cafb0ee474fe50e6fb3432ac1dbf02301ffe6ac",
+    "message": "chore: global group gap",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-24T19:48:28+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/2cafb0ee474fe50e6fb3432ac1dbf02301ffe6ac"
+  },
+  {
+    "sha": "ea05d9d990ec79471915528610b729e7f8afb23c",
+    "message": "docs: update table",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-24T19:45:15+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/ea05d9d990ec79471915528610b729e7f8afb23c"
+  },
+  {
+    "sha": "dc02076d91c1ea837c15a8831f70cad9e40f4eb2",
+    "message": "docs: add changeset",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-24T19:05:38+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/dc02076d91c1ea837c15a8831f70cad9e40f4eb2"
+  },
+  {
+    "sha": "5481728186c9af904115ab328728fb8f263e0f95",
+    "message": "refactor: edit breadcrumb ellipsis markup (#10180)",
+    "author": "seongminn",
+    "committer": "web-flow",
+    "date": "2025-07-24T19:04:40+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/5481728186c9af904115ab328728fb8f263e0f95"
+  },
+  {
+    "sha": "dd3af62c4e646f8beae791364928f8e2723966b7",
+    "message": "chore: bump ark-ui",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-24T18:54:36+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/dd3af62c4e646f8beae791364928f8e2723966b7"
+  },
+  {
+    "sha": "86ca96a0ee8720c9475c0a05019ae8e6e3002831",
+    "message": "feat(system): unstyled prop everywhere",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-24T18:45:23+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/86ca96a0ee8720c9475c0a05019ae8e6e3002831"
+  },
+  {
+    "sha": "900338258e4d1c9f48afddc7cb2ee71dd8785a00",
+    "message": "docs: update",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-23T16:37:38+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/900338258e4d1c9f48afddc7cb2ee71dd8785a00"
+  },
+  {
+    "sha": "902ff6270f6eed846722bcba4967fe64d52e6266",
+    "message": "docs: tweak initial prompt",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-23T15:49:36+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/902ff6270f6eed846722bcba4967fe64d52e6266"
+  },
+  {
+    "sha": "5f2d2208daaa203384d0f6a6746f9ee1e9cd6b2f",
+    "message": "docs: update",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-23T15:38:49+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/5f2d2208daaa203384d0f6a6746f9ee1e9cd6b2f"
+  },
+  {
+    "sha": "1d18be7ed62b28a576fea2f38cfac1ee2340c2db",
+    "message": "refactor: docs constants",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-23T15:29:48+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/1d18be7ed62b28a576fea2f38cfac1ee2340c2db"
+  },
+  {
+    "sha": "d67eeb5b6a6695db10cd9917f96c0fa04fd82349",
+    "message": "docs: open in stackblitz",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-23T15:19:37+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/d67eeb5b6a6695db10cd9917f96c0fa04fd82349"
+  },
+  {
+    "sha": "f23f4f5a209449923f2e07a4dc66cbabf5e615c2",
+    "message": "chore: support transition in layer styles",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-23T15:03:50+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/f23f4f5a209449923f2e07a4dc66cbabf5e615c2"
+  },
+  {
+    "sha": "0a3d93822a6e6eaa50d2e136599acbcb3f353b7a",
+    "message": "docs(llms): add llms copy widget",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-23T13:41:34+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/0a3d93822a6e6eaa50d2e136599acbcb3f353b7a"
+  },
+  {
+    "sha": "f24468f8fbb508ddabf7a5b3969934550fb1324f",
+    "message": "refactor(docs): mv generated artifacts to /r",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-23T10:57:52+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/f24468f8fbb508ddabf7a5b3969934550fb1324f"
+  },
+  {
+    "sha": "11423e71a5f8b90f9b89d9aa26db44c209976ad9",
+    "message": "fix(deps): update storybook to v9.0.17 (#10177)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-21T11:05:53+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/11423e71a5f8b90f9b89d9aa26db44c209976ad9"
+  },
+  {
+    "sha": "ea53dfbd57af5cb5aa29cf70e68cbb6a4a5aa6b2",
+    "message": "fix(deps): update eslint (#10178)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-21T11:05:09+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/ea53dfbd57af5cb5aa29cf70e68cbb6a4a5aa6b2"
+  },
+  {
+    "sha": "5cc76a78ed011ba9d1eb9864066a45fb364120b5",
+    "message": "fix: native select height",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-18T14:01:25+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/5cc76a78ed011ba9d1eb9864066a45fb364120b5"
+  },
+  {
+    "sha": "a9d5ce00b5845f992eff24a3b30b0008244577af",
+    "message": "docs: include chart examples",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-18T13:25:13+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/a9d5ce00b5845f992eff24a3b30b0008244577af"
+  },
+  {
+    "sha": "d50b22f49a52c26a274b350928a0b18f8843a518",
+    "message": "docs: add changeset",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-18T12:47:40+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/d50b22f49a52c26a274b350928a0b18f8843a518"
+  },
+  {
+    "sha": "88e4ab96d1ad008b2dbca12b9f9566540d1546dc",
+    "message": "fix(dialog): use dvh and dvw units (#10171)\n\nUse `dvh` and `dvw` units instead of `vh` and `vw` to dynamically adjust to viewport size changes",
+    "author": "asabil",
+    "committer": "web-flow",
+    "date": "2025-07-18T12:47:00+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/88e4ab96d1ad008b2dbca12b9f9566540d1546dc"
+  },
+  {
+    "sha": "c9eb55b459455c20efa65a048f44d9e1683c82d9",
+    "message": "docs: correct typos and improve clarity in documentation (#10169)",
+    "author": "wesjune",
+    "committer": "web-flow",
+    "date": "2025-07-18T10:14:04+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/c9eb55b459455c20efa65a048f44d9e1683c82d9"
+  },
+  {
+    "sha": "caeb79d96446367015dde464f979b5aff9ef687f",
+    "message": "chore(/theme): expose more modules",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-15T08:30:13+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/caeb79d96446367015dde464f979b5aff9ef687f"
+  },
+  {
+    "sha": "488ee0de70a6e16c17e81eb1da2a4b242891fc0e",
+    "message": "chore: export hooks entrypoint",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-15T07:46:31+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/488ee0de70a6e16c17e81eb1da2a4b242891fc0e"
+  },
+  {
+    "sha": "7e8a89b00415bd678f044741ce1c31b1ddb1fdae",
+    "message": "docs: update breakpoint",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-15T07:33:18+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/7e8a89b00415bd678f044741ce1c31b1ddb1fdae"
+  },
+  {
+    "sha": "de0e42cccf8a9aa4139fa218b329b90876476418",
+    "message": "fix(editable): update transition duration for editable preview (#10162)\n\nfix: update transition duration for editable preview",
+    "author": "isBatak",
+    "committer": "web-flow",
+    "date": "2025-07-15T07:35:03+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/de0e42cccf8a9aa4139fa218b329b90876476418"
+  },
+  {
+    "sha": "cda1cc756c250e7a39447b9d5db788249b14cee1",
+    "message": "docs: dialog usage",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-15T07:29:45+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/cda1cc756c250e7a39447b9d5db788249b14cee1"
+  },
+  {
+    "sha": "0154992c1a92bb074bebb99e37de36af5119d1db",
+    "message": "docs: update combobox custom object",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-15T07:18:22+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/0154992c1a92bb074bebb99e37de36af5119d1db"
+  },
+  {
+    "sha": "272814e3942d96b836b44154228e47400d96b48d",
+    "message": "fix(deps): update storybook to v9.0.16 (#10155)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-14T22:24:34+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/272814e3942d96b836b44154228e47400d96b48d"
+  },
+  {
+    "sha": "e8925dde44cec973c4809f2acbf5ff90d55582a3",
+    "message": "fix(deps): update babel to v7.28.0 (#10156)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-14T22:24:25+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/e8925dde44cec973c4809f2acbf5ff90d55582a3"
+  },
+  {
+    "sha": "5b4baae8633a3b69e8f6a3380ba8139409913f1a",
+    "message": "docs: fix some minor issues in comments (#10157)\n\nchore: fix some minor issues in comments\n\nSigned-off-by: yumeiyin <yin.yumei@qq.com>",
+    "author": "yumeiyin",
+    "committer": "web-flow",
+    "date": "2025-07-14T22:24:09+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/5b4baae8633a3b69e8f6a3380ba8139409913f1a"
+  },
+  {
+    "sha": "d4637f044f05c72f26f124dcdacda293b7245694",
+    "message": "docs: add index json",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-14T22:15:48+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/d4637f044f05c72f26f124dcdacda293b7245694"
+  },
+  {
+    "sha": "6f3bc4c5040824af5b3bf02b19db610eb88f90b1",
+    "message": "docs: add index json",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-14T22:12:04+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/6f3bc4c5040824af5b3bf02b19db610eb88f90b1"
+  },
+  {
+    "sha": "830a1e93a844aa19f4fb2ccd6807c189d5361fb0",
+    "message": "refactor: www scripts",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-14T22:04:42+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/830a1e93a844aa19f4fb2ccd6807c189d5361fb0"
+  },
+  {
+    "sha": "b66d163360526ee8c5c21153650771891473ca01",
+    "message": "docs: add inspirational note on Chakra UI's name and purpose (#10147)",
+    "author": "abhiii264",
+    "committer": "web-flow",
+    "date": "2025-07-13T10:56:55+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/b66d163360526ee8c5c21153650771891473ca01"
+  },
+  {
+    "sha": "19f125d3fd3a5a59305eaada4806bd3b320df657",
+    "message": "fix(docs): update dead links for ark-ui presence utility and environment provider documentation (#10148)\n\n* fix(presence.mdx): dead link for ark-ui doc\n\n* fix(environment-provider.mdx): dead link for ark-ui doc\n\n* fix: remove useless react segments in URL link",
+    "author": "VGontier-cmd",
+    "committer": "web-flow",
+    "date": "2025-07-10T22:45:06+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/19f125d3fd3a5a59305eaada4806bd3b320df657"
+  },
+  {
+    "sha": "c83e7f5acff2751ee3722bf22d89a5fe581fd72c",
+    "message": "chore: rm new badge",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-09T18:21:59+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/c83e7f5acff2751ee3722bf22d89a5fe581fd72c"
+  },
+  {
+    "sha": "23c7fa1c475358df24cf05057df3fc89f2f94ef4",
+    "message": "docs: expose examples",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-09T18:06:24+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/23c7fa1c475358df24cf05057df3fc89f2f94ef4"
+  },
+  {
+    "sha": "4da48e327a8213b8ef8822ccdc6accd51f36779d",
+    "message": "fix: export missing types",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-09T17:13:33+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/4da48e327a8213b8ef8822ccdc6accd51f36779d"
+  },
+  {
+    "sha": "75352ccb2322c2690189a73148fb9b6f73c874e4",
+    "message": "docs: re-generate types",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-09T15:44:54+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/75352ccb2322c2690189a73148fb9b6f73c874e4"
+  },
+  {
+    "sha": "f4e0dfd588a4a6a92553540e50d1da67c61115f3",
+    "message": "docs: fix typo in showcase",
+    "author": "cschroeter",
+    "committer": "cschroeter",
+    "date": "2025-07-08T09:58:00+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/f4e0dfd588a4a6a92553540e50d1da67c61115f3"
+  },
+  {
+    "sha": "f534cdd7f0d2c37f35df9022dd1ce4e002627637",
+    "message": "docs: update showcase page (#10140)",
+    "author": "estheragbaje",
+    "committer": "web-flow",
+    "date": "2025-07-07T21:48:25+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/f534cdd7f0d2c37f35df9022dd1ce4e002627637"
+  },
+  {
+    "sha": "f6db7297a87e8a0dc0bd901f30822d6594e21be4",
+    "message": "docs: update treeview",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-07T17:36:36+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/f6db7297a87e8a0dc0bd901f30822d6594e21be4"
+  },
+  {
+    "sha": "bcdbe538e04db0ae413284fede1e2ab36a67547b",
+    "message": "chore: treeview in docs",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-07T15:36:24+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/bcdbe538e04db0ae413284fede1e2ab36a67547b"
+  },
+  {
+    "sha": "a4c2fb11aca27f3e7fe6eaea6901beb5506a528d",
+    "message": "docs: changelog",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-07T14:51:30+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/a4c2fb11aca27f3e7fe6eaea6901beb5506a528d"
+  },
+  {
+    "sha": "04317b43a9bf6f64c23c5910012582d3b677f234",
+    "message": "Version Packages (#10132)\n\nci(changesets): version packages\n\nCo-authored-by: Segun Adebayo <joseshegs@gmail.com>",
+    "author": "github-actions[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-07T14:51:05+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/04317b43a9bf6f64c23c5910012582d3b677f234"
+  },
+  {
+    "sha": "c12109e7086ec2cb99b78b924cb926e4a83e1a3f",
+    "message": "docs: add description to og image",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-07T13:57:21+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/c12109e7086ec2cb99b78b924cb926e4a83e1a3f"
+  },
+  {
+    "sha": "7f72b46b7e6ae2e0096f389eb46ff993fd84fdc4",
+    "message": "fix: treeview indent alignment",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-07T13:34:33+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/7f72b46b7e6ae2e0096f389eb46ff993fd84fdc4"
+  },
+  {
+    "sha": "22c328608a1f1f035c8029ed6ba2998a79988e28",
+    "message": "docs: update treeview",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-07T12:32:39+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/22c328608a1f1f035c8029ed6ba2998a79988e28"
+  },
+  {
+    "sha": "bec5c45a6ffd6665dc132c414b0841020c25a1ee",
+    "message": "chore: update examples and docs",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-07T12:27:10+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/bec5c45a6ffd6665dc132c414b0841020c25a1ee"
+  },
+  {
+    "sha": "08ffb283e0d58cb28076cc246bd9afb9f4c1f312",
+    "message": "fix: typecheck",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-07T11:55:11+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/08ffb283e0d58cb28076cc246bd9afb9f4c1f312"
+  },
+  {
+    "sha": "be5fd5c9e9149609e34c4c03f293bb2ea4afa61b",
+    "message": "refactor: treeview examples",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-07T11:54:12+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/be5fd5c9e9149609e34c4c03f293bb2ea4afa61b"
+  },
+  {
+    "sha": "d8c6680b1eac58decb3565a254c98431db000cdc",
+    "message": "fix(deps): update storybook to v9.0.15 (#10137)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-07T10:45:48+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/d8c6680b1eac58decb3565a254c98431db000cdc"
+  },
+  {
+    "sha": "e8b349dae21460120c75ef0b8a8c7a0e7074dfe2",
+    "message": "feat(ui): expose buttonProps on InfoTip (#10136)\n\nfeat: expose buttonProps on InfoTip",
+    "author": "isBatak",
+    "committer": "web-flow",
+    "date": "2025-07-06T17:26:34+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/e8b349dae21460120c75ef0b8a8c7a0e7074dfe2"
+  },
+  {
+    "sha": "ee2b9f02dcc1b911f4b70a0d3ee23381cdad09aa",
+    "message": "chore: bump ark-ui",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-07-05T17:56:51+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/ee2b9f02dcc1b911f4b70a0d3ee23381cdad09aa"
+  },
+  {
+    "sha": "32967aa8499cd05966c8d3274adf01bc96411516",
+    "message": "feat: treeview component (#10111)\n\n* chore: wip\n\n* chore: export recipe\n\n* chore: setup basic example\n\n* chore: add shortcut component\n\n* chore: add stories\n\n* chore: update examples\n\n* chore: update recipe and examples\n\n* docs: add changeset\n\n* chore: add checkbox tree example\n\n* chore: add draft docs\n\n* chore: add examples\n\n* chore: example\n\n* fix: tree context menu example\n\n* fix: lint and prettier\n\n* fix: lint and docs\n\n* refactor: mv indent guide out\n\n* chore: update example\n\n* chore: update variants\n\n* fix: typecheck\n\n* chore: update theming",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-07-05T17:23:35+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/32967aa8499cd05966c8d3274adf01bc96411516"
+  },
+  {
+    "sha": "ca40993f78cd4de092a38c2e00158b8d686a0f27",
+    "message": "feat(system): export clipboardAnatomy (#10126)\n\n* feat: export clipboardAnatomy\n\n* docs: changeset\n\n---------\n\nCo-authored-by: Segun Adebayo <joseshegs@gmail.com>",
+    "author": "isBatak",
+    "committer": "web-flow",
+    "date": "2025-07-04T13:15:33+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/ca40993f78cd4de092a38c2e00158b8d686a0f27"
+  },
+  {
+    "sha": "08e2000ab0cba25b29eba01a327b6ed146841dfb",
+    "message": "fix(deps): update storybook to v9.0.14 (#10086)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-30T14:41:16+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/08e2000ab0cba25b29eba01a327b6ed146841dfb"
+  },
+  {
+    "sha": "8bec081b86e798810ef2df63b01b99daf15791a0",
+    "message": "fix(deps): update eslint to v9.30.0 (#10124)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-30T14:41:04+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/8bec081b86e798810ef2df63b01b99daf15791a0"
+  },
+  {
+    "sha": "3cbd0b6c867848f632c7deefac2eb866c44600d4",
+    "message": "docs: changelog",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-06-28T11:41:02+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/3cbd0b6c867848f632c7deefac2eb866c44600d4"
+  },
+  {
+    "sha": "9750f3a2d22c2316208edd106024d91c19b43c11",
+    "message": "Version Packages (#10103)\n\nci(changesets): version packages\n\nCo-authored-by: Segun Adebayo <joseshegs@gmail.com>",
+    "author": "github-actions[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-28T11:42:12+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/9750f3a2d22c2316208edd106024d91c19b43c11"
+  },
+  {
+    "sha": "6cf8cc6c066c95d894ad2104c979fb95f74da2e7",
+    "message": "fix(drawer): conditional placement variants (#10119)\n\n* feat: add drawer with conditional variants example\n\n* chore: ad changeset",
+    "author": "isBatak",
+    "committer": "web-flow",
+    "date": "2025-06-27T15:43:58+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/6cf8cc6c066c95d894ad2104c979fb95f74da2e7"
+  },
+  {
+    "sha": "aab5e3c820beac13821a664eaa548c5cbea5f42a",
+    "message": "revert: eslint fix",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-06-27T15:35:12+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/aab5e3c820beac13821a664eaa548c5cbea5f42a"
+  },
+  {
+    "sha": "e9392778b8892aefe01ae0ea74b7e49a10919af0",
+    "message": "fix: eslint",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-06-27T14:51:18+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/e9392778b8892aefe01ae0ea74b7e49a10919af0"
+  },
+  {
+    "sha": "c167b7b1e0aefda58bf6cfe9cf995ca3cfe41c33",
+    "message": "style: fix prettier",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-06-27T14:43:03+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/c167b7b1e0aefda58bf6cfe9cf995ca3cfe41c33"
+  },
+  {
+    "sha": "8ddeb0b0f2d24c17d5cbad563553fff5e8a826d0",
+    "message": "chore: bump deps",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-06-27T14:35:06+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/8ddeb0b0f2d24c17d5cbad563553fff5e8a826d0"
+  },
+  {
+    "sha": "a460d62e40e73019379a77eac75edc62fad912d2",
+    "message": "chore: bump eslint",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-06-27T13:45:00+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/a460d62e40e73019379a77eac75edc62fad912d2"
+  },
+  {
+    "sha": "ce653c15da33babaf7f914dc6fd719fa7e710c0b",
+    "message": "chore: bump storybook",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-06-27T13:39:46+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/ce653c15da33babaf7f914dc6fd719fa7e710c0b"
+  },
+  {
+    "sha": "517ba37c49eb1bec4774c7835b5853ca1761bb29",
+    "message": "fix(cli): rethrow io.write errors",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-06-27T13:06:38+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/517ba37c49eb1bec4774c7835b5853ca1761bb29"
+  },
+  {
+    "sha": "c05088b3ab65ad8e89456c351be0d76d235fef39",
+    "message": "fix: rename interface NativeSelectField to NativeSelectFieldProps (#10118)\n\nfix: rename interface NativeSelectField to NativeSelectFieldProps for consistency",
+    "author": "isBatak",
+    "committer": "web-flow",
+    "date": "2025-06-26T19:53:59+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/c05088b3ab65ad8e89456c351be0d76d235fef39"
+  },
+  {
+    "sha": "d7914ad43a382f30ea221e5fcbb151c658bee440",
+    "message": "fix(system): map object",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-06-24T21:53:13+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/d7914ad43a382f30ea221e5fcbb151c658bee440"
+  },
+  {
+    "sha": "daa05b1c7962990075ae5065a17d897d80e276f2",
+    "message": "fix(deps): update changesets (#10108)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-23T15:21:55+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/daa05b1c7962990075ae5065a17d897d80e276f2"
+  },
+  {
+    "sha": "68f792dda58a1f7fd7a6e999d92d70b455364996",
+    "message": "docs: add menu with avatar",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-06-23T15:20:40+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/68f792dda58a1f7fd7a6e999d92d70b455364996"
+  },
+  {
+    "sha": "a936404c54ebcb638569aedb9f84f7e540e371cb",
+    "message": "fix(deps): update panda to ^0.54.0 (#10100)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-18T22:38:28+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/a936404c54ebcb638569aedb9f84f7e540e371cb"
+  },
+  {
+    "sha": "4842cc6bd4732ec377c355786eea80614dec9bc0",
+    "message": "fix(deps): update dependency @babel/eslint-parser to v7.27.5 (#10085)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-18T22:37:45+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/4842cc6bd4732ec377c355786eea80614dec9bc0"
+  },
+  {
+    "sha": "c409e756ca37d77969775cf045b3165a3a5e7a0d",
+    "message": "docs(guide): bundle optimization",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-06-17T14:22:02+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/c409e756ca37d77969775cf045b3165a3a5e7a0d"
+  },
+  {
+    "sha": "2b4fa6d1847ae8ae26535a81a90842fd4369b97f",
+    "message": "fix(select): add missing SelectRootComponent type export (#10101)\n\n* fix(select): add missing SelectRootComponent type export\n\n* docs: changeset\n\n---------\n\nCo-authored-by: Segun Adebayo <joseshegs@gmail.com>",
+    "author": "isBatak",
+    "committer": "web-flow",
+    "date": "2025-06-16T20:44:03+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/2b4fa6d1847ae8ae26535a81a90842fd4369b97f"
+  },
+  {
+    "sha": "d0a9efa36fba0bad78874536968b0a9c65ff69ed",
+    "message": "fix(system): slot recipe TS issue `exactOptionalPropertyTypes` (#10088)\n\n* fix: slot recipe ts issue\n\n* feat: update all the component optional types\n\n* feat: fix hooks and create-context\n\n* fix: clarify optional type for stop in WalkObjectOptions",
+    "author": "isBatak",
+    "committer": "web-flow",
+    "date": "2025-06-15T14:29:11+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/d0a9efa36fba0bad78874536968b0a9c65ff69ed"
+  },
+  {
+    "sha": "bf77a0d2a2d6015807ba487f78cb8441fbe1c234",
+    "message": "docs: update migration.mdx (#10097)\n\nUpdate migration.mdx\n\nmissing text in nextjs Link component section",
+    "author": "elementISH",
+    "committer": "web-flow",
+    "date": "2025-06-15T14:27:12+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/bf77a0d2a2d6015807ba487f78cb8441fbe1c234"
+  },
+  {
+    "sha": "d722911fcfcc1e81c918556bd398918863bee785",
+    "message": "docs: update",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-06-12T22:27:15+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/d722911fcfcc1e81c918556bd398918863bee785"
+  },
+  {
+    "sha": "f20a9a896b33e22d8d20fdb97b1026dfbfa0bbce",
+    "message": "Version Packages (#10089)\n\nci(changesets): version packages\n\nCo-authored-by: Segun Adebayo <joseshegs@gmail.com>",
+    "author": "github-actions[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-11T16:54:38+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/f20a9a896b33e22d8d20fdb97b1026dfbfa0bbce"
+  },
+  {
+    "sha": "8139bccac0c010631823742e12786bb03ef8aff5",
+    "message": "refactor: tweak focus rings",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-06-11T16:29:05+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/8139bccac0c010631823742e12786bb03ef8aff5"
+  },
+  {
+    "sha": "0448eeb441e45fd9bf4ab089b541c6317922414f",
+    "message": "docs: changelog",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-06-11T16:18:12+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/0448eeb441e45fd9bf4ab089b541c6317922414f"
+  },
+  {
+    "sha": "010f256d74de2e48283d1f714c6094a4045bcbdd",
+    "message": "chore: bump ark and change custom condition",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-06-11T16:05:58+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/010f256d74de2e48283d1f714c6094a4045bcbdd"
+  },
+  {
+    "sha": "39b814f597ba11fda6b5b0e727b303c145c52a79",
+    "message": "docs: add closable toast examples",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-06-11T14:45:34+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/39b814f597ba11fda6b5b0e727b303c145c52a79"
+  },
+  {
+    "sha": "3df43bab4e98af6cabc4f7e199e38c4b8ec11bbe",
+    "message": "feat: add theme entrypoint for recipe extraction",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-06-09T13:57:56+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/3df43bab4e98af6cabc4f7e199e38c4b8ec11bbe"
+  },
+  {
+    "sha": "842e023545d9146cf952b96476316bdb539c362f",
+    "message": "docs: changelog",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-06-06T13:47:12+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/842e023545d9146cf952b96476316bdb539c362f"
+  },
+  {
+    "sha": "74e0cf97b15812cf0fdfdf920b1e7dba9a98ab90",
+    "message": "Version Packages (#10073)\n\nci(changesets): version packages\n\nCo-authored-by: Segun Adebayo <joseshegs@gmail.com>",
+    "author": "github-actions[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-06T13:48:24+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/74e0cf97b15812cf0fdfdf920b1e7dba9a98ab90"
+  },
+  {
+    "sha": "63822814e04f67484156d1273b222d9fbed7b53c",
+    "message": "docs: rm beta from charts",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-06-06T13:18:35+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/63822814e04f67484156d1273b222d9fbed7b53c"
+  },
+  {
+    "sha": "c2f650bd0c3e4a137fa3622a94aace398e69f483",
+    "message": "Fix/checkbox types export (#10081)\n\n* fix: export CheckboxRootProviderProps type\n\n* fix: add CheckboxRootProviderProps type export",
+    "author": "isBatak",
+    "committer": "web-flow",
+    "date": "2025-06-06T13:16:00+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/c2f650bd0c3e4a137fa3622a94aace398e69f483"
+  },
+  {
+    "sha": "63c267fe2ef8aa0db707b5932dddbf4db2d54e40",
+    "message": "fix(typography): export Quote component and its types (#10075)\n\n* feat(typography): export Quote component and its types\n\n* chore: changeset",
+    "author": "isBatak",
+    "committer": "web-flow",
+    "date": "2025-06-05T23:10:27+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/63c267fe2ef8aa0db707b5932dddbf4db2d54e40"
+  },
+  {
+    "sha": "881c15b602e1b7f80332e5c6e5d6398150bd2581",
+    "message": "fix: typecheck",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-06-05T22:37:42+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/881c15b602e1b7f80332e5c6e5d6398150bd2581"
+  },
+  {
+    "sha": "14328a2cb7ba6b53642df6b057281066d7e3de04",
+    "message": "fix: pin input clipping",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-06-05T22:34:18+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/14328a2cb7ba6b53642df6b057281066d7e3de04"
+  },
+  {
+    "sha": "6b7dac1c45ad6ea694be63def70c3c9e453fbd27",
+    "message": "chore: use forcedTheme in storybook",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-06-05T22:28:48+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/6b7dac1c45ad6ea694be63def70c3c9e453fbd27"
+  },
+  {
+    "sha": "65020dd159a8cfa0eebafd60afb98e971a7ee377",
+    "message": "chore: bump ark-ui",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-06-05T22:12:51+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/65020dd159a8cfa0eebafd60afb98e971a7ee377"
+  },
+  {
+    "sha": "77d9bec3b955c59efffa5526b0267072473a7ff5",
+    "message": "fix(chart-tooltip): apply formatter prop to display formatted values (#10071)\n\n* fix(chart-tooltip): apply formatter prop to display formatted values\n\n* docs: changeset\n\n* feat: update ChartTooltip to support flexible formatter output\n\n- Allow formatter to return ReactNode or [value, name] tuple\n- Use only formatted value in total rowImprove type safety and formatting logic\n\n---------\n\nCo-authored-by: Segun Adebayo <joseshegs@gmail.com>",
+    "author": "gaurav-132",
+    "committer": "web-flow",
+    "date": "2025-06-04T10:05:54+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/77d9bec3b955c59efffa5526b0267072473a7ff5"
+  },
+  {
+    "sha": "25c3cce7aaab2f87ded3ed635c7e7bc99e312373",
+    "message": "fix(system): allow undefined for optional properties in CSS and recipe types (#10072)\n\n* fix(types): allow undefined for optional properties in CSS and recipe types\n\n* docs: changelog\n\n---------\n\nCo-authored-by: Segun Adebayo <joseshegs@gmail.com>",
+    "author": "isBatak",
+    "committer": "web-flow",
+    "date": "2025-06-04T10:03:35+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/25c3cce7aaab2f87ded3ed635c7e7bc99e312373"
+  },
+  {
+    "sha": "cbe51b994104602c914568d2bcb60a0e67d09d14",
+    "message": "docs: mention preflight",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-06-02T18:17:49+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/cbe51b994104602c914568d2bcb60a0e67d09d14"
+  },
+  {
+    "sha": "e61de2f6fee77a86ac04234477947516c8eacaa0",
+    "message": "Version Packages (#10060)\n\nci(changesets): version packages\n\nCo-authored-by: Segun Adebayo <joseshegs@gmail.com>",
+    "author": "github-actions[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-02T14:20:23+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/e61de2f6fee77a86ac04234477947516c8eacaa0"
+  },
+  {
+    "sha": "beb8fe205e0ae744a43324f4f8e92b24b08a921d",
+    "message": "docs: next changelog",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-06-02T14:04:58+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/beb8fe205e0ae744a43324f4f8e92b24b08a921d"
+  },
+  {
+    "sha": "5ea56150a62c7abdbd11fff38d7f80bee2e000f5",
+    "message": "fix(input): flushed input variant error focus style  (#10057)\n\nfeat(input): add error color handling for invalid inputs in theme recipes",
+    "author": "isBatak",
+    "committer": "web-flow",
+    "date": "2025-06-02T14:02:00+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/5ea56150a62c7abdbd11fff38d7f80bee2e000f5"
+  },
+  {
+    "sha": "c1405dc9ef46b1ac149c6743ff5f8b4dbea88b95",
+    "message": "fix(deps): update dependency @babel/core to v7.27.4 (#10065)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-02T13:57:35+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/c1405dc9ef46b1ac149c6743ff5f8b4dbea88b95"
+  },
+  {
+    "sha": "2b6e2c2fb1594fc902caebed03f6014d473b700d",
+    "message": "chore: add data-loading",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-06-02T13:53:54+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/2b6e2c2fb1594fc902caebed03f6014d473b700d"
+  },
+  {
+    "sha": "6d06616b5fea29301a6cbe3ffad9569e7d99ca1a",
+    "message": "fix(button): button loading state with icons (#10036)",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-06-02T13:47:41+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/6d06616b5fea29301a6cbe3ffad9569e7d99ca1a"
+  },
+  {
+    "sha": "b1cfc775f935d6577b8e2f577c25017a87cfed1e",
+    "message": "Merge branch 'main' into fix/button-loading-state-with-icons",
+    "author": "isBatak",
+    "committer": "web-flow",
+    "date": "2025-06-02T06:51:45+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/b1cfc775f935d6577b8e2f577c25017a87cfed1e"
+  },
+  {
+    "sha": "ffc087acdf82cce955200f74a4cbfacc401b090b",
+    "message": "Fix drawer close animation (#10064)",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-06-01T17:29:01+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/ffc087acdf82cce955200f74a4cbfacc401b090b"
+  },
+  {
+    "sha": "10d0a8ed2be50c52786f7c9ba4d0edbbbc87c0e0",
+    "message": "docs: changeset",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-06-01T17:28:50+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/10d0a8ed2be50c52786f7c9ba4d0edbbbc87c0e0"
+  },
+  {
+    "sha": "20c2160b414b0bd3c155af9f746c582301092a52",
+    "message": "Fix drawer close animation\n\nFix drawer close animation for RTL pages when placement is end",
+    "author": "mhsattarian",
+    "committer": "web-flow",
+    "date": "2025-06-01T11:16:11+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/20c2160b414b0bd3c155af9f746c582301092a52"
+  },
+  {
+    "sha": "6378b9aed6594547ba16f8abf62f483e0813107c",
+    "message": "docs: update showcase",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-05-31T15:39:35+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/6378b9aed6594547ba16f8abf62f483e0813107c"
+  },
+  {
+    "sha": "30d20e6ec800a59c5e9b4729e38dade93f5f1c37",
+    "message": "docs: update showcase",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-05-30T15:04:12+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/30d20e6ec800a59c5e9b4729e38dade93f5f1c37"
+  },
+  {
+    "sha": "a79c24780fd64402d76178a4d788b5cfe1c937a2",
+    "message": "docs(migration): move form error before sample heading underneath the list (#10062)",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-05-30T09:46:27+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/a79c24780fd64402d76178a4d788b5cfe1c937a2"
+  },
+  {
+    "sha": "261771bde1a0a9f0f35932f1a8d21fae1bbdaf6f",
+    "message": "docs(migration): move before heading position below bullet point",
+    "author": "lucasangelon",
+    "committer": "lucasangelon",
+    "date": "2025-05-30T07:37:38+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/261771bde1a0a9f0f35932f1a8d21fae1bbdaf6f"
+  },
+  {
+    "sha": "0ecad89653b036f3f0bd9fea7cc19a7721ebc221",
+    "message": "Merge branch 'main' into fix/button-loading-state-with-icons",
+    "author": "isBatak",
+    "committer": "web-flow",
+    "date": "2025-05-29T08:01:23+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/0ecad89653b036f3f0bd9fea7cc19a7721ebc221"
+  },
+  {
+    "sha": "5d59fa2f8f87ab831284e89713b78c359bcab866",
+    "message": "fix(system): add undefined to support TS exactOptionalPropertyTypes (#10059)",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-05-28T20:44:37+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/5d59fa2f8f87ab831284e89713b78c359bcab866"
+  },
+  {
+    "sha": "a289c3c928bc83f2550e374af17068afaed69858",
+    "message": "docs: changeset",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-05-28T20:44:15+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/a289c3c928bc83f2550e374af17068afaed69858"
+  },
+  {
+    "sha": "cf60f88168232ecf5d70627176c777c72b7b03a5",
+    "message": "chore: fixes",
+    "author": "isBatak",
+    "committer": "isBatak",
+    "date": "2025-05-28T15:04:59+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/cf60f88168232ecf5d70627176c777c72b7b03a5"
+  },
+  {
+    "sha": "265807c5b3b1de6739227f2d0e2f6351e1f3d79e",
+    "message": "fix: add undefined to generated types",
+    "author": "isBatak",
+    "committer": "isBatak",
+    "date": "2025-05-28T14:35:06+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/265807c5b3b1de6739227f2d0e2f6351e1f3d79e"
+  },
+  {
+    "sha": "c9f2b55d80f4373a08262b471073a5bbef56d696",
+    "message": "feat: add undefined to support TS exactOptionalPropertyTypes",
+    "author": "isBatak",
+    "committer": "isBatak",
+    "date": "2025-05-28T14:17:28+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/c9f2b55d80f4373a08262b471073a5bbef56d696"
+  },
+  {
+    "sha": "e08025b359146d80ab46f1d35da82a11780c5316",
+    "message": "fix(docs): move \"Theme\" link in navigation under the utilities section (#10056)",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-05-27T16:46:52+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/e08025b359146d80ab46f1d35da82a11780c5316"
+  },
+  {
+    "sha": "5823847e29c0db020ad10f737481c47b8c71e1e7",
+    "message": "fix(docs): move \"Theme\" link in navigation under the utilities section",
+    "author": "isBatak",
+    "committer": "isBatak",
+    "date": "2025-05-27T06:49:52+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/5823847e29c0db020ad10f737481c47b8c71e1e7"
+  },
+  {
+    "sha": "7a1dc7d6c4d790890ab1874fa69b1526ad7a2249",
+    "message": "fix(docs): incorrect key for configuring theme (#10052)",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-05-26T13:42:24+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/7a1dc7d6c4d790890ab1874fa69b1526ad7a2249"
+  },
+  {
+    "sha": "ee5fe6326b29f35c60a762899cb897811d7bf4c1",
+    "message": "Update overview.mdx",
+    "author": "isBatak",
+    "committer": "web-flow",
+    "date": "2025-05-26T07:04:28+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/ee5fe6326b29f35c60a762899cb897811d7bf4c1"
+  },
+  {
+    "sha": "4a1c651dbdb9661ea3a7f0cbdc51aa991a80ad23",
+    "message": "fix(docs): Title on theming/layer-styles page (#10043)",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-05-24T12:30:29+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/4a1c651dbdb9661ea3a7f0cbdc51aa991a80ad23"
+  },
+  {
+    "sha": "33c60d9f94e4bdf3d3f0bdfbb76065dfdd801ed7",
+    "message": "Fix title on layer-styles page\n\nOn the documentation page for Theming / Layer Styles, the title was incorrectly set to \"Slot Recipes\". \r\n\r\nThis was incorrect and very confusing, since when searching for \"Layer Styles\" you would just find the Styiling page for Layer Styles, but not the Theming page for it, as it would appear on search as \"Slot Recipes\".\r\n\r\nIt was just set as the wrong title, and it's now fixed 🫡",
+    "author": "claudiogferraz",
+    "committer": "web-flow",
+    "date": "2025-05-23T19:37:45+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/33c60d9f94e4bdf3d3f0bdfbb76065dfdd801ed7"
+  },
+  {
+    "sha": "8fd2884449cb03db1113d989bce1b066811e8e8f",
+    "message": "refactor: toast closable snippet",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-05-22T16:53:48+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/8fd2884449cb03db1113d989bce1b066811e8e8f"
+  },
+  {
+    "sha": "ab0828ec141f4a858d9cdfe905f7154607b7e7f2",
+    "message": "docs: add figma kit to docs (#10033)",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-05-21T17:23:23+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/ab0828ec141f4a858d9cdfe905f7154607b7e7f2"
+  },
+  {
+    "sha": "98f030d3bde50eadf8fb433abd93e98545cabbda",
+    "message": "chore: add changelog",
+    "author": "isBatak",
+    "committer": "isBatak",
+    "date": "2025-05-21T09:13:44+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/98f030d3bde50eadf8fb433abd93e98545cabbda"
+  },
+  {
+    "sha": "d0888095941fc577443b4e21b673d9f14ecace17",
+    "message": "fix: button loading icon issue",
+    "author": "isBatak",
+    "committer": "isBatak",
+    "date": "2025-05-21T09:07:07+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/d0888095941fc577443b4e21b673d9f14ecace17"
+  },
+  {
+    "sha": "7b74b2e45123011a013e461bc5bc60147a33b601",
+    "message": "docs: add figma kit to docs",
+    "author": "estheragbaje",
+    "committer": "estheragbaje",
+    "date": "2025-05-20T15:10:12+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/7b74b2e45123011a013e461bc5bc60147a33b601"
+  },
+  {
+    "sha": "1a753d53ecfd543dc61279f1618b0d8526325409",
+    "message": "chore: update snippets",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-05-20T14:14:05+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/1a753d53ecfd543dc61279f1618b0d8526325409"
+  },
+  {
+    "sha": "5f08ae0cf3af335b3633904890cb381c610d22e5",
+    "message": "fix(cli): support for exactOptionalPropertyTypes in generateSystemTypes (#10029)",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-05-20T13:43:45+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/5f08ae0cf3af335b3633904890cb381c610d22e5"
+  },
+  {
+    "sha": "ce8d12b7eb87ccd5ef206af4710cd31a7d4fc508",
+    "message": "Merge branch 'main' into feat/cli-support-for-ts-option-exactOptionalPropertyTypes",
+    "author": "isBatak",
+    "committer": "isBatak",
+    "date": "2025-05-19T11:12:45+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/ce8d12b7eb87ccd5ef206af4710cd31a7d4fc508"
+  },
+  {
+    "sha": "4c4ce58b8f2d81535032d2bd43e28049c8374066",
+    "message": "fix(deps): update changesets (#10026)",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-05-19T10:47:43+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/4c4ce58b8f2d81535032d2bd43e28049c8374066"
+  },
+  {
+    "sha": "f80aa530431bafbb5792e5fd5d4b5573e77878c2",
+    "message": "fix: support for exactOptionalPropertyTypes in generateSystemTypes",
+    "author": "isBatak",
+    "committer": "isBatak",
+    "date": "2025-05-19T10:00:16+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/f80aa530431bafbb5792e5fd5d4b5573e77878c2"
+  },
+  {
+    "sha": "e0f2c03a43aec8289ca1ed4cf6462d7afcfccbc1",
+    "message": "fix(deps): update changesets",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-05-19T02:39:54+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/e0f2c03a43aec8289ca1ed4cf6462d7afcfccbc1"
+  },
+  {
+    "sha": "0e7a7fea512c8cb50979bfff185fae6241ef3e0a",
+    "message": "Version Packages (#10019)",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-05-17T12:50:58+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/0e7a7fea512c8cb50979bfff185fae6241ef3e0a"
+  },
+  {
+    "sha": "9cb34cf2b8bfe82828c3e901a05757be317adf3b",
+    "message": "docs: next changelog",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-05-17T12:36:40+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/9cb34cf2b8bfe82828c3e901a05757be317adf3b"
+  },
+  {
+    "sha": "df458e07a68a5a69205a735436fd9ac67d2aabfe",
+    "message": "ci(changesets): version packages",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-05-17T11:57:41+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/df458e07a68a5a69205a735436fd9ac67d2aabfe"
+  },
+  {
+    "sha": "5f1d583a7fa64cb7a13cd725b3b5560faec745aa",
+    "message": "docs: add last pr changeset",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-05-17T11:53:37+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/5f1d583a7fa64cb7a13cd725b3b5560faec745aa"
+  },
+  {
+    "sha": "d7ba3860cb2be43076c2b7c5f7ebca851b0030bd",
+    "message": "fix(checkbox): cursor token (#10015)",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-05-17T11:50:05+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/d7ba3860cb2be43076c2b7c5f7ebca851b0030bd"
+  },
+  {
+    "sha": "aa9c2b02e455697221b691aca54a82dcf5604fb8",
+    "message": "fix(svg): improve exception handling",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-05-17T11:48:23+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/aa9c2b02e455697221b691aca54a82dcf5604fb8"
+  },
+  {
+    "sha": "b957eee764322a5d1cefc5a2f89c62bcd543a816",
+    "message": "fix(checkbox): cursor token",
+    "author": "martinezleoml",
+    "committer": "martinezleoml",
+    "date": "2025-05-16T15:21:25+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/b957eee764322a5d1cefc5a2f89c62bcd543a816"
+  },
+  {
+    "sha": "a9cec02382f5e14cb44b1a9bef3845dd27b14f59",
+    "message": "docs: add new blog post  (#10011)",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-05-15T19:43:02+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/a9cec02382f5e14cb44b1a9bef3845dd27b14f59"
+  },
+  {
+    "sha": "6b2bcc5a2b3a70b04044d66731c9e502619598c4",
+    "message": "docs: combobox",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-05-15T18:52:31+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/6b2bcc5a2b3a70b04044d66731c9e502619598c4"
+  },
+  {
+    "sha": "4bbd0d9b8980fc7ab46405959604e97714400115",
+    "message": "Version Packages (#10007)",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-05-15T18:48:04+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/4bbd0d9b8980fc7ab46405959604e97714400115"
+  },
+  {
+    "sha": "4f1bca98a55d5715277dcf0e19071e3c365c93a3",
+    "message": "ci(changesets): version packages",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-05-15T18:45:32+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/4f1bca98a55d5715277dcf0e19071e3c365c93a3"
+  },
+  {
+    "sha": "ad03fd22b298306e14c63c8069b267f49379b23f",
+    "message": "fix: improve progress circle",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-05-15T18:43:43+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/ad03fd22b298306e14c63c8069b267f49379b23f"
+  },
+  {
+    "sha": "06d4ac8026a6ab983d990e844237603051c3b2e7",
+    "message": "docs: next changelog",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-05-15T18:38:56+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/06d4ac8026a6ab983d990e844237603051c3b2e7"
+  },
+  {
+    "sha": "5b14289aa8b464e18cca7401a3fd51f362ee3e77",
+    "message": "docs: update version",
+    "author": "estheragbaje",
+    "committer": "estheragbaje",
+    "date": "2025-05-15T18:35:04+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/5b14289aa8b464e18cca7401a3fd51f362ee3e77"
+  },
+  {
+    "sha": "36988015a881f0cc6e29bb6a1b142e154c2b1dc5",
+    "message": "docs: add new blog post",
+    "author": "estheragbaje",
+    "committer": "estheragbaje",
+    "date": "2025-05-15T16:38:34+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/36988015a881f0cc6e29bb6a1b142e154c2b1dc5"
+  },
+  {
+    "sha": "1b2a05f76b9ebba1a6f2d1ebfb5a1be3622a5f67",
+    "message": "feat: add combobox component (#9464)",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-05-15T11:42:45+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/1b2a05f76b9ebba1a6f2d1ebfb5a1be3622a5f67"
+  },
+  {
+    "sha": "15e085ecefc97b5a34fb82899fdcfbc9ebd70434",
+    "message": "docs: hide combobox docs",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-05-15T11:33:30+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/15e085ecefc97b5a34fb82899fdcfbc9ebd70434"
+  },
+  {
+    "sha": "b2f8b2f07fea08a3a5bc6c8d45d1cdadda1ab657",
+    "message": "Merge branch 'main' into feat/combobox",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-05-15T11:32:54+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/b2f8b2f07fea08a3a5bc6c8d45d1cdadda1ab657"
+  },
+  {
+    "sha": "1cd1e4c9b4333f4d16691fc4cf4d48066633c1d2",
+    "message": "docs: update annoucement",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-05-14T17:16:39+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/1cd1e4c9b4333f4d16691fc4cf4d48066633c1d2"
+  },
+  {
+    "sha": "d2528339f1bcd2f996d30c3626d895ff03604cc4",
+    "message": "fix: typecheck",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-05-14T17:11:29+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/d2528339f1bcd2f996d30c3626d895ff03604cc4"
+  },
+  {
+    "sha": "d378cc3943a8ff658554595fa3547fa9fc05e17a",
+    "message": "docs: add download trigger",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-05-14T17:09:26+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/d378cc3943a8ff658554595fa3547fa9fc05e17a"
+  },
+  {
+    "sha": "1018295f06f8e3bdf8cb61e87a1c929826ab1931",
+    "message": "refactor: examples and stories",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-05-14T17:00:48+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/1018295f06f8e3bdf8cb61e87a1c929826ab1931"
+  },
+  {
+    "sha": "cbc672f0bec5fabb7d39c192dfc2986d1baf6518",
+    "message": "docs: next changelog",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-05-14T16:48:04+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/cbc672f0bec5fabb7d39c192dfc2986d1baf6518"
+  },
+  {
+    "sha": "66724a66c04364d1735e526ac33d9fc3ae85ed32",
+    "message": "Version Packages (#9991)",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-05-14T16:48:26+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/66724a66c04364d1735e526ac33d9fc3ae85ed32"
+  },
+  {
+    "sha": "223a14063a1665c235347f7a8e829b51d8a62b6e",
+    "message": "docs: review and update",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-05-14T16:45:20+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/223a14063a1665c235347f7a8e829b51d8a62b6e"
+  },
+  {
+    "sha": "12b2a19981731526e82348ff0f2e2978c8c92d54",
+    "message": "ci(changesets): version packages",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-05-14T16:20:45+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/12b2a19981731526e82348ff0f2e2978c8c92d54"
+  },
+  {
+    "sha": "c9935053ee2e6f76ce6987db5e72e63cbe61e5fb",
+    "message": "chore: add examples",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-05-14T16:18:15+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/c9935053ee2e6f76ce6987db5e72e63cbe61e5fb"
+  },
+  {
+    "sha": "ad679e006e98616ea5dc29d8c28cba4621ed6040",
+    "message": "fix(select): rtl layout",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-05-14T16:06:44+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/ad679e006e98616ea5dc29d8c28cba4621ed6040"
+  },
+  {
+    "sha": "d860d48cf7d547bfe3970e10ec49b9c7aa5d98b8",
+    "message": "chore: add changeset",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-05-14T16:05:29+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/d860d48cf7d547bfe3970e10ec49b9c7aa5d98b8"
+  },
+  {
+    "sha": "2dcb762749891b00a5286152d0cf0e41651ff694",
+    "message": "fix(system): chakra.path d prop",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-05-13T15:21:18+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/2dcb762749891b00a5286152d0cf0e41651ff694"
+  },
+  {
+    "sha": "5afce28958f78d18e3831e2b9fbadd67baf142a5",
+    "message": "ci: update renovate",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-05-13T15:08:03+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/5afce28958f78d18e3831e2b9fbadd67baf142a5"
+  },
+  {
+    "sha": "a0621dfa1120fda965798f4628283e265a547855",
+    "message": "fix(system): responsive tokens",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-05-13T15:03:52+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/a0621dfa1120fda965798f4628283e265a547855"
+  },
+  {
+    "sha": "c23ac5128a12b4940c995a5b52fbb4a551f6aed0",
+    "message": "docs: remove unused import of Radio component (#10002)",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-05-13T14:44:04+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/c23ac5128a12b4940c995a5b52fbb4a551f6aed0"
+  },
+  {
+    "sha": "4210da91b6e56cad7768917f1286cf147913094b",
+    "message": "docs: fix capitalization error in highlight multiple docs (#10005)",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-05-13T14:38:30+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/4210da91b6e56cad7768917f1286cf147913094b"
+  },
+  {
+    "sha": "d014efd6a81fc576ff1d0d28b6166159b15d8557",
+    "message": "docs: add announcement",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-05-13T14:37:37+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/d014efd6a81fc576ff1d0d28b6166159b15d8557"
+  },
+  {
+    "sha": "67b733ce4672173177ee18a320278885b2fdb8f9",
+    "message": "fix: lint",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-05-13T14:36:49+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/67b733ce4672173177ee18a320278885b2fdb8f9"
+  },
+  {
+    "sha": "039e0a95333f4e89008f7a8c587845cf3f05883d",
+    "message": "chore: update variants",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-05-13T14:27:25+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/039e0a95333f4e89008f7a8c587845cf3f05883d"
+  },
+  {
+    "sha": "4e1f6a4ce2e3e7588b2288f631f7b154af2e785b",
+    "message": "chore: update",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-05-13T13:48:07+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/4e1f6a4ce2e3e7588b2288f631f7b154af2e785b"
+  },
+  {
+    "sha": "96fca1b096fdc135cd19d4c44c33115fe6006a58",
+    "message": "docs: initial draft",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-05-13T13:33:15+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/96fca1b096fdc135cd19d4c44c33115fe6006a58"
+  },
+  {
+    "sha": "09033c98acbf7e5c093c93c29215c15b20fac2ac",
+    "message": "chore: add field composition",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-05-13T12:05:11+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/09033c98acbf7e5c093c93c29215c15b20fac2ac"
+  },
+  {
+    "sha": "a9cc41c8211bb4b7560ea2e34b9481a7099bc849",
+    "message": "chore: add more examples",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-05-13T12:00:05+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/a9cc41c8211bb4b7560ea2e34b9481a7099bc849"
+  },
+  {
+    "sha": "0fe7341b603ed786062757a065dfcf765e5313ff",
+    "message": "Fix capitalization error in highlight multiple docs\n\n`Accentuate` in the array passed to query was capitalized, however `accentuate` in the content was lowercase.\r\n\r\nThis caused the accentuate in the content to not be highlighted.",
+    "author": "lokomilo",
+    "committer": "web-flow",
+    "date": "2025-05-13T11:49:13+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/0fe7341b603ed786062757a065dfcf765e5313ff"
+  },
+  {
+    "sha": "2aeba9fac7d1b72e1b340cfb183be30e3181bdf2",
+    "message": "feat: add limit to use collection",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-05-13T11:39:40+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/2aeba9fac7d1b72e1b340cfb183be30e3181bdf2"
+  },
+  {
+    "sha": "764e92552c64d20f99fb68523b1a74ceefe79fbd",
+    "message": "refactor: add more examples",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-05-12T19:00:15+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/764e92552c64d20f99fb68523b1a74ceefe79fbd"
+  },
+  {
+    "sha": "a202ecbf5ed9cd92f7efbeb4d58d256058e0f866",
+    "message": "docs: remove unused import of Radio component",
+    "author": "wesjune",
+    "committer": "wesjune",
+    "date": "2025-05-09T03:29:35+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/a202ecbf5ed9cd92f7efbeb4d58d256058e0f866"
+  },
+  {
+    "sha": "e915a5f47615e7a0f10986fca0726f14e616d54b",
+    "message": "Merge remote-tracking branch 'origin' into feat/combobox",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-05-05T11:47:04+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/e915a5f47615e7a0f10986fca0726f14e616d54b"
+  },
+  {
+    "sha": "8caa377b760e37b7b6d2d4a95a2409bdbc8374a4",
+    "message": "fix: typecheck",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-05-05T11:46:22+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/8caa377b760e37b7b6d2d4a95a2409bdbc8374a4"
+  },
+  {
+    "sha": "e91ec7e9a393a791743636e934d28bc75a0e6dc8",
+    "message": "feat: add download-trigger",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-05-03T13:05:33+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/e91ec7e9a393a791743636e934d28bc75a0e6dc8"
+  },
+  {
+    "sha": "6db4e946071ba611fe2c506a82442d79367fdb76",
+    "message": "docs: next changelog",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-05-01T15:38:19+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/6db4e946071ba611fe2c506a82442d79367fdb76"
+  },
+  {
+    "sha": "5e3f9fba9009d61d7dab6900a8996889fa779fd2",
+    "message": "Version Packages (#9978)",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-05-01T15:42:04+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/5e3f9fba9009d61d7dab6900a8996889fa779fd2"
+  },
+  {
+    "sha": "e658c1b71d772369e8a5a2381db26e2a80faa371",
+    "message": "ci(changesets): version packages",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-05-01T15:33:18+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/e658c1b71d772369e8a5a2381db26e2a80faa371"
+  },
+  {
+    "sha": "45e6f3f2d2ba40b12ec10ff46f34ce0330839b21",
+    "message": "chore: bump ark-ui",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-05-01T15:31:22+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/45e6f3f2d2ba40b12ec10ff46f34ce0330839b21"
+  },
+  {
+    "sha": "d6866e1dc8f059bdc876ad6891c226792ddfb011",
+    "message": "fix(rating): half star + rtl",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-05-01T14:57:55+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/d6866e1dc8f059bdc876ad6891c226792ddfb011"
+  },
+  {
+    "sha": "3485b43a8ba12f41dca26ca055e0b6e740794f5f",
+    "message": "docs(migration): mention button changes",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-04-30T18:11:27+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/3485b43a8ba12f41dca26ca055e0b6e740794f5f"
+  },
+  {
+    "sha": "23248e94f2292abd6bdcb7fcd9d5dfaa23ed0a4f",
+    "message": "fix: lint and eslint config",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-04-30T17:09:19+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/23248e94f2292abd6bdcb7fcd9d5dfaa23ed0a4f"
+  },
+  {
+    "sha": "cb20b71bde5872641e6c0fb488eb50004905c823",
+    "message": "chore: bump deps",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-04-30T16:23:05+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/cb20b71bde5872641e6c0fb488eb50004905c823"
+  },
+  {
+    "sha": "d39ce3c1cfa98fcaa2556c28eef97c75b3667fac",
+    "message": "fix(deps): update dependency recharts to v2.15.3 (#9954)",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-04-30T16:09:16+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/d39ce3c1cfa98fcaa2556c28eef97c75b3667fac"
+  },
+  {
+    "sha": "c033daae751b5bca664d1a5068ed2038b149093e",
+    "message": "fix(segment): item disabled prop",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-04-30T16:00:10+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/c033daae751b5bca664d1a5068ed2038b149093e"
+  },
+  {
+    "sha": "c5ffe47cb04dae1f1b89b61e5b443bbb65689d9e",
+    "message": "fix(deps): update dependency recharts to v2.15.3",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-30T15:54:31+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/c5ffe47cb04dae1f1b89b61e5b443bbb65689d9e"
+  },
+  {
+    "sha": "7b5dd7af7d9b847ef55a2cd79bc60b45dd792514",
+    "message": "chore: bump ark-ui",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-04-30T15:53:50+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/7b5dd7af7d9b847ef55a2cd79bc60b45dd792514"
+  },
+  {
+    "sha": "32179baf186a3cb0811a293e750242dcc256e4d7",
+    "message": "fix(deps): update react-router monorepo to v7.5.3 (#9957)",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-04-30T15:50:21+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/32179baf186a3cb0811a293e750242dcc256e4d7"
+  },
+  {
+    "sha": "41591094e5a4645b9cde9175656fa09d97b1e533",
+    "message": "chore(deps): update dependency vite to v6.3.4 (#9960)",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-04-30T15:50:11+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/41591094e5a4645b9cde9175656fa09d97b1e533"
+  },
+  {
+    "sha": "8316baf6b3294c70fa30a48819001fe337e508d4",
+    "message": "refactoring(breadcrumb.tsx): prevent screen reader from reading the separator (#9977)",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-04-30T15:48:24+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/8316baf6b3294c70fa30a48819001fe337e508d4"
+  },
+  {
+    "sha": "ad8cc44d957821deeaee0885bfd1767f7c53b7d1",
+    "message": "docs: changelog",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-04-30T15:48:14+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/ad8cc44d957821deeaee0885bfd1767f7c53b7d1"
+  },
+  {
+    "sha": "359772f8106685ce7130676146505eb234258434",
+    "message": "chore(deps): update dependency vite to v6.3.4",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-30T06:42:03+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/359772f8106685ce7130676146505eb234258434"
+  },
+  {
+    "sha": "84c99b4d3fae923c6615c9254d1478d8560fec51",
+    "message": "feat(breadcrumb.tsx): prevent screen reader from reading the separator",
+    "author": "seongminn",
+    "committer": "seongminn",
+    "date": "2025-04-29T15:02:04+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/84c99b4d3fae923c6615c9254d1478d8560fec51"
+  },
+  {
+    "sha": "72a8eb212c1e3d074b5889796e73bb84aff76a2d",
+    "message": "fix(deps): update react-router monorepo to v7.5.1",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-24T10:35:34+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/72a8eb212c1e3d074b5889796e73bb84aff76a2d"
+  },
+  {
+    "sha": "03873a61b1d0196f5c9abefb75aaf0a8aa7cffa7",
+    "message": "docs: add charts video (#9963)",
+    "author": "estheragbaje",
+    "committer": "web-flow",
+    "date": "2025-04-22T14:01:32+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/03873a61b1d0196f5c9abefb75aaf0a8aa7cffa7"
+  },
+  {
+    "sha": "6b13b4e513ef6cf22968a4bc5ab3bf5e3adfae11",
+    "message": "docs: add charts video",
+    "author": "estheragbaje",
+    "committer": "estheragbaje",
+    "date": "2025-04-22T13:58:12+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/6b13b4e513ef6cf22968a4bc5ab3bf5e3adfae11"
+  },
+  {
+    "sha": "1d0029d0c97ecdb0363eae0276a9ed5eb5938c0a",
+    "message": "Version Packages (#9951)",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-04-20T16:08:03+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/1d0029d0c97ecdb0363eae0276a9ed5eb5938c0a"
+  },
+  {
+    "sha": "ae3ca7198ddba8fa72a098ac753ffd297b045b57",
+    "message": "ci(changesets): version packages",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-04-20T15:41:32+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/ae3ca7198ddba8fa72a098ac753ffd297b045b57"
+  },
+  {
+    "sha": "b820384f700cb0f2e633b884ea1823997385e66c",
+    "message": "ci: rename sandbox",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-04-20T15:39:44+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/b820384f700cb0f2e633b884ea1823997385e66c"
+  },
+  {
+    "sha": "32343d28cd6d81dcaf59fb8f151bd1e8f99a93fd",
+    "message": "ci: force release pr",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-04-20T15:05:55+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/32343d28cd6d81dcaf59fb8f151bd1e8f99a93fd"
+  },
+  {
+    "sha": "371d337186fbe5cf041ca38139e66a3113954cd9",
+    "message": "docs: next changelog",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-04-20T15:05:37+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/371d337186fbe5cf041ca38139e66a3113954cd9"
+  },
+  {
+    "sha": "5962834da0599c761eefff04981d2976c46a908a",
+    "message": "fix(segment-control): vertical orientation",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-04-20T14:49:14+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/5962834da0599c761eefff04981d2976c46a908a"
+  },
+  {
+    "sha": "46075ba8cb69730378c7aeb1b710d36df0e01355",
+    "message": "fix: use overlay z-index for backdrop",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-04-20T13:55:24+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/46075ba8cb69730378c7aeb1b710d36df0e01355"
+  },
+  {
+    "sha": "13290a4268a2a3a6146196c5ea401a18756f2c6e",
+    "message": "docs: update github issue template",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-04-20T12:57:05+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/13290a4268a2a3a6146196c5ea401a18756f2c6e"
+  },
+  {
+    "sha": "1a2ed073aadcae98f777317deaa35048a2708932",
+    "message": "chore: update assets",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-04-14T17:22:03+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/1a2ed073aadcae98f777317deaa35048a2708932"
+  },
+  {
+    "sha": "671b97591f851d2e732f88cf518151b780af2f94",
+    "message": "docs: add blogpost",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-04-14T16:57:16+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/671b97591f851d2e732f88cf518151b780af2f94"
+  },
+  {
+    "sha": "26b4144fa825a2cbde56165628f502996410d224",
+    "message": "fix(deps): update dependency debug to v4.4.0 (#9932)",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-04-14T16:41:59+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/26b4144fa825a2cbde56165628f502996410d224"
+  },
+  {
+    "sha": "ce206cc40d718d2e4408152f169b1761eafbaec4",
+    "message": "docs: next changelog",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-04-14T16:05:48+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/ce206cc40d718d2e4408152f169b1761eafbaec4"
+  },
+  {
+    "sha": "dbe18863ece29dc5114b06bc1f5283481973f975",
+    "message": "Version Packages (#9929)",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-04-14T16:04:01+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/dbe18863ece29dc5114b06bc1f5283481973f975"
+  },
+  {
+    "sha": "93b3d148650adb4f0b39600b63da7717eeaa826f",
+    "message": "fix: lockfile error",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-04-14T15:56:15+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/93b3d148650adb4f0b39600b63da7717eeaa826f"
+  },
+  {
+    "sha": "3db350132cbad1a8bfb179e134e27f5616600c13",
+    "message": "Merge remote-tracking branch 'origin' into changeset-release/main",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-04-14T15:54:05+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/3db350132cbad1a8bfb179e134e27f5616600c13"
+  },
+  {
+    "sha": "5d784bfceabfc1a6b1f118aa2ce70eaeba64d85f",
+    "message": "docs: overlay manager",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-04-14T15:40:43+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/5d784bfceabfc1a6b1f118aa2ce70eaeba64d85f"
+  },
+  {
+    "sha": "ba4e14d61002d8e6787c76765b07c4dec0a87ccc",
+    "message": "fix(deps): update dependency debug to v4.4.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-14T15:38:14+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/ba4e14d61002d8e6787c76765b07c4dec0a87ccc"
+  },
+  {
+    "sha": "dc032edc0ef5bc8cfe139ea5a5afeea954ff1134",
+    "message": "chore: bump deps and lockfile",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-04-14T15:31:06+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/dc032edc0ef5bc8cfe139ea5a5afeea954ff1134"
+  },
+  {
+    "sha": "b26f26f7877afbb762fc75f7f174c9c919531276",
+    "message": "ci(changesets): version packages",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-04-14T15:25:24+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/b26f26f7877afbb762fc75f7f174c9c919531276"
+  },
+  {
+    "sha": "1b45b21f3b93279700b44db901fb544c8be0b068",
+    "message": "feat: add overlay manager",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-04-14T15:22:52+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/1b45b21f3b93279700b44db901fb544c8be0b068"
+  },
+  {
+    "sha": "65dca4def6ad149064f007728e7116013fdffc26",
+    "message": "refactor: soften focus ring",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-04-14T11:46:51+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/65dca4def6ad149064f007728e7116013fdffc26"
+  },
+  {
+    "sha": "7c90653176fb874fca6518171cfa0b814de137eb",
+    "message": "refactor: soften focus ring",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-04-14T11:41:57+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/7c90653176fb874fca6518171cfa0b814de137eb"
+  },
+  {
+    "sha": "96e4f920769716bb4362ee638e4854e9c4e94a57",
+    "message": "chore: update deps",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-04-14T10:57:23+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/96e4f920769716bb4362ee638e4854e9c4e94a57"
+  },
+  {
+    "sha": "dd6c4b30999ed13efcd2adc8582fccebac747935",
+    "message": "chore(deps): update react monorepo to v19.1.1 (#9923)",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-04-14T10:54:40+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/dd6c4b30999ed13efcd2adc8582fccebac747935"
+  },
+  {
+    "sha": "ad748b791d096c19d01de90cbadb300948a1042a",
+    "message": "chore(deps): update react monorepo to v19.1.1",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-14T01:53:31+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/ad748b791d096c19d01de90cbadb300948a1042a"
+  },
+  {
+    "sha": "768ee951fd5b513e2f4442f0637cc4ef03836139",
+    "message": "fix: checkbox stories",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-04-13T19:42:30+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/768ee951fd5b513e2f4442f0637cc4ef03836139"
+  },
+  {
+    "sha": "0e3474ccbf92f14a9e4b64db181cecce64a3b4bb",
+    "message": "docs: improve global css docs",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-04-13T19:35:27+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/0e3474ccbf92f14a9e4b64db181cecce64a3b4bb"
+  },
+  {
+    "sha": "ff56c8987e587c42f38546920ac3d3a5f346ea1a",
+    "message": "chore: tweak storybook order",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-04-13T19:22:01+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/ff56c8987e587c42f38546920ac3d3a5f346ea1a"
+  },
+  {
+    "sha": "66751ad9fdc56e04c8a966e2be123475d8727970",
+    "message": "fix: dialog and drawer stacking",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-04-13T19:09:57+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/66751ad9fdc56e04c8a966e2be123475d8727970"
+  },
+  {
+    "sha": "903f5bd57d9fc83aff7c3e28cdb0ab6e6984b0db",
+    "message": "fix(system): cva return type",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-04-13T18:42:51+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/903f5bd57d9fc83aff7c3e28cdb0ab6e6984b0db"
+  },
+  {
+    "sha": "99f25273c146f38de21cac88f0c19746d1931790",
+    "message": "fix: typecheck",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-04-13T18:36:58+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/99f25273c146f38de21cac88f0c19746d1931790"
+  },
+  {
+    "sha": "e1fcd1f6a43a95fb2030087fcb5d0c2ae81d0a3b",
+    "message": "docs: add custom utility guide",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-04-13T18:32:40+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/e1fcd1f6a43a95fb2030087fcb5d0c2ae81d0a3b"
+  },
+  {
+    "sha": "e80bbd7213647b5778c8de40e7cd8f054ffb4062",
+    "message": "fix(system): add borderEnd",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-04-13T18:22:50+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/e80bbd7213647b5778c8de40e7cd8f054ffb4062"
+  },
+  {
+    "sha": "79c82574dcee90e530bbe5fc431c62e1cc88a377",
+    "message": "chore: bump deps",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-04-13T18:20:07+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/79c82574dcee90e530bbe5fc431c62e1cc88a377"
+  },
+  {
+    "sha": "529244d008db7049d5b7d12590c41eba8df212d9",
+    "message": "fix(ui): text selection",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-04-13T18:14:18+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/529244d008db7049d5b7d12590c41eba8df212d9"
+  },
+  {
+    "sha": "82a21d01d5ddeded2996015391c937e10d2477e0",
+    "message": "chore(sandbox): add react-router v7",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-04-13T18:04:12+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/82a21d01d5ddeded2996015391c937e10d2477e0"
+  },
+  {
+    "sha": "5eb9cca5e055f5e66fee59576670134211a9cfe2",
+    "message": "docs: fix playground button",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-04-13T17:48:11+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/5eb9cca5e055f5e66fee59576670134211a9cfe2"
+  },
+  {
+    "sha": "3bfac7a776a8a628001df779cf362f2f79efbd7c",
+    "message": "docs: update heading",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-04-13T17:38:09+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/3bfac7a776a8a628001df779cf362f2f79efbd7c"
+  },
+  {
+    "sha": "eafa4295da135850e4b2e60c404b65133b87e85a",
+    "message": "fix(docs): update default values for lazyMount and unmountOnExit in Tooltip (#9906)",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-04-12T22:30:50+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/eafa4295da135850e4b2e60c404b65133b87e85a"
+  },
+  {
+    "sha": "5d7d564f023340952abc0b3734ec349e02cc86ef",
+    "message": "chore: rm snippet",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-04-09T14:01:05+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/5d7d564f023340952abc0b3734ec349e02cc86ef"
+  },
+  {
+    "sha": "8bd9699c1f6cdb95c2d6c9b95c7e2e749896b2a5",
+    "message": "refactor: use indicator group",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-04-09T14:00:17+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/8bd9699c1f6cdb95c2d6c9b95c7e2e749896b2a5"
+  },
+  {
+    "sha": "f3ecbda76e9efe20f67b499fa89a34a96d27e601",
+    "message": "refactor: no snippet",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-04-09T11:08:56+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/f3ecbda76e9efe20f67b499fa89a34a96d27e601"
+  },
+  {
+    "sha": "09890d6b32950560a7ce777285e18f4d259f2b98",
+    "message": "fix(docs): update default values for lazyMount and unmountOnExit in Tooltip",
+    "author": "mbeckem",
+    "committer": "mbeckem",
+    "date": "2025-04-09T11:01:06+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/09890d6b32950560a7ce777285e18f4d259f2b98"
+  },
+  {
+    "sha": "72d18ff7a82a00535c213a8be1b7a0f4177fed11",
+    "message": "Merge remote-tracking branch 'origin' into feat/combobox",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-04-08T14:54:18+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/72d18ff7a82a00535c213a8be1b7a0f4177fed11"
+  },
+  {
+    "sha": "e50c28c613188f6046b094b7d7a6f8821df17e87",
+    "message": "fix(deps): update dependency @types/node to v22.14.0 (#9900)",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-04-08T12:08:13+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/e50c28c613188f6046b094b7d7a6f8821df17e87"
+  },
+  {
+    "sha": "89cd33947ff85fe350107a1fb504511fd7ec7541",
+    "message": "docs: fix shouldForwardProp logic (#9902)",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-04-08T12:07:59+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/89cd33947ff85fe350107a1fb504511fd7ec7541"
+  },
+  {
+    "sha": "b132eedd86bedc16f5a763075fae289c0830e236",
+    "message": "docs: fix shouldForwardProp logic",
+    "author": "bertho-zero",
+    "committer": "web-flow",
+    "date": "2025-04-07T17:16:35+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/b132eedd86bedc16f5a763075fae289c0830e236"
+  },
+  {
+    "sha": "8f195b12a200a302207cd86c37bfb8e162caad20",
+    "message": "Version Packages (#9861)",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-04-07T16:20:13+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/8f195b12a200a302207cd86c37bfb8e162caad20"
+  },
+  {
+    "sha": "554686b916e09b053f30ee47458d4123fa4ed92b",
+    "message": "ci(changesets): version packages",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-04-07T16:05:11+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/554686b916e09b053f30ee47458d4123fa4ed92b"
+  },
+  {
+    "sha": "dc4915af0b0ada5450acbf861d9e5977d6125e40",
+    "message": "chore: update changeset",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-04-07T15:43:58+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/dc4915af0b0ada5450acbf861d9e5977d6125e40"
+  },
+  {
+    "sha": "a49bd4000a995abf85ef337c5f8d343123043d5d",
+    "message": "fix(cli): snippet not found response (#9887)",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-04-07T15:42:40+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/a49bd4000a995abf85ef337c5f8d343123043d5d"
+  },
+  {
+    "sha": "2b24a16e232ed6440eedf39937a8df83c5b65ebd",
+    "message": "fix(deps): update dependency @types/node to v22.14.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-07T15:42:28+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/2b24a16e232ed6440eedf39937a8df83c5b65ebd"
+  },
+  {
+    "sha": "95d8b3780e21f1f428ea819f487eaeb8c8db0d86",
+    "message": "chore: update",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-04-07T15:40:12+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/95d8b3780e21f1f428ea819f487eaeb8c8db0d86"
+  },
+  {
+    "sha": "d343ab7143c3e4284c31d3574fe031d2125e1d4b",
+    "message": "chore: prep next release",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-04-07T15:27:40+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/d343ab7143c3e4284c31d3574fe031d2125e1d4b"
+  },
+  {
+    "sha": "3dca2e88d6d6bcd9253661d61523454036e81375",
+    "message": "chore: bump deps",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-04-07T14:02:49+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/3dca2e88d6d6bcd9253661d61523454036e81375"
+  },
+  {
+    "sha": "e2e6c41d99dc6edd141e97309ce67e70d5b9cea5",
+    "message": "fix(deps): update dependency typescript to v5.8.3 (#9896)",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-04-07T12:48:29+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/e2e6c41d99dc6edd141e97309ce67e70d5b9cea5"
+  },
+  {
+    "sha": "7e395eb065ec4e192749ec9588aad47a3214ecb4",
+    "message": "Removed team link from footer of documentation website (#9893)",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-04-07T12:47:23+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/7e395eb065ec4e192749ec9588aad47a3214ecb4"
+  },
+  {
+    "sha": "81b7b5da1ff94134b5398fefb7d7d376a8dab5cb",
+    "message": "fix(deps): update dependency typescript to v5.8.3",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-07T03:21:30+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/81b7b5da1ff94134b5398fefb7d7d376a8dab5cb"
+  },
+  {
+    "sha": "4ea48e98931ccd9dbd9f4cafa3f7a71ac8c84bee",
+    "message": "docs(www): remove team link from footer",
+    "author": "hasindu-k",
+    "committer": "hasindu-k",
+    "date": "2025-04-06T13:43:01+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/4ea48e98931ccd9dbd9f4cafa3f7a71ac8c84bee"
+  },
+  {
+    "sha": "bf1a58145ea0555a62f79e8818ab7b0a4dcf8f85",
+    "message": "docs: rework guide",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-04-04T17:10:17+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/bf1a58145ea0555a62f79e8818ab7b0a4dcf8f85"
+  },
+  {
+    "sha": "3a03909ace7c8114964dcd7ed1b9b1d571ae2553",
+    "message": "docs: new guide on styling headless components (#9875)",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-04-04T16:54:53+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/3a03909ace7c8114964dcd7ed1b9b1d571ae2553"
+  },
+  {
+    "sha": "c01a4d18b3ed5c7dac015d2710722ec36ccff5ba",
+    "message": "docs: improve theming",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-04-04T16:13:16+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/c01a4d18b3ed5c7dac015d2710722ec36ccff5ba"
+  },
+  {
+    "sha": "da50aeb85da76cfaa673aafd75a4b5393bc529f0",
+    "message": "chore: add dialog non modal example",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-04-04T15:54:56+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/da50aeb85da76cfaa673aafd75a4b5393bc529f0"
+  },
+  {
+    "sha": "67c7cf1561dfffaedf15d2171d9e554e8c057b27",
+    "message": "fix(deps): update dependency vite to v6.2.4 [security] (#9876)",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-04-04T15:39:38+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/67c7cf1561dfffaedf15d2171d9e554e8c057b27"
+  },
+  {
+    "sha": "dc9487c44dcfd973b0ea3cfbcd3b59e95d3afee8",
+    "message": "fix(deps): update dependency vite to v6.2.4 [security]",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-04T09:26:15+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/dc9487c44dcfd973b0ea3cfbcd3b59e95d3afee8"
+  },
+  {
+    "sha": "5269f47b6f40252c9addefdcad99f8eb8daa60f6",
+    "message": "fix(deps): update dependency storybook to v8.6.12 (#9877)",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-04-04T09:23:33+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/5269f47b6f40252c9addefdcad99f8eb8daa60f6"
+  },
+  {
+    "sha": "4082281fced37beebb8abe96d251a1f3d40a0b53",
+    "message": "fix(docs): update default values for lazyMount and unmountOnExit in Menu (#9888)",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-04-04T09:22:16+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/4082281fced37beebb8abe96d251a1f3d40a0b53"
+  },
+  {
+    "sha": "24ee18e58fb665496628136ff8484fcac5523fc7",
+    "message": "fix(docs): update default values for lazyMount and unmountOnExit in Menu",
+    "author": "pedrodawybida",
+    "committer": "pedrodawybida",
+    "date": "2025-04-03T16:33:51+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/24ee18e58fb665496628136ff8484fcac5523fc7"
+  },
+  {
+    "sha": "0d5f205f84011254860daf107af7362a0dc83402",
+    "message": "fix(deps): update dependency storybook to v8.6.12",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-02T19:32:21+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/0d5f205f84011254860daf107af7362a0dc83402"
+  },
+  {
+    "sha": "d2819b1e7678f11cd2b8b92f2dc102adab0bf8e4",
+    "message": "fix(cli): snippet not found response",
+    "author": "jeferson-sb",
+    "committer": "jeferson-sb",
+    "date": "2025-04-02T16:42:23+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/d2819b1e7678f11cd2b8b92f2dc102adab0bf8e4"
+  },
+  {
+    "sha": "7b9564a88c3793d34c7714ffbbfd865c02433627",
+    "message": "fix(deps): update dependency next-themes to v0.4.6 (#9872)",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-04-01T16:23:25+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/7b9564a88c3793d34c7714ffbbfd865c02433627"
+  },
+  {
+    "sha": "bb3e74020ef7ae8b77f24816cdaa5100d0a47d2b",
+    "message": "fix(deps): update dependency isbot to v5.1.25 (#9870)",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-04-01T16:23:12+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/bb3e74020ef7ae8b77f24816cdaa5100d0a47d2b"
+  },
+  {
+    "sha": "97408cca1b8044d89b2fd3aecf8de7203d0ca604",
+    "message": "chore(deps): update dependency typescript to v5.8.2 (#9873)",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-04-01T16:23:00+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/97408cca1b8044d89b2fd3aecf8de7203d0ca604"
+  },
+  {
+    "sha": "a5f0fe74764e6343473269bc1db29109f4441a7e",
+    "message": "docs: add new guide",
+    "author": "estheragbaje",
+    "committer": "estheragbaje",
+    "date": "2025-04-01T14:10:30+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/a5f0fe74764e6343473269bc1db29109f4441a7e"
+  },
+  {
+    "sha": "3ea5b5d22c26bfb359e7686757267d0269280ed4",
+    "message": "chore(deps): update dependency typescript to v5.8.2",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-01T10:37:14+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/3ea5b5d22c26bfb359e7686757267d0269280ed4"
+  },
+  {
+    "sha": "a0d3e9b1a04ecb8376003599d265f93c5299215c",
+    "message": "fix(deps): update dependency next-themes to v0.4.6",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-01T10:33:21+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/a0d3e9b1a04ecb8376003599d265f93c5299215c"
+  },
+  {
+    "sha": "c8bbb9df0a2722e893163d9b1db6c1728d2d29a9",
+    "message": "fix(deps): update dependency isbot to v5.1.25",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-01T10:32:48+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/c8bbb9df0a2722e893163d9b1db6c1728d2d29a9"
+  },
+  {
+    "sha": "dc04aa9024c3496e088287f4082bb2cfa590fa07",
+    "message": "docs: add charts (#9857)",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-03-31T16:38:12+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/dc04aa9024c3496e088287f4082bb2cfa590fa07"
+  },
+  {
+    "sha": "f6d9035e4f4225581e4ec7082e910910c3d1182e",
+    "message": "docs: add composition",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-03-31T16:24:15+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/f6d9035e4f4225581e4ec7082e910910c3d1182e"
+  },
+  {
+    "sha": "28601a013f746aa9df39a05015a766452bde6255",
+    "message": "fix(deps): update dependency @tanstack/react-virtual to v3.13.6 (#9863)",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-03-31T15:45:00+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/28601a013f746aa9df39a05015a766452bde6255"
+  },
+  {
+    "sha": "c6a506969a83c6270ce785261df56256b24f70f2",
+    "message": "fix(deps): update dependency vitest to v3.1.1 (#9864)",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-03-31T15:44:46+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/c6a506969a83c6270ce785261df56256b24f70f2"
+  },
+  {
+    "sha": "c12679482146210c2986c487f121bfc8a1506606",
+    "message": "docs: review chart docs (#9868)",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-03-31T15:44:12+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/c12679482146210c2986c487f121bfc8a1506606"
+  },
+  {
+    "sha": "20d5af04554266701bf43a53cc628382a362582c",
+    "message": "docs: improve wordings",
+    "author": "estheragbaje",
+    "committer": "estheragbaje",
+    "date": "2025-03-31T15:41:30+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/20d5af04554266701bf43a53cc628382a362582c"
+  },
+  {
+    "sha": "a4a3f886577c3ae45905ef090eb3e1f8a84b0da0",
+    "message": "docs: add margin auto to examples",
+    "author": "estheragbaje",
+    "committer": "estheragbaje",
+    "date": "2025-03-31T15:34:26+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/a4a3f886577c3ae45905ef090eb3e1f8a84b0da0"
+  },
+  {
+    "sha": "4545dc4be37cf4a62028630df00c6d72494a424f",
+    "message": "refactor: tooltip",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-03-31T15:27:21+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/4545dc4be37cf4a62028630df00c6d72494a424f"
+  },
+  {
+    "sha": "b6e926e8f343f2bbb6b8105dc4c2a78ff56ba0c7",
+    "message": "fix(deps): update dependency vitest to v3.1.1",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-31T12:32:29+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/b6e926e8f343f2bbb6b8105dc4c2a78ff56ba0c7"
+  },
+  {
+    "sha": "9a0ac43ece428bf2ebbb9ee33ef79d798f1b20db",
+    "message": "fix(deps): update dependency @tanstack/react-virtual to v3.13.6",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-31T12:26:39+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/9a0ac43ece428bf2ebbb9ee33ef79d798f1b20db"
+  },
+  {
+    "sha": "ed8766636c36384d472b31299ec5b161149d5cfa",
+    "message": "fix(deps): update commitlint monorepo to v19.8.0",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-31T02:13:46+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/ed8766636c36384d472b31299ec5b161149d5cfa"
+  },
+  {
+    "sha": "e3d7db72dbe53c159a8813fca05f5472aa21d10f",
+    "message": "fix: dialog backdrop styling",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-03-30T19:41:18+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/e3d7db72dbe53c159a8813fca05f5472aa21d10f"
+  },
+  {
+    "sha": "7b83da519d228e8cdeed36b2b02e3fdaf187a3e2",
+    "message": "docs: add announcement",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-03-30T12:15:38+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/7b83da519d228e8cdeed36b2b02e3fdaf187a3e2"
+  },
+  {
+    "sha": "aeae975dcc4356892c2bcf5fc721a62d0f153b78",
+    "message": "Merge branch 'main' into docs/charts",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-03-29T20:34:30+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/aeae975dcc4356892c2bcf5fc721a62d0f153b78"
+  },
+  {
+    "sha": "b7f6447d6a82917ec4113a657426127e894c330d",
+    "message": "docs: next changelog",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-03-29T20:03:12+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/b7f6447d6a82917ec4113a657426127e894c330d"
+  },
+  {
+    "sha": "17a7cdd6aeb498f1f50926ef43656ae28afa4640",
+    "message": "Version Packages (#9851)",
+    "author": "segunadebayo",
+    "committer": "web-flow",
+    "date": "2025-03-29T20:15:51+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/17a7cdd6aeb498f1f50926ef43656ae28afa4640"
+  },
+  {
+    "sha": "3e7bc7fe9fe336b6560745594e322a02e87306f8",
+    "message": "ci(changesets): version packages",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-03-29T20:03:43+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/3e7bc7fe9fe336b6560745594e322a02e87306f8"
+  },
+  {
+    "sha": "e25ab1d47e6abc26b9a5adcc4a3862668ca61d9d",
+    "message": "chore: bump next",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-03-29T20:01:45+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/e25ab1d47e6abc26b9a5adcc4a3862668ca61d9d"
+  },
+  {
+    "sha": "8eeb683d6b16674e737581488985ba47a8202cee",
+    "message": "chore: bump ark",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-03-29T20:01:17+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/8eeb683d6b16674e737581488985ba47a8202cee"
+  },
+  {
+    "sha": "8b97f2305889f0a3957d756ad19aee2384a78787",
+    "message": "docs: update cli",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-03-29T19:28:19+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/8b97f2305889f0a3957d756ad19aee2384a78787"
+  },
+  {
+    "sha": "b475f8f3eacf615779535b8c67fcfba98514828f",
+    "message": "chore: add llms",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-03-29T19:12:15+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/b475f8f3eacf615779535b8c67fcfba98514828f"
+  },
+  {
+    "sha": "d74f0655e45f18839142ebf8c2177753dfd12ccd",
+    "message": "docs: update charts",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-03-29T19:07:07+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/d74f0655e45f18839142ebf8c2177753dfd12ccd"
+  },
+  {
+    "sha": "e835476adfaeec84f69a3a87e5b520d38722db99",
+    "message": "docs: add resource",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-03-29T19:01:57+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/e835476adfaeec84f69a3a87e5b520d38722db99"
+  },
+  {
+    "sha": "a778a096f0f7598a91d164678565e058da868c56",
+    "message": "docs: complete first draft",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-03-29T18:54:58+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/a778a096f0f7598a91d164678565e058da868c56"
+  },
+  {
+    "sha": "bdd45228f2d068a663a75697ac80679e0965b2eb",
+    "message": "docs: scatter chart",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-03-29T18:37:41+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/bdd45228f2d068a663a75697ac80679e0965b2eb"
+  },
+  {
+    "sha": "56ec1cdb37d54a39b4adf1900e8a593f67d3bb6b",
+    "message": "docs: pie chart",
+    "author": "segunadebayo",
+    "committer": "segunadebayo",
+    "date": "2025-03-29T16:45:21+00:00",
+    "url": "https://github.com/chakra-ui/chakra-ui/commit/56ec1cdb37d54a39b4adf1900e8a593f67d3bb6b"
+  }
+]

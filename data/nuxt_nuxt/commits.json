@@ -1,0 +1,4002 @@
+[
+  {
+    "sha": "ba0dfebca5db916b66f02eed0457a4cfa06e9d26",
+    "message": "chore(deps): update dependency vite to v7.1.11 [security] (main) (#33531)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: Daniel Roe <daniel@roe.dev>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-21T16:55:21+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/ba0dfebca5db916b66f02eed0457a4cfa06e9d26"
+  },
+  {
+    "sha": "60d984b9eac4da7022bb18394110dcc8e83f664b",
+    "message": "docs: pin codemod to v0.18.7 for migration recipe (#33522)",
+    "author": "Flo0806",
+    "committer": "web-flow",
+    "date": "2025-10-21T09:56:06+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/60d984b9eac4da7022bb18394110dcc8e83f664b"
+  },
+  {
+    "sha": "ca3347b3821f14cced61a0060fb6e3da5805ec4f",
+    "message": "fix(nuxt): use sha256 hash for prerender cache keys (#33505)",
+    "author": "L33Z22L11",
+    "committer": "web-flow",
+    "date": "2025-10-21T09:55:37+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/ca3347b3821f14cced61a0060fb6e3da5805ec4f"
+  },
+  {
+    "sha": "31e4f93a8a9ddc5c65b2fc5593acc3645403ec6a",
+    "message": "chore(deps): update actions/setup-node action to v6 (main) (#33521)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-21T09:53:12+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/31e4f93a8a9ddc5c65b2fc5593acc3645403ec6a"
+  },
+  {
+    "sha": "6554fb71802027b3caf6456aacf0b61f890b2e7b",
+    "message": "chore(deps): update lycheeverse/lychee-action digest to 44b353b (main) (#33520)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-21T08:03:11+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/6554fb71802027b3caf6456aacf0b61f890b2e7b"
+  },
+  {
+    "sha": "2cf7709012bd4992a93b48c54143f035c6e90769",
+    "message": "fix(vite): prevent assignment for rolldown's replacement plugin (#33526)",
+    "author": "TheAlexLichter",
+    "committer": "web-flow",
+    "date": "2025-10-20T10:43:56+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/2cf7709012bd4992a93b48c54143f035c6e90769"
+  },
+  {
+    "sha": "568cd3491675c7799d74bc42f67bdbf7943d660d",
+    "message": "docs: clarify extends removal in TypeScript config migration (#33523)",
+    "author": "Flo0806",
+    "committer": "web-flow",
+    "date": "2025-10-20T07:09:38+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/568cd3491675c7799d74bc42f67bdbf7943d660d"
+  },
+  {
+    "sha": "b7ed1d315e9f92a0f2441990b709f21ef8692f1a",
+    "message": "chore: remove code comment (#33515)",
+    "author": "huang-julien",
+    "committer": "web-flow",
+    "date": "2025-10-19T12:58:31+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/b7ed1d315e9f92a0f2441990b709f21ef8692f1a"
+  },
+  {
+    "sha": "934dc00299011843d571f70ed1930a63b1b74b15",
+    "message": "fix(nuxt): support component auto-imports as arguments of `h()` (#33509)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-10-17T20:33:31+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/934dc00299011843d571f70ed1930a63b1b74b15"
+  },
+  {
+    "sha": "185025b3258fa052b1003bde105d7af2e0151ed6",
+    "message": "fix(webpack,rspack): preserve prerender + nitro flags in server builds (#33503)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-10-17T20:25:45+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/185025b3258fa052b1003bde105d7af2e0151ed6"
+  },
+  {
+    "sha": "dd522394a9b4506024924418f9c5cb662b3953f0",
+    "message": "fix(nitro): exempt nightly release from import protections\n\nresolves https://github.com/nuxt/nuxt/issues/33502",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-10-17T19:32:06+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/dd522394a9b4506024924418f9c5cb662b3953f0"
+  },
+  {
+    "sha": "1f69d1e1dddd6c068043c3d8a92c2f8b853fb130",
+    "message": "chore: correct jsdoc location for function used as parameters (#33507)",
+    "author": "KazariEX",
+    "committer": "web-flow",
+    "date": "2025-10-17T19:21:14+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/1f69d1e1dddd6c068043c3d8a92c2f8b853fb130"
+  },
+  {
+    "sha": "39dd9b60de4493f743293aaaf64c8105b0576fab",
+    "message": "docs: add docs for `moduleDependencies` (#33499)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-10-17T07:18:01+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/39dd9b60de4493f743293aaaf64c8105b0576fab"
+  },
+  {
+    "sha": "b399de2f7c505db008dfe41f000c78ecad12a11a",
+    "message": "chore: update vscode url (#33360)",
+    "author": "iiio2",
+    "committer": "web-flow",
+    "date": "2025-10-17T06:27:48+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/b399de2f7c505db008dfe41f000c78ecad12a11a"
+  },
+  {
+    "sha": "0b65203bc88775be4b4e4db0b53aedcd5364dced",
+    "message": "feat(kit,vite): allow enabling vite environment api (#33492)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-10-17T05:38:02+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/0b65203bc88775be4b4e4db0b53aedcd5364dced"
+  },
+  {
+    "sha": "e79f117e31fb01ed7f079f801e25b8dd4b147ab4",
+    "message": "chore(deps): update github/codeql-action action to v4 (main) (#33471)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-16T21:24:14+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/e79f117e31fb01ed7f079f801e25b8dd4b147ab4"
+  },
+  {
+    "sha": "84b82c47ecf9cfa7b7acda45834cb872adef01ba",
+    "message": "chore: remove `vue-demi` from `ignoredBuiltDependencies` (#33494)",
+    "author": "KazariEX",
+    "committer": "web-flow",
+    "date": "2025-10-16T21:23:00+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/84b82c47ecf9cfa7b7acda45834cb872adef01ba"
+  },
+  {
+    "sha": "2658cf12b0660ad7b6fe9b07c07fafd8ed7dfcc4",
+    "message": "chore(deps): update dependency webpack to v5.102.1 (main) (#33470)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-16T21:18:02+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/2658cf12b0660ad7b6fe9b07c07fafd8ed7dfcc4"
+  },
+  {
+    "sha": "5c0bb928507664d743699ac090794bca77d02d79",
+    "message": "docs: add `4.x` prefix",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-10-16T21:14:19+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/5c0bb928507664d743699ac090794bca77d02d79"
+  },
+  {
+    "sha": "aac7630175afe8e3bcae136ec207d2bc1a664c37",
+    "message": "chore: update internal links",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-10-16T21:12:37+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/aac7630175afe8e3bcae136ec207d2bc1a664c37"
+  },
+  {
+    "sha": "7bcc4ca38b37aeb4d5ac3d4e3e645d4804eeb56b",
+    "message": "test: refactor suite to use common matrix utils (#33483)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-10-16T07:04:48+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/7bcc4ca38b37aeb4d5ac3d4e3e645d4804eeb56b"
+  },
+  {
+    "sha": "285eac31c33830abd3740b87449b4688bec12075",
+    "message": "fix(nuxt): exempt webpack vfs from pkg lookup",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-10-15T14:31:09+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/285eac31c33830abd3740b87449b4688bec12075"
+  },
+  {
+    "sha": "4ddf29129fbd3784c27ffb402ac45ae2c4c6875f",
+    "message": "docs: recommend `getLayerDirectories()` instead of `nuxt.options._layers` (#33484)",
+    "author": "cernymatej",
+    "committer": "web-flow",
+    "date": "2025-10-15T14:40:08+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/4ddf29129fbd3784c27ffb402ac45ae2c4c6875f"
+  },
+  {
+    "sha": "27cf85bdc55099d4fe7f99c91d1ad90b34836a9e",
+    "message": "chore: ignore nitro templates",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-10-13T21:57:22+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/27cf85bdc55099d4fe7f99c91d1ad90b34836a9e"
+  },
+  {
+    "sha": "f836eca00ae3c8a378546a78d87eb238bbb12c5c",
+    "message": "fix(nuxt): preserve root route in `isPrerendered` check (#33476)",
+    "author": "Flo0806",
+    "committer": "web-flow",
+    "date": "2025-10-13T21:43:16+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/f836eca00ae3c8a378546a78d87eb238bbb12c5c"
+  },
+  {
+    "sha": "f3dc0780fd95ebe93c836da63461931f6e765b6c",
+    "message": "refactor(nitro,nuxt): extract `@nuxt/nitro-server` package (#33462)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-10-13T21:42:19+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/f3dc0780fd95ebe93c836da63461931f6e765b6c"
+  },
+  {
+    "sha": "3c38d1f8bdff7c6d86579a2722507590a17022c9",
+    "message": "chore: update valid semantic scopes",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-10-13T06:41:07+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/3c38d1f8bdff7c6d86579a2722507590a17022c9"
+  },
+  {
+    "sha": "cf102e88798c2202035b1a6093032169c4ca52bb",
+    "message": "chore(deps): update devdependency happy-dom to v20 [security] (main) (#33449)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-11T15:29:28+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/cf102e88798c2202035b1a6093032169c4ca52bb"
+  },
+  {
+    "sha": "7ae2cf563034072bcdc6c9c2d53b27445af843d5",
+    "message": "perf(kit,schema): remove some unnecessary dependencies",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-10-11T15:25:24+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/7ae2cf563034072bcdc6c9c2d53b27445af843d5"
+  },
+  {
+    "sha": "8789514b0015074f9873aacc0c5b3df9e06dfbcc",
+    "message": "docs: fix incorrect ESM module field info (#33451)",
+    "author": "onmax",
+    "committer": "web-flow",
+    "date": "2025-10-11T09:05:25+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/8789514b0015074f9873aacc0c5b3df9e06dfbcc"
+  },
+  {
+    "sha": "d989fb8bdd48a98f155fc5f015b673ade60c7ef6",
+    "message": "refactor(vite): make vite plugins environment-compatible (#33445)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-10-10T15:44:15+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/d989fb8bdd48a98f155fc5f015b673ade60c7ef6"
+  },
+  {
+    "sha": "002c92c6c4030942dba5cf40cd28e49cf3d00753",
+    "message": "chore(deps): update all non-major dependencies (main) (#33444)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-10T13:52:37+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/002c92c6c4030942dba5cf40cd28e49cf3d00753"
+  },
+  {
+    "sha": "31c5f26a2f34960f8d1a27b3c97cad8fd5162d05",
+    "message": "docs: add some notes/deprecations for vite hooks",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-10-10T12:07:04+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/31c5f26a2f34960f8d1a27b3c97cad8fd5162d05"
+  },
+  {
+    "sha": "3b9784111b29f78915b088fbf4cda1cdfa6d3b19",
+    "message": "chore: lint docs",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-10-10T11:56:14+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/3b9784111b29f78915b088fbf4cda1cdfa6d3b19"
+  },
+  {
+    "sha": "22f4693a10d5eeb42180b981d8202d99ca2eb2c0",
+    "message": "feat(schema): enable setting `future.compatibilityVersion` to `5`",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-10-10T11:51:40+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/22f4693a10d5eeb42180b981d8202d99ca2eb2c0"
+  },
+  {
+    "sha": "191bcb7e94882522d4ccb28b27717c4a1562c945",
+    "message": "fix(nuxt): remove `declarationPath` from component dirs",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-10-10T03:16:49+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/191bcb7e94882522d4ccb28b27717c4a1562c945"
+  },
+  {
+    "sha": "d083e066daa6cb87829565bb1c07f8449a699ad1",
+    "message": "feat(nuxt,schema): extract asyncData handlers to chunks (#33131)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-10-10T03:07:09+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/d083e066daa6cb87829565bb1c07f8449a699ad1"
+  },
+  {
+    "sha": "4751a6aca63cde6f5695cdba87ba94ef8fd6ea4b",
+    "message": "fix(nuxt): do not allow native attrs to shadow nuxt link props",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-10-09T17:07:02+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/4751a6aca63cde6f5695cdba87ba94ef8fd6ea4b"
+  },
+  {
+    "sha": "2958d14093447e37fee5ccd583254b4c854631c7",
+    "message": "fix(nuxt): add back `shortPath` property (#33384)\n\nThis reverts commit df559ad9cdbbd5c376609af87f4386773ac57b29.",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-10-09T17:00:25+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/2958d14093447e37fee5ccd583254b4c854631c7"
+  },
+  {
+    "sha": "6cbfa2c821867244fb03442cbdc918dae9451717",
+    "message": "feat(nuxt): experimental typescript plugin support (#33314)",
+    "author": "KazariEX",
+    "committer": "web-flow",
+    "date": "2025-10-09T16:58:58+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/6cbfa2c821867244fb03442cbdc918dae9451717"
+  },
+  {
+    "sha": "e060b9695f5c34eb1be4fab0c1557ade0bc13aba",
+    "message": "refactor(schema): deprecate `extend`, `extendConfig`, and `configResolved` hooks",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-10-09T13:43:31+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/e060b9695f5c34eb1be4fab0c1557ade0bc13aba"
+  },
+  {
+    "sha": "e317fd54547b086e125acafa8fad15c0b9faeafa",
+    "message": "feat(nuxt): display youch error page w/ user error page in dev (#33359)\n\nCo-authored-by: Sébastien Chopin <atinux@gmail.com>",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-10-09T13:57:55+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/e317fd54547b086e125acafa8fad15c0b9faeafa"
+  },
+  {
+    "sha": "5d9a0e3891afd1855bd77d865a22050160368795",
+    "message": "docs: reproduction links for Nuxt v4 (#33429)",
+    "author": "imslepov",
+    "committer": "web-flow",
+    "date": "2025-10-08T16:44:42+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/5d9a0e3891afd1855bd77d865a22050160368795"
+  },
+  {
+    "sha": "8d8a7e01658ff782f293d3c8021413224b2d8737",
+    "message": "refactor(nuxt,vite,webpack): allow builders to augment types (#33427)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-10-08T14:16:39+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/8d8a7e01658ff782f293d3c8021413224b2d8737"
+  },
+  {
+    "sha": "eca36cfe5be72f4f6d33339758fe6b26f54c7389",
+    "message": "chore: do not use native node to run `test:prepare`\n\nThis reverts commit 6ef632b82851954b584b8e2381e2724e84d958e0.",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-10-08T07:15:59+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/eca36cfe5be72f4f6d33339758fe6b26f54c7389"
+  },
+  {
+    "sha": "6ef632b82851954b584b8e2381e2724e84d958e0",
+    "message": "chore: use native node to run `test:prepare`",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-10-08T06:30:47+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/6ef632b82851954b584b8e2381e2724e84d958e0"
+  },
+  {
+    "sha": "9687505ac74429e6e8d0f8ded717dfea8ec5a726",
+    "message": "refactor(kit): extract trace utilities",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-10-08T06:08:29+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/9687505ac74429e6e8d0f8ded717dfea8ec5a726"
+  },
+  {
+    "sha": "6f9cb0d2c0a4bd97a1b49fd7d7d178cf515a27b9",
+    "message": "feat(nuxt): add abortController option to `useAsyncData` (#32531)\n\nCo-authored-by: Robin <robin.kehl@singular-it.de>",
+    "author": "huang-julien",
+    "committer": "web-flow",
+    "date": "2025-10-07T21:43:49+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/6f9cb0d2c0a4bd97a1b49fd7d7d178cf515a27b9"
+  },
+  {
+    "sha": "766a637b2ef9fe681a1532226c953055c77997ff",
+    "message": "perf(nuxt): precompute renderer dependencies at build time (#33361)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-10-07T21:15:11+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/766a637b2ef9fe681a1532226c953055c77997ff"
+  },
+  {
+    "sha": "25e91a2b1f2a58a33a2cd223ce5c8ab1376d4974",
+    "message": "chore: migrate gitpod to ona (#33159)",
+    "author": "iiio2",
+    "committer": "web-flow",
+    "date": "2025-10-07T20:39:53+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/25e91a2b1f2a58a33a2cd223ce5c8ab1376d4974"
+  },
+  {
+    "sha": "df559ad9cdbbd5c376609af87f4386773ac57b29",
+    "message": "refactor: remove obsolete `shortPath` property (#33384)",
+    "author": "KazariEX",
+    "committer": "web-flow",
+    "date": "2025-10-07T19:56:41+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/df559ad9cdbbd5c376609af87f4386773ac57b29"
+  },
+  {
+    "sha": "9ad35781c95a27fdb1e13b23df79bd66d6094cc4",
+    "message": "fix(nuxt): remove `mergeModels` from auto imports (#33344)",
+    "author": "KazariEX",
+    "committer": "web-flow",
+    "date": "2025-10-07T19:53:57+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/9ad35781c95a27fdb1e13b23df79bd66d6094cc4"
+  },
+  {
+    "sha": "31af68b80535946bf038aa667ed9292394294e25",
+    "message": "docs: update `declarationPath` in `addComponent` (#33380)",
+    "author": "8ctavio",
+    "committer": "web-flow",
+    "date": "2025-10-07T19:43:22+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/31af68b80535946bf038aa667ed9292394294e25"
+  },
+  {
+    "sha": "c69e4c30d2b021dc8ebd14685cc2fb4c51c5f1c5",
+    "message": "fix(nuxt): allow object-format `href` in `<NuxtLink>`",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-10-07T19:07:55+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/c69e4c30d2b021dc8ebd14685cc2fb4c51c5f1c5"
+  },
+  {
+    "sha": "7f487663efaf5ee0d430a4f1b2a0e05a84d33471",
+    "message": "docs: remove deprecated node version (#33411)",
+    "author": "iiio2",
+    "committer": "web-flow",
+    "date": "2025-10-07T18:56:53+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/7f487663efaf5ee0d430a4f1b2a0e05a84d33471"
+  },
+  {
+    "sha": "27fe46523ae9d38c36c296faab7022b5ff3e69a4",
+    "message": "feat(kit): add `extensions` option for `resolveModule` (#33328)",
+    "author": "BobbieGoede",
+    "committer": "web-flow",
+    "date": "2025-10-07T18:56:25+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/27fe46523ae9d38c36c296faab7022b5ff3e69a4"
+  },
+  {
+    "sha": "23aa59d60236d0c3fbb4013f65791fd707f4a009",
+    "message": "feat(nuxt): allow specifying component `declarationPath` (#33419)",
+    "author": "DipakHalkude",
+    "committer": "web-flow",
+    "date": "2025-10-07T18:56:02+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/23aa59d60236d0c3fbb4013f65791fd707f4a009"
+  },
+  {
+    "sha": "94e6fbb7181addb943b91e3fc805b51559768a62",
+    "message": "fix(kit): safely cleanup `loadNuxtConfig` in concurrent calls (#33420)",
+    "author": "KazariEX",
+    "committer": "web-flow",
+    "date": "2025-10-07T18:49:10+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/94e6fbb7181addb943b91e3fc805b51559768a62"
+  },
+  {
+    "sha": "5589a44a2fb6df0bdcb23216c0ac2023225153bc",
+    "message": "fix(nuxt): preserve hash with redirecting based on `routeRules` (#33222)",
+    "author": "huang-julien",
+    "committer": "web-flow",
+    "date": "2025-10-07T13:20:20+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/5589a44a2fb6df0bdcb23216c0ac2023225153bc"
+  },
+  {
+    "sha": "040aff119aad8414ce5e03053bdb73ee0fb1e192",
+    "message": "chore(deps): update devdependency @types/webpack-hot-middleware to v2.25.11 (main) (#33396)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-07T09:59:42+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/040aff119aad8414ce5e03053bdb73ee0fb1e192"
+  },
+  {
+    "sha": "01ab551cabde3c437d77361d77a9e390ba4a2646",
+    "message": "chore(deps): update all non-major dependencies (main) (#33412)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-07T08:48:23+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/01ab551cabde3c437d77361d77a9e390ba4a2646"
+  },
+  {
+    "sha": "950c39a8d854cf8ba4633095ba4a9fe3487b3611",
+    "message": "chore(deps): update all non-major dependencies (main) (#33405)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-06T19:29:23+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/950c39a8d854cf8ba4633095ba4a9fe3487b3611"
+  },
+  {
+    "sha": "04d4c0529f22e6aadfe0549b2210e1fd3b31c61d",
+    "message": "docs: add nuxt module `addServerPlugin` note (#33409)",
+    "author": "ablaszkiewicz",
+    "committer": "web-flow",
+    "date": "2025-10-06T18:57:58+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/04d4c0529f22e6aadfe0549b2210e1fd3b31c61d"
+  },
+  {
+    "sha": "d32859da2d4b111d1d0dacb0a3c3ad930a938de3",
+    "message": "docs: update link to localisation issue",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-10-06T15:59:25+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/d32859da2d4b111d1d0dacb0a3c3ad930a938de3"
+  },
+  {
+    "sha": "2311b272f5935b82766dd9365fb7d81f72310ec2",
+    "message": "v4.1.3",
+    "author": "github-actions[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-06T15:52:03+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/2311b272f5935b82766dd9365fb7d81f72310ec2"
+  },
+  {
+    "sha": "ca76b894d8bed0196114f68e0bfe44eb77ad24c6",
+    "message": "chore(deps): update all non-major dependencies (main) (#33402)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: Daniel Roe <daniel@roe.dev>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-06T15:08:58+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/ca76b894d8bed0196114f68e0bfe44eb77ad24c6"
+  },
+  {
+    "sha": "5eb356e7d1fff03a59bb8c45b3e1f2de4ad796fd",
+    "message": "refactor(nuxt,vite): use environment-api compatible plugins (#33403)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-10-06T14:43:43+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/5eb356e7d1fff03a59bb8c45b3e1f2de4ad796fd"
+  },
+  {
+    "sha": "c704151692fc13a89815db63fa34e96377338652",
+    "message": "fix(nuxt): handle non-immediate `useAsyncData` with different key on ssr (#33341)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-10-06T13:18:31+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/c704151692fc13a89815db63fa34e96377338652"
+  },
+  {
+    "sha": "ce0fe6f63fc52be3fd2535d291b83316ce644537",
+    "message": "chore(deps): update all non-major dependencies (main) (#33290)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: Daniel Roe <daniel@roe.dev>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-06T10:38:06+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/ce0fe6f63fc52be3fd2535d291b83316ce644537"
+  },
+  {
+    "sha": "3ef2f3bf5809a4923f30c468f0c388c8c91b5419",
+    "message": "chore(deps): update lycheeverse/lychee-action digest to e79a91b (main) (#33395)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-06T08:35:10+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/3ef2f3bf5809a4923f30c468f0c388c8c91b5419"
+  },
+  {
+    "sha": "0d881f2c7b71fd01a92c478a10510d2589947f13",
+    "message": "chore(deps): update peter-evans/repository-dispatch action to v4 (main) (#33397)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-06T08:33:48+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/0d881f2c7b71fd01a92c478a10510d2589947f13"
+  },
+  {
+    "sha": "13452a23bbefc8ffb1ce5521b25b574f6c21a236",
+    "message": "refactor(nuxt): place `filename` into `componentsIslandsTemplate` definition (#33394)",
+    "author": "KazariEX",
+    "committer": "web-flow",
+    "date": "2025-10-05T20:41:56+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/13452a23bbefc8ffb1ce5521b25b574f6c21a236"
+  },
+  {
+    "sha": "399df6bab3b702ed84c38f2ae1c253fb0bd06ca1",
+    "message": "ci: pass commit sha when triggering ecosystem ci",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-10-04T11:58:15+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/399df6bab3b702ed84c38f2ae1c253fb0bd06ca1"
+  },
+  {
+    "sha": "766806c8d90015873f86c3f103b09803bd214258",
+    "message": "chore: remove todo comment as resolved (#33389)",
+    "author": "huang-julien",
+    "committer": "web-flow",
+    "date": "2025-10-03T21:36:11+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/766806c8d90015873f86c3f103b09803bd214258"
+  },
+  {
+    "sha": "d6df732eec1a3bd442bdb325b0335beb7e10cd64",
+    "message": "fix(nuxt): make middleware `_path` property configurable for HMR (#33379)",
+    "author": "Flo0806",
+    "committer": "web-flow",
+    "date": "2025-10-02T20:38:59+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/d6df732eec1a3bd442bdb325b0335beb7e10cd64"
+  },
+  {
+    "sha": "011c13eb7967b2d0031c1bca282a37c98c914c26",
+    "message": "fix(nuxt): prevent duplicate execution on key change in `useAsyncData` (#33325)",
+    "author": "Flo0806",
+    "committer": "web-flow",
+    "date": "2025-10-02T17:07:54+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/011c13eb7967b2d0031c1bca282a37c98c914c26"
+  },
+  {
+    "sha": "53d177a2c80f8fb401f0fd62f446587d9d8f9fec",
+    "message": "chore(deps): upgrade `htmlnano`",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-10-02T16:04:42+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/53d177a2c80f8fb401f0fd62f446587d9d8f9fec"
+  },
+  {
+    "sha": "bed410d60818562082b300c3e053b2d3bb8f2131",
+    "message": "fix(nuxt): add stubs for new scripts from `@nuxt/scripts`",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-10-02T11:28:28+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/bed410d60818562082b300c3e053b2d3bb8f2131"
+  },
+  {
+    "sha": "7c979010d2d527beb88e0c643a3205c68aaad946",
+    "message": "fix(nuxt): don't trigger scroll when changing trailing slash (#33358)",
+    "author": "bandiasek",
+    "committer": "web-flow",
+    "date": "2025-10-02T09:30:12+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/7c979010d2d527beb88e0c643a3205c68aaad946"
+  },
+  {
+    "sha": "f5a44742fcd2be65b2fa5e8b10c464feb480a127",
+    "message": "fix(nuxt): support `typeFrom` when generating auto-import type templates (#33373)",
+    "author": "8ctavio",
+    "committer": "web-flow",
+    "date": "2025-10-02T08:41:41+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/f5a44742fcd2be65b2fa5e8b10c464feb480a127"
+  },
+  {
+    "sha": "9bebe27bc84d69b8537ac77d09f5047a0a6d1a93",
+    "message": "fix(nuxt): support `v-slot:fallback` longform syntax in `<DevOnly>` (#33368)",
+    "author": "Mini-ghost",
+    "committer": "web-flow",
+    "date": "2025-10-01T08:53:58+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/9bebe27bc84d69b8537ac77d09f5047a0a6d1a93"
+  },
+  {
+    "sha": "f1e5a2d4c23b0d5936a6ff2817f53facc0893830",
+    "message": "test: double `gotoPath` timeout in CI",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-10-01T08:19:37+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/f1e5a2d4c23b0d5936a6ff2817f53facc0893830"
+  },
+  {
+    "sha": "be9706dc40001e3b9c6ef35d270068b22bb46c39",
+    "message": "fix(nuxt): correctly handle island rendering error (#33302)",
+    "author": "huang-julien",
+    "committer": "web-flow",
+    "date": "2025-09-30T15:12:25+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/be9706dc40001e3b9c6ef35d270068b22bb46c39"
+  },
+  {
+    "sha": "849f7fb222b952601b9bb5959116df4bf41088b9",
+    "message": "chore(deps): update dependency webpack to v5.102.0 (main) (#33363)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-30T06:54:41+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/849f7fb222b952601b9bb5959116df4bf41088b9"
+  },
+  {
+    "sha": "5f567c79bf680025435d2f7bffd7b7dc45d9919e",
+    "message": "chore: remove tea.yaml",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-09-30T06:35:20+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/5f567c79bf680025435d2f7bffd7b7dc45d9919e"
+  },
+  {
+    "sha": "0e5a0a5a0903dbd55b97a107c83a035160069cf2",
+    "message": "fix(webpack): test watch instance before closing it",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-09-29T19:23:28+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/0e5a0a5a0903dbd55b97a107c83a035160069cf2"
+  },
+  {
+    "sha": "e0299caa304a6fe7ead44121ca5e956ac4be4936",
+    "message": "chore(deps): update dependency webpack-dev-middleware to v7.4.5 (main) (#33347)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-29T12:46:11+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/e0299caa304a6fe7ead44121ca5e956ac4be4936"
+  },
+  {
+    "sha": "82074220a077de81cb9da5fc1b1dbe52d2d1b1f4",
+    "message": "chore(deps): update dependency on-change to v6 (main) (#33348)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-29T12:45:41+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/82074220a077de81cb9da5fc1b1dbe52d2d1b1f4"
+  },
+  {
+    "sha": "5615baa28e29d9a5826e7795014ba4be85a9fbe8",
+    "message": "chore(deps): update devdependency happy-dom to v19 (main) (#33351)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-29T12:45:05+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/5615baa28e29d9a5826e7795014ba4be85a9fbe8"
+  },
+  {
+    "sha": "9016c0dec03439f976be76e76b5bddca108126b9",
+    "message": "fix(nuxt): dedupe generated component names (#33346)",
+    "author": "KazariEX",
+    "committer": "web-flow",
+    "date": "2025-09-29T10:56:07+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/9016c0dec03439f976be76e76b5bddca108126b9"
+  },
+  {
+    "sha": "f3dda29f36782c835c5f9ddf841f89170064503b",
+    "message": "chore(deps): update devdependency @codspeed/vitest-plugin to v5 (main) (#33350)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-29T09:55:27+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/f3dda29f36782c835c5f9ddf841f89170064503b"
+  },
+  {
+    "sha": "339d0b589eb96a095df318adc3d9cf029bcec3f2",
+    "message": "fix(nuxt): do not generate server placeholder components (#33345)",
+    "author": "KazariEX",
+    "committer": "web-flow",
+    "date": "2025-09-29T08:49:21+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/339d0b589eb96a095df318adc3d9cf029bcec3f2"
+  },
+  {
+    "sha": "b63adf67b9c1c28c423d4f9955d69c3fb3b067bc",
+    "message": "test(nuxt): set locale to en for nuxt-time tests (#33343)",
+    "author": "huang-julien",
+    "committer": "web-flow",
+    "date": "2025-09-29T08:49:11+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/b63adf67b9c1c28c423d4f9955d69c3fb3b067bc"
+  },
+  {
+    "sha": "bbf3f729cd4244deab5de6e7e887f788d49360ca",
+    "message": "chore(deps): update devdependency @codspeed/core to v5 (main) (#33349)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-29T08:27:27+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/bbf3f729cd4244deab5de6e7e887f788d49360ca"
+  },
+  {
+    "sha": "57a965fea9fd074601c07cd75d787bc15713ef13",
+    "message": "chore(nuxt): align global components indent (#33340)",
+    "author": "KazariEX",
+    "committer": "web-flow",
+    "date": "2025-09-28T11:55:25+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/57a965fea9fd074601c07cd75d787bc15713ef13"
+  },
+  {
+    "sha": "8636fa14eea7725de828b4d70029beba2b993767",
+    "message": "docs: update `nuxt` command pages (#33336)",
+    "author": "BobbieGoede",
+    "committer": "web-flow",
+    "date": "2025-09-28T11:55:10+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/8636fa14eea7725de828b4d70029beba2b993767"
+  },
+  {
+    "sha": "107197b42257ded063a77acbadc7170cb0a38d7a",
+    "message": "fix(nuxt): add missing element/vnode props for `<NuxtLink>` (#33335)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-09-27T14:11:30+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/107197b42257ded063a77acbadc7170cb0a38d7a"
+  },
+  {
+    "sha": "a52ce9a5ae32972131444d8fa1ebfa1b55592d93",
+    "message": "fix(nuxt): resolve aliases in `imports.dirs` (#33334)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-09-27T11:52:19+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/a52ce9a5ae32972131444d8fa1ebfa1b55592d93"
+  },
+  {
+    "sha": "304409dad2f4e294f7863dd94ac8bba85eed6c85",
+    "message": "chore(deps): lock file maintenance (main) (#33230)",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-27T11:36:36+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/304409dad2f4e294f7863dd94ac8bba85eed6c85"
+  },
+  {
+    "sha": "910d159d963edd08d1ad74de05ebda1cd4dfa169",
+    "message": "fix(nuxt): do not relativise importmap if `cdnURL` is set (#33333)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-09-27T11:33:10+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/910d159d963edd08d1ad74de05ebda1cd4dfa169"
+  },
+  {
+    "sha": "2d63479189c94598fad821703c68d8a67efaa487",
+    "message": "docs: note `prepare` command `NODE_ENV` behavior (#33330)",
+    "author": "BobbieGoede",
+    "committer": "web-flow",
+    "date": "2025-09-27T08:40:41+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/2d63479189c94598fad821703c68d8a67efaa487"
+  },
+  {
+    "sha": "3e4a999e6ba81fda6f60e6609fa5690888477dde",
+    "message": "docs: remove docs for outdated asyncData configuration",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-09-26T14:06:24+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/3e4a999e6ba81fda6f60e6609fa5690888477dde"
+  },
+  {
+    "sha": "09a16d9dfbe98210becb1c541c167d5ae71828ee",
+    "message": "chore: lint",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-09-26T13:59:53+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/09a16d9dfbe98210becb1c541c167d5ae71828ee"
+  },
+  {
+    "sha": "b438d44e1e422b8f3396caf84f049576c7412714",
+    "message": "docs: remove duplicated documentation from `nuxt.config` page\n\nresolves https://github.com/nuxt/nuxt/issues/33310",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-09-26T13:55:54+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/b438d44e1e422b8f3396caf84f049576c7412714"
+  },
+  {
+    "sha": "110962e83cf7f8222a6ac7085e5b07f85ded8373",
+    "message": "docs: lint code samples within docs (#33271)\n\nCo-authored-by: Daniel Roe <daniel@roe.dev>",
+    "author": "iiio2",
+    "committer": "web-flow",
+    "date": "2025-09-26T13:07:51+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/110962e83cf7f8222a6ac7085e5b07f85ded8373"
+  },
+  {
+    "sha": "50febbbba7adee893eba59dd9d37198f428f56fe",
+    "message": "chore: ignore errors from npmjs",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-09-26T11:30:20+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/50febbbba7adee893eba59dd9d37198f428f56fe"
+  },
+  {
+    "sha": "47ea684c7e87ef5add22f59b09cca966f0505d8e",
+    "message": "docs: add more `4.x` prefixes in urls",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-09-26T07:32:49+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/47ea684c7e87ef5add22f59b09cca966f0505d8e"
+  },
+  {
+    "sha": "edc02e2727593369fa4850140be59f479c6ef4ce",
+    "message": "chore(deps): update actions/checkout action to v5 (main) (#33291)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-25T11:20:33+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/edc02e2727593369fa4850140be59f479c6ef4ce"
+  },
+  {
+    "sha": "98ecc620e80b7f2c29681bfaa6e3f61c85f5fed9",
+    "message": "fix(nuxt): support `head` option on `useHead` (#33318)",
+    "author": "harlan-zw",
+    "committer": "web-flow",
+    "date": "2025-09-25T11:18:38+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/98ecc620e80b7f2c29681bfaa6e3f61c85f5fed9"
+  },
+  {
+    "sha": "83c774df35ecac69f768aaec7b7192bbb0cd42a0",
+    "message": "docs: add information about `useFetch` reactivity (#33317)",
+    "author": "harlan-zw",
+    "committer": "web-flow",
+    "date": "2025-09-25T11:17:54+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/83c774df35ecac69f768aaec7b7192bbb0cd42a0"
+  },
+  {
+    "sha": "14514329b18c5acbe57141a2be3ec999c29df8df",
+    "message": "chore: migrate pnpm settings out of `.npmrc`",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-09-25T08:11:01+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/14514329b18c5acbe57141a2be3ec999c29df8df"
+  },
+  {
+    "sha": "d3ce79f3712b3555d595cd3426ab2620ac9a0da4",
+    "message": "fix(vite): deduplicate inlined server style chunks (#33308)",
+    "author": "BobbieGoede",
+    "committer": "web-flow",
+    "date": "2025-09-25T05:52:52+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/d3ce79f3712b3555d595cd3426ab2620ac9a0da4"
+  },
+  {
+    "sha": "cb2b9d5fcd2ab9f244da29170778573e28626b44",
+    "message": "perf(vite): use rolldown's replace plugin when applicable (#33258)",
+    "author": "TheAlexLichter",
+    "committer": "web-flow",
+    "date": "2025-09-23T12:17:16+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/cb2b9d5fcd2ab9f244da29170778573e28626b44"
+  },
+  {
+    "sha": "a57f7fb7604918c33f219abc5b7eb9f48fdcdd72",
+    "message": "refactor(nuxt): move server references to `nitro:prepare:types` hook (#33286)",
+    "author": "KazariEX",
+    "committer": "web-flow",
+    "date": "2025-09-23T11:30:58+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/a57f7fb7604918c33f219abc5b7eb9f48fdcdd72"
+  },
+  {
+    "sha": "7b2ff488422de46b25671277b5af0ee6d9cf1390",
+    "message": "fix(nuxt): make lazy component types compatible with `h` (#33046)",
+    "author": "KazariEX",
+    "committer": "web-flow",
+    "date": "2025-09-23T09:55:05+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/7b2ff488422de46b25671277b5af0ee6d9cf1390"
+  },
+  {
+    "sha": "c791676bbe7723ec8fa5d68b424d8e95006af488",
+    "message": "refactor(nuxt): resolve path of `typed-router.d.ts` early for consistency (#33285)",
+    "author": "KazariEX",
+    "committer": "web-flow",
+    "date": "2025-09-23T09:52:50+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/c791676bbe7723ec8fa5d68b424d8e95006af488"
+  },
+  {
+    "sha": "73627c96b3c82bcead6ab2fdedda977690906f2e",
+    "message": "fix(nuxt): augment app config in server context (#33287)",
+    "author": "KazariEX",
+    "committer": "web-flow",
+    "date": "2025-09-23T09:52:01+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/73627c96b3c82bcead6ab2fdedda977690906f2e"
+  },
+  {
+    "sha": "19fc9abbb28c7fd4924876081f08e1f95d1d5da2",
+    "message": "chore: update markdownlint ignore",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-09-23T08:40:13+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/19fc9abbb28c7fd4924876081f08e1f95d1d5da2"
+  },
+  {
+    "sha": "3306d0d699df9832b9628d660812ec3e2db6a274",
+    "message": "docs: move directory structure to top-level (#33299)",
+    "author": "atinux",
+    "committer": "web-flow",
+    "date": "2025-09-23T08:26:22+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/3306d0d699df9832b9628d660812ec3e2db6a274"
+  },
+  {
+    "sha": "ce727bc6fa40af199b7ebb53b5fc2e813e3d7c0a",
+    "message": "docs: remove d suffix in example (#33298)",
+    "author": "bencodezen",
+    "committer": "web-flow",
+    "date": "2025-09-22T19:32:05+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/ce727bc6fa40af199b7ebb53b5fc2e813e3d7c0a"
+  },
+  {
+    "sha": "43f07f8100649c7cd3b4698504471df5ebc47510",
+    "message": "docs: update app config paths to use app/app.config.ts (#33297)",
+    "author": "imslepov",
+    "committer": "web-flow",
+    "date": "2025-09-22T16:37:43+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/43f07f8100649c7cd3b4698504471df5ebc47510"
+  },
+  {
+    "sha": "7e53753905ad7303553b1ba55caec4fc07fb16fc",
+    "message": "chore: temporarily disable link to github sponsors",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-09-22T15:35:04+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/7e53753905ad7303553b1ba55caec4fc07fb16fc"
+  },
+  {
+    "sha": "78d45c1a533e46557618ed5e580a64138df5b3c2",
+    "message": "docs: update usage instructions for Windows users (#33284)",
+    "author": "husayt",
+    "committer": "web-flow",
+    "date": "2025-09-21T12:05:47+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/78d45c1a533e46557618ed5e580a64138df5b3c2"
+  },
+  {
+    "sha": "dc69e26c5b9adebab3bf4e39417288718b8ddf07",
+    "message": " docs: fix more links (#33265)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-09-18T20:04:31+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/dc69e26c5b9adebab3bf4e39417288718b8ddf07"
+  },
+  {
+    "sha": "ad97d19f1d15cd71a6cc92122cc1c79ad36d8a6d",
+    "message": "docs: add `4.x` prefix to all internal links (#33264)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-09-18T19:39:18+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/ad97d19f1d15cd71a6cc92122cc1c79ad36d8a6d"
+  },
+  {
+    "sha": "5ada6861e687fc6ecec6537a93719dcda51b200c",
+    "message": "ci: add provenance action to check for downgrades in provenance",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-09-16T21:28:01+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/5ada6861e687fc6ecec6537a93719dcda51b200c"
+  },
+  {
+    "sha": "2f71703a5f1865ae276c5146338f2350cb310c4d",
+    "message": "chore(deps): update all non-major dependencies (main) (#33242)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-16T06:56:00+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/2f71703a5f1865ae276c5146338f2350cb310c4d"
+  },
+  {
+    "sha": "8e749b2f2b2d3c5a5d9269bf3e4681cc563c1677",
+    "message": "fix(kit): add default values when adding type references in `prepare:types` hook (#33239)",
+    "author": "hillaryke",
+    "committer": "web-flow",
+    "date": "2025-09-15T21:12:14+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/8e749b2f2b2d3c5a5d9269bf3e4681cc563c1677"
+  },
+  {
+    "sha": "bb46d3b3915f7ef3a8ede13bc56b2d5919630a56",
+    "message": "chore(deps): update all non-major dependencies (main) (#33229)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-15T21:11:08+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/bb46d3b3915f7ef3a8ede13bc56b2d5919630a56"
+  },
+  {
+    "sha": "0b1129ef0a59d8037306b380fef099dd4d5160e8",
+    "message": "refactor(nuxt): improve implementation of error composables (#33234)",
+    "author": "Mini-ghost",
+    "committer": "web-flow",
+    "date": "2025-09-15T10:08:56+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/0b1129ef0a59d8037306b380fef099dd4d5160e8"
+  },
+  {
+    "sha": "412786a1d8283aaa2360a855d44ebd3ac21924f1",
+    "message": "v4.1.2",
+    "author": "github-actions[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-12T21:44:47+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/412786a1d8283aaa2360a855d44ebd3ac21924f1"
+  },
+  {
+    "sha": "80cc2452b69a354ae10ad645e32fa88b9360fbcf",
+    "message": "docs: add `app/` suffix to a few links (#33217)",
+    "author": "huang-julien",
+    "committer": "web-flow",
+    "date": "2025-09-12T21:10:39+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/80cc2452b69a354ae10ad645e32fa88b9360fbcf"
+  },
+  {
+    "sha": "0dcc386e0688ae74b42576a29fb076efe84c7f62",
+    "message": "fix(nuxt): move key imports logic after all modules run (#33214)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-09-11T21:37:18+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/0dcc386e0688ae74b42576a29fb076efe84c7f62"
+  },
+  {
+    "sha": "e2af8c6f28ecd7b75d4e778e9057d563b4eadd13",
+    "message": "fix(nuxt): sync watch request in useAsyncData (#33192)\n\nCo-authored-by: Robin <robin.kehl@singular-it.de>",
+    "author": "Tofandel",
+    "committer": "web-flow",
+    "date": "2025-09-11T21:25:48+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/e2af8c6f28ecd7b75d4e778e9057d563b4eadd13"
+  },
+  {
+    "sha": "656066cd7528a7ebf473cdb1454768c5c6350da7",
+    "message": "fix(nuxt): remove unused `enabled` from components dir options (#32844)",
+    "author": "cernymatej",
+    "committer": "web-flow",
+    "date": "2025-09-11T21:25:17+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/656066cd7528a7ebf473cdb1454768c5c6350da7"
+  },
+  {
+    "sha": "be49123feeab768c987708c829c94b8e043301a7",
+    "message": "fix(nuxt): prevent Infinity `backgroundSize` in loading indicator (#33211)",
+    "author": "11Alone11",
+    "committer": "web-flow",
+    "date": "2025-09-11T20:53:07+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/be49123feeab768c987708c829c94b8e043301a7"
+  },
+  {
+    "sha": "13aef2aebe48906fa3ad6674c33a0ac4e8f44d67",
+    "message": "perf(nuxt): skip running lazy hydration transform with filter (#33213)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-09-11T20:52:35+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/13aef2aebe48906fa3ad6674c33a0ac4e8f44d67"
+  },
+  {
+    "sha": "3f7624b3f41e0d4a6fb5880b1240c19bfcdfee0c",
+    "message": "perf(kit,nuxt): reduce unnecessary iteration in nuxt code (#33212)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-09-11T20:23:39+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/3f7624b3f41e0d4a6fb5880b1240c19bfcdfee0c"
+  },
+  {
+    "sha": "327ba8f5362da10a37da9ee78871c2d000f7d47d",
+    "message": "perf(nuxt,schema): normalise components + directories more efficiently (#33207)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-09-11T12:48:49+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/327ba8f5362da10a37da9ee78871c2d000f7d47d"
+  },
+  {
+    "sha": "4568e845175cb9b1d48a0953ba18e64ea9f9f812",
+    "message": "fix(kit): ensure module dependencies are typed correctly",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-09-11T11:42:48+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/4568e845175cb9b1d48a0953ba18e64ea9f9f812"
+  },
+  {
+    "sha": "eb8d77977afdfe138f266835a9e596c5d9550070",
+    "message": "perf(nuxt): remove watcher from `hydrate-when` lazy hydration strategy (#33199)",
+    "author": "cernymatej",
+    "committer": "web-flow",
+    "date": "2025-09-11T11:46:51+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/eb8d77977afdfe138f266835a9e596c5d9550070"
+  },
+  {
+    "sha": "c82e5a042c758a5d733fcff2af3f04cb0f6e6205",
+    "message": "perf(kit): do not normalise templates in loop if `dst` is present (#33200)",
+    "author": "wuiyang",
+    "committer": "web-flow",
+    "date": "2025-09-11T11:45:09+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/c82e5a042c758a5d733fcff2af3f04cb0f6e6205"
+  },
+  {
+    "sha": "4df5aed2f451d23cbbac1bc5a99040e29d573269",
+    "message": "docs: update file path for pinia store (#33205)",
+    "author": "Revadike",
+    "committer": "web-flow",
+    "date": "2025-09-11T08:10:19+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/4df5aed2f451d23cbbac1bc5a99040e29d573269"
+  },
+  {
+    "sha": "4b466816a0a84adb07d94c13be4c12713ef8f630",
+    "message": "chore(deps): update all non-major dependencies (main) (#33177)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-10T15:07:06+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/4b466816a0a84adb07d94c13be4c12713ef8f630"
+  },
+  {
+    "sha": "b9ec6507bbceb3fdafbcd81fe4fee95933944306",
+    "message": "chore(nuxt): unpin tinyglobby\n\nresolves https://github.com/nuxt/nuxt/issues/33190",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-09-10T09:28:47+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/b9ec6507bbceb3fdafbcd81fe4fee95933944306"
+  },
+  {
+    "sha": "8d11d08ff07b7d5eb02a48a1ca6bd2d94d71000a",
+    "message": "fix(nuxt): do not tree-shake composables within other composables (#33153)",
+    "author": "cernymatej",
+    "committer": "web-flow",
+    "date": "2025-09-10T09:18:28+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/8d11d08ff07b7d5eb02a48a1ca6bd2d94d71000a"
+  },
+  {
+    "sha": "c9d986889475436660cf0e9cd5de1633e249472c",
+    "message": "docs: update language on bridge head migration\n\nresolves https://github.com/nuxt/nuxt/issues/33176",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-09-08T16:43:01+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/c9d986889475436660cf0e9cd5de1633e249472c"
+  },
+  {
+    "sha": "65712297a15f08ef848dfb994153e758015c0055",
+    "message": "docs: update reference to source dir",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-09-08T16:40:58+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/65712297a15f08ef848dfb994153e758015c0055"
+  },
+  {
+    "sha": "ceff3aa875821b4aa28f19bd9dddbdb091238452",
+    "message": "chore(deps): update dependency magic-string to v0.30.19 (main) (#33172)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-08T16:34:42+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/ceff3aa875821b4aa28f19bd9dddbdb091238452"
+  },
+  {
+    "sha": "b31e442cc8788d59e086452a0f195d6218b86cd6",
+    "message": "chore(deps): update codspeedhq/action action to v4 (main) (#33167)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: Daniel Roe <daniel@roe.dev>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-08T16:34:18+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/b31e442cc8788d59e086452a0f195d6218b86cd6"
+  },
+  {
+    "sha": "7db82754d15a5200ad083ca69e62d4abb4118836",
+    "message": "chore(deps): update dependency vite to v7.1.5 (main) (#33164)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-08T10:32:45+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/7db82754d15a5200ad083ca69e62d4abb4118836"
+  },
+  {
+    "sha": "4813dfec68fe560f849418b4ec26e5634eb59870",
+    "message": "chore(deps): update actions/stale action to v10 (main) (#33165)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-08T09:46:12+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/4813dfec68fe560f849418b4ec26e5634eb59870"
+  },
+  {
+    "sha": "ec45f9b193d9d337d9da63fb4af457be22761338",
+    "message": "chore(deps): update actions/github-script action to v8 (main) (#33162)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-08T09:46:02+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/ec45f9b193d9d337d9da63fb4af457be22761338"
+  },
+  {
+    "sha": "4d9feb00d7fd58bd87d2be2f313fa601fa6f2e07",
+    "message": "test: update bundle size test",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-09-08T09:07:32+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/4d9feb00d7fd58bd87d2be2f313fa601fa6f2e07"
+  },
+  {
+    "sha": "ff2e778099923f91ec2e1417a68cbc346fe684d4",
+    "message": "chore: suppress htmlnano type error",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-09-08T09:06:47+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/ff2e778099923f91ec2e1417a68cbc346fe684d4"
+  },
+  {
+    "sha": "d054c90d9d259e8ef94aed9e61b1283838871f30",
+    "message": "chore: dedupe lockfile",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-09-08T09:06:41+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/d054c90d9d259e8ef94aed9e61b1283838871f30"
+  },
+  {
+    "sha": "4d80f9f8bf14f45732b9841fdc0f7de7c92bd3ec",
+    "message": "chore(deps): update actions/setup-node action to v5 (main) (#33163)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-08T08:49:37+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/4d80f9f8bf14f45732b9841fdc0f7de7c92bd3ec"
+  },
+  {
+    "sha": "93500a246093a8a363a7eee53d53a0d9e2ccd2c0",
+    "message": "chore(deps): update all non-major dependencies (main) (#33160)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-08T04:24:16+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/93500a246093a8a363a7eee53d53a0d9e2ccd2c0"
+  },
+  {
+    "sha": "931ba13458cf2d4744ff856bd1d65adf120242a6",
+    "message": "chore(deps): update dependency webpack-dev-middleware to v7.4.3 (main) (#33161)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-08T04:21:28+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/931ba13458cf2d4744ff856bd1d65adf120242a6"
+  },
+  {
+    "sha": "f99eac516aa5bb151cc5ca2d57addf5f2152a4ef",
+    "message": "fix(nuxt): ignore errors when treeshaking composables within other composables\n\nresolves https://github.com/nuxt/nuxt/issues/33151",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-09-07T20:48:56+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/f99eac516aa5bb151cc5ca2d57addf5f2152a4ef"
+  },
+  {
+    "sha": "9fe2541ca9d8b2363e1fcf0d72e2d1dee1a4e38e",
+    "message": "fix(schema): add `pkg-types` to dependencies",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-09-06T21:31:39+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/9fe2541ca9d8b2363e1fcf0d72e2d1dee1a4e38e"
+  },
+  {
+    "sha": "f09180c493abb21b76ca26365ec21a77232f5f8d",
+    "message": "v4.1.1",
+    "author": "github-actions[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-05T22:25:08+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/f09180c493abb21b76ca26365ec21a77232f5f8d"
+  },
+  {
+    "sha": "25f9282a4299ff6ff3178d68db39a5c2b0778335",
+    "message": "chore: build before releasing",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-09-05T22:10:26+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/25f9282a4299ff6ff3178d68db39a5c2b0778335"
+  },
+  {
+    "sha": "e858eea6aaa61123bfcc20c1a69f420443eb4fb4",
+    "message": "fix(nuxt): render relative importmap entry path if required (#33146)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-09-05T21:14:40+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/e858eea6aaa61123bfcc20c1a69f420443eb4fb4"
+  },
+  {
+    "sha": "56aa16c38f02b3d6ddb889f5b23935e900e679fa",
+    "message": "fix(nuxt): include core auto-imports from `imports:sources` in override warning (#33050)",
+    "author": "cernymatej",
+    "committer": "web-flow",
+    "date": "2025-09-05T21:14:18+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/56aa16c38f02b3d6ddb889f5b23935e900e679fa"
+  },
+  {
+    "sha": "27dc1f240d6b9e85cde65280fac7b8d0f9767638",
+    "message": "fix(nuxt): print route middleware path in warning (#33136)",
+    "author": "BobbieGoede",
+    "committer": "web-flow",
+    "date": "2025-09-05T12:26:36+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/27dc1f240d6b9e85cde65280fac7b8d0f9767638"
+  },
+  {
+    "sha": "911ce76cb06beb8850aac033fe2b4addadbd7146",
+    "message": "fix(kit): improve DX by displaying module name when possible (#33137)",
+    "author": "atinux",
+    "committer": "web-flow",
+    "date": "2025-09-04T16:28:38+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/911ce76cb06beb8850aac033fe2b4addadbd7146"
+  },
+  {
+    "sha": "1cd8a68571b731367faac4378be844dbab9c5ae7",
+    "message": "ci: drop `4x` tags from releases",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-09-04T13:07:48+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/1cd8a68571b731367faac4378be844dbab9c5ae7"
+  },
+  {
+    "sha": "b230ca23c23bb8e1aaed2afd2f404c49546a4d3b",
+    "message": "fix(nuxt): include trace in dev-time `useRoute` usage warning (#33039)",
+    "author": "BobbieGoede",
+    "committer": "web-flow",
+    "date": "2025-09-04T13:07:19+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/b230ca23c23bb8e1aaed2afd2f404c49546a4d3b"
+  },
+  {
+    "sha": "fb83cd5baa35de5e4010b59ec2ee0de492c88ee8",
+    "message": "ci: pass tag via env variable",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-09-04T12:30:45+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/fb83cd5baa35de5e4010b59ec2ee0de492c88ee8"
+  },
+  {
+    "sha": "db9d840e1fef2ea258ad5e3f9a293241ec311222",
+    "message": "chore: include `.ts` extension",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-09-04T12:11:15+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/db9d840e1fef2ea258ad5e3f9a293241ec311222"
+  },
+  {
+    "sha": "711037cda63412d29e1c0ececa39f22d02c55f10",
+    "message": "ci: pass correct flag",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-09-04T11:29:37+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/711037cda63412d29e1c0ececa39f22d02c55f10"
+  },
+  {
+    "sha": "4469ead821b5adef7be4864098f7755508dab677",
+    "message": "ci: rewrite release workflow in ts + support multiple tags",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-09-04T11:24:21+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/4469ead821b5adef7be4864098f7755508dab677"
+  },
+  {
+    "sha": "19187643fc71ad073aa13f66d432b6ba4cbb4cbd",
+    "message": "fix(vite): remove explicit vite-node configuration of `deps.inline` (#33133)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-09-04T10:41:54+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/19187643fc71ad073aa13f66d432b6ba4cbb4cbd"
+  },
+  {
+    "sha": "32d565538941608a13e09262b7995566e75e5f95",
+    "message": "fix(nuxt): ignore #components import mapping inside packages that use it internally (#33049)",
+    "author": "8ctavio",
+    "committer": "web-flow",
+    "date": "2025-09-04T10:37:41+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/32d565538941608a13e09262b7995566e75e5f95"
+  },
+  {
+    "sha": "8314ac3e8c9d3c8feddb47433ab4aa0024eba54b",
+    "message": "docs: add JSDoc for `navigateTo` (#21442)",
+    "author": "GalacticHypernova",
+    "committer": "web-flow",
+    "date": "2025-09-04T10:37:30+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/8314ac3e8c9d3c8feddb47433ab4aa0024eba54b"
+  },
+  {
+    "sha": "b84231d0121cda7e33ed25a1d0d9fb523c4d1f73",
+    "message": "docs: add `app/` prefix in lots of cases (#33117)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-09-03T20:14:22+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/b84231d0121cda7e33ed25a1d0d9fb523c4d1f73"
+  },
+  {
+    "sha": "9ed083399c24946746ed2edc8269cfec897ea74f",
+    "message": "chore: correct `rou3` github url (#33130)",
+    "author": "iiio2",
+    "committer": "web-flow",
+    "date": "2025-09-03T18:29:58+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/9ed083399c24946746ed2edc8269cfec897ea74f"
+  },
+  {
+    "sha": "39113ab4732a4cede027af46cd20e24519c178b8",
+    "message": "fix(nuxt): migrate to AST-aware tree-shaking + route injection (#33128)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-09-03T18:28:57+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/39113ab4732a4cede027af46cd20e24519c178b8"
+  },
+  {
+    "sha": "c73957ae9cf1575e475a70da5b4964bc220d2da2",
+    "message": "fix(nuxt): prefer accessing `globalThis` over `window` (#33125)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-09-03T11:54:05+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/c73957ae9cf1575e475a70da5b4964bc220d2da2"
+  },
+  {
+    "sha": "5e661f0cac1d021f4f7f96a0a6dbb3d835577908",
+    "message": "docs: add `--` to bun create command",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-09-03T11:52:35+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/5e661f0cac1d021f4f7f96a0a6dbb3d835577908"
+  },
+  {
+    "sha": "183913fe287b214f9e6da567b5771c9f53602360",
+    "message": "ci: remove default discord reactions from thread (more noise than it's worth)",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-09-03T11:07:19+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/183913fe287b214f9e6da567b5771c9f53602360"
+  },
+  {
+    "sha": "418bafeb830dfd2c1ea473320889890a12f050cd",
+    "message": "fix(nuxt): correct relative path of auto imported components (#33122)",
+    "author": "KazariEX",
+    "committer": "web-flow",
+    "date": "2025-09-03T10:18:26+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/418bafeb830dfd2c1ea473320889890a12f050cd"
+  },
+  {
+    "sha": "e12125a97f91a9c9b98191e4b89a2fcc95c318db",
+    "message": "v4.1.0",
+    "author": "github-actions[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-02T22:12:55+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/e12125a97f91a9c9b98191e4b89a2fcc95c318db"
+  },
+  {
+    "sha": "c373d10783a39cdcc2d98f38f658706bc93f22b1",
+    "message": "docs: add documentation for module lifecycle hooks (#33115)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-09-02T20:57:55+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/c373d10783a39cdcc2d98f38f658706bc93f22b1"
+  },
+  {
+    "sha": "7234ae61d198f17c63b147e251311199442426db",
+    "message": "feat(kit,nuxt): add `getLayerDirectories` util and refactor to use it (#33098)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-09-01T21:38:55+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/7234ae61d198f17c63b147e251311199442426db"
+  },
+  {
+    "sha": "79d172b6a16ce07ab52de20a6c003eb8794174bb",
+    "message": "chore(deps): update dependency postcss-loader to ^8.2.0 (main) (#33103)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-01T21:05:53+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/79d172b6a16ce07ab52de20a6c003eb8794174bb"
+  },
+  {
+    "sha": "00ede5ceb62f995a4eddf2da1560e3ebae480d7b",
+    "message": "chore: add `type: 'module'` in playground (#33099)",
+    "author": "iiio2",
+    "committer": "web-flow",
+    "date": "2025-09-01T19:48:31+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/00ede5ceb62f995a4eddf2da1560e3ebae480d7b"
+  },
+  {
+    "sha": "f77da6c9931f3f19a037e5e1b61183d6fb7814dd",
+    "message": "chore(deps): update all non-major dependencies (main) (#33100)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-01T19:45:36+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/f77da6c9931f3f19a037e5e1b61183d6fb7814dd"
+  },
+  {
+    "sha": "a74035eeafb931a5b9bccc223c546d330011bc1f",
+    "message": "feat(kit,nuxt,schema): allow modules to specify dependencies (#33063)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-09-01T09:48:03+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/a74035eeafb931a5b9bccc223c546d330011bc1f"
+  },
+  {
+    "sha": "7c5efacff328921c5ad1f07231e2d19fb314d2c8",
+    "message": "chore(deps): update all non-major dependencies (main) (#33094)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-01T08:15:41+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/7c5efacff328921c5ad1f07231e2d19fb314d2c8"
+  },
+  {
+    "sha": "2566d2046bccb158d98fb13e42ce4b2c33fb2595",
+    "message": "fix(nuxt): add validation for nuxt island reviver key (#33069)",
+    "author": "huang-julien",
+    "committer": "web-flow",
+    "date": "2025-09-01T06:29:58+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/2566d2046bccb158d98fb13e42ce4b2c33fb2595"
+  },
+  {
+    "sha": "35c5f9f0a768db26c3bb34d5a96b620b3f1f7e96",
+    "message": "fix(nuxt): delete `nuxtApp._runningTransition` on resolve (#33025)",
+    "author": "kyumoon",
+    "committer": "web-flow",
+    "date": "2025-08-31T21:05:33+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/35c5f9f0a768db26c3bb34d5a96b620b3f1f7e96"
+  },
+  {
+    "sha": "b58c139d2c54b9853547cdb98e6b1f1a561b2151",
+    "message": "fix(nuxt): search for colliding names in route children",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-08-29T15:18:39+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/b58c139d2c54b9853547cdb98e6b1f1a561b2151"
+  },
+  {
+    "sha": "dc427fe1e2ba96d5914c3edbc8f3235acf0c0242",
+    "message": "refactor(kit,nuxt,ui-templates,vite): address deprecations + improve regexp perf (#33093)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-08-31T20:32:05+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/dc427fe1e2ba96d5914c3edbc8f3235acf0c0242"
+  },
+  {
+    "sha": "404424c5027ce5abd4a52c19896dd6dcfaf42751",
+    "message": "feat(nuxt): lazy hydration macros without auto-imports (#33037)\n\nCo-authored-by: Alex Liu <dsa1314@gmail.com>",
+    "author": "TheAlexLichter",
+    "committer": "web-flow",
+    "date": "2025-08-31T20:29:30+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/404424c5027ce5abd4a52c19896dd6dcfaf42751"
+  },
+  {
+    "sha": "6f4da1b8c4d27916e29ab6cc2e5c3507e00272f3",
+    "message": "refactor(vite): simplify inline chunk iteration",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-08-26T15:21:18+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/6f4da1b8c4d27916e29ab6cc2e5c3507e00272f3"
+  },
+  {
+    "sha": "611e66a476c2b2a11bcfc145c96b5805f84aac83",
+    "message": "test: use `vi.waitUntil` instead of custom retry logic",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-08-28T15:12:49+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/611e66a476c2b2a11bcfc145c96b5805f84aac83"
+  },
+  {
+    "sha": "357492ca7004f6daffe267b3e1e97167cb72a19c",
+    "message": "test: use `expect.poll` instead of `expectWithPolling`",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-08-28T15:07:37+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/357492ca7004f6daffe267b3e1e97167cb72a19c"
+  },
+  {
+    "sha": "ece1216a46553c3bde097924d823b6af9f6524a9",
+    "message": "fix(nuxt): support config type inference for `defineNuxtModule().with()` (#33081)",
+    "author": "BobbieGoede",
+    "committer": "web-flow",
+    "date": "2025-08-28T10:37:06+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/ece1216a46553c3bde097924d823b6af9f6524a9"
+  },
+  {
+    "sha": "926782d6062d68bdc81e8f91651522762ca56793",
+    "message": "feat(nuxt,vite): use importmap to increase chunk stability (#33075)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-08-28T10:35:19+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/926782d6062d68bdc81e8f91651522762ca56793"
+  },
+  {
+    "sha": "6c974f0beef08c4d3078630a1e34c7ca9506fd0e",
+    "message": "chore: ignore webpagetest.org when scanning links",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-08-28T07:19:06+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/6c974f0beef08c4d3078630a1e34c7ca9506fd0e"
+  },
+  {
+    "sha": "cf635ad6dfe78a900560165d4f1fa5d39d92451f",
+    "message": "ci: add github ai moderator (#33077)",
+    "author": "huang-julien",
+    "committer": "web-flow",
+    "date": "2025-08-27T19:35:57+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/cf635ad6dfe78a900560165d4f1fa5d39d92451f"
+  },
+  {
+    "sha": "8c821f1200444a72d6d825e634a8cee836e2131a",
+    "message": "feat(nuxt): extract `defineRouteRules` to page `rules` property (#32897)",
+    "author": "BobbieGoede",
+    "committer": "web-flow",
+    "date": "2025-08-27T13:48:13+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/8c821f1200444a72d6d825e634a8cee836e2131a"
+  },
+  {
+    "sha": "e73827a2073efd4a9e06c5e71b416b9d85aae955",
+    "message": "fix(deps): bump devalue (#33072)",
+    "author": "Rich-Harris",
+    "committer": "web-flow",
+    "date": "2025-08-27T03:02:50+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/e73827a2073efd4a9e06c5e71b416b9d85aae955"
+  },
+  {
+    "sha": "1111111f1ef0403d122da6a0c4ea35ef574e9b19",
+    "message": "feat(nuxt,vite): add experimental support for `rolldown-vite` (#31812)",
+    "author": "TheAlexLichter",
+    "committer": "web-flow",
+    "date": "2025-08-26T16:34:48+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/1111111f1ef0403d122da6a0c4ea35ef574e9b19"
+  },
+  {
+    "sha": "8e50e6f46a6ab185b0657d1e595cce35ea9bc307",
+    "message": "chore(deps): update codspeedhq/action action to v3.8.1 (main) (#33061)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-25T20:17:47+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/8e50e6f46a6ab185b0657d1e595cce35ea9bc307"
+  },
+  {
+    "sha": "a5433b012c98af5cff6f4aa2dd58c0e65cf7f7f0",
+    "message": "chore(deps): update lycheeverse/lychee-action digest to 885c65f (main) (#33057)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-25T19:36:32+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/a5433b012c98af5cff6f4aa2dd58c0e65cf7f7f0"
+  },
+  {
+    "sha": "aa61e34a7fe186abbe4c1e47e3a31e9b8e796477",
+    "message": "chore(deps): update all non-major dependencies (main) (#33058)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-25T19:36:20+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/aa61e34a7fe186abbe4c1e47e3a31e9b8e796477"
+  },
+  {
+    "sha": "53fb61d5d3f1dcf7d6fb171a80ebf1adbfb8b919",
+    "message": "test: use `expect.poll`",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-08-25T13:22:57+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/53fb61d5d3f1dcf7d6fb171a80ebf1adbfb8b919"
+  },
+  {
+    "sha": "f7b041fa685b01451f18af38fedf7db82a48c8ab",
+    "message": "chore(deps): update all non-major dependencies (main) (#33052)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: Daniel Roe <daniel@roe.dev>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-25T13:00:58+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/f7b041fa685b01451f18af38fedf7db82a48c8ab"
+  },
+  {
+    "sha": "6501f6244b95732178b49715610d8f8eb6b52c66",
+    "message": "fix(kit,nuxt): expose global types to vue compiler (#33026)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-08-25T08:39:16+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/6501f6244b95732178b49715610d8f8eb6b52c66"
+  },
+  {
+    "sha": "96c56a96621faddc88bb8126cfc1defe89708d50",
+    "message": "chore(deps): update dependency perfect-debounce to v2 (main) (#33053)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-25T08:06:29+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/96c56a96621faddc88bb8126cfc1defe89708d50"
+  },
+  {
+    "sha": "04c3b6ad36e9e8341bebd3c220fee66f7d4019be",
+    "message": "chore(deps): update lycheeverse/lychee-action digest to 01a5c94 (main) (#33051)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-25T06:52:15+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/04c3b6ad36e9e8341bebd3c220fee66f7d4019be"
+  },
+  {
+    "sha": "5d783662c36b58e7449b3de00c12e62e38720bc7",
+    "message": "test: improve router test for global transitions",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-08-22T10:22:31+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/5d783662c36b58e7449b3de00c12e62e38720bc7"
+  },
+  {
+    "sha": "27a80da5bbfeb8531cd373fb37d0e003d6eb9f9e",
+    "message": "fix(kit): ensure local layers are prioritised alphabetically (#33030)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-08-21T17:45:50+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/27a80da5bbfeb8531cd373fb37d0e003d6eb9f9e"
+  },
+  {
+    "sha": "b951913a4e1fcecdbcfa5689cda7ff7c044fcae7",
+    "message": "docs: avoid variable shadowing in locale example (#33031)",
+    "author": "mustafa60x",
+    "committer": "web-flow",
+    "date": "2025-08-21T17:45:01+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/b951913a4e1fcecdbcfa5689cda7ff7c044fcae7"
+  },
+  {
+    "sha": "ca84285cc811e0e16d01733fa49aa24dc5e44437",
+    "message": "chore: remove stray test file",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-08-21T15:44:27+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/ca84285cc811e0e16d01733fa49aa24dc5e44437"
+  },
+  {
+    "sha": "a6dec5bd9b00020a1aedbf0f172238c827042866",
+    "message": "test: use `findWorkspaceDir` rather than relative paths to repo root",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-08-21T14:28:32+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/a6dec5bd9b00020a1aedbf0f172238c827042866"
+  },
+  {
+    "sha": "d6ee30e661439cd2e289981c0585cf8c300048ad",
+    "message": "fix(schema): allow disabling cssnano/autoprefixer postcss plugins (#33016)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-08-21T08:20:34+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/d6ee30e661439cd2e289981c0585cf8c300048ad"
+  },
+  {
+    "sha": "4d121bab88c337dfb95cdacd12bd0dd6e3f55ab1",
+    "message": "fix(nuxt): make vue server warnings much less verbose in dev mode (#33018)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-08-21T08:20:03+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/4d121bab88c337dfb95cdacd12bd0dd6e3f55ab1"
+  },
+  {
+    "sha": "c2b288d652d732f73129beca604e1d2369362547",
+    "message": "test: refactor stubbing of `import.meta.dev` (#33023)",
+    "author": "cernymatej",
+    "committer": "web-flow",
+    "date": "2025-08-21T05:59:20+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/c2b288d652d732f73129beca604e1d2369362547"
+  },
+  {
+    "sha": "b86a1c0e6c8282687375e439c0a2e42cb0860336",
+    "message": "refactor(nuxt): remove unnecessary `async/await` in `afterEach` (#32999)",
+    "author": "Mini-ghost",
+    "committer": "web-flow",
+    "date": "2025-08-19T21:12:08+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/b86a1c0e6c8282687375e439c0a2e42cb0860336"
+  },
+  {
+    "sha": "4a6545e50dfbdfe7867fda1ed3a5fa093d784c2a",
+    "message": "docs: add more information about using `useRoute` and accessing route in middleware (#33004)",
+    "author": "cernymatej",
+    "committer": "web-flow",
+    "date": "2025-08-19T19:48:18+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/4a6545e50dfbdfe7867fda1ed3a5fa093d784c2a"
+  },
+  {
+    "sha": "d92816c7fd1e5c8bda916bc19f256f4702618a58",
+    "message": "docs: correct filename in example (#33000)",
+    "author": "semibroiled",
+    "committer": "web-flow",
+    "date": "2025-08-19T14:52:03+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/d92816c7fd1e5c8bda916bc19f256f4702618a58"
+  },
+  {
+    "sha": "c0e5065b1430530254605910036d36d84f5b715c",
+    "message": "fix(nuxt): compare final matched routes when syncing `route` object (#32899)",
+    "author": "cernymatej",
+    "committer": "web-flow",
+    "date": "2025-08-19T09:41:54+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/c0e5065b1430530254605910036d36d84f5b715c"
+  },
+  {
+    "sha": "9cb64999e6cf62e780c9f892774b399f7d85654c",
+    "message": "fix(nuxt): transform ts before page meta extraction (#32920)",
+    "author": "BobbieGoede",
+    "committer": "web-flow",
+    "date": "2025-08-19T08:48:05+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/9cb64999e6cf62e780c9f892774b399f7d85654c"
+  },
+  {
+    "sha": "c0ff140a8a699b99f76773c4dfc5cfe2e6e4dc6b",
+    "message": "chore(deps): update all non-major dependencies (main) (#32995)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-19T08:23:06+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/c0ff140a8a699b99f76773c4dfc5cfe2e6e4dc6b"
+  },
+  {
+    "sha": "1c0251b69834eedfff4b2331a2e3a39c2dea9d24",
+    "message": "fix(kit): only exclude `node_modules/` if no custom `srcDir` (#32987)\n\nCo-authored-by: autofix-ci[bot] <114827586+autofix-ci[bot]@users.noreply.github.com>",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-08-18T17:28:20+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/1c0251b69834eedfff4b2331a2e3a39c2dea9d24"
+  },
+  {
+    "sha": "06375e0bf5b3667aae0e8b47f39c9090bb239f0d",
+    "message": "chore(deps): update dependency webpack to v5.101.3 (main) (#32991)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-18T17:25:51+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/06375e0bf5b3667aae0e8b47f39c9090bb239f0d"
+  },
+  {
+    "sha": "e9cfb94d482b6705112fa6b0169f7337acdd4427",
+    "message": "fix(nuxt): do not expose app components until fully resolved (#32993)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-08-18T17:25:46+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/e9cfb94d482b6705112fa6b0169f7337acdd4427"
+  },
+  {
+    "sha": "2f58d4cbb0a7483dc8b79cdc8f99aea4e19201ad",
+    "message": "chore(deps): update all non-major dependencies (main) (#32988)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-18T14:20:26+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/2f58d4cbb0a7483dc8b79cdc8f99aea4e19201ad"
+  },
+  {
+    "sha": "95d574a5753dc52b4734f2db009968bbfa9df623",
+    "message": "fix(nuxt): deep merge extracted route meta (#32887)",
+    "author": "BobbieGoede",
+    "committer": "web-flow",
+    "date": "2025-08-18T13:14:22+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/95d574a5753dc52b4734f2db009968bbfa9df623"
+  },
+  {
+    "sha": "b3983d60f26dacb32267f78cba5a4bdf2aed0857",
+    "message": "chore(deps): update amannn/action-semantic-pull-request action to v6 (main) (#32983)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-18T12:30:29+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/b3983d60f26dacb32267f78cba5a4bdf2aed0857"
+  },
+  {
+    "sha": "91c3aec92e13eda65140cbfd475ab0224d94fd38",
+    "message": "chore(deps): update dependency webpack to v5.101.2 (main) (#32982)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-18T12:29:48+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/91c3aec92e13eda65140cbfd475ab0224d94fd38"
+  },
+  {
+    "sha": "6ff3fbebb0276eb47742125e35b4de7bfc168072",
+    "message": "docs: update `features.inlineStyles` default value\n\nhttps://github.com/nuxt/nuxt/issues/22139#issuecomment-3172919690",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-08-15T13:01:33+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/6ff3fbebb0276eb47742125e35b4de7bfc168072"
+  },
+  {
+    "sha": "17ef50b4c05a9053c7ea70d2413a5d7f66084634",
+    "message": "chore(deps): update all non-major dependencies (main) (#32981)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-18T09:44:19+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/17ef50b4c05a9053c7ea70d2413a5d7f66084634"
+  },
+  {
+    "sha": "c6343514fe36192fbbd8000a64cddfbe45dbd775",
+    "message": "ci: change wording (#32979)",
+    "author": "huang-julien",
+    "committer": "web-flow",
+    "date": "2025-08-18T09:42:24+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/c6343514fe36192fbbd8000a64cddfbe45dbd775"
+  },
+  {
+    "sha": "abf5d9e9f4a78a393a0ffbd8cfac8d24731217d6",
+    "message": "ci: use npm trusted publisher for main releases",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-08-15T10:56:32+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/abf5d9e9f4a78a393a0ffbd8cfac8d24731217d6"
+  },
+  {
+    "sha": "85f1e05ebea2d37f5de7ca86291c64b65ac897f5",
+    "message": "ci: try npm trusted publisher",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-08-15T10:26:58+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/85f1e05ebea2d37f5de7ca86291c64b65ac897f5"
+  },
+  {
+    "sha": "e06e37d0287783f564b7df5ad1f85e7616561e8c",
+    "message": "ci: use last lts node version for testing",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-08-11T09:06:26+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/e06e37d0287783f564b7df5ad1f85e7616561e8c"
+  },
+  {
+    "sha": "c5c1364e4df4379c7c8fae85ff8b8d8a7e146bf9",
+    "message": "test: simplify module hook tests (#32950)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-08-12T21:04:44+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/c5c1364e4df4379c7c8fae85ff8b8d8a7e146bf9"
+  },
+  {
+    "sha": "b7560464c5b688468c163af258496a65d7b153de",
+    "message": "chore(deps): update lycheeverse/lychee-action digest to 1478291 (main) (#32939)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-12T13:09:22+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/b7560464c5b688468c163af258496a65d7b153de"
+  },
+  {
+    "sha": "2633988e78ed48983030447f2f34844cff277162",
+    "message": "feat(kit): add `onInstall` and `onUpgrade` module hooks (#32397)",
+    "author": "romhml",
+    "committer": "web-flow",
+    "date": "2025-08-12T10:24:08+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/2633988e78ed48983030447f2f34844cff277162"
+  },
+  {
+    "sha": "5b11d48fbe3c472cb01d2a0d0801b298f5a6a491",
+    "message": "fix(schema,vite): bump `requestTimeout` + allow configuration (#32874)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-08-11T21:53:53+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/5b11d48fbe3c472cb01d2a0d0801b298f5a6a491"
+  },
+  {
+    "sha": "745f572fe92f494f01a5291231d5cd1327ad88eb",
+    "message": "fix(kit): resolve directories in `resolvePath` and normalize file extensions (#32857)",
+    "author": "cernymatej",
+    "committer": "web-flow",
+    "date": "2025-08-11T21:32:47+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/745f572fe92f494f01a5291231d5cd1327ad88eb"
+  },
+  {
+    "sha": "9674aaf941191586ddc40a65a167184678f8bcbf",
+    "message": "fix(nuxt): handle uncached current build manifests (#32913)",
+    "author": "jackylamhk",
+    "committer": "web-flow",
+    "date": "2025-08-11T20:55:58+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/9674aaf941191586ddc40a65a167184678f8bcbf"
+  },
+  {
+    "sha": "f25ce1df4cc5a0089cca9cf1e401658ea4d54af8",
+    "message": "chore(deps): update dependency mini-css-extract-plugin to v2.9.4 (main) (#32935)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-11T20:50:14+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/f25ce1df4cc5a0089cca9cf1e401658ea4d54af8"
+  },
+  {
+    "sha": "b79a5991f3fe823b461e11c9067a9dd5935cd36e",
+    "message": "feat(kit): add `ignore` option to `resolveFiles` (#32858)",
+    "author": "cernymatej",
+    "committer": "web-flow",
+    "date": "2025-08-11T20:49:45+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/b79a5991f3fe823b461e11c9067a9dd5935cd36e"
+  },
+  {
+    "sha": "d532fe7a759b78ccff42992e53afb51fd79dfac3",
+    "message": "chore(deps): update actions/checkout action to v5 (main) (#32932)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-11T15:40:34+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/d532fe7a759b78ccff42992e53afb51fd79dfac3"
+  },
+  {
+    "sha": "b1e22df07397b58f4e9e49f69ae029637b6a5f14",
+    "message": "chore(deps): update all non-major dependencies (main) (#32922)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-11T13:49:26+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/b1e22df07397b58f4e9e49f69ae029637b6a5f14"
+  },
+  {
+    "sha": "262c00bbad04cffd6cd8a3fbd826914ceb3488b1",
+    "message": "chore(deps): update devdependency @types/webpack-hot-middleware to v2.25.10 (main) (#32921)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-11T12:21:01+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/262c00bbad04cffd6cd8a3fbd826914ceb3488b1"
+  },
+  {
+    "sha": "f3fb19598a39575e8cd3f57517c68c913fe70553",
+    "message": "chore(deps): update devdependency html-validate to v10 (main) (#32925)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-11T12:20:01+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/f3fb19598a39575e8cd3f57517c68c913fe70553"
+  },
+  {
+    "sha": "0024e9e3311eb99aa77d2a2d919210745bb5ce57",
+    "message": "chore(deps): update actions/download-artifact action to v5 (main) (#32924)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-11T12:18:42+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/0024e9e3311eb99aa77d2a2d919210745bb5ce57"
+  },
+  {
+    "sha": "61d15803bbcad30b111e24cc0fe7a01b10be1845",
+    "message": "fix(nuxt): use correct unit thresholds for relative time (#32893)",
+    "author": "mukundshah",
+    "committer": "web-flow",
+    "date": "2025-08-11T09:04:09+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/61d15803bbcad30b111e24cc0fe7a01b10be1845"
+  },
+  {
+    "sha": "3e88f287f90b06aebf7150cc867c5387863cdb7e",
+    "message": "perf(nuxt): stop watching app manifest once a change has been detected (#32880)",
+    "author": "luc122c",
+    "committer": "web-flow",
+    "date": "2025-08-10T20:53:50+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/3e88f287f90b06aebf7150cc867c5387863cdb7e"
+  },
+  {
+    "sha": "273043bc501a0066fb202be5b45c06240ee56849",
+    "message": "docs: add more info about nuxt spa loader element attributes (#32871)",
+    "author": "letianpailove",
+    "committer": "web-flow",
+    "date": "2025-08-10T20:44:04+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/273043bc501a0066fb202be5b45c06240ee56849"
+  },
+  {
+    "sha": "2980c736a29a47b96757f0f7550b9c6057ff273e",
+    "message": "docs: update package information in roadmap section (#32881)",
+    "author": "erwanjugand",
+    "committer": "web-flow",
+    "date": "2025-08-10T20:38:20+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/2980c736a29a47b96757f0f7550b9c6057ff273e"
+  },
+  {
+    "sha": "dd138fa8a0fb9fc922ea94ff5476b34f85daf12e",
+    "message": "refactor(nuxt): simplify page segment parsing (#32901)",
+    "author": "BobbieGoede",
+    "committer": "web-flow",
+    "date": "2025-08-10T20:31:28+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/dd138fa8a0fb9fc922ea94ff5476b34f85daf12e"
+  },
+  {
+    "sha": "d068b868540be863718a22494c43762dc8bd99c9",
+    "message": "perf(nuxt): clear inline route rules cache when pages change (#32877)",
+    "author": "BobbieGoede",
+    "committer": "web-flow",
+    "date": "2025-08-10T20:21:02+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/d068b868540be863718a22494c43762dc8bd99c9"
+  },
+  {
+    "sha": "6ffb52e18fe53fe5e1e476fe26b7250738a1f3a8",
+    "message": "docs: add documentation for `--nightly` command (#32907)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-08-10T20:08:54+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/6ffb52e18fe53fe5e1e476fe26b7250738a1f3a8"
+  },
+  {
+    "sha": "6ca80085faf889230216d343c61eba1a45691323",
+    "message": "fix(nuxt): add TS parenthesis and as expression for page meta extraction (#32914)",
+    "author": "huang-julien",
+    "committer": "web-flow",
+    "date": "2025-08-10T19:35:54+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/6ca80085faf889230216d343c61eba1a45691323"
+  },
+  {
+    "sha": "c2333825988c26ff3591f5ff0965b4a36701ac63",
+    "message": "fix(nuxt): type response in `useFetch` hooks (#32891)",
+    "author": "TheColorman",
+    "committer": "web-flow",
+    "date": "2025-08-10T19:35:17+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/c2333825988c26ff3591f5ff0965b4a36701ac63"
+  },
+  {
+    "sha": "ce9a6a44b7f1d914822c21e0ac3353cdc7c92027",
+    "message": "fix(nuxt): handle `satisfies` in page augmentation (#32902)",
+    "author": "huang-julien",
+    "committer": "web-flow",
+    "date": "2025-08-09T09:57:06+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/ce9a6a44b7f1d914822c21e0ac3353cdc7c92027"
+  },
+  {
+    "sha": "8ea3fc34dedb423f8685afc199ce983bf02d71eb",
+    "message": "test: add failing test for link component duplication (#32792)",
+    "author": "wattanx",
+    "committer": "web-flow",
+    "date": "2025-08-06T11:43:43+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/8ea3fc34dedb423f8685afc199ce983bf02d71eb"
+  },
+  {
+    "sha": "eee55ea410a5545c1dd69f44fe32e6eec1a044d5",
+    "message": "docs: use `app/` directory in layer guide",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-08-06T09:24:08+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/eee55ea410a5545c1dd69f44fe32e6eec1a044d5"
+  },
+  {
+    "sha": "6fc25ff7961b1cf37191596ff7fc6cc191e77c7d",
+    "message": "docs: add middleware to layers guide",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-08-06T09:22:34+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/6fc25ff7961b1cf37191596ff7fc6cc191e77c7d"
+  },
+  {
+    "sha": "ecb49019fbd17c3939ebeac8740dca68b61acddf",
+    "message": "ci: add delay after adding each reaction",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-08-06T07:14:21+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/ecb49019fbd17c3939ebeac8740dca68b61acddf"
+  },
+  {
+    "sha": "38644b93353ba6c5ad4103d7c9d5aa891640e342",
+    "message": "ci: oops",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-08-06T07:12:37+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/38644b93353ba6c5ad4103d7c9d5aa891640e342"
+  },
+  {
+    "sha": "df7177bffde06ef869463626d9d5e5f830d2d7bc",
+    "message": "docs: update `webRoot` to use new app directory",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-08-06T07:04:32+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/df7177bffde06ef869463626d9d5e5f830d2d7bc"
+  },
+  {
+    "sha": "c66124d7b198a74d625faacfb48442ac795bcb37",
+    "message": "ci: try bolding entire line",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-08-06T06:59:30+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/c66124d7b198a74d625faacfb48442ac795bcb37"
+  },
+  {
+    "sha": "eb79a2f07b8fb9a3a6992d5cc9fe0fe27bbd68c0",
+    "message": "ci: update format of discord message",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-08-06T06:56:18+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/eb79a2f07b8fb9a3a6992d5cc9fe0fe27bbd68c0"
+  },
+  {
+    "sha": "f9e593b7173cc1e70231d26bfb11f824836108e6",
+    "message": "docs: update testing `setupTimeout` and add `teardownTimeout` (#32868)",
+    "author": "Yizack",
+    "committer": "web-flow",
+    "date": "2025-08-05T20:34:18+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/f9e593b7173cc1e70231d26bfb11f824836108e6"
+  },
+  {
+    "sha": "bfd30d8cecaaefd78fbdb6f1a1371fec9e79b9f1",
+    "message": "ci: only use discord bot",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-08-05T14:27:00+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/bfd30d8cecaaefd78fbdb6f1a1371fec9e79b9f1"
+  },
+  {
+    "sha": "618a3cd40ec45f7362c1ddc458d9fab0334e32f9",
+    "message": "ci: use discord bot to create thread automatically",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-08-05T13:31:53+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/618a3cd40ec45f7362c1ddc458d9fab0334e32f9"
+  },
+  {
+    "sha": "66afbe0a286b220a9249c80eddb11be1b465120f",
+    "message": "ci: use token for adding issue to project",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-08-05T13:15:48+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/66afbe0a286b220a9249c80eddb11be1b465120f"
+  },
+  {
+    "sha": "f5f01b8c1d504c137ea13d9dd6bc730b6567111f",
+    "message": "ci: fix some syntax issues with discord + github integrations",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-08-05T12:58:21+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/f5f01b8c1d504c137ea13d9dd6bc730b6567111f"
+  },
+  {
+    "sha": "bc656a24de07eb64e65ccb6e678c7b8618b6b5ba",
+    "message": "ci: add workflow for discord team discussion threads",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-08-05T12:39:50+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/bc656a24de07eb64e65ccb6e678c7b8618b6b5ba"
+  },
+  {
+    "sha": "6bc9dccf4a41c9b800b105b46c749057c0ae60e3",
+    "message": "ci: remove double set of tests for docs prs",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-08-05T11:07:16+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/6bc9dccf4a41c9b800b105b46c749057c0ae60e3"
+  },
+  {
+    "sha": "b8edf7e676443adfa0130ecd79a75a54a7155f48",
+    "message": "docs: switch example to use vitest projects (#32863)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-08-05T11:07:27+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/b8edf7e676443adfa0130ecd79a75a54a7155f48"
+  },
+  {
+    "sha": "8e57b033093cc789c73270a2caf51b9342a95bb2",
+    "message": "chore(config): migrate renovate config (#32861)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-05T08:29:09+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/8e57b033093cc789c73270a2caf51b9342a95bb2"
+  },
+  {
+    "sha": "c09da8cfa0684bf70a3d657add7feb88ffd7807d",
+    "message": "v4.0.3",
+    "author": "github-actions[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-05T08:26:51+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/c09da8cfa0684bf70a3d657add7feb88ffd7807d"
+  },
+  {
+    "sha": "b4c5b4f156a0a4ea3c884c5117cbcba67cf40cad",
+    "message": "docs: improve explanation of global middleware (#32855)",
+    "author": "RDistinct",
+    "committer": "web-flow",
+    "date": "2025-08-05T07:20:13+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/b4c5b4f156a0a4ea3c884c5117cbcba67cf40cad"
+  },
+  {
+    "sha": "0f98b6534de416317296f71613e36da93e793dcc",
+    "message": "chore(deps): update all non-major dependencies (main) (#32852)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-05T07:10:39+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/0f98b6534de416317296f71613e36da93e793dcc"
+  },
+  {
+    "sha": "d75e855189304d0a5aeeb3e7f2bd7a1992b1f0e6",
+    "message": "fix(kit,nuxt): use `reverseResolveAlias` for better errors (#32853)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-08-05T07:10:15+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/d75e855189304d0a5aeeb3e7f2bd7a1992b1f0e6"
+  },
+  {
+    "sha": "98b8287871f27356cff4fceae6419c08f4f21fa9",
+    "message": "chore(deps): update dependency webpack to v5.101.0 (main) (#32793)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: Daniel Roe <daniel@roe.dev>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-05T05:24:04+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/98b8287871f27356cff4fceae6419c08f4f21fa9"
+  },
+  {
+    "sha": "84816d8a12f3973e7ae28a3c2e84c510de02d946",
+    "message": "fix(webpack): handle `null` result from webpack call",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-08-04T14:43:24+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/84816d8a12f3973e7ae28a3c2e84c510de02d946"
+  },
+  {
+    "sha": "44c231ca67ef466426cf8eb913e492c2bacf810c",
+    "message": "fix(nuxt): trigger call once navigation even when no suspense (#32827)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-08-04T14:19:45+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/44c231ca67ef466426cf8eb913e492c2bacf810c"
+  },
+  {
+    "sha": "aa569edbe0efb15d9f05a2a18e99ddf660e647a4",
+    "message": "chore(deps): update all non-major dependencies (main) (#32850)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: Daniel Roe <daniel@roe.dev>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-04T13:58:11+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/aa569edbe0efb15d9f05a2a18e99ddf660e647a4"
+  },
+  {
+    "sha": "1cb8a6451c49b02eb1419916677628be6cac38ba",
+    "message": "fix(nuxt): add warning for lazy-hydration missing prefix (#32832)",
+    "author": "OskarLebuda",
+    "committer": "web-flow",
+    "date": "2025-08-04T13:57:57+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/1cb8a6451c49b02eb1419916677628be6cac38ba"
+  },
+  {
+    "sha": "052b98a35326a43ab3a8f18eb5d66ea318a8f760",
+    "message": "chore: improve internal types",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-08-04T11:41:01+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/052b98a35326a43ab3a8f18eb5d66ea318a8f760"
+  },
+  {
+    "sha": "fa6de58389ed0e726b7205ef3d82fcef9398deec",
+    "message": "fix(nuxt): add sourcemap path transformation for client builds (#32313)",
+    "author": "peterbud",
+    "committer": "web-flow",
+    "date": "2025-08-04T11:26:54+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/fa6de58389ed0e726b7205ef3d82fcef9398deec"
+  },
+  {
+    "sha": "9e63b3b76ac865502cda3c7cc47205696fb20a32",
+    "message": "test: move tests for `defineNuxtComponent` out of e2e test (#32848)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-08-04T10:09:11+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/9e63b3b76ac865502cda3c7cc47205696fb20a32"
+  },
+  {
+    "sha": "46c693f2d5944d519644deefde7b8e25c1608ccd",
+    "message": "docs: add a section about augmenting types with TS project references (#32843)",
+    "author": "cernymatej",
+    "committer": "web-flow",
+    "date": "2025-08-04T10:08:48+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/46c693f2d5944d519644deefde7b8e25c1608ccd"
+  },
+  {
+    "sha": "29afb8be0d5d3e489888d1e9b931eeb840012df2",
+    "message": "perf(kit): get absolute path from `tinyglobby` in `resolveFiles` (#32846)",
+    "author": "cernymatej",
+    "committer": "web-flow",
+    "date": "2025-08-04T10:07:42+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/29afb8be0d5d3e489888d1e9b931eeb840012df2"
+  },
+  {
+    "sha": "ceb0cc0b9a1ffb747d0dce10b4961d7eeec3bd8e",
+    "message": "chore: update pnpm ignored build scripts (#32849)",
+    "author": "DamianGlowala",
+    "committer": "web-flow",
+    "date": "2025-08-04T10:07:22+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/ceb0cc0b9a1ffb747d0dce10b4961d7eeec3bd8e"
+  },
+  {
+    "sha": "5f6cc151328b694d174d20e94958c265eea5c78b",
+    "message": "fix(vite): include tsconfig references during `typeCheck` (#32835)",
+    "author": "BobbieGoede",
+    "committer": "web-flow",
+    "date": "2025-08-02T12:14:13+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/5f6cc151328b694d174d20e94958c265eea5c78b"
+  },
+  {
+    "sha": "1af02b40a428986b21444af2e1afe4e28d3ac839",
+    "message": "chore: update reproduction help text links (#32803)",
+    "author": "OrbisK",
+    "committer": "web-flow",
+    "date": "2025-08-02T11:55:24+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/1af02b40a428986b21444af2e1afe4e28d3ac839"
+  },
+  {
+    "sha": "f39abb34443d1c08f59f8d75404560b37933f997",
+    "message": "docs: mention `bun.lock` for lockfile (#32820)",
+    "author": "iiio2",
+    "committer": "web-flow",
+    "date": "2025-08-02T11:55:07+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/f39abb34443d1c08f59f8d75404560b37933f997"
+  },
+  {
+    "sha": "46fb8d82dbcf4b0167c8d9466c554d9fb4a89622",
+    "message": "docs: fix publicDir alias (#32841)",
+    "author": "huang-julien",
+    "committer": "web-flow",
+    "date": "2025-08-02T11:42:33+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/46fb8d82dbcf4b0167c8d9466c554d9fb4a89622"
+  },
+  {
+    "sha": "3a66515903bfb6761f3535b5533f4b805adf4aa9",
+    "message": "fix(nuxt): do not throw undefined `error` variable (#32807)",
+    "author": "BobbieGoede",
+    "committer": "web-flow",
+    "date": "2025-07-29T11:29:47+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/3a66515903bfb6761f3535b5533f4b805adf4aa9"
+  },
+  {
+    "sha": "664041be7360e5cbb32e2d241a03b4fff921df30",
+    "message": "ci: move nightly releases into different concurrency group",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-07-28T23:59:12+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/664041be7360e5cbb32e2d241a03b4fff921df30"
+  },
+  {
+    "sha": "5d3ef933c3ab2ee9aa3141b3fea7b1549ade7b3a",
+    "message": "v4.0.2",
+    "author": "github-actions[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-28T23:50:25+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/5d3ef933c3ab2ee9aa3141b3fea7b1549ade7b3a"
+  },
+  {
+    "sha": "5f6c27509c826cf0e0802077d77e899b65f41d66",
+    "message": "ci: apply `3x` tag to latest v3 release",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-07-28T23:44:07+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/5f6c27509c826cf0e0802077d77e899b65f41d66"
+  },
+  {
+    "sha": "b0f289550d87cf911cec888718a14019d0c9164b",
+    "message": "ci: release `pkg.pr.new` for `main`/`3.x` branches as well",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-07-28T22:24:32+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/b0f289550d87cf911cec888718a14019d0c9164b"
+  },
+  {
+    "sha": "7831bee5c4ba31723d7bbda6262bd8bf5ca0000a",
+    "message": "fix(nuxt): execute all plugins after error rendering error.vue (#32744)",
+    "author": "BobbieGoede",
+    "committer": "web-flow",
+    "date": "2025-07-28T22:10:29+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/7831bee5c4ba31723d7bbda6262bd8bf5ca0000a"
+  },
+  {
+    "sha": "7f11348536da10ec97dc210e4d49c2834328dcf3",
+    "message": "fix(kit): use `mlly` to parse module paths (#32386)\n\nCo-authored-by: Daniel Roe <daniel@roe.dev>",
+    "author": "DamianGlowala",
+    "committer": "web-flow",
+    "date": "2025-07-28T16:24:45+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/7f11348536da10ec97dc210e4d49c2834328dcf3"
+  },
+  {
+    "sha": "23135896f9316c50fa4482a6e99aa0f3bba67f25",
+    "message": "chore(deps): update dependency vue-bundle-renderer to v2.1.2 (main) (#32790)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-28T13:35:17+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/23135896f9316c50fa4482a6e99aa0f3bba67f25"
+  },
+  {
+    "sha": "190227dbacb1f71df2abf29adf86ee790e0db375",
+    "message": "docs: update nightly version references (#32776)",
+    "author": "xanzhu",
+    "committer": "web-flow",
+    "date": "2025-07-28T13:33:39+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/190227dbacb1f71df2abf29adf86ee790e0db375"
+  },
+  {
+    "sha": "1e194198da5849bcef42f59f340373bb5e9473f0",
+    "message": "docs: replace dead Vue Router docs links (#32779)",
+    "author": "dgxo",
+    "committer": "web-flow",
+    "date": "2025-07-28T13:33:13+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/1e194198da5849bcef42f59f340373bb5e9473f0"
+  },
+  {
+    "sha": "10301b3c804ebc3a45062116cb185df082aca8c3",
+    "message": "fix(vite): use vite node server to transform requests (#32791)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-07-28T13:31:45+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/10301b3c804ebc3a45062116cb185df082aca8c3"
+  },
+  {
+    "sha": "d03b51e4ebe719c5e8e617cefe94768619570411",
+    "message": "chore(deps): update all non-major dependencies (main) (#32783)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: Daniel Roe <daniel@roe.dev>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-28T12:18:53+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/d03b51e4ebe719c5e8e617cefe94768619570411"
+  },
+  {
+    "sha": "c2c18e7e53fb03c1e60bc0fc4182741b3d473a1a",
+    "message": "fix(nuxt): include source base url for remote islands (#32772)",
+    "author": "huang-julien",
+    "committer": "web-flow",
+    "date": "2025-07-26T21:27:20+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/c2c18e7e53fb03c1e60bc0fc4182741b3d473a1a"
+  },
+  {
+    "sha": "2f7d45be64e7f2319b111aa0b761620afc2481b5",
+    "message": "docs: add example for module `.with()` (#32757)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-07-25T22:13:07+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/2f7d45be64e7f2319b111aa0b761620afc2481b5"
+  },
+  {
+    "sha": "3db3a78fe711ed7affb4e71f80e06d195e978c86",
+    "message": "fix(kit): include module types in `app` context (#32758)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-07-25T13:14:26+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/3db3a78fe711ed7affb4e71f80e06d195e978c86"
+  },
+  {
+    "sha": "8fafa66fe6d11fc15b4c37c446db83abaf7e184d",
+    "message": "fix(nuxt): constrain global `defineAppConfig` type (#32760)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-07-25T13:14:13+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/8fafa66fe6d11fc15b4c37c446db83abaf7e184d"
+  },
+  {
+    "sha": "d4d047255202acfd085d2548306644e12117a8d0",
+    "message": "chore: update `unbuild` and use absolute path in dev stubs (#32759)",
+    "author": "BobbieGoede",
+    "committer": "web-flow",
+    "date": "2025-07-25T12:04:54+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/d4d047255202acfd085d2548306644e12117a8d0"
+  },
+  {
+    "sha": "d8d2f3e17b42f8ccf218754a9d912ef41d128df3",
+    "message": "fix(kit,nuxt,schema): add trailing slash to some dir aliases (#32755)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-07-25T09:59:58+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/d8d2f3e17b42f8ccf218754a9d912ef41d128df3"
+  },
+  {
+    "sha": "2111b18d58848026057afac50f32b2cf259697e7",
+    "message": "docs: hydration best practice (#32746)",
+    "author": "huang-julien",
+    "committer": "web-flow",
+    "date": "2025-07-25T07:55:16+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/2111b18d58848026057afac50f32b2cf259697e7"
+  },
+  {
+    "sha": "c4317e057c5a3cac3ea6c96751b84509a689b6f3",
+    "message": "test: ignore vue `module.exports` export",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-07-22T06:31:37+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/c4317e057c5a3cac3ea6c96751b84509a689b6f3"
+  },
+  {
+    "sha": "f7be62f59d4dca89bc7da082b25d3ff251ab55dc",
+    "message": "docs: add AI-assisted contribution guidelines (#32725)",
+    "author": "stephenjason89",
+    "committer": "web-flow",
+    "date": "2025-07-22T14:28:37+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/f7be62f59d4dca89bc7da082b25d3ff251ab55dc"
+  },
+  {
+    "sha": "5677748e1b470d3c4df67351dff965991f8f6769",
+    "message": "docs: update Nuxt installation command to use `npm create nuxt@latest` (#32726)",
+    "author": "Mateleo",
+    "committer": "web-flow",
+    "date": "2025-07-22T13:23:42+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/5677748e1b470d3c4df67351dff965991f8f6769"
+  },
+  {
+    "sha": "831e65b8ba3633087b64bfb717573a96e10c175d",
+    "message": "chore: update reproduction links for bug-report template (#32722)",
+    "author": "OrbisK",
+    "committer": "web-flow",
+    "date": "2025-07-22T12:00:27+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/831e65b8ba3633087b64bfb717573a96e10c175d"
+  },
+  {
+    "sha": "e832d74376fef300642f13794b9c6bbfe7453459",
+    "message": "chore(deps): update all non-major dependencies (main) (#32711)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-21T16:29:42+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/e832d74376fef300642f13794b9c6bbfe7453459"
+  },
+  {
+    "sha": "ac06956bb15bbee7d844868f45a3e79d8e9618ee",
+    "message": "chore(deps): lock file maintenance (main) (#32701)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-21T16:19:56+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/ac06956bb15bbee7d844868f45a3e79d8e9618ee"
+  },
+  {
+    "sha": "a2a1017bf575fcd97c24760e3ae888b10cf7691a",
+    "message": "fix(nuxt): provide typed slots for `<ClientOnly>` and `<DevOnly>` (#32707)",
+    "author": "Mini-ghost",
+    "committer": "web-flow",
+    "date": "2025-07-21T15:33:04+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/a2a1017bf575fcd97c24760e3ae888b10cf7691a"
+  },
+  {
+    "sha": "3cfdac3c204c9d64240719f64935484b2b3318f2",
+    "message": "v4.0.1",
+    "author": "github-actions[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-21T08:55:06+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/3cfdac3c204c9d64240719f64935484b2b3318f2"
+  },
+  {
+    "sha": "787e7a95f75154cdd541a7cb01e91cf400269b06",
+    "message": "chore: remove prerelease handling from changelog",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-07-21T08:29:51+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/787e7a95f75154cdd541a7cb01e91cf400269b06"
+  },
+  {
+    "sha": "f3109626126d428225a27c2508ddec9c8cdeb7dd",
+    "message": "chore(deps): update dependency @nuxt/cli to v3.26.4 (main) (#32704)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-21T08:54:19+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/f3109626126d428225a27c2508ddec9c8cdeb7dd"
+  },
+  {
+    "sha": "6c909bec68ce2b33a0e262394919e10429c301f2",
+    "message": "chore(deps): update all non-major dependencies (main) (#32700)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-21T07:50:39+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/6c909bec68ce2b33a0e262394919e10429c301f2"
+  },
+  {
+    "sha": "9ba5728e9f3e887b2c763c209be62dfc4413d7c1",
+    "message": "ci: trigger website redeploy on main branch (#32695)",
+    "author": "huang-julien",
+    "committer": "web-flow",
+    "date": "2025-07-20T17:27:34+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/9ba5728e9f3e887b2c763c209be62dfc4413d7c1"
+  },
+  {
+    "sha": "f8384909438e8ab9206d8fa4bfc5cc2b7cd998ea",
+    "message": "docs: fix links to Nitro docs (#32691)",
+    "author": "AloisSeckar",
+    "committer": "web-flow",
+    "date": "2025-07-20T17:07:58+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/f8384909438e8ab9206d8fa4bfc5cc2b7cd998ea"
+  },
+  {
+    "sha": "a07d7b9541f8117d87a4ffcec838a94dd4cca96d",
+    "message": "docs: add best practices section (#31609)\n\nCo-authored-by: Jakub Andrzejewski <jakub.andrzejewski.dev@gmail.com>",
+    "author": "huang-julien",
+    "committer": "web-flow",
+    "date": "2025-07-18T21:09:03+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/a07d7b9541f8117d87a4ffcec838a94dd4cca96d"
+  },
+  {
+    "sha": "19bc94fb16e91458f4b05e6674312f96336700ba",
+    "message": "docs: correct alias for local fonts in styling guide (#32680)",
+    "author": "hashimkalam",
+    "committer": "web-flow",
+    "date": "2025-07-18T20:05:05+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/19bc94fb16e91458f4b05e6674312f96336700ba"
+  },
+  {
+    "sha": "9193b324701106fec71878f4a267f03bb7e5b1eb",
+    "message": "fix(nuxt): expose shared aliases within `shared/` dir (#32676)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-07-18T16:45:46+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/9193b324701106fec71878f4a267f03bb7e5b1eb"
+  },
+  {
+    "sha": "a6bc8406b7c71497aedbfe73be251d259ebfad69",
+    "message": "refactor(nuxt): pass file language directly to parser options (#32665)",
+    "author": "cernymatej",
+    "committer": "web-flow",
+    "date": "2025-07-18T14:21:18+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/a6bc8406b7c71497aedbfe73be251d259ebfad69"
+  },
+  {
+    "sha": "3b661a585fe4a575a3cd797b731ae64d1bcbce93",
+    "message": "chore(deps): swap nitropack vite <-> nitro",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-07-17T14:33:23+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/3b661a585fe4a575a3cd797b731ae64d1bcbce93"
+  },
+  {
+    "sha": "39be1b3a93d902c3693226d6bd7230d91d5ce912",
+    "message": "build(vite): specify `nitropack` types as external",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-07-17T14:19:28+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/39be1b3a93d902c3693226d6bd7230d91d5ce912"
+  },
+  {
+    "sha": "ed5ad64adcfafb551f7890defda1b3cfab27da56",
+    "message": "fix(nuxt,vite): unpin `nitropack`",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-07-17T14:14:32+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/ed5ad64adcfafb551f7890defda1b3cfab27da56"
+  },
+  {
+    "sha": "365e81c1c8f2a7295cc35cc2d8a9bd452d7851cd",
+    "message": "fix(nuxt): add `nuxt.schema` files to node tsconfig context (#32644)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-07-17T14:09:05+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/365e81c1c8f2a7295cc35cc2d8a9bd452d7851cd"
+  },
+  {
+    "sha": "ef9b937142644945862905f2aee1e69a6fe39d09",
+    "message": "docs: add missing import in alias config example (#32648)",
+    "author": "buglavecz",
+    "committer": "web-flow",
+    "date": "2025-07-17T03:39:57+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/ef9b937142644945862905f2aee1e69a6fe39d09"
+  },
+  {
+    "sha": "d112f3b30526005f6e01a233827904c97639045a",
+    "message": "docs: reference `noUncheckedIndexedAccess` rule change in v4 guide (#32643)",
+    "author": "Flamenate",
+    "committer": "web-flow",
+    "date": "2025-07-16T17:20:58+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/d112f3b30526005f6e01a233827904c97639045a"
+  },
+  {
+    "sha": "8411f9427ce571bfb1ba83002d05b6029a42540a",
+    "message": "docs: fix abbreviation (#32613)",
+    "author": "iiio2",
+    "committer": "web-flow",
+    "date": "2025-07-16T16:27:46+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/8411f9427ce571bfb1ba83002d05b6029a42540a"
+  },
+  {
+    "sha": "f3de2e415b095577366fc0a3b16aa24090030326",
+    "message": "docs: typos (#32567)",
+    "author": "iiio2",
+    "committer": "web-flow",
+    "date": "2025-07-16T15:27:44+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/f3de2e415b095577366fc0a3b16aa24090030326"
+  },
+  {
+    "sha": "54b53bbf49125303a6674026a9f912b609dd19be",
+    "message": "docs: improve grammar (#32640)",
+    "author": "DamianGlowala",
+    "committer": "web-flow",
+    "date": "2025-07-16T15:27:14+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/54b53bbf49125303a6674026a9f912b609dd19be"
+  },
+  {
+    "sha": "5018ed23a57889f54508be46b21a86ad3f74a724",
+    "message": "chore: handle missing commit details",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-07-16T15:13:00+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/5018ed23a57889f54508be46b21a86ad3f74a724"
+  },
+  {
+    "sha": "5fb4b8f1cc1ccdeeffdceec706ea318dbfa90b8a",
+    "message": "docs: update nuxt.new links to v4 (#32639)",
+    "author": "OrbisK",
+    "committer": "web-flow",
+    "date": "2025-07-16T14:53:58+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/5fb4b8f1cc1ccdeeffdceec706ea318dbfa90b8a"
+  },
+  {
+    "sha": "5af115f0eb2cfa21b5ad5bb86eeac2d6ebee3d9c",
+    "message": "docs: added new Shared folder to the example of v4 folder structure (#32630)",
+    "author": "ThomasWT",
+    "committer": "web-flow",
+    "date": "2025-07-16T08:37:08+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/5af115f0eb2cfa21b5ad5bb86eeac2d6ebee3d9c"
+  },
+  {
+    "sha": "343f59235c899f581a2d6f293d2947be77f9bdcf",
+    "message": "docs: remove `-t v4` tag from getting started",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-07-16T07:50:27+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/343f59235c899f581a2d6f293d2947be77f9bdcf"
+  },
+  {
+    "sha": "232b14e2f9708463148b08d9124e98303c12e9f3",
+    "message": "docs: remove rc tag in guide",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-07-16T05:20:20+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/232b14e2f9708463148b08d9124e98303c12e9f3"
+  },
+  {
+    "sha": "8aacdde48e8388c8bb11b9a5c2f59935341bfcfd",
+    "message": "v4.0.0",
+    "author": "github-actions[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-15T22:15:25+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/8aacdde48e8388c8bb11b9a5c2f59935341bfcfd"
+  },
+  {
+    "sha": "a450079375e92ef8e8e031494ebacae60b9b6824",
+    "message": "feat(nuxt): expose page routes to nitro for o11y (#32617)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-07-15T18:58:33+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/a450079375e92ef8e8e031494ebacae60b9b6824"
+  },
+  {
+    "sha": "97386a0c6bb703affea931562edfd86cab5ab8be",
+    "message": "chore(deps): update all non-major dependencies (main) (#32614)",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-15T17:55:52+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/97386a0c6bb703affea931562edfd86cab5ab8be"
+  },
+  {
+    "sha": "7e5869f4ef87c5fef6df5673e06dfd6e2e951745",
+    "message": "docs: document the --modules flag in the init command (#32599)",
+    "author": "cjpearson",
+    "committer": "web-flow",
+    "date": "2025-07-15T17:19:58+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/7e5869f4ef87c5fef6df5673e06dfd6e2e951745"
+  },
+  {
+    "sha": "97832ab24e707b052f9502dc369c00a1be2266bc",
+    "message": "fix(nuxt): only use `scrollBehaviorType` for hash scrolling (#32622)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-07-15T15:19:43+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/97832ab24e707b052f9502dc369c00a1be2266bc"
+  },
+  {
+    "sha": "9bf809dee49c887bee5805ed8eaae9ed95232524",
+    "message": "feat(nuxt): add route announcer to default app.vue (#32621)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-07-15T14:37:29+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/9bf809dee49c887bee5805ed8eaae9ed95232524"
+  },
+  {
+    "sha": "e35e1ccb9c76514b78eab41c9e72ad6b990b6ce2",
+    "message": "fix(nuxt)!: bump `compatibilityDate` to `2025-07-15`",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-07-15T12:29:41+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/e35e1ccb9c76514b78eab41c9e72ad6b990b6ce2"
+  },
+  {
+    "sha": "4f6bdf755736e42644e00afa69b038392b20c974",
+    "message": "test: also assert status",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-07-14T22:52:28+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/4f6bdf755736e42644e00afa69b038392b20c974"
+  },
+  {
+    "sha": "8a5309e288e6dc42e478dae37f3a474ce6a11928",
+    "message": "fix(nuxt): retain old data when computed key changes (#32616)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-07-15T06:34:20+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/8a5309e288e6dc42e478dae37f3a474ce6a11928"
+  },
+  {
+    "sha": "281b5596b3b7a921df9f0f17e3b8fcf50084af84",
+    "message": "chore(deps): update dependency @nuxt/cli to v3.26.0 (main) (#32611)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-14T19:23:39+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/281b5596b3b7a921df9f0f17e3b8fcf50084af84"
+  },
+  {
+    "sha": "7a77637b4f19428ba65acd6b96e80f814e6b765b",
+    "message": "fix(nuxt): include shared declarations in `tsconfig.server.json` (#32594)",
+    "author": "stephenjason89",
+    "committer": "web-flow",
+    "date": "2025-07-14T19:23:18+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/7a77637b4f19428ba65acd6b96e80f814e6b765b"
+  },
+  {
+    "sha": "850a879d3607dbde7fc321ca067db55a536d7ae1",
+    "message": "docs: temporarily use v4 template for v4 docs",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-07-14T09:39:33+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/850a879d3607dbde7fc321ca067db55a536d7ae1"
+  },
+  {
+    "sha": "445c655653e749617aa28b3737b77f7d8febc152",
+    "message": "chore(deps): pin devdependency eslint-plugin-import-x to 4.16.1 (main) (#32603)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-14T07:23:02+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/445c655653e749617aa28b3737b77f7d8febc152"
+  },
+  {
+    "sha": "6c994b49603f927f35bbdb22f2f8788c70500c7f",
+    "message": "chore(deps): update all non-major dependencies (main) (#32604)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-14T06:22:34+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/6c994b49603f927f35bbdb22f2f8788c70500c7f"
+  },
+  {
+    "sha": "ba5ea3145f771c88c35d863baf154080bf46266d",
+    "message": "fix(nuxt): allow modules to add to `typescript.hoist` (#32601)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-07-13T21:33:44+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/ba5ea3145f771c88c35d863baf154080bf46266d"
+  },
+  {
+    "sha": "f34c6c24033f0ce6d8eb508b7bb0cce84012219d",
+    "message": "test: extend timeout when waiting for hydration",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-07-13T21:14:30+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/f34c6c24033f0ce6d8eb508b7bb0cce84012219d"
+  },
+  {
+    "sha": "97a1178913e16e43d3c7e3d43286a6b8f6680007",
+    "message": "docs: add reference to `useNuxtData` in data fetching composable pages (#32589)",
+    "author": "dwood-csi",
+    "committer": "web-flow",
+    "date": "2025-07-13T21:12:39+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/97a1178913e16e43d3c7e3d43286a6b8f6680007"
+  },
+  {
+    "sha": "36a6df781381910e6c70b41902743b11021659aa",
+    "message": "fix(schema): disable changing compat version (#32600)\n\nCo-authored-by: autofix-ci[bot] <114827586+autofix-ci[bot]@users.noreply.github.com>",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-07-13T20:43:30+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/36a6df781381910e6c70b41902743b11021659aa"
+  },
+  {
+    "sha": "3e7608920b0f3c50b638f48a233375f2e18bd73d",
+    "message": "docs: add section about module loading order (#32597)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-07-13T15:03:47+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/3e7608920b0f3c50b638f48a233375f2e18bd73d"
+  },
+  {
+    "sha": "53f2acdca76f8bd1a57cb0a2bdfea3813c5357a6",
+    "message": "test: avoid hard-coding async-data keys",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-07-12T09:21:46+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/53f2acdca76f8bd1a57cb0a2bdfea3813c5357a6"
+  },
+  {
+    "sha": "157cd6dcdddf442f72b80c214def488bf28fc6a7",
+    "message": "docs: move augmenting hook types in hooks page (#32595)",
+    "author": "huang-julien",
+    "committer": "web-flow",
+    "date": "2025-07-12T20:51:16+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/157cd6dcdddf442f72b80c214def488bf28fc6a7"
+  },
+  {
+    "sha": "30a3cc6d82223c8968bc06e6d3b9f6a4d936c0b8",
+    "message": "chore(deps): update all non-major dependencies (main) (#32550)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: Daniel Roe <daniel@roe.dev>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-11T22:43:05+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/30a3cc6d82223c8968bc06e6d3b9f6a4d936c0b8"
+  },
+  {
+    "sha": "bcec74b1b2b4a04c3a1bf4aba5153e62db0294ee",
+    "message": "fix(kit): add layer `app/` and `server/` folders into tsconfigs (#32592)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-07-11T22:29:04+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/bcec74b1b2b4a04c3a1bf4aba5153e62db0294ee"
+  },
+  {
+    "sha": "110e394b7f9f7bc6acb76c569ce3b7831c78bfcf",
+    "message": "fix(nuxt): handle `execute being passed to `watch` (#32591)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-07-11T21:24:06+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/110e394b7f9f7bc6acb76c569ce3b7831c78bfcf"
+  },
+  {
+    "sha": "86d8ee4656723446f2e74bbb7421c2941beb62c6",
+    "message": "chore(deps): upgrade nuxt eslint config + lint (#32588)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-07-11T15:36:59+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/86d8ee4656723446f2e74bbb7421c2941beb62c6"
+  },
+  {
+    "sha": "9a96f1d4b1efd05c457b8d06d075fbe4abfdd8ba",
+    "message": "docs: provide `async` keyword (#32587)",
+    "author": "iiio2",
+    "committer": "web-flow",
+    "date": "2025-07-11T14:39:34+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/9a96f1d4b1efd05c457b8d06d075fbe4abfdd8ba"
+  },
+  {
+    "sha": "7fe81d4f8ff94c0aa79da58ea8d8a9aba3a6ba60",
+    "message": "test: add more useAsyncData + useFetch tests (#32585)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-07-11T12:06:54+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/7fe81d4f8ff94c0aa79da58ea8d8a9aba3a6ba60"
+  },
+  {
+    "sha": "5d6a8d91a445e6a2463034dad75d68bdf1c38dae",
+    "message": "docs: add section on custom hooks for Nuxt modules (#32586)",
+    "author": "BobbieGoede",
+    "committer": "web-flow",
+    "date": "2025-07-11T11:58:02+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/5d6a8d91a445e6a2463034dad75d68bdf1c38dae"
+  },
+  {
+    "sha": "5abd6bc1adaecf2dcd0a2e10cdaaaafa729cd154",
+    "message": "fix(nuxt): scroll to anchor if present when changing page without saved position (#32376)",
+    "author": "DamianGlowala",
+    "committer": "web-flow",
+    "date": "2025-07-10T13:50:24+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/5abd6bc1adaecf2dcd0a2e10cdaaaafa729cd154"
+  },
+  {
+    "sha": "5146bed75eb1a6617e2fb17ea97b3d121cd94930",
+    "message": "fix(nuxt): ensure `semver.satisfies` returns true for pre-release versions (#32574)",
+    "author": "hacknug",
+    "committer": "web-flow",
+    "date": "2025-07-10T09:09:48+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/5146bed75eb1a6617e2fb17ea97b3d121cd94930"
+  },
+  {
+    "sha": "73a4a481cdca99ec92dac6b504a7241ccfc38b84",
+    "message": "docs: fix key change behavior in `useAsyncData` and `useFetch` migration  (#32560)",
+    "author": "maximepvrt",
+    "committer": "web-flow",
+    "date": "2025-07-08T09:12:11+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/73a4a481cdca99ec92dac6b504a7241ccfc38b84"
+  },
+  {
+    "sha": "45d26c48bfc5b4eee5a341b7d6bb082f6834e919",
+    "message": "test: pass timeZone in to `<NuxtTime>` test (#32558)",
+    "author": "jcppman",
+    "committer": "web-flow",
+    "date": "2025-07-08T08:23:22+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/45d26c48bfc5b4eee5a341b7d6bb082f6834e919"
+  },
+  {
+    "sha": "0344123b3c2c46c6f591c42696eef8ffc6504947",
+    "message": "v4.0.0-rc.0",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-07-07T22:42:15+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/0344123b3c2c46c6f591c42696eef8ffc6504947"
+  },
+  {
+    "sha": "9b8da9d430e4799c3356da43d0da7ae7aaa474e7",
+    "message": "docs: clarify that runtime env variables must start with `NUXT_` (#32223)",
+    "author": "paranoidPhantom",
+    "committer": "web-flow",
+    "date": "2025-07-07T21:48:06+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/9b8da9d430e4799c3356da43d0da7ae7aaa474e7"
+  },
+  {
+    "sha": "8eb92e66aacdf8a036ef037cc199e5892ea1e123",
+    "message": "test: improve page scanning test stability",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-07-07T21:07:25+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/8eb92e66aacdf8a036ef037cc199e5892ea1e123"
+  },
+  {
+    "sha": "478a732a4ed5844c0c97e4fcd61ef6f5eda0f79d",
+    "message": "chore(deps): bump `vite-plugin-checker`",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-07-07T19:36:27+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/478a732a4ed5844c0c97e4fcd61ef6f5eda0f79d"
+  },
+  {
+    "sha": "275f4137cd973b084985b745bfa4017dc8ce939b",
+    "message": "fix(kit): ensure types of module entrypoints are in node project (#32551)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-07-07T19:34:45+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/275f4137cd973b084985b745bfa4017dc8ce939b"
+  },
+  {
+    "sha": "6037b93dc2bf4f8e181a16dcc348b40be73d5505",
+    "message": "fix(vite): ignore when client entry cannot be resolved",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-07-07T15:44:33+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/6037b93dc2bf4f8e181a16dcc348b40be73d5505"
+  },
+  {
+    "sha": "78bfb41b09113893491b43a65df37dd7259e9d9a",
+    "message": "feat(nuxt): export `<NuxtTime>` prop types (#32547)",
+    "author": "hywax",
+    "committer": "web-flow",
+    "date": "2025-07-07T14:50:23+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/78bfb41b09113893491b43a65df37dd7259e9d9a"
+  },
+  {
+    "sha": "f5d5770f6e27801f91430b824fe9edde59bbfa84",
+    "message": "chore(deps): lock file maintenance (main) (#32542)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-07T14:43:28+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/f5d5770f6e27801f91430b824fe9edde59bbfa84"
+  },
+  {
+    "sha": "9851620f292addd801e9eaa103b8f85eeea3890d",
+    "message": "chore(deps): update all non-major dependencies (main) (#32541)",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-07T12:34:40+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/9851620f292addd801e9eaa103b8f85eeea3890d"
+  },
+  {
+    "sha": "a1eaf339a26119cc9a2f216e693e2c52839387db",
+    "message": "fix(nuxt):  wrap only server components with island generic (#32540)",
+    "author": "huang-julien",
+    "committer": "web-flow",
+    "date": "2025-07-07T12:00:02+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/a1eaf339a26119cc9a2f216e693e2c52839387db"
+  },
+  {
+    "sha": "69345c32a5b828c0a5ff141770d6d9d51f30d5b2",
+    "message": "fix(kit): ensure legacy `tsConfig` doesn't exclude too many types (#32528)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-07-02T21:51:53+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/69345c32a5b828c0a5ff141770d6d9d51f30d5b2"
+  },
+  {
+    "sha": "404cf5507d225f0179632ed145053df026086342",
+    "message": "fix(vite): handle resolving string vite input (#32527)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-07-02T16:11:11+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/404cf5507d225f0179632ed145053df026086342"
+  },
+  {
+    "sha": "3e0408bd895ce95409c9f000634fe8a3ccce22cc",
+    "message": "fix(nuxt): expose `loadBuilder` error cause",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-07-02T15:24:39+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/3e0408bd895ce95409c9f000634fe8a3ccce22cc"
+  },
+  {
+    "sha": "201cf1ac5fd2f3293c8e03d917a2fc0f48a3b89e",
+    "message": "test: reenable skipped unit tests",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-07-02T15:22:48+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/201cf1ac5fd2f3293c8e03d917a2fc0f48a3b89e"
+  },
+  {
+    "sha": "6cf4f100a0414e2ece040987db3db8c0665a158e",
+    "message": "fix(nuxt): safe-guard `extraPageMetaExtractionKeys` (#32510)",
+    "author": "s1gr1d",
+    "committer": "web-flow",
+    "date": "2025-07-02T11:38:46+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/6cf4f100a0414e2ece040987db3db8c0665a158e"
+  },
+  {
+    "sha": "980539278b1e478e02048efc1e4ad36c3544bd64",
+    "message": "docs: update fetch types (#32522)",
+    "author": "xjccc",
+    "committer": "web-flow",
+    "date": "2025-07-02T08:37:02+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/980539278b1e478e02048efc1e4ad36c3544bd64"
+  },
+  {
+    "sha": "50f9b5328063d7b6a5143d18ad1fdeefd7d5efc4",
+    "message": "chore(deps): update all non-major dependencies (main) (#32518)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-01T22:03:23+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/50f9b5328063d7b6a5143d18ad1fdeefd7d5efc4"
+  },
+  {
+    "sha": "d2938de6d2925e75097b2b06a79c9f300fd76e4c",
+    "message": "chore(deps): update devdependency @vue/language-core to v3 (main) (#32516)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: Daniel Roe <daniel@roe.dev>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-01T16:35:44+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/d2938de6d2925e75097b2b06a79c9f300fd76e4c"
+  },
+  {
+    "sha": "9014dcf3db4bf74b40b5a7ee61d93825f2d7698a",
+    "message": "chore(deps): update autofix-ci/action digest to 635ffb0 (main) (#32336)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-01T15:27:45+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/9014dcf3db4bf74b40b5a7ee61d93825f2d7698a"
+  },
+  {
+    "sha": "10154b17d1196cac92a8fad9019814725db1ac68",
+    "message": "chore(deps): update all non-major dependencies (main) (#32502)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: Daniel Roe <daniel@roe.dev>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-01T08:18:43+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/10154b17d1196cac92a8fad9019814725db1ac68"
+  },
+  {
+    "sha": "d975ea36d4abb65cc9e0b6b8861764c4200d4336",
+    "message": "chore(deps): update lycheeverse/lychee-action digest to 5c4ee84 (main) (#32501)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-30T14:10:01+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/d975ea36d4abb65cc9e0b6b8861764c4200d4336"
+  },
+  {
+    "sha": "62a545ab10aed7261754595c694059b52cdc96f5",
+    "message": "docs: adjust wording to reduce confusion in lifecycle section (#32503)",
+    "author": "Mini-ghost",
+    "committer": "web-flow",
+    "date": "2025-06-30T13:47:55+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/62a545ab10aed7261754595c694059b52cdc96f5"
+  },
+  {
+    "sha": "758a17733882237dc926fc251614f73a5f742ffd",
+    "message": "fix(nuxt): skip external `<NuxtLink>`'s custom on click handler (#32499)",
+    "author": "DamianGlowala",
+    "committer": "web-flow",
+    "date": "2025-06-29T22:49:13+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/758a17733882237dc926fc251614f73a5f742ffd"
+  },
+  {
+    "sha": "14dd686b8b47beecf024318ae304919cd81ab4ad",
+    "message": "v4.0.0-alpha.4",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-06-27T13:36:30+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/14dd686b8b47beecf024318ae304919cd81ab4ad"
+  },
+  {
+    "sha": "6f32916db97841b42adb30ab10310a2a5e9ada21",
+    "message": "docs: update `.nuxtignore` examples for v4 structure (#32489)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-06-27T13:12:04+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/6f32916db97841b42adb30ab10310a2a5e9ada21"
+  },
+  {
+    "sha": "81b83c29400cb95f9bbb158a3755438d2aeab8a8",
+    "message": "fix(deps): upgrade to rc version of `@nuxt/cli` (#32488)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-06-27T13:04:34+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/81b83c29400cb95f9bbb158a3755438d2aeab8a8"
+  },
+  {
+    "sha": "b517c41995a38cb124c0081b661c7abd1ba84f24",
+    "message": "fix(kit): do not skip layer with defined `srcDir` (#32487)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-06-27T09:17:49+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/b517c41995a38cb124c0081b661c7abd1ba84f24"
+  },
+  {
+    "sha": "b617f15e12669f25b0cef79315186d90f9e7db40",
+    "message": "feat(nuxt): support lazy hydration macros (#31192)",
+    "author": "Mini-ghost",
+    "committer": "web-flow",
+    "date": "2025-06-27T09:08:09+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/b617f15e12669f25b0cef79315186d90f9e7db40"
+  },
+  {
+    "sha": "d680c3f59900374974001a4e2656fd2821414b78",
+    "message": "fix(nuxt): ensure `asyncData` runs if changing key while fetcher is running (#32466)",
+    "author": "OrbisK",
+    "committer": "web-flow",
+    "date": "2025-06-26T16:24:52+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/d680c3f59900374974001a4e2656fd2821414b78"
+  },
+  {
+    "sha": "8b9e1a1ef774dab5a36a94268439079de1a887de",
+    "message": "v4.0.0-alpha.3",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-06-26T16:17:25+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/8b9e1a1ef774dab5a36a94268439079de1a887de"
+  },
+  {
+    "sha": "7bbddea34f65578a5e56eeb95e0d36612f556bcc",
+    "message": "fix(nuxt): append `set-cookie` headers in error handler (#32483)\n\nCo-authored-by: Peter Graugaard <pgn@altinget.dk>",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-06-26T13:53:00+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/7bbddea34f65578a5e56eeb95e0d36612f556bcc"
+  },
+  {
+    "sha": "c032d3534b4edcac4dd53ce49e4cdbf9e993ee96",
+    "message": "fix(nuxt): augment runtime config in server context (#32482)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-06-26T13:43:46+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/c032d3534b4edcac4dd53ce49e4cdbf9e993ee96"
+  },
+  {
+    "sha": "6996303c2a2eea509aa122c461e1d0d312aa9789",
+    "message": "chore: update stackblitz reproduction link",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-06-26T13:26:19+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/6996303c2a2eea509aa122c461e1d0d312aa9789"
+  },
+  {
+    "sha": "67cf2bff8268976e41400182b8ab042e5ea4b3fb",
+    "message": "test: separate nuxt legacy runtime tests (#32481)",
+    "author": "OrbisK",
+    "committer": "web-flow",
+    "date": "2025-06-26T11:10:56+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/67cf2bff8268976e41400182b8ab042e5ea4b3fb"
+  },
+  {
+    "sha": "14f0a876bf31213306b4ebfa2c6501bdd649cd2b",
+    "message": "chore(deps): update vite + vite plugins to v7 (main) (#32470)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: Daniel Roe <daniel@roe.dev>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-25T19:11:24+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/14f0a876bf31213306b4ebfa2c6501bdd649cd2b"
+  },
+  {
+    "sha": "b06e47afaf4ca6db2e35e0b5df49326c20adb883",
+    "message": "feat(kit,nuxt,schema): separate ts projects for node/app/nitro (#30665)\n\nCo-authored-by: Daniel Roe <daniel@roe.dev>",
+    "author": "BobbieGoede",
+    "committer": "web-flow",
+    "date": "2025-06-25T16:43:25+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/b06e47afaf4ca6db2e35e0b5df49326c20adb883"
+  },
+  {
+    "sha": "c858a07831875615658fd550b83c1df824b4478a",
+    "message": "perf(vite): communicate with vite-node via internal socket (#32417)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-06-25T14:42:40+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/c858a07831875615658fd550b83c1df824b4478a"
+  },
+  {
+    "sha": "24e663fac2f5a947ca0bd841ae98adf68603d37c",
+    "message": "test(nuxt): add case for key only changes with `immediate: false` (#32473)",
+    "author": "OrbisK",
+    "committer": "web-flow",
+    "date": "2025-06-25T13:57:15+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/24e663fac2f5a947ca0bd841ae98adf68603d37c"
+  },
+  {
+    "sha": "d9e57c6839beda91d99b78782fb043aef060356e",
+    "message": "refactor(vite): migrate plugins internally to vite environments (#32461)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-06-24T21:06:04+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/d9e57c6839beda91d99b78782fb043aef060356e"
+  },
+  {
+    "sha": "2dafcc72cb81a933e6233894d3141c6a285932e3",
+    "message": "fix(nuxt): use rollup to calculate island component filenames (#32421)",
+    "author": "Ibra-cesar",
+    "committer": "web-flow",
+    "date": "2025-06-24T12:14:30+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/2dafcc72cb81a933e6233894d3141c6a285932e3"
+  },
+  {
+    "sha": "6ff78503e434ea510e4818282b79a271145c1041",
+    "message": "docs: enhance documentation for Nuxt composables (#32218)",
+    "author": "peterbud",
+    "committer": "web-flow",
+    "date": "2025-06-24T09:01:31+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/6ff78503e434ea510e4818282b79a271145c1041"
+  },
+  {
+    "sha": "c5cab40dfd7414e75be5495ae28cb0f7e3b03310",
+    "message": "docs: mention that `<NuxtLink>` encodes query params (#32361)",
+    "author": "lazercaveman",
+    "committer": "web-flow",
+    "date": "2025-06-24T08:57:38+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/c5cab40dfd7414e75be5495ae28cb0f7e3b03310"
+  },
+  {
+    "sha": "6b4ab221f77b11ce60a14fefb3f077cbfcf510f9",
+    "message": "docs: `defineNuxtPlugin` function documentation (#32328)",
+    "author": "vachmara",
+    "committer": "web-flow",
+    "date": "2025-06-24T08:50:01+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/6b4ab221f77b11ce60a14fefb3f077cbfcf510f9"
+  },
+  {
+    "sha": "3bbbaa6140836f33d7dd5a5a84cc6e0306857e68",
+    "message": "docs: update the fetch `clear` function description (#32287)",
+    "author": "xjccc",
+    "committer": "web-flow",
+    "date": "2025-06-24T08:41:11+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/3bbbaa6140836f33d7dd5a5a84cc6e0306857e68"
+  },
+  {
+    "sha": "1cf46736053835f1100efee23d0e980a747065b6",
+    "message": "docs: migrate to `h3js` (#32243)",
+    "author": "iiio2",
+    "committer": "web-flow",
+    "date": "2025-06-24T08:35:06+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/1cf46736053835f1100efee23d0e980a747065b6"
+  },
+  {
+    "sha": "20bc17ffdf93b779e050f53ed86aabb159edb17e",
+    "message": "docs: remove kit playground auto-import note (#32415)",
+    "author": "davidstackio",
+    "committer": "danielroe",
+    "date": "2025-06-24T08:34:19+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/20bc17ffdf93b779e050f53ed86aabb159edb17e"
+  },
+  {
+    "sha": "f99b7b01b40df65701ba123565978edb8d9cbfd3",
+    "message": "fix(nuxt): reload at base URL in `nuxt:chunk-reload-immediate` (#32382)",
+    "author": "DamianGlowala",
+    "committer": "web-flow",
+    "date": "2025-06-23T19:39:00+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/f99b7b01b40df65701ba123565978edb8d9cbfd3"
+  },
+  {
+    "sha": "104ef7fb225eac83e80cf88003278b7d46fd85dd",
+    "message": "docs: clarify where logging tag is displayed (#32440)",
+    "author": "davidstackio",
+    "committer": "danielroe",
+    "date": "2025-06-19T15:32:59+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/104ef7fb225eac83e80cf88003278b7d46fd85dd"
+  },
+  {
+    "sha": "bfdd5392182767922e4bd74426b677165cf3d15b",
+    "message": "chore(deps): update all non-major dependencies (main) (#32449)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: Daniel Roe <daniel@roe.dev>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-23T10:27:24+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/bfdd5392182767922e4bd74426b677165cf3d15b"
+  },
+  {
+    "sha": "5aa4ff8fe1cd5b34964b3e07c56812cbc5f0c18d",
+    "message": "chore(deps): update devdependency svgo to v4 (main) (#32456)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-23T10:23:46+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/5aa4ff8fe1cd5b34964b3e07c56812cbc5f0c18d"
+  },
+  {
+    "sha": "1daadfa76eb305d328728fb11130c5b495967435",
+    "message": "perf(nuxt): decrease if checks when prerendering (#32455)",
+    "author": "djixadin",
+    "committer": "web-flow",
+    "date": "2025-06-23T09:22:00+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/1daadfa76eb305d328728fb11130c5b495967435"
+  },
+  {
+    "sha": "3b5da6aff1483c7b683dd3415ed9747b57ac181e",
+    "message": "chore(deps): update vitest to v3.2.4 (main) (#32450)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-23T09:11:19+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/3b5da6aff1483c7b683dd3415ed9747b57ac181e"
+  },
+  {
+    "sha": "a7d21ece19e69703aac5fbb1f7bf53f0dfc5751f",
+    "message": "fix(ui-templates): add aria tag on Nuxt logo (#32429)\n\nCo-authored-by: aussieboi <aussieboi@yuki.local>",
+    "author": "aussieboi",
+    "committer": "web-flow",
+    "date": "2025-06-18T16:19:03+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/a7d21ece19e69703aac5fbb1f7bf53f0dfc5751f"
+  },
+  {
+    "sha": "d8994ceb3e16954cc2a2b16e778cccbaa9ab4cd8",
+    "message": "fix(nuxt): lazily access runtimeConfig (#32428)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-06-18T16:13:07+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/d8994ceb3e16954cc2a2b16e778cccbaa9ab4cd8"
+  },
+  {
+    "sha": "77d6edc73a92f120194e24d15df2719bd08ec17c",
+    "message": "docs: mention `bun.lock` for lockfile (#32427)",
+    "author": "iiio2",
+    "committer": "web-flow",
+    "date": "2025-06-18T14:21:34+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/77d6edc73a92f120194e24d15df2719bd08ec17c"
+  },
+  {
+    "sha": "7aeb416e147ed8eacb184928406dc20e383accc7",
+    "message": "docs: capitalise title (#32426)",
+    "author": "iiio2",
+    "committer": "web-flow",
+    "date": "2025-06-18T14:07:08+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/7aeb416e147ed8eacb184928406dc20e383accc7"
+  },
+  {
+    "sha": "b62ede4dd60530a1d8a1a95c13c8dae9fc1097e1",
+    "message": "fix(nuxt): normalize segment catchall pattern before checking for parent (#32413)",
+    "author": "Eazash",
+    "committer": "web-flow",
+    "date": "2025-06-17T07:59:31+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/b62ede4dd60530a1d8a1a95c13c8dae9fc1097e1"
+  },
+  {
+    "sha": "43ac8ef0113461216782447f0be690a9acc2c588",
+    "message": "chore: allow setting TAG on commandline",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-06-12T09:23:18+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/43ac8ef0113461216782447f0be690a9acc2c588"
+  },
+  {
+    "sha": "07e9bcec2338eb0c2e3e6c2b91a1cdff6c4b45d0",
+    "message": "chore(deps): update all non-major dependencies (main) (#32405)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-16T18:51:03+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/07e9bcec2338eb0c2e3e6c2b91a1cdff6c4b45d0"
+  },
+  {
+    "sha": "63b75c0546b1b8b7633d8c506d8d0cb18cfcbbc6",
+    "message": "chore(deps): update devdependency happy-dom to v18 (main) (#32403)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-16T13:43:36+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/63b75c0546b1b8b7633d8c506d8d0cb18cfcbbc6"
+  },
+  {
+    "sha": "b426eb9173b5a68bddc9b60877aaca3e56ff73df",
+    "message": "chore(deps): update lycheeverse/lychee-action digest to 74c50ae (main) (#32399)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-16T10:20:53+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/b426eb9173b5a68bddc9b60877aaca3e56ff73df"
+  },
+  {
+    "sha": "f1ea9380beaa14c7fc12023a924bea7298039153",
+    "message": "chore(deps): update all non-major dependencies (main) (#32400)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: autofix-ci[bot] <114827586+autofix-ci[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-16T10:20:39+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/f1ea9380beaa14c7fc12023a924bea7298039153"
+  },
+  {
+    "sha": "215fdbd6559d63d26c5a957c1bfe0a5aaffa449e",
+    "message": "chore: remove space in URL in comment (#32394)",
+    "author": "iiio2",
+    "committer": "web-flow",
+    "date": "2025-06-14T19:15:47+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/215fdbd6559d63d26c5a957c1bfe0a5aaffa449e"
+  },
+  {
+    "sha": "cd0028c93f59846a1257d617ad81230da2b8ab3f",
+    "message": "feat(nuxt): add `onWatcherCleanup` to imports presets (#32396)",
+    "author": "igorexa34314",
+    "committer": "web-flow",
+    "date": "2025-06-14T19:14:54+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/cd0028c93f59846a1257d617ad81230da2b8ab3f"
+  },
+  {
+    "sha": "828e0e56a9ff7bf33574d89a3fffd2202246d509",
+    "message": "fix(nuxt): set `output.generatedCode.symbols` for nitro build (#32358)",
+    "author": "sapphi-red",
+    "committer": "web-flow",
+    "date": "2025-06-14T19:14:23+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/828e0e56a9ff7bf33574d89a3fffd2202246d509"
+  },
+  {
+    "sha": "5b7cbcb66346697d2b59be242ce36edb919ff45a",
+    "message": "fix(nuxt): handle pure hash link clicks with `navigateTo` (#32393)",
+    "author": "DamianGlowala",
+    "committer": "web-flow",
+    "date": "2025-06-14T13:06:21+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/5b7cbcb66346697d2b59be242ce36edb919ff45a"
+  },
+  {
+    "sha": "9c7398ba1a8bbc2a01e64fbbc9621cc14328b4a2",
+    "message": "chore: rename deprecated vitest `workspace` to `projects` (#32388)",
+    "author": "OrbisK",
+    "committer": "web-flow",
+    "date": "2025-06-13T15:03:48+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/9c7398ba1a8bbc2a01e64fbbc9621cc14328b4a2"
+  },
+  {
+    "sha": "4b56bb92b9242df959f091e1d2be72cd492f30ca",
+    "message": "v4.0.0-alpha.2",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-06-12T09:16:55+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/4b56bb92b9242df959f091e1d2be72cd492f30ca"
+  },
+  {
+    "sha": "017d1bed05b83e889d51c27d251a69c326ca7beb",
+    "message": "fix(nuxt): align scroll behavior with page transition completion (#32239)",
+    "author": "Mini-ghost",
+    "committer": "web-flow",
+    "date": "2025-06-10T17:17:29+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/017d1bed05b83e889d51c27d251a69c326ca7beb"
+  },
+  {
+    "sha": "349f75447f2303f5f5c4271f33ff2274a426ceab",
+    "message": "chore(schema): remove duplicated documentation",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-06-10T15:23:03+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/349f75447f2303f5f5c4271f33ff2274a426ceab"
+  },
+  {
+    "sha": "51ecdb06c5a7792fbc40c9ddfbe8f4b639e7e508",
+    "message": "fix(schema)!: remove top level generate option (#32355)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-06-10T17:12:10+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/51ecdb06c5a7792fbc40c9ddfbe8f4b639e7e508"
+  },
+  {
+    "sha": "eeab543b2421ed24d2422c13c10eb143156c20bb",
+    "message": "chore: migrate playground + test fixtures to new directory format (#32357)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-06-10T17:11:34+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/eeab543b2421ed24d2422c13c10eb143156c20bb"
+  },
+  {
+    "sha": "580e95d186c1eb664af517c2de51f740fa4e29ae",
+    "message": "chore(deps): update all non-major dependencies (main) (#32350)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-10T15:31:56+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/580e95d186c1eb664af517c2de51f740fa4e29ae"
+  },
+  {
+    "sha": "294f95a65a7dd5c221e73c8e7417aae713fcf00c",
+    "message": "ci: set correct base branch label (#32325)",
+    "author": "DamianGlowala",
+    "committer": "web-flow",
+    "date": "2025-06-10T12:48:45+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/294f95a65a7dd5c221e73c8e7417aae713fcf00c"
+  },
+  {
+    "sha": "0f7d87781199457b73c5f16a147cb7f553679770",
+    "message": "fix(kit): do not double-urlify file urls when resolving schema (#32354)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-06-10T12:45:46+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/0f7d87781199457b73c5f16a147cb7f553679770"
+  },
+  {
+    "sha": "1927782f1af15e880ddb62847f070462bdc5ed78",
+    "message": "feat(kit): support single import in `addServerImports` (#32289)",
+    "author": "BobbieGoede",
+    "committer": "web-flow",
+    "date": "2025-06-10T12:29:51+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/1927782f1af15e880ddb62847f070462bdc5ed78"
+  },
+  {
+    "sha": "a14e790df298240a0bf8b4f3abb83fe33d987247",
+    "message": "chore(deps): update vitest to v3.2.3 (main) (#32351)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-10T09:32:58+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/a14e790df298240a0bf8b4f3abb83fe33d987247"
+  },
+  {
+    "sha": "c246d9baf04c137a3d657a1080b8e423a4afb467",
+    "message": "docs: update v4 docs with new folder structure (#32348)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-06-10T09:23:39+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/c246d9baf04c137a3d657a1080b8e423a4afb467"
+  },
+  {
+    "sha": "cf9f91e3f1d15421ae149a7dd51b2636c49e3393",
+    "message": "docs: improve useCookie example",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-06-09T10:29:10+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/cf9f91e3f1d15421ae149a7dd51b2636c49e3393"
+  },
+  {
+    "sha": "483c05c9d63f5b2735f8d9215d599926c01fba92",
+    "message": "chore: update copilot instructions",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-06-09T10:07:26+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/483c05c9d63f5b2735f8d9215d599926c01fba92"
+  },
+  {
+    "sha": "d5350c563da95d1c3f60d06cd219b927d9d3be33",
+    "message": "chore(deps): update all non-major dependencies (main) (#32337)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-09T10:42:44+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/d5350c563da95d1c3f60d06cd219b927d9d3be33"
+  },
+  {
+    "sha": "156a80baf92733b028399edfa8aafbe295504e18",
+    "message": "fix(nuxt): respect `inheritAttrs: false` in `createClientOnly` fn (#32323)",
+    "author": "DamianGlowala",
+    "committer": "web-flow",
+    "date": "2025-06-06T16:19:47+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/156a80baf92733b028399edfa8aafbe295504e18"
+  },
+  {
+    "sha": "f08a54874a7960a426f14096e81e8fa4ec48b607",
+    "message": "chore(deps): update vitest to v3.2.2 (main) (#32319)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-06T15:00:36+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/f08a54874a7960a426f14096e81e8fa4ec48b607"
+  },
+  {
+    "sha": "d0a61fc69061690ffda41d9dfe321e400da9da80",
+    "message": "fix(nuxt): allow camelCase for lazy hydration attributes (#32297)",
+    "author": "huang-julien",
+    "committer": "web-flow",
+    "date": "2025-06-06T04:42:40+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/d0a61fc69061690ffda41d9dfe321e400da9da80"
+  },
+  {
+    "sha": "23a8dd18c5980574c32f4fdfc0b7a4b8ad883a6f",
+    "message": "fix(nuxt): update component loader regexp for minified code (#32298)",
+    "author": "huang-julien",
+    "committer": "web-flow",
+    "date": "2025-06-06T04:42:28+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/23a8dd18c5980574c32f4fdfc0b7a4b8ad883a6f"
+  },
+  {
+    "sha": "42114f44a60ae326b58c05afe92ad535227d8f37",
+    "message": "chore(deps): update dependency webpack to v5.99.9 (main) (#32279)",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-03T17:36:50+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/42114f44a60ae326b58c05afe92ad535227d8f37"
+  },
+  {
+    "sha": "8404fc9ee6583d1eee636e99422bcf25b796230d",
+    "message": "fix(webpack): use plugin for rollup-compatible dynamic imports (#32281)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-06-03T16:20:45+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/8404fc9ee6583d1eee636e99422bcf25b796230d"
+  },
+  {
+    "sha": "b40a7d5ed9a24719ada837e87e0bc6102a93dafe",
+    "message": "fix(vite): use arrow functions in dynamic imports (#32285)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-06-03T16:20:23+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/b40a7d5ed9a24719ada837e87e0bc6102a93dafe"
+  },
+  {
+    "sha": "62afcd5fe9566efa0240c6d03ff0b3e9eff381e0",
+    "message": "fix(webpack): update dynamic require pattern (#32278)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-06-03T10:27:00+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/62afcd5fe9566efa0240c6d03ff0b3e9eff381e0"
+  },
+  {
+    "sha": "ad97b20cc7b084983d70e3a7963f1ba549289f83",
+    "message": "docs: update upgrade guide + roadmap",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-06-03T09:55:46+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/ad97b20cc7b084983d70e3a7963f1ba549289f83"
+  },
+  {
+    "sha": "e22315971649bbb017bb51e313dcbb4d4e688850",
+    "message": "build(nuxt): ensure cache is typed",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-06-03T08:41:12+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/e22315971649bbb017bb51e313dcbb4d4e688850"
+  },
+  {
+    "sha": "73f36e8b9b1f2703f869b6a339e4a9a209c6cde1",
+    "message": "chore(deps): update devdependency happy-dom to v17.6.1 (main) (#32274)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-03T08:46:28+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/73f36e8b9b1f2703f869b6a339e4a9a209c6cde1"
+  },
+  {
+    "sha": "e379ac3e8dd3b37ca26a01d0dc0ffcbc46ece1aa",
+    "message": "v4.0.0-alpha.1",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-06-02T19:38:31+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/e379ac3e8dd3b37ca26a01d0dc0ffcbc46ece1aa"
+  },
+  {
+    "sha": "85be4bd33adee4b2bf01bf1b8aed5312a209ff47",
+    "message": "chore(deps): lock file maintenance (main) (#32259)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: Daniel Roe <daniel@roe.dev>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-02T19:45:19+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/85be4bd33adee4b2bf01bf1b8aed5312a209ff47"
+  },
+  {
+    "sha": "aaa7545b6cc814d8a6b2cb026226c0b026188bc6",
+    "message": "refactor(nuxt,schema): use oxc for `onPrehydrate` transform (#32045)",
+    "author": "TheAlexLichter",
+    "committer": "web-flow",
+    "date": "2025-06-02T17:33:57+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/aaa7545b6cc814d8a6b2cb026226c0b026188bc6"
+  },
+  {
+    "sha": "57addf4428a665b24ff1d2d982c657a0b6dad733",
+    "message": "fix(nuxt): use single `asyncData` watcher (#32247)",
+    "author": "huang-julien",
+    "committer": "web-flow",
+    "date": "2025-06-02T17:32:01+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/57addf4428a665b24ff1d2d982c657a0b6dad733"
+  },
+  {
+    "sha": "f966a950e99488e1839bb607d8a3b1e802470a2f",
+    "message": "fix(nuxt)!: remove public and assets aliases (#32119)",
+    "author": "OrbisK",
+    "committer": "web-flow",
+    "date": "2025-06-02T17:08:35+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/f966a950e99488e1839bb607d8a3b1e802470a2f"
+  },
+  {
+    "sha": "4aa14396d5a7d3d82dacb34674f126518ede1960",
+    "message": "refactor(nuxt): migrate to `oxc-walker` (#32250)\n\nCo-authored-by: Daniel Roe <daniel@roe.dev>",
+    "author": "cernymatej",
+    "committer": "web-flow",
+    "date": "2025-06-02T16:35:55+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/4aa14396d5a7d3d82dacb34674f126518ede1960"
+  },
+  {
+    "sha": "8f8db534a9ed231c38ed90b26b3203a4261aaf5f",
+    "message": "chore: apply lint fixes\n\nCo-authored-by: Alexander Lichter <github@lichter.io>",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-06-02T14:35:17+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/8f8db534a9ed231c38ed90b26b3203a4261aaf5f"
+  },
+  {
+    "sha": "455c49faf844c88e1157bfafb010411542b4b4a0",
+    "message": "chore(deps): update pnpm to v10.11.1 (main) (#32271)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-02T15:06:55+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/455c49faf844c88e1157bfafb010411542b4b4a0"
+  },
+  {
+    "sha": "fe3ef77e6e029bda46193295897e362daac382cf",
+    "message": "chore(deps): update vitest to v3.2.0 (main) (#32268)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-02T14:10:13+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/fe3ef77e6e029bda46193295897e362daac382cf"
+  },
+  {
+    "sha": "acda569209ddf71bd0a74fefccdd21d03a424859",
+    "message": "docs: fix wrong `alert` with `warning` in `/guide/pages` (#32270)",
+    "author": "HugoRCD",
+    "committer": "web-flow",
+    "date": "2025-06-02T13:41:30+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/acda569209ddf71bd0a74fefccdd21d03a424859"
+  },
+  {
+    "sha": "095f5716f2cfa04d7ecea75a875c6b58081dae8c",
+    "message": "test: ensure builder tests run sequentially",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-06-02T13:10:17+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/095f5716f2cfa04d7ecea75a875c6b58081dae8c"
+  },
+  {
+    "sha": "7e4eac65517034c91d0d828d6dd834c6520d42ab",
+    "message": "fix(nuxt): force asyncData `errorValue`/`value` to be undefined",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-06-02T13:05:30+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/7e4eac65517034c91d0d828d6dd834c6520d42ab"
+  },
+  {
+    "sha": "a3698c08b77a14166063690083797794ad05bbf7",
+    "message": "fix(nuxt): scan nitro handlers before writing types",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-06-02T12:52:55+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/a3698c08b77a14166063690083797794ad05bbf7"
+  },
+  {
+    "sha": "f7aadd578440532924e44b0aa96b26685bf9e4c1",
+    "message": "fix(nuxt): return non-existent route component in RouteProvider (#32266)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-06-02T10:33:55+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/f7aadd578440532924e44b0aa96b26685bf9e4c1"
+  },
+  {
+    "sha": "f910b3cc0c9f815bc5b4c13f7f6a19445d02d1c5",
+    "message": "fix(nuxt)!: don't rerun asyncdata w/ existing data in `useAsyncData` (#32170)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-06-02T09:07:26+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/f910b3cc0c9f815bc5b4c13f7f6a19445d02d1c5"
+  },
+  {
+    "sha": "421515918456a0345edfc4f65462a9b18e9341fe",
+    "message": "feat(nuxt): add integration with chrome devtools workspaces (#32084)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-06-02T08:24:04+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/421515918456a0345edfc4f65462a9b18e9341fe"
+  },
+  {
+    "sha": "5147dff3ea68541cb2ccfcdf2d8726e810d1a216",
+    "message": "chore(deps): update devdependency @nuxt/scripts to v0.11.8 (main) (#32265)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-02T08:21:50+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/5147dff3ea68541cb2ccfcdf2d8726e810d1a216"
+  },
+  {
+    "sha": "b4269eb0d8eafa7f9aa89dff151f0d552a5331a2",
+    "message": "fix(nuxt): make patterns relative to `srcDir` in `buildCache` (#32260)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-06-02T06:07:48+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/b4269eb0d8eafa7f9aa89dff151f0d552a5331a2"
+  },
+  {
+    "sha": "8366ae1da3979b6be10addd0b2f935562e1dc4df",
+    "message": "chore(deps): update all non-major dependencies (main) (#32258)",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-02T06:00:05+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/8366ae1da3979b6be10addd0b2f935562e1dc4df"
+  },
+  {
+    "sha": "e26059c2d1532ce96084f66616aac7d6d95e1aba",
+    "message": "fix(kit,nuxt,schema,vite)!: remove support for some deprecated options (#32257)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-06-02T00:13:13+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/e26059c2d1532ce96084f66616aac7d6d95e1aba"
+  },
+  {
+    "sha": "17ce1c299b4f940b473f6f914b701c628855b33f",
+    "message": "fix(nuxt): access `asyncData` state from nuxt app instance (#32232)",
+    "author": "mxmxmmgg",
+    "committer": "web-flow",
+    "date": "2025-06-01T23:54:36+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/17ce1c299b4f940b473f6f914b701c628855b33f"
+  },
+  {
+    "sha": "3c5e043054990a5ce2b467362a292a3766e89f83",
+    "message": "fix(nuxt,schema)!: remove support for `compatibilityVersion: 3` (#32255)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-06-01T22:30:45+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/3c5e043054990a5ce2b467362a292a3766e89f83"
+  },
+  {
+    "sha": "8ec609caa8dc7b1b4a467c4da51e1cdb95e5808d",
+    "message": "refactor(schema)!: remove config.schema.json export + defaults (#32254)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-06-01T21:46:27+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/8ec609caa8dc7b1b4a467c4da51e1cdb95e5808d"
+  },
+  {
+    "sha": "7beaa672bab49faa7fc4d2ce85b23a8b52cda802",
+    "message": "refactor: downgrade to nitro v2 (#32252)",
+    "author": "danielroe",
+    "committer": "web-flow",
+    "date": "2025-05-31T22:04:15+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/7beaa672bab49faa7fc4d2ce85b23a8b52cda802"
+  },
+  {
+    "sha": "bec85dfcd099e553b066976573ca59c2d9b67e78",
+    "message": "docs: improve wording for `deep` option",
+    "author": "danielroe",
+    "committer": "danielroe",
+    "date": "2025-05-30T19:04:57+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/bec85dfcd099e553b066976573ca59c2d9b67e78"
+  },
+  {
+    "sha": "ca2dff25912f77ae47002d302f0bd7ae1553ec11",
+    "message": "chore(deps): update all non-major dependencies (main) (#32146)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>\nCo-authored-by: Daniel Roe <daniel@roe.dev>",
+    "author": "renovate[bot]",
+    "committer": "web-flow",
+    "date": "2025-05-31T07:38:18+00:00",
+    "url": "https://github.com/nuxt/nuxt/commit/ca2dff25912f77ae47002d302f0bd7ae1553ec11"
+  }
+]

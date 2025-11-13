@@ -1,0 +1,11 @@
+{
+  "full_name": "openai/whisper",
+  "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
+  "language": "Python",
+  "created_at": "2022-09-16T20:02:54+00:00",
+  "updated_at": "2025-10-23T01:33:05+00:00",
+  "stargazers": 89818,
+  "forks": 11222,
+  "url": "https://github.com/openai/whisper",
+  "organization": "openai"
+}

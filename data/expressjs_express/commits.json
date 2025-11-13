@@ -1,0 +1,4002 @@
+[
+  {
+    "sha": "64e7373d6976dd3ec32a92dbc31ff19700fe152a",
+    "message": "ci: add node.js 25 to test matrix (#6843)",
+    "author": "Phillip9587",
+    "committer": "web-flow",
+    "date": "2025-10-16T11:51:39+00:00",
+    "url": "https://github.com/expressjs/express/commit/64e7373d6976dd3ec32a92dbc31ff19700fe152a"
+  },
+  {
+    "sha": "e4fb370ad8c2965783b997ac8bfcfad63648453c",
+    "message": "build(deps): bump actions/download-artifact from 4.3.0 to 5.0.0 (#6793)\n\nBumps [actions/download-artifact](https://github.com/actions/download-artifact) from 4.3.0 to 5.0.0.\n- [Release notes](https://github.com/actions/download-artifact/releases)\n- [Commits](https://github.com/actions/download-artifact/compare/d3f86a106a0bac45b974a628896c90dbdf5c8093...634f93cb2916e3fdff6788551b99b062d0335ce0)\n\n---\nupdated-dependencies:\n- dependency-name: actions/download-artifact\n  dependency-version: 5.0.0\n  dependency-type: direct:production\n  update-type: version-update:semver-major\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-03T12:44:02+00:00",
+    "url": "https://github.com/expressjs/express/commit/e4fb370ad8c2965783b997ac8bfcfad63648453c"
+  },
+  {
+    "sha": "60d4c16cc992c80dc27763efa5362723b39ae00f",
+    "message": "build(deps): bump actions/setup-node from 4.4.0 to 5.0.0 (#6794)\n\nBumps [actions/setup-node](https://github.com/actions/setup-node) from 4.4.0 to 5.0.0.\n- [Release notes](https://github.com/actions/setup-node/releases)\n- [Commits](https://github.com/actions/setup-node/compare/49933ea5288caeca8642d1e84afbd3f7d6820020...a0853c24544627f65ddf259abe73b1d18a591444)\n\n---\nupdated-dependencies:\n- dependency-name: actions/setup-node\n  dependency-version: 5.0.0\n  dependency-type: direct:production\n  update-type: version-update:semver-major\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-03T12:43:54+00:00",
+    "url": "https://github.com/expressjs/express/commit/60d4c16cc992c80dc27763efa5362723b39ae00f"
+  },
+  {
+    "sha": "9e6760e186286f737b7211b46e705344b3ad5804",
+    "message": "build(deps): bump ossf/scorecard-action from 2.4.2 to 2.4.3 (#6795)\n\nBumps [ossf/scorecard-action](https://github.com/ossf/scorecard-action) from 2.4.2 to 2.4.3.\n- [Release notes](https://github.com/ossf/scorecard-action/releases)\n- [Changelog](https://github.com/ossf/scorecard-action/blob/main/RELEASE.md)\n- [Commits](https://github.com/ossf/scorecard-action/compare/05b42c624433fc40578a4040d5cf5e36ddca8cde...4eaacf0543bb3f2c246792bd56e8cdeffafb205a)\n\n---\nupdated-dependencies:\n- dependency-name: ossf/scorecard-action\n  dependency-version: 2.4.3\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-03T12:43:45+00:00",
+    "url": "https://github.com/expressjs/express/commit/9e6760e186286f737b7211b46e705344b3ad5804"
+  },
+  {
+    "sha": "ffa89f2ccfe45f7203aa52e9c5ee67ebd6d3a84e",
+    "message": "build(deps): bump github/codeql-action from 3.29.7 to 3.30.5 (#6796)\n\nBumps [github/codeql-action](https://github.com/github/codeql-action) from 3.29.7 to 3.30.5.\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/51f77329afa6477de8c49fc9c7046c15b9a4e79d...3599b3baa15b485a2e49ef411a7a4bb2452e7f93)\n\n---\nupdated-dependencies:\n- dependency-name: github/codeql-action\n  dependency-version: 3.30.5\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-03T12:40:08+00:00",
+    "url": "https://github.com/expressjs/express/commit/ffa89f2ccfe45f7203aa52e9c5ee67ebd6d3a84e"
+  },
+  {
+    "sha": "b9b9f52b2f7c7642b2325320edf633ec44d189a1",
+    "message": "build(deps): bump actions/checkout from 4.2.2 to 5.0.0 (#6797)\n\nBumps [actions/checkout](https://github.com/actions/checkout) from 4.2.2 to 5.0.0.\n- [Release notes](https://github.com/actions/checkout/releases)\n- [Changelog](https://github.com/actions/checkout/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/actions/checkout/compare/11bd71901bbe5b1630ceea73d27597364c9af683...08c6903cd8c0fde910a37f88322edcfb5dd907a8)\n\n---\nupdated-dependencies:\n- dependency-name: actions/checkout\n  dependency-version: 5.0.0\n  dependency-type: direct:production\n  update-type: version-update:semver-major\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-10-03T12:34:25+00:00",
+    "url": "https://github.com/expressjs/express/commit/b9b9f52b2f7c7642b2325320edf633ec44d189a1"
+  },
+  {
+    "sha": "9a7afb2886247603ebd69a1c8ee5d2f29542a6c0",
+    "message": "chore: remove history.md from being packaged on publish (#6780)",
+    "author": "sheplu",
+    "committer": "web-flow",
+    "date": "2025-09-25T05:20:45+00:00",
+    "url": "https://github.com/expressjs/express/commit/9a7afb2886247603ebd69a1c8ee5d2f29542a6c0"
+  },
+  {
+    "sha": "2eb42059f33d9be6ead3bb813d05aa975283d592",
+    "message": "build(deps): bump github/codeql-action from 3.29.2 to 3.29.5 (#6675)\n\nBumps [github/codeql-action](https://github.com/github/codeql-action) from 3.29.2 to 3.29.5.\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/181d5eefc20863364f96762470ba6f862bdef56b...51f77329afa6477de8c49fc9c7046c15b9a4e79d)\n\n---\nupdated-dependencies:\n- dependency-name: github/codeql-action\n  dependency-version: 3.29.5\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>\n\nCo-authored-by: bjohansebas <103585995+bjohansebas@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-09-14T14:39:32+00:00",
+    "url": "https://github.com/expressjs/express/commit/2eb42059f33d9be6ead3bb813d05aa975283d592"
+  },
+  {
+    "sha": "aa907945cd1727483a888a0a6481f9f4861593f8",
+    "message": "doc: update express app example (#6718)",
+    "author": "shivarm",
+    "committer": "web-flow",
+    "date": "2025-08-22T07:12:09+00:00",
+    "url": "https://github.com/expressjs/express/commit/aa907945cd1727483a888a0a6481f9f4861593f8"
+  },
+  {
+    "sha": "89f198c6a50ab0cb65b741767791dd1b647e3b2c",
+    "message": "lib: use req.socket over deprecated req.connection (#6705)\n\nSigned-off-by: Sebastian Beltran <bjohansebas@gmail.com>",
+    "author": "bjohansebas",
+    "committer": "web-flow",
+    "date": "2025-08-21T15:05:29+00:00",
+    "url": "https://github.com/expressjs/express/commit/89f198c6a50ab0cb65b741767791dd1b647e3b2c"
+  },
+  {
+    "sha": "d9a62f983390da932c4f2e21e67a55fa33c164f4",
+    "message": "chore: update git rules to ignore `yarn.lock` file (#6588)\n\nCo-authored-by: Ulises Gascón <ulisesgascongonzalez@gmail.com>",
+    "author": "shivarm",
+    "committer": "web-flow",
+    "date": "2025-08-20T13:18:36+00:00",
+    "url": "https://github.com/expressjs/express/commit/d9a62f983390da932c4f2e21e67a55fa33c164f4"
+  },
+  {
+    "sha": "8f21493cc57dc32fe059d47abb4210d5b383cc31",
+    "message": "lint: add --fix flag to automatic fix linting issue (#6644)\n\n* lint: add --fix flag to automatic fix linting issue\n\n* add dedicated lint script",
+    "author": "shivarm",
+    "committer": "web-flow",
+    "date": "2025-08-12T22:58:13+00:00",
+    "url": "https://github.com/expressjs/express/commit/8f21493cc57dc32fe059d47abb4210d5b383cc31"
+  },
+  {
+    "sha": "6616e39d4dbce495c83bc71501b627f454d1858f",
+    "message": "build(deps-dev): bump cookie-session from 2.1.0 to 2.1.1 (#6678)\n\nBumps [cookie-session](https://github.com/expressjs/cookie-session) from 2.1.0 to 2.1.1.\n- [Release notes](https://github.com/expressjs/cookie-session/releases)\n- [Changelog](https://github.com/expressjs/cookie-session/blob/master/HISTORY.md)\n- [Commits](https://github.com/expressjs/cookie-session/compare/v2.1.0...v2.1.1)\n\n---\nupdated-dependencies:\n- dependency-name: cookie-session\n  dependency-version: 2.1.1\n  dependency-type: direct:development\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-06T01:24:48+00:00",
+    "url": "https://github.com/expressjs/express/commit/6616e39d4dbce495c83bc71501b627f454d1858f"
+  },
+  {
+    "sha": "ed64290e4a8a546be7b3fbe39edd4c3c03e46384",
+    "message": "build(deps-dev): bump morgan from 1.10.0 to 1.10.1 (#6679)\n\nBumps [morgan](https://github.com/expressjs/morgan) from 1.10.0 to 1.10.1.\n- [Release notes](https://github.com/expressjs/morgan/releases)\n- [Changelog](https://github.com/expressjs/morgan/blob/master/HISTORY.md)\n- [Commits](https://github.com/expressjs/morgan/compare/1.10.0...1.10.1)\n\n---\nupdated-dependencies:\n- dependency-name: morgan\n  dependency-version: 1.10.1\n  dependency-type: direct:development\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-08-06T01:24:22+00:00",
+    "url": "https://github.com/expressjs/express/commit/ed64290e4a8a546be7b3fbe39edd4c3c03e46384"
+  },
+  {
+    "sha": "b52ff7ca60103673367b2e04c3b48cfd09751388",
+    "message": "update contributing and COC links (#6601)",
+    "author": "ShubhamOulkar",
+    "committer": "web-flow",
+    "date": "2025-07-30T13:41:53+00:00",
+    "url": "https://github.com/expressjs/express/commit/b52ff7ca60103673367b2e04c3b48cfd09751388"
+  },
+  {
+    "sha": "9420cd3f9b5ee9ff5956db1173aff87eb7aa0316",
+    "message": "doc: fix the Contributing.md link (#6653)",
+    "author": "jonchurch",
+    "committer": "web-flow",
+    "date": "2025-07-21T23:14:33+00:00",
+    "url": "https://github.com/expressjs/express/commit/9420cd3f9b5ee9ff5956db1173aff87eb7aa0316"
+  },
+  {
+    "sha": "ef5f2e13ef64a1575ce8c2d77b180d593644ccfa",
+    "message": "ci: run CI when the markdown changes (#6632)",
+    "author": "bjohansebas",
+    "committer": "web-flow",
+    "date": "2025-07-16T02:27:50+00:00",
+    "url": "https://github.com/expressjs/express/commit/ef5f2e13ef64a1575ce8c2d77b180d593644ccfa"
+  },
+  {
+    "sha": "c5b8d55a6a941fb5f8c783f7734a32f40142c4d9",
+    "message": "feat: add deprecation warnings for redirect arguments undefined (#6405)",
+    "author": "bjohansebas",
+    "committer": "web-flow",
+    "date": "2025-07-15T03:18:10+00:00",
+    "url": "https://github.com/expressjs/express/commit/c5b8d55a6a941fb5f8c783f7734a32f40142c4d9"
+  },
+  {
+    "sha": "7a9311216adf81c49812eb8e645c4a3774424189",
+    "message": "build(deps): bump github/codeql-action from 3.28.18 to 3.29.2 (#6618)\n\nBumps [github/codeql-action](https://github.com/github/codeql-action) from 3.28.18 to 3.29.2.\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/ff0a06e83cb2de871e5a09832bc6a81e7276941f...181d5eefc20863364f96762470ba6f862bdef56b)\n\n---\nupdated-dependencies:\n- dependency-name: github/codeql-action\n  dependency-version: 3.29.2\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-07-09T08:27:41+00:00",
+    "url": "https://github.com/expressjs/express/commit/7a9311216adf81c49812eb8e645c4a3774424189"
+  },
+  {
+    "sha": "b0ed15b4525cd68d4a94d1a71d1a34da6f2961d3",
+    "message": "chore: fix typo (#6609)\n\nSigned-off-by: mountdisk <mountdisk@icloud.com.>",
+    "author": "mountdisk",
+    "committer": "web-flow",
+    "date": "2025-07-04T14:47:31+00:00",
+    "url": "https://github.com/expressjs/express/commit/b0ed15b4525cd68d4a94d1a71d1a34da6f2961d3"
+  },
+  {
+    "sha": "3910323d09809f3b553af47ffd7b568d8dfd9fd6",
+    "message": "chore: use node protocol for node builtin module (#6520)\n\nCo-authored-by: Sebastian Beltran <bjohansebas@gmail.com>",
+    "author": "shivarm",
+    "committer": "web-flow",
+    "date": "2025-07-03T02:33:10+00:00",
+    "url": "https://github.com/expressjs/express/commit/3910323d09809f3b553af47ffd7b568d8dfd9fd6"
+  },
+  {
+    "sha": "98c85eb0dd64f23940f1ac5b43d74d0eac659248",
+    "message": "chore: enforce explicit Buffer import and add lint rule (#6525)\n\nSigned-off-by: Shivam Sharma <meshivam81@gmail.com>",
+    "author": "shivarm",
+    "committer": "web-flow",
+    "date": "2025-06-28T01:10:36+00:00",
+    "url": "https://github.com/expressjs/express/commit/98c85eb0dd64f23940f1ac5b43d74d0eac659248"
+  },
+  {
+    "sha": "a039e4917501f20fb8db7ac342afa1742786832e",
+    "message": "build(deps): bump ossf/scorecard-action from 2.4.1 to 2.4.2 (#6548)\n\nBumps [ossf/scorecard-action](https://github.com/ossf/scorecard-action) from 2.4.1 to 2.4.2.\n- [Release notes](https://github.com/ossf/scorecard-action/releases)\n- [Changelog](https://github.com/ossf/scorecard-action/blob/main/RELEASE.md)\n- [Commits](https://github.com/ossf/scorecard-action/compare/f49aabe0b5af0936a0987cfb85d86b75731b0186...05b42c624433fc40578a4040d5cf5e36ddca8cde)\n\n---\nupdated-dependencies:\n- dependency-name: ossf/scorecard-action\n  dependency-version: 2.4.2\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-18T21:36:52+00:00",
+    "url": "https://github.com/expressjs/express/commit/a039e4917501f20fb8db7ac342afa1742786832e"
+  },
+  {
+    "sha": "ffc562c7d1b7947f04009a710e503e3bc69b4b31",
+    "message": "build(deps): bump github/codeql-action from 3.28.16 to 3.28.18 (#6549)\n\nBumps [github/codeql-action](https://github.com/github/codeql-action) from 3.28.16 to 3.28.18.\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/28deaeda66b76a05916b6923827895f2b14ab387...ff0a06e83cb2de871e5a09832bc6a81e7276941f)\n\n---\nupdated-dependencies:\n- dependency-name: github/codeql-action\n  dependency-version: 3.28.18\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-06-18T21:36:20+00:00",
+    "url": "https://github.com/expressjs/express/commit/ffc562c7d1b7947f04009a710e503e3bc69b4b31"
+  },
+  {
+    "sha": "52872b84caf8426492108f59c1c229ac991396da",
+    "message": "fix(docs): move documentation and charters to the discussions and .github … (#6427)\n\n* docs: move documentation and charters to the discussions and .github repository\n\n* Update Readme.md",
+    "author": "bjohansebas",
+    "committer": "web-flow",
+    "date": "2025-06-09T20:34:53+00:00",
+    "url": "https://github.com/expressjs/express/commit/52872b84caf8426492108f59c1c229ac991396da"
+  },
+  {
+    "sha": "b8ab46594da8d2626c59ba36f76264ad980c533d",
+    "message": "test: add coverage for app.listen() variants (#6476)\n\n* test: add coverage for app.listen() variants\n\n- verify alternate signatures (port+host+backlog)\n- verify server.address() shape\n\n* fix linter issue\n\n---------\n\nCo-authored-by: kuldeep <kuldeep@wanclouds.net>",
+    "author": "kgarg1",
+    "committer": "web-flow",
+    "date": "2025-05-29T00:26:16+00:00",
+    "url": "https://github.com/expressjs/express/commit/b8ab46594da8d2626c59ba36f76264ad980c533d"
+  },
+  {
+    "sha": "fedd60e6426a56146e22655a465e10f81b8e7f03",
+    "message": "ci: allow manual triggering of workflow (#6515)",
+    "author": "shivarm",
+    "committer": "web-flow",
+    "date": "2025-05-29T00:16:44+00:00",
+    "url": "https://github.com/expressjs/express/commit/fedd60e6426a56146e22655a465e10f81b8e7f03"
+  },
+  {
+    "sha": "99a0bd3354e4f52eacb08aeccce4a4058e7d59b5",
+    "message": "ci: disable credential persistence for checkout actions (#6522)\n\nSigned-off-by: Mert Şişmanoğlu <mertssmnoglu@gmail.com>",
+    "author": "mertssmnoglu",
+    "committer": "web-flow",
+    "date": "2025-05-28T23:55:05+00:00",
+    "url": "https://github.com/expressjs/express/commit/99a0bd3354e4f52eacb08aeccce4a4058e7d59b5"
+  },
+  {
+    "sha": "dfd1851245aa2a563c8612777ef10143be4a5cec",
+    "message": "test: fix typos in test descriptions (#6535)",
+    "author": "noritaka1166",
+    "committer": "web-flow",
+    "date": "2025-05-27T08:36:50+00:00",
+    "url": "https://github.com/expressjs/express/commit/dfd1851245aa2a563c8612777ef10143be4a5cec"
+  },
+  {
+    "sha": "9f4dbe3a1332cd883069ba9b73a9eed99234cfc7",
+    "message": "chore: wider range for query test skip (#6512)",
+    "author": "jonchurch",
+    "committer": "web-flow",
+    "date": "2025-05-15T16:40:26+00:00",
+    "url": "https://github.com/expressjs/express/commit/9f4dbe3a1332cd883069ba9b73a9eed99234cfc7"
+  },
+  {
+    "sha": "9784321e89b7d32aaff481aa24a9e8cccef4b101",
+    "message": "ci: update codeql config (#6488)",
+    "author": "Phillip9587",
+    "committer": "web-flow",
+    "date": "2025-05-09T13:29:27+00:00",
+    "url": "https://github.com/expressjs/express/commit/9784321e89b7d32aaff481aa24a9e8cccef4b101"
+  },
+  {
+    "sha": "ee1ef41bd3c28fde436c86c31e6959949a3e0f6a",
+    "message": "ci: add node.js 24 to test matrix (#6504)",
+    "author": "Phillip9587",
+    "committer": "web-flow",
+    "date": "2025-05-08T02:08:25+00:00",
+    "url": "https://github.com/expressjs/express/commit/ee1ef41bd3c28fde436c86c31e6959949a3e0f6a"
+  },
+  {
+    "sha": "1ca803dd5545e97bcacd9821df668eca1b0d3f83",
+    "message": "build(deps): bump actions/download-artifact from 4.2.1 to 4.3.0 (#6496)\n\nBumps [actions/download-artifact](https://github.com/actions/download-artifact) from 4.2.1 to 4.3.0.\n- [Release notes](https://github.com/actions/download-artifact/releases)\n- [Commits](https://github.com/actions/download-artifact/compare/95815c38cf2ff2164869cbab79da8d1f422bc89e...d3f86a106a0bac45b974a628896c90dbdf5c8093)\n\n---\nupdated-dependencies:\n- dependency-name: actions/download-artifact\n  dependency-version: 4.3.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-05-05T21:02:23+00:00",
+    "url": "https://github.com/expressjs/express/commit/1ca803dd5545e97bcacd9821df668eca1b0d3f83"
+  },
+  {
+    "sha": "73555815b95a32bc9a48f6052711f95132da6248",
+    "message": "build(deps): bump actions/setup-node from 4.3.0 to 4.4.0 (#6497)\n\nBumps [actions/setup-node](https://github.com/actions/setup-node) from 4.3.0 to 4.4.0.\n- [Release notes](https://github.com/actions/setup-node/releases)\n- [Commits](https://github.com/actions/setup-node/compare/cdca7365b2dadb8aad0a33bc7601856ffabcc48e...49933ea5288caeca8642d1e84afbd3f7d6820020)\n\n---\nupdated-dependencies:\n- dependency-name: actions/setup-node\n  dependency-version: 4.4.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-05-05T21:02:09+00:00",
+    "url": "https://github.com/expressjs/express/commit/73555815b95a32bc9a48f6052711f95132da6248"
+  },
+  {
+    "sha": "a1161b4686a081b0e923419feab077e5b1c08f9b",
+    "message": "build(deps): bump github/codeql-action from 3.28.13 to 3.28.16 (#6498)\n\nBumps [github/codeql-action](https://github.com/github/codeql-action) from 3.28.13 to 3.28.16.\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/1b549b9259bda1cb5ddde3b41741a82a2d15a841...28deaeda66b76a05916b6923827895f2b14ab387)\n\n---\nupdated-dependencies:\n- dependency-name: github/codeql-action\n  dependency-version: 3.28.16\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-05-05T21:01:58+00:00",
+    "url": "https://github.com/expressjs/express/commit/a1161b4686a081b0e923419feab077e5b1c08f9b"
+  },
+  {
+    "sha": "f9954dd317a1b534e62a5ae3aa7f52f3582b8881",
+    "message": "fix(test): remove duplicate word (#6456)\n\nSigned-off-by: dufucun <dufuchun@sohu.com>",
+    "author": "dufucun",
+    "committer": "web-flow",
+    "date": "2025-04-16T16:18:38+00:00",
+    "url": "https://github.com/expressjs/express/commit/f9954dd317a1b534e62a5ae3aa7f52f3582b8881"
+  },
+  {
+    "sha": "5da5a11a498a3034623960861e542a3b39b00c94",
+    "message": "increased code coverage of utils.js file (#6386)\n\nCo-authored-by: Sebastian Beltran <bjohansebas@gmail.com>",
+    "author": "ashish3011",
+    "committer": "web-flow",
+    "date": "2025-04-11T01:57:43+00:00",
+    "url": "https://github.com/expressjs/express/commit/5da5a11a498a3034623960861e542a3b39b00c94"
+  },
+  {
+    "sha": "3dc96995df98cd76d8d31f3b6825401f25899be0",
+    "message": "Refactor: simplify `acceptsLanguages` implementation using spread operator (#6137)\n\nRefactored `req.acceptsLanguages` to use the spread operator for passing arguments directly to `accept.languages`, eliminating the need for `.apply`. This approach improves readability and streamlines the function call.",
+    "author": "Ayoub-Mabrouk",
+    "committer": "web-flow",
+    "date": "2025-04-11T01:49:23+00:00",
+    "url": "https://github.com/expressjs/express/commit/3dc96995df98cd76d8d31f3b6825401f25899be0"
+  },
+  {
+    "sha": "fa40ecfe7619acdfdeecf19d445ce5e9892d77ec",
+    "message": "build(deps): bump github/codeql-action from 3.28.11 to 3.28.13 (#6429)",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-04-05T02:53:14+00:00",
+    "url": "https://github.com/expressjs/express/commit/fa40ecfe7619acdfdeecf19d445ce5e9892d77ec"
+  },
+  {
+    "sha": "cd7d4397c398a3f3ecadeaf9ef6ac1377bd414c4",
+    "message": "5.1.0",
+    "author": "wesleytodd",
+    "committer": "wesleytodd",
+    "date": "2025-03-28T01:13:27+00:00",
+    "url": "https://github.com/expressjs/express/commit/cd7d4397c398a3f3ecadeaf9ef6ac1377bd414c4"
+  },
+  {
+    "sha": "4c4f3ea1059319d217dbb8177dfec902d2917424",
+    "message": "fix(deps): serve-static@^2.2.0 (#6418)\n\n* Update package.json\n\n* Update History.md\n\n---------\n\nCo-authored-by: Wes Todd <wes@wesleytodd.com>",
+    "author": "UlisesGascon",
+    "committer": "web-flow",
+    "date": "2025-03-28T00:46:06+00:00",
+    "url": "https://github.com/expressjs/express/commit/4c4f3ea1059319d217dbb8177dfec902d2917424"
+  },
+  {
+    "sha": "cb4c56e9a7ebc208730886e010b75475bf816fd9",
+    "message": "fix(docs): remove @mertcanaltin from Triagers (#6408)\n\n* doc: remove @mertcanaltin from Triagers\n\n* move emeritus\n\n---------\n\nCo-authored-by: Mert Can Altin <mert.altin@trendyol.com>\nCo-authored-by: Wes Todd <wes@wesleytodd.com>",
+    "author": "mertcanaltin",
+    "committer": "web-flow",
+    "date": "2025-03-27T23:43:18+00:00",
+    "url": "https://github.com/expressjs/express/commit/cb4c56e9a7ebc208730886e010b75475bf816fd9"
+  },
+  {
+    "sha": "7b44e1d8501d7b8a15de5bbee7d10a67d86f2630",
+    "message": "ci: use full SHAs for github action versions\n\nRef: https://github.com/expressjs/security-wg/issues/2",
+    "author": "Phillip9587",
+    "committer": "Phillip9587",
+    "date": "2025-03-26T14:43:11+00:00",
+    "url": "https://github.com/expressjs/express/commit/7b44e1d8501d7b8a15de5bbee7d10a67d86f2630"
+  },
+  {
+    "sha": "eb6d12587a2fdb907bd91cbedcd3b92f434fadd0",
+    "message": "deps: router@^2.2.0 (#6417)",
+    "author": "UlisesGascon",
+    "committer": "web-flow",
+    "date": "2025-03-27T01:47:40+00:00",
+    "url": "https://github.com/expressjs/express/commit/eb6d12587a2fdb907bd91cbedcd3b92f434fadd0"
+  },
+  {
+    "sha": "f1a2dc884de77fe9e84cdc8807407bd57a2e1008",
+    "message": "deps: type-is@^2.0.1 (#6420)",
+    "author": "UlisesGascon",
+    "committer": "web-flow",
+    "date": "2025-03-27T01:32:28+00:00",
+    "url": "https://github.com/expressjs/express/commit/f1a2dc884de77fe9e84cdc8807407bd57a2e1008"
+  },
+  {
+    "sha": "6b51e8ef979d0aa6dc42ee0d61c8eb4c3e3196df",
+    "message": "deps: body-parser@^2.2.0 (#6419)",
+    "author": "UlisesGascon",
+    "committer": "web-flow",
+    "date": "2025-03-27T01:31:57+00:00",
+    "url": "https://github.com/expressjs/express/commit/6b51e8ef979d0aa6dc42ee0d61c8eb4c3e3196df"
+  },
+  {
+    "sha": "1f311c59d4b9cb94562ae0dd9917351e556f1602",
+    "message": "build(deps-dev): bump cookie-session from 2.0.0 to 2.1.0 (#6399)\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-24T01:08:24+00:00",
+    "url": "https://github.com/expressjs/express/commit/1f311c59d4b9cb94562ae0dd9917351e556f1602"
+  },
+  {
+    "sha": "9e97144222cb4c29df0a96b689781e87fc3e781c",
+    "message": "feat(deps): finalhandler@2.1.0 (#6373)\n\n* feat(deps): finalhandler@2.1.0\n\n* Update History.md\n\nCo-authored-by: Phillip Barta <barta.phillip@gmail.com>\n\n---------\n\nCo-authored-by: Phillip Barta <barta.phillip@gmail.com>\nCo-authored-by: Ulises Gascón <ulisesgascongonzalez@gmail.com>",
+    "author": "wesleytodd",
+    "committer": "web-flow",
+    "date": "2025-03-19T00:12:45+00:00",
+    "url": "https://github.com/expressjs/express/commit/9e97144222cb4c29df0a96b689781e87fc3e781c"
+  },
+  {
+    "sha": "29d09803c11641d910107793947cefe4c0133358",
+    "message": "build(deps): bump ossf/scorecard-action from 2.4.0 to 2.4.1 (#6397)\n\nBumps [ossf/scorecard-action](https://github.com/ossf/scorecard-action) from 2.4.0 to 2.4.1.\n- [Release notes](https://github.com/ossf/scorecard-action/releases)\n- [Changelog](https://github.com/ossf/scorecard-action/blob/main/RELEASE.md)\n- [Commits](https://github.com/ossf/scorecard-action/compare/62b2cac7ed8198b15735ed49ab1e5cf35480ba46...f49aabe0b5af0936a0987cfb85d86b75731b0186)\n\n---\nupdated-dependencies:\n- dependency-name: ossf/scorecard-action\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-18T16:12:20+00:00",
+    "url": "https://github.com/expressjs/express/commit/29d09803c11641d910107793947cefe4c0133358"
+  },
+  {
+    "sha": "1d63162dbfe5aa50549bbefb1dceae42ceda88f6",
+    "message": "build(deps): bump github/codeql-action from 3.24.7 to 3.28.11 (#6398)\n\nBumps [github/codeql-action](https://github.com/github/codeql-action) from 3.24.7 to 3.28.11.\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/v3.24.7...6bb031afdd8eb862ea3fc1848194185e076637e5)\n\n---\nupdated-dependencies:\n- dependency-name: github/codeql-action\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-03-18T16:11:59+00:00",
+    "url": "https://github.com/expressjs/express/commit/1d63162dbfe5aa50549bbefb1dceae42ceda88f6"
+  },
+  {
+    "sha": "4a2175dfc979606160e5f5a9ae05ff7a25d6c8f5",
+    "message": "fix dependabot config (#6392)",
+    "author": "bjohansebas",
+    "committer": "web-flow",
+    "date": "2025-03-16T22:44:57+00:00",
+    "url": "https://github.com/expressjs/express/commit/4a2175dfc979606160e5f5a9ae05ff7a25d6c8f5"
+  },
+  {
+    "sha": "0bb00e19068e9d95afcebb1821ab1eec5c1430aa",
+    "message": "ci: add dependabot (#5435)\n\nCo-authored-by: Shivam Sharma <meshivam81@gmail.com>\nCo-authored-by: Sebastian Beltran <bjohansebas@gmail.com>",
+    "author": "UlisesGascon",
+    "committer": "web-flow",
+    "date": "2025-03-11T21:50:59+00:00",
+    "url": "https://github.com/expressjs/express/commit/0bb00e19068e9d95afcebb1821ab1eec5c1430aa"
+  },
+  {
+    "sha": "1e359f57fc8cc33795c768d94560befbb6a61b2b",
+    "message": "fix(deps): qs@^6.14.0 (#6374)",
+    "author": "wesleytodd",
+    "committer": "web-flow",
+    "date": "2025-03-11T21:49:58+00:00",
+    "url": "https://github.com/expressjs/express/commit/1e359f57fc8cc33795c768d94560befbb6a61b2b"
+  },
+  {
+    "sha": "9cbe2c2cbb0123457a0949233bacb7fe18b277ec",
+    "message": "docs: add @dpopp07 to the triage team (#6352)",
+    "author": "UlisesGascon",
+    "committer": "web-flow",
+    "date": "2025-03-11T21:49:08+00:00",
+    "url": "https://github.com/expressjs/express/commit/9cbe2c2cbb0123457a0949233bacb7fe18b277ec"
+  },
+  {
+    "sha": "35e15362ab209809c40e6849f1bb783f9fbff860",
+    "message": "fix(docs): clarify guidelines for becoming a committer (#6364)\n\n* docs: clarify guidelines for becoming a committer\n\n* Update Contributing.md\n\nCo-authored-by: Chris de Almeida <ctcpip@users.noreply.github.com>\n\n---------\n\nCo-authored-by: Chris de Almeida <ctcpip@users.noreply.github.com>",
+    "author": "bjohansebas",
+    "committer": "web-flow",
+    "date": "2025-03-05T15:11:29+00:00",
+    "url": "https://github.com/expressjs/express/commit/35e15362ab209809c40e6849f1bb783f9fbff860"
+  },
+  {
+    "sha": "90e522ac90e000e290f91dc4f0cf523f802c31ca",
+    "message": "fix(docs): update guidance for triager nominations (#6349)\n\n* docs: update guidance for triager nominations\n\n* Update Contributing.md\n\nCo-authored-by: Wes Todd <wes@wesleytodd.com>\n\n* Update Contributing.md\n\n---------\n\nCo-authored-by: Wes Todd <wes@wesleytodd.com>",
+    "author": "bjohansebas",
+    "committer": "web-flow",
+    "date": "2025-03-04T14:09:18+00:00",
+    "url": "https://github.com/expressjs/express/commit/90e522ac90e000e290f91dc4f0cf523f802c31ca"
+  },
+  {
+    "sha": "59703c23217cf7671e8f46bf77e2192fcab3c066",
+    "message": "docs: update emeritus triagers (#6345)",
+    "author": "UlisesGascon",
+    "committer": "web-flow",
+    "date": "2025-02-27T21:47:13+00:00",
+    "url": "https://github.com/expressjs/express/commit/59703c23217cf7671e8f46bf77e2192fcab3c066"
+  },
+  {
+    "sha": "caa4f68ee8d32474676fa29cc2086dcc1d62208b",
+    "message": "feat: Extend res.links() to allow adding multiple links with the same rel (closes #2729) (#4885)",
+    "author": "andvea",
+    "committer": "web-flow",
+    "date": "2025-02-14T16:20:53+00:00",
+    "url": "https://github.com/expressjs/express/commit/caa4f68ee8d32474676fa29cc2086dcc1d62208b"
+  },
+  {
+    "sha": "6ed3439584b6bc77b0f1156f8797700df063fa63",
+    "message": "fix(docs): Update multiple links to use `https` instead of `http` (#6338)",
+    "author": "Phillip9587",
+    "committer": "web-flow",
+    "date": "2025-02-14T15:51:27+00:00",
+    "url": "https://github.com/expressjs/express/commit/6ed3439584b6bc77b0f1156f8797700df063fa63"
+  },
+  {
+    "sha": "327af123a1833239adf7eb47fee94542b692d451",
+    "message": "feat: add support for ETag option in res.sendFile (#6073)\n\nThis patch introduces the ability to control the ETag generation\r\nthrough the `res.sendFile` function. Specifically, the ETag option\r\nis wired to the application's configuration, allowing it to be\r\nenabled or disabled based on the app's settings.\r\n\r\nFixes: https://github.com/expressjs/express/issues/2294\r\n\r\nSigned-off-by: Juan José Arboleda <soyjuanarbol@gmail.com>",
+    "author": "juanarbol",
+    "committer": "web-flow",
+    "date": "2025-02-13T19:39:31+00:00",
+    "url": "https://github.com/expressjs/express/commit/327af123a1833239adf7eb47fee94542b692d451"
+  },
+  {
+    "sha": "d2de128a32f1ce3d360bbe3fad56afa026fc8832",
+    "message": "fix (deps): update deps (#6337)\n\nfix(deps): mocha@^10.7.3 (closes #6121)\r\n\r\nfix(deps): marked@^15.0.3 (closes #6120)\r\n\r\nfix(deps): express-session@^1.18.1 (closes #6119)\r\n\r\nfix(deps): ejs@^3.1.10 (closes #6117)\r\n\r\nfix(deps): content-type@^1.0.5 (closes #6115)\r\n\r\nfix(deps): connect-redis@^8.0.1 (closes #6114)\r\n\r\nfix(deps): supertest@^6.3.4 (closes #6112)\r\n\r\nCo-authored-by: agungjati <agungjati94@gmail.com>",
+    "author": "wesleytodd",
+    "committer": "web-flow",
+    "date": "2025-02-13T16:44:50+00:00",
+    "url": "https://github.com/expressjs/express/commit/d2de128a32f1ce3d360bbe3fad56afa026fc8832"
+  },
+  {
+    "sha": "2a53336e5d90e2a8f8373e323c6df00f0ab08c25",
+    "message": "fix(deps): nyc@^17.1.0 (#6122)",
+    "author": "agungjati",
+    "committer": "web-flow",
+    "date": "2025-02-12T16:47:19+00:00",
+    "url": "https://github.com/expressjs/express/commit/2a53336e5d90e2a8f8373e323c6df00f0ab08c25"
+  },
+  {
+    "sha": "a42413d4e34a55c9ad972f4bbbbec95ec1490f90",
+    "message": "fix(docs): Update repo captains (#6234)\n\n* docs: update repo captains\r\n\r\n* docs: update repo captain nomination policies\r\n\r\nRef: https://github.com/expressjs/express/pull/6234#issuecomment-2578555232",
+    "author": "UlisesGascon",
+    "committer": "web-flow",
+    "date": "2025-02-12T16:22:11+00:00",
+    "url": "https://github.com/expressjs/express/commit/a42413d4e34a55c9ad972f4bbbbec95ec1490f90"
+  },
+  {
+    "sha": "c2f576cbe9ed2f7988bf4e2f5ef6d7bea8a0ec9e",
+    "message": "feat(deps): router@^2.1.0 (#6331)",
+    "author": "wesleytodd",
+    "committer": "web-flow",
+    "date": "2025-02-12T16:09:50+00:00",
+    "url": "https://github.com/expressjs/express/commit/c2f576cbe9ed2f7988bf4e2f5ef6d7bea8a0ec9e"
+  },
+  {
+    "sha": "99473c593a2de97ee82e5b0266ede4cdb682b68c",
+    "message": "feat(deps): body-parser@^2.1.0 (#6332)",
+    "author": "wesleytodd",
+    "committer": "web-flow",
+    "date": "2025-02-12T15:44:53+00:00",
+    "url": "https://github.com/expressjs/express/commit/99473c593a2de97ee82e5b0266ede4cdb682b68c"
+  },
+  {
+    "sha": "2d589b644a34c4e748fa650045e5827eaf65bf01",
+    "message": "fix(docs): retroactively note 5.0.0-beta.1 api change in history file (#6333)\n\nSigned-off-by: Dustin Popp <dustinpopp@ibm.com>",
+    "author": null,
+    "committer": "web-flow",
+    "date": "2025-02-12T15:38:10+00:00",
+    "url": "https://github.com/expressjs/express/commit/2d589b644a34c4e748fa650045e5827eaf65bf01"
+  },
+  {
+    "sha": "85e48bb8c109d2200077bf8d50f3a163488d0fa5",
+    "message": "fix(deps): update debug to ^4.4.0 (#6313)",
+    "author": "Phillip9587",
+    "committer": "web-flow",
+    "date": "2025-02-10T19:41:39+00:00",
+    "url": "https://github.com/expressjs/express/commit/85e48bb8c109d2200077bf8d50f3a163488d0fa5"
+  },
+  {
+    "sha": "55869f49a65f1e279d92488fa6319c9fd4d8eac2",
+    "message": "feat: Added check to support Uint8Array in response sending (#6285)\n\nUnified usage of ArrayBuffer.isView to comprehend Buffer and removed isView function check\n\nCo-authored-by: Wes Todd <wes@wesleytodd.com>\n\nAdded Uint8Array test with encoding\n\nfix: added history.md entry",
+    "author": "alexandercerutti",
+    "committer": "wesleytodd",
+    "date": "2025-01-18T20:37:48+00:00",
+    "url": "https://github.com/expressjs/express/commit/55869f49a65f1e279d92488fa6319c9fd4d8eac2"
+  },
+  {
+    "sha": "af7cd90893f4619212e01f271fbaa10f3176fb33",
+    "message": "feat(deps): use carat notation for dependency versions (#6317)\n\nSigned-off-by: Dustin Popp <dustinpopp@ibm.com>\r\nCo-authored-by: Ulises Gascón <ulisesgascongonzalez@gmail.com>",
+    "author": "dpopp07",
+    "committer": "web-flow",
+    "date": "2025-02-05T18:05:39+00:00",
+    "url": "https://github.com/expressjs/express/commit/af7cd90893f4619212e01f271fbaa10f3176fb33"
+  },
+  {
+    "sha": "ae6a4621bc19ae9d2e4d9d083baca0f422d7b536",
+    "message": "fix(ci): updated scorecard actions (#6322)",
+    "author": "Phillip9587",
+    "committer": "web-flow",
+    "date": "2025-02-05T17:40:08+00:00",
+    "url": "https://github.com/expressjs/express/commit/ae6a4621bc19ae9d2e4d9d083baca0f422d7b536"
+  },
+  {
+    "sha": "8d393459026192e788c8b60fee6b59c426266f94",
+    "message": "fix(ci): fix npm install --include typo (#6324)",
+    "author": "Phillip9587",
+    "committer": "web-flow",
+    "date": "2025-02-05T17:25:48+00:00",
+    "url": "https://github.com/expressjs/express/commit/8d393459026192e788c8b60fee6b59c426266f94"
+  },
+  {
+    "sha": "a5cb681eb8f5b61336ac2ce1424b3448711724f2",
+    "message": "ci: updated github actions ci workflow (#6314)",
+    "author": "Phillip9587",
+    "committer": "web-flow",
+    "date": "2025-02-05T12:27:59+00:00",
+    "url": "https://github.com/expressjs/express/commit/a5cb681eb8f5b61336ac2ce1424b3448711724f2"
+  },
+  {
+    "sha": "511d9dfca8f2329534ee9c75990163766b82c407",
+    "message": "refactor: simplify `normalizeTypes` function (#6097)",
+    "author": "Ayoub-Mabrouk",
+    "committer": "web-flow",
+    "date": "2025-02-04T10:59:48+00:00",
+    "url": "https://github.com/expressjs/express/commit/511d9dfca8f2329534ee9c75990163766b82c407"
+  },
+  {
+    "sha": "7f13d572c13228856822af9ba4a7a094f4784ac9",
+    "message": "docs: include team email in the security policy (#6278)",
+    "author": "UlisesGascon",
+    "committer": "web-flow",
+    "date": "2025-02-04T10:28:18+00:00",
+    "url": "https://github.com/expressjs/express/commit/7f13d572c13228856822af9ba4a7a094f4784ac9"
+  },
+  {
+    "sha": "62336717bfb6ff0ddca1c320cab76218928e7f93",
+    "message": "fix: added a missing semicolon in css styles in examples/auth (#6297)",
+    "author": "pr4j3sh",
+    "committer": "web-flow",
+    "date": "2025-01-26T10:54:07+00:00",
+    "url": "https://github.com/expressjs/express/commit/62336717bfb6ff0ddca1c320cab76218928e7f93"
+  },
+  {
+    "sha": "3bbffdc41c1adebd1c4297e3661e2b182b8d27ac",
+    "message": "docs: add @Phillip9587 to the triage team",
+    "author": "bjohansebas",
+    "committer": "wesleytodd",
+    "date": "2025-01-13T18:30:47+00:00",
+    "url": "https://github.com/expressjs/express/commit/3bbffdc41c1adebd1c4297e3661e2b182b8d27ac"
+  },
+  {
+    "sha": "ff86319ed5384bb9907802a33716263f569e407d",
+    "message": "ci: add support for OSSF scorecard reporting (#5431)",
+    "author": "UlisesGascon",
+    "committer": "web-flow",
+    "date": "2025-01-15T06:39:30+00:00",
+    "url": "https://github.com/expressjs/express/commit/ff86319ed5384bb9907802a33716263f569e407d"
+  },
+  {
+    "sha": "1c5cf0feaddc46a2698457a49cf82bdb52b774b5",
+    "message": "refactor: remove `Invalid action input`",
+    "author": "hamirmahal",
+    "committer": "wesleytodd",
+    "date": "2025-01-08T19:36:06+00:00",
+    "url": "https://github.com/expressjs/express/commit/1c5cf0feaddc46a2698457a49cf82bdb52b774b5"
+  },
+  {
+    "sha": "256a3d152794e6166f204f80b4400d8acad0f947",
+    "message": "Remove unused `depd` dependency\n\nSigned-off-by: Jon Koops <jonkoops@gmail.com>",
+    "author": "jonkoops",
+    "committer": "wesleytodd",
+    "date": "2024-12-02T10:03:36+00:00",
+    "url": "https://github.com/expressjs/express/commit/256a3d152794e6166f204f80b4400d8acad0f947"
+  },
+  {
+    "sha": "4f952a953bab47e941ed70a358814ee64c031017",
+    "message": "fix: remove download size badges",
+    "author": "wesleytodd",
+    "committer": "wesleytodd",
+    "date": "2025-01-08T23:20:29+00:00",
+    "url": "https://github.com/expressjs/express/commit/4f952a953bab47e941ed70a358814ee64c031017"
+  },
+  {
+    "sha": "41113599afb01040436dba993f06cacbdb8f8e13",
+    "message": "fix(refactor): prefix built-in node module imports\n\nSince v5 relies on node >= 18, this is now possible (since v16, v14.18.0\n[^1][^2]).\n\nIt's functionally irrelevant:\n1. It's not required for CJS nor ESM (with a few exceptions [^3])\n2. It has no performance promises\n\nHowever, there are upsides to this approach:\n1. It brings clear boundaries to what's a built-in and what's an\nexternal dependency\n2. It reduces the risk of importing unwanted deps where a built-in is\nexpected\n3. It's slightly more interoperable with other JS runtimes that provide\nnode compatibility[^4], albeit only during development. Once imported\nfrom npm, built-ins are assumed.\n\n[^1]:https://nodejs.org/docs/latest-v22.x/api/modules.html#built-in-modules\n[^2]:https://github.com/nodejs/node/pull/37246\n[^3]:https://nodejs.org/api/modules.html#built-in-modules-with-mandatory-node-prefix\n[^4]:https://docs.deno.com/runtime/fundamentals/node/#using-node's-built-in-modules",
+    "author": "slagiewka",
+    "committer": "wesleytodd",
+    "date": "2024-12-21T21:58:33+00:00",
+    "url": "https://github.com/expressjs/express/commit/41113599afb01040436dba993f06cacbdb8f8e13"
+  },
+  {
+    "sha": "6a40af82937803a7652b47641a7a3cd2f5c833c4",
+    "message": "fix(devdeps): update dev deps (#6211)\n\nCo-authored-by: Monaam Aouini <abdelmonaem.aouini@mispay.co>",
+    "author": "Abdel-Monaam-Aouini",
+    "committer": "web-flow",
+    "date": "2025-01-08T20:45:36+00:00",
+    "url": "https://github.com/expressjs/express/commit/6a40af82937803a7652b47641a7a3cd2f5c833c4"
+  },
+  {
+    "sha": "246f6f5aeebad1b9d6a0ea08cd96d3fe19f8f23c",
+    "message": "fix: Remove `utils-merge` dependency - use spread syntax instead (#6091)",
+    "author": "Phillip9587",
+    "committer": "web-flow",
+    "date": "2025-01-08T15:56:16+00:00",
+    "url": "https://github.com/expressjs/express/commit/246f6f5aeebad1b9d6a0ea08cd96d3fe19f8f23c"
+  },
+  {
+    "sha": "b11122be85377375465b2aa103da43301e56f128",
+    "message": "chore: replace `methods` dependency with standard library (#6196)",
+    "author": "jonkoops",
+    "committer": "web-flow",
+    "date": "2025-01-02T07:00:30+00:00",
+    "url": "https://github.com/expressjs/express/commit/b11122be85377375465b2aa103da43301e56f128"
+  },
+  {
+    "sha": "43020ff2753477a5abc75a72931a807503d31bbf",
+    "message": "docs: clarify the security process in the triage role (#6217)",
+    "author": "bjohansebas",
+    "committer": "web-flow",
+    "date": "2024-12-20T17:18:55+00:00",
+    "url": "https://github.com/expressjs/express/commit/43020ff2753477a5abc75a72931a807503d31bbf"
+  },
+  {
+    "sha": "e4a61bd88e2f170eab64d937f3bf6c0812b4a649",
+    "message": "refactor: improve readability (#6173)",
+    "author": "sazk07",
+    "committer": "web-flow",
+    "date": "2024-11-27T20:22:22+00:00",
+    "url": "https://github.com/expressjs/express/commit/e4a61bd88e2f170eab64d937f3bf6c0812b4a649"
+  },
+  {
+    "sha": "39f5d633b55726469cf3bb72eb905cb6b1f59d18",
+    "message": "docs: add @rxmarbles to the triage team (#6151)",
+    "author": "UlisesGascon",
+    "committer": "web-flow",
+    "date": "2024-11-27T18:59:36+00:00",
+    "url": "https://github.com/expressjs/express/commit/39f5d633b55726469cf3bb72eb905cb6b1f59d18"
+  },
+  {
+    "sha": "52ed64606fc1f5114d90265a66275a18f2d773af",
+    "message": "update history.md for acceptParams change (#6177)",
+    "author": "jonchurch",
+    "committer": "web-flow",
+    "date": "2024-11-20T19:40:39+00:00",
+    "url": "https://github.com/expressjs/express/commit/52ed64606fc1f5114d90265a66275a18f2d773af"
+  },
+  {
+    "sha": "4e92ac903194b705a121ec49103fd9fcd779a42b",
+    "message": "cleanup: remove AsyncLocalStorage check from tests (#6147)\n\nCo-authored-by: Wes Todd <wes@wesleytodd.com>",
+    "author": "Phillip9587",
+    "committer": "web-flow",
+    "date": "2024-11-15T16:23:42+00:00",
+    "url": "https://github.com/expressjs/express/commit/4e92ac903194b705a121ec49103fd9fcd779a42b"
+  },
+  {
+    "sha": "9f8589e31ce8e54097defb48da89c8538e92bfd9",
+    "message": "cleanup: remove unnecessary require for global Buffer\n\nThe Buffer object is globally available in Node.js, so there is no need to explicitly require it.",
+    "author": "Phillip9587",
+    "committer": "wesleytodd",
+    "date": "2024-11-15T16:08:49+00:00",
+    "url": "https://github.com/expressjs/express/commit/9f8589e31ce8e54097defb48da89c8538e92bfd9"
+  },
+  {
+    "sha": "cc751cff8fc8e57146f78d8deadaf150fd03cd68",
+    "message": "improve step update documentation",
+    "author": "bjohansebas",
+    "committer": "wesleytodd",
+    "date": "2024-11-06T00:08:48+00:00",
+    "url": "https://github.com/expressjs/express/commit/cc751cff8fc8e57146f78d8deadaf150fd03cd68"
+  },
+  {
+    "sha": "805ef52ae6156abffe1dee7fa3c25dcd7923f913",
+    "message": "Use loop for acceptParams (#6066)",
+    "author": "blakeembrey",
+    "committer": "web-flow",
+    "date": "2024-11-14T21:01:25+00:00",
+    "url": "https://github.com/expressjs/express/commit/805ef52ae6156abffe1dee7fa3c25dcd7923f913"
+  },
+  {
+    "sha": "9e3dbb43744620b8b490c61c9269a168e0c0e3ae",
+    "message": "chore(test): remove promise support check from tests (#6148)\n\nPromises are supported in all supported Node.js version so the check is unnecessary",
+    "author": "Phillip9587",
+    "committer": "web-flow",
+    "date": "2024-11-12T15:30:34+00:00",
+    "url": "https://github.com/expressjs/express/commit/9e3dbb43744620b8b490c61c9269a168e0c0e3ae"
+  },
+  {
+    "sha": "b31910c542c7079d8a763aff346400b6f4c0eaee",
+    "message": "docs: Add DCO (#6048)\n\nCo-authored-by: Chris de Almeida <ctcpip@users.noreply.github.com>",
+    "author": "UlisesGascon",
+    "committer": "web-flow",
+    "date": "2024-10-29T12:35:44+00:00",
+    "url": "https://github.com/expressjs/express/commit/b31910c542c7079d8a763aff346400b6f4c0eaee"
+  },
+  {
+    "sha": "c70197ad33057e88565bd7bde6454f9225ead6cc",
+    "message": "fix(buffer): use node:buffer instead of safe-buffer (#6071)\n\nMain Changes:\r\n- Removed dependency `safe-buffer@5.2.1`\r\n- Use `node:buffer` core library instead of safe-buffer",
+    "author": "bhavya3024",
+    "committer": "web-flow",
+    "date": "2024-10-27T10:10:33+00:00",
+    "url": "https://github.com/expressjs/express/commit/c70197ad33057e88565bd7bde6454f9225ead6cc"
+  },
+  {
+    "sha": "8cb53ea5c3329032a1db47be019b717d8350fb0e",
+    "message": "refactor: Remove Object.setPrototypeOf polyfill (#6081)",
+    "author": "Phillip9587",
+    "committer": "web-flow",
+    "date": "2024-10-22T18:22:26+00:00",
+    "url": "https://github.com/expressjs/express/commit/8cb53ea5c3329032a1db47be019b717d8350fb0e"
+  },
+  {
+    "sha": "e162764f0f9c49eb6dc7d3d46cd99ac0e28e1948",
+    "message": "docs: add bjohansebas as repo captain for expressjs.com (#6058)",
+    "author": "crandmck",
+    "committer": "web-flow",
+    "date": "2024-10-20T18:10:23+00:00",
+    "url": "https://github.com/expressjs/express/commit/e162764f0f9c49eb6dc7d3d46cd99ac0e28e1948"
+  },
+  {
+    "sha": "508c74091f9a75277184e06793b35fe6ab2b8a42",
+    "message": "docs: update readme (#5994)",
+    "author": "bjohansebas",
+    "committer": "web-flow",
+    "date": "2024-10-20T18:09:00+00:00",
+    "url": "https://github.com/expressjs/express/commit/508c74091f9a75277184e06793b35fe6ab2b8a42"
+  },
+  {
+    "sha": "b274047a5d38db1af0adc4e7ecba39a3a9f8f730",
+    "message": "docs: update homepage link http to https (#5920)\n\nCo-authored-by: Ulises Gascón <ulisesgascongonzalez@gmail.com>",
+    "author": "bjohansebas",
+    "committer": "web-flow",
+    "date": "2024-10-20T18:07:22+00:00",
+    "url": "https://github.com/expressjs/express/commit/b274047a5d38db1af0adc4e7ecba39a3a9f8f730"
+  },
+  {
+    "sha": "082d6d1253c590cb3c8920327c76e70328a1bd80",
+    "message": "test: add discarded middleware test (#5819)",
+    "author": "ctcpip",
+    "committer": "web-flow",
+    "date": "2024-10-20T18:06:49+00:00",
+    "url": "https://github.com/expressjs/express/commit/082d6d1253c590cb3c8920327c76e70328a1bd80"
+  },
+  {
+    "sha": "94546a3cc549a93edadea3b698097509c7ef3c64",
+    "message": "docs: add funding (#6064)",
+    "author": "bjohansebas",
+    "committer": "web-flow",
+    "date": "2024-10-20T17:58:49+00:00",
+    "url": "https://github.com/expressjs/express/commit/94546a3cc549a93edadea3b698097509c7ef3c64"
+  },
+  {
+    "sha": "ab022403361cc94fa7ccfd836e54378f0a20b20f",
+    "message": "build: Node.js 23.0 (#6075)",
+    "author": "bjohansebas",
+    "committer": "web-flow",
+    "date": "2024-10-20T17:25:56+00:00",
+    "url": "https://github.com/expressjs/express/commit/ab022403361cc94fa7ccfd836e54378f0a20b20f"
+  },
+  {
+    "sha": "a46cfdc37f5e422db7ce6f12d321eb79694c1e9b",
+    "message": "docs: update captains\n\nPR-URL: https://github.com/expressjs/express/pull/6027",
+    "author": "UlisesGascon",
+    "committer": "web-flow",
+    "date": "2024-10-09T19:40:05+00:00",
+    "url": "https://github.com/expressjs/express/commit/a46cfdc37f5e422db7ce6f12d321eb79694c1e9b"
+  },
+  {
+    "sha": "d14b2de782c16fbef39541c9009b01bd6ae90b92",
+    "message": "5.0.1\n\nPR-URL: https://github.com/expressjs/express/pull/6032",
+    "author": "UlisesGascon",
+    "committer": "web-flow",
+    "date": "2024-10-08T19:31:10+00:00",
+    "url": "https://github.com/expressjs/express/commit/d14b2de782c16fbef39541c9009b01bd6ae90b92"
+  },
+  {
+    "sha": "2027b87a27396d418f7848cc7fc4c353d798c3d9",
+    "message": "fix(deps): cookie@0.7.0\n\nCo-authored-by: Ulises Gascón <ulisesgascongonzalez@gmail.com>",
+    "author": "joshbuker",
+    "committer": "web-flow",
+    "date": "2024-10-08T10:10:56+00:00",
+    "url": "https://github.com/expressjs/express/commit/2027b87a27396d418f7848cc7fc4c353d798c3d9"
+  },
+  {
+    "sha": "2cbf22721defccbb4f29f460ad007002ca87bd72",
+    "message": "Link and update captains (#6013)",
+    "author": "blakeembrey",
+    "committer": "web-flow",
+    "date": "2024-10-06T21:06:57+00:00",
+    "url": "https://github.com/expressjs/express/commit/2cbf22721defccbb4f29f460ad007002ca87bd72"
+  },
+  {
+    "sha": "3e1a1cedb237568c2a34944a0f4e72eff3a0b40b",
+    "message": "Add @bjohansebas to the triage team (#6009)\n\nCo-authored-by: Sebastian Beltran <bjohansebas@gmail.com>",
+    "author": "UlisesGascon",
+    "committer": "web-flow",
+    "date": "2024-10-06T15:34:26+00:00",
+    "url": "https://github.com/expressjs/express/commit/3e1a1cedb237568c2a34944a0f4e72eff3a0b40b"
+  },
+  {
+    "sha": "6340d1509f83e436f4484be1fb3a6d155ebb6a38",
+    "message": "remove --bail from test script (#5962)",
+    "author": "jonchurch",
+    "committer": "web-flow",
+    "date": "2024-09-30T20:49:26+00:00",
+    "url": "https://github.com/expressjs/express/commit/6340d1509f83e436f4484be1fb3a6d155ebb6a38"
+  },
+  {
+    "sha": "344b022fc7ed95cf07b46e097935e61151fd585f",
+    "message": "5.0.0\n\ncloses #2237\ncloses https://github.com/expressjs/discussions/issues/233",
+    "author": "wesleytodd",
+    "committer": "wesleytodd",
+    "date": "2024-09-10T04:35:36+00:00",
+    "url": "https://github.com/expressjs/express/commit/344b022fc7ed95cf07b46e097935e61151fd585f"
+  },
+  {
+    "sha": "0c49926a9b7aff8bbca2a40d2549db0b41bab5b3",
+    "message": "fix(deps): send@^1.1.0",
+    "author": "wesleytodd",
+    "committer": "wesleytodd",
+    "date": "2024-09-10T04:34:03+00:00",
+    "url": "https://github.com/expressjs/express/commit/0c49926a9b7aff8bbca2a40d2549db0b41bab5b3"
+  },
+  {
+    "sha": "b3906cbdded224554ce1c778996d77b5d2a15ebc",
+    "message": "fix(deps): serve-static@^2.1.0",
+    "author": "wesleytodd",
+    "committer": "wesleytodd",
+    "date": "2024-09-10T04:32:19+00:00",
+    "url": "https://github.com/expressjs/express/commit/b3906cbdded224554ce1c778996d77b5d2a15ebc"
+  },
+  {
+    "sha": "fed8c2a8857a30b91e07a37f739aee18e756853f",
+    "message": "fix(deps): body-parser@^2.0.1",
+    "author": "wesleytodd",
+    "committer": "wesleytodd",
+    "date": "2024-09-10T03:32:07+00:00",
+    "url": "https://github.com/expressjs/express/commit/fed8c2a8857a30b91e07a37f739aee18e756853f"
+  },
+  {
+    "sha": "bdd81f8670975ef30fd49e92513ef48d35029eaf",
+    "message": "Delete `back` as a magic string (#5933)",
+    "author": "blakeembrey",
+    "committer": "web-flow",
+    "date": "2024-09-10T03:28:55+00:00",
+    "url": "https://github.com/expressjs/express/commit/bdd81f8670975ef30fd49e92513ef48d35029eaf"
+  },
+  {
+    "sha": "6c98f80b6ac95b90cff5da6857be4fe21d5e9c4e",
+    "message": "🔧 update CI, remove unsupported versions, clean up",
+    "author": "ctcpip",
+    "committer": "wesleytodd",
+    "date": "2024-09-10T02:32:49+00:00",
+    "url": "https://github.com/expressjs/express/commit/6c98f80b6ac95b90cff5da6857be4fe21d5e9c4e"
+  },
+  {
+    "sha": "f9256ef36fa97da0c1f2b90e789a694e97fa59de",
+    "message": "Merge branch '5.0' into 5-merge",
+    "author": "wesleytodd",
+    "committer": "web-flow",
+    "date": "2024-09-10T02:11:23+00:00",
+    "url": "https://github.com/expressjs/express/commit/f9256ef36fa97da0c1f2b90e789a694e97fa59de"
+  },
+  {
+    "sha": "e5feb9fcc9ab2c8a770a5380d79e135d86889a4c",
+    "message": "Merge tag '4.20.0' into 5.0",
+    "author": "wesleytodd",
+    "committer": "wesleytodd",
+    "date": "2024-09-10T02:06:41+00:00",
+    "url": "https://github.com/expressjs/express/commit/e5feb9fcc9ab2c8a770a5380d79e135d86889a4c"
+  },
+  {
+    "sha": "21df421ebc7a5249bb31101da666bbf22adc3f18",
+    "message": "4.20.0",
+    "author": "UlisesGascon",
+    "committer": "UlisesGascon",
+    "date": "2024-09-10T01:32:10+00:00",
+    "url": "https://github.com/expressjs/express/commit/21df421ebc7a5249bb31101da666bbf22adc3f18"
+  },
+  {
+    "sha": "4c9ddc1c47bf579e55c2fe837d76a952e9fd8959",
+    "message": "feat: upgrade to serve-static@0.16.0",
+    "author": "UlisesGascon",
+    "committer": "UlisesGascon",
+    "date": "2024-09-10T01:24:32+00:00",
+    "url": "https://github.com/expressjs/express/commit/4c9ddc1c47bf579e55c2fe837d76a952e9fd8959"
+  },
+  {
+    "sha": "9ebe5d500d22cbb2b8aaa73446866b084c747971",
+    "message": "feat: upgrade to send@0.19.0 (#5928)",
+    "author": "UlisesGascon",
+    "committer": "UlisesGascon",
+    "date": "2024-09-10T00:46:25+00:00",
+    "url": "https://github.com/expressjs/express/commit/9ebe5d500d22cbb2b8aaa73446866b084c747971"
+  },
+  {
+    "sha": "ec4a01b6b8814d7b007f36a3023f4dbafdbc3d09",
+    "message": "feat: upgrade to body-parser@1.20.3 (#5926)\n\nPR-URL: https://github.com/expressjs/express/pull/5926",
+    "author": "UlisesGascon",
+    "committer": "UlisesGascon",
+    "date": "2024-09-09T23:36:30+00:00",
+    "url": "https://github.com/expressjs/express/commit/ec4a01b6b8814d7b007f36a3023f4dbafdbc3d09"
+  },
+  {
+    "sha": "54271f69b511fea198471e6ff3400ab805d6b553",
+    "message": "fix: don't render redirect values in anchor href\n\nCo-authored-by: Ulises Gascón <ulisesgascongonzalez@gmail.com>",
+    "author": "ctcpip",
+    "committer": "UlisesGascon",
+    "date": "2024-09-09T22:16:58+00:00",
+    "url": "https://github.com/expressjs/express/commit/54271f69b511fea198471e6ff3400ab805d6b553"
+  },
+  {
+    "sha": "0264908903a64a3edd00fbe77e65c6748cc1b6e9",
+    "message": "feat(deps)!: router@^2.0.0 (#5885)",
+    "author": "wesleytodd",
+    "committer": "web-flow",
+    "date": "2024-09-09T22:50:11+00:00",
+    "url": "https://github.com/expressjs/express/commit/0264908903a64a3edd00fbe77e65c6748cc1b6e9"
+  },
+  {
+    "sha": "4d713d2b767e13bfbd4f91f4dc9fd442e9896bcd",
+    "message": "update to fresh@2.0.0 (#5916)\n\nfixes handling of If-Modified-Since in combination with If-None-Match",
+    "author": "jonchurch",
+    "committer": "web-flow",
+    "date": "2024-09-09T22:03:32+00:00",
+    "url": "https://github.com/expressjs/express/commit/4d713d2b767e13bfbd4f91f4dc9fd442e9896bcd"
+  },
+  {
+    "sha": "125bb742a38cd97938a3932b47cc301e41c31f5d",
+    "message": "path-to-regexp@0.1.10 (#5902)\n\n* path-to-regexp@0.1.10\r\n\r\n* Update History.md",
+    "author": "blakeembrey",
+    "committer": "web-flow",
+    "date": "2024-09-09T21:02:06+00:00",
+    "url": "https://github.com/expressjs/express/commit/125bb742a38cd97938a3932b47cc301e41c31f5d"
+  },
+  {
+    "sha": "accafc652eb18162eb7d88273e42db8bd7a2f821",
+    "message": "fix(deps): finalhandler@^2.0.0 (#5899)",
+    "author": "wesleytodd",
+    "committer": "web-flow",
+    "date": "2024-09-02T18:36:21+00:00",
+    "url": "https://github.com/expressjs/express/commit/accafc652eb18162eb7d88273e42db8bd7a2f821"
+  },
+  {
+    "sha": "05f40f4321fee5235de0159dcd2a826c2532dff1",
+    "message": "fix(deps)!: content-disposition@^1.0.0 (#5884)",
+    "author": "wesleytodd",
+    "committer": "web-flow",
+    "date": "2024-08-31T18:09:21+00:00",
+    "url": "https://github.com/expressjs/express/commit/05f40f4321fee5235de0159dcd2a826c2532dff1"
+  },
+  {
+    "sha": "402e7f653fd79528df634c3464f2fe929e716ff3",
+    "message": "fix(deps): type-is@^2.0.0 (#5883)",
+    "author": "wesleytodd",
+    "committer": "web-flow",
+    "date": "2024-08-31T17:31:31+00:00",
+    "url": "https://github.com/expressjs/express/commit/402e7f653fd79528df634c3464f2fe929e716ff3"
+  },
+  {
+    "sha": "4e61d0100d903de94673d4202eaa7edde5888fb4",
+    "message": "fix(deps)!: mime-types@^3.0.0 (#5882)",
+    "author": "wesleytodd",
+    "committer": "web-flow",
+    "date": "2024-08-31T16:06:25+00:00",
+    "url": "https://github.com/expressjs/express/commit/4e61d0100d903de94673d4202eaa7edde5888fb4"
+  },
+  {
+    "sha": "7748475747c3ccabc929dac78ea4eeb34003b245",
+    "message": "fix(deps): accepts@^2.0.0 (#5881)",
+    "author": "wesleytodd",
+    "committer": "web-flow",
+    "date": "2024-08-31T15:55:04+00:00",
+    "url": "https://github.com/expressjs/express/commit/7748475747c3ccabc929dac78ea4eeb34003b245"
+  },
+  {
+    "sha": "91a58b5b0368e91c67971cfb13519c1b5087847d",
+    "message": "cookie-signature@^1.2.1 (#5833)\n\n* upgraded `cookie-signature` to 1.2.1\r\n\r\n* declared cookie-signature deps in history\r\n\r\n* add caret in version",
+    "author": "IamLizu",
+    "committer": "web-flow",
+    "date": "2024-08-23T23:17:12+00:00",
+    "url": "https://github.com/expressjs/express/commit/91a58b5b0368e91c67971cfb13519c1b5087847d"
+  },
+  {
+    "sha": "13e68943935f81aa7301c90d0d709d5153a675c9",
+    "message": "chore: qs@6.13.0 (#5847)\n\nCo-authored-by: Wes Todd <wtodd@netflix.com>",
+    "author": "carpasse",
+    "committer": "web-flow",
+    "date": "2024-08-23T21:10:16+00:00",
+    "url": "https://github.com/expressjs/express/commit/13e68943935f81aa7301c90d0d709d5153a675c9"
+  },
+  {
+    "sha": "65b62065d2b4308212fc3b19ab4986a9fa10ca41",
+    "message": "fix(deps) serve-staic@2.0.0 (#5790)",
+    "author": "wesleytodd",
+    "committer": "web-flow",
+    "date": "2024-08-23T21:07:45+00:00",
+    "url": "https://github.com/expressjs/express/commit/65b62065d2b4308212fc3b19ab4986a9fa10ca41"
+  },
+  {
+    "sha": "2a980ad16052e53b398c9953fea50e3daa0b495c",
+    "message": "merge-descriptors@1.0.3 (#5781)\n\n* Allow patches for `merge-descriptors` dependency\r\n\r\n* Set fixed latest of v1 (1.0.3)",
+    "author": "RobinTail",
+    "committer": "web-flow",
+    "date": "2024-08-23T20:39:13+00:00",
+    "url": "https://github.com/expressjs/express/commit/2a980ad16052e53b398c9953fea50e3daa0b495c"
+  },
+  {
+    "sha": "0b243b1aee0d8774f2b97da2e8ac4340adaed1b3",
+    "message": "5.x: Upgrading `merge-descriptors` with allowing minors (#5782)\n\n* Upgrading `merge-descriptors` with allowing minors in v5\r\n\r\n* Using ^2.0.0 as per request\r\n\r\n* Reflecting in History.md.\r\n\r\n* Update History.md",
+    "author": "RobinTail",
+    "committer": "web-flow",
+    "date": "2024-08-23T20:37:27+00:00",
+    "url": "https://github.com/expressjs/express/commit/0b243b1aee0d8774f2b97da2e8ac4340adaed1b3"
+  },
+  {
+    "sha": "a3e7e05e0a435b7b4be25bd38d8d0ca19a773ca9",
+    "message": "docs: specify new instructions for `question` and `discuss`\n\nPR-URL: https://github.com/expressjs/express/pull/5835",
+    "author": "IamLizu",
+    "committer": "web-flow",
+    "date": "2024-08-22T16:25:14+00:00",
+    "url": "https://github.com/expressjs/express/commit/a3e7e05e0a435b7b4be25bd38d8d0ca19a773ca9"
+  },
+  {
+    "sha": "c5addb9a17c5b4c9fccdd2c04153a30595e03385",
+    "message": "deps: path-to-regexp@0.1.8 (#5603)",
+    "author": "blakeembrey",
+    "committer": "web-flow",
+    "date": "2024-08-22T03:15:02+00:00",
+    "url": "https://github.com/expressjs/express/commit/c5addb9a17c5b4c9fccdd2c04153a30595e03385"
+  },
+  {
+    "sha": "e35380a39d94937e3d0f7119e0efbc7cd69d003f",
+    "message": "docs: add @IamLizu to the triage team (#5836)\n\nPR-URL: https://github.com/expressjs/express/pull/5836",
+    "author": "UlisesGascon",
+    "committer": "web-flow",
+    "date": "2024-08-19T20:12:24+00:00",
+    "url": "https://github.com/expressjs/express/commit/e35380a39d94937e3d0f7119e0efbc7cd69d003f"
+  },
+  {
+    "sha": "f5b6e67aed1d8e81c30bd5be7bb88dbbfabfeb64",
+    "message": "docs: update scorecard link (#5814)\n\nCo-authored-by: Ulises Gascón <ulisesgascongonzalez@gmail.com>",
+    "author": "bjohansebas",
+    "committer": "web-flow",
+    "date": "2024-08-18T18:37:51+00:00",
+    "url": "https://github.com/expressjs/express/commit/f5b6e67aed1d8e81c30bd5be7bb88dbbfabfeb64"
+  },
+  {
+    "sha": "09831580ec64c2b53d712dfbf47a47a5790aa560",
+    "message": "refactor: replace 'path-is-absolute' dep with node:path isAbsolute method (#5830)\n\n* refactor: replace 'path-is-absolute' dep with node:path isAbsolute method\r\n\r\n* docs: add path-is-absolute dep removal to History.md",
+    "author": "carpasse",
+    "committer": "web-flow",
+    "date": "2024-08-17T15:21:29+00:00",
+    "url": "https://github.com/expressjs/express/commit/09831580ec64c2b53d712dfbf47a47a5790aa560"
+  },
+  {
+    "sha": "41c054cff1e10f346feb39efe1f66660c0570aab",
+    "message": "chore: upgrade `debug` dep from 3.10 to 4.3.6 (#5829)\n\n* chore: upgrade debug dep from 3.10 to 4.3.6\r\n\r\n* docs: add debug dep upgrade to History.md",
+    "author": "carpasse",
+    "committer": "web-flow",
+    "date": "2024-08-17T15:20:25+00:00",
+    "url": "https://github.com/expressjs/express/commit/41c054cff1e10f346feb39efe1f66660c0570aab"
+  },
+  {
+    "sha": "ecf762ff383c2cefa4e49b4a7e2d7af23a255d5d",
+    "message": "fix(deps)!: send@^1.0.0 (#5786)",
+    "author": "wesleytodd",
+    "committer": "web-flow",
+    "date": "2024-08-09T16:59:53+00:00",
+    "url": "https://github.com/expressjs/express/commit/ecf762ff383c2cefa4e49b4a7e2d7af23a255d5d"
+  },
+  {
+    "sha": "63992bb1d7da401cdf7dfbb9d45d99c63b69c0e6",
+    "message": "Merge branch 'ci/v5-node-lts' into 5-merge",
+    "author": "ctcpip",
+    "committer": "ctcpip",
+    "date": "2024-08-02T21:17:44+00:00",
+    "url": "https://github.com/expressjs/express/commit/63992bb1d7da401cdf7dfbb9d45d99c63b69c0e6"
+  },
+  {
+    "sha": "ea4970605272847b4531605c20531a5312d516b1",
+    "message": "Merge branch 'master' into 5-merge",
+    "author": "ctcpip",
+    "committer": "ctcpip",
+    "date": "2024-08-02T20:53:19+00:00",
+    "url": "https://github.com/expressjs/express/commit/ea4970605272847b4531605c20531a5312d516b1"
+  },
+  {
+    "sha": "dde1f7d6e8d8058edb8c95c8a75a5a58444369de",
+    "message": "Merge branch '5.0' into 5-merge",
+    "author": "ctcpip",
+    "committer": "ctcpip",
+    "date": "2024-08-02T20:38:18+00:00",
+    "url": "https://github.com/expressjs/express/commit/dde1f7d6e8d8058edb8c95c8a75a5a58444369de"
+  },
+  {
+    "sha": "82fc12a40b3e6694e9a2c9b1376e7548d95779f6",
+    "message": "Ignore `expires` and `maxAge` in `res.clearCookie()` (#5792)\n\n* add test for removing user provided expires\r\n\r\n* rework impl and tests to ignore maxAge, do not set it\r\n\r\nthis is to take into account the built-in relative expires when passing\r\na maxAge to res.cookie\r\n\r\nI realized that using maxAge to invalidate cookies inherrently hit this\r\nrelativee expires behavior, and the goal of this PR is not to rework\r\nthat relative expires behavior w/ maxAge, but to prevent users from\r\noverwriting these values by accident when clearing cookies\r\n\r\n* update history.md\r\n\r\n* explicitly delete maxAge instead of setting as undefined\r\n\r\n* drop the spread, use object.assign\r\n\r\n* wording, review comment on history.md\r\n\r\nCo-authored-by: Chris de Almeida <ctcpip@users.noreply.github.com>\r\n\r\n* ♻️ use spread, update supported ecmascript version\r\n\r\n---------\r\n\r\nCo-authored-by: Chris de Almeida <ctcpip@users.noreply.github.com>",
+    "author": "jonchurch",
+    "committer": "web-flow",
+    "date": "2024-08-02T20:26:45+00:00",
+    "url": "https://github.com/expressjs/express/commit/82fc12a40b3e6694e9a2c9b1376e7548d95779f6"
+  },
+  {
+    "sha": "9c756b01050de1d0a52eca507093862fb1cf2fe1",
+    "message": "💚 remove node <11, all failing permanently now",
+    "author": "ctcpip",
+    "committer": "ctcpip",
+    "date": "2024-08-02T18:15:51+00:00",
+    "url": "https://github.com/expressjs/express/commit/9c756b01050de1d0a52eca507093862fb1cf2fe1"
+  },
+  {
+    "sha": "160b91cbf79b595712b694c3513c347551d17fbe",
+    "message": "feat: adopt Node@18 as the minimum supported version (#5803)\n\n- PR-URL: https://github.com/expressjs/express/pull/5803\r\n- This is a BREAKING CHANGE",
+    "author": "UlisesGascon",
+    "committer": "web-flow",
+    "date": "2024-08-02T14:07:36+00:00",
+    "url": "https://github.com/expressjs/express/commit/160b91cbf79b595712b694c3513c347551d17fbe"
+  },
+  {
+    "sha": "d106bf53246eb82aeb925c84c8855c54e17741c2",
+    "message": "Use Array.flat instead of array-flatten (#5677)",
+    "author": "almic",
+    "committer": "web-flow",
+    "date": "2024-08-01T23:42:07+00:00",
+    "url": "https://github.com/expressjs/express/commit/d106bf53246eb82aeb925c84c8855c54e17741c2"
+  },
+  {
+    "sha": "723b5451bbcbab69bc8ded50ccd6545a79b8fe64",
+    "message": "Throw on invalid status codes (#4212)\n\n* check status code is integer, or string integer, in range\r\n\r\n* fix tests, update jsdoc comment for res.status\r\n\r\n* throw if number is string\r\n\r\n* narrow valid range to between 1xx and 5xx\r\n\r\n* disambiguate the error message\r\n\r\n* update skipped tests, remove invalid string test\r\n\r\n* remove invalid float test\r\n\r\n* fixup! remove invalid float test\r\n\r\n* fix invalid range tests error assertions\r\n\r\n* remove unused deprecate function\r\n\r\n* add test to assert on 200.00 coming through as 200\r\n\r\nthis is the behavior of node's underlying HTTP module\r\n\r\n* revert back to throwing only on > 999 and < 100\r\n\r\n* update implementation for > 999\r\n\r\n* add test for 700 status code\r\n\r\n* update history with change\r\n\r\n* update jsdoc\r\n\r\n* clarify jsdoc comment\r\n\r\n* one more round of jsdoc\r\n\r\n* update 501 test\r\n\r\n* add invalid status code test for res.sendStatus\r\n\r\n* add test describe block for valid range\r\n\r\n* fixup! add test describe block for valid range\r\n\r\n* reduce the describe nesting\r\n\r\n* switch to testing status 100, to avoid 100-continue behavior\r\n\r\n* fix 900 test\r\n\r\n* stringify code in thrown RangeError message\r\n\r\n* remove accidentally duplicated res.status method\r\n\r\n* fix error range message\r\n\r\nCo-authored-by: Chris de Almeida <ctcpip@users.noreply.github.com>\r\n\r\n* update sendStatus invalid code test to use sendStatus\r\n\r\n---------\r\n\r\nCo-authored-by: Chris de Almeida <ctcpip@users.noreply.github.com>",
+    "author": "jonchurch",
+    "committer": "web-flow",
+    "date": "2024-07-30T21:49:13+00:00",
+    "url": "https://github.com/expressjs/express/commit/723b5451bbcbab69bc8ded50ccd6545a79b8fe64"
+  },
+  {
+    "sha": "2177f67f5439494f7a29a8d04f744cc20fb9f201",
+    "message": "docs: add OSSF Scorecard badge (#5436)\n\nPR-URL: https://github.com/expressjs/express/pull/5436",
+    "author": "UlisesGascon",
+    "committer": "web-flow",
+    "date": "2024-07-28T10:55:10+00:00",
+    "url": "https://github.com/expressjs/express/commit/2177f67f5439494f7a29a8d04f744cc20fb9f201"
+  },
+  {
+    "sha": "f4bd86ed361ea9710ed0f7b4634e66c8e3b88b40",
+    "message": "Replace Appveyor windows testing with GHA (#5599)\n\nThis PR moves us off of Appveyor for windows testing.\r\n\r\nWe are now doing windows/linux testing on GHA. With the exception of iojs, which we are only testing on Linux and have split out to it's own workflow.\r\n\r\nWe have also added npm-shrinkwrap.json to our gitignore, in order to not have to configure npm in CI to ignore it. If it's never checked in, it shouldn't exist in CI as you need to go out of your way to create it w/ npm.",
+    "author": "jonchurch",
+    "committer": "web-flow",
+    "date": "2024-07-27T18:15:55+00:00",
+    "url": "https://github.com/expressjs/express/commit/f4bd86ed361ea9710ed0f7b4634e66c8e3b88b40"
+  },
+  {
+    "sha": "c96c690dc087d121137c97318215e03a432395c5",
+    "message": "Merge branch 'master' into 5.0",
+    "author": "ctcpip",
+    "committer": "ctcpip",
+    "date": "2024-07-25T20:59:34+00:00",
+    "url": "https://github.com/expressjs/express/commit/c96c690dc087d121137c97318215e03a432395c5"
+  },
+  {
+    "sha": "088856c3f82d5101d2831db8516e1ec991eb426a",
+    "message": "💚 add legacy CI, clean up",
+    "author": "ctcpip",
+    "committer": "ctcpip",
+    "date": "2024-07-25T17:30:07+00:00",
+    "url": "https://github.com/expressjs/express/commit/088856c3f82d5101d2831db8516e1ec991eb426a"
+  },
+  {
+    "sha": "2ec589c1133e2eec29a951b4976c50db638f7dd5",
+    "message": "Fix Contributor Covenant link definition reference in attribution section (#5762)",
+    "author": "IamLizu",
+    "committer": "web-flow",
+    "date": "2024-07-17T20:44:03+00:00",
+    "url": "https://github.com/expressjs/express/commit/2ec589c1133e2eec29a951b4976c50db638f7dd5"
+  },
+  {
+    "sha": "4cf7eed927d3ccd3f1d0c9a14d562ec0a1635e86",
+    "message": "remove minor version pinning from ci (#5722)",
+    "author": "jonchurch",
+    "committer": "web-flow",
+    "date": "2024-06-26T22:23:19+00:00",
+    "url": "https://github.com/expressjs/express/commit/4cf7eed927d3ccd3f1d0c9a14d562ec0a1635e86"
+  },
+  {
+    "sha": "6d084715ba6ca5301e9ac1efe4309e555973b364",
+    "message": "📝 update people, add ctcpip to TC (#5683)",
+    "author": "ctcpip",
+    "committer": "web-flow",
+    "date": "2024-06-10T21:19:11+00:00",
+    "url": "https://github.com/expressjs/express/commit/6d084715ba6ca5301e9ac1efe4309e555973b364"
+  },
+  {
+    "sha": "61421a8c0c2abf011868d90df93813992e3c7563",
+    "message": "skip QUERY tests for Node 21 only, still not supported (#5695)\n\n* skip QUERY tests for Node 21 only, still not supported\r\n\r\nQUERY support has now landed in Node 22.2.0, but is still not supported\r\nin 21.7.3\r\n\r\nQUERY showed up in http.METHODS in 21.7.2. Only Node versions after that\r\nwill attempt to run tests for it, based on the way we dynamically test\r\nmembers of the http.METHODS array from Node\r\n\r\n* update CI to run on 21.7 and 22.2",
+    "author": "jonchurch",
+    "committer": "web-flow",
+    "date": "2024-06-09T03:25:42+00:00",
+    "url": "https://github.com/expressjs/express/commit/61421a8c0c2abf011868d90df93813992e3c7563"
+  },
+  {
+    "sha": "f42b160bbc0c391c06cad1c6c37eea5305f78cd2",
+    "message": "[v4] Deprecate `res.clearCookie` accepting `options.maxAge` and `options.expires` (#5672)\n\n* add deprecation notice for res.clearCookie maxAge/expires\r\n\r\n* update History.md for clearCookie deprecation change\r\n\r\n* add tests to codify deprecated behavior\r\n\r\nCo-authored-by: Chris de Almeida <ctcpip@users.noreply.github.com>\r\n\r\n---------\r\n\r\nCo-authored-by: Chris de Almeida <ctcpip@users.noreply.github.com>",
+    "author": "jonchurch",
+    "committer": "web-flow",
+    "date": "2024-06-07T23:48:48+00:00",
+    "url": "https://github.com/expressjs/express/commit/f42b160bbc0c391c06cad1c6c37eea5305f78cd2"
+  },
+  {
+    "sha": "689073d657b646b5d01448a6a69f88016f40761b",
+    "message": "✨ bring back query tests for node 21 (#5690)",
+    "author": "ctcpip",
+    "committer": "web-flow",
+    "date": "2024-06-05T21:25:58+00:00",
+    "url": "https://github.com/expressjs/express/commit/689073d657b646b5d01448a6a69f88016f40761b"
+  },
+  {
+    "sha": "2803a2b35ae37209a44a8d3b19c141482fd57437",
+    "message": "docs: add @UlisesGascon as captain for cookie-parser (#5666)",
+    "author": "UlisesGascon",
+    "committer": "web-flow",
+    "date": "2024-05-22T22:29:16+00:00",
+    "url": "https://github.com/expressjs/express/commit/2803a2b35ae37209a44a8d3b19c141482fd57437"
+  },
+  {
+    "sha": "ee40a881f5d8cb4ce71bc45262fde8e4b7640d05",
+    "message": "call callback once on listen error",
+    "author": "wesleytodd",
+    "committer": "wesleytodd",
+    "date": "2017-02-20T23:36:39+00:00",
+    "url": "https://github.com/expressjs/express/commit/ee40a881f5d8cb4ce71bc45262fde8e4b7640d05"
+  },
+  {
+    "sha": "a7d6d29ed3a8eeb91954447696d1a28b982702a4",
+    "message": "Add @UlisesGascon to mime repos\n\nCo-authored-by: Ulises Gascón <ulisesgascongonzalez@gmail.com>",
+    "author": "blakeembrey",
+    "committer": "wesleytodd",
+    "date": "2024-05-13T23:12:36+00:00",
+    "url": "https://github.com/expressjs/express/commit/a7d6d29ed3a8eeb91954447696d1a28b982702a4"
+  },
+  {
+    "sha": "897290b68549034fb12f7bbb2cf6dae6c6f36096",
+    "message": "List and sort all projects, add captains",
+    "author": "blakeembrey",
+    "committer": "wesleytodd",
+    "date": "2024-05-10T23:09:39+00:00",
+    "url": "https://github.com/expressjs/express/commit/897290b68549034fb12f7bbb2cf6dae6c6f36096"
+  },
+  {
+    "sha": "700349ffaf6140195a2d5f8173dd732c90c5aacc",
+    "message": "doc: add table of contents, tc/triager lists to readme (#5619)\n\n* doc: updated readme file\r\n\r\n* doc: updated readme file for doc lint\r\n\r\n* Update Readme.md\r\n\r\nCo-authored-by: krzysdz <krzysdz@users.noreply.github.com>\r\n\r\n* Update Readme.md\r\n\r\nCo-authored-by: Ulises Gascón <ulisesgascongonzalez@gmail.com>\r\n\r\n* Update Readme.md\r\n\r\nCo-authored-by: Ulises Gascón <ulisesgascongonzalez@gmail.com>\r\n\r\n* Update Readme.md\r\n\r\nCo-authored-by: Christine Belzie <105683440+CBID2@users.noreply.github.com>\r\n\r\n* repair readme\r\n\r\n* added Emeritus area\r\n\r\n* Add @carpasse to the triager team\r\n\r\n* removed old collaborators\r\n\r\n* add missing triagers\r\n\r\n* lint\r\n\r\n* Update Readme.md\r\n\r\nCo-authored-by: Jon Church <me@jonchurch.com>\r\n\r\n* Update Readme.md\r\n\r\nCo-authored-by: Jon Church <me@jonchurch.com>\r\n\r\n* dedent to fix ToC spacing\r\n\r\n* fixup! dedent to fix ToC spacing\r\n\r\n* us @ for jonchurch\r\n\r\n* format names to use github handles first, single line\r\n\r\n* added emeritus triagers\r\n\r\n* edited title\r\n\r\n* added emeritus team members\r\n\r\n* added menu head\r\n\r\n* edited emeritus\r\n\r\n* Update Readme.md\r\n\r\nCo-authored-by: Jon Church <me@jonchurch.com>\r\n\r\n* Update Readme.md\r\n\r\nCo-authored-by: Jon Church <me@jonchurch.com>\r\n\r\n* edits to TC and anchors\r\n\r\n* Update Readme.md\r\n\r\nCo-authored-by: Jon Church <me@jonchurch.com>\r\n\r\n* Update Readme.md\r\n\r\nCo-authored-by: Jon Church <me@jonchurch.com>\r\n\r\n* Update Readme.md\r\n\r\nCo-authored-by: Jon Church <me@jonchurch.com>\r\n\r\n* Update Readme.md\r\n\r\nCo-authored-by: Jon Church <me@jonchurch.com>\r\n\r\n* Update Readme.md\r\n\r\nCo-authored-by: Jon Church <me@jonchurch.com>\r\n\r\n* Update Readme.md\r\n\r\nCo-authored-by: Ulises Gascón <ulisesgascongonzalez@gmail.com>\r\n\r\n* Update Readme.md\r\n\r\nCo-authored-by: Ulises Gascón <ulisesgascongonzalez@gmail.com>\r\n\r\n* Update Readme.md\r\n\r\nCo-authored-by: Ulises Gascón <ulisesgascongonzalez@gmail.com>\r\n\r\n* Update Readme.md\r\n\r\nCo-authored-by: Ulises Gascón <ulisesgascongonzalez@gmail.com>\r\n\r\n* Update Readme.md\r\n\r\nCo-authored-by: Ulises Gascón <ulisesgascongonzalez@gmail.com>\r\n\r\n---------\r\n\r\nCo-authored-by: Mert Can Altin <mert.altin@trendyol.com>\r\nCo-authored-by: krzysdz <krzysdz@users.noreply.github.com>\r\nCo-authored-by: Ulises Gascón <ulisesgascongonzalez@gmail.com>\r\nCo-authored-by: Christine Belzie <105683440+CBID2@users.noreply.github.com>\r\nCo-authored-by: Jon Church <me@jonchurch.com>",
+    "author": "mertcanaltin",
+    "committer": "web-flow",
+    "date": "2024-05-08T21:02:11+00:00",
+    "url": "https://github.com/expressjs/express/commit/700349ffaf6140195a2d5f8173dd732c90c5aacc"
+  },
+  {
+    "sha": "4b9cd2fd0e13519a16bc36e8b4212e7924698b2e",
+    "message": "add support Node.js@22 in the CI (#5627)\n\nCo-authored-by: Mert Can Altin <mert.altin@trendyol.com>",
+    "author": "mertcanaltin",
+    "committer": "web-flow",
+    "date": "2024-05-04T22:15:53+00:00",
+    "url": "https://github.com/expressjs/express/commit/4b9cd2fd0e13519a16bc36e8b4212e7924698b2e"
+  },
+  {
+    "sha": "b44191eb3de5fcc94b384d7d6028b8c9a0144231",
+    "message": "ignore ETAG query test as well, reuse skip util (#5639)",
+    "author": "jonchurch",
+    "committer": "web-flow",
+    "date": "2024-05-04T22:01:42+00:00",
+    "url": "https://github.com/expressjs/express/commit/b44191eb3de5fcc94b384d7d6028b8c9a0144231"
+  },
+  {
+    "sha": "8417c60fcfd7a9523e8783fd3f489d771df1ce44",
+    "message": "skip QUERY method test (#5628)",
+    "author": "jonchurch",
+    "committer": "web-flow",
+    "date": "2024-05-04T21:09:52+00:00",
+    "url": "https://github.com/expressjs/express/commit/8417c60fcfd7a9523e8783fd3f489d771df1ce44"
+  },
+  {
+    "sha": "bf91946bd406b0c6f045fe81331de1725e9cee43",
+    "message": "deps: encodeurl@~2.0.0 (#5569)",
+    "author": "blakeembrey",
+    "committer": "web-flow",
+    "date": "2024-05-04T20:53:09+00:00",
+    "url": "https://github.com/expressjs/express/commit/bf91946bd406b0c6f045fe81331de1725e9cee43"
+  },
+  {
+    "sha": "26801a0afdd73258ee3c3685e30d5d4040c1558d",
+    "message": "Use object with null prototype for settings closes #4835",
+    "author": "EvanHahn",
+    "committer": "wesleytodd",
+    "date": "2022-02-21T18:17:50+00:00",
+    "url": "https://github.com/expressjs/express/commit/26801a0afdd73258ee3c3685e30d5d4040c1558d"
+  },
+  {
+    "sha": "14439731f968c1ec6015227d747ede32d3fbf676",
+    "message": "Use object with null prototype for various app properties\n\n`app.cache`, `app.engines`, and `app.settings` are now created with\n`Object.create(null)` instead of `{}`.\n\nThis also updates a test to ensure that `app.locals` is created the same\nway.",
+    "author": "EvanHahn",
+    "committer": "wesleytodd",
+    "date": "2022-03-17T17:34:13+00:00",
+    "url": "https://github.com/expressjs/express/commit/14439731f968c1ec6015227d747ede32d3fbf676"
+  },
+  {
+    "sha": "d97d79ed9a25099ec4f0537ad8bf2a9378350a6b",
+    "message": "docs: add UlisesGascon as triage initiative captain",
+    "author": "UlisesGascon",
+    "committer": "UlisesGascon",
+    "date": "2024-04-17T12:25:38+00:00",
+    "url": "https://github.com/expressjs/express/commit/d97d79ed9a25099ec4f0537ad8bf2a9378350a6b"
+  },
+  {
+    "sha": "26e53f0fbcaf1fa71a68a42dcd6c17af05fe6ac9",
+    "message": "ci: add CodeQL (SAST) (#5433)\n\nPR-URL: https://github.com/expressjs/express/pull/5433\r\n\r\n---------\r\n\r\nCo-authored-by: Íñigo Marquínez Prado <25435858+inigomarquinez@users.noreply.github.com>",
+    "author": "UlisesGascon",
+    "committer": "web-flow",
+    "date": "2024-04-17T13:13:07+00:00",
+    "url": "https://github.com/expressjs/express/commit/26e53f0fbcaf1fa71a68a42dcd6c17af05fe6ac9"
+  },
+  {
+    "sha": "6abec204c0a6dc0b2a7adcd6f118ca5fb757e4aa",
+    "message": "docs: update triage nomination policy (#5600)\n\nPR-URL: https://github.com/expressjs/express/pull/5600",
+    "author": "UlisesGascon",
+    "committer": "web-flow",
+    "date": "2024-04-17T11:53:16+00:00",
+    "url": "https://github.com/expressjs/express/commit/6abec204c0a6dc0b2a7adcd6f118ca5fb757e4aa"
+  },
+  {
+    "sha": "4b3b8cc231381fe9357d7d98f6afd3e8e9f9d63c",
+    "message": "feat: adopt Node@18 as the minimum supported version",
+    "author": "UlisesGascon",
+    "committer": "UlisesGascon",
+    "date": "2024-04-11T17:19:47+00:00",
+    "url": "https://github.com/expressjs/express/commit/4b3b8cc231381fe9357d7d98f6afd3e8e9f9d63c"
+  },
+  {
+    "sha": "e9bcdd399b244079f4cf77dd5ffa58c5831b8b90",
+    "message": "ci: adopt Node@18 as the minimum supported version",
+    "author": "UlisesGascon",
+    "committer": "UlisesGascon",
+    "date": "2024-04-11T17:16:20+00:00",
+    "url": "https://github.com/expressjs/express/commit/e9bcdd399b244079f4cf77dd5ffa58c5831b8b90"
+  },
+  {
+    "sha": "815f799310a5627c000d4a5156c1c958e4947b4c",
+    "message": "docs: update reference to the threat model (#5590)\n\nPR: https://github.com/expressjs/express/pull/5590",
+    "author": "inigomarquinez",
+    "committer": "web-flow",
+    "date": "2024-04-10T16:53:52+00:00",
+    "url": "https://github.com/expressjs/express/commit/815f799310a5627c000d4a5156c1c958e4947b4c"
+  },
+  {
+    "sha": "7f9e5843b9690267cf87efe63b48d45425f9ebc3",
+    "message": "add jonchurch as repo captain on several packages",
+    "author": "jonchurch",
+    "committer": "wesleytodd",
+    "date": "2024-04-08T13:02:12+00:00",
+    "url": "https://github.com/expressjs/express/commit/7f9e5843b9690267cf87efe63b48d45425f9ebc3"
+  },
+  {
+    "sha": "93cf646d5c3643b0d14563795eb45aba583b1568",
+    "message": "docs: add blakeembrey as captain for encodeurl (#5579)",
+    "author": "blakeembrey",
+    "committer": "web-flow",
+    "date": "2024-04-07T16:40:16+00:00",
+    "url": "https://github.com/expressjs/express/commit/93cf646d5c3643b0d14563795eb45aba583b1568"
+  },
+  {
+    "sha": "2676a1f281e8f1cc73591d3fa8917344dcc60d38",
+    "message": "docs: add reference to the Threat Model\n\n* docs: add Threat Model\r\n\r\n* docs: update reference\r\n\r\nCo-authored-by: Chris de Almeida <ctcpip@users.noreply.github.com>\r\n\r\n* docs: improve readability\r\n\r\nCo-authored-by: Chris de Almeida <ctcpip@users.noreply.github.com>\r\n\r\n* docs: add reference to the Threat Model\r\n\r\n---------\r\n\r\nCo-authored-by: Chris de Almeida <ctcpip@users.noreply.github.com>",
+    "author": "UlisesGascon",
+    "committer": "web-flow",
+    "date": "2024-04-04T11:01:35+00:00",
+    "url": "https://github.com/expressjs/express/commit/2676a1f281e8f1cc73591d3fa8917344dcc60d38"
+  },
+  {
+    "sha": "6da57c7819dfefa228ab68c884d701a8cf45f39b",
+    "message": "remove examples from the ignore",
+    "author": "jonchurch",
+    "committer": "wesleytodd",
+    "date": "2024-03-26T02:45:13+00:00",
+    "url": "https://github.com/expressjs/express/commit/6da57c7819dfefa228ab68c884d701a8cf45f39b"
+  },
+  {
+    "sha": "d546f93f2f4658c3c03828afacc6dfd26788f7a7",
+    "message": "add develop to branches",
+    "author": "jonchurch",
+    "committer": "wesleytodd",
+    "date": "2024-03-26T02:29:05+00:00",
+    "url": "https://github.com/expressjs/express/commit/d546f93f2f4658c3c03828afacc6dfd26788f7a7"
+  },
+  {
+    "sha": "4771ba2bc3b5c6c26dd28783f0dc962d008edab8",
+    "message": "crib fastify's ci concurrency logic\n\nhttps://github.com/fastify/fastify/blob/76674fdf46e4da5f1c18e0c86f615c4b538282cd/.github/workflows/ci.yml#L18",
+    "author": "jonchurch",
+    "committer": "wesleytodd",
+    "date": "2024-03-26T02:12:28+00:00",
+    "url": "https://github.com/expressjs/express/commit/4771ba2bc3b5c6c26dd28783f0dc962d008edab8"
+  },
+  {
+    "sha": "3ae704f67fbbea3d6ac6aeb9563b5bc48615743f",
+    "message": "update ci push trigger only to some branches, ignore examples, .md",
+    "author": "jonchurch",
+    "committer": "wesleytodd",
+    "date": "2024-03-26T01:43:35+00:00",
+    "url": "https://github.com/expressjs/express/commit/3ae704f67fbbea3d6ac6aeb9563b5bc48615743f"
+  },
+  {
+    "sha": "8b6d34963d0bf0944d7da2da6fb2b71e36a61421",
+    "message": "Update Security.md\n\nCo-authored-by: Chris de Almeida <ctcpip@users.noreply.github.com>",
+    "author": "marco-ippolito",
+    "committer": "wesleytodd",
+    "date": "2024-03-26T16:01:30+00:00",
+    "url": "https://github.com/expressjs/express/commit/8b6d34963d0bf0944d7da2da6fb2b71e36a61421"
+  },
+  {
+    "sha": "36b814811079d8d242e69257de46576822d6bb4f",
+    "message": "Update Security.md\n\nCo-authored-by: Chris de Almeida <ctcpip@users.noreply.github.com>",
+    "author": "marco-ippolito",
+    "committer": "wesleytodd",
+    "date": "2024-03-26T16:01:17+00:00",
+    "url": "https://github.com/expressjs/express/commit/36b814811079d8d242e69257de46576822d6bb4f"
+  },
+  {
+    "sha": "6d98d2e1103dfe73cb8efc47521d42c269e5bf08",
+    "message": "Update Release-Process.md\n\nCo-authored-by: Chris de Almeida <ctcpip@users.noreply.github.com>",
+    "author": "marco-ippolito",
+    "committer": "wesleytodd",
+    "date": "2024-03-26T16:01:11+00:00",
+    "url": "https://github.com/expressjs/express/commit/6d98d2e1103dfe73cb8efc47521d42c269e5bf08"
+  },
+  {
+    "sha": "51a76366e34a9d5ac238c48ebfbd20a020cb635e",
+    "message": "refactor: reword to pre-releases",
+    "author": "marco-ippolito",
+    "committer": "wesleytodd",
+    "date": "2024-03-26T14:44:10+00:00",
+    "url": "https://github.com/expressjs/express/commit/51a76366e34a9d5ac238c48ebfbd20a020cb635e"
+  },
+  {
+    "sha": "4e3f95c0ea4ba6b3f116e65dbb5828e918ea25fb",
+    "message": "Update Security.md\n\nCo-authored-by: Wes Todd <wes@wesleytodd.com>",
+    "author": "marco-ippolito",
+    "committer": "wesleytodd",
+    "date": "2024-03-26T14:41:07+00:00",
+    "url": "https://github.com/expressjs/express/commit/4e3f95c0ea4ba6b3f116e65dbb5828e918ea25fb"
+  },
+  {
+    "sha": "88bd6d8e3a91f2059a89493a32952c5e01a1b40a",
+    "message": "Update Release-Process.md\n\nCo-authored-by: Wes Todd <wes@wesleytodd.com>",
+    "author": "marco-ippolito",
+    "committer": "wesleytodd",
+    "date": "2024-03-26T14:32:34+00:00",
+    "url": "https://github.com/expressjs/express/commit/88bd6d8e3a91f2059a89493a32952c5e01a1b40a"
+  },
+  {
+    "sha": "51595d402ba155877e48a2a6c807b956a6d6d376",
+    "message": "feat: document beta releases expectations",
+    "author": "marco-ippolito",
+    "committer": "wesleytodd",
+    "date": "2024-03-26T11:37:28+00:00",
+    "url": "https://github.com/expressjs/express/commit/51595d402ba155877e48a2a6c807b956a6d6d376"
+  },
+  {
+    "sha": "94669f9289fdd1c640b0c35acf4d9f8e996a646c",
+    "message": "remove duplicate location test for data uri",
+    "author": "wesleytodd",
+    "committer": "wesleytodd",
+    "date": "2024-03-25T15:03:18+00:00",
+    "url": "https://github.com/expressjs/express/commit/94669f9289fdd1c640b0c35acf4d9f8e996a646c"
+  },
+  {
+    "sha": "cd7d79f92a7209b09aa9b065b0643c1bec55ed1d",
+    "message": "v5.0.0-beta.3",
+    "author": "wesleytodd",
+    "committer": "wesleytodd",
+    "date": "2024-03-25T14:41:30+00:00",
+    "url": "https://github.com/expressjs/express/commit/cd7d79f92a7209b09aa9b065b0643c1bec55ed1d"
+  },
+  {
+    "sha": "5e2345e966c81b656a121454b207a928c4818c63",
+    "message": "Merge branch '5.0' into 5.x",
+    "author": "wesleytodd",
+    "committer": "wesleytodd",
+    "date": "2024-03-25T14:38:58+00:00",
+    "url": "https://github.com/expressjs/express/commit/5e2345e966c81b656a121454b207a928c4818c63"
+  },
+  {
+    "sha": "6415f7035b3675ec4eaee3b91973d7d3b0464ca9",
+    "message": "Merge tag '4.19.2' into 5.0\n\n4.19.2",
+    "author": "wesleytodd",
+    "committer": "wesleytodd",
+    "date": "2024-03-25T14:37:02+00:00",
+    "url": "https://github.com/expressjs/express/commit/6415f7035b3675ec4eaee3b91973d7d3b0464ca9"
+  },
+  {
+    "sha": "b28db2c12c3bd9cd763316824446f79bf81e0686",
+    "message": "4.19.2",
+    "author": "wesleytodd",
+    "committer": "wesleytodd",
+    "date": "2024-03-25T14:26:03+00:00",
+    "url": "https://github.com/expressjs/express/commit/b28db2c12c3bd9cd763316824446f79bf81e0686"
+  },
+  {
+    "sha": "0b746953c4bd8e377123527db11f9cd866e39f94",
+    "message": "Improved fix for open redirect allow list bypass\n\nCo-authored-by: Jon Church <me@jonchurch.com>\nCo-authored-by: Blake Embrey <hello@blakeembrey.com>",
+    "author": "wesleytodd",
+    "committer": "wesleytodd",
+    "date": "2024-03-21T17:13:56+00:00",
+    "url": "https://github.com/expressjs/express/commit/0b746953c4bd8e377123527db11f9cd866e39f94"
+  },
+  {
+    "sha": "04bc62787be974874bc1467b23606c36bc9779ba",
+    "message": "4.19.2",
+    "author": "wesleytodd",
+    "committer": "wesleytodd",
+    "date": "2024-03-25T14:26:03+00:00",
+    "url": "https://github.com/expressjs/express/commit/04bc62787be974874bc1467b23606c36bc9779ba"
+  },
+  {
+    "sha": "da4d763ff6ba9df6dbd8f1f0b1d05412dda934d5",
+    "message": "Improved fix for open redirect allow list bypass\n\nCo-authored-by: Jon Church <me@jonchurch.com>\nCo-authored-by: Blake Embrey <hello@blakeembrey.com>",
+    "author": "wesleytodd",
+    "committer": "wesleytodd",
+    "date": "2024-03-21T17:13:56+00:00",
+    "url": "https://github.com/expressjs/express/commit/da4d763ff6ba9df6dbd8f1f0b1d05412dda934d5"
+  },
+  {
+    "sha": "7091ec17f046a12a294155e6584f8da699fa160d",
+    "message": "5.0.0-beta.2",
+    "author": "wesleytodd",
+    "committer": "wesleytodd",
+    "date": "2024-03-21T03:00:19+00:00",
+    "url": "https://github.com/expressjs/express/commit/7091ec17f046a12a294155e6584f8da699fa160d"
+  },
+  {
+    "sha": "416ba025a1fb77f0762eb25ae0d6fc79035a2fbd",
+    "message": "build: disable test for 4.x which is failing in v5",
+    "author": "wesleytodd",
+    "committer": "wesleytodd",
+    "date": "2024-03-21T02:47:11+00:00",
+    "url": "https://github.com/expressjs/express/commit/416ba025a1fb77f0762eb25ae0d6fc79035a2fbd"
+  },
+  {
+    "sha": "60fb1d2acd7fbee2bbcc2e0702709cc0a7be40dd",
+    "message": "Merge tag '4.19.1' into 5.x\n\n4.19.1",
+    "author": "wesleytodd",
+    "committer": "wesleytodd",
+    "date": "2024-03-21T02:17:26+00:00",
+    "url": "https://github.com/expressjs/express/commit/60fb1d2acd7fbee2bbcc2e0702709cc0a7be40dd"
+  },
+  {
+    "sha": "e9f9aaeebd13d0ca57e59828a96eb88cb61888bd",
+    "message": "Merge tag '4.19.0' into 5.x\n\n4.19.0",
+    "author": "wesleytodd",
+    "committer": "wesleytodd",
+    "date": "2024-03-21T02:14:00+00:00",
+    "url": "https://github.com/expressjs/express/commit/e9f9aaeebd13d0ca57e59828a96eb88cb61888bd"
+  },
+  {
+    "sha": "4f0f6cc67d531431c096ea006c2191b92931bbc3",
+    "message": "4.19.1",
+    "author": "wesleytodd",
+    "committer": "wesleytodd",
+    "date": "2024-03-20T22:17:59+00:00",
+    "url": "https://github.com/expressjs/express/commit/4f0f6cc67d531431c096ea006c2191b92931bbc3"
+  },
+  {
+    "sha": "a003cfab034fbadb1c78ae337ee8ab389adda217",
+    "message": "Allow passing non-strings to res.location with new encoding handling checks fixes #5554 #5555",
+    "author": "wesleytodd",
+    "committer": "wesleytodd",
+    "date": "2024-03-20T21:39:46+00:00",
+    "url": "https://github.com/expressjs/express/commit/a003cfab034fbadb1c78ae337ee8ab389adda217"
+  },
+  {
+    "sha": "a1fa90fcea7d8e844e1c9938ad095d62669c3abd",
+    "message": "fixed un-edited version in history.md for 4.19.0",
+    "author": "wesleytodd",
+    "committer": "wesleytodd",
+    "date": "2024-03-20T21:39:46+00:00",
+    "url": "https://github.com/expressjs/express/commit/a1fa90fcea7d8e844e1c9938ad095d62669c3abd"
+  },
+  {
+    "sha": "11f2b1db227fd42c2508c427032c1ec671b306be",
+    "message": "build: fix build due to inconsistent supertest behavior in older versions",
+    "author": "wesleytodd",
+    "committer": "wesleytodd",
+    "date": "2024-03-20T16:33:31+00:00",
+    "url": "https://github.com/expressjs/express/commit/11f2b1db227fd42c2508c427032c1ec671b306be"
+  },
+  {
+    "sha": "084e36506a18774f85206a65d8da04dc1107fc1b",
+    "message": "4.19.0",
+    "author": "wesleytodd",
+    "committer": "wesleytodd",
+    "date": "2024-03-20T15:09:10+00:00",
+    "url": "https://github.com/expressjs/express/commit/084e36506a18774f85206a65d8da04dc1107fc1b"
+  },
+  {
+    "sha": "0867302ddbde0e9463d0564fea5861feb708c2dd",
+    "message": "Prevent open redirect allow list bypass due to encodeurl\n\nCo-authored-by: Jon Church <me@jonchurch.com>",
+    "author": "FDrag0n",
+    "committer": "wesleytodd",
+    "date": "2024-03-15T07:49:01+00:00",
+    "url": "https://github.com/expressjs/express/commit/0867302ddbde0e9463d0564fea5861feb708c2dd"
+  },
+  {
+    "sha": "567c9c665d0de4c344b8e160146050770233783c",
+    "message": "Add note on how to update docs for new release (#5541)\n\n* Update Release-Process.md\r\n\r\nAdd note about updating docs.\r\n\r\n* Update Release-Process.md\r\n\r\n* Update Release-Process.md",
+    "author": "crandmck",
+    "committer": "web-flow",
+    "date": "2024-03-16T17:57:42+00:00",
+    "url": "https://github.com/expressjs/express/commit/567c9c665d0de4c344b8e160146050770233783c"
+  },
+  {
+    "sha": "69a4cf2819c4449ec6ea45649691fb43a528d5d1",
+    "message": "deps: cookie@0.6.0\n\ncloses #5404",
+    "author": "rhodgkins",
+    "committer": "wesleytodd",
+    "date": "2024-01-11T11:36:11+00:00",
+    "url": "https://github.com/expressjs/express/commit/69a4cf2819c4449ec6ea45649691fb43a528d5d1"
+  },
+  {
+    "sha": "4ee853e837dcc6c6c9f93c52278abe775c717fa1",
+    "message": "docs: loosen TC activity rules",
+    "author": "wesleytodd",
+    "committer": "UlisesGascon",
+    "date": "2024-02-28T20:49:11+00:00",
+    "url": "https://github.com/expressjs/express/commit/4ee853e837dcc6c6c9f93c52278abe775c717fa1"
+  },
+  {
+    "sha": "414854b82ea4312f50641ddf7668c9194c3c209c",
+    "message": "docs: nominating @wesleytodd to be project captian",
+    "author": "wesleytodd",
+    "committer": "UlisesGascon",
+    "date": "2024-02-29T14:49:34+00:00",
+    "url": "https://github.com/expressjs/express/commit/414854b82ea4312f50641ddf7668c9194c3c209c"
+  },
+  {
+    "sha": "06c6b88808f6d836afc58296812235a96d708b33",
+    "message": "docs: update release date",
+    "author": "UlisesGascon",
+    "committer": "UlisesGascon",
+    "date": "2024-03-10T19:04:02+00:00",
+    "url": "https://github.com/expressjs/express/commit/06c6b88808f6d836afc58296812235a96d708b33"
+  },
+  {
+    "sha": "1b51edac7c5f2844e23602164a52643bb625993a",
+    "message": "4.18.3",
+    "author": "UlisesGascon",
+    "committer": "UlisesGascon",
+    "date": "2024-02-26T19:20:53+00:00",
+    "url": "https://github.com/expressjs/express/commit/1b51edac7c5f2844e23602164a52643bb625993a"
+  },
+  {
+    "sha": "b625132864ef40b1fb119ff7c7b984573a7974c6",
+    "message": "build: pin Node 21.x to minor\n\nCo-authored-by: Aravind Nair <22199259+aravindvnair99@users.noreply.github.com>\ncloses #5430",
+    "author": "UlisesGascon",
+    "committer": "UlisesGascon",
+    "date": "2024-02-20T07:44:34+00:00",
+    "url": "https://github.com/expressjs/express/commit/b625132864ef40b1fb119ff7c7b984573a7974c6"
+  },
+  {
+    "sha": "e3eca805847e0057ab1c83e7d61a6cc1c1ca47f1",
+    "message": "build: pin Node 21.x to minor\n\nCo-authored-by: Aravind Nair <22199259+aravindvnair99@users.noreply.github.com>",
+    "author": "UlisesGascon",
+    "committer": "UlisesGascon",
+    "date": "2024-02-20T07:44:27+00:00",
+    "url": "https://github.com/expressjs/express/commit/e3eca805847e0057ab1c83e7d61a6cc1c1ca47f1"
+  },
+  {
+    "sha": "23b44b3ddd45bc68487cc34cd576b117ba9d2609",
+    "message": "build: support Node.js 21.6.2",
+    "author": "UlisesGascon",
+    "committer": "UlisesGascon",
+    "date": "2024-02-17T17:23:09+00:00",
+    "url": "https://github.com/expressjs/express/commit/23b44b3ddd45bc68487cc34cd576b117ba9d2609"
+  },
+  {
+    "sha": "b9fea1224516e372f6f63480cc1830e5f6ee63e6",
+    "message": "build: support Node.js 21.x in appveyor",
+    "author": "UlisesGascon",
+    "committer": "UlisesGascon",
+    "date": "2024-02-02T15:31:54+00:00",
+    "url": "https://github.com/expressjs/express/commit/b9fea1224516e372f6f63480cc1830e5f6ee63e6"
+  },
+  {
+    "sha": "c259c3407f8c503c83d95fb1f30b132b73bb6388",
+    "message": "build: support Node.js 21.x",
+    "author": "UlisesGascon",
+    "committer": "UlisesGascon",
+    "date": "2024-02-02T14:38:07+00:00",
+    "url": "https://github.com/expressjs/express/commit/c259c3407f8c503c83d95fb1f30b132b73bb6388"
+  },
+  {
+    "sha": "fdeb1d3176d11506557388ecaa2fe6a250e17efc",
+    "message": "build: support Node.js 20.x in appveyor\n\ncloses #5429",
+    "author": "UlisesGascon",
+    "committer": "UlisesGascon",
+    "date": "2024-02-02T15:31:12+00:00",
+    "url": "https://github.com/expressjs/express/commit/fdeb1d3176d11506557388ecaa2fe6a250e17efc"
+  },
+  {
+    "sha": "734b28190085c052e3ecd9c7d0b9595d9edb1b85",
+    "message": "build: support Node.js 20.x",
+    "author": "UlisesGascon",
+    "committer": "UlisesGascon",
+    "date": "2024-02-02T14:35:20+00:00",
+    "url": "https://github.com/expressjs/express/commit/734b28190085c052e3ecd9c7d0b9595d9edb1b85"
+  },
+  {
+    "sha": "0e3ab6ec215fc297473323fb1e8d0df03033e774",
+    "message": "examples: improve view count in cookie-sessions\n\ncloses #5414",
+    "author": "Dmitry-Kondar",
+    "committer": "dougwilson",
+    "date": "2024-01-27T18:29:09+00:00",
+    "url": "https://github.com/expressjs/express/commit/0e3ab6ec215fc297473323fb1e8d0df03033e774"
+  },
+  {
+    "sha": "59af63ac2e6aea6a9cefb6fe27705ccf024d8373",
+    "message": "build: Node.js@18.19\n\ncloses #5490",
+    "author": "UlisesGascon",
+    "committer": "dougwilson",
+    "date": "2024-02-17T17:26:40+00:00",
+    "url": "https://github.com/expressjs/express/commit/59af63ac2e6aea6a9cefb6fe27705ccf024d8373"
+  },
+  {
+    "sha": "e720c5a21bfed5a9c73b2407797023bacad6980e",
+    "message": "docs: add documentation for benchmarks\n\ncloses #5312",
+    "author": "UlisesGascon",
+    "committer": "dougwilson",
+    "date": "2023-11-11T19:02:47+00:00",
+    "url": "https://github.com/expressjs/express/commit/e720c5a21bfed5a9c73b2407797023bacad6980e"
+  },
+  {
+    "sha": "3abea7f8189c73f7f219d8878343d961eb9a4910",
+    "message": "examples: remove multipart example\n\nCloses #5193\ncloses #5195",
+    "author": "riddlew",
+    "committer": "dougwilson",
+    "date": "2023-05-18T13:26:47+00:00",
+    "url": "https://github.com/expressjs/express/commit/3abea7f8189c73f7f219d8878343d961eb9a4910"
+  },
+  {
+    "sha": "2a89eb5c749a168820d6ea96723ad8a7e979a58b",
+    "message": "tests: fix handling multiple callbacks\n\ncloses #5233",
+    "author": "kristof-low",
+    "committer": "dougwilson",
+    "date": "2023-07-27T09:06:18+00:00",
+    "url": "https://github.com/expressjs/express/commit/2a89eb5c749a168820d6ea96723ad8a7e979a58b"
+  },
+  {
+    "sha": "59aae7686b995186a71da48abd4af5be72ff4ef5",
+    "message": "docs: add project captains to contribution\n\ncloses #4210\ncloses #5484",
+    "author": "gireeshpunathil",
+    "committer": "wesleytodd",
+    "date": "2020-03-09T08:42:29+00:00",
+    "url": "https://github.com/expressjs/express/commit/59aae7686b995186a71da48abd4af5be72ff4ef5"
+  },
+  {
+    "sha": "c4fe7de7bcb7ce241dfa7137fad96d48b75e86f3",
+    "message": "docs: update TC governance rules\n\ncloses #5483",
+    "author": "wesleytodd",
+    "committer": "dougwilson",
+    "date": "2024-02-16T14:52:09+00:00",
+    "url": "https://github.com/expressjs/express/commit/c4fe7de7bcb7ce241dfa7137fad96d48b75e86f3"
+  },
+  {
+    "sha": "a22920707bfd30e083e5b8e076841d226266cb06",
+    "message": "build: actions/checkout@v4",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2023-11-02T02:08:37+00:00",
+    "url": "https://github.com/expressjs/express/commit/a22920707bfd30e083e5b8e076841d226266cb06"
+  },
+  {
+    "sha": "02d1c3916ebaec776b4d754be54aa1500e2e9563",
+    "message": "build: Node.js@19.9",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2023-08-24T00:07:50+00:00",
+    "url": "https://github.com/expressjs/express/commit/02d1c3916ebaec776b4d754be54aa1500e2e9563"
+  },
+  {
+    "sha": "8d8bfaac7be5d06c0a8fcc069b1ee5b0ec398cd9",
+    "message": "build: Node.js@18.17",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2023-08-23T23:58:41+00:00",
+    "url": "https://github.com/expressjs/express/commit/8d8bfaac7be5d06c0a8fcc069b1ee5b0ec398cd9"
+  },
+  {
+    "sha": "13df1de857688057f3c7e6d315321b19f8e4259e",
+    "message": "build: eslint@8.47.0",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2023-08-23T23:49:36+00:00",
+    "url": "https://github.com/expressjs/express/commit/13df1de857688057f3c7e6d315321b19f8e4259e"
+  },
+  {
+    "sha": "2a00da2067b7017f769c9100205a2a5f267a884b",
+    "message": "tests: use random port in listen test\n\ncloses #5162",
+    "author": "rluvaton",
+    "committer": "dougwilson",
+    "date": "2023-04-11T12:31:47+00:00",
+    "url": "https://github.com/expressjs/express/commit/2a00da2067b7017f769c9100205a2a5f267a884b"
+  },
+  {
+    "sha": "24e4a2570d15d6cca53023410f754929c5391c6f",
+    "message": "build: Node.js@16.20",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2023-04-07T00:43:53+00:00",
+    "url": "https://github.com/expressjs/express/commit/24e4a2570d15d6cca53023410f754929c5391c6f"
+  },
+  {
+    "sha": "91b6fb83b4cf30ec626c0582f0b3a0a98d8afcb4",
+    "message": "build: use nyc@14.1.1 for Node.js < 10",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2023-04-07T00:40:27+00:00",
+    "url": "https://github.com/expressjs/express/commit/91b6fb83b4cf30ec626c0582f0b3a0a98d8afcb4"
+  },
+  {
+    "sha": "3531987844e533742f1159b0c3f1e07fad2e4597",
+    "message": "lint: remove unused function arguments in Route tests\n\ncloses #5137",
+    "author": "raksbisht",
+    "committer": "dougwilson",
+    "date": "2023-03-04T08:18:00+00:00",
+    "url": "https://github.com/expressjs/express/commit/3531987844e533742f1159b0c3f1e07fad2e4597"
+  },
+  {
+    "sha": "f540c3b0195393974d4875a410f4c00a07a2ab60",
+    "message": "build: Node.js@18.15",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2023-03-14T02:59:15+00:00",
+    "url": "https://github.com/expressjs/express/commit/f540c3b0195393974d4875a410f4c00a07a2ab60"
+  },
+  {
+    "sha": "b8b2eff3c3eac6a1df3919a87f7c7316d40ae97a",
+    "message": "build: eslint@8.36.0",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2023-03-14T02:52:34+00:00",
+    "url": "https://github.com/expressjs/express/commit/b8b2eff3c3eac6a1df3919a87f7c7316d40ae97a"
+  },
+  {
+    "sha": "f4e48bc43eece928f005a4458c87a16ce089e8e5",
+    "message": "build: ejs@3.1.9",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2023-03-14T02:49:54+00:00",
+    "url": "https://github.com/expressjs/express/commit/f4e48bc43eece928f005a4458c87a16ce089e8e5"
+  },
+  {
+    "sha": "8c24fa8f7b6d443869c655166c93869d8b299627",
+    "message": "tests: wait for server close in app.listen()",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2023-03-14T02:43:19+00:00",
+    "url": "https://github.com/expressjs/express/commit/8c24fa8f7b6d443869c655166c93869d8b299627"
+  },
+  {
+    "sha": "0debedf4f31bb20203da0534719b9b10d6ac9a29",
+    "message": "build: fix code coverage aggregate upload",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2023-02-26T18:34:32+00:00",
+    "url": "https://github.com/expressjs/express/commit/0debedf4f31bb20203da0534719b9b10d6ac9a29"
+  },
+  {
+    "sha": "74beeac0718c928b4ba249aba3652c52fbe32ca8",
+    "message": "Fix routing requests without method",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2023-02-23T22:23:22+00:00",
+    "url": "https://github.com/expressjs/express/commit/74beeac0718c928b4ba249aba3652c52fbe32ca8"
+  },
+  {
+    "sha": "9bc1742937253825d2dc1e9a48c8e8424f0a315b",
+    "message": "build: support Node.js 19.x",
+    "author": "abenhamdine",
+    "committer": "dougwilson",
+    "date": "2023-02-23T13:18:57+00:00",
+    "url": "https://github.com/expressjs/express/commit/9bc1742937253825d2dc1e9a48c8e8424f0a315b"
+  },
+  {
+    "sha": "5ad95419bac1cb5bcc1f09fd1872f2b2af4aed1a",
+    "message": "docs: fix typos in history\n\ncloses #5131",
+    "author": "raksbisht",
+    "committer": "dougwilson",
+    "date": "2023-02-23T06:06:40+00:00",
+    "url": "https://github.com/expressjs/express/commit/5ad95419bac1cb5bcc1f09fd1872f2b2af4aed1a"
+  },
+  {
+    "sha": "8a76f39d9844f36797cd794fb74b47c635798ae5",
+    "message": "build: eslint@8.34.0",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2023-02-23T05:28:41+00:00",
+    "url": "https://github.com/expressjs/express/commit/8a76f39d9844f36797cd794fb74b47c635798ae5"
+  },
+  {
+    "sha": "60b7c672c19ba6b96cc7e5383eee00f8bf99a45a",
+    "message": "build: mocha@10.2.0",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2023-02-23T05:27:06+00:00",
+    "url": "https://github.com/expressjs/express/commit/60b7c672c19ba6b96cc7e5383eee00f8bf99a45a"
+  },
+  {
+    "sha": "1e42a98db6708e5a3609d0f7c09bcc176b481ea7",
+    "message": "deps: body-parser@1.20.2",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2023-02-23T05:24:20+00:00",
+    "url": "https://github.com/expressjs/express/commit/1e42a98db6708e5a3609d0f7c09bcc176b481ea7"
+  },
+  {
+    "sha": "506fbd63befe810783dba49d11159c7ad46c239a",
+    "message": "docs: add missing JSDoc param for parseExtendedQueryString\n\ncloses #5130",
+    "author": "raksbisht",
+    "committer": "dougwilson",
+    "date": "2023-02-22T13:00:50+00:00",
+    "url": "https://github.com/expressjs/express/commit/506fbd63befe810783dba49d11159c7ad46c239a"
+  },
+  {
+    "sha": "b9f7a97fe164d2a64279105abe375c69eaab9ebb",
+    "message": "build: use $GITHUB_OUTPUT for environment list",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2023-02-22T23:10:59+00:00",
+    "url": "https://github.com/expressjs/express/commit/b9f7a97fe164d2a64279105abe375c69eaab9ebb"
+  },
+  {
+    "sha": "546969d1989d00fda460ccb23fabb943650dac51",
+    "message": "build: Node.js@18.14",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2023-02-22T17:07:48+00:00",
+    "url": "https://github.com/expressjs/express/commit/546969d1989d00fda460ccb23fabb943650dac51"
+  },
+  {
+    "sha": "f05b5d0e9c43625e5677b427c33b2f950eb5bea8",
+    "message": "build: Node.js@16.19",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2023-02-22T16:59:40+00:00",
+    "url": "https://github.com/expressjs/express/commit/f05b5d0e9c43625e5677b427c33b2f950eb5bea8"
+  },
+  {
+    "sha": "3c1d605da76a6c25dbe423a42d58871803c3e328",
+    "message": "lint: remove unused parameters in examples\n\ncloses #5113",
+    "author": "raksbisht",
+    "committer": "dougwilson",
+    "date": "2023-02-03T15:04:39+00:00",
+    "url": "https://github.com/expressjs/express/commit/3c1d605da76a6c25dbe423a42d58871803c3e328"
+  },
+  {
+    "sha": "6b4c4f5426fb5de23fb7174fd6e3bf53048e06ca",
+    "message": "docs: fix typos in JSDoc comments\n\ncloses #5117",
+    "author": "raksbisht",
+    "committer": "dougwilson",
+    "date": "2023-02-08T10:26:13+00:00",
+    "url": "https://github.com/expressjs/express/commit/6b4c4f5426fb5de23fb7174fd6e3bf53048e06ca"
+  },
+  {
+    "sha": "a1efd9d6cf968a9e863f3fdd3fef63d06ff039c4",
+    "message": "lint: remove unused parameter from internal function\n\ncoses #5119",
+    "author": "raksbisht",
+    "committer": "dougwilson",
+    "date": "2023-02-08T10:43:20+00:00",
+    "url": "https://github.com/expressjs/express/commit/a1efd9d6cf968a9e863f3fdd3fef63d06ff039c4"
+  },
+  {
+    "sha": "c6ee8d6e7f11c3ac6bdda8e1bd4c1e38445f2d22",
+    "message": "lint: remove unused function arguments in tests\n\ncloses #5124",
+    "author": "raksbisht",
+    "committer": "dougwilson",
+    "date": "2023-02-10T06:20:16+00:00",
+    "url": "https://github.com/expressjs/express/commit/c6ee8d6e7f11c3ac6bdda8e1bd4c1e38445f2d22"
+  },
+  {
+    "sha": "442fd467992992558806da8da07e945838712587",
+    "message": "build: actions/checkout@v3\n\ncloses #5027",
+    "author": "armujahid",
+    "committer": "dougwilson",
+    "date": "2022-10-19T13:05:06+00:00",
+    "url": "https://github.com/expressjs/express/commit/442fd467992992558806da8da07e945838712587"
+  },
+  {
+    "sha": "723b67766fb864424a59ebe46b6516bb484f6a23",
+    "message": "build: Node.js@18.12",
+    "author": "abenhamdine",
+    "committer": "dougwilson",
+    "date": "2022-11-01T21:34:11+00:00",
+    "url": "https://github.com/expressjs/express/commit/723b67766fb864424a59ebe46b6516bb484f6a23"
+  },
+  {
+    "sha": "29e117e676901a804031896f95f0eba317b05099",
+    "message": "build: Node.js@16.18",
+    "author": "abenhamdine",
+    "committer": "dougwilson",
+    "date": "2022-11-01T21:34:11+00:00",
+    "url": "https://github.com/expressjs/express/commit/29e117e676901a804031896f95f0eba317b05099"
+  },
+  {
+    "sha": "06b2b1416d07698b8a6eed467f90d0b3ceb380c8",
+    "message": "docs: update git clone to https protocol\n\ncloses #5032",
+    "author": "vcsjones",
+    "committer": "dougwilson",
+    "date": "2022-10-31T20:39:42+00:00",
+    "url": "https://github.com/expressjs/express/commit/06b2b1416d07698b8a6eed467f90d0b3ceb380c8"
+  },
+  {
+    "sha": "8368dc178af16b91b576c4c1d135f701a0007e5d",
+    "message": "4.18.2",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-10-08T20:11:42+00:00",
+    "url": "https://github.com/expressjs/express/commit/8368dc178af16b91b576c4c1d135f701a0007e5d"
+  },
+  {
+    "sha": "61f40491222dbede653b9938e6a4676f187aab44",
+    "message": "docs: replace Freenode with Libera Chat\n\ncloses #5013",
+    "author": "theabhinavdas",
+    "committer": "dougwilson",
+    "date": "2022-10-07T19:02:42+00:00",
+    "url": "https://github.com/expressjs/express/commit/61f40491222dbede653b9938e6a4676f187aab44"
+  },
+  {
+    "sha": "bb7907b932afe3a19236a642f6054b6c8f7349a0",
+    "message": "build: Node.js@18.10\n\ncloses #5014",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-10-07T21:48:59+00:00",
+    "url": "https://github.com/expressjs/express/commit/bb7907b932afe3a19236a642f6054b6c8f7349a0"
+  },
+  {
+    "sha": "f56ce73186e885a938bfdb3d3d1005a58e6ae12b",
+    "message": "build: supertest@6.3.0",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-10-06T14:28:13+00:00",
+    "url": "https://github.com/expressjs/express/commit/f56ce73186e885a938bfdb3d3d1005a58e6ae12b"
+  },
+  {
+    "sha": "24b3dc551670ac4fb0cd5a2bd5ef643c9525e60f",
+    "message": "deps: qs@6.11.0",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-10-06T14:27:01+00:00",
+    "url": "https://github.com/expressjs/express/commit/24b3dc551670ac4fb0cd5a2bd5ef643c9525e60f"
+  },
+  {
+    "sha": "689d175b8b39d8860b81d723233fb83d15201827",
+    "message": "deps: body-parser@1.20.1",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-10-06T14:26:18+00:00",
+    "url": "https://github.com/expressjs/express/commit/689d175b8b39d8860b81d723233fb83d15201827"
+  },
+  {
+    "sha": "340be0f79afb9b3176afb76235aa7f92acbd5050",
+    "message": "build: eslint@8.24.0",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-10-06T02:40:51+00:00",
+    "url": "https://github.com/expressjs/express/commit/340be0f79afb9b3176afb76235aa7f92acbd5050"
+  },
+  {
+    "sha": "33e8dc303af9277f8a7e4f46abfdcb5e72f6797b",
+    "message": "docs: use Node.js name style\n\ncloses #4926",
+    "author": "REALSTEVEIG",
+    "committer": "dougwilson",
+    "date": "2022-06-11T20:26:10+00:00",
+    "url": "https://github.com/expressjs/express/commit/33e8dc303af9277f8a7e4f46abfdcb5e72f6797b"
+  },
+  {
+    "sha": "644f6464b9f61cbafa8f880636b1aa5237d95bad",
+    "message": "build: supertest@6.2.4",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-08-19T03:42:39+00:00",
+    "url": "https://github.com/expressjs/express/commit/644f6464b9f61cbafa8f880636b1aa5237d95bad"
+  },
+  {
+    "sha": "ecd7572f1e920b7a512452b8d9806ae617a99c54",
+    "message": "build: Node.js@14.20",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-08-19T03:41:10+00:00",
+    "url": "https://github.com/expressjs/express/commit/ecd7572f1e920b7a512452b8d9806ae617a99c54"
+  },
+  {
+    "sha": "97131bcda8bd3cdbe53ef14fbd08dcc23a53e758",
+    "message": "build: Node.js@18.7",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-08-19T03:01:25+00:00",
+    "url": "https://github.com/expressjs/express/commit/97131bcda8bd3cdbe53ef14fbd08dcc23a53e758"
+  },
+  {
+    "sha": "8d98e86d7fe4e4dd50e42e73301b0bb7b7132758",
+    "message": "build: Node.js@16.17",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-08-19T03:00:36+00:00",
+    "url": "https://github.com/expressjs/express/commit/8d98e86d7fe4e4dd50e42e73301b0bb7b7132758"
+  },
+  {
+    "sha": "2c47827053233e707536019a15499ccf5496dc9d",
+    "message": "examples: remove unused function arguments in params\n\ncloses #4914",
+    "author": "alxdrg",
+    "committer": "dougwilson",
+    "date": "2022-05-20T15:49:44+00:00",
+    "url": "https://github.com/expressjs/express/commit/2c47827053233e707536019a15499ccf5496dc9d"
+  },
+  {
+    "sha": "97f0a518d8d697e310abf293a71383cf9d04d749",
+    "message": "tests: verify all handlers called in stack tests",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-05-20T15:54:35+00:00",
+    "url": "https://github.com/expressjs/express/commit/97f0a518d8d697e310abf293a71383cf9d04d749"
+  },
+  {
+    "sha": "7ec5dd2b3c5e7379f68086dae72859f5573c8b9b",
+    "message": "Fix regression routing a large stack in a single route\n\nfixes #4913",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-05-20T13:37:20+00:00",
+    "url": "https://github.com/expressjs/express/commit/7ec5dd2b3c5e7379f68086dae72859f5573c8b9b"
+  },
+  {
+    "sha": "ab2c70b954ac2ceb3aaf466b0f59089999952dd0",
+    "message": "build: Node.js@18.1",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-05-20T13:35:20+00:00",
+    "url": "https://github.com/expressjs/express/commit/ab2c70b954ac2ceb3aaf466b0f59089999952dd0"
+  },
+  {
+    "sha": "745a63f8256828a061e1b2f0a5f8e52eb9538da1",
+    "message": "build: ejs@3.1.8",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-05-20T13:34:47+00:00",
+    "url": "https://github.com/expressjs/express/commit/745a63f8256828a061e1b2f0a5f8e52eb9538da1"
+  },
+  {
+    "sha": "a2dfc56a4982e0a33c67d6d0c22e087e95bff79e",
+    "message": "build: mocha@10.0.0",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-05-20T13:33:19+00:00",
+    "url": "https://github.com/expressjs/express/commit/a2dfc56a4982e0a33c67d6d0c22e087e95bff79e"
+  },
+  {
+    "sha": "d854c43ea177d1faeea56189249fff8c24a764bd",
+    "message": "4.18.1",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-04-29T19:32:26+00:00",
+    "url": "https://github.com/expressjs/express/commit/d854c43ea177d1faeea56189249fff8c24a764bd"
+  },
+  {
+    "sha": "b02a95c6937e3b7e0b85a51c7e1a7366e1699dce",
+    "message": "build: Node.js@16.15",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-04-29T18:52:20+00:00",
+    "url": "https://github.com/expressjs/express/commit/b02a95c6937e3b7e0b85a51c7e1a7366e1699dce"
+  },
+  {
+    "sha": "631ada0c645dc84c6df8788f5a7eb2b8100acea5",
+    "message": "Fix hanging on large stack of sync routes\n\nfixes #4899",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-04-29T17:34:47+00:00",
+    "url": "https://github.com/expressjs/express/commit/631ada0c645dc84c6df8788f5a7eb2b8100acea5"
+  },
+  {
+    "sha": "75e0c7a2c91665f44d053d83be15f8ecd0177f41",
+    "message": "bench: remove unused parameter\n\ncloses #4898",
+    "author": "Hashen110",
+    "committer": "dougwilson",
+    "date": "2022-04-26T17:53:14+00:00",
+    "url": "https://github.com/expressjs/express/commit/75e0c7a2c91665f44d053d83be15f8ecd0177f41"
+  },
+  {
+    "sha": "e2482b7e36e39fd9875508a297c2db4a80a33635",
+    "message": "build: ejs@3.1.7",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-04-29T01:59:32+00:00",
+    "url": "https://github.com/expressjs/express/commit/e2482b7e36e39fd9875508a297c2db4a80a33635"
+  },
+  {
+    "sha": "2df96e349f49bbcf51126c1f3b93b3b7fe8c16d2",
+    "message": "build: supertest@6.2.3",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-04-28T17:04:38+00:00",
+    "url": "https://github.com/expressjs/express/commit/2df96e349f49bbcf51126c1f3b93b3b7fe8c16d2"
+  },
+  {
+    "sha": "a38fae126a9d5681d075c1a5c44fd7357eae843b",
+    "message": "build: mocha@9.2.2",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-04-28T17:04:11+00:00",
+    "url": "https://github.com/expressjs/express/commit/a38fae126a9d5681d075c1a5c44fd7357eae843b"
+  },
+  {
+    "sha": "547fdd41dca9ae9c49956748cc0bd1f011310fb6",
+    "message": "4.18.0",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-04-25T18:53:28+00:00",
+    "url": "https://github.com/expressjs/express/commit/547fdd41dca9ae9c49956748cc0bd1f011310fb6"
+  },
+  {
+    "sha": "0b330ef57c0801313251c95a461d93f8d3afa7f7",
+    "message": "bench: print latency and vary connections\n\ncloses #4880",
+    "author": "denizy97",
+    "committer": "dougwilson",
+    "date": "2022-04-03T23:31:32+00:00",
+    "url": "https://github.com/expressjs/express/commit/0b330ef57c0801313251c95a461d93f8d3afa7f7"
+  },
+  {
+    "sha": "158a17031a2668269aedb31ea07b58d6b700272b",
+    "message": "build: support Node.js 18.x",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-04-21T06:09:08+00:00",
+    "url": "https://github.com/expressjs/express/commit/158a17031a2668269aedb31ea07b58d6b700272b"
+  },
+  {
+    "sha": "29ea1b2f74c5e76e79e329ef425e5fbbcd6a71c3",
+    "message": "build: use 64-bit Node.js in AppVeyor",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-04-21T05:38:59+00:00",
+    "url": "https://github.com/expressjs/express/commit/29ea1b2f74c5e76e79e329ef425e5fbbcd6a71c3"
+  },
+  {
+    "sha": "11a209e4b7e229bf5041e1ab76ba0ac4e0cad324",
+    "message": "build: support Node.js 17.x",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-04-21T02:02:37+00:00",
+    "url": "https://github.com/expressjs/express/commit/11a209e4b7e229bf5041e1ab76ba0ac4e0cad324"
+  },
+  {
+    "sha": "fd8e45c344325a4a91c1b916f3617a3574018976",
+    "message": "tests: mark stack overflow as long running\n\ncloses #4887",
+    "author": "grisu48",
+    "committer": "dougwilson",
+    "date": "2022-04-08T08:31:27+00:00",
+    "url": "https://github.com/expressjs/express/commit/fd8e45c344325a4a91c1b916f3617a3574018976"
+  },
+  {
+    "sha": "708ac4cdf5cd0a658d62490a9f4d78d3e1ec6612",
+    "message": "Fix handling very large stacks of sync middleware\n\ncloses #4891",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-04-14T03:29:25+00:00",
+    "url": "https://github.com/expressjs/express/commit/708ac4cdf5cd0a658d62490a9f4d78d3e1ec6612"
+  },
+  {
+    "sha": "92c5ce59f51cce4b3598fd040117772fac42dce8",
+    "message": "deps: cookie@0.5.0",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-04-12T02:51:13+00:00",
+    "url": "https://github.com/expressjs/express/commit/92c5ce59f51cce4b3598fd040117772fac42dce8"
+  },
+  {
+    "sha": "8880ddad1c0f00612b53f5f686f55e7566b16562",
+    "message": "examples: add missing html label associations\n\ncloses #4884",
+    "author": "Hashen110",
+    "committer": "dougwilson",
+    "date": "2022-04-07T16:04:47+00:00",
+    "url": "https://github.com/expressjs/express/commit/8880ddad1c0f00612b53f5f686f55e7566b16562"
+  },
+  {
+    "sha": "b91c7ffb289af1753b9d1d84e16fbfcd34954124",
+    "message": "examples: use http-errors to create errors",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-04-11T23:28:50+00:00",
+    "url": "https://github.com/expressjs/express/commit/b91c7ffb289af1753b9d1d84e16fbfcd34954124"
+  },
+  {
+    "sha": "ecaf67c9305f3bf75a9798e8a2e10b36955df42c",
+    "message": "docs: remove Node Security Project from security policy\n\ncloses #4890",
+    "author": "netcode",
+    "committer": "dougwilson",
+    "date": "2022-04-11T08:56:45+00:00",
+    "url": "https://github.com/expressjs/express/commit/ecaf67c9305f3bf75a9798e8a2e10b36955df42c"
+  },
+  {
+    "sha": "99175c3ef63166d199bab8f402103522dec5f0ee",
+    "message": "docs: fix typo in casing of HTTP\n\ncloses #4872",
+    "author": "ghousemohamed",
+    "committer": "dougwilson",
+    "date": "2022-03-26T23:45:01+00:00",
+    "url": "https://github.com/expressjs/express/commit/99175c3ef63166d199bab8f402103522dec5f0ee"
+  },
+  {
+    "sha": "1b2e097be2f5b62b7db7dae09f399ace54836e0a",
+    "message": "tests: fix typo in description\n\ncloses #4882",
+    "author": "Hashen110",
+    "committer": "dougwilson",
+    "date": "2022-04-07T15:44:16+00:00",
+    "url": "https://github.com/expressjs/express/commit/1b2e097be2f5b62b7db7dae09f399ace54836e0a"
+  },
+  {
+    "sha": "04da4aaf1a484e81856fc4713340300e4d84d573",
+    "message": "build: use supertest@3.4.2 for Node.js 6.x",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-04-07T23:17:10+00:00",
+    "url": "https://github.com/expressjs/express/commit/04da4aaf1a484e81856fc4713340300e4d84d573"
+  },
+  {
+    "sha": "2e2d78c4d99829250018c6e4d20f3c6377a90683",
+    "message": "deps: on-finished@2.4.1",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-04-03T05:15:37+00:00",
+    "url": "https://github.com/expressjs/express/commit/2e2d78c4d99829250018c6e4d20f3c6377a90683"
+  },
+  {
+    "sha": "980d881e3b023db079de60477a2588a91f046ca5",
+    "message": "deps: statuses@2.0.1\n\ncloses #4336",
+    "author": "3imed-jaberi",
+    "committer": "dougwilson",
+    "date": "2020-07-03T03:38:59+00:00",
+    "url": "https://github.com/expressjs/express/commit/980d881e3b023db079de60477a2588a91f046ca5"
+  },
+  {
+    "sha": "1df75763e315bd0582669238cd14baadec1d6db5",
+    "message": "deps: qs@6.10.3",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-04-03T01:56:41+00:00",
+    "url": "https://github.com/expressjs/express/commit/1df75763e315bd0582669238cd14baadec1d6db5"
+  },
+  {
+    "sha": "32c558d414b4ac0f5bd70fa6a0f39a5558a7b016",
+    "message": "deps: body-parser@1.20.0",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-04-03T01:51:31+00:00",
+    "url": "https://github.com/expressjs/express/commit/32c558d414b4ac0f5bd70fa6a0f39a5558a7b016"
+  },
+  {
+    "sha": "a10770286e7420c5a56ed3cc0b6add2c028ae56e",
+    "message": "Use http-errors for res.format error",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-03-28T03:41:31+00:00",
+    "url": "https://github.com/expressjs/express/commit/a10770286e7420c5a56ed3cc0b6add2c028ae56e"
+  },
+  {
+    "sha": "5855339455a7f60774bef4166829e742a5056fa8",
+    "message": "Fix behavior of null/undefined as \"maxAge\" in res.cookie\n\nfixes #3935\ncloses #3936",
+    "author": "cjbarth",
+    "committer": "dougwilson",
+    "date": "2019-04-18T13:12:33+00:00",
+    "url": "https://github.com/expressjs/express/commit/5855339455a7f60774bef4166829e742a5056fa8"
+  },
+  {
+    "sha": "1cc816993832eba829a2f556f7c08e27e6371301",
+    "message": "deps: depd@2.0.0\n\ncloses #4174",
+    "author": "UlisesGascon",
+    "committer": "dougwilson",
+    "date": "2020-02-05T16:56:51+00:00",
+    "url": "https://github.com/expressjs/express/commit/1cc816993832eba829a2f556f7c08e27e6371301"
+  },
+  {
+    "sha": "9482b82d0b9c498140561087d68f0409078a86ea",
+    "message": "Invoke default with same arguments as types in res.format\n\ncloses #3587",
+    "author": "shesek",
+    "committer": "dougwilson",
+    "date": "2018-03-13T06:14:06+00:00",
+    "url": "https://github.com/expressjs/express/commit/9482b82d0b9c498140561087d68f0409078a86ea"
+  },
+  {
+    "sha": "10b9b507b7d113d04965cccd8d170ee524e3d555",
+    "message": "examples: use updated res.download in example",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-03-25T22:14:27+00:00",
+    "url": "https://github.com/expressjs/express/commit/10b9b507b7d113d04965cccd8d170ee524e3d555"
+  },
+  {
+    "sha": "03dc3671874b214f67dacaca90f39a1c389f822e",
+    "message": "Allow options without filename in res.download",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-03-25T22:13:42+00:00",
+    "url": "https://github.com/expressjs/express/commit/03dc3671874b214f67dacaca90f39a1c389f822e"
+  },
+  {
+    "sha": "f739b162d9cc9fcfc1f514c2441c69f9fcb4364d",
+    "message": "deps: finalhandler@1.2.0",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-03-25T05:46:32+00:00",
+    "url": "https://github.com/expressjs/express/commit/f739b162d9cc9fcfc1f514c2441c69f9fcb4364d"
+  },
+  {
+    "sha": "c92420648e18f78d22db24e0ffec99155ec54a49",
+    "message": "deps: serve-static@1.15.0",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-03-25T05:44:51+00:00",
+    "url": "https://github.com/expressjs/express/commit/c92420648e18f78d22db24e0ffec99155ec54a49"
+  },
+  {
+    "sha": "dd69eedd189eb55658ec435b821df13062cc5a8e",
+    "message": "deps: send@0.18.0",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-03-25T05:43:45+00:00",
+    "url": "https://github.com/expressjs/express/commit/dd69eedd189eb55658ec435b821df13062cc5a8e"
+  },
+  {
+    "sha": "0def9bb659557df1bd659411a1a6f2c5b8b9d893",
+    "message": "Add \"root\" option to res.download\n\nfixes #4834\ncloses #4855",
+    "author": "mmito",
+    "committer": "dougwilson",
+    "date": "2022-03-11T09:02:43+00:00",
+    "url": "https://github.com/expressjs/express/commit/0def9bb659557df1bd659411a1a6f2c5b8b9d893"
+  },
+  {
+    "sha": "4847d0efa123fae8f12a2c1b88f7e1a87a5f145a",
+    "message": "Deprecate string and non-integer arguments to res.status\n\ncloses #4223",
+    "author": "jonchurch",
+    "committer": "dougwilson",
+    "date": "2020-03-21T09:04:16+00:00",
+    "url": "https://github.com/expressjs/express/commit/4847d0efa123fae8f12a2c1b88f7e1a87a5f145a"
+  },
+  {
+    "sha": "c17fe058613dc7dfb7779fbe68a9738a108fe408",
+    "message": "Ignore Object.prototype values in settings through app.set/app.get\n\ncloses #4802\ncloses #4803",
+    "author": "EvanHahn",
+    "committer": "dougwilson",
+    "date": "2022-02-03T01:13:54+00:00",
+    "url": "https://github.com/expressjs/express/commit/c17fe058613dc7dfb7779fbe68a9738a108fe408"
+  },
+  {
+    "sha": "87279c08aa46d178fe6f2e235d2345f17d6b5a37",
+    "message": "Support proper 205 responses using res.send\n\ncloses #4592\ncloses #4596",
+    "author": "tkesgar",
+    "committer": "dougwilson",
+    "date": "2021-05-20T04:23:33+00:00",
+    "url": "https://github.com/expressjs/express/commit/87279c08aa46d178fe6f2e235d2345f17d6b5a37"
+  },
+  {
+    "sha": "8bf072039100cd264be920f06635fe77f083c751",
+    "message": "build: support Node.js 16.x",
+    "author": "kkalavantavanich",
+    "committer": "dougwilson",
+    "date": "2021-12-05T08:15:26+00:00",
+    "url": "https://github.com/expressjs/express/commit/8bf072039100cd264be920f06635fe77f083c751"
+  },
+  {
+    "sha": "eb4c930d5fb79e55c53b25d6e8a8a5cd15fc5554",
+    "message": "build: support Node.js 15.x",
+    "author": "kkalavantavanich",
+    "committer": "dougwilson",
+    "date": "2021-12-05T08:14:40+00:00",
+    "url": "https://github.com/expressjs/express/commit/eb4c930d5fb79e55c53b25d6e8a8a5cd15fc5554"
+  },
+  {
+    "sha": "947b6b7d57939d1a3b33ce008765f9aba3eb6f70",
+    "message": "lint: remove unnecessary continue statement in loop\n\ncloses #4868",
+    "author": "Hashen110",
+    "committer": "dougwilson",
+    "date": "2022-03-20T15:38:08+00:00",
+    "url": "https://github.com/expressjs/express/commit/947b6b7d57939d1a3b33ce008765f9aba3eb6f70"
+  },
+  {
+    "sha": "bf4c3ee00f3b95a329fc1dd4dd0cd17c74178121",
+    "message": "docs: fix incomplete JSDoc comment\n\ncloses #4867",
+    "author": "Hashen110",
+    "committer": "dougwilson",
+    "date": "2022-03-20T14:43:23+00:00",
+    "url": "https://github.com/expressjs/express/commit/bf4c3ee00f3b95a329fc1dd4dd0cd17c74178121"
+  },
+  {
+    "sha": "2a7417dd84025b62c4207bf018ae8826dc0be629",
+    "message": "examples: fixup html\n\ncloses #4866",
+    "author": "Hashen110",
+    "committer": "dougwilson",
+    "date": "2022-03-20T14:28:13+00:00",
+    "url": "https://github.com/expressjs/express/commit/2a7417dd84025b62c4207bf018ae8826dc0be629"
+  },
+  {
+    "sha": "490f1a1738449699c217e00ba56db378923fd6b5",
+    "message": "lint: remove deprecated String.prototype.substr\n\ncloses #4860",
+    "author": "CommanderRoot",
+    "committer": "dougwilson",
+    "date": "2022-03-17T12:00:48+00:00",
+    "url": "https://github.com/expressjs/express/commit/490f1a1738449699c217e00ba56db378923fd6b5"
+  },
+  {
+    "sha": "446046f886eb457c3d43f57c3f2fc97b698b317a",
+    "message": "build: mocha@9.2.1",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-03-01T05:27:48+00:00",
+    "url": "https://github.com/expressjs/express/commit/446046f886eb457c3d43f57c3f2fc97b698b317a"
+  },
+  {
+    "sha": "291993d73c0c92c1ccce2dad264c86bdd1b4fe4b",
+    "message": "tests: expand res.sendFile options tests",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-03-01T05:22:09+00:00",
+    "url": "https://github.com/expressjs/express/commit/291993d73c0c92c1ccce2dad264c86bdd1b4fe4b"
+  },
+  {
+    "sha": "e8594c35715a764afda8e56fd1b60cb2fe147f64",
+    "message": "docs: add install size badge\n\ncloses #3710",
+    "author": "styfle",
+    "committer": "dougwilson",
+    "date": "2018-08-09T19:00:29+00:00",
+    "url": "https://github.com/expressjs/express/commit/e8594c35715a764afda8e56fd1b60cb2fe147f64"
+  },
+  {
+    "sha": "07aa91f7cbfc3bc2443b292488ab8e3aafb92605",
+    "message": "docs: consolidate contributing in readme",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-03-01T02:52:57+00:00",
+    "url": "https://github.com/expressjs/express/commit/07aa91f7cbfc3bc2443b292488ab8e3aafb92605"
+  },
+  {
+    "sha": "4ed35b42026e09bcdcd9da821f172c238fb36cb5",
+    "message": "docs: switch badges to badgen",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-03-01T02:23:49+00:00",
+    "url": "https://github.com/expressjs/express/commit/4ed35b42026e09bcdcd9da821f172c238fb36cb5"
+  },
+  {
+    "sha": "ea66a9b81bdd95b83d0035d8cbb41e6eacc6ea5b",
+    "message": "docs: update link to github actions ci",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-03-01T02:15:08+00:00",
+    "url": "https://github.com/expressjs/express/commit/ea66a9b81bdd95b83d0035d8cbb41e6eacc6ea5b"
+  },
+  {
+    "sha": "d0e166c3c6eaf80871b7f38839ea90e048452844",
+    "message": "docs: fix typo in private api jsdoc\n\ncloses #4843",
+    "author": "apeltop",
+    "committer": "dougwilson",
+    "date": "2022-02-28T07:38:06+00:00",
+    "url": "https://github.com/expressjs/express/commit/d0e166c3c6eaf80871b7f38839ea90e048452844"
+  },
+  {
+    "sha": "cf9f662655ec8e2b90c5e5d561e0daa083908aa0",
+    "message": "tests: fix position of res.sendfile(path, options) test",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-02-24T05:17:01+00:00",
+    "url": "https://github.com/expressjs/express/commit/cf9f662655ec8e2b90c5e5d561e0daa083908aa0"
+  },
+  {
+    "sha": "8da8f79c44cefd96f0a194904288658abce13d9d",
+    "message": "tests: fix callback in res.download test",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-02-23T05:20:34+00:00",
+    "url": "https://github.com/expressjs/express/commit/8da8f79c44cefd96f0a194904288658abce13d9d"
+  },
+  {
+    "sha": "18f782bba97157ab2e0ab754b404388e524915fd",
+    "message": "tests: remove duplicate utils",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-02-23T05:18:36+00:00",
+    "url": "https://github.com/expressjs/express/commit/18f782bba97157ab2e0ab754b404388e524915fd"
+  },
+  {
+    "sha": "bc5ca055094bb48dedbb4a4c828dbe5b2d450616",
+    "message": "tests: remove usage of should",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-02-22T00:54:52+00:00",
+    "url": "https://github.com/expressjs/express/commit/bc5ca055094bb48dedbb4a4c828dbe5b2d450616"
+  },
+  {
+    "sha": "9967ffbdc2b90fd651e2a687fabc0d53a1065f82",
+    "message": "tests: update res.append to verify separate header lines",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-02-22T00:23:25+00:00",
+    "url": "https://github.com/expressjs/express/commit/9967ffbdc2b90fd651e2a687fabc0d53a1065f82"
+  },
+  {
+    "sha": "7df0c840e07d17a2268a2ab18e6db7656b203b78",
+    "message": "tests: fix up app.locals tests",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-02-22T00:07:26+00:00",
+    "url": "https://github.com/expressjs/express/commit/7df0c840e07d17a2268a2ab18e6db7656b203b78"
+  },
+  {
+    "sha": "d8ed591117295f528c59d0f0367064ffde96d427",
+    "message": "tests: fix req.acceptsLanguage tests",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-02-21T04:49:42+00:00",
+    "url": "https://github.com/expressjs/express/commit/d8ed591117295f528c59d0f0367064ffde96d427"
+  },
+  {
+    "sha": "8ee3420f0fa064fe8bd6476492cc928f1833f90e",
+    "message": "tests: fix req.acceptsEncodings tests",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-02-21T04:43:02+00:00",
+    "url": "https://github.com/expressjs/express/commit/8ee3420f0fa064fe8bd6476492cc928f1833f90e"
+  },
+  {
+    "sha": "318fd4b543ffbebf97bf0b6c49188afae45741f5",
+    "message": "Merge tag '4.17.3'",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-02-17T05:27:11+00:00",
+    "url": "https://github.com/expressjs/express/commit/318fd4b543ffbebf97bf0b6c49188afae45741f5"
+  },
+  {
+    "sha": "3d7fce56a35f4f73fa437866cd1401587a212334",
+    "message": "4.17.3",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-02-17T02:03:42+00:00",
+    "url": "https://github.com/expressjs/express/commit/3d7fce56a35f4f73fa437866cd1401587a212334"
+  },
+  {
+    "sha": "f9063712e01979588818b0756851053b5ee43d09",
+    "message": "build: update example dependencies",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-02-16T05:11:24+00:00",
+    "url": "https://github.com/expressjs/express/commit/f9063712e01979588818b0756851053b5ee43d09"
+  },
+  {
+    "sha": "6381bc6317ec8ffbf830e2d16677e4b5af37cc08",
+    "message": "deps: qs@6.9.7",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-02-16T05:03:16+00:00",
+    "url": "https://github.com/expressjs/express/commit/6381bc6317ec8ffbf830e2d16677e4b5af37cc08"
+  },
+  {
+    "sha": "a00786309641731661edb4d826a6919330887ca7",
+    "message": "deps: body-parser@1.19.2",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-02-16T04:43:41+00:00",
+    "url": "https://github.com/expressjs/express/commit/a00786309641731661edb4d826a6919330887ca7"
+  },
+  {
+    "sha": "6faf26d59f00637e5c09c1d320df966ee28349ad",
+    "message": "5.0.0-beta.1",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-02-15T00:13:14+00:00",
+    "url": "https://github.com/expressjs/express/commit/6faf26d59f00637e5c09c1d320df966ee28349ad"
+  },
+  {
+    "sha": "e98f5848a0a496c0977a2d1734067b77f69de360",
+    "message": "Revert \"build: use minimatch@3.0.4 for Node.js < 4\"",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-02-14T23:42:47+00:00",
+    "url": "https://github.com/expressjs/express/commit/e98f5848a0a496c0977a2d1734067b77f69de360"
+  },
+  {
+    "sha": "a65913776d0b16837364ee66caa1a7f38a9997c0",
+    "message": "tests: use strict mode",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-02-09T06:07:08+00:00",
+    "url": "https://github.com/expressjs/express/commit/a65913776d0b16837364ee66caa1a7f38a9997c0"
+  },
+  {
+    "sha": "5213bd9fe78a0c414966a79846ad58df413e754d",
+    "message": "docs: fix entry in history",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-02-08T23:55:09+00:00",
+    "url": "https://github.com/expressjs/express/commit/5213bd9fe78a0c414966a79846ad58df413e754d"
+  },
+  {
+    "sha": "a39e409cf3739ef9c9b597a9680813a34c3931c2",
+    "message": "tests: prevent leaking changes to NODE_ENV",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-02-08T23:40:07+00:00",
+    "url": "https://github.com/expressjs/express/commit/a39e409cf3739ef9c9b597a9680813a34c3931c2"
+  },
+  {
+    "sha": "82de4de5ab92e8237d713285104e4b8452927352",
+    "message": "examples: fix path traversal in downloads example\n\ncloses #4120",
+    "author": "KoyamaSohei",
+    "committer": "dougwilson",
+    "date": "2019-12-13T05:38:56+00:00",
+    "url": "https://github.com/expressjs/express/commit/82de4de5ab92e8237d713285104e4b8452927352"
+  },
+  {
+    "sha": "669c8056154a70d1dd4e29eae9a211df745ba803",
+    "message": "deps: send@1.0.0-beta.1",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-02-08T14:57:29+00:00",
+    "url": "https://github.com/expressjs/express/commit/669c8056154a70d1dd4e29eae9a211df745ba803"
+  },
+  {
+    "sha": "620df0e35e447d39c7f2b9e9909fa1a793851be7",
+    "message": "deps: serve-static@2.0.0-beta.1",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-02-08T14:55:19+00:00",
+    "url": "https://github.com/expressjs/express/commit/620df0e35e447d39c7f2b9e9909fa1a793851be7"
+  },
+  {
+    "sha": "f6db4ee805a62edb066c5290f4c9c444f2aff6fb",
+    "message": "Drop support for Node.js below 4",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-02-08T14:48:54+00:00",
+    "url": "https://github.com/expressjs/express/commit/f6db4ee805a62edb066c5290f4c9c444f2aff6fb"
+  },
+  {
+    "sha": "12310c52947ee159f7ecd63d125243cdca891135",
+    "message": "build: use nyc for test coverage",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-02-08T04:08:12+00:00",
+    "url": "https://github.com/expressjs/express/commit/12310c52947ee159f7ecd63d125243cdca891135"
+  },
+  {
+    "sha": "884657d54665f323c236055d6e3d3e85d96e5f08",
+    "message": "examples: remove bitwise syntax for includes check\n\ncloses #4814",
+    "author": "thst71",
+    "committer": "dougwilson",
+    "date": "2022-02-06T15:59:17+00:00",
+    "url": "https://github.com/expressjs/express/commit/884657d54665f323c236055d6e3d3e85d96e5f08"
+  },
+  {
+    "sha": "7511d083283529f865ade6fedac08716f0efde05",
+    "message": "build: use minimatch@3.0.4 for Node.js < 4",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-02-07T22:46:47+00:00",
+    "url": "https://github.com/expressjs/express/commit/7511d083283529f865ade6fedac08716f0efde05"
+  },
+  {
+    "sha": "a0276c6c91b3b119acc045640e8f4e0616734526",
+    "message": "Use mime-types for file to content type mapping",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-02-06T15:26:18+00:00",
+    "url": "https://github.com/expressjs/express/commit/a0276c6c91b3b119acc045640e8f4e0616734526"
+  },
+  {
+    "sha": "2585f209f98f91da68739bdb33b599df45b3a6e6",
+    "message": "tests: fix test missing assertion",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-02-05T02:18:47+00:00",
+    "url": "https://github.com/expressjs/express/commit/2585f209f98f91da68739bdb33b599df45b3a6e6"
+  },
+  {
+    "sha": "9d0976229d48c22e8f47dee6349bc4531035657f",
+    "message": "build: supertest@6.2.2",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-02-05T02:14:41+00:00",
+    "url": "https://github.com/expressjs/express/commit/9d0976229d48c22e8f47dee6349bc4531035657f"
+  },
+  {
+    "sha": "43cc56eb9e529774535a992422ee90b5c9e15ff9",
+    "message": "build: clean up gitignore",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-02-04T21:48:33+00:00",
+    "url": "https://github.com/expressjs/express/commit/43cc56eb9e529774535a992422ee90b5c9e15ff9"
+  },
+  {
+    "sha": "1c7bbcc143296576e12ffe0fb9a35d43ede43ae7",
+    "message": "build: Node.js@14.19",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-02-04T21:36:47+00:00",
+    "url": "https://github.com/expressjs/express/commit/1c7bbcc143296576e12ffe0fb9a35d43ede43ae7"
+  },
+  {
+    "sha": "9cbbc8ae74c63ec79b04971923493533066bf4d2",
+    "message": "deps: cookie@0.4.2",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-02-04T21:35:50+00:00",
+    "url": "https://github.com/expressjs/express/commit/9cbbc8ae74c63ec79b04971923493533066bf4d2"
+  },
+  {
+    "sha": "6fbc269563c53297d29b69b89fd71b74c1dbd6ce",
+    "message": "pref: remove unnecessary regexp for trust proxy",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-02-04T21:34:56+00:00",
+    "url": "https://github.com/expressjs/express/commit/6fbc269563c53297d29b69b89fd71b74c1dbd6ce"
+  },
+  {
+    "sha": "2bc734aa3f76db2984368134736e1ddf2d325e6a",
+    "message": "deps: accepts@~1.3.8",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-02-04T21:21:11+00:00",
+    "url": "https://github.com/expressjs/express/commit/2bc734aa3f76db2984368134736e1ddf2d325e6a"
+  },
+  {
+    "sha": "89bb531b311e2670a12dc020d69adb91327aa7e0",
+    "message": "docs: fix typo in res.download jsdoc\n\ncloses #4805",
+    "author": "caioagiani",
+    "committer": "dougwilson",
+    "date": "2022-02-04T02:54:57+00:00",
+    "url": "https://github.com/expressjs/express/commit/89bb531b311e2670a12dc020d69adb91327aa7e0"
+  },
+  {
+    "sha": "744564fcf806311fdc88fb1d8b4097560d514ad7",
+    "message": "tests: add test for multiple ips in \"trust proxy\"",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-02-02T21:19:01+00:00",
+    "url": "https://github.com/expressjs/express/commit/744564fcf806311fdc88fb1d8b4097560d514ad7"
+  },
+  {
+    "sha": "da6cb0ed8a4c9a5048cf391a32f9fab1960d9284",
+    "message": "tests: add range tests to res.download",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-02-02T20:15:41+00:00",
+    "url": "https://github.com/expressjs/express/commit/da6cb0ed8a4c9a5048cf391a32f9fab1960d9284"
+  },
+  {
+    "sha": "00ad5bee96bade1b776be62c7f1912eefc41793d",
+    "message": "tests: add more tests for app.request & app.response",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-02-02T20:02:46+00:00",
+    "url": "https://github.com/expressjs/express/commit/00ad5bee96bade1b776be62c7f1912eefc41793d"
+  },
+  {
+    "sha": "141914e8172f5d1a08825fc60a54d944121b1ec0",
+    "message": "tests: fix tests that did not bubble errors",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-02-02T19:16:20+00:00",
+    "url": "https://github.com/expressjs/express/commit/141914e8172f5d1a08825fc60a54d944121b1ec0"
+  },
+  {
+    "sha": "bd4fdfe5f771d07ef544c4a91bd6bfc4cc711f9b",
+    "message": "tests: remove global dependency on should\n\nfixes #4797",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-02-02T06:55:16+00:00",
+    "url": "https://github.com/expressjs/express/commit/bd4fdfe5f771d07ef544c4a91bd6bfc4cc711f9b"
+  },
+  {
+    "sha": "215f484fb4d8b71ae079f3d8a9d43e3470dacc5c",
+    "message": "tests: fix wording of req.accepts* test cases",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-02-02T06:42:35+00:00",
+    "url": "https://github.com/expressjs/express/commit/215f484fb4d8b71ae079f3d8a9d43e3470dacc5c"
+  },
+  {
+    "sha": "20047bb6e40e76aa855632fb423905c4d0b038c3",
+    "message": "examples: use strict mode",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-02-02T06:30:51+00:00",
+    "url": "https://github.com/expressjs/express/commit/20047bb6e40e76aa855632fb423905c4d0b038c3"
+  },
+  {
+    "sha": "8b9757e8b80d5fd1a5105f9caed8ce5f9aea6c46",
+    "message": "build: fix running linter in CI",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-02-02T06:25:55+00:00",
+    "url": "https://github.com/expressjs/express/commit/8b9757e8b80d5fd1a5105f9caed8ce5f9aea6c46"
+  },
+  {
+    "sha": "a84e73b958a610963e6b6ba2d16eeb81559bb7f3",
+    "message": "tests: add test for hello-world example",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-02-02T06:23:40+00:00",
+    "url": "https://github.com/expressjs/express/commit/a84e73b958a610963e6b6ba2d16eeb81559bb7f3"
+  },
+  {
+    "sha": "69997cbdbef83c5cf1a419d6e86519af432d68a8",
+    "message": "examples: fix error handling in auth example",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-02-02T05:44:28+00:00",
+    "url": "https://github.com/expressjs/express/commit/69997cbdbef83c5cf1a419d6e86519af432d68a8"
+  },
+  {
+    "sha": "3d05e85b0cfe76ed0c70f842dbdbf27d9a7c8d39",
+    "message": "deps: array-flatten@3.0.0",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-02-02T02:51:28+00:00",
+    "url": "https://github.com/expressjs/express/commit/3d05e85b0cfe76ed0c70f842dbdbf27d9a7c8d39"
+  },
+  {
+    "sha": "c221b8596e5ff783bbedadb2d7696f90817b0c85",
+    "message": "build: mocha@9.2.0",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2022-01-28T00:02:58+00:00",
+    "url": "https://github.com/expressjs/express/commit/c221b8596e5ff783bbedadb2d7696f90817b0c85"
+  },
+  {
+    "sha": "450c468d0469ea79c878084c623cd18642d7ad7d",
+    "message": "Change query parser setting default to 'simple'\n\ncloses #3361\ncloses #3621",
+    "author": "czaarek99",
+    "committer": "dougwilson",
+    "date": "2018-04-15T08:29:03+00:00",
+    "url": "https://github.com/expressjs/express/commit/450c468d0469ea79c878084c623cd18642d7ad7d"
+  },
+  {
+    "sha": "af341b0f098393cb85a123b51b308f760937e6b8",
+    "message": "deps: body-parser@2.0.0-beta.1",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2021-12-18T04:02:38+00:00",
+    "url": "https://github.com/expressjs/express/commit/af341b0f098393cb85a123b51b308f760937e6b8"
+  },
+  {
+    "sha": "1574925cad7fd07143f96e8667e7af41b6866eaa",
+    "message": "deps: router@2.0.0-beta.1\n\ncloses #4321",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2021-12-16T02:35:34+00:00",
+    "url": "https://github.com/expressjs/express/commit/1574925cad7fd07143f96e8667e7af41b6866eaa"
+  },
+  {
+    "sha": "c7d528cdc00c2b1b8a40e89b607d73247c602d8c",
+    "message": "Merge tag '4.17.2'",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2021-12-17T04:01:28+00:00",
+    "url": "https://github.com/expressjs/express/commit/c7d528cdc00c2b1b8a40e89b607d73247c602d8c"
+  },
+  {
+    "sha": "ea537d907d61dc693587fd41aab024e9df2e14b1",
+    "message": "4.17.2",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2021-12-17T03:40:49+00:00",
+    "url": "https://github.com/expressjs/express/commit/ea537d907d61dc693587fd41aab024e9df2e14b1"
+  },
+  {
+    "sha": "eee93a2760de89e8103737c2d097f20464a3c3f0",
+    "message": "build: update example dependencies",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2021-12-17T02:47:10+00:00",
+    "url": "https://github.com/expressjs/express/commit/eee93a2760de89e8103737c2d097f20464a3c3f0"
+  },
+  {
+    "sha": "b35773cf19127e3392f5f908b3a4bea1410fd30a",
+    "message": "build: eslint@7.32.0",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2021-12-17T02:44:26+00:00",
+    "url": "https://github.com/expressjs/express/commit/b35773cf19127e3392f5f908b3a4bea1410fd30a"
+  },
+  {
+    "sha": "c8a42006b84d56bc5d1dd7e1e9a6ad00c1a1d389",
+    "message": "build: mocha@9.1.3",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2021-12-17T02:39:43+00:00",
+    "url": "https://github.com/expressjs/express/commit/c8a42006b84d56bc5d1dd7e1e9a6ad00c1a1d389"
+  },
+  {
+    "sha": "21cf522dcd94ac2af6898ca81df02b373362bf24",
+    "message": "examples: improve 404 message wording\n\ncloses #4471",
+    "author": "aalaap",
+    "committer": "dougwilson",
+    "date": "2020-11-29T04:11:16+00:00",
+    "url": "https://github.com/expressjs/express/commit/21cf522dcd94ac2af6898ca81df02b373362bf24"
+  },
+  {
+    "sha": "a24f27aba7e61ed5a22ba37ab4260fba1b2151f5",
+    "message": "deps: serve-static@1.14.2",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2021-12-16T17:54:18+00:00",
+    "url": "https://github.com/expressjs/express/commit/a24f27aba7e61ed5a22ba37ab4260fba1b2151f5"
+  },
+  {
+    "sha": "a33266a206f3d259007a43a6b0235978ec98e8ad",
+    "message": "build: support Node.js 14.x",
+    "author": "3imed-jaberi",
+    "committer": "dougwilson",
+    "date": "2021-01-12T17:06:17+00:00",
+    "url": "https://github.com/expressjs/express/commit/a33266a206f3d259007a43a6b0235978ec98e8ad"
+  },
+  {
+    "sha": "6fe271e8aadfe3e67bd5b01714cc0f18bc27914d",
+    "message": "build: support Node.js 13.x",
+    "author": "3imed-jaberi",
+    "committer": "dougwilson",
+    "date": "2020-07-03T05:42:21+00:00",
+    "url": "https://github.com/expressjs/express/commit/6fe271e8aadfe3e67bd5b01714cc0f18bc27914d"
+  },
+  {
+    "sha": "cbe25d66b3ad397c52c6a66b77f18b483f8ed47e",
+    "message": "deps: setprototypeof@1.2.0\n\ncloses #4011",
+    "author": "wesleytodd",
+    "committer": "dougwilson",
+    "date": "2019-07-18T05:09:17+00:00",
+    "url": "https://github.com/expressjs/express/commit/cbe25d66b3ad397c52c6a66b77f18b483f8ed47e"
+  },
+  {
+    "sha": "3bb6d96ba9f386d8b328605ba762656cc759104b",
+    "message": "examples: demonstrate sub directory download",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2021-12-16T02:06:33+00:00",
+    "url": "https://github.com/expressjs/express/commit/3bb6d96ba9f386d8b328605ba762656cc759104b"
+  },
+  {
+    "sha": "6660649f1bdc5125915b48f9eac3f9c8a23f1f84",
+    "message": "deps: qs@6.9.6",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2021-12-16T01:48:00+00:00",
+    "url": "https://github.com/expressjs/express/commit/6660649f1bdc5125915b48f9eac3f9c8a23f1f84"
+  },
+  {
+    "sha": "a75e4707b96e7c2e3031c55e06f53ec09cc05e7d",
+    "message": "docs: add note about security report location",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2021-12-16T01:45:56+00:00",
+    "url": "https://github.com/expressjs/express/commit/a75e4707b96e7c2e3031c55e06f53ec09cc05e7d"
+  },
+  {
+    "sha": "db05a741f0fbb28427c069c73f3c17d504c1812a",
+    "message": "deps: send@0.17.2",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2021-12-12T01:19:38+00:00",
+    "url": "https://github.com/expressjs/express/commit/db05a741f0fbb28427c069c73f3c17d504c1812a"
+  },
+  {
+    "sha": "c2e23ece2e03a70fdb1005195dc239fb4e48bf22",
+    "message": "deps: body-parser@1.19.1",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2021-12-11T08:45:46+00:00",
+    "url": "https://github.com/expressjs/express/commit/c2e23ece2e03a70fdb1005195dc239fb4e48bf22"
+  },
+  {
+    "sha": "96850e872a7f0b88ae44fb7b09ebb3bee8257816",
+    "message": "deps: content-disposition@0.5.4",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2021-12-10T22:58:03+00:00",
+    "url": "https://github.com/expressjs/express/commit/96850e872a7f0b88ae44fb7b09ebb3bee8257816"
+  },
+  {
+    "sha": "b8d59d5c9855238950dd799f7799ea3283787e9f",
+    "message": "deps: safe-buffer@5.2.1",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2021-12-10T22:56:56+00:00",
+    "url": "https://github.com/expressjs/express/commit/b8d59d5c9855238950dd799f7799ea3283787e9f"
+  },
+  {
+    "sha": "59d695c447f6b7540f9c75afa5693e5fe436bba1",
+    "message": "build: update example dependencies",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2021-12-10T20:47:40+00:00",
+    "url": "https://github.com/expressjs/express/commit/59d695c447f6b7540f9c75afa5693e5fe436bba1"
+  },
+  {
+    "sha": "e242796eb343c1e1e17c963dfb09d751a85b3c68",
+    "message": "tests: fix test in app.head\n\ncloses #4765",
+    "author": "yuan-jiang",
+    "committer": "dougwilson",
+    "date": "2021-11-27T08:46:11+00:00",
+    "url": "https://github.com/expressjs/express/commit/e242796eb343c1e1e17c963dfb09d751a85b3c68"
+  },
+  {
+    "sha": "aaa9690bcfca426efde7092ff72fa15cb9bf86a9",
+    "message": "deps: proxy-addr@~2.0.7",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2021-11-17T21:16:04+00:00",
+    "url": "https://github.com/expressjs/express/commit/aaa9690bcfca426efde7092ff72fa15cb9bf86a9"
+  },
+  {
+    "sha": "f275e87dff1aaef86080e6931888de4968585fd8",
+    "message": "Fix handling of undefined when \"json escape\" is enabled\n\ncloses #4744",
+    "author": "drewm",
+    "committer": "dougwilson",
+    "date": "2021-11-03T10:58:25+00:00",
+    "url": "https://github.com/expressjs/express/commit/f275e87dff1aaef86080e6931888de4968585fd8"
+  },
+  {
+    "sha": "9dd0e7afdb6d022e18add1e009c4e3a66258c1fa",
+    "message": "Fix handling of undefined in res.jsonp",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2021-11-17T04:58:17+00:00",
+    "url": "https://github.com/expressjs/express/commit/9dd0e7afdb6d022e18add1e009c4e3a66258c1fa"
+  },
+  {
+    "sha": "1b2f3a06982cf4d51482dd79447b66315687b287",
+    "message": "tests: fix up primitive tests for res.jsonp",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2021-11-17T04:53:10+00:00",
+    "url": "https://github.com/expressjs/express/commit/1b2f3a06982cf4d51482dd79447b66315687b287"
+  },
+  {
+    "sha": "519126d732c65e68fbdc7575f601ee5b6e9972d8",
+    "message": "deps: cookie@0.4.1\n\ncloses #4337",
+    "author": "3imed-jaberi",
+    "committer": "dougwilson",
+    "date": "2020-07-03T03:56:52+00:00",
+    "url": "https://github.com/expressjs/express/commit/519126d732c65e68fbdc7575f601ee5b6e9972d8"
+  },
+  {
+    "sha": "99a369f3d51bafcf0c09657250067249f19d04f5",
+    "message": "Fix incorrect middleware execution with unanchored RegExps\n\nfixes #4204\ncloses #4205",
+    "author": "drussilla",
+    "committer": "dougwilson",
+    "date": "2020-03-05T11:00:08+00:00",
+    "url": "https://github.com/expressjs/express/commit/99a369f3d51bafcf0c09657250067249f19d04f5"
+  },
+  {
+    "sha": "a1dbb113779c45a10f56a910de1bc5f7e750eaea",
+    "message": "Fix res.jsonp(obj, status) deprecation message\n\ncloses #4155",
+    "author": null,
+    "committer": "dougwilson",
+    "date": "2020-01-08T01:56:45+00:00",
+    "url": "https://github.com/expressjs/express/commit/a1dbb113779c45a10f56a910de1bc5f7e750eaea"
+  },
+  {
+    "sha": "353348a83e6874db7ded27102e91e7b6cad7e89c",
+    "message": "Fix typo in res.is JSDoc\n\ncloses #4192",
+    "author": "fbrandt-dev",
+    "committer": "dougwilson",
+    "date": "2020-02-20T06:34:41+00:00",
+    "url": "https://github.com/expressjs/express/commit/353348a83e6874db7ded27102e91e7b6cad7e89c"
+  },
+  {
+    "sha": "dab6ee58229f2af3680023021703e7ab5cf9c76f",
+    "message": "tests: remove extraneous code from app.listen test\n\ncloses #4714",
+    "author": "juanarbol",
+    "committer": "dougwilson",
+    "date": "2021-10-03T00:33:41+00:00",
+    "url": "https://github.com/expressjs/express/commit/dab6ee58229f2af3680023021703e7ab5cf9c76f"
+  },
+  {
+    "sha": "fc138c108f4deb602dbbdcf1128e55e4ba01efe3",
+    "message": "deps: proxy-addr@~2.0.6\n\ncloses #4340",
+    "author": "3imed-jaberi",
+    "committer": "dougwilson",
+    "date": "2020-07-03T05:56:39+00:00",
+    "url": "https://github.com/expressjs/express/commit/fc138c108f4deb602dbbdcf1128e55e4ba01efe3"
+  },
+  {
+    "sha": "61a23e801f2c3d54d5c1e91aa13b6cfa8c6d8937",
+    "message": "build: mocha@8.4.0",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2021-10-06T01:55:00+00:00",
+    "url": "https://github.com/expressjs/express/commit/61a23e801f2c3d54d5c1e91aa13b6cfa8c6d8937"
+  },
+  {
+    "sha": "313d54f0337a4d54fef9e2f178e032e7ce8e066c",
+    "message": "build: supertest@6.1.6",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2021-09-01T23:32:00+00:00",
+    "url": "https://github.com/expressjs/express/commit/313d54f0337a4d54fef9e2f178e032e7ce8e066c"
+  },
+  {
+    "sha": "de081eb70fac96db567f88c540b4d487f0c97864",
+    "message": "build: eslint@4.19.1",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2021-09-01T23:27:00+00:00",
+    "url": "https://github.com/expressjs/express/commit/de081eb70fac96db567f88c540b4d487f0c97864"
+  },
+  {
+    "sha": "06d11755c99fe4c1cddf8b889a687448b568472d",
+    "message": "build: Node.js@12.22",
+    "author": "aravindvnair99",
+    "committer": "dougwilson",
+    "date": "2021-04-22T20:23:27+00:00",
+    "url": "https://github.com/expressjs/express/commit/06d11755c99fe4c1cddf8b889a687448b568472d"
+  },
+  {
+    "sha": "6f2afd3d8077bd15c8993868fc1a3c56de74a88b",
+    "message": "build: Node.js@10.24",
+    "author": "aravindvnair99",
+    "committer": "dougwilson",
+    "date": "2021-04-22T20:22:46+00:00",
+    "url": "https://github.com/expressjs/express/commit/6f2afd3d8077bd15c8993868fc1a3c56de74a88b"
+  },
+  {
+    "sha": "d5a1cbee70cce4c1e4a60a3760e223aef0dc639a",
+    "message": "build: fix wrong Node.js 8.x in AppVeyor\n\ncloses #4574",
+    "author": "aravindvnair99",
+    "committer": "dougwilson",
+    "date": "2021-04-22T20:19:24+00:00",
+    "url": "https://github.com/expressjs/express/commit/d5a1cbee70cce4c1e4a60a3760e223aef0dc639a"
+  },
+  {
+    "sha": "f9a0560a9cb5ee2fcb901a6ed3710e9ffb6aa55c",
+    "message": "docs: fix res.sendStatus/sendFile jsdoc comments\n\ncloses #4673",
+    "author": "zkeyoung",
+    "committer": "dougwilson",
+    "date": "2021-08-12T06:35:46+00:00",
+    "url": "https://github.com/expressjs/express/commit/f9a0560a9cb5ee2fcb901a6ed3710e9ffb6aa55c"
+  },
+  {
+    "sha": "821b7f0624dcd0f77327772f6a25b6d94f56976f",
+    "message": "examples: fix typo in comment\n\ncloses #4667",
+    "author": "AndrewHeaney",
+    "committer": "dougwilson",
+    "date": "2021-08-05T09:51:35+00:00",
+    "url": "https://github.com/expressjs/express/commit/821b7f0624dcd0f77327772f6a25b6d94f56976f"
+  },
+  {
+    "sha": "f490f785630eb494fa5326524a7de2118653fb23",
+    "message": "build: reduce npm output",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2021-08-12T00:38:31+00:00",
+    "url": "https://github.com/expressjs/express/commit/f490f785630eb494fa5326524a7de2118653fb23"
+  },
+  {
+    "sha": "884e080a19015a81a46aef73792be12ad3220715",
+    "message": "build: ejs@3.1.6\n\ncloses #4572\ncloses #4573",
+    "author": "aravindvnair99",
+    "committer": "dougwilson",
+    "date": "2021-04-22T19:10:06+00:00",
+    "url": "https://github.com/expressjs/express/commit/884e080a19015a81a46aef73792be12ad3220715"
+  },
+  {
+    "sha": "eb76236e2fc027154a477d616741eaf4c1cb8583",
+    "message": "build: hbs@4.1.2\n\ncloses #4643",
+    "author": "Albertobar94",
+    "committer": "dougwilson",
+    "date": "2021-07-11T16:41:56+00:00",
+    "url": "https://github.com/expressjs/express/commit/eb76236e2fc027154a477d616741eaf4c1cb8583"
+  },
+  {
+    "sha": "52e9bd67b76f2328afd75edef1d1b650f8954961",
+    "message": "tests: fix typos\n\ncloses #4564",
+    "author": "HusseinMoHu",
+    "committer": "dougwilson",
+    "date": "2021-04-11T20:49:52+00:00",
+    "url": "https://github.com/expressjs/express/commit/52e9bd67b76f2328afd75edef1d1b650f8954961"
+  },
+  {
+    "sha": "135a05c524796329a97f4bdb69a00f765dd80393",
+    "message": "docs: fix typos in jsdoc\n\ncloses #4564",
+    "author": "HusseinMoHu",
+    "committer": "dougwilson",
+    "date": "2021-04-11T20:28:56+00:00",
+    "url": "https://github.com/expressjs/express/commit/135a05c524796329a97f4bdb69a00f765dd80393"
+  },
+  {
+    "sha": "30afebf8dae8a810c92d3d26d4fceced39324fc4",
+    "message": "examples: fixed typo in ejs example css\n\ncloses #4554",
+    "author": "lukeart",
+    "committer": "dougwilson",
+    "date": "2021-03-22T20:42:52+00:00",
+    "url": "https://github.com/expressjs/express/commit/30afebf8dae8a810c92d3d26d4fceced39324fc4"
+  },
+  {
+    "sha": "8e4add7f749796b850af6ddd4cebfdc6185e2fd5",
+    "message": "tests: remove should usage from Router tests\n\nfixes #4635",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2021-07-30T20:19:55+00:00",
+    "url": "https://github.com/expressjs/express/commit/8e4add7f749796b850af6ddd4cebfdc6185e2fd5"
+  },
+  {
+    "sha": "0fbbc2963296832b41449eb21f873e0d314d359c",
+    "message": "lint: coalesce duplicate switch statements\n\ncloses #4587",
+    "author": "Abderrahmenla",
+    "committer": "dougwilson",
+    "date": "2021-05-11T23:50:30+00:00",
+    "url": "https://github.com/expressjs/express/commit/0fbbc2963296832b41449eb21f873e0d314d359c"
+  },
+  {
+    "sha": "24021269886a90baecfa820efd18fbd69609d182",
+    "message": "build: disable fast-fail for GitHub Actions\n\ncloses #4628",
+    "author": "aravindvnair99",
+    "committer": "dougwilson",
+    "date": "2021-07-02T12:48:04+00:00",
+    "url": "https://github.com/expressjs/express/commit/24021269886a90baecfa820efd18fbd69609d182"
+  },
+  {
+    "sha": "ca3c8634289ab20a787572bedcb3261f9336fbb5",
+    "message": "build: use GitHub Actions instead of Travis CI",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2021-07-01T19:22:40+00:00",
+    "url": "https://github.com/expressjs/express/commit/ca3c8634289ab20a787572bedcb3261f9336fbb5"
+  },
+  {
+    "sha": "28db2c2c5cf992c897d1fbbc6b119ee02fe32ab1",
+    "message": "build: supertest@6.1.3",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2021-01-29T01:17:55+00:00",
+    "url": "https://github.com/expressjs/express/commit/28db2c2c5cf992c897d1fbbc6b119ee02fe32ab1"
+  },
+  {
+    "sha": "685d4665fddeed892528ee041f706ee6a8b3b2b6",
+    "message": "build: mocha@8.2.1",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2020-12-24T01:41:52+00:00",
+    "url": "https://github.com/expressjs/express/commit/685d4665fddeed892528ee041f706ee6a8b3b2b6"
+  },
+  {
+    "sha": "280a8d39ecd583d1d498dfceb624ff776704f374",
+    "message": "build: fix Node.js version check in AppVeyor",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2020-12-23T04:41:28+00:00",
+    "url": "https://github.com/expressjs/express/commit/280a8d39ecd583d1d498dfceb624ff776704f374"
+  },
+  {
+    "sha": "5c4f3e7cc76fed9b42c27cebcdd9d66ef63092f9",
+    "message": "build: supertest@6.0.1",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2020-11-10T02:44:32+00:00",
+    "url": "https://github.com/expressjs/express/commit/5c4f3e7cc76fed9b42c27cebcdd9d66ef63092f9"
+  },
+  {
+    "sha": "de122c14f5b57b3dadbf3e33020cd5ad22e9d04d",
+    "message": "build: Node.js@12.18",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2020-10-21T23:48:58+00:00",
+    "url": "https://github.com/expressjs/express/commit/de122c14f5b57b3dadbf3e33020cd5ad22e9d04d"
+  },
+  {
+    "sha": "2a2dd5d32ba9f37d38390d56a267c4913456a8d3",
+    "message": "build: Node.js@10.23",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2020-10-20T01:33:05+00:00",
+    "url": "https://github.com/expressjs/express/commit/2a2dd5d32ba9f37d38390d56a267c4913456a8d3"
+  },
+  {
+    "sha": "508936853a6e311099c9985d4c11a4b1b8f6af07",
+    "message": "docs: update grammar in readme\n\ncloses #4376",
+    "author": "H3RSKO",
+    "committer": "dougwilson",
+    "date": "2020-08-14T21:07:43+00:00",
+    "url": "https://github.com/expressjs/express/commit/508936853a6e311099c9985d4c11a4b1b8f6af07"
+  },
+  {
+    "sha": "5596222f6a6e0eea74f6fb38915b071d98122a2f",
+    "message": "docs: update example summaries\n\ncloses #4370",
+    "author": "rodion-arr",
+    "committer": "dougwilson",
+    "date": "2020-07-31T08:02:18+00:00",
+    "url": "https://github.com/expressjs/express/commit/5596222f6a6e0eea74f6fb38915b071d98122a2f"
+  },
+  {
+    "sha": "fe67523b9cdc60c42fe1fbf0f600cb2191818208",
+    "message": "docs: add examples summary page\n\ncloses #4343\ncloses #4354",
+    "author": "rodion-arr",
+    "committer": "dougwilson",
+    "date": "2020-07-19T11:51:10+00:00",
+    "url": "https://github.com/expressjs/express/commit/fe67523b9cdc60c42fe1fbf0f600cb2191818208"
+  },
+  {
+    "sha": "4486fa6324eaeb8e53482df961c755cc9013a36e",
+    "message": "docs: fix Code of Conduct link in Contributing\n\ncloses #4351",
+    "author": "getspooky",
+    "committer": "dougwilson",
+    "date": "2020-07-16T16:51:56+00:00",
+    "url": "https://github.com/expressjs/express/commit/4486fa6324eaeb8e53482df961c755cc9013a36e"
+  },
+  {
+    "sha": "ecd8a08c1c9c4d60b466b451fd1f5c3fe8a5fb23",
+    "message": "docs: fix typos in Contributing",
+    "author": "yg",
+    "committer": "dougwilson",
+    "date": "2020-06-16T02:24:06+00:00",
+    "url": "https://github.com/expressjs/express/commit/ecd8a08c1c9c4d60b466b451fd1f5c3fe8a5fb23"
+  },
+  {
+    "sha": "a75728432eee59cd51cff25e8d393a4e39af1693",
+    "message": "docs: fix typos in Collaborator Guide",
+    "author": "yg",
+    "committer": "dougwilson",
+    "date": "2020-06-16T02:22:29+00:00",
+    "url": "https://github.com/expressjs/express/commit/a75728432eee59cd51cff25e8d393a4e39af1693"
+  },
+  {
+    "sha": "9007dcbdba37f921b679739d8f0b12b9e5a0015b",
+    "message": "docs: fix typos in Triager Guide",
+    "author": "yg",
+    "committer": "dougwilson",
+    "date": "2020-06-16T02:21:00+00:00",
+    "url": "https://github.com/expressjs/express/commit/9007dcbdba37f921b679739d8f0b12b9e5a0015b"
+  },
+  {
+    "sha": "c519886be5147466fdebdd4441a129c1070cebfb",
+    "message": "docs: fix typos in Charter",
+    "author": "yg",
+    "committer": "dougwilson",
+    "date": "2020-06-16T02:18:10+00:00",
+    "url": "https://github.com/expressjs/express/commit/c519886be5147466fdebdd4441a129c1070cebfb"
+  },
+  {
+    "sha": "8aabecaf1f6343ec9a39fcdeff2deb3b4544f35f",
+    "message": "docs: fix typo in history\n\ncloses #4286\ncloses #4327",
+    "author": "belovsandr",
+    "committer": "dougwilson",
+    "date": "2020-06-26T21:42:49+00:00",
+    "url": "https://github.com/expressjs/express/commit/8aabecaf1f6343ec9a39fcdeff2deb3b4544f35f"
+  },
+  {
+    "sha": "3ff1dbeb73732b6aae73f8df407e3bb423ccc3b7",
+    "message": "docs: fix markdown links in contributing\n\ncloses #4315",
+    "author": "NotMoni",
+    "committer": "dougwilson",
+    "date": "2020-06-14T20:11:50+00:00",
+    "url": "https://github.com/expressjs/express/commit/3ff1dbeb73732b6aae73f8df407e3bb423ccc3b7"
+  },
+  {
+    "sha": "18da651c5b57431f61391d9de2518a8c2ef88b2c",
+    "message": "docs: add triager guide\n\ncloses #4055\ncloses #4211",
+    "author": "gireeshpunathil",
+    "committer": "wesleytodd",
+    "date": "2019-12-12T16:28:45+00:00",
+    "url": "https://github.com/expressjs/express/commit/18da651c5b57431f61391d9de2518a8c2ef88b2c"
+  },
+  {
+    "sha": "1b48a5cc3cdc6ee465991952990e14985cbfc042",
+    "message": "docs: fix heading levels",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2020-04-15T01:12:37+00:00",
+    "url": "https://github.com/expressjs/express/commit/1b48a5cc3cdc6ee465991952990e14985cbfc042"
+  },
+  {
+    "sha": "561b4b601e10e96fd9c2d2ff0b5e7573d2151617",
+    "message": "docs: add Charter\n\ncloses #4144",
+    "author": "wesleytodd",
+    "committer": "dougwilson",
+    "date": "2019-12-31T17:41:27+00:00",
+    "url": "https://github.com/expressjs/express/commit/561b4b601e10e96fd9c2d2ff0b5e7573d2151617"
+  },
+  {
+    "sha": "67e64ca4c1c5b26cf971e6d6c35278d6357dc6bb",
+    "message": "docs: add Code of Conduct\n\ncloses #4143",
+    "author": "wesleytodd",
+    "committer": "dougwilson",
+    "date": "2019-12-14T19:19:18+00:00",
+    "url": "https://github.com/expressjs/express/commit/67e64ca4c1c5b26cf971e6d6c35278d6357dc6bb"
+  },
+  {
+    "sha": "bd04d8a87fbe22e6fabaa6a5451a885c0790043a",
+    "message": "5.0.0-alpha.8",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2020-03-26T00:14:47+00:00",
+    "url": "https://github.com/expressjs/express/commit/bd04d8a87fbe22e6fabaa6a5451a885c0790043a"
+  },
+  {
+    "sha": "922e9a46158577d19ef704fe7a6f78102fd2278c",
+    "message": "build: add http keyword for npm search\n\ncloses #4102",
+    "author": "baslr",
+    "committer": "dougwilson",
+    "date": "2019-11-15T19:28:26+00:00",
+    "url": "https://github.com/expressjs/express/commit/922e9a46158577d19ef704fe7a6f78102fd2278c"
+  },
+  {
+    "sha": "323a38965afc586e7d02fb6a557b93719e817dd9",
+    "message": "examples: properly escape user input in route-map\n\nfixes #3992\ncloses #4119",
+    "author": "KoyamaSohei",
+    "committer": "dougwilson",
+    "date": "2019-12-13T05:41:03+00:00",
+    "url": "https://github.com/expressjs/express/commit/323a38965afc586e7d02fb6a557b93719e817dd9"
+  },
+  {
+    "sha": "3f1dcb96e0ad0145b47a4b1e37bfbbfa6abaf602",
+    "message": "examples: add viewport and charset where missing\n\ncloses #3860",
+    "author": "adisrivas",
+    "committer": "dougwilson",
+    "date": "2019-01-22T12:14:37+00:00",
+    "url": "https://github.com/expressjs/express/commit/3f1dcb96e0ad0145b47a4b1e37bfbbfa6abaf602"
+  },
+  {
+    "sha": "4b4fa26298c3ee9eb7385cc04a1f33f670fd82bb",
+    "message": "docs: add npm init hint to install section",
+    "author": "yanokenken",
+    "committer": "dougwilson",
+    "date": "2019-05-26T04:24:55+00:00",
+    "url": "https://github.com/expressjs/express/commit/4b4fa26298c3ee9eb7385cc04a1f33f670fd82bb"
+  },
+  {
+    "sha": "47c1d2a8168a4e6b060f32c1d15ba8ed2f52a99b",
+    "message": "docs: point npm downloads badge to npm charts of express\n\ncloses #3579",
+    "author": "cheapsteak",
+    "committer": "dougwilson",
+    "date": "2018-03-02T00:37:45+00:00",
+    "url": "https://github.com/expressjs/express/commit/47c1d2a8168a4e6b060f32c1d15ba8ed2f52a99b"
+  },
+  {
+    "sha": "65aff94ec62b9f550aa7fb82cd8a1dd7b7da0bfc",
+    "message": "build: remove deprecated Travis CI directive",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2020-03-18T00:37:16+00:00",
+    "url": "https://github.com/expressjs/express/commit/65aff94ec62b9f550aa7fb82cd8a1dd7b7da0bfc"
+  },
+  {
+    "sha": "2d519077ea6c7c52a16098c7cf6d8d667a863c7b",
+    "message": "build: supertest@4.0.2",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2020-03-18T00:31:10+00:00",
+    "url": "https://github.com/expressjs/express/commit/2d519077ea6c7c52a16098c7cf6d8d667a863c7b"
+  },
+  {
+    "sha": "d967675852b06384c8ebfc065430a8e215fc08f5",
+    "message": "build: mocha@7.0.1",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2020-02-19T05:49:36+00:00",
+    "url": "https://github.com/expressjs/express/commit/d967675852b06384c8ebfc065430a8e215fc08f5"
+  },
+  {
+    "sha": "22d5b7ed108e2e67f694c126278a87bd28f89fe7",
+    "message": "build: Node.js@12.16",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2020-02-19T05:32:14+00:00",
+    "url": "https://github.com/expressjs/express/commit/22d5b7ed108e2e67f694c126278a87bd28f89fe7"
+  },
+  {
+    "sha": "872aa4741c95c2ba15e0dd40cd54ed6eb6c83e3e",
+    "message": "build: Node.js@10.19",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2020-02-19T05:27:51+00:00",
+    "url": "https://github.com/expressjs/express/commit/872aa4741c95c2ba15e0dd40cd54ed6eb6c83e3e"
+  },
+  {
+    "sha": "87bc4ef7638c38abf6c2bca10a07a0b1e4fd4a60",
+    "message": "build: update example dependencies",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2020-02-12T04:10:15+00:00",
+    "url": "https://github.com/expressjs/express/commit/87bc4ef7638c38abf6c2bca10a07a0b1e4fd4a60"
+  },
+  {
+    "sha": "f0cbdeadf695d4e5dc1332666e864ce82845a555",
+    "message": "build: mocha@7.0.0",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2020-01-09T23:58:52+00:00",
+    "url": "https://github.com/expressjs/express/commit/f0cbdeadf695d4e5dc1332666e864ce82845a555"
+  },
+  {
+    "sha": "f1e8a877f4f70dbf0a12e2471671be68e35e31d8",
+    "message": "build: Node.js@12.14",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2020-01-09T23:40:28+00:00",
+    "url": "https://github.com/expressjs/express/commit/f1e8a877f4f70dbf0a12e2471671be68e35e31d8"
+  },
+  {
+    "sha": "55831bbd08736b8424d26a8ee22039e06a8816aa",
+    "message": "build: Node.js@10.18",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2020-01-09T23:37:52+00:00",
+    "url": "https://github.com/expressjs/express/commit/55831bbd08736b8424d26a8ee22039e06a8816aa"
+  },
+  {
+    "sha": "e757fa003938dddc19f1ed3c447fffe1062f1508",
+    "message": "build: Node.js@8.17",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2020-01-09T23:30:57+00:00",
+    "url": "https://github.com/expressjs/express/commit/e757fa003938dddc19f1ed3c447fffe1062f1508"
+  },
+  {
+    "sha": "95735a6fccd165fb6113daae9259ca26efc52171",
+    "message": "build: supertest@3.4.2",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2019-11-11T03:21:57+00:00",
+    "url": "https://github.com/expressjs/express/commit/95735a6fccd165fb6113daae9259ca26efc52171"
+  },
+  {
+    "sha": "668d029a14acfb031652c54bf32f705d2dde64ee",
+    "message": "build: mocha@6.2.2",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2019-11-11T03:15:49+00:00",
+    "url": "https://github.com/expressjs/express/commit/668d029a14acfb031652c54bf32f705d2dde64ee"
+  },
+  {
+    "sha": "866ffd67d785f88616b7444871c05995a21cff0e",
+    "message": "build: Node.js@12.13",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2019-11-11T03:09:43+00:00",
+    "url": "https://github.com/expressjs/express/commit/866ffd67d785f88616b7444871c05995a21cff0e"
+  },
+  {
+    "sha": "741e3f81af6264e4d67a59528a64b40f96ca5911",
+    "message": "build: Node.js@10.17",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2019-11-11T03:04:12+00:00",
+    "url": "https://github.com/expressjs/express/commit/741e3f81af6264e4d67a59528a64b40f96ca5911"
+  },
+  {
+    "sha": "4efb49866df68a209808ac896ecbd6e53ae66ec7",
+    "message": "build: mocha@6.2.0",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2019-08-05T02:23:09+00:00",
+    "url": "https://github.com/expressjs/express/commit/4efb49866df68a209808ac896ecbd6e53ae66ec7"
+  },
+  {
+    "sha": "6506fb578ce06081f82c13fafafe35dfca7d9c86",
+    "message": "build: Node.js@12.7",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2019-08-05T02:09:45+00:00",
+    "url": "https://github.com/expressjs/express/commit/6506fb578ce06081f82c13fafafe35dfca7d9c86"
+  },
+  {
+    "sha": "dfa7b80642d3c30d911feeca9a460d1802d34a72",
+    "message": "build: Node.js@10.16",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2019-08-05T02:03:22+00:00",
+    "url": "https://github.com/expressjs/express/commit/dfa7b80642d3c30d911feeca9a460d1802d34a72"
+  },
+  {
+    "sha": "121fe9982b62d2b1760ec9cb148c19bc5f17255b",
+    "message": "Merge tag '4.17.1'",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2019-06-08T23:43:21+00:00",
+    "url": "https://github.com/expressjs/express/commit/121fe9982b62d2b1760ec9cb148c19bc5f17255b"
+  },
+  {
+    "sha": "e1b45ebd050b6f06aa38cda5aaf0c21708b0c71e",
+    "message": "4.17.1",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2019-05-26T04:24:55+00:00",
+    "url": "https://github.com/expressjs/express/commit/e1b45ebd050b6f06aa38cda5aaf0c21708b0c71e"
+  },
+  {
+    "sha": "0a48e18056865364b2461b2ece7ccb2d1075d3c9",
+    "message": "Revert \"Improve error message for null/undefined to res.status\"\n\nfixes #3968",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2019-05-25T22:15:13+00:00",
+    "url": "https://github.com/expressjs/express/commit/0a48e18056865364b2461b2ece7ccb2d1075d3c9"
+  },
+  {
+    "sha": "eed05a1464485edc5154ce989a679ba602f11ed8",
+    "message": "build: Node.js@12.3",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2019-05-25T03:20:52+00:00",
+    "url": "https://github.com/expressjs/express/commit/eed05a1464485edc5154ce989a679ba602f11ed8"
+  },
+  {
+    "sha": "10c7756764fbe969b307b15a72fd074479c00f8d",
+    "message": "4.17.0",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2019-05-17T01:25:42+00:00",
+    "url": "https://github.com/expressjs/express/commit/10c7756764fbe969b307b15a72fd074479c00f8d"
+  },
+  {
+    "sha": "9dadca2c64ae717063b0e9071143065896ebb676",
+    "message": "docs: remove Gratipay links",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2019-05-17T00:53:07+00:00",
+    "url": "https://github.com/expressjs/express/commit/9dadca2c64ae717063b0e9071143065896ebb676"
+  },
+  {
+    "sha": "b8e50568af9c73ef1ade434e92c60d389868361d",
+    "message": "tests: ignore unreachable line",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2019-05-16T14:04:24+00:00",
+    "url": "https://github.com/expressjs/express/commit/b8e50568af9c73ef1ade434e92c60d389868361d"
+  },
+  {
+    "sha": "94e48a16f273963dc37829352b7381e4e9222315",
+    "message": "build: update example dependencies",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2019-05-16T13:58:40+00:00",
+    "url": "https://github.com/expressjs/express/commit/94e48a16f273963dc37829352b7381e4e9222315"
+  },
+  {
+    "sha": "efcb17dcb21699ef685eff4455a9443f707a4901",
+    "message": "deps: cookie@0.4.0\n\ncloses #3958",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2019-05-16T13:55:26+00:00",
+    "url": "https://github.com/expressjs/express/commit/efcb17dcb21699ef685eff4455a9443f707a4901"
+  },
+  {
+    "sha": "b9ecb9afe336ad00eb6e2dbc055e838649fe784f",
+    "message": "build: support Node.js 12.x\n\ncloses #3946",
+    "author": null,
+    "committer": "dougwilson",
+    "date": "2019-04-24T11:44:09+00:00",
+    "url": "https://github.com/expressjs/express/commit/b9ecb9afe336ad00eb6e2dbc055e838649fe784f"
+  },
+  {
+    "sha": "5266f3a5cb25fdd6846b76a727d601506791c4ce",
+    "message": "build: test against Node.js 13.x nightly",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2019-05-13T02:15:36+00:00",
+    "url": "https://github.com/expressjs/express/commit/5266f3a5cb25fdd6846b76a727d601506791c4ce"
+  },
+  {
+    "sha": "e502dde3c8c82ff107603f78d6cac9a33a699dd7",
+    "message": "build: Node.js@10.15",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2019-05-13T02:09:35+00:00",
+    "url": "https://github.com/expressjs/express/commit/e502dde3c8c82ff107603f78d6cac9a33a699dd7"
+  },
+  {
+    "sha": "da6f701317d154e47921139257ffcefb15d15ca7",
+    "message": "deps: range-parser@~1.2.1",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2019-05-13T02:01:06+00:00",
+    "url": "https://github.com/expressjs/express/commit/da6f701317d154e47921139257ffcefb15d15ca7"
+  },
+  {
+    "sha": "88f9733ffa58ce89bd5a9b207f0c8b4c2965fec6",
+    "message": "deps: serve-static@1.14.1",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2019-05-11T23:29:33+00:00",
+    "url": "https://github.com/expressjs/express/commit/88f9733ffa58ce89bd5a9b207f0c8b4c2965fec6"
+  },
+  {
+    "sha": "8267c4b72422e68654849a71bfb74141d77bb875",
+    "message": "deps: send@0.17.1",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2019-05-11T03:49:13+00:00",
+    "url": "https://github.com/expressjs/express/commit/8267c4b72422e68654849a71bfb74141d77bb875"
+  },
+  {
+    "sha": "bc07a41693f8c7e9bde2bfb4cd5390ad6e3b1337",
+    "message": "deps: finalhandler@~1.1.2",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2019-05-10T02:09:56+00:00",
+    "url": "https://github.com/expressjs/express/commit/bc07a41693f8c7e9bde2bfb4cd5390ad6e3b1337"
+  },
+  {
+    "sha": "c754c8ad7b33a1d9ec6bec88bc44734c16c36167",
+    "message": "build: support Node.js 11.x",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2019-05-09T23:45:01+00:00",
+    "url": "https://github.com/expressjs/express/commit/c754c8ad7b33a1d9ec6bec88bc44734c16c36167"
+  },
+  {
+    "sha": "e91702872994523dbb9f7da1bf30854c5dfb834a",
+    "message": "build: Node.js@8.16",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2019-05-09T22:03:56+00:00",
+    "url": "https://github.com/expressjs/express/commit/e91702872994523dbb9f7da1bf30854c5dfb834a"
+  },
+  {
+    "sha": "7b076bd8e1c428da4887856d34b813aba2732c19",
+    "message": "build: Node.js@6.17",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2019-05-09T22:03:12+00:00",
+    "url": "https://github.com/expressjs/express/commit/7b076bd8e1c428da4887856d34b813aba2732c19"
+  },
+  {
+    "sha": "bb5211fa1cdf6da767960c2a8aa97f8c8f31e9c5",
+    "message": "tests: add express.text test suite",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2019-05-09T03:39:45+00:00",
+    "url": "https://github.com/expressjs/express/commit/bb5211fa1cdf6da767960c2a8aa97f8c8f31e9c5"
+  },
+  {
+    "sha": "7f4e37f3ea0bf99287472dd72f48d12a3b3d0b71",
+    "message": "Add express.text to parse bodies into string\n\ncloses #3455",
+    "author": "amfern",
+    "committer": "dougwilson",
+    "date": "2017-10-23T15:00:19+00:00",
+    "url": "https://github.com/expressjs/express/commit/7f4e37f3ea0bf99287472dd72f48d12a3b3d0b71"
+  },
+  {
+    "sha": "11192bd168c5996efe718664a3f4d8f77dbaa71b",
+    "message": "tests: add express.raw test suite",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2019-05-08T04:58:08+00:00",
+    "url": "https://github.com/expressjs/express/commit/11192bd168c5996efe718664a3f4d8f77dbaa71b"
+  },
+  {
+    "sha": "0bcdd88dd089c8da7f29e76e8f152a40ca0bcf69",
+    "message": "Add express.raw to parse bodies into Buffer\n\ncloses #3708",
+    "author": "amitzur",
+    "committer": "dougwilson",
+    "date": "2018-08-08T04:42:00+00:00",
+    "url": "https://github.com/expressjs/express/commit/0bcdd88dd089c8da7f29e76e8f152a40ca0bcf69"
+  },
+  {
+    "sha": "60aacac1670f01857961fb7d765eb015efb0be5b",
+    "message": "deps: serve-static@1.14.0\n\ncloses #3486",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2019-05-08T03:42:36+00:00",
+    "url": "https://github.com/expressjs/express/commit/60aacac1670f01857961fb7d765eb015efb0be5b"
+  },
+  {
+    "sha": "70a19472f1ec22642ea98baa5f76b5ba656e7235",
+    "message": "deps: send@0.17.0",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2019-05-08T03:05:37+00:00",
+    "url": "https://github.com/expressjs/express/commit/70a19472f1ec22642ea98baa5f76b5ba656e7235"
+  },
+  {
+    "sha": "6f7a8301a1828febe0b10af62152558d118b039c",
+    "message": "tests: add express.static test suite",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2019-05-02T21:49:29+00:00",
+    "url": "https://github.com/expressjs/express/commit/6f7a8301a1828febe0b10af62152558d118b039c"
+  },
+  {
+    "sha": "8b71f39516135f8b729de3456f3ae7f6d33442a1",
+    "message": "tests: add express.urlencoded test suite",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2019-05-02T03:29:28+00:00",
+    "url": "https://github.com/expressjs/express/commit/8b71f39516135f8b729de3456f3ae7f6d33442a1"
+  },
+  {
+    "sha": "955f2a5f78c75cd58f8c4517725a14dd3ee199a4",
+    "message": "tests: add express.json test suite",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2019-05-02T02:59:42+00:00",
+    "url": "https://github.com/expressjs/express/commit/955f2a5f78c75cd58f8c4517725a14dd3ee199a4"
+  },
+  {
+    "sha": "2f782d8478948124a1c96fe04de259385163100f",
+    "message": "deps: body-parser@1.19.0",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2019-05-01T03:31:32+00:00",
+    "url": "https://github.com/expressjs/express/commit/2f782d8478948124a1c96fe04de259385163100f"
+  },
+  {
+    "sha": "32f5293afa2edb7dd9052922dda3ebdd9eab658d",
+    "message": "deps: qs@6.7.0",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2019-05-01T03:06:50+00:00",
+    "url": "https://github.com/expressjs/express/commit/32f5293afa2edb7dd9052922dda3ebdd9eab658d"
+  },
+  {
+    "sha": "6d9dd2da49c8d5fce9fccdd9d8257004040a19a7",
+    "message": "deps: type-is@~1.6.18",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2019-05-01T02:48:56+00:00",
+    "url": "https://github.com/expressjs/express/commit/6d9dd2da49c8d5fce9fccdd9d8257004040a19a7"
+  },
+  {
+    "sha": "40dbfa2de21588d23a8e8e8d43dae5664f0267af",
+    "message": "deps: accepts@~1.3.7",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2019-05-01T02:24:35+00:00",
+    "url": "https://github.com/expressjs/express/commit/40dbfa2de21588d23a8e8e8d43dae5664f0267af"
+  },
+  {
+    "sha": "9afa1cfc85171dfd8b3595e7b25b7be783c79ae8",
+    "message": "deps: statuses@~1.5.0",
+    "author": "dougwilson",
+    "committer": "dougwilson",
+    "date": "2019-05-01T02:17:03+00:00",
+    "url": "https://github.com/expressjs/express/commit/9afa1cfc85171dfd8b3595e7b25b7be783c79ae8"
+  }
+]

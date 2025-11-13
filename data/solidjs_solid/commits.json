@@ -1,0 +1,4002 @@
+[
+  {
+    "sha": "94d87f143e753ffc6156c28373df7afaa0e7cf87",
+    "message": "Update `build:clean` and `types:clean` script to include missing paths (#2535)",
+    "author": "dennev",
+    "committer": "web-flow",
+    "date": "2025-10-07T21:24:20+00:00",
+    "url": "https://github.com/solidjs/solid/commit/94d87f143e753ffc6156c28373df7afaa0e7cf87"
+  },
+  {
+    "sha": "2eb254f87d6625cd51af3a55fca6f4fd3b657a8a",
+    "message": "docs: update Index component documentation link to index-component (#2536)",
+    "author": "Priyansh4444",
+    "committer": "web-flow",
+    "date": "2025-10-07T21:23:18+00:00",
+    "url": "https://github.com/solidjs/solid/commit/2eb254f87d6625cd51af3a55fca6f4fd3b657a8a"
+  },
+  {
+    "sha": "0af2c2b4dc5f7da8022c16563c25d0687f68aff3",
+    "message": "v1.9.9",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2025-08-12T19:45:29+00:00",
+    "url": "https://github.com/solidjs/solid/commit/0af2c2b4dc5f7da8022c16563c25d0687f68aff3"
+  },
+  {
+    "sha": "62c5a98624b9900082633c7a296ee3303a5f29ca",
+    "message": "fix: Update `SuspenseList` to handle hydration context and add unit tests for `resolveSSRNode` and `createResource` functions (#2531)\n\n* fix: Update `SuspenseList` to handle hydration context\n\n* chore: add changeset for `SuspenseList` hydration context fix\n\n* test: add unit tests for `resolveSSRNode` and `createResource` functions\n\n* chore: add changeset for `resolveSSRNode` and `createResource` tests\n\n* chore: add TODO for `revealOrder` and `tail` support in `SuspenseList`",
+    "author": "dennev",
+    "committer": "web-flow",
+    "date": "2025-08-12T19:10:08+00:00",
+    "url": "https://github.com/solidjs/solid/commit/62c5a98624b9900082633c7a296ee3303a5f29ca"
+  },
+  {
+    "sha": "f59ee48b04b3327b653802bb0600fc51068efe01",
+    "message": "fix #2530 overtracking dynamic",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2025-08-12T19:00:23+00:00",
+    "url": "https://github.com/solidjs/solid/commit/f59ee48b04b3327b653802bb0600fc51068efe01"
+  },
+  {
+    "sha": "c07887c206eae38732021da3808dbd9507f486d3",
+    "message": "fix #2524 closedby types, fix regression inlining style/classList",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2025-08-12T18:10:14+00:00",
+    "url": "https://github.com/solidjs/solid/commit/c07887c206eae38732021da3808dbd9507f486d3"
+  },
+  {
+    "sha": "225d86e4826e7ddbc49d3e4655751924bd2cc297",
+    "message": "update lock",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2025-08-06T23:34:26+00:00",
+    "url": "https://github.com/solidjs/solid/commit/225d86e4826e7ddbc49d3e4655751924bd2cc297"
+  },
+  {
+    "sha": "71a66ea5d276a9dcb2750e3adbe4bee00000ecea",
+    "message": "v1.9.8",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2025-08-06T22:20:55+00:00",
+    "url": "https://github.com/solidjs/solid/commit/71a66ea5d276a9dcb2750e3adbe4bee00000ecea"
+  },
+  {
+    "sha": "1912a76f85cb7c59691245e7c779bda5bd6eee6c",
+    "message": "formatting updates",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2025-08-06T22:12:33+00:00",
+    "url": "https://github.com/solidjs/solid/commit/1912a76f85cb7c59691245e7c779bda5bd6eee6c"
+  },
+  {
+    "sha": "061cd620a546814d54340e6767d6228bef2ae143",
+    "message": "update prettier",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2025-08-06T22:11:54+00:00",
+    "url": "https://github.com/solidjs/solid/commit/061cd620a546814d54340e6767d6228bef2ae143"
+  },
+  {
+    "sha": "09a9c1d11677c759e2cb3cfed0713b8b763ad63c",
+    "message": "Export RendererOptions and Renderer types from solid-js/universal (#2522)\n\n* Export RendererOptions and Renderer types from solid-js/universal\n\n* Create fast-fishes-know.md\n\n---------\n\nCo-authored-by: Ryan Carniato <ryansolid@gmail.com>",
+    "author": "thetarnav",
+    "committer": "web-flow",
+    "date": "2025-08-06T19:45:30+00:00",
+    "url": "https://github.com/solidjs/solid/commit/09a9c1d11677c759e2cb3cfed0713b8b763ad63c"
+  },
+  {
+    "sha": "e056eabb0cb5df82e6b52e42423361aee46c8141",
+    "message": "add support for `is` in `Dynamic`, closes #2413 (#2514)\n\n* add support of `is` in `Dynamic`, closes #2413\n\n* Create tender-candles-live.md\n\n---------\n\nCo-authored-by: Ryan Carniato <ryansolid@gmail.com>",
+    "author": "titoBouzout",
+    "committer": "web-flow",
+    "date": "2025-08-06T19:44:57+00:00",
+    "url": "https://github.com/solidjs/solid/commit/e056eabb0cb5df82e6b52e42423361aee46c8141"
+  },
+  {
+    "sha": "bdba4dcabb79d943a9b9219e7f878db4cda4e1b7",
+    "message": "Fix resource instances always getting cached on SSR (#2497)",
+    "author": "XiNiHa",
+    "committer": "web-flow",
+    "date": "2025-08-06T19:24:43+00:00",
+    "url": "https://github.com/solidjs/solid/commit/bdba4dcabb79d943a9b9219e7f878db4cda4e1b7"
+  },
+  {
+    "sha": "c65bccc251bd77d438570abfa305d5b6c1823ec5",
+    "message": "Drop expired webcomponents.dev link (#2492)",
+    "author": "c4lliope",
+    "committer": "web-flow",
+    "date": "2025-08-06T19:20:17+00:00",
+    "url": "https://github.com/solidjs/solid/commit/c65bccc251bd77d438570abfa305d5b6c1823ec5"
+  },
+  {
+    "sha": "472c007b12d6a782169ad997eab2fe2bcbe64697",
+    "message": "fix(scheduler): adjust yield timing logic to improve task scheduling … (#2483)\n\n* fix(scheduler): adjust yield timing logic to improve task scheduling accuracy\n\n- Added maxDeadline to handle max yield interval timing correctly\r\n- Updated shouldYieldToHost logic to consider maxDeadline for better responsiveness\r\n- Fixed parameter types and signatures for consistency\r\n- Minor refactoring for clarity without changing core behavior\n\n* Create fast-geckos-kiss.md\n\n---------\n\nCo-authored-by: Ryan Carniato <ryansolid@gmail.com>",
+    "author": "maeema",
+    "committer": "web-flow",
+    "date": "2025-08-06T19:18:51+00:00",
+    "url": "https://github.com/solidjs/solid/commit/472c007b12d6a782169ad997eab2fe2bcbe64697"
+  },
+  {
+    "sha": "b430832456e6518821e95fb5d26df79483e6bbc8",
+    "message": "export type `Transition` in root (#2482)",
+    "author": "Huliiiiii",
+    "committer": "web-flow",
+    "date": "2025-08-06T19:14:29+00:00",
+    "url": "https://github.com/solidjs/solid/commit/b430832456e6518821e95fb5d26df79483e6bbc8"
+  },
+  {
+    "sha": "cbff5648d5b4ebd25b4b5830e7b9034b98a5ebdb",
+    "message": "feat: createMutable support for class inheritance (#2405)\n\n* feat: createMutable support for class inheritance\n\n* Create tasty-garlics-agree.md\n\n---------\n\nCo-authored-by: Ryan Carniato <ryansolid@gmail.com>",
+    "author": "ddomonkos",
+    "committer": "web-flow",
+    "date": "2025-08-06T18:57:15+00:00",
+    "url": "https://github.com/solidjs/solid/commit/cbff5648d5b4ebd25b4b5830e7b9034b98a5ebdb"
+  },
+  {
+    "sha": "2cd810f92d222be7859084048c2197c715a5a535",
+    "message": "compiler and jsx type updates",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2025-08-06T18:53:02+00:00",
+    "url": "https://github.com/solidjs/solid/commit/2cd810f92d222be7859084048c2197c715a5a535"
+  },
+  {
+    "sha": "3d3207dd3aeb84c2a38377cf9f3b895995c2d969",
+    "message": "fix #2491 no key on merge false",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2025-05-22T21:05:33+00:00",
+    "url": "https://github.com/solidjs/solid/commit/3d3207dd3aeb84c2a38377cf9f3b895995c2d969"
+  },
+  {
+    "sha": "90ba0286b0dbc7802113bf5874687c9032d66969",
+    "message": "v1.9.7",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2025-05-16T15:55:17+00:00",
+    "url": "https://github.com/solidjs/solid/commit/90ba0286b0dbc7802113bf5874687c9032d66969"
+  },
+  {
+    "sha": "7c5351dc4a183caa2ec5a6fe835e2e763393b47a",
+    "message": "update locks for seroval, change ssr example to port 3000",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2025-05-16T15:53:39+00:00",
+    "url": "https://github.com/solidjs/solid/commit/7c5351dc4a183caa2ec5a6fe835e2e763393b47a"
+  },
+  {
+    "sha": "e906b83f24b80e0a0cd7f1b52daaa2b62fa7ac7b",
+    "message": "Correct jsdoc for ParentProps and ParentComponent (#2480)\n\nIt doesn't technically allow functions anymore",
+    "author": "thetarnav",
+    "committer": "web-flow",
+    "date": "2025-05-16T15:48:20+00:00",
+    "url": "https://github.com/solidjs/solid/commit/e906b83f24b80e0a0cd7f1b52daaa2b62fa7ac7b"
+  },
+  {
+    "sha": "4cd7eb124894d94a470e7810d9b6275048e2fa89",
+    "message": "fix: catch synchronous error (#2476)",
+    "author": "juanrgm",
+    "committer": "web-flow",
+    "date": "2025-05-16T15:48:02+00:00",
+    "url": "https://github.com/solidjs/solid/commit/4cd7eb124894d94a470e7810d9b6275048e2fa89"
+  },
+  {
+    "sha": "84ca9526766208ba854ae9981855ecd0998556cd",
+    "message": "Fix seroval compat (#2474)",
+    "author": "lxsmnsyc",
+    "committer": "web-flow",
+    "date": "2025-05-16T15:46:49+00:00",
+    "url": "https://github.com/solidjs/solid/commit/84ca9526766208ba854ae9981855ecd0998556cd"
+  },
+  {
+    "sha": "e8e228088785691e634872cd35470f5e43c19050",
+    "message": "v1.9.6",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2025-05-01T00:51:15+00:00",
+    "url": "https://github.com/solidjs/solid/commit/e8e228088785691e634872cd35470f5e43c19050"
+  },
+  {
+    "sha": "6380b01ea3e9c8cb8ac02d6015219cb466e149db",
+    "message": "fix #2399: novalidate, #2460 spellcheck types",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2025-05-01T00:44:40+00:00",
+    "url": "https://github.com/solidjs/solid/commit/6380b01ea3e9c8cb8ac02d6015219cb466e149db"
+  },
+  {
+    "sha": "362e99f39815ce6f564b00e891e349e8b87c5759",
+    "message": "fix #2444 prev value in memo messing with reactive rendering",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2025-04-30T21:01:44+00:00",
+    "url": "https://github.com/solidjs/solid/commit/362e99f39815ce6f564b00e891e349e8b87c5759"
+  },
+  {
+    "sha": "c65faecd4bb4b3d96932d3eba1d618925eb5c772",
+    "message": "fix #2428 - owner always present in resource fetcher",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2025-04-30T20:20:40+00:00",
+    "url": "https://github.com/solidjs/solid/commit/c65faecd4bb4b3d96932d3eba1d618925eb5c772"
+  },
+  {
+    "sha": "83562138ebcd64eddbe58ef35556bd65181997b1",
+    "message": "update compiler config, fix boolean attribute regression, update JSX types",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2025-04-30T19:57:21+00:00",
+    "url": "https://github.com/solidjs/solid/commit/83562138ebcd64eddbe58ef35556bd65181997b1"
+  },
+  {
+    "sha": "41fa6c14b4bf71eed593303cd63b32d53e3515e9",
+    "message": "ci(enable lockfile) bump pnpm and node for development (#2439)\n\n* bump pnpm\n\n* update node pnpm",
+    "author": "birkskyum",
+    "committer": "web-flow",
+    "date": "2025-03-01T00:52:30+00:00",
+    "url": "https://github.com/solidjs/solid/commit/41fa6c14b4bf71eed593303cd63b32d53e3515e9"
+  },
+  {
+    "sha": "29ab5bb1073b0f819b4bcd2022a66e1b9537f134",
+    "message": "v1.9.5",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2025-02-21T19:33:40+00:00",
+    "url": "https://github.com/solidjs/solid/commit/29ab5bb1073b0f819b4bcd2022a66e1b9537f134"
+  },
+  {
+    "sha": "35266c110bb3d5bd0ba4fff30ec94c274bf210b0",
+    "message": "JSX type updates, preliminary MathML support, fix spread overescaping",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2025-02-21T19:32:57+00:00",
+    "url": "https://github.com/solidjs/solid/commit/35266c110bb3d5bd0ba4fff30ec94c274bf210b0"
+  },
+  {
+    "sha": "1f83ebc370911e22b9489a088138fa5125b0922a",
+    "message": "format",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2025-02-21T19:20:31+00:00",
+    "url": "https://github.com/solidjs/solid/commit/1f83ebc370911e22b9489a088138fa5125b0922a"
+  },
+  {
+    "sha": "9431b8829dd8a1b544203ebf11211f08222719e1",
+    "message": "mirror createDynamic on SSR",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2025-02-21T19:20:22+00:00",
+    "url": "https://github.com/solidjs/solid/commit/9431b8829dd8a1b544203ebf11211f08222719e1"
+  },
+  {
+    "sha": "86ae8a9e98d286d86ded5346ced8c8d159f0c3a1",
+    "message": "add optional initalValue argument to `from` helper (#2429)\n\n* add optional initalValue to `from` helper\n\n* Create dull-bikes-reply.md\n\n---------\n\nCo-authored-by: Ryan Carniato <ryansolid@gmail.com>",
+    "author": "chris-kruining",
+    "committer": "web-flow",
+    "date": "2025-02-21T19:11:39+00:00",
+    "url": "https://github.com/solidjs/solid/commit/86ae8a9e98d286d86ded5346ced8c8d159f0c3a1"
+  },
+  {
+    "sha": "e897701fd4e690cb8a014742882aadaab293809c",
+    "message": "Add `createDynamic` utility. (#2422)",
+    "author": "DaniGuardiola",
+    "committer": "web-flow",
+    "date": "2025-02-21T19:11:17+00:00",
+    "url": "https://github.com/solidjs/solid/commit/e897701fd4e690cb8a014742882aadaab293809c"
+  },
+  {
+    "sha": "0eab77dcd83090e3b3a70e72753552c3412276c3",
+    "message": "Show double evaluation (#2411)\n\n* Added tests for Show counting condition evaluations\n\nThe `<Show>` component evaluates its `when` condition more often than necessary, in particular it is immediately evaluated twice if the condition is true, children is specified as a function, and keyed is not specified.\n\n#2406\n\n* Fixes <Show> evaluating the condition twice\n\nAdds another memo directly on `when` in `<Show>`.\n\n#2406\n\n* Made <Match> conditions only evaluate when needed\n\nThis removes a bug where the `when` condition of a `<Match>` was evaluated twice immediately after creation, when the condition was true, children was a function and keyed was not specified. It also removes any unnecessary conditions evaluations by creating a memo on every `when` in a `Switch`.\n\nFor example, if a `<Switch>` has two `<Match>`es with `when={a()}` and `when={b()}` respectively, then:\n- `b()` is never called if `a()` is truthy (which was true also before this change),\n- `a()` is never called when `b()` changes (which is new).\n\n#2406\n\n* changeset",
+    "author": "TPReal",
+    "committer": "web-flow",
+    "date": "2025-02-21T19:06:53+00:00",
+    "url": "https://github.com/solidjs/solid/commit/0eab77dcd83090e3b3a70e72753552c3412276c3"
+  },
+  {
+    "sha": "f9ef62116357ce44e67ca7dc9d49358a5cf9b66f",
+    "message": "dev: Add afterRegisterGraph hook replacing afterCreateSignal (#2396)\n\n* dev: Add afterRegisterGraph hook replacing afterCreateSignal\nDeprecate afterCreateSignal for now\n\n* Create wise-crabs-destroy.md\n\n---------\n\nCo-authored-by: Ryan Carniato <ryansolid@gmail.com>",
+    "author": "thetarnav",
+    "committer": "web-flow",
+    "date": "2025-02-21T19:05:40+00:00",
+    "url": "https://github.com/solidjs/solid/commit/f9ef62116357ce44e67ca7dc9d49358a5cf9b66f"
+  },
+  {
+    "sha": "89e016d295ed43f0966a891bafe2e28d1a3742be",
+    "message": "dev: Add `internal` flag to signal (#2393)\n\n* dev: Add `internal` flag to signal\n\n* Create eighty-parents-scream.md\n\n---------\n\nCo-authored-by: Ryan Carniato <ryansolid@gmail.com>",
+    "author": "thetarnav",
+    "committer": "web-flow",
+    "date": "2025-02-21T19:04:39+00:00",
+    "url": "https://github.com/solidjs/solid/commit/89e016d295ed43f0966a891bafe2e28d1a3742be"
+  },
+  {
+    "sha": "3579ec023dcdbceef0a341dc1fd0e09f087680dd",
+    "message": "chore: update copyright year (#2397)",
+    "author": "maxktz",
+    "committer": "web-flow",
+    "date": "2025-02-21T19:00:34+00:00",
+    "url": "https://github.com/solidjs/solid/commit/3579ec023dcdbceef0a341dc1fd0e09f087680dd"
+  },
+  {
+    "sha": "88e2790aeb98ef68845a9fb525324f4a75d10f80",
+    "message": "update lockfile",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2025-02-21T18:56:44+00:00",
+    "url": "https://github.com/solidjs/solid/commit/88e2790aeb98ef68845a9fb525324f4a75d10f80"
+  },
+  {
+    "sha": "7ec7f22b8c646e69de39cd4954d58adbbb5fe3fc",
+    "message": "Bump vite from 5.4.8 to 5.4.14 (#2407)\n\nBumps [vite](https://github.com/vitejs/vite/tree/HEAD/packages/vite) from 5.4.8 to 5.4.14.\n- [Release notes](https://github.com/vitejs/vite/releases)\n- [Changelog](https://github.com/vitejs/vite/blob/v5.4.14/packages/vite/CHANGELOG.md)\n- [Commits](https://github.com/vitejs/vite/commits/v5.4.14/packages/vite)\n\n---\nupdated-dependencies:\n- dependency-name: vite\n  dependency-type: indirect\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2025-02-21T18:55:48+00:00",
+    "url": "https://github.com/solidjs/solid/commit/7ec7f22b8c646e69de39cd4954d58adbbb5fe3fc"
+  },
+  {
+    "sha": "fff8aed62b4bff78a0016c3c08ba644652ccac18",
+    "message": "Update typescript to 5.7 (#2382)\n\n* Update typescript to 5.7\r\n\r\n* Create many-crabs-reply.md\r\n\r\n---------\r\n\r\nCo-authored-by: Ryan Carniato <ryansolid@gmail.com>",
+    "author": "thetarnav",
+    "committer": "web-flow",
+    "date": "2025-01-08T23:48:17+00:00",
+    "url": "https://github.com/solidjs/solid/commit/fff8aed62b4bff78a0016c3c08ba644652ccac18"
+  },
+  {
+    "sha": "9316baf658c83f4b372ab08709ca7aaefeaba3c0",
+    "message": "v1.9.4",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2025-01-07T22:04:56+00:00",
+    "url": "https://github.com/solidjs/solid/commit/9316baf658c83f4b372ab08709ca7aaefeaba3c0"
+  },
+  {
+    "sha": "7f9cd3d395d10179d39bfdb803c101d56067ffd5",
+    "message": "lazy image, tagged template detection, security fixes",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2025-01-07T21:08:55+00:00",
+    "url": "https://github.com/solidjs/solid/commit/7f9cd3d395d10179d39bfdb803c101d56067ffd5"
+  },
+  {
+    "sha": "dca942a351d889adc116ad7f5f8bd62ac2ed7535",
+    "message": "formatting",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2025-01-07T19:26:12+00:00",
+    "url": "https://github.com/solidjs/solid/commit/dca942a351d889adc116ad7f5f8bd62ac2ed7535"
+  },
+  {
+    "sha": "b93956f28ed75469af6976a98728e313d0edd236",
+    "message": "fix escaping in resolution done outside of DOM Expressions",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2025-01-07T19:19:27+00:00",
+    "url": "https://github.com/solidjs/solid/commit/b93956f28ed75469af6976a98728e313d0edd236"
+  },
+  {
+    "sha": "4d824b08d8534d2a079f9ca4c1ea980684c05582",
+    "message": "Merge branch 'main' of github.com:solidjs/solid",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-11-14T22:43:19+00:00",
+    "url": "https://github.com/solidjs/solid/commit/4d824b08d8534d2a079f9ca4c1ea980684c05582"
+  },
+  {
+    "sha": "199dd69297b0b120fbea2ef1cc2699eef8b4467a",
+    "message": "fix reconcile null guard",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-11-14T22:43:13+00:00",
+    "url": "https://github.com/solidjs/solid/commit/199dd69297b0b120fbea2ef1cc2699eef8b4467a"
+  },
+  {
+    "sha": "32aa744f1dad9e7daab0661acc62baec27d7b40d",
+    "message": "Improve resolving arguments in createResource (#2353)\n\n* Improve resolving arguments in createResource\r\n\r\nCheck typeof the second argument instead of using the `arguments` variable.\r\nThis fixes usedase where some arguments were passed explicitely as `undefined` instead of being omitted.\r\n\r\n* Create twelve-comics-knock.md\r\n\r\n---------\r\n\r\nCo-authored-by: Ryan Carniato <ryansolid@gmail.com>",
+    "author": "thetarnav",
+    "committer": "web-flow",
+    "date": "2024-11-01T16:01:46+00:00",
+    "url": "https://github.com/solidjs/solid/commit/32aa744f1dad9e7daab0661acc62baec27d7b40d"
+  },
+  {
+    "sha": "73822b287f4d38e219588e6ee7f64fa712663598",
+    "message": "v1.9.3",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-10-22T23:26:37+00:00",
+    "url": "https://github.com/solidjs/solid/commit/73822b287f4d38e219588e6ee7f64fa712663598"
+  },
+  {
+    "sha": "5a14ab8ac569a97231a6e0011774ae3f4396e7ee",
+    "message": "fix #2337 empty attributes in solid-element",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-10-22T23:23:35+00:00",
+    "url": "https://github.com/solidjs/solid/commit/5a14ab8ac569a97231a6e0011774ae3f4396e7ee"
+  },
+  {
+    "sha": "9b70a15055462dee3a1c34d24eeb001ca4a694a2",
+    "message": "validation fixes, type updates, ssr attribute fix",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-10-22T22:56:58+00:00",
+    "url": "https://github.com/solidjs/solid/commit/9b70a15055462dee3a1c34d24eeb001ca4a694a2"
+  },
+  {
+    "sha": "bb6ce8b0f1f00b0895d2c26c65a3f2b7ee37deb4",
+    "message": "Reordering setter overloads (#2333)\n\n* continue\r\n\r\n* add changeset\r\n\r\n---------\r\n\r\nCo-authored-by: Ryan Carniato <ryansolid@gmail.com>",
+    "author": "Huliiiiii",
+    "committer": "web-flow",
+    "date": "2024-10-08T19:37:20+00:00",
+    "url": "https://github.com/solidjs/solid/commit/bb6ce8b0f1f00b0895d2c26c65a3f2b7ee37deb4"
+  },
+  {
+    "sha": "5c52b56dbc16a6e3af30b48d40e753691655ab7c",
+    "message": "fix build/test coverage",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-10-08T16:12:45+00:00",
+    "url": "https://github.com/solidjs/solid/commit/5c52b56dbc16a6e3af30b48d40e753691655ab7c"
+  },
+  {
+    "sha": "812060f0211613247348c8d6edf30737096038ea",
+    "message": "v1.9.2",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-10-07T23:53:02+00:00",
+    "url": "https://github.com/solidjs/solid/commit/812060f0211613247348c8d6edf30737096038ea"
+  },
+  {
+    "sha": "e153a467a78e83e65cd1cd5f75ca3e517d7dd771",
+    "message": "update deps",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-10-07T23:52:27+00:00",
+    "url": "https://github.com/solidjs/solid/commit/e153a467a78e83e65cd1cd5f75ca3e517d7dd771"
+  },
+  {
+    "sha": "e2e2a034d60e575a43f820529b670b48f929ae6b",
+    "message": "Fix setter type compatibility with kobalte select and add tests (#2318)\n\n* fix kobalte select type error and add test\r\n\r\n* format\r\n\r\n* better naming\r\n\r\n* add more tests\r\n\r\n* format\r\n\r\n* add changeset\r\n\r\n---------\r\n\r\nCo-authored-by: Ryan Carniato <ryansolid@gmail.com>",
+    "author": "Huliiiiii",
+    "committer": "web-flow",
+    "date": "2024-10-07T23:33:37+00:00",
+    "url": "https://github.com/solidjs/solid/commit/e2e2a034d60e575a43f820529b670b48f929ae6b"
+  },
+  {
+    "sha": "22aff14e3c9386b49649bc16757a811ebf536c84",
+    "message": "update validation, `on:` events",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-10-07T23:27:15+00:00",
+    "url": "https://github.com/solidjs/solid/commit/22aff14e3c9386b49649bc16757a811ebf536c84"
+  },
+  {
+    "sha": "dfcb4cd2a7121bc53deb9ef885cf3cf648ff5799",
+    "message": "Fix video link on README (#2316)\n\ncloses #2315",
+    "author": "atilafassina",
+    "committer": "web-flow",
+    "date": "2024-10-07T23:20:07+00:00",
+    "url": "https://github.com/solidjs/solid/commit/dfcb4cd2a7121bc53deb9ef885cf3cf648ff5799"
+  },
+  {
+    "sha": "0aa509eb0ab93f986146edb346a1f7cb6193cb25",
+    "message": "v1.9.1",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-09-25T01:51:57+00:00",
+    "url": "https://github.com/solidjs/solid/commit/0aa509eb0ab93f986146edb346a1f7cb6193cb25"
+  },
+  {
+    "sha": "fb67b68712dd37942434c531a2e6fcd8e5c85da9",
+    "message": "fix anchor host interfering with event delegation",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-09-25T01:49:59+00:00",
+    "url": "https://github.com/solidjs/solid/commit/fb67b68712dd37942434c531a2e6fcd8e5c85da9"
+  },
+  {
+    "sha": "7ecf92d3084484907085532df4e5ef0dc3a01590",
+    "message": "fix #2304 component props can be string, explicit imports in tests",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-09-24T23:35:41+00:00",
+    "url": "https://github.com/solidjs/solid/commit/7ecf92d3084484907085532df4e5ef0dc3a01590"
+  },
+  {
+    "sha": "5c8eee8c25136eb62585e35139ab86b36d8742c4",
+    "message": "v1.9.0",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-09-24T21:21:07+00:00",
+    "url": "https://github.com/solidjs/solid/commit/5c8eee8c25136eb62585e35139ab86b36d8742c4"
+  },
+  {
+    "sha": "51bec61acbd46c7a9bc7cae623a9d9c893dea806",
+    "message": "update TS to NodeNext",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-09-24T20:16:28+00:00",
+    "url": "https://github.com/solidjs/solid/commit/51bec61acbd46c7a9bc7cae623a9d9c893dea806"
+  },
+  {
+    "sha": "80b0958971cd40326b658532ca504b06a626bfa9",
+    "message": "Improve signal setter type for code completion of string literal unions. (#2297)\n\n* fix\r\n\r\n* fix test\r\n\r\n* Create shy-islands-talk.md\r\n\r\n---------\r\n\r\nCo-authored-by: Ryan Carniato <ryansolid@gmail.com>",
+    "author": "Huliiiiii",
+    "committer": "web-flow",
+    "date": "2024-09-24T16:19:38+00:00",
+    "url": "https://github.com/solidjs/solid/commit/80b0958971cd40326b658532ca504b06a626bfa9"
+  },
+  {
+    "sha": "4f8597dc0e04f1cdb5c5502f6f82499ccb9c7b97",
+    "message": "better handling of exports client/server",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-09-23T22:22:20+00:00",
+    "url": "https://github.com/solidjs/solid/commit/4f8597dc0e04f1cdb5c5502f6f82499ccb9c7b97"
+  },
+  {
+    "sha": "0f8a4fc26f05156d911ab01c72413b1a2fe72450",
+    "message": "Merge branch 'trusktr-update-dom-expressions' into next",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-09-23T21:35:08+00:00",
+    "url": "https://github.com/solidjs/solid/commit/0f8a4fc26f05156d911ab01c72413b1a2fe72450"
+  },
+  {
+    "sha": "d83e57cf69ab794dfeb86419df1cf205b0c28842",
+    "message": "Merge branch 'update-dom-expressions' of https://github.com/trusktr/solid into trusktr-update-dom-expressions",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-09-23T21:34:45+00:00",
+    "url": "https://github.com/solidjs/solid/commit/d83e57cf69ab794dfeb86419df1cf205b0c28842"
+  },
+  {
+    "sha": "120bf06da0003b938dc2006bc17f1789d5f4bee9",
+    "message": "fix!: Remove browser field from package.json (#2255)\n\n* fix!: Remove browser field from package.json of core packages so that worker export doesn't get mapped back to removeBrowserPackageJson\r\n\r\nBREAKING CHANGE: Jest was previously mentioned as the reason that wasn't removed, but Jest now supports package.json modules. That said, some other tooling might still not support esm exports.\r\n\r\n* Create rare-birds-train.md\r\n\r\n---------\r\n\r\nCo-authored-by: Ryan Carniato <ryansolid@gmail.com>",
+    "author": "wkelly17",
+    "committer": "web-flow",
+    "date": "2024-09-23T20:50:11+00:00",
+    "url": "https://github.com/solidjs/solid/commit/120bf06da0003b938dc2006bc17f1789d5f4bee9"
+  },
+  {
+    "sha": "2a3a1980643268b9b285976e58070ce646e09247",
+    "message": "update dom-expressions",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-09-23T20:42:43+00:00",
+    "url": "https://github.com/solidjs/solid/commit/2a3a1980643268b9b285976e58070ce646e09247"
+  },
+  {
+    "sha": "8103fe01dc02147bf2eecc1a8f2c7111f4b48b08",
+    "message": "v1.8.23",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-09-23T18:33:59+00:00",
+    "url": "https://github.com/solidjs/solid/commit/8103fe01dc02147bf2eecc1a8f2c7111f4b48b08"
+  },
+  {
+    "sha": "bc20a4ce1791904bb9f98be7f72de54a4e076cda",
+    "message": "update types, fix hydration cancel timing error, sync ssr script appending",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-09-23T18:21:03+00:00",
+    "url": "https://github.com/solidjs/solid/commit/bc20a4ce1791904bb9f98be7f72de54a4e076cda"
+  },
+  {
+    "sha": "379293d940dc2ef0d6cee738b3ab55b5c733f07a",
+    "message": "use correct hydration id in server lazy (#2303)\n\n* use correct hydration id in server lazy\r\n\r\n* Create smart-drinks-reply.md\r\n\r\n---------\r\n\r\nCo-authored-by: Ryan Carniato <ryansolid@gmail.com>",
+    "author": "mdynnl",
+    "committer": "web-flow",
+    "date": "2024-09-23T18:17:23+00:00",
+    "url": "https://github.com/solidjs/solid/commit/379293d940dc2ef0d6cee738b3ab55b5c733f07a"
+  },
+  {
+    "sha": "9e192d7e18f8b341f6757a0ca9fc4d0a4c125880",
+    "message": "fix #2282: Add Check for Proxy support (#2284)\n\n* fix: Add Check for Proxy support\r\n\r\n* Create quick-mirrors-mix.md\r\n\r\n---------\r\n\r\nCo-authored-by: Ryan Carniato <ryansolid@gmail.com>",
+    "author": "chiefcll",
+    "committer": "web-flow",
+    "date": "2024-09-23T18:07:10+00:00",
+    "url": "https://github.com/solidjs/solid/commit/9e192d7e18f8b341f6757a0ca9fc4d0a4c125880"
+  },
+  {
+    "sha": "73c009274a5d13cdad75ef495f861939ec2c8e6f",
+    "message": "Fix missing code block end in `useTransition`'s jsdoc comment (#2301)\n\n* Fix missing code block end in doc comment\r\n\r\n* Add change file",
+    "author": "Legend-Master",
+    "committer": "web-flow",
+    "date": "2024-09-23T18:04:42+00:00",
+    "url": "https://github.com/solidjs/solid/commit/73c009274a5d13cdad75ef495f861939ec2c8e6f"
+  },
+  {
+    "sha": "94929afabb2831ec0a1fd8468e2b25aef6a90a0d",
+    "message": "fix wrapping of object with `null` prototype (#2286)\n\n* fix wrapping object with null prototype\r\n\r\n* Create yellow-rings-report.md\r\n\r\n---------\r\n\r\nCo-authored-by: Ryan Carniato <ryansolid@gmail.com>",
+    "author": "MrFoxPro",
+    "committer": "web-flow",
+    "date": "2024-09-23T17:50:38+00:00",
+    "url": "https://github.com/solidjs/solid/commit/94929afabb2831ec0a1fd8468e2b25aef6a90a0d"
+  },
+  {
+    "sha": "9697c94b4fd64d8b86af74653fff65cafa2c86fe",
+    "message": "jsdoc: Fix incorrect links of reactive utility `on`  (#2296)\n\n* fix link\r\n\r\n* Create pretty-hornets-cough.md\r\n\r\n---------\r\n\r\nCo-authored-by: Ryan Carniato <ryansolid@gmail.com>",
+    "author": "Huliiiiii",
+    "committer": "web-flow",
+    "date": "2024-09-23T17:49:27+00:00",
+    "url": "https://github.com/solidjs/solid/commit/9697c94b4fd64d8b86af74653fff65cafa2c86fe"
+  },
+  {
+    "sha": "c778d01680f835f78a0f90bdafff889869a89e9c",
+    "message": "Bump express from 4.19.2 to 4.20.0 (#2300)\n\nBumps [express](https://github.com/expressjs/express) from 4.19.2 to 4.20.0.\r\n- [Release notes](https://github.com/expressjs/express/releases)\r\n- [Changelog](https://github.com/expressjs/express/blob/master/History.md)\r\n- [Commits](https://github.com/expressjs/express/compare/4.19.2...4.20.0)\r\n\r\n---\r\nupdated-dependencies:\r\n- dependency-name: express\r\n  dependency-type: direct:development\r\n...\r\n\r\nSigned-off-by: dependabot[bot] <support@github.com>\r\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2024-09-23T17:48:19+00:00",
+    "url": "https://github.com/solidjs/solid/commit/c778d01680f835f78a0f90bdafff889869a89e9c"
+  },
+  {
+    "sha": "16ac16de876a4221c493c8aa8eafe71db1829169",
+    "message": "Bump vite from 4.5.3 to 4.5.5 (#2292)\n\nBumps [vite](https://github.com/vitejs/vite/tree/HEAD/packages/vite) from 4.5.3 to 4.5.5.\r\n- [Release notes](https://github.com/vitejs/vite/releases)\r\n- [Changelog](https://github.com/vitejs/vite/blob/v4.5.5/packages/vite/CHANGELOG.md)\r\n- [Commits](https://github.com/vitejs/vite/commits/v4.5.5/packages/vite)\r\n\r\n---\r\nupdated-dependencies:\r\n- dependency-name: vite\r\n  dependency-type: indirect\r\n...\r\n\r\nSigned-off-by: dependabot[bot] <support@github.com>\r\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2024-09-23T17:47:59+00:00",
+    "url": "https://github.com/solidjs/solid/commit/16ac16de876a4221c493c8aa8eafe71db1829169"
+  },
+  {
+    "sha": "e4b2c668096c47a99e815ad202cb27dfa35f2ec5",
+    "message": "fix missing disposal of nested transition nodes",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-09-03T23:03:11+00:00",
+    "url": "https://github.com/solidjs/solid/commit/e4b2c668096c47a99e815ad202cb27dfa35f2ec5"
+  },
+  {
+    "sha": "617a64ad910ef15556d2bb5d24959b22bf4284a3",
+    "message": "Add exports to solid-js/store's server build to match the client build, marking the additional export as not supported on the server side",
+    "author": "trusktr",
+    "committer": "trusktr",
+    "date": "2024-09-01T23:34:26+00:00",
+    "url": "https://github.com/solidjs/solid/commit/617a64ad910ef15556d2bb5d24959b22bf4284a3"
+  },
+  {
+    "sha": "9d1699e3edf9af288e35c071bd93625720253175",
+    "message": "update lock file",
+    "author": "trusktr",
+    "committer": "trusktr",
+    "date": "2024-09-01T22:41:51+00:00",
+    "url": "https://github.com/solidjs/solid/commit/9d1699e3edf9af288e35c071bd93625720253175"
+  },
+  {
+    "sha": "b4d5c49f97fab69c778308c5ef979cc1081beb93",
+    "message": "update dom-expressions version to temporary one from git for testing",
+    "author": "trusktr",
+    "committer": "trusktr",
+    "date": "2024-09-01T22:06:54+00:00",
+    "url": "https://github.com/solidjs/solid/commit/b4d5c49f97fab69c778308c5ef979cc1081beb93"
+  },
+  {
+    "sha": "313f8e394a77162f80c022a5bfcd286ca5f49d7e",
+    "message": "update dom-expressions to include client-side API placeholders in web/dist/server.js",
+    "author": "trusktr",
+    "committer": "trusktr",
+    "date": "2024-09-01T21:27:07+00:00",
+    "url": "https://github.com/solidjs/solid/commit/313f8e394a77162f80c022a5bfcd286ca5f49d7e"
+  },
+  {
+    "sha": "30725b23863e3e06db340a33f097f0db47420853",
+    "message": "v1.8.22",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-08-27T21:22:15+00:00",
+    "url": "https://github.com/solidjs/solid/commit/30725b23863e3e06db340a33f097f0db47420853"
+  },
+  {
+    "sha": "26128ec02efaf712aa7c1f31286fd845c4a0f845",
+    "message": "fix #2259 attr: in ssr, updates some types",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-08-27T21:21:13+00:00",
+    "url": "https://github.com/solidjs/solid/commit/26128ec02efaf712aa7c1f31286fd845c4a0f845"
+  },
+  {
+    "sha": "19d0295fba3c2161bac57963386b922deb2c2206",
+    "message": "fix stranded effects during hydration cancelation",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-08-27T21:09:47+00:00",
+    "url": "https://github.com/solidjs/solid/commit/19d0295fba3c2161bac57963386b922deb2c2206"
+  },
+  {
+    "sha": "f8ae663cc7fc32f364a4689216b3488163120ac1",
+    "message": "Fix broken links in NPM documentation (#2263)\n\n* Fix broken links in NPM documentation\r\n\r\nLink to Github pages for JS Framework Benchmark and hope-ui\r\n\r\n* Create fuzzy-shoes-push.md\r\n\r\n---------\r\n\r\nCo-authored-by: Ryan Carniato <ryansolid@gmail.com>",
+    "author": "miabrahams",
+    "committer": "web-flow",
+    "date": "2024-08-27T19:09:01+00:00",
+    "url": "https://github.com/solidjs/solid/commit/f8ae663cc7fc32f364a4689216b3488163120ac1"
+  },
+  {
+    "sha": "62305456041c0970f628449c67bc2579af330940",
+    "message": "v1.8.21",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-08-13T21:04:29+00:00",
+    "url": "https://github.com/solidjs/solid/commit/62305456041c0970f628449c67bc2579af330940"
+  },
+  {
+    "sha": "a036a63ac1e411651368d8638a8e9f61aa11db4b",
+    "message": "shortcut hydrate call when hydration is done",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-08-13T21:00:52+00:00",
+    "url": "https://github.com/solidjs/solid/commit/a036a63ac1e411651368d8638a8e9f61aa11db4b"
+  },
+  {
+    "sha": "0c93397d7da52493db3fd53b3d10adb3e3e1948c",
+    "message": "v1.8.20",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-08-08T23:31:45+00:00",
+    "url": "https://github.com/solidjs/solid/commit/0c93397d7da52493db3fd53b3d10adb3e3e1948c"
+  },
+  {
+    "sha": "80dd2769d14f50aeb9bb8ca24ce5cc0ed99fa46d",
+    "message": "fix #2236 improper shortcircuit in resource hydration",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-08-08T23:03:34+00:00",
+    "url": "https://github.com/solidjs/solid/commit/80dd2769d14f50aeb9bb8ca24ce5cc0ed99fa46d"
+  },
+  {
+    "sha": "c8fe58e9d259e463def62535f6d23454d4f30cee",
+    "message": "fix #2250 hydration error, fix lazy component loading, better hydration cancelation",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-08-08T22:56:01+00:00",
+    "url": "https://github.com/solidjs/solid/commit/c8fe58e9d259e463def62535f6d23454d4f30cee"
+  },
+  {
+    "sha": "61dd1e88dd41175cb1e753121c8974b50e207dbf",
+    "message": "chore: remove vitest globals types from base tsconfig (#2237)",
+    "author": "Gpx",
+    "committer": "web-flow",
+    "date": "2024-07-25T19:11:36+00:00",
+    "url": "https://github.com/solidjs/solid/commit/61dd1e88dd41175cb1e753121c8974b50e207dbf"
+  },
+  {
+    "sha": "ffda9d0a54c9546e17eb820b9f5506c2de4635f2",
+    "message": "v1.8.19",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-07-24T22:52:46+00:00",
+    "url": "https://github.com/solidjs/solid/commit/ffda9d0a54c9546e17eb820b9f5506c2de4635f2"
+  },
+  {
+    "sha": "816a5c6160406e37ad48ba10c17d316bceeb80bf",
+    "message": "fix #2209 processing parent before child value binding in select",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-07-24T22:48:06+00:00",
+    "url": "https://github.com/solidjs/solid/commit/816a5c6160406e37ad48ba10c17d316bceeb80bf"
+  },
+  {
+    "sha": "3fc015c29e9c9fa7d9614c07ffb325d3e8c46fd8",
+    "message": "track length in array helpers, fix mobx external source",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-07-24T22:45:13+00:00",
+    "url": "https://github.com/solidjs/solid/commit/3fc015c29e9c9fa7d9614c07ffb325d3e8c46fd8"
+  },
+  {
+    "sha": "424a31a31a956ad84f7e49c6b654e290ebea4fac",
+    "message": "optimize hydration keys",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-07-24T20:59:35+00:00",
+    "url": "https://github.com/solidjs/solid/commit/424a31a31a956ad84f7e49c6b654e290ebea4fac"
+  },
+  {
+    "sha": "f909c1c1836a57c13dd1edf72ccdd9386b9ab1df",
+    "message": "fix #2228 - chained resources with initial values",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-07-23T22:39:32+00:00",
+    "url": "https://github.com/solidjs/solid/commit/f909c1c1836a57c13dd1edf72ccdd9386b9ab1df"
+  },
+  {
+    "sha": "f6164b62c96caece8a62e8e4fe472bbe5a7dc01f",
+    "message": "fix derived signal name in explanation section (#2229)\n\nit said \"the only thing that will rerender is the count() text\" but the text node references the `doubleCount()` derived signal not the `count()` signal",
+    "author": "chee",
+    "committer": "web-flow",
+    "date": "2024-07-23T18:21:21+00:00",
+    "url": "https://github.com/solidjs/solid/commit/f6164b62c96caece8a62e8e4fe472bbe5a7dc01f"
+  },
+  {
+    "sha": "2ae7d1d2409d77d99890a2ea74fd840769df5bb0",
+    "message": "optimize useContext call (#2226)",
+    "author": "mdynnl",
+    "committer": "web-flow",
+    "date": "2024-07-18T21:35:14+00:00",
+    "url": "https://github.com/solidjs/solid/commit/2ae7d1d2409d77d99890a2ea74fd840769df5bb0"
+  },
+  {
+    "sha": "1afe035c80f0dc2815951e648e9fa4e8cc5e6054",
+    "message": "mark `SuspenseListContext` as PURE (#2201)\n\nreferences: \r\nhttps://x.com/jlarky/status/1806908281618890951\r\nhttps://esbuild.github.io/api/#tree-shaking",
+    "author": "titoBouzout",
+    "committer": "web-flow",
+    "date": "2024-07-01T21:50:45+00:00",
+    "url": "https://github.com/solidjs/solid/commit/1afe035c80f0dc2815951e648e9fa4e8cc5e6054"
+  },
+  {
+    "sha": "19013bffa7c2494b9ce43d0f00172ee529996134",
+    "message": "v1.8.18",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-06-28T18:22:49+00:00",
+    "url": "https://github.com/solidjs/solid/commit/19013bffa7c2494b9ce43d0f00172ee529996134"
+  },
+  {
+    "sha": "a8c2a8f382f969b3e028a8f7a0cfee91e75c8c9b",
+    "message": "remove weird server resource hack, fix hydrated resource state",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-06-28T16:18:50+00:00",
+    "url": "https://github.com/solidjs/solid/commit/a8c2a8f382f969b3e028a8f7a0cfee91e75c8c9b"
+  },
+  {
+    "sha": "5d451be3b4750c9e0c036f5c834d6730a86b9f73",
+    "message": "Bump ws from 8.13.0 to 8.17.1 (#2191)\n\nBumps [ws](https://github.com/websockets/ws) from 8.13.0 to 8.17.1.\r\n- [Release notes](https://github.com/websockets/ws/releases)\r\n- [Commits](https://github.com/websockets/ws/compare/8.13.0...8.17.1)\r\n\r\n---\r\nupdated-dependencies:\r\n- dependency-name: ws\r\n  dependency-type: indirect\r\n...\r\n\r\nSigned-off-by: dependabot[bot] <support@github.com>\r\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2024-06-27T20:19:58+00:00",
+    "url": "https://github.com/solidjs/solid/commit/5d451be3b4750c9e0c036f5c834d6730a86b9f73"
+  },
+  {
+    "sha": "b232a415edca3f843d4237f7ac0f3e336a15102c",
+    "message": "Merge branch 'main' of github.com:solidjs/solid",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-06-27T20:18:33+00:00",
+    "url": "https://github.com/solidjs/solid/commit/b232a415edca3f843d4237f7ac0f3e336a15102c"
+  },
+  {
+    "sha": "6693b56f914633984116b9c3f07b9657719587d1",
+    "message": "update deps, fix #2144, fix #2145, fix #2178, fix #2192",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-06-27T20:18:20+00:00",
+    "url": "https://github.com/solidjs/solid/commit/6693b56f914633984116b9c3f07b9657719587d1"
+  },
+  {
+    "sha": "cba4eeead882b471a88b947cafec86eb74e45ae9",
+    "message": "fix: usage of `deprecated` version of `Node.js` (#2194)",
+    "author": "hamirmahal",
+    "committer": "web-flow",
+    "date": "2024-06-21T18:12:12+00:00",
+    "url": "https://github.com/solidjs/solid/commit/cba4eeead882b471a88b947cafec86eb74e45ae9"
+  },
+  {
+    "sha": "c9049dc8ddb39fc2163082c7bde3f507eb1ce831",
+    "message": "chore: replace broken hope-ui link with kobalte link (#2181)",
+    "author": "esauri",
+    "committer": "web-flow",
+    "date": "2024-06-10T19:42:53+00:00",
+    "url": "https://github.com/solidjs/solid/commit/c9049dc8ddb39fc2163082c7bde3f507eb1ce831"
+  },
+  {
+    "sha": "b5a379f889e8f7a208bc223b908a0fdcf353d944",
+    "message": "Update CONTRIBUTING.md",
+    "author": "LadyBluenotes",
+    "committer": "web-flow",
+    "date": "2024-05-24T18:50:30+00:00",
+    "url": "https://github.com/solidjs/solid/commit/b5a379f889e8f7a208bc223b908a0fdcf353d944"
+  },
+  {
+    "sha": "a72d393a07b22f9b7496e5eb93712188ccce0d28",
+    "message": "chore: point API references to new docs entries (#2143)",
+    "author": "atilafassina",
+    "committer": "web-flow",
+    "date": "2024-04-24T18:30:01+00:00",
+    "url": "https://github.com/solidjs/solid/commit/a72d393a07b22f9b7496e5eb93712188ccce0d28"
+  },
+  {
+    "sha": "63c10ba07c406511b221b71921cef7c204927364",
+    "message": "v1.8.17",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-04-22T23:28:18+00:00",
+    "url": "https://github.com/solidjs/solid/commit/63c10ba07c406511b221b71921cef7c204927364"
+  },
+  {
+    "sha": "72c5381d3a27f0f3bcb5975941a609ad3e5c84eb",
+    "message": "fix #2134, merge dom expressions fix #2136, fix #2137, fix #2110",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-04-22T23:25:52+00:00",
+    "url": "https://github.com/solidjs/solid/commit/72c5381d3a27f0f3bcb5975941a609ad3e5c84eb"
+  },
+  {
+    "sha": "e065e4758e501765ddbe37724d815651ea4155c1",
+    "message": "fix #2135 ssr of top level fragments under Suspense",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-04-22T19:58:32+00:00",
+    "url": "https://github.com/solidjs/solid/commit/e065e4758e501765ddbe37724d815651ea4155c1"
+  },
+  {
+    "sha": "ae56299c8d4cdedc03b835fdcff1004355da742f",
+    "message": "Bump vite from 4.5.2 to 4.5.3 (#2119)\n\nBumps [vite](https://github.com/vitejs/vite/tree/HEAD/packages/vite) from 4.5.2 to 4.5.3.\r\n- [Release notes](https://github.com/vitejs/vite/releases)\r\n- [Changelog](https://github.com/vitejs/vite/blob/v4.5.3/packages/vite/CHANGELOG.md)\r\n- [Commits](https://github.com/vitejs/vite/commits/v4.5.3/packages/vite)\r\n\r\n---\r\nupdated-dependencies:\r\n- dependency-name: vite\r\n  dependency-type: indirect\r\n...\r\n\r\nSigned-off-by: dependabot[bot] <support@github.com>\r\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2024-04-18T19:52:14+00:00",
+    "url": "https://github.com/solidjs/solid/commit/ae56299c8d4cdedc03b835fdcff1004355da742f"
+  },
+  {
+    "sha": "aed80be8717244b3b1cedef2e26c7881cb1ebce5",
+    "message": "Bump express from 4.17.1 to 4.19.2 (#2111)\n\nBumps [express](https://github.com/expressjs/express) from 4.17.1 to 4.19.2.\r\n- [Release notes](https://github.com/expressjs/express/releases)\r\n- [Changelog](https://github.com/expressjs/express/blob/master/History.md)\r\n- [Commits](https://github.com/expressjs/express/compare/4.17.1...4.19.2)\r\n\r\n---\r\nupdated-dependencies:\r\n- dependency-name: express\r\n  dependency-type: direct:development\r\n...\r\n\r\nSigned-off-by: dependabot[bot] <support@github.com>\r\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2024-04-18T19:52:05+00:00",
+    "url": "https://github.com/solidjs/solid/commit/aed80be8717244b3b1cedef2e26c7881cb1ebce5"
+  },
+  {
+    "sha": "9082a7bc6f965f8e3a97821bab483c9a8ae2afe8",
+    "message": "ci: bump GitHub workflow actions to latest versions (#2113)",
+    "author": "deining",
+    "committer": "web-flow",
+    "date": "2024-04-09T23:45:06+00:00",
+    "url": "https://github.com/solidjs/solid/commit/9082a7bc6f965f8e3a97821bab483c9a8ae2afe8"
+  },
+  {
+    "sha": "dbdc27df2246ec05c0e32cf7b461ddbe4223915f",
+    "message": "Add example of using noShadowDOM() (#2108)",
+    "author": "vincentfretin",
+    "committer": "web-flow",
+    "date": "2024-03-25T19:56:24+00:00",
+    "url": "https://github.com/solidjs/solid/commit/dbdc27df2246ec05c0e32cf7b461ddbe4223915f"
+  },
+  {
+    "sha": "2c27aaeaa6608519693c8708aa277d539d2eab24",
+    "message": "v1.8.16",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-03-19T22:19:08+00:00",
+    "url": "https://github.com/solidjs/solid/commit/2c27aaeaa6608519693c8708aa277d539d2eab24"
+  },
+  {
+    "sha": "071cd42f665e7312b9db8d579e9459dd240d0d80",
+    "message": "fix #2100, fix #2102 - hydration errors due to over optimization",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-03-19T22:16:51+00:00",
+    "url": "https://github.com/solidjs/solid/commit/071cd42f665e7312b9db8d579e9459dd240d0d80"
+  },
+  {
+    "sha": "24abc825c0996fd2bc8c1de1491efe9a7e743aff",
+    "message": "fix jsdoc code block (#2093)",
+    "author": "ryoid",
+    "committer": "web-flow",
+    "date": "2024-03-11T01:50:24+00:00",
+    "url": "https://github.com/solidjs/solid/commit/24abc825c0996fd2bc8c1de1491efe9a7e743aff"
+  },
+  {
+    "sha": "3212f74db68a526754ce107f1d3e1da0809c4678",
+    "message": "Adjust some JSDocs (#2081)\n\n* docs: adjust jsdocs\r\n\r\n* Create real-deers-end.md\r\n\r\n---------\r\n\r\nCo-authored-by: Ryan Carniato <ryansolid@gmail.com>",
+    "author": "marvin-j97",
+    "committer": "web-flow",
+    "date": "2024-02-22T23:40:17+00:00",
+    "url": "https://github.com/solidjs/solid/commit/3212f74db68a526754ce107f1d3e1da0809c4678"
+  },
+  {
+    "sha": "8de75a47bc535379ae9ae1cc77797d35a1e10868",
+    "message": "fix #2065 forward initial value to `on`",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-02-14T21:14:17+00:00",
+    "url": "https://github.com/solidjs/solid/commit/8de75a47bc535379ae9ae1cc77797d35a1e10868"
+  },
+  {
+    "sha": "19ab9e592791ec23b173e2cbcb603dcd91d92f03",
+    "message": "v1.8.15",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-02-14T20:51:35+00:00",
+    "url": "https://github.com/solidjs/solid/commit/19ab9e592791ec23b173e2cbcb603dcd91d92f03"
+  },
+  {
+    "sha": "4ee461dce81b7442fc24ecba4261184402f11b4c",
+    "message": "improve template escaping, fragment hydration, SVG use types",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-02-14T20:45:19+00:00",
+    "url": "https://github.com/solidjs/solid/commit/4ee461dce81b7442fc24ecba4261184402f11b4c"
+  },
+  {
+    "sha": "829af66365bde031da69b68085b043544e09bfef",
+    "message": "fix #2047 early interaction/multiple resources",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-02-14T20:31:19+00:00",
+    "url": "https://github.com/solidjs/solid/commit/829af66365bde031da69b68085b043544e09bfef"
+  },
+  {
+    "sha": "c71b6fe278dae94e032f05c639c494949440d47d",
+    "message": "v1.8.14",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-02-05T20:35:00+00:00",
+    "url": "https://github.com/solidjs/solid/commit/c71b6fe278dae94e032f05c639c494949440d47d"
+  },
+  {
+    "sha": "4b76be801efe8b85a4a3c0b045da92b8e0701676",
+    "message": "fix storage export in top-level package.json",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-02-05T20:34:37+00:00",
+    "url": "https://github.com/solidjs/solid/commit/4b76be801efe8b85a4a3c0b045da92b8e0701676"
+  },
+  {
+    "sha": "9a23ef58b3178b58e0eb22584908b04826b14a72",
+    "message": "v1.8.13",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-02-05T19:17:30+00:00",
+    "url": "https://github.com/solidjs/solid/commit/9a23ef58b3178b58e0eb22584908b04826b14a72"
+  },
+  {
+    "sha": "3ac8210cc10d749bb79488aa08e52b22e223e46e",
+    "message": "fix storage export",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-02-05T18:58:18+00:00",
+    "url": "https://github.com/solidjs/solid/commit/3ac8210cc10d749bb79488aa08e52b22e223e46e"
+  },
+  {
+    "sha": "099a22b13890e31aa2945a64a573bf5666a8ae6d",
+    "message": "v1.8.12",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-01-23T00:19:15+00:00",
+    "url": "https://github.com/solidjs/solid/commit/099a22b13890e31aa2945a64a573bf5666a8ae6d"
+  },
+  {
+    "sha": "d6b9418d851b73f893e3edfe495bf2073d86b354",
+    "message": "ensure inertness in test for createMutable",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-01-23T00:10:16+00:00",
+    "url": "https://github.com/solidjs/solid/commit/d6b9418d851b73f893e3edfe495bf2073d86b354"
+  },
+  {
+    "sha": "5f6a519f6b65bd69c7686d9dd96835cf7b0c8516",
+    "message": "Bump vite from 4.5.1 to 4.5.2 (#2042)\n\nBumps [vite](https://github.com/vitejs/vite/tree/HEAD/packages/vite) from 4.5.1 to 4.5.2.\r\n- [Release notes](https://github.com/vitejs/vite/releases)\r\n- [Changelog](https://github.com/vitejs/vite/blob/v4.5.2/packages/vite/CHANGELOG.md)\r\n- [Commits](https://github.com/vitejs/vite/commits/v4.5.2/packages/vite)\r\n\r\n---\r\nupdated-dependencies:\r\n- dependency-name: vite\r\n  dependency-type: indirect\r\n...\r\n\r\nSigned-off-by: dependabot[bot] <support@github.com>\r\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2024-01-23T00:04:18+00:00",
+    "url": "https://github.com/solidjs/solid/commit/5f6a519f6b65bd69c7686d9dd96835cf7b0c8516"
+  },
+  {
+    "sha": "59148f1d0f4ea8755e39a2466c9a6e08c61c6c4b",
+    "message": "remove dom references from store test",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-01-22T23:57:44+00:00",
+    "url": "https://github.com/solidjs/solid/commit/59148f1d0f4ea8755e39a2466c9a6e08c61c6c4b"
+  },
+  {
+    "sha": "aba5de081677467b6fb84d9ca469e353b31de02f",
+    "message": "fix #1746 class properties not working getters in createMutable",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-01-22T23:49:26+00:00",
+    "url": "https://github.com/solidjs/solid/commit/aba5de081677467b6fb84d9ca469e353b31de02f"
+  },
+  {
+    "sha": "9daf01f79faf9846a8b377a47eb947a1e6626ecb",
+    "message": "fix createMutable getters do not work if they're on the prototype #1746 (#2027)\n\n* fix createMutable getters do not work if they're on the prototype #1746\r\n\r\n* test update for createMutable getters do not work if they're on the prototype #1746\r\n\r\n* chore remove unused imports",
+    "author": "takeramagan",
+    "committer": "web-flow",
+    "date": "2024-01-22T23:46:37+00:00",
+    "url": "https://github.com/solidjs/solid/commit/9daf01f79faf9846a8b377a47eb947a1e6626ecb"
+  },
+  {
+    "sha": "85b26c369f0ec1e4fc2b587bc0c758ec245ee7cd",
+    "message": "fix #2041, fix #2043 - async renderer timing, numeric prop literals",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-01-22T23:46:02+00:00",
+    "url": "https://github.com/solidjs/solid/commit/85b26c369f0ec1e4fc2b587bc0c758ec245ee7cd"
+  },
+  {
+    "sha": "daa419be822ed343179cb06ec8f5a6600c91f4a0",
+    "message": "v1.8.11",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-01-12T18:08:38+00:00",
+    "url": "https://github.com/solidjs/solid/commit/daa419be822ed343179cb06ec8f5a6600c91f4a0"
+  },
+  {
+    "sha": "1ec67f157365dd1778ab7a9069353b83fb5bf6e3",
+    "message": "fix #2028, fix #2029 revert spread value bypass, and guard multi-text",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-01-12T17:42:07+00:00",
+    "url": "https://github.com/solidjs/solid/commit/1ec67f157365dd1778ab7a9069353b83fb5bf6e3"
+  },
+  {
+    "sha": "468187a025336fe03e81f9e0446c6767ada8c67e",
+    "message": "v1.8.10",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-01-09T23:07:06+00:00",
+    "url": "https://github.com/solidjs/solid/commit/468187a025336fe03e81f9e0446c6767ada8c67e"
+  },
+  {
+    "sha": "169d23b41800ad4c71957c01a3d5fb2b0cb4e735",
+    "message": "fix disposal timing while streaming",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-01-09T22:46:19+00:00",
+    "url": "https://github.com/solidjs/solid/commit/169d23b41800ad4c71957c01a3d5fb2b0cb4e735"
+  },
+  {
+    "sha": "aaad67be1e821833a2a8538825313bdfd64539ec",
+    "message": "v1.8.9",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-01-08T22:38:13+00:00",
+    "url": "https://github.com/solidjs/solid/commit/aaad67be1e821833a2a8538825313bdfd64539ec"
+  },
+  {
+    "sha": "71bea784ca8a094c44f24520d6b6cca83202117d",
+    "message": "fix #1971 order of merged properties",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-01-08T22:23:55+00:00",
+    "url": "https://github.com/solidjs/solid/commit/71bea784ca8a094c44f24520d6b6cca83202117d"
+  },
+  {
+    "sha": "80d4830f7710c665f9a2a4056262e0282baabe0f",
+    "message": "fix #2016 value spread, smaller build output",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-01-08T20:21:32+00:00",
+    "url": "https://github.com/solidjs/solid/commit/80d4830f7710c665f9a2a4056262e0282baabe0f"
+  },
+  {
+    "sha": "32ae46ce593671df6871273d03a05e8a0e82d4d7",
+    "message": "add missing seroval plugins dep",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-01-08T18:29:05+00:00",
+    "url": "https://github.com/solidjs/solid/commit/32ae46ce593671df6871273d03a05e8a0e82d4d7"
+  },
+  {
+    "sha": "918586fb40764c0bda556ad1ad8e972fed59e02a",
+    "message": "fix #2017 object replacing array in `reconcile`",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-01-08T18:20:36+00:00",
+    "url": "https://github.com/solidjs/solid/commit/918586fb40764c0bda556ad1ad8e972fed59e02a"
+  },
+  {
+    "sha": "2bee3e41743c965d2889921cacf5780a55ae3dbc",
+    "message": "Merge branch 'takeramagan-main'",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-01-08T18:19:24+00:00",
+    "url": "https://github.com/solidjs/solid/commit/2bee3e41743c965d2889921cacf5780a55ae3dbc"
+  },
+  {
+    "sha": "6dc4cfb8a6ba45e4672bfcad31975fa65cc953f0",
+    "message": "formatting",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-01-08T18:17:48+00:00",
+    "url": "https://github.com/solidjs/solid/commit/6dc4cfb8a6ba45e4672bfcad31975fa65cc953f0"
+  },
+  {
+    "sha": "648f1e9fa9024534e77a0af6264622a1609a5b4a",
+    "message": "smaller fix",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-01-08T18:17:12+00:00",
+    "url": "https://github.com/solidjs/solid/commit/648f1e9fa9024534e77a0af6264622a1609a5b4a"
+  },
+  {
+    "sha": "8c1b266ac8855669171907bb9e2500500e38b0f9",
+    "message": "Merge branch 'main' of https://github.com/takeramagan/solid into takeramagan-main",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-01-08T18:10:50+00:00",
+    "url": "https://github.com/solidjs/solid/commit/8c1b266ac8855669171907bb9e2500500e38b0f9"
+  },
+  {
+    "sha": "cbc8d3eeed5ce0fd0a0091fe5a2b7b84973b9190",
+    "message": "bump seroval and remove plugins from build output",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-01-08T17:44:13+00:00",
+    "url": "https://github.com/solidjs/solid/commit/cbc8d3eeed5ce0fd0a0091fe5a2b7b84973b9190"
+  },
+  {
+    "sha": "01e6a3e5b006721cde028bf86ff10d71e2eea5c4",
+    "message": "fix #2017 reconcile fails to replace nested array with object",
+    "author": "takeramagan",
+    "committer": "takeramagan",
+    "date": "2024-01-07T06:38:44+00:00",
+    "url": "https://github.com/solidjs/solid/commit/01e6a3e5b006721cde028bf86ff10d71e2eea5c4"
+  },
+  {
+    "sha": "b0862d391d4bee5d83216feb6f01e9d550d0dd39",
+    "message": "fix #2014 html not replaced when resource resolves next tick",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-01-05T22:42:12+00:00",
+    "url": "https://github.com/solidjs/solid/commit/b0862d391d4bee5d83216feb6f01e9d550d0dd39"
+  },
+  {
+    "sha": "3918566c9888c476a81f0c63791cde4205cc537b",
+    "message": "v1.8.8",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-01-03T22:26:50+00:00",
+    "url": "https://github.com/solidjs/solid/commit/3918566c9888c476a81f0c63791cde4205cc537b"
+  },
+  {
+    "sha": "7e5667ab60666c56dec91c7bfbecf6d94c2b12d9",
+    "message": "fix #1998 Switch relying on order",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-01-03T22:22:24+00:00",
+    "url": "https://github.com/solidjs/solid/commit/7e5667ab60666c56dec91c7bfbecf6d94c2b12d9"
+  },
+  {
+    "sha": "8d2de12fd56e5b04b66fbc596612bd30a636a0a5",
+    "message": "fix #1850 untrack in external source",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-01-03T21:57:37+00:00",
+    "url": "https://github.com/solidjs/solid/commit/8d2de12fd56e5b04b66fbc596612bd30a636a0a5"
+  },
+  {
+    "sha": "292aba41c5b2479bf5c99c70894b57a9734d4299",
+    "message": "fix #1982 ErrorBoundary with ExternalSource",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-01-03T20:57:56+00:00",
+    "url": "https://github.com/solidjs/solid/commit/292aba41c5b2479bf5c99c70894b57a9734d4299"
+  },
+  {
+    "sha": "968e2cc9b7c71d974d7a0bdb1b2a34f174e4fd51",
+    "message": "update seroval, fix #1972, fix #1980, fix #2002, support partial ALS",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-01-03T20:23:28+00:00",
+    "url": "https://github.com/solidjs/solid/commit/968e2cc9b7c71d974d7a0bdb1b2a34f174e4fd51"
+  },
+  {
+    "sha": "b887587a0380691aab504a003332818a970caa9b",
+    "message": "fix #1973 array over object reconcile",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2024-01-03T19:15:53+00:00",
+    "url": "https://github.com/solidjs/solid/commit/b887587a0380691aab504a003332818a970caa9b"
+  },
+  {
+    "sha": "40b5d78d101ec1187898e026a88d2ad338f71a6c",
+    "message": "chore(types): return mapped type for splitProps excluded `other` value (#1994)\n\n* chore(types): return mapped type for splitProps excluded `other` value\r\n\r\n* add changeset\r\n\r\n---------\r\n\r\nCo-authored-by: Ryan Carniato <ryansolid@gmail.com>",
+    "author": "MrFoxPro",
+    "committer": "web-flow",
+    "date": "2024-01-03T16:39:32+00:00",
+    "url": "https://github.com/solidjs/solid/commit/40b5d78d101ec1187898e026a88d2ad338f71a6c"
+  },
+  {
+    "sha": "0d600e9cb01a08a0faa165bf56a872b796de0bdc",
+    "message": "Bump vite from 4.4.8 to 4.5.1 (#1974)\n\nBumps [vite](https://github.com/vitejs/vite/tree/HEAD/packages/vite) from 4.4.8 to 4.5.1.\r\n- [Release notes](https://github.com/vitejs/vite/releases)\r\n- [Changelog](https://github.com/vitejs/vite/blob/v4.5.1/packages/vite/CHANGELOG.md)\r\n- [Commits](https://github.com/vitejs/vite/commits/v4.5.1/packages/vite)\r\n\r\n---\r\nupdated-dependencies:\r\n- dependency-name: vite\r\n  dependency-type: indirect\r\n...\r\n\r\nSigned-off-by: dependabot[bot] <support@github.com>\r\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2024-01-03T16:33:17+00:00",
+    "url": "https://github.com/solidjs/solid/commit/0d600e9cb01a08a0faa165bf56a872b796de0bdc"
+  },
+  {
+    "sha": "51c94859098170c913c02a0fe1d9003d1664d130",
+    "message": "v1.8.7",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-12-01T19:33:03+00:00",
+    "url": "https://github.com/solidjs/solid/commit/51c94859098170c913c02a0fe1d9003d1664d130"
+  },
+  {
+    "sha": "22667bbc53b6ff9b2162883a0420f1be86393f17",
+    "message": "fix: createSignal not found when bundled (#1964)\n\n* fix: createSignal not found when bundled\r\n\r\nIn some circumstances a global function export (like `createSignal`) can be transformed by rollup into a let binding, which will break the global evaluation of `transPending` since then `createSignal` will be defined after being used.\r\n\r\n* move to a better place",
+    "author": "CrabNejonas",
+    "committer": "web-flow",
+    "date": "2023-12-01T19:30:24+00:00",
+    "url": "https://github.com/solidjs/solid/commit/22667bbc53b6ff9b2162883a0420f1be86393f17"
+  },
+  {
+    "sha": "e09a3cc3ed0930b7a677dfc6bcbaf5747492248a",
+    "message": "fix timing issue with deferStream",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-12-01T19:28:21+00:00",
+    "url": "https://github.com/solidjs/solid/commit/e09a3cc3ed0930b7a677dfc6bcbaf5747492248a"
+  },
+  {
+    "sha": "460068202bbd7a56a14664ac14fa7efb900d8194",
+    "message": "fix push type",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-11-27T16:31:52+00:00",
+    "url": "https://github.com/solidjs/solid/commit/460068202bbd7a56a14664ac14fa7efb900d8194"
+  },
+  {
+    "sha": "fb4199c6f49b78a7060cfa0025bf1461ab7f1a23",
+    "message": "Update rendering.ts (#1966)",
+    "author": "lxsmnsyc",
+    "committer": "web-flow",
+    "date": "2023-11-26T21:59:50+00:00",
+    "url": "https://github.com/solidjs/solid/commit/fb4199c6f49b78a7060cfa0025bf1461ab7f1a23"
+  },
+  {
+    "sha": "7353a470aff39264bd6c331c9a53eb8df2503c53",
+    "message": "v1.8.6",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-11-22T23:13:24+00:00",
+    "url": "https://github.com/solidjs/solid/commit/7353a470aff39264bd6c331c9a53eb8df2503c53"
+  },
+  {
+    "sha": "6de59eff62910751d798ccbfadbf2b2207004a9f",
+    "message": "Documents `!children.length` (#1915)\n\n* Documents `!children.length` \r\n\r\nSpent an incredible amount of time figuring out the reasoning of this check and would like to document it.\r\n\r\n* Update reactive.ts\r\n\r\nUpdates comment to the correct version of it.",
+    "author": "titoBouzout",
+    "committer": "web-flow",
+    "date": "2023-11-22T22:56:11+00:00",
+    "url": "https://github.com/solidjs/solid/commit/6de59eff62910751d798ccbfadbf2b2207004a9f"
+  },
+  {
+    "sha": "b092368ce51c0388eff2ea6f7fbc26b36f857c16",
+    "message": "feat(DEV): Add afterCreateSignal hook to DevHooks (#1960)\n\n* Add afterCreateSignal hook to DevHooks\r\n\r\n* add changeset\r\n\r\n---------\r\n\r\nCo-authored-by: Ryan Carniato <ryansolid@gmail.com>",
+    "author": "thetarnav",
+    "committer": "web-flow",
+    "date": "2023-11-22T22:53:05+00:00",
+    "url": "https://github.com/solidjs/solid/commit/b092368ce51c0388eff2ea6f7fbc26b36f857c16"
+  },
+  {
+    "sha": "54e1aecfe196d9f3a313864c21ff67a57cff78c3",
+    "message": "update seroval, fix this, optimize star imports, fix #1952 hydration race condition",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-11-22T22:43:42+00:00",
+    "url": "https://github.com/solidjs/solid/commit/54e1aecfe196d9f3a313864c21ff67a57cff78c3"
+  },
+  {
+    "sha": "2b320376da9dd583248717c8f6d3039441474db1",
+    "message": "Add types directory export for each package (#1948)\n\n* Add types directory export for each package\r\n\r\n* add changeset\r\n\r\n---------\r\n\r\nCo-authored-by: Ryan Carniato <ryansolid@gmail.com>",
+    "author": "thetarnav",
+    "committer": "web-flow",
+    "date": "2023-11-22T22:44:46+00:00",
+    "url": "https://github.com/solidjs/solid/commit/2b320376da9dd583248717c8f6d3039441474db1"
+  },
+  {
+    "sha": "fb7f4bc18b8c2c01117d28f3b72dfe5144988211",
+    "message": "fix #1950 leaking error tracking",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-11-22T18:39:48+00:00",
+    "url": "https://github.com/solidjs/solid/commit/fb7f4bc18b8c2c01117d28f3b72dfe5144988211"
+  },
+  {
+    "sha": "e7ea92989f96481b5dae529c0c9ca91902c7baa0",
+    "message": "v1.8.5",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-10-30T17:02:29+00:00",
+    "url": "https://github.com/solidjs/solid/commit/e7ea92989f96481b5dae529c0c9ca91902c7baa0"
+  },
+  {
+    "sha": "80ca972fd3d6e227cd832ca1cb4eff9a4dd5226a",
+    "message": "fix `onHydrate` call being skipped",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-10-30T17:01:25+00:00",
+    "url": "https://github.com/solidjs/solid/commit/80ca972fd3d6e227cd832ca1cb4eff9a4dd5226a"
+  },
+  {
+    "sha": "45c5e649c2190bb41d5f1ae4cd84b53000f16553",
+    "message": "v1.8.4",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-10-26T19:43:30+00:00",
+    "url": "https://github.com/solidjs/solid/commit/45c5e649c2190bb41d5f1ae4cd84b53000f16553"
+  },
+  {
+    "sha": "cf0542a45a8d7f6375b3c5302cfb5ca14f95f82d",
+    "message": "fix #1927, fix #1929, fix #1931, update storage API",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-10-26T19:24:35+00:00",
+    "url": "https://github.com/solidjs/solid/commit/cf0542a45a8d7f6375b3c5302cfb5ca14f95f82d"
+  },
+  {
+    "sha": "3f3a3396eb9acb9f0482f4e96ac390d158d89b63",
+    "message": "serialization error handling, experimental async storage",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-10-24T23:09:11+00:00",
+    "url": "https://github.com/solidjs/solid/commit/3f3a3396eb9acb9f0482f4e96ac390d158d89b63"
+  },
+  {
+    "sha": "9821c4f890c690105cf6b0194ff9aa10ab1e9c3c",
+    "message": "Update the JS Framework Benchmark link in README.md (#1930)",
+    "author": "nygmaaa",
+    "committer": "web-flow",
+    "date": "2023-10-23T14:47:52+00:00",
+    "url": "https://github.com/solidjs/solid/commit/9821c4f890c690105cf6b0194ff9aa10ab1e9c3c"
+  },
+  {
+    "sha": "50d74ea5123dd0bb165f5b35ecd4c5836bc96f44",
+    "message": "Bump @babel/traverse from 7.21.5 to 7.23.2 (#1924)\n\nBumps [@babel/traverse](https://github.com/babel/babel/tree/HEAD/packages/babel-traverse) from 7.21.5 to 7.23.2.\r\n- [Release notes](https://github.com/babel/babel/releases)\r\n- [Changelog](https://github.com/babel/babel/blob/main/CHANGELOG.md)\r\n- [Commits](https://github.com/babel/babel/commits/v7.23.2/packages/babel-traverse)\r\n\r\n---\r\nupdated-dependencies:\r\n- dependency-name: \"@babel/traverse\"\r\n  dependency-type: indirect\r\n...\r\n\r\nSigned-off-by: dependabot[bot] <support@github.com>\r\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2023-10-18T08:04:43+00:00",
+    "url": "https://github.com/solidjs/solid/commit/50d74ea5123dd0bb165f5b35ecd4c5836bc96f44"
+  },
+  {
+    "sha": "e1e9366efea6c5ca31a4191afec2b446294b2d36",
+    "message": "v1.8.3",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-10-18T08:01:37+00:00",
+    "url": "https://github.com/solidjs/solid/commit/e1e9366efea6c5ca31a4191afec2b446294b2d36"
+  },
+  {
+    "sha": "1f0226e1b669154bc6d53e4619dcae4f3792ce8b",
+    "message": "fix #1917 - hydration error during streaming",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-10-18T07:54:59+00:00",
+    "url": "https://github.com/solidjs/solid/commit/1f0226e1b669154bc6d53e4619dcae4f3792ce8b"
+  },
+  {
+    "sha": "654e2c05e31ab54d815ee54fafde4a5241044437",
+    "message": "v1.8.2",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-10-18T07:20:43+00:00",
+    "url": "https://github.com/solidjs/solid/commit/654e2c05e31ab54d815ee54fafde4a5241044437"
+  },
+  {
+    "sha": "dd492c5ec32f01915a4e2694913e3b74718906c6",
+    "message": "fix #1917, fix #1918 error handling with serialization",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-10-18T07:16:54+00:00",
+    "url": "https://github.com/solidjs/solid/commit/dd492c5ec32f01915a4e2694913e3b74718906c6"
+  },
+  {
+    "sha": "b632dfd5621a367bdf7e88a014c1ad88e98b784d",
+    "message": "Add missing `indexArray` to server-side runtime. (#1920)\n\n* Add missing `indexArray` to server-side runtime.\r\n\r\n* Replace `|| []` with an `if` check",
+    "author": "thetarnav",
+    "committer": "web-flow",
+    "date": "2023-10-16T17:11:12+00:00",
+    "url": "https://github.com/solidjs/solid/commit/b632dfd5621a367bdf7e88a014c1ad88e98b784d"
+  },
+  {
+    "sha": "4968fe26a03b03ff71699ec7567e3a15039dc72f",
+    "message": "Add `.js` extension to import that is missing it (#1913)\n\n* Add `.js` extension to import\r\n\r\n* add changelog\r\n\r\n---------\r\n\r\nCo-authored-by: Ryan Carniato <ryansolid@gmail.com>",
+    "author": "frank-weindel",
+    "committer": "web-flow",
+    "date": "2023-10-11T03:42:25+00:00",
+    "url": "https://github.com/solidjs/solid/commit/4968fe26a03b03ff71699ec7567e3a15039dc72f"
+  },
+  {
+    "sha": "183dba75da84a092650abe754a3db75f649be907",
+    "message": "v1.8.1",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-10-10T19:53:42+00:00",
+    "url": "https://github.com/solidjs/solid/commit/183dba75da84a092650abe754a3db75f649be907"
+  },
+  {
+    "sha": "0b9b71aa6d14bae14dbde67fd38a5f818b49de7d",
+    "message": "better errors for hydration",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-10-10T19:22:02+00:00",
+    "url": "https://github.com/solidjs/solid/commit/0b9b71aa6d14bae14dbde67fd38a5f818b49de7d"
+  },
+  {
+    "sha": "6330747ef2c2dce3faf33220aeb6e0ba1031fbe0",
+    "message": "v1.8.0",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-10-09T23:08:03+00:00",
+    "url": "https://github.com/solidjs/solid/commit/6330747ef2c2dce3faf33220aeb6e0ba1031fbe0"
+  },
+  {
+    "sha": "2c087cbbe2493bc12e66859acb026307ebe286c5",
+    "message": "Solid v1.8 (#1909)\n\n* update to seroval streaming serializer, change ssr markers\r\n\r\n* improved serialization/guards, fix #1413, fix #1796 hydration with lazy\r\n\r\n* v1.8.0-beta.0\r\n\r\n* fix: missing `has` property in `SharedConfig` (#1896)\r\n\r\n* fix: missing `has` property in `SharedConfig`\r\n\r\n* Update hydration.ts\r\n\r\n* Create strong-years-smile.md\r\n\r\n---------\r\n\r\nCo-authored-by: Ryan Carniato <ryansolid@gmail.com>\r\n\r\n* remove attribute quotes in template, batch serialization\r\n\r\n* v1.8.0-beta.1\r\n\r\n* Add 1.8 changelog\r\n\r\n* Bump postcss from 8.4.27 to 8.4.31\r\n\r\nBumps [postcss](https://github.com/postcss/postcss) from 8.4.27 to 8.4.31.\r\n- [Release notes](https://github.com/postcss/postcss/releases)\r\n- [Changelog](https://github.com/postcss/postcss/blob/main/CHANGELOG.md)\r\n- [Commits](https://github.com/postcss/postcss/compare/8.4.27...8.4.31)\r\n\r\n---\r\nupdated-dependencies:\r\n- dependency-name: postcss\r\n  dependency-type: indirect\r\n...\r\n\r\nSigned-off-by: dependabot[bot] <support@github.com>\r\n\r\n* hydration perf improvement, fix #1849\r\n\r\n* fix #1905, fix #1908 JSX type ommissions\r\n\r\n* v1.8.0-beta.2\r\n\r\n* prepping for release\r\n\r\n* fix up changelog\r\n\r\n---------\r\n\r\nSigned-off-by: dependabot[bot] <support@github.com>\r\nCo-authored-by: Alexis H. Munsayac <alexis.munsayac@gmail.com>\r\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "ryansolid",
+    "committer": "web-flow",
+    "date": "2023-10-09T22:53:33+00:00",
+    "url": "https://github.com/solidjs/solid/commit/2c087cbbe2493bc12e66859acb026307ebe286c5"
+  },
+  {
+    "sha": "063db14c4e69f411ac2c09f5044e2d262fa667b9",
+    "message": "v1.7.12",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-09-18T18:07:26+00:00",
+    "url": "https://github.com/solidjs/solid/commit/063db14c4e69f411ac2c09f5044e2d262fa667b9"
+  },
+  {
+    "sha": "10ac07af6ef1a3de4e6cb67d0af2985ec5578902",
+    "message": "update jsx types, iife compiler optimization",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-09-18T17:45:47+00:00",
+    "url": "https://github.com/solidjs/solid/commit/10ac07af6ef1a3de4e6cb67d0af2985ec5578902"
+  },
+  {
+    "sha": "8b49110bb60ceee4def625644bd13023dd67c377",
+    "message": "fix: allow passing defer:boolean to `on` (#1885)\n\n* fix types of `defer` for `on`\r\n\r\n* add changelog\r\n\r\n---------\r\n\r\nCo-authored-by: Ryan Carniato <ryansolid@gmail.com>",
+    "author": "elite174",
+    "committer": "web-flow",
+    "date": "2023-09-18T16:18:53+00:00",
+    "url": "https://github.com/solidjs/solid/commit/8b49110bb60ceee4def625644bd13023dd67c377"
+  },
+  {
+    "sha": "13b1fa6ec214e2ef18e9710fd0b4634e24c56224",
+    "message": "fix #1883 initialize createDeferred with transition value",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-09-18T16:15:33+00:00",
+    "url": "https://github.com/solidjs/solid/commit/13b1fa6ec214e2ef18e9710fd0b4634e24c56224"
+  },
+  {
+    "sha": "f84f356b96c0ebaed5765ec485848978fcf25908",
+    "message": "Bump node version in CI (#1881)",
+    "author": "birkskyum",
+    "committer": "web-flow",
+    "date": "2023-09-12T22:20:01+00:00",
+    "url": "https://github.com/solidjs/solid/commit/f84f356b96c0ebaed5765ec485848978fcf25908"
+  },
+  {
+    "sha": "12eb1552ac06a480a8adfe846d4cab0dcf20f263",
+    "message": "fix #1875 - mergeProps not handling undefined on SSR",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-09-11T19:34:35+00:00",
+    "url": "https://github.com/solidjs/solid/commit/12eb1552ac06a480a8adfe846d4cab0dcf20f263"
+  },
+  {
+    "sha": "f79ba4d9087d74ef7e55fd0dc336c98ce2ec8526",
+    "message": "v1.7.11",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-08-10T18:56:42+00:00",
+    "url": "https://github.com/solidjs/solid/commit/f79ba4d9087d74ef7e55fd0dc336c98ce2ec8526"
+  },
+  {
+    "sha": "26740b88c4a03fe486dc957c8da04f7f57428044",
+    "message": "fix #1848 Suspense Default Context Non-Null",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-08-10T18:47:36+00:00",
+    "url": "https://github.com/solidjs/solid/commit/26740b88c4a03fe486dc957c8da04f7f57428044"
+  },
+  {
+    "sha": "31a45a2c5ad3eb08fcf0da7543f034ecb199e4ec",
+    "message": "v1.7.10",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-08-09T19:14:47+00:00",
+    "url": "https://github.com/solidjs/solid/commit/31a45a2c5ad3eb08fcf0da7543f034ecb199e4ec"
+  },
+  {
+    "sha": "7dd1f413e544de6115e6af66297c1e516ea0dbf8",
+    "message": "fix .pipeTo signature to return promise",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-08-09T19:05:34+00:00",
+    "url": "https://github.com/solidjs/solid/commit/7dd1f413e544de6115e6af66297c1e516ea0dbf8"
+  },
+  {
+    "sha": "792e7deae06561293a7198050b3fec23b9b1c9af",
+    "message": "fix #1821 improve context performance",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-08-09T17:42:10+00:00",
+    "url": "https://github.com/solidjs/solid/commit/792e7deae06561293a7198050b3fec23b9b1c9af"
+  },
+  {
+    "sha": "c2008f02af3f6dc7a308b1c133e79a7d1576ad6e",
+    "message": "Stores: fix overwriting underscore property (#1842)\n\n* Fix underscore property\r\n\r\n* Create metal-chefs-begin.md\r\n\r\n---------\r\n\r\nCo-authored-by: Ryan Carniato <ryansolid@gmail.com>",
+    "author": "morethanwords",
+    "committer": "web-flow",
+    "date": "2023-08-08T19:54:34+00:00",
+    "url": "https://github.com/solidjs/solid/commit/c2008f02af3f6dc7a308b1c133e79a7d1576ad6e"
+  },
+  {
+    "sha": "5ed448ae5d8ebafa9796ffedf772be2aac051dd7",
+    "message": "Export more solid-js types (#1847)",
+    "author": "thetarnav",
+    "committer": "web-flow",
+    "date": "2023-08-08T18:07:11+00:00",
+    "url": "https://github.com/solidjs/solid/commit/5ed448ae5d8ebafa9796ffedf772be2aac051dd7"
+  },
+  {
+    "sha": "125d6ed29cf1c29cb67a00b2af00954fe66bb633",
+    "message": "v1.7.9",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-08-04T00:07:27+00:00",
+    "url": "https://github.com/solidjs/solid/commit/125d6ed29cf1c29cb67a00b2af00954fe66bb633"
+  },
+  {
+    "sha": "852f4c762f361c46265c50d1ec2a86548fba21f1",
+    "message": "add missing link jsx types",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-08-04T00:05:45+00:00",
+    "url": "https://github.com/solidjs/solid/commit/852f4c762f361c46265c50d1ec2a86548fba21f1"
+  },
+  {
+    "sha": "6cd10c736bf1c1aeccb73d93ab5bc4a35e677edd",
+    "message": "fix(typescript): `Setter<T>` being assignable to any `Setter` (#1826)\n\n* fix(typescript): `Setter<T>` being assignable to any `Setter`\r\n\r\ncloses #1818\r\n\r\n* add changeset\r\n\r\n* added more test cases\r\nchanged the setter type to pass more of these\r\n\r\n* sort of hacky solution to setters",
+    "author": "otonashixav",
+    "committer": "web-flow",
+    "date": "2023-08-03T23:49:45+00:00",
+    "url": "https://github.com/solidjs/solid/commit/6cd10c736bf1c1aeccb73d93ab5bc4a35e677edd"
+  },
+  {
+    "sha": "5a8a098c6cbc736dcfde0f6fd547d1ae6617acc7",
+    "message": "Bump semver from 5.7.1 to 5.7.2 (#1838)\n\nBumps [semver](https://github.com/npm/node-semver) from 5.7.1 to 5.7.2.\r\n- [Release notes](https://github.com/npm/node-semver/releases)\r\n- [Changelog](https://github.com/npm/node-semver/blob/v5.7.2/CHANGELOG.md)\r\n- [Commits](https://github.com/npm/node-semver/compare/v5.7.1...v5.7.2)\r\n\r\n---\r\nupdated-dependencies:\r\n- dependency-name: semver\r\n  dependency-type: indirect\r\n...\r\n\r\nSigned-off-by: dependabot[bot] <support@github.com>\r\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2023-08-03T23:48:50+00:00",
+    "url": "https://github.com/solidjs/solid/commit/5a8a098c6cbc736dcfde0f6fd547d1ae6617acc7"
+  },
+  {
+    "sha": "beca1c3e0329624d4a4456ee3f3781f3af08ce7c",
+    "message": "Bump vite from 4.3.7 to 4.4.8 (#1837)\n\nBumps [vite](https://github.com/vitejs/vite/tree/HEAD/packages/vite) from 4.3.7 to 4.4.8.\r\n- [Release notes](https://github.com/vitejs/vite/releases)\r\n- [Changelog](https://github.com/vitejs/vite/blob/main/packages/vite/CHANGELOG.md)\r\n- [Commits](https://github.com/vitejs/vite/commits/v4.4.8/packages/vite)\r\n\r\n---\r\nupdated-dependencies:\r\n- dependency-name: vite\r\n  dependency-type: indirect\r\n...\r\n\r\nSigned-off-by: dependabot[bot] <support@github.com>\r\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2023-08-03T23:48:41+00:00",
+    "url": "https://github.com/solidjs/solid/commit/beca1c3e0329624d4a4456ee3f3781f3af08ce7c"
+  },
+  {
+    "sha": "6c9879c921ef1358403873acbd205f0658fb83dc",
+    "message": "fix `in` introspection for stores",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-08-03T23:48:24+00:00",
+    "url": "https://github.com/solidjs/solid/commit/6c9879c921ef1358403873acbd205f0658fb83dc"
+  },
+  {
+    "sha": "23f3c7a2f636e586e44f576c2b2a8c76822a5d4f",
+    "message": "Update CONTRIBUTING.md",
+    "author": "LadyBluenotes",
+    "committer": "web-flow",
+    "date": "2023-07-27T20:36:24+00:00",
+    "url": "https://github.com/solidjs/solid/commit/23f3c7a2f636e586e44f576c2b2a8c76822a5d4f"
+  },
+  {
+    "sha": "039cf60d602f8ed396832d1c06fc6c975f423bbc",
+    "message": "update universal readme",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-07-25T22:40:50+00:00",
+    "url": "https://github.com/solidjs/solid/commit/039cf60d602f8ed396832d1c06fc6c975f423bbc"
+  },
+  {
+    "sha": "b8a78d2ee6b66ca3eff065ece346f5d4a8ddf3fa",
+    "message": "Merge branch 'chiefcll-patch-1'",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-07-25T22:35:59+00:00",
+    "url": "https://github.com/solidjs/solid/commit/b8a78d2ee6b66ca3eff065ece346f5d4a8ddf3fa"
+  },
+  {
+    "sha": "fce9281bd1f1a2b5d64477b668cdd52e1dc16573",
+    "message": "Merge branch 'patch-1' of github.com:chiefcll/solid into chiefcll-patch-1",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-07-25T22:32:58+00:00",
+    "url": "https://github.com/solidjs/solid/commit/fce9281bd1f1a2b5d64477b668cdd52e1dc16573"
+  },
+  {
+    "sha": "3d90dd33a8af993c9c09baf42b1c3535e9f0e080",
+    "message": "Bump word-wrap from 1.2.3 to 1.2.4 (#1812)\n\nBumps [word-wrap](https://github.com/jonschlinkert/word-wrap) from 1.2.3 to 1.2.4.\r\n- [Release notes](https://github.com/jonschlinkert/word-wrap/releases)\r\n- [Commits](https://github.com/jonschlinkert/word-wrap/compare/1.2.3...1.2.4)\r\n\r\n---\r\nupdated-dependencies:\r\n- dependency-name: word-wrap\r\n  dependency-type: indirect\r\n...\r\n\r\nSigned-off-by: dependabot[bot] <support@github.com>\r\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "author": "dependabot[bot]",
+    "committer": "web-flow",
+    "date": "2023-07-25T22:22:48+00:00",
+    "url": "https://github.com/solidjs/solid/commit/3d90dd33a8af993c9c09baf42b1c3535e9f0e080"
+  },
+  {
+    "sha": "44a2bf0beea55f27275fea17d4bb4baaa866217c",
+    "message": "fix #1814 incorrect typing embedding for h and html (#1815)",
+    "author": "ocavue",
+    "committer": "web-flow",
+    "date": "2023-07-25T21:38:28+00:00",
+    "url": "https://github.com/solidjs/solid/commit/44a2bf0beea55f27275fea17d4bb4baaa866217c"
+  },
+  {
+    "sha": "457fa4be3b81e84fa7b95fcd67f10f43d7b13e68",
+    "message": "Update universal rendering documentation\n\nThe docs for universal rendering are out of date and I used them as a starting point for my project. Stumbled across the updated way of doing it and want the docs to reflect that.",
+    "author": "chiefcll",
+    "committer": "web-flow",
+    "date": "2023-07-25T12:29:20+00:00",
+    "url": "https://github.com/solidjs/solid/commit/457fa4be3b81e84fa7b95fcd67f10f43d7b13e68"
+  },
+  {
+    "sha": "df436755ee506da7be31467e46d9ed1e0f66d4bf",
+    "message": "v1.7.8",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-07-11T16:52:26+00:00",
+    "url": "https://github.com/solidjs/solid/commit/df436755ee506da7be31467e46d9ed1e0f66d4bf"
+  },
+  {
+    "sha": "fe6f03f9f523e9c87024420d72a7716fc4e25c79",
+    "message": "fix #1795 early effects running during async hydration",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-07-11T16:47:13+00:00",
+    "url": "https://github.com/solidjs/solid/commit/fe6f03f9f523e9c87024420d72a7716fc4e25c79"
+  },
+  {
+    "sha": "51074fab6a4b3239039c5660fd243aab31b4d4f8",
+    "message": "remove optional chaining, reduce bundle size",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-07-10T20:50:42+00:00",
+    "url": "https://github.com/solidjs/solid/commit/51074fab6a4b3239039c5660fd243aab31b4d4f8"
+  },
+  {
+    "sha": "efd2318636799b890e6bce144264d4a731b9b5b6",
+    "message": "fix #1780 invalid html comments",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-07-10T20:37:25+00:00",
+    "url": "https://github.com/solidjs/solid/commit/efd2318636799b890e6bce144264d4a731b9b5b6"
+  },
+  {
+    "sha": "4acd43523d6ace815a618c77ce33bfe83b17fb7a",
+    "message": "v1.7.7",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-06-26T23:58:57+00:00",
+    "url": "https://github.com/solidjs/solid/commit/4acd43523d6ace815a618c77ce33bfe83b17fb7a"
+  },
+  {
+    "sha": "719708ad53f7659c0e4b0672363bfc66a316fcc9",
+    "message": "Merge branch 'wjq990112-main'",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-06-26T23:55:26+00:00",
+    "url": "https://github.com/solidjs/solid/commit/719708ad53f7659c0e4b0672363bfc66a316fcc9"
+  },
+  {
+    "sha": "d5f616c4c7e27891c52f769583639a8f9a6a25d3",
+    "message": "fix portal ownership",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-06-26T23:55:08+00:00",
+    "url": "https://github.com/solidjs/solid/commit/d5f616c4c7e27891c52f769583639a8f9a6a25d3"
+  },
+  {
+    "sha": "fcfaec69775fb93cdba65db683026f0c0f38b20a",
+    "message": "Merge branch 'main' of github.com:wjq990112/solid into wjq990112-main",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-06-26T23:48:51+00:00",
+    "url": "https://github.com/solidjs/solid/commit/fcfaec69775fb93cdba65db683026f0c0f38b20a"
+  },
+  {
+    "sha": "76f69c1728b036afe6a4e4595e0f5f79c8421a9d",
+    "message": "chore: formatting",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-06-26T23:23:43+00:00",
+    "url": "https://github.com/solidjs/solid/commit/76f69c1728b036afe6a4e4595e0f5f79c8421a9d"
+  },
+  {
+    "sha": "0100bd12bbe4a443c6c6d66d495b58d2b7b76a11",
+    "message": "Propagate errors to parents when throwing errors in nested catchError (#1774)\n\n* Propagate errors to parent's scope when unhandled\r\n\r\n* Add changeset\r\n\r\n---------\r\n\r\nCo-authored-by: Ryan Carniato <ryansolid@gmail.com>",
+    "author": "Exelord",
+    "committer": "web-flow",
+    "date": "2023-06-26T23:18:55+00:00",
+    "url": "https://github.com/solidjs/solid/commit/0100bd12bbe4a443c6c6d66d495b58d2b7b76a11"
+  },
+  {
+    "sha": "c4cbfd3c0ba8f0c263a3144766778010c547e769",
+    "message": "Add changeset",
+    "author": "ryansolid",
+    "committer": "web-flow",
+    "date": "2023-06-26T23:14:22+00:00",
+    "url": "https://github.com/solidjs/solid/commit/c4cbfd3c0ba8f0c263a3144766778010c547e769"
+  },
+  {
+    "sha": "e660e5a350b67cfc54c8fe9f0190c06d6c1e3ac4",
+    "message": "add prettier code format in git-commit-hook (#1769)\n\n* ci: add prettier code format when git commit\r\n\r\n* chore: add postinstall for git-hooks\r\n\r\n* add changset\r\n\r\n---------\r\n\r\nCo-authored-by: Ryan Carniato <ryansolid@gmail.com>",
+    "author": "shengxinjing",
+    "committer": "web-flow",
+    "date": "2023-06-26T23:07:35+00:00",
+    "url": "https://github.com/solidjs/solid/commit/e660e5a350b67cfc54c8fe9f0190c06d6c1e3ac4"
+  },
+  {
+    "sha": "434a07631f0facfa31387855f46bbc3311aa6961",
+    "message": "set pnpm version (#1762)\n\n* set pnpm version\r\n\r\n* add changeset\r\n\r\n---------\r\n\r\nCo-authored-by: Ryan Carniato <ryansolid@gmail.com>",
+    "author": "AlexErrant",
+    "committer": "web-flow",
+    "date": "2023-06-26T22:54:52+00:00",
+    "url": "https://github.com/solidjs/solid/commit/434a07631f0facfa31387855f46bbc3311aa6961"
+  },
+  {
+    "sha": "8ba0e80a0d42b4d09fb17d315fa33935ccb42c54",
+    "message": "Fix merge props (#1764)\n\n* test: add tests to `mergeProps`\r\n\r\n* refactor: comment unused code\r\n\r\n* fix: override prototyped props and ignore undefined props in `mergeProps`",
+    "author": "juanrgm",
+    "committer": "web-flow",
+    "date": "2023-06-26T22:51:51+00:00",
+    "url": "https://github.com/solidjs/solid/commit/8ba0e80a0d42b4d09fb17d315fa33935ccb42c54"
+  },
+  {
+    "sha": "93d44d45f1607871334d4c4ed637a780736445a4",
+    "message": "fix #1787 missing CJS types",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-06-26T22:43:09+00:00",
+    "url": "https://github.com/solidjs/solid/commit/93d44d45f1607871334d4c4ed637a780736445a4"
+  },
+  {
+    "sha": "b78dfdd81d83b56befffea19bf4642cb6175beb1",
+    "message": "test(Portal): reactive in children when pass signal directly",
+    "author": "wjq990112",
+    "committer": "wjq990112",
+    "date": "2023-06-20T08:14:43+00:00",
+    "url": "https://github.com/solidjs/solid/commit/b78dfdd81d83b56befffea19bf4642cb6175beb1"
+  },
+  {
+    "sha": "4375c5602981b8b9db2f2fb5b9843e3750dcf7bb",
+    "message": "fix(Portal): reactive in children when pass signal directly",
+    "author": "wjq990112",
+    "committer": "wjq990112",
+    "date": "2023-06-20T08:14:33+00:00",
+    "url": "https://github.com/solidjs/solid/commit/4375c5602981b8b9db2f2fb5b9843e3750dcf7bb"
+  },
+  {
+    "sha": "46e5e78710cdd9f170a7afd0ddc5311676d3532a",
+    "message": "Improve type inference of `createSelector`. (#1758)\n\n* Add function overloads to `createSelector` to improve type inference.\r\n\r\n* Improve selector types\r\n\r\n* Remove unnecessary overload from createSelector",
+    "author": "thetarnav",
+    "committer": "web-flow",
+    "date": "2023-06-05T12:50:58+00:00",
+    "url": "https://github.com/solidjs/solid/commit/46e5e78710cdd9f170a7afd0ddc5311676d3532a"
+  },
+  {
+    "sha": "5e2999e4faffa5d8b9f676bd8d3b230eee5a1ad4",
+    "message": "v1.7.6",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-05-31T10:37:02+00:00",
+    "url": "https://github.com/solidjs/solid/commit/5e2999e4faffa5d8b9f676bd8d3b230eee5a1ad4"
+  },
+  {
+    "sha": "884936910e6c6d74a4c82122611da7cf14f1c607",
+    "message": "apply reference optimization to mergeProps",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-05-31T10:33:15+00:00",
+    "url": "https://github.com/solidjs/solid/commit/884936910e6c6d74a4c82122611da7cf14f1c607"
+  },
+  {
+    "sha": "194f93c75de3f535f22eef3a53126122c2fc391a",
+    "message": "Optimize `mergeProps` and `splitProps` (#1710)\n\n* perf: rewrite `splitProps` and `mergeProps`\r\n\r\n* test: add benchmark tests to  and",
+    "author": "juanrgm",
+    "committer": "web-flow",
+    "date": "2023-05-31T10:08:19+00:00",
+    "url": "https://github.com/solidjs/solid/commit/194f93c75de3f535f22eef3a53126122c2fc391a"
+  },
+  {
+    "sha": "202615374157d6635c4aa28453ee1251099b2bb6",
+    "message": "fix #1735 web component instantiation before constructor",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-05-31T09:52:28+00:00",
+    "url": "https://github.com/solidjs/solid/commit/202615374157d6635c4aa28453ee1251099b2bb6"
+  },
+  {
+    "sha": "74d1c8250bed98394c56733176eb39ea33ce67da",
+    "message": "docs: remove unavailable video link in `README.md` (#1749)",
+    "author": "EastSun5566",
+    "committer": "web-flow",
+    "date": "2023-05-30T23:21:44+00:00",
+    "url": "https://github.com/solidjs/solid/commit/74d1c8250bed98394c56733176eb39ea33ce67da"
+  },
+  {
+    "sha": "44a0fdeb585c4f5a3b9bccbf4b7d6c60c7db3ecd",
+    "message": "don't set resolved on disabled resolution",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-05-26T17:17:38+00:00",
+    "url": "https://github.com/solidjs/solid/commit/44a0fdeb585c4f5a3b9bccbf4b7d6c60c7db3ecd"
+  },
+  {
+    "sha": "83c99d5138829c5e5beef49a13e3b0e457f7483b",
+    "message": "fix #1739 resolved state of disabled resources",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-05-26T16:47:40+00:00",
+    "url": "https://github.com/solidjs/solid/commit/83c99d5138829c5e5beef49a13e3b0e457f7483b"
+  },
+  {
+    "sha": "f99dd044837db5de9a8cad7692c843ac718bba61",
+    "message": "Solid-Element: Add clarification on 'props' parameter in customElement function (#1730)\n\n* Solid-Element: Add clarification on default prop values\r\n\r\nIt's been a while since I ran into this, but when I used solid element\r\nin my project, I encountered the issue\r\nwhere the components weren't reacting to\r\nchanges to props. It took quite a bit of head scratching\r\nand delving into the code to see that only props\r\nwith default values are handled by the custom element.\r\n\r\n* Create gorgeous-parents-greet.md\r\n\r\n---------\r\n\r\nCo-authored-by: Ryan Carniato <ryansolid@gmail.com>",
+    "author": "raymondboswel",
+    "committer": "web-flow",
+    "date": "2023-05-22T21:08:33+00:00",
+    "url": "https://github.com/solidjs/solid/commit/f99dd044837db5de9a8cad7692c843ac718bba61"
+  },
+  {
+    "sha": "f76225df3ef0b56b2d26e8b0d428ac259fc18220",
+    "message": "update node in the ci",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-05-16T19:25:17+00:00",
+    "url": "https://github.com/solidjs/solid/commit/f76225df3ef0b56b2d26e8b0d428ac259fc18220"
+  },
+  {
+    "sha": "2e4c6aa2a9dfc3012336ff129f83a670a4067fc2",
+    "message": "update pnpm in ci",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-05-16T19:23:35+00:00",
+    "url": "https://github.com/solidjs/solid/commit/2e4c6aa2a9dfc3012336ff129f83a670a4067fc2"
+  },
+  {
+    "sha": "1a7740a49ce46bc6ce9e3fe76fab767d1183e667",
+    "message": "update lock",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-05-16T19:14:52+00:00",
+    "url": "https://github.com/solidjs/solid/commit/1a7740a49ce46bc6ce9e3fe76fab767d1183e667"
+  },
+  {
+    "sha": "514ef679d95855eeb8aae234d665d565e595802a",
+    "message": "test: add tests to `splitProps` (#1728)\n\n* test: add tests to `splitProps`\r\n\r\n* Add changeset\r\n\r\n---------\r\n\r\nCo-authored-by: Ryan Carniato <ryansolid@gmail.com>",
+    "author": "juanrgm",
+    "committer": "web-flow",
+    "date": "2023-05-16T19:10:29+00:00",
+    "url": "https://github.com/solidjs/solid/commit/514ef679d95855eeb8aae234d665d565e595802a"
+  },
+  {
+    "sha": "2ffe8c33c8e46720b88dd816d032814551a1f0ad",
+    "message": "chore: remove ./scripts/bump.js (#1724)\n\n* chore: remove ./scripts/bump.js\r\n\r\n* Create flat-seas-shake.md\r\n\r\n---------\r\n\r\nCo-authored-by: Ryan Carniato <ryansolid@gmail.com>",
+    "author": "K-Sato1995",
+    "committer": "web-flow",
+    "date": "2023-05-15T19:11:44+00:00",
+    "url": "https://github.com/solidjs/solid/commit/2ffe8c33c8e46720b88dd816d032814551a1f0ad"
+  },
+  {
+    "sha": "1593dd65a9e08d508d860b2afa75813c6bcc0e75",
+    "message": "v1.7.5",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-05-06T08:05:30+00:00",
+    "url": "https://github.com/solidjs/solid/commit/1593dd65a9e08d508d860b2afa75813c6bcc0e75"
+  },
+  {
+    "sha": "5288cfa801dcd55b87870d69cd196c0c123ed3b3",
+    "message": "fix #1713, fix non-option jsx types",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-05-06T08:01:10+00:00",
+    "url": "https://github.com/solidjs/solid/commit/5288cfa801dcd55b87870d69cd196c0c123ed3b3"
+  },
+  {
+    "sha": "7fa357e1c839ea5f5addcf48f5baacff7fa52362",
+    "message": "Merge pull request #1718 from juanrgm/test-props\n\ntest: add tests to `splitProps` and `mergeProps`",
+    "author": "ryansolid",
+    "committer": "web-flow",
+    "date": "2023-05-04T18:32:04+00:00",
+    "url": "https://github.com/solidjs/solid/commit/7fa357e1c839ea5f5addcf48f5baacff7fa52362"
+  },
+  {
+    "sha": "8852c199eac9ddcd59c3ed214e5a7dbaac941416",
+    "message": "add changeset",
+    "author": "ryansolid",
+    "committer": "web-flow",
+    "date": "2023-05-04T18:31:47+00:00",
+    "url": "https://github.com/solidjs/solid/commit/8852c199eac9ddcd59c3ed214e5a7dbaac941416"
+  },
+  {
+    "sha": "a06e57cc033390ea43e30b13c35d74d91fd55386",
+    "message": "test: add tests to `splitProps` and `mergeProps`",
+    "author": "juanrgm",
+    "committer": "juanrgm",
+    "date": "2023-05-01T19:00:52+00:00",
+    "url": "https://github.com/solidjs/solid/commit/a06e57cc033390ea43e30b13c35d74d91fd55386"
+  },
+  {
+    "sha": "50885047feb3922992e2f9a9201ec8eeec8fe9d4",
+    "message": "v1.7.4",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-05-01T23:34:33+00:00",
+    "url": "https://github.com/solidjs/solid/commit/50885047feb3922992e2f9a9201ec8eeec8fe9d4"
+  },
+  {
+    "sha": "91110701383f48f6a86c0a1dacbf03a6a06fe56f",
+    "message": "fix #1684, fix #1688, fix #1690, fix #1697, fix #1707",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-05-01T22:26:23+00:00",
+    "url": "https://github.com/solidjs/solid/commit/91110701383f48f6a86c0a1dacbf03a6a06fe56f"
+  },
+  {
+    "sha": "775edd32f2773048b2e7500ce284746225861d23",
+    "message": "Merge pull request #1699 from mdynnl/fix-stores\n\nstores: array items tracking, removal, fixes #1695",
+    "author": "ryansolid",
+    "committer": "web-flow",
+    "date": "2023-04-30T02:50:13+00:00",
+    "url": "https://github.com/solidjs/solid/commit/775edd32f2773048b2e7500ce284746225861d23"
+  },
+  {
+    "sha": "f04bdc9d47ac9370ab4d41ec5e648f9bb6079f74",
+    "message": "Merge pull request #1703 from juanrgm/perf-splitProps-flat\n\nperf: avoid unnecessary flat",
+    "author": "ryansolid",
+    "committer": "web-flow",
+    "date": "2023-04-27T21:46:07+00:00",
+    "url": "https://github.com/solidjs/solid/commit/f04bdc9d47ac9370ab4d41ec5e648f9bb6079f74"
+  },
+  {
+    "sha": "1b5ea0766bf24f74e50cbfe5ac67076272e590fa",
+    "message": "Create quiet-jokes-breathe.md\n\nAdd changeset",
+    "author": "ryansolid",
+    "committer": "web-flow",
+    "date": "2023-04-27T21:16:39+00:00",
+    "url": "https://github.com/solidjs/solid/commit/1b5ea0766bf24f74e50cbfe5ac67076272e590fa"
+  },
+  {
+    "sha": "27e942b6a3893112829a6e406ecd6e439abb0220",
+    "message": "perf: avoid unnecessary flat",
+    "author": "juanrgm",
+    "committer": "juanrgm",
+    "date": "2023-04-25T23:04:59+00:00",
+    "url": "https://github.com/solidjs/solid/commit/27e942b6a3893112829a6e406ecd6e439abb0220"
+  },
+  {
+    "sha": "8e7a483738783116f16d7cc75d8f3b45f45abfd4",
+    "message": "stores: array items tracking, removal, fixes #1695",
+    "author": "mdynnl",
+    "committer": "mdynnl",
+    "date": "2023-04-23T19:25:29+00:00",
+    "url": "https://github.com/solidjs/solid/commit/8e7a483738783116f16d7cc75d8f3b45f45abfd4"
+  },
+  {
+    "sha": "4dd99a7a590b5baa32175198c6c2013d6584c6fb",
+    "message": "v1.7.3",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-04-07T19:34:23+00:00",
+    "url": "https://github.com/solidjs/solid/commit/4dd99a7a590b5baa32175198c6c2013d6584c6fb"
+  },
+  {
+    "sha": "655f0b7e0d1235550dfb5f298583924f0f18081e",
+    "message": "fix attr in ssr spread, fix static undefined classList values, fix #1666 directives in TTLs",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-04-07T19:22:06+00:00",
+    "url": "https://github.com/solidjs/solid/commit/655f0b7e0d1235550dfb5f298583924f0f18081e"
+  },
+  {
+    "sha": "8ce2c47b0bb05b4ec73eecf6b5139f9c55f79bec",
+    "message": "Portal fixes #1676, #1677",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-04-07T04:25:34+00:00",
+    "url": "https://github.com/solidjs/solid/commit/8ce2c47b0bb05b4ec73eecf6b5139f9c55f79bec"
+  },
+  {
+    "sha": "a21e625ce2df5a95511c49c2639a4b11e4620f1b",
+    "message": "v1.7.2",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-04-04T17:03:14+00:00",
+    "url": "https://github.com/solidjs/solid/commit/a21e625ce2df5a95511c49c2639a4b11e4620f1b"
+  },
+  {
+    "sha": "27994dc93c65db1888a9258b896f5f0115242970",
+    "message": "Another attempt at fixing skypack",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-04-04T16:59:54+00:00",
+    "url": "https://github.com/solidjs/solid/commit/27994dc93c65db1888a9258b896f5f0115242970"
+  },
+  {
+    "sha": "699d88eb5abdb12b3609d8283266e55b2bbe7c84",
+    "message": "More thorough close tag ommission fix",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-04-04T16:52:48+00:00",
+    "url": "https://github.com/solidjs/solid/commit/699d88eb5abdb12b3609d8283266e55b2bbe7c84"
+  },
+  {
+    "sha": "dfec6883443cec827835166c431f2afcecfe6ead",
+    "message": "fix #1668 proto methods on store data nodes",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-04-03T08:20:55+00:00",
+    "url": "https://github.com/solidjs/solid/commit/dfec6883443cec827835166c431f2afcecfe6ead"
+  },
+  {
+    "sha": "fe1a4d60e14fa4db0d606561ba900c41063df7be",
+    "message": "README: Second person",
+    "author": "Jutanium",
+    "committer": "web-flow",
+    "date": "2023-04-02T18:04:18+00:00",
+    "url": "https://github.com/solidjs/solid/commit/fe1a4d60e14fa4db0d606561ba900c41063df7be"
+  },
+  {
+    "sha": "39d7a712b966f64958f44e9267aa679c47b2a82a",
+    "message": "fix readme glitch",
+    "author": "Jutanium",
+    "committer": "web-flow",
+    "date": "2023-04-02T16:53:27+00:00",
+    "url": "https://github.com/solidjs/solid/commit/39d7a712b966f64958f44e9267aa679c47b2a82a"
+  },
+  {
+    "sha": "94ef441a7dabe8213c060747d51cba96f5f9d269",
+    "message": "Merge pull request #1667 from solidjs/at-a-glance",
+    "author": "Jutanium",
+    "committer": "web-flow",
+    "date": "2023-04-02T16:41:47+00:00",
+    "url": "https://github.com/solidjs/solid/commit/94ef441a7dabe8213c060747d51cba96f5f9d269"
+  },
+  {
+    "sha": "0eadb0a7687b7f3599584ba9d6cda388d595619b",
+    "message": "Move Show Me to Explain This",
+    "author": "Jutanium",
+    "committer": "web-flow",
+    "date": "2023-04-02T16:24:13+00:00",
+    "url": "https://github.com/solidjs/solid/commit/0eadb0a7687b7f3599584ba9d6cda388d595619b"
+  },
+  {
+    "sha": "de6ed78c378c65ce0ec9a66dc894b1e710bbc3e8",
+    "message": "Update README.md",
+    "author": "Jutanium",
+    "committer": "web-flow",
+    "date": "2023-04-02T15:06:10+00:00",
+    "url": "https://github.com/solidjs/solid/commit/de6ed78c378c65ce0ec9a66dc894b1e710bbc3e8"
+  },
+  {
+    "sha": "696dedefa8184fd60193c44cf1fd0e33c9ac869c",
+    "message": "v1.7.1",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-04-02T06:27:51+00:00",
+    "url": "https://github.com/solidjs/solid/commit/696dedefa8184fd60193c44cf1fd0e33c9ac869c"
+  },
+  {
+    "sha": "d4087fe7cd6da9733a48a5cbd232985d8f66d555",
+    "message": "fix 1663: template element closing errors",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-04-02T05:00:49+00:00",
+    "url": "https://github.com/solidjs/solid/commit/d4087fe7cd6da9733a48a5cbd232985d8f66d555"
+  },
+  {
+    "sha": "ba024813887b2ab8350b13bc72e60f7164622158",
+    "message": "fix ref timing in portals",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-04-02T04:57:11+00:00",
+    "url": "https://github.com/solidjs/solid/commit/ba024813887b2ab8350b13bc72e60f7164622158"
+  },
+  {
+    "sha": "448f7c8794a21f15933a277b683dd7f9de99a3d7",
+    "message": "Merge pull request #1664 from xunilrj/fix/dev-exported-twice\n\nmake it harder for the optimizer to incorrectly export DEV twice",
+    "author": "ryansolid",
+    "committer": "web-flow",
+    "date": "2023-04-02T04:20:52+00:00",
+    "url": "https://github.com/solidjs/solid/commit/448f7c8794a21f15933a277b683dd7f9de99a3d7"
+  },
+  {
+    "sha": "705820c0d82b2e4585379abe78eab61e1a9c28d5",
+    "message": "make it harder for the optimizer to incorrectly export DEV twice",
+    "author": "xunilrj",
+    "committer": "xunilrj",
+    "date": "2023-03-31T08:50:29+00:00",
+    "url": "https://github.com/solidjs/solid/commit/705820c0d82b2e4585379abe78eab61e1a9c28d5"
+  },
+  {
+    "sha": "94a14f944effb67bdbcdf88311460772ce4c5ba1",
+    "message": "v1.7.0",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-03-30T06:07:38+00:00",
+    "url": "https://github.com/solidjs/solid/commit/94a14f944effb67bdbcdf88311460772ce4c5ba1"
+  },
+  {
+    "sha": "1830820eeefd471a74af663606063f89c0bcd325",
+    "message": "exit preleases",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-03-30T05:42:08+00:00",
+    "url": "https://github.com/solidjs/solid/commit/1830820eeefd471a74af663606063f89c0bcd325"
+  },
+  {
+    "sha": "57f4d513e2798eddabb1700e00ed7ec8a63725de",
+    "message": "Merge pull request #1638 from solidjs/next\n\nSolid v1.7",
+    "author": "ryansolid",
+    "committer": "web-flow",
+    "date": "2023-03-30T03:39:55+00:00",
+    "url": "https://github.com/solidjs/solid/commit/57f4d513e2798eddabb1700e00ed7ec8a63725de"
+  },
+  {
+    "sha": "af349220aaec6cb7ce3e438485d916c97b1d62c1",
+    "message": "update off beta deps",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-03-30T03:17:35+00:00",
+    "url": "https://github.com/solidjs/solid/commit/af349220aaec6cb7ce3e438485d916c97b1d62c1"
+  },
+  {
+    "sha": "840933b890291a60dc15fa9d7e6bfab4a4a6234d",
+    "message": "fix #1653 portal bypasses Suspense",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-03-29T06:24:47+00:00",
+    "url": "https://github.com/solidjs/solid/commit/840933b890291a60dc15fa9d7e6bfab4a4a6234d"
+  },
+  {
+    "sha": "5d671b8956a18738baae138b0386ab5deefd9733",
+    "message": "Fix external source tests (#1654)\n\n* Add override for babel-preset-solid\r\n\r\n* Fix external source tests by resetting modules after performing testing\r\n\r\n* Add changeset\r\n\r\n---------\r\n\r\nCo-authored-by: Ryan Carniato <ryansolid@gmail.com>",
+    "author": "niccholaspage",
+    "committer": "web-flow",
+    "date": "2023-03-28T04:19:18+00:00",
+    "url": "https://github.com/solidjs/solid/commit/5d671b8956a18738baae138b0386ab5deefd9733"
+  },
+  {
+    "sha": "4c9eae8677d404f353fdec55c1ee4015a9472cb8",
+    "message": "v1.7.0-beta.5",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-03-27T08:09:38+00:00",
+    "url": "https://github.com/solidjs/solid/commit/4c9eae8677d404f353fdec55c1ee4015a9472cb8"
+  },
+  {
+    "sha": "a2c6adf9783ba5edf928b3933e1f66b5400e9f7f",
+    "message": "update changelog",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-03-27T07:14:35+00:00",
+    "url": "https://github.com/solidjs/solid/commit/a2c6adf9783ba5edf928b3933e1f66b5400e9f7f"
+  },
+  {
+    "sha": "bee730cb06e936a837ca1c5df47bcf6d858f457e",
+    "message": "update solid ssr to type module",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-03-27T07:11:09+00:00",
+    "url": "https://github.com/solidjs/solid/commit/bee730cb06e936a837ca1c5df47bcf6d858f457e"
+  },
+  {
+    "sha": "a382c0c539c45124274dd092440242ecd1e8affe",
+    "message": "minify inline style/class",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-03-27T06:45:54+00:00",
+    "url": "https://github.com/solidjs/solid/commit/a382c0c539c45124274dd092440242ecd1e8affe"
+  },
+  {
+    "sha": "79bbff9f12a0e7a87952d5fbbd429da99cec7b0e",
+    "message": "Merge branch 'main' of github.com:solidjs/solid into next",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-03-27T06:36:53+00:00",
+    "url": "https://github.com/solidjs/solid/commit/79bbff9f12a0e7a87952d5fbbd429da99cec7b0e"
+  },
+  {
+    "sha": "4c78aef38429d8dfc963373701e73c1ccebe8166",
+    "message": "remove extraneous jsx file from git",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-03-27T03:24:18+00:00",
+    "url": "https://github.com/solidjs/solid/commit/4c78aef38429d8dfc963373701e73c1ccebe8166"
+  },
+  {
+    "sha": "ef37baf1b2c1a6c4c9d2e550433f0001d6335762",
+    "message": "v1.6.16",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-03-27T03:04:25+00:00",
+    "url": "https://github.com/solidjs/solid/commit/ef37baf1b2c1a6c4c9d2e550433f0001d6335762"
+  },
+  {
+    "sha": "d10da0168d776f61026fed474edcb1cac5c8ca8a",
+    "message": "Fix #1651 hydration markers introduced too early",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-03-27T03:00:59+00:00",
+    "url": "https://github.com/solidjs/solid/commit/d10da0168d776f61026fed474edcb1cac5c8ca8a"
+  },
+  {
+    "sha": "1d4d532f155a98c5edbf286b9c079b972e1852c1",
+    "message": "Fix infinite loop in Suspense error handling on the server (#1649)",
+    "author": "thetarnav",
+    "committer": "web-flow",
+    "date": "2023-03-26T03:15:34+00:00",
+    "url": "https://github.com/solidjs/solid/commit/1d4d532f155a98c5edbf286b9c079b972e1852c1"
+  },
+  {
+    "sha": "620c7636bd6441a77316b15eccd0de558932ed4d",
+    "message": "Switch test runner from Jest to Vitest (#1609)\n\n* Initial work to switch from Jest to Vitest\r\n\r\n* Fix for tsconfig.test.json to satisfy picocolors import\r\n\r\n* Enable Vitest globals and remove imports for Vitest\r\n\r\n* Undo formatting changes to files that didn't need touched\r\n\r\n* Fix issue with test-types task by including Vitest global types\r\n\r\n* Fix coverage tests by adding @vitest/coverage-istanbul\r\n\r\n* Add lcov recorder for test coverage\r\n\r\n* Remove Jest config\r\n\r\n* Add text reporter so CLI still reports coverage amounts\r\n\r\n* Move Vite config to Solid package\r\n\r\n* Split include into include/exclude paths\r\n\r\n* Switch to c8 instead of istanbul for coverage\r\n\r\n* Create twenty-jobs-study.md\r\n\r\n---------\r\n\r\nCo-authored-by: Ryan Carniato <ryansolid@gmail.com>",
+    "author": "niccholaspage",
+    "committer": "web-flow",
+    "date": "2023-03-26T03:11:11+00:00",
+    "url": "https://github.com/solidjs/solid/commit/620c7636bd6441a77316b15eccd0de558932ed4d"
+  },
+  {
+    "sha": "0dc8e36562bf62a3732553455f2f5c682b9636e3",
+    "message": "3rd times the charm lets throw",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-03-24T18:18:09+00:00",
+    "url": "https://github.com/solidjs/solid/commit/0dc8e36562bf62a3732553455f2f5c682b9636e3"
+  },
+  {
+    "sha": "b014de5b8fe0b5651a5e5870cfa77e975182463f",
+    "message": "v1.7.0-beta.4",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-03-23T07:00:15+00:00",
+    "url": "https://github.com/solidjs/solid/commit/b014de5b8fe0b5651a5e5870cfa77e975182463f"
+  },
+  {
+    "sha": "cb6a383d382fc42adb8f928baf3ffa7e1e551ea3",
+    "message": "ensure narrowed values are non-null",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-03-23T05:36:31+00:00",
+    "url": "https://github.com/solidjs/solid/commit/cb6a383d382fc42adb8f928baf3ffa7e1e551ea3"
+  },
+  {
+    "sha": "23c157ac6f0d0f512722370b8b5d20d490af5ce5",
+    "message": "fix backward compatibility of template, fix #1639 loading on iframe",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-03-22T08:39:02+00:00",
+    "url": "https://github.com/solidjs/solid/commit/23c157ac6f0d0f512722370b8b5d20d490af5ce5"
+  },
+  {
+    "sha": "3de9432c8d31e33e5936376e3f96d704d50a3a23",
+    "message": "Better Input Event Types, Template Pruning, Universal Renderer Fixes",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-03-22T06:56:40+00:00",
+    "url": "https://github.com/solidjs/solid/commit/3de9432c8d31e33e5936376e3f96d704d50a3a23"
+  },
+  {
+    "sha": "2cb6f3d625907d8708da3c7c624472d08758561e",
+    "message": "fix treeshaking in Rollup 3",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-03-21T22:01:56+00:00",
+    "url": "https://github.com/solidjs/solid/commit/2cb6f3d625907d8708da3c7c624472d08758561e"
+  },
+  {
+    "sha": "9ef7aacb8135687c3f38b15a8f4c67d7fcd1ff2d",
+    "message": "v1.7.0-beta.3",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-03-21T16:54:09+00:00",
+    "url": "https://github.com/solidjs/solid/commit/9ef7aacb8135687c3f38b15a8f4c67d7fcd1ff2d"
+  },
+  {
+    "sha": "41ca6522d70c1dd5d731dfced7b7f21f71b42d00",
+    "message": "fixes around templates and hydration",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-03-21T16:52:57+00:00",
+    "url": "https://github.com/solidjs/solid/commit/41ca6522d70c1dd5d731dfced7b7f21f71b42d00"
+  },
+  {
+    "sha": "db549aea5692c72fa9a533207de5c502b73ad867",
+    "message": "v1.7.0-beta.2",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-03-20T08:37:43+00:00",
+    "url": "https://github.com/solidjs/solid/commit/db549aea5692c72fa9a533207de5c502b73ad867"
+  },
+  {
+    "sha": "940e574553da1913fe384c11b5503442f6e857bd",
+    "message": "change to seroval serializer, better ssr fragment fixes",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-03-20T08:33:25+00:00",
+    "url": "https://github.com/solidjs/solid/commit/940e574553da1913fe384c11b5503442f6e857bd"
+  },
+  {
+    "sha": "7869e9a234eaf000408ea9bf3342811b41331b84",
+    "message": "fix solid element beta version",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-03-17T05:09:22+00:00",
+    "url": "https://github.com/solidjs/solid/commit/7869e9a234eaf000408ea9bf3342811b41331b84"
+  },
+  {
+    "sha": "69e0532fca12ad37c4786b9e9f147e6b8fa4f344",
+    "message": "v1.7.0-beta.1",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-03-17T05:03:57+00:00",
+    "url": "https://github.com/solidjs/solid/commit/69e0532fca12ad37c4786b9e9f147e6b8fa4f344"
+  },
+  {
+    "sha": "a13dae558cd70dbf062c411af472e537ce91c4ed",
+    "message": "update changesets",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-03-17T04:46:19+00:00",
+    "url": "https://github.com/solidjs/solid/commit/a13dae558cd70dbf062c411af472e537ce91c4ed"
+  },
+  {
+    "sha": "2b80f706eed568def080b5d7553b22372908cbab",
+    "message": "attr/prop in spreads, mimize dom compilation, fix #1601",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-03-17T04:40:51+00:00",
+    "url": "https://github.com/solidjs/solid/commit/2b80f706eed568def080b5d7553b22372908cbab"
+  },
+  {
+    "sha": "3190140a628eeb52de4fb3ba9d1281b824addd85",
+    "message": "Merge branch 'main' of github.com:solidjs/solid into next",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-03-16T21:13:06+00:00",
+    "url": "https://github.com/solidjs/solid/commit/3190140a628eeb52de4fb3ba9d1281b824addd85"
+  },
+  {
+    "sha": "220a28967dfd9a4cc92e2390f61a88ffbb84a080",
+    "message": "v1.6.15",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-03-16T21:08:25+00:00",
+    "url": "https://github.com/solidjs/solid/commit/220a28967dfd9a4cc92e2390f61a88ffbb84a080"
+  },
+  {
+    "sha": "da83ebdaa9e61f814602a130eac1bb5afc87cf3a",
+    "message": "defer ssr cleanup to next macrotask",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-03-16T21:05:17+00:00",
+    "url": "https://github.com/solidjs/solid/commit/da83ebdaa9e61f814602a130eac1bb5afc87cf3a"
+  },
+  {
+    "sha": "e8448ebdfa26f642bc37e0970d3e07f87a78514e",
+    "message": "fix #1624 early fallback removal, add missing svg pathLength type",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-03-16T03:07:57+00:00",
+    "url": "https://github.com/solidjs/solid/commit/e8448ebdfa26f642bc37e0970d3e07f87a78514e"
+  },
+  {
+    "sha": "5545d3ee826e5f3d8621a218a2669e861107079d",
+    "message": "Type narrowed flow on the server, add stale warning",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-03-15T19:07:41+00:00",
+    "url": "https://github.com/solidjs/solid/commit/5545d3ee826e5f3d8621a218a2669e861107079d"
+  },
+  {
+    "sha": "f3ad1b4f6ab2b786c45958010e68a1beb6aa3b26",
+    "message": "update changelog",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-03-14T18:28:05+00:00",
+    "url": "https://github.com/solidjs/solid/commit/f3ad1b4f6ab2b786c45958010e68a1beb6aa3b26"
+  },
+  {
+    "sha": "98290058df80c7632405c0e3ec00ecc5e9d32f62",
+    "message": "draft changelog for release",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-03-14T05:23:15+00:00",
+    "url": "https://github.com/solidjs/solid/commit/98290058df80c7632405c0e3ec00ecc5e9d32f62"
+  },
+  {
+    "sha": "74f00e15c440b2196c1bfd972a813cffaf690924",
+    "message": "Support prop/attr directives in spreads, apply prop aliases only to speficic elements",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-03-12T06:48:45+00:00",
+    "url": "https://github.com/solidjs/solid/commit/74f00e15c440b2196c1bfd972a813cffaf690924"
+  },
+  {
+    "sha": "67b68d22d5782b4742bf112e238ccb31e681712c",
+    "message": "Merge branch 'main' of github.com:solidjs/solid into next",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-03-12T06:19:44+00:00",
+    "url": "https://github.com/solidjs/solid/commit/67b68d22d5782b4742bf112e238ccb31e681712c"
+  },
+  {
+    "sha": "77373cc455a7c6dc8275297a08256afa5594a344",
+    "message": "v1.6.14",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-03-11T22:57:13+00:00",
+    "url": "https://github.com/solidjs/solid/commit/77373cc455a7c6dc8275297a08256afa5594a344"
+  },
+  {
+    "sha": "6cceab2fd6b7a6ed5e7609ececabc94a214e9823",
+    "message": "fix #1613 broken renderToString",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-03-11T22:56:31+00:00",
+    "url": "https://github.com/solidjs/solid/commit/6cceab2fd6b7a6ed5e7609ececabc94a214e9823"
+  },
+  {
+    "sha": "7edcfe920e335346459b613d8a34aa84212dd5c8",
+    "message": "v1.6.13",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-03-09T09:25:40+00:00",
+    "url": "https://github.com/solidjs/solid/commit/7edcfe920e335346459b613d8a34aa84212dd5c8"
+  },
+  {
+    "sha": "60f8624db81e5491bdd3f4b69870899976212941",
+    "message": "fix #1596 ssr fragment text merge, fix #1599 ssr onCleanup",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-03-09T09:15:32+00:00",
+    "url": "https://github.com/solidjs/solid/commit/60f8624db81e5491bdd3f4b69870899976212941"
+  },
+  {
+    "sha": "af20f00b0058968c794971534496789ddd699a03",
+    "message": "fix #1602 wrong resource state during SSR",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-03-08T20:41:48+00:00",
+    "url": "https://github.com/solidjs/solid/commit/af20f00b0058968c794971534496789ddd699a03"
+  },
+  {
+    "sha": "722830f91e15de932840ecbf089e3383ca337e3a",
+    "message": "v1.6.12",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-03-06T20:54:20+00:00",
+    "url": "https://github.com/solidjs/solid/commit/722830f91e15de932840ecbf089e3383ca337e3a"
+  },
+  {
+    "sha": "47d574a812c492efd0d3b59904f14b765560dd86",
+    "message": "fix #1588: dynamic mount elements in Portals without recreation",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-03-06T20:26:01+00:00",
+    "url": "https://github.com/solidjs/solid/commit/47d574a812c492efd0d3b59904f14b765560dd86"
+  },
+  {
+    "sha": "081ca06c734312ca51d6683f75e3cf1d5523a051",
+    "message": "fix #1553 html encoding for native strings on components",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-03-06T19:32:03+00:00",
+    "url": "https://github.com/solidjs/solid/commit/081ca06c734312ca51d6683f75e3cf1d5523a051"
+  },
+  {
+    "sha": "53db3f0facad88748900ca1acdabdeeb8675feeb",
+    "message": "fix fallback hydration",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-03-06T09:53:43+00:00",
+    "url": "https://github.com/solidjs/solid/commit/53db3f0facad88748900ca1acdabdeeb8675feeb"
+  },
+  {
+    "sha": "b8a3ff131e46bb57837062933dc0e1df63feb054",
+    "message": "fix #1586 error boundary called twice",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-03-06T09:04:11+00:00",
+    "url": "https://github.com/solidjs/solid/commit/b8a3ff131e46bb57837062933dc0e1df63feb054"
+  },
+  {
+    "sha": "4fdec4f9773741e1ea956619f291796a318c24f0",
+    "message": "fix #1564, fix #1567 template literal bugs",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-03-05T09:42:58+00:00",
+    "url": "https://github.com/solidjs/solid/commit/4fdec4f9773741e1ea956619f291796a318c24f0"
+  },
+  {
+    "sha": "6eb2bd9b1f638dcb6ec06227a78b9510e880c7f7",
+    "message": "Merge branch 'main' of github.com:solidjs/solid into next",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-02-24T10:07:45+00:00",
+    "url": "https://github.com/solidjs/solid/commit/6eb2bd9b1f638dcb6ec06227a78b9510e880c7f7"
+  },
+  {
+    "sha": "1aff80c6ddca421e5ef15e2d4079441ad16785c0",
+    "message": "fix #1573 top level reconcile not merging",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-02-24T08:02:04+00:00",
+    "url": "https://github.com/solidjs/solid/commit/1aff80c6ddca421e5ef15e2d4079441ad16785c0"
+  },
+  {
+    "sha": "61d1fe250c206e919636cc6ac172023a9d0bf23e",
+    "message": "Export `isDev` const from solid-js/web (#1577)",
+    "author": "thetarnav",
+    "committer": "web-flow",
+    "date": "2023-02-24T07:22:35+00:00",
+    "url": "https://github.com/solidjs/solid/commit/61d1fe250c206e919636cc6ac172023a9d0bf23e"
+  },
+  {
+    "sha": "8d0877e4a9589b065479784389ea2d163ec49ea1",
+    "message": "fix #1562 cleanup order",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-02-24T07:19:26+00:00",
+    "url": "https://github.com/solidjs/solid/commit/8d0877e4a9589b065479784389ea2d163ec49ea1"
+  },
+  {
+    "sha": "6b77d9ed6f3e8eabaa35d3aa83c05cae30ef6799",
+    "message": "Better types on function callback control flow",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-02-23T01:18:43+00:00",
+    "url": "https://github.com/solidjs/solid/commit/6b77d9ed6f3e8eabaa35d3aa83c05cae30ef6799"
+  },
+  {
+    "sha": "2c0046920c6f4713195bd9ad85cc8ae57466396c",
+    "message": "Merge branch 'main' of github.com:solidjs/solid into next",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-02-23T00:49:44+00:00",
+    "url": "https://github.com/solidjs/solid/commit/2c0046920c6f4713195bd9ad85cc8ae57466396c"
+  },
+  {
+    "sha": "31c455b3d5c5d98f240b984af67fe5d33305c468",
+    "message": "update license dates",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-02-23T00:46:36+00:00",
+    "url": "https://github.com/solidjs/solid/commit/31c455b3d5c5d98f240b984af67fe5d33305c468"
+  },
+  {
+    "sha": "e2888c77859e97a130adbb6a7d8b8ffd99bb34e6",
+    "message": "Fix `isServer` const type (#1571)",
+    "author": "thetarnav",
+    "committer": "web-flow",
+    "date": "2023-02-22T22:19:21+00:00",
+    "url": "https://github.com/solidjs/solid/commit/e2888c77859e97a130adbb6a7d8b8ffd99bb34e6"
+  },
+  {
+    "sha": "608b3c3a1675b4e655b83bc87e36c4f1063055cd",
+    "message": "Add catchError/deprecate onError",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-02-22T20:10:57+00:00",
+    "url": "https://github.com/solidjs/solid/commit/608b3c3a1675b4e655b83bc87e36c4f1063055cd"
+  },
+  {
+    "sha": "676ed331ff8c7857a663370098108c91510872fe",
+    "message": "docs: fix typos (#1569)\n\n* docs: fix typos\r\n\r\n* add changeset\r\n\r\n---------\r\n\r\nCo-authored-by: Ryan Carniato <ryansolid@gmail.com>",
+    "author": "Lioness100",
+    "committer": "web-flow",
+    "date": "2023-02-21T06:12:54+00:00",
+    "url": "https://github.com/solidjs/solid/commit/676ed331ff8c7857a663370098108c91510872fe"
+  },
+  {
+    "sha": "24469762ec6fac5b437ae7d63d32fe5798d8e80d",
+    "message": "DEV: Add component function to component owner (#1563)\n\n* Add component funciton to dev component\r\n\r\n* Create nice-dogs-draw.md",
+    "author": "thetarnav",
+    "committer": "web-flow",
+    "date": "2023-02-20T06:31:42+00:00",
+    "url": "https://github.com/solidjs/solid/commit/24469762ec6fac5b437ae7d63d32fe5798d8e80d"
+  },
+  {
+    "sha": "04aaaf5c44e462809b44bbea8c0518cd9e68dfa6",
+    "message": "v1.7.0-beta.0",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-02-17T01:08:24+00:00",
+    "url": "https://github.com/solidjs/solid/commit/04aaaf5c44e462809b44bbea8c0518cd9e68dfa6"
+  },
+  {
+    "sha": "503b63281e02047414778838fdca41380066aeb9",
+    "message": "Add type narrowing non-keyed control flow",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-02-16T23:56:37+00:00",
+    "url": "https://github.com/solidjs/solid/commit/503b63281e02047414778838fdca41380066aeb9"
+  },
+  {
+    "sha": "6a4fe46cba8f89bc04d5aea3985f03fdb5c4571a",
+    "message": "fix #1553 improper html entity encoding in literal expressions",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-02-16T06:10:38+00:00",
+    "url": "https://github.com/solidjs/solid/commit/6a4fe46cba8f89bc04d5aea3985f03fdb5c4571a"
+  },
+  {
+    "sha": "f7dc355fd52bb519f7d870b1f2ffefb318faf261",
+    "message": "Remove FunctionElement from JSX.Element types",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-02-15T23:16:43+00:00",
+    "url": "https://github.com/solidjs/solid/commit/f7dc355fd52bb519f7d870b1f2ffefb318faf261"
+  },
+  {
+    "sha": "9e26ade839e2b451ccd9cc121cc3606833622752",
+    "message": "fix dev tests",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-02-14T10:33:11+00:00",
+    "url": "https://github.com/solidjs/solid/commit/9e26ade839e2b451ccd9cc121cc3606833622752"
+  },
+  {
+    "sha": "86c322799d951b8e17ae470a62a5194742abab2c",
+    "message": "better casting behavior",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-02-14T10:17:15+00:00",
+    "url": "https://github.com/solidjs/solid/commit/86c322799d951b8e17ae470a62a5194742abab2c"
+  },
+  {
+    "sha": "daccdb1cbd3839689f59073848fe8a0686de0c86",
+    "message": "Cast string into error while handling errors (#1530)\n\n* Fix castError\r\n\r\n* Strongly type onError\r\n\r\n---------\r\n\r\nCo-authored-by: Ryan Carniato <ryansolid@gmail.com>",
+    "author": "Exelord",
+    "committer": "ryansolid",
+    "date": "2023-02-14T10:00:45+00:00",
+    "url": "https://github.com/solidjs/solid/commit/daccdb1cbd3839689f59073848fe8a0686de0c86"
+  },
+  {
+    "sha": "4929530b3f8a284dcbf19ec703616d4a9b0a3db3",
+    "message": "Remove name generation of owners and signals (#1460)\n\n* Remove name generation of owners and signals\r\n\r\n* Rename SignalMapValue to SourceMapValue\r\n\r\n* add changeset\r\n\r\n---------\r\n\r\nCo-authored-by: Ryan Carniato <ryansolid@gmail.com>",
+    "author": "thetarnav",
+    "committer": "ryansolid",
+    "date": "2023-02-14T09:53:52+00:00",
+    "url": "https://github.com/solidjs/solid/commit/4929530b3f8a284dcbf19ec703616d4a9b0a3db3"
+  },
+  {
+    "sha": "71c40af637254567c651ef6b6685b3b1c5854a7e",
+    "message": "DEV: Minor additions and change the API of dev hooks (#1458)\n\n* Organize exports, export not exported types from signal.ts\r\n\r\nExported types: `AccessorArray`, `EffectFunction`, `MemoOptions`, `NoInfer`, `OnEffectFunction`\r\n\r\n* Format and minor cleanup\r\n\r\nabstract `ComputationState` type, inline `get` of defined property\r\n\r\n* Rework dev hooks, add `debugValue` utility\r\n\r\n* Correct the type of `DevComponent` interface\r\n\r\nassuming the return value of `JSX.Element` is wrong,\r\nas this only applies if the component get's rendered\r\n\r\n* Correct type of `SignalState`\r\n\r\n* Add graph owner to sourceMap values\r\n\r\n* Reorder store imports\r\n\r\n* Reorder imports\r\n\r\n* Remove `afterWriteSignal` hook\r\n\r\n* add changeset\r\n\r\n---------\r\n\r\nCo-authored-by: Ryan Carniato <ryansolid@gmail.com>",
+    "author": "thetarnav",
+    "committer": "ryansolid",
+    "date": "2023-02-14T09:02:42+00:00",
+    "url": "https://github.com/solidjs/solid/commit/71c40af637254567c651ef6b6685b3b1c5854a7e"
+  },
+  {
+    "sha": "e245736fb0d55963b94f32bb657c0f617f56ead3",
+    "message": "fix: KeyOf<T> allowing number to index never (#1550)\n\nDo the `never` check before and not after the `readonly unknown[]` check.\r\nThis prevents `KeyOf<never>` from giving `number` (since `never` extends everything).\r\nThis correctly errors when the setStore overload with 7 parameters tries to set a readonly property.",
+    "author": "otonashixav",
+    "committer": "web-flow",
+    "date": "2023-02-14T10:40:49+00:00",
+    "url": "https://github.com/solidjs/solid/commit/e245736fb0d55963b94f32bb657c0f617f56ead3"
+  },
+  {
+    "sha": "50a955e4d2713754e56a019d4e0bac607342093c",
+    "message": "v1.6.11",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-02-14T01:05:24+00:00",
+    "url": "https://github.com/solidjs/solid/commit/50a955e4d2713754e56a019d4e0bac607342093c"
+  },
+  {
+    "sha": "12d458daaba6205ac40d776e1c3a6dc6ea2af29c",
+    "message": "fix #1547, missing SVGPattern type",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-02-14T00:42:49+00:00",
+    "url": "https://github.com/solidjs/solid/commit/12d458daaba6205ac40d776e1c3a6dc6ea2af29c"
+  },
+  {
+    "sha": "6fb3cd8dae309e4da69d880d8570a3bc29a41acc",
+    "message": "fix #1541: process errors at the end of synchronous execution",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-02-14T00:18:17+00:00",
+    "url": "https://github.com/solidjs/solid/commit/6fb3cd8dae309e4da69d880d8570a3bc29a41acc"
+  },
+  {
+    "sha": "c5b208cde665f817a25418aba19053852ee75c0e",
+    "message": "fix #1522, errors stop future effects from running",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-02-13T22:04:48+00:00",
+    "url": "https://github.com/solidjs/solid/commit/c5b208cde665f817a25418aba19053852ee75c0e"
+  },
+  {
+    "sha": "eb253cb130097a79e5556a111791756bdd54a2ee",
+    "message": "fix broken test",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-02-13T05:19:04+00:00",
+    "url": "https://github.com/solidjs/solid/commit/eb253cb130097a79e5556a111791756bdd54a2ee"
+  },
+  {
+    "sha": "4aaa94b2bbca1028758cf7a92959f26a4814d8ec",
+    "message": "Fix: swap KeyOf for MutableKeyOf in one of the SetStoreFunction overload (#1529)\n\n* Fix: swap KeyOf for MutableKeyOf in one of the SetStoreFunction overload\r\n\r\n* Edit store test -> Cannot update readonly keys <- for case setK6\r\n\r\n* add changeset\r\n\r\n---------\r\n\r\nCo-authored-by: Swann Legras <slegras@nukk.ai>\r\nCo-authored-by: Ryan Carniato <ryansolid@gmail.com>",
+    "author": "SarguelUnda",
+    "committer": "web-flow",
+    "date": "2023-02-13T04:58:09+00:00",
+    "url": "https://github.com/solidjs/solid/commit/4aaa94b2bbca1028758cf7a92959f26a4814d8ec"
+  },
+  {
+    "sha": "c46040d07e59a4da705d5a97631c421ab05cb971",
+    "message": "fix error logic",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-02-13T04:42:16+00:00",
+    "url": "https://github.com/solidjs/solid/commit/c46040d07e59a4da705d5a97631c421ab05cb971"
+  },
+  {
+    "sha": "91d518a3ae89602eef4522c5eb53852c780a553e",
+    "message": "fix: createResource should not ignores empty string throw (#1549)\n\n* fix: createResource should not ignores empty string throw\r\n\r\n* add changeset\r\n\r\n---------\r\n\r\nCo-authored-by: Ryan Carniato <ryansolid@gmail.com>",
+    "author": "LiQuidProQuo",
+    "committer": "web-flow",
+    "date": "2023-02-13T04:41:41+00:00",
+    "url": "https://github.com/solidjs/solid/commit/91d518a3ae89602eef4522c5eb53852c780a553e"
+  },
+  {
+    "sha": "f9b8fee04831dba0f5c2b119f491ccdf85dd5487",
+    "message": "Fix owner leak in server's createRoot (#1546)",
+    "author": "Exelord",
+    "committer": "web-flow",
+    "date": "2023-02-13T03:23:26+00:00",
+    "url": "https://github.com/solidjs/solid/commit/f9b8fee04831dba0f5c2b119f491ccdf85dd5487"
+  },
+  {
+    "sha": "bfbd0026e05761c02461ec923f017ff87390153e",
+    "message": "fix: set store not working when too deep (#1540)\n\nFixes https://playground.solidjs.com/anonymous/f595df62-5514-4986-b012-4894b8b02e92.",
+    "author": "otonashixav",
+    "committer": "web-flow",
+    "date": "2023-02-11T07:04:41+00:00",
+    "url": "https://github.com/solidjs/solid/commit/bfbd0026e05761c02461ec923f017ff87390153e"
+  },
+  {
+    "sha": "1ecdea4f0ff025324d28616d86b4fb5ea7918f4e",
+    "message": "chore: export package.json (#1538)\n\n* chore: export package.json\r\n\r\n* chore: ignore .idea\r\n\r\n* add changeset\r\n\r\n---------\r\n\r\nCo-authored-by: Ryan Carniato <ryansolid@gmail.com>",
+    "author": "BeADre",
+    "committer": "web-flow",
+    "date": "2023-02-10T07:11:47+00:00",
+    "url": "https://github.com/solidjs/solid/commit/1ecdea4f0ff025324d28616d86b4fb5ea7918f4e"
+  },
+  {
+    "sha": "c26f93346accc867920fd462c798a0f1b4e32e52",
+    "message": "Add fast track for `untrack` in case of `null` listener (#1534)\n\n* Add fast track for untrack in case of `null` listener\r\n\r\n* add changeset\r\n\r\n---------\r\n\r\nCo-authored-by: Ryan Carniato <ryansolid@gmail.com>",
+    "author": "Exelord",
+    "committer": "web-flow",
+    "date": "2023-02-07T19:54:06+00:00",
+    "url": "https://github.com/solidjs/solid/commit/c26f93346accc867920fd462c798a0f1b4e32e52"
+  },
+  {
+    "sha": "cf0b55d1d8e1999953290406decc84022133e6c2",
+    "message": "Fix typo in solid/h/README.md (#1533)\n\nassigment -> assignment",
+    "author": "eltociear",
+    "committer": "web-flow",
+    "date": "2023-02-07T19:52:02+00:00",
+    "url": "https://github.com/solidjs/solid/commit/cf0b55d1d8e1999953290406decc84022133e6c2"
+  },
+  {
+    "sha": "0dd76b2b97c57cab9aa5ee8d6b1bbb04d62d80b8",
+    "message": "feat: update typescript to v4.9.5 (#1528)",
+    "author": "Exelord",
+    "committer": "web-flow",
+    "date": "2023-02-06T18:53:09+00:00",
+    "url": "https://github.com/solidjs/solid/commit/0dd76b2b97c57cab9aa5ee8d6b1bbb04d62d80b8"
+  },
+  {
+    "sha": "deed4d6e272cb4d567d1c3b1e21f5f50b3f3740f",
+    "message": "Fix JSX runtime (#1519)\n\nThis practically fixes the JSX development runtime, which passes several\r\nother parameters, which currently results in Solid not rendering nodes.\r\n\r\nIt also fixes a case where a key parameter might be passed as `undefined`.\r\nThis does not happen normally when using a compiler that compiles JSX to\r\nfunction calls, because Solid as far as I understand does not support keys.\r\nHowever, as the key is defined in the API of `jsx`, I think it’s better to\r\ncut it off.",
+    "author": "wooorm",
+    "committer": "web-flow",
+    "date": "2023-02-05T03:59:15+00:00",
+    "url": "https://github.com/solidjs/solid/commit/deed4d6e272cb4d567d1c3b1e21f5f50b3f3740f"
+  },
+  {
+    "sha": "18e734df2f0111561dff74fcc4a8a9049a2bd681",
+    "message": "Support null for detachedOwner in createRoot (#1518)",
+    "author": "Exelord",
+    "committer": "web-flow",
+    "date": "2023-02-02T21:20:20+00:00",
+    "url": "https://github.com/solidjs/solid/commit/18e734df2f0111561dff74fcc4a8a9049a2bd681"
+  },
+  {
+    "sha": "755fc5bd9c9395cc64f0e4ca2244644151d99777",
+    "message": "v1.6.10",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-01-31T10:16:13+00:00",
+    "url": "https://github.com/solidjs/solid/commit/755fc5bd9c9395cc64f0e4ca2244644151d99777"
+  },
+  {
+    "sha": "7ab43a4dbbab09697233e4622dfa495afa743fe1",
+    "message": "fix #1492, fix #1495, fix #1498",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-01-31T10:09:52+00:00",
+    "url": "https://github.com/solidjs/solid/commit/7ab43a4dbbab09697233e4622dfa495afa743fe1"
+  },
+  {
+    "sha": "695d99b6fbc1f55c91aed0600b0c1f13e4ee426c",
+    "message": "Export `EffectOptions` and `OnOptions` from main module (#1506)\n\n* Export `EffectOptions` and `OnOptions` from main module\r\n\r\n* add changeset\r\n\r\n---------\r\n\r\nCo-authored-by: Ryan Carniato <ryansolid@gmail.com>",
+    "author": "thetarnav",
+    "committer": "web-flow",
+    "date": "2023-01-29T04:22:51+00:00",
+    "url": "https://github.com/solidjs/solid/commit/695d99b6fbc1f55c91aed0600b0c1f13e4ee426c"
+  },
+  {
+    "sha": "dd879da4adb8434d7cf4b202c4124a42ce52ce77",
+    "message": "fix #1493 export DynamicProps (#1504)\n\n* fix #1493 export DynamicProps\r\n\r\n* add changeset\r\n\r\n---------\r\n\r\nCo-authored-by: Ryan Carniato <ryansolid@gmail.com>",
+    "author": "codyebberson",
+    "committer": "web-flow",
+    "date": "2023-01-29T04:22:35+00:00",
+    "url": "https://github.com/solidjs/solid/commit/dd879da4adb8434d7cf4b202c4124a42ce52ce77"
+  },
+  {
+    "sha": "b7e51b72ee31f4b93fb339cf70c9dd53745835e5",
+    "message": "Update broken link for Tic Tac Toe (#1502)\n\nNothing fancy, I've just updated the link for the Tic Tac Toe demo. The css file had the wrong extention.",
+    "author": "remirobichet",
+    "committer": "web-flow",
+    "date": "2023-01-28T04:13:29+00:00",
+    "url": "https://github.com/solidjs/solid/commit/b7e51b72ee31f4b93fb339cf70c9dd53745835e5"
+  },
+  {
+    "sha": "d35a1ca9d8cc2e02fb68fe69ab3912bb95573fa4",
+    "message": "Fixed the return type of the `Symbol.observable` method in the generated `.d.ts` (#1499)\n\n* Fixed the return type of the `Symbol.observable` method in the generated `.d.ts`\r\n\r\n* add changeset",
+    "author": "Andarist",
+    "committer": "web-flow",
+    "date": "2023-01-25T23:56:34+00:00",
+    "url": "https://github.com/solidjs/solid/commit/d35a1ca9d8cc2e02fb68fe69ab3912bb95573fa4"
+  },
+  {
+    "sha": "d89e79118763e87a33eb75773fec67f13d6fb0eb",
+    "message": "Add generic to onCleanup (#1496)\n\n* Add generic to onCleanup\r\n\r\n* add changeset\r\n\r\nCo-authored-by: Ryan Carniato <ryansolid@gmail.com>",
+    "author": "thetarnav",
+    "committer": "web-flow",
+    "date": "2023-01-24T05:20:12+00:00",
+    "url": "https://github.com/solidjs/solid/commit/d89e79118763e87a33eb75773fec67f13d6fb0eb"
+  },
+  {
+    "sha": "1b32e633ab6fd1ff846bf2d13a5cf8cb3a44f9d1",
+    "message": "Fix broken comments description link to solid docs (#1490)\n\n* Fix broken comments description link to solid docs\r\n\r\n* add changeset\r\n\r\nCo-authored-by: Ryan Carniato <ryansolid@gmail.com>",
+    "author": "Arthie",
+    "committer": "web-flow",
+    "date": "2023-01-24T05:16:56+00:00",
+    "url": "https://github.com/solidjs/solid/commit/1b32e633ab6fd1ff846bf2d13a5cf8cb3a44f9d1"
+  },
+  {
+    "sha": "49793e9452ecd034d4d2ef5f95108f5d2ff4134a",
+    "message": "v1.6.9",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-01-13T06:17:44+00:00",
+    "url": "https://github.com/solidjs/solid/commit/49793e9452ecd034d4d2ef5f95108f5d2ff4134a"
+  },
+  {
+    "sha": "12629a3430f57b4015bd6af033ac2cf437c56dd9",
+    "message": "DEV: registerGraph `graph` property added to values (#1462)\n\n* Add `graph` property to source map value\r\n\r\n* add changeset\r\n\r\nCo-authored-by: Ryan Carniato <ryansolid@gmail.com>",
+    "author": "thetarnav",
+    "committer": "web-flow",
+    "date": "2023-01-13T06:07:28+00:00",
+    "url": "https://github.com/solidjs/solid/commit/12629a3430f57b4015bd6af033ac2cf437c56dd9"
+  },
+  {
+    "sha": "0ad98597860e187835854550228d7f5eeb197198",
+    "message": "fix #1478 error infinite loop",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-01-13T06:02:13+00:00",
+    "url": "https://github.com/solidjs/solid/commit/0ad98597860e187835854550228d7f5eeb197198"
+  },
+  {
+    "sha": "a572c12c29c91e587f08a11b7768caee107560de",
+    "message": "streaming without a wrapper, compile time JSX validation",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-01-11T23:21:45+00:00",
+    "url": "https://github.com/solidjs/solid/commit/a572c12c29c91e587f08a11b7768caee107560de"
+  },
+  {
+    "sha": "19e63798990be0f40b27a5ddd58fe3af837d818a",
+    "message": "v1.6.8",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-01-05T10:43:45+00:00",
+    "url": "https://github.com/solidjs/solid/commit/19e63798990be0f40b27a5ddd58fe3af837d818a"
+  },
+  {
+    "sha": "6db2d89278ef49618269c16c2a0c61bf61eb187a",
+    "message": "Fix #1461 - streaming broken due to reusing same resources for lazy dedupe",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-01-05T07:01:41+00:00",
+    "url": "https://github.com/solidjs/solid/commit/6db2d89278ef49618269c16c2a0c61bf61eb187a"
+  },
+  {
+    "sha": "54d889f1fb54d0fdb227b4ff138d2be8e8c32fa9",
+    "message": "v.1.6.7",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-01-04T09:58:49+00:00",
+    "url": "https://github.com/solidjs/solid/commit/54d889f1fb54d0fdb227b4ff138d2be8e8c32fa9"
+  },
+  {
+    "sha": "89baf1206a1df27ab5a666b6c31729fd1505e341",
+    "message": "fix ssr booleans, improve ssr performance",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-01-04T09:10:34+00:00",
+    "url": "https://github.com/solidjs/solid/commit/89baf1206a1df27ab5a666b6c31729fd1505e341"
+  },
+  {
+    "sha": "7078f5505f4e724501aad3581467da79f530a364",
+    "message": "Fix `For` and `Index` type definition (fixes #1453) (#1454)",
+    "author": "thetarnav",
+    "committer": "web-flow",
+    "date": "2023-01-04T09:06:01+00:00",
+    "url": "https://github.com/solidjs/solid/commit/7078f5505f4e724501aad3581467da79f530a364"
+  },
+  {
+    "sha": "c8edacde315080b4c1b6e5a47e3adc43312113ae",
+    "message": "Fix lazy defined in components during SSR",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-01-04T00:44:28+00:00",
+    "url": "https://github.com/solidjs/solid/commit/c8edacde315080b4c1b6e5a47e3adc43312113ae"
+  },
+  {
+    "sha": "1384496c3c1c12a67ab99fada871698e27d65fbe",
+    "message": "Fix unowned roots having owner in dev (#1456)\n\n* Fix unowned roots having owner in dev\r\n\r\n* add changeset\r\n\r\nCo-authored-by: Ryan Carniato <ryansolid@gmail.com>",
+    "author": "thetarnav",
+    "committer": "web-flow",
+    "date": "2023-01-03T07:51:55+00:00",
+    "url": "https://github.com/solidjs/solid/commit/1384496c3c1c12a67ab99fada871698e27d65fbe"
+  },
+  {
+    "sha": "c4ac14cc7bcf00fce2a0d836d8a17c3df295d2ea",
+    "message": "Format/Cleanup (#1455)\n\n* Organize exports, export not exported types from signal.ts\r\n\r\nExported types: `AccessorArray`, `EffectFunction`, `MemoOptions`, `NoInfer`, `OnEffectFunction`\r\n\r\n* Format and minor cleanup\r\n\r\nabstract `ComputationState` type, inline `get` of defined property\r\n\r\n* add changeset\r\n\r\nCo-authored-by: Ryan Carniato <ryansolid@gmail.com>",
+    "author": "thetarnav",
+    "committer": "web-flow",
+    "date": "2023-01-03T07:07:40+00:00",
+    "url": "https://github.com/solidjs/solid/commit/c4ac14cc7bcf00fce2a0d836d8a17c3df295d2ea"
+  },
+  {
+    "sha": "1dbd5a917af4e36a78e5837e4cf5b2848eea18f6",
+    "message": "stub out render and hydrate on server",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2023-01-02T05:05:40+00:00",
+    "url": "https://github.com/solidjs/solid/commit/1dbd5a917af4e36a78e5837e4cf5b2848eea18f6"
+  },
+  {
+    "sha": "54f3068dee208d6b37fa5f72a9571b5443a7b81b",
+    "message": "fix #1452 - runWithOwner own its errors",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-12-31T04:14:25+00:00",
+    "url": "https://github.com/solidjs/solid/commit/54f3068dee208d6b37fa5f72a9571b5443a7b81b"
+  },
+  {
+    "sha": "3fd936c91da41452dc86eb0ec1d255738d59305d",
+    "message": "Typescript: disallow setting readonly store props (#1444)\n\n* Typecheck setting readonly props\r\n\r\n* Run prettier for modified files\r\n\r\n* Move typechecking to store keys instead of setter\r\n\r\n* Run prettier for modified files",
+    "author": "JorrenH",
+    "committer": "web-flow",
+    "date": "2022-12-30T04:51:34+00:00",
+    "url": "https://github.com/solidjs/solid/commit/3fd936c91da41452dc86eb0ec1d255738d59305d"
+  },
+  {
+    "sha": "04fdd3088c978bfe6e6cb98e61473ce9543327de",
+    "message": "small tweaks to splitProps",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-12-28T07:42:34+00:00",
+    "url": "https://github.com/solidjs/solid/commit/04fdd3088c978bfe6e6cb98e61473ce9543327de"
+  },
+  {
+    "sha": "368e5088bdafc881a2970289a235d185d1f039fd",
+    "message": "make splitProps with dynamic source return proxies (#1447)\n\n* make splitProps with dynamic source return proxies\r\n\r\n* add changeset\r\n\r\nCo-authored-by: Ryan Carniato <ryansolid@gmail.com>",
+    "author": "orenelbaum",
+    "committer": "web-flow",
+    "date": "2022-12-28T07:01:18+00:00",
+    "url": "https://github.com/solidjs/solid/commit/368e5088bdafc881a2970289a235d185d1f039fd"
+  },
+  {
+    "sha": "bcfcb5c4ff3ccc50d25f939f46c38a786e57a313",
+    "message": "v1.6.6",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-12-21T00:25:06+00:00",
+    "url": "https://github.com/solidjs/solid/commit/bcfcb5c4ff3ccc50d25f939f46c38a786e57a313"
+  },
+  {
+    "sha": "2119211bc3d5397a45df8cf2e088d5a541957c4e",
+    "message": "fix #1423 - inlined arrow functions ssr, update rollup",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-12-21T00:02:28+00:00",
+    "url": "https://github.com/solidjs/solid/commit/2119211bc3d5397a45df8cf2e088d5a541957c4e"
+  },
+  {
+    "sha": "5a5a72dfd5b4b9d3d10da7745477988e19486045",
+    "message": "Fix #1436 incorrectly missing proxy detection",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-12-19T07:59:01+00:00",
+    "url": "https://github.com/solidjs/solid/commit/5a5a72dfd5b4b9d3d10da7745477988e19486045"
+  },
+  {
+    "sha": "a4ddfa7604ec25e7e0112389ca639532bea9f0b1",
+    "message": "update readme",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-12-18T06:51:51+00:00",
+    "url": "https://github.com/solidjs/solid/commit/a4ddfa7604ec25e7e0112389ca639532bea9f0b1"
+  },
+  {
+    "sha": "5eb575a057ed21d16e24c1aa99d3e10423f970ed",
+    "message": "fix: delete lazy contexts one by one as they are completed (#1430)\n\n* fix: delete lazy contexts one by one as they are completed\r\n\r\nWhen one lazy component is rendered multiple times in parallel, suspense will wait until every load is finished. The fixed bug was, that the first notifySuspense call cleared contexts of still ongoing loadings, which never got a chance to finish. This resulted in a renderToString timeout during the first server render.\r\n\r\n* Create thick-ways-hope.md\r\n\r\nCo-authored-by: Ryan Carniato <ryansolid@gmail.com>",
+    "author": "katywings",
+    "committer": "web-flow",
+    "date": "2022-12-17T08:09:56+00:00",
+    "url": "https://github.com/solidjs/solid/commit/5eb575a057ed21d16e24c1aa99d3e10423f970ed"
+  },
+  {
+    "sha": "a60385014660007ba2e76513f4643eb0a6bdd6bc",
+    "message": "Export SignalOptions (#1411)\n\n* Export SignalOptions\r\n\r\n* Create breezy-doors-leave.md\r\n\r\nCo-authored-by: Ryan Carniato <ryansolid@gmail.com>",
+    "author": "kcirtaptrick",
+    "committer": "web-flow",
+    "date": "2022-12-17T08:07:47+00:00",
+    "url": "https://github.com/solidjs/solid/commit/a60385014660007ba2e76513f4643eb0a6bdd6bc"
+  },
+  {
+    "sha": "d2cc538a23fb5302d0d3153732273972678de543",
+    "message": "v1.6.5",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-12-13T05:22:01+00:00",
+    "url": "https://github.com/solidjs/solid/commit/d2cc538a23fb5302d0d3153732273972678de543"
+  },
+  {
+    "sha": "50d1304d3908cc2dd9a77f376255dff523c3295c",
+    "message": "fix #1416 nulls in array reconcile",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-12-13T03:51:11+00:00",
+    "url": "https://github.com/solidjs/solid/commit/50d1304d3908cc2dd9a77f376255dff523c3295c"
+  },
+  {
+    "sha": "ee71b169e9e078b000bbcec169b1fa1a541a3fe4",
+    "message": "fix #1410 - node 14 compatibility",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-12-12T04:29:01+00:00",
+    "url": "https://github.com/solidjs/solid/commit/ee71b169e9e078b000bbcec169b1fa1a541a3fe4"
+  },
+  {
+    "sha": "0ecc8e8758a73881cf541ea0dd14be8f6b9847bb",
+    "message": "v1.6.4",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-12-09T10:03:17+00:00",
+    "url": "https://github.com/solidjs/solid/commit/0ecc8e8758a73881cf541ea0dd14be8f6b9847bb"
+  },
+  {
+    "sha": "a42a5f6e7150a981a979f84c2745a4a4ba03f6ec",
+    "message": "fix up memoizing merging functions",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-12-09T08:32:11+00:00",
+    "url": "https://github.com/solidjs/solid/commit/a42a5f6e7150a981a979f84c2745a4a4ba03f6ec"
+  },
+  {
+    "sha": "a3a69b124060ec406996ea1a98d8a19050254d1b",
+    "message": "mergeProps wrap functional sources in a memo. #1321 (#1326)\n\n* mergeProps wrap functional sources in a memo. #1321\r\n\r\n* mergeProps wrap functional sources in a memo. #1321",
+    "author": "LiQuidProQuo",
+    "committer": "web-flow",
+    "date": "2022-12-09T08:00:04+00:00",
+    "url": "https://github.com/solidjs/solid/commit/a3a69b124060ec406996ea1a98d8a19050254d1b"
+  },
+  {
+    "sha": "bd5b5dbdc4db35a71787570b93097035535dfe93",
+    "message": "fix mergeProps breaks with function source (#1403)",
+    "author": "orenelbaum",
+    "committer": "web-flow",
+    "date": "2022-12-08T16:47:58+00:00",
+    "url": "https://github.com/solidjs/solid/commit/bd5b5dbdc4db35a71787570b93097035535dfe93"
+  },
+  {
+    "sha": "753929e8b508c8f3d71b5f2f01f12c00f9330759",
+    "message": "fix: dont skip memo for cached lazy components (#1400)",
+    "author": "katywings",
+    "committer": "web-flow",
+    "date": "2022-12-07T23:48:52+00:00",
+    "url": "https://github.com/solidjs/solid/commit/753929e8b508c8f3d71b5f2f01f12c00f9330759"
+  },
+  {
+    "sha": "18f6afc7f2f8a1a8469c0d016b06142f19cce091",
+    "message": "v1.6.3",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-12-07T00:18:45+00:00",
+    "url": "https://github.com/solidjs/solid/commit/18f6afc7f2f8a1a8469c0d016b06142f19cce091"
+  },
+  {
+    "sha": "e95e95f9997b020bf6513efe37046b4783b828df",
+    "message": "add changelog",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-12-07T00:07:44+00:00",
+    "url": "https://github.com/solidjs/solid/commit/e95e95f9997b020bf6513efe37046b4783b828df"
+  },
+  {
+    "sha": "12c0dbbbf9f9fdf798c6682e57aee8ea763cf1ba",
+    "message": "fix portal event redirection",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-12-06T23:27:18+00:00",
+    "url": "https://github.com/solidjs/solid/commit/12c0dbbbf9f9fdf798c6682e57aee8ea763cf1ba"
+  },
+  {
+    "sha": "c874b32973d0134ccb1afaa6cb639e091463e67d",
+    "message": "fix #1383 server undefined, fix #1380 infinite forms",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-12-06T22:56:40+00:00",
+    "url": "https://github.com/solidjs/solid/commit/c874b32973d0134ccb1afaa6cb639e091463e67d"
+  },
+  {
+    "sha": "4dfc262aa865fe9501b371c27e00b7b3ea8b0d71",
+    "message": "update lock file",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-12-06T08:36:16+00:00",
+    "url": "https://github.com/solidjs/solid/commit/4dfc262aa865fe9501b371c27e00b7b3ea8b0d71"
+  },
+  {
+    "sha": "0ed97cfa7c4c5769da330b69145fba2df98147b6",
+    "message": "chore: add changesets for bump (#1358)",
+    "author": "sudongyuer",
+    "committer": "web-flow",
+    "date": "2022-12-05T22:46:14+00:00",
+    "url": "https://github.com/solidjs/solid/commit/0ed97cfa7c4c5769da330b69145fba2df98147b6"
+  },
+  {
+    "sha": "2f11ee10d6606f3b77622564e99e2bea3a4256a5",
+    "message": "feat: add jsx-dev-runtime (#1393)\n\n* feat: add jsx-dev-runtime\r\n\r\n* 🚃\r\n\r\n* 🚁",
+    "author": "manucorporat",
+    "committer": "web-flow",
+    "date": "2022-12-05T22:36:41+00:00",
+    "url": "https://github.com/solidjs/solid/commit/2f11ee10d6606f3b77622564e99e2bea3a4256a5"
+  },
+  {
+    "sha": "b0f2c85d32398fcb87d708631b234f2d2cb1d9d6",
+    "message": "Fill name option of some primitives in dev (#1370)\n\n* Fill name option of some primitives in dev\r\n\r\n* Add name options to array.ts",
+    "author": "thetarnav",
+    "committer": "web-flow",
+    "date": "2022-12-05T22:36:29+00:00",
+    "url": "https://github.com/solidjs/solid/commit/b0f2c85d32398fcb87d708631b234f2d2cb1d9d6"
+  },
+  {
+    "sha": "c993eb0c6fb7e39772759f1f7605fdb27dbf5863",
+    "message": "fix omission that breaks `onHydrate` on non-promises",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-11-24T04:02:09+00:00",
+    "url": "https://github.com/solidjs/solid/commit/c993eb0c6fb7e39772759f1f7605fdb27dbf5863"
+  },
+  {
+    "sha": "e6e1d26b408eb3626bbad4b4f2899b8b6d363d07",
+    "message": "Fixed typo in comments (#1356)",
+    "author": "fksk36",
+    "committer": "web-flow",
+    "date": "2022-11-13T07:22:08+00:00",
+    "url": "https://github.com/solidjs/solid/commit/e6e1d26b408eb3626bbad4b4f2899b8b6d363d07"
+  },
+  {
+    "sha": "1b616966f39f58db779c5cd23342c8d0a8dcaf96",
+    "message": "v1.6.2",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-11-11T09:38:51+00:00",
+    "url": "https://github.com/solidjs/solid/commit/1b616966f39f58db779c5cd23342c8d0a8dcaf96"
+  },
+  {
+    "sha": "890d3c109bb52cbea11a88a71b70696cd6ad2c03",
+    "message": "fix #1331 store \"in\" operator",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-11-11T09:34:10+00:00",
+    "url": "https://github.com/solidjs/solid/commit/890d3c109bb52cbea11a88a71b70696cd6ad2c03"
+  },
+  {
+    "sha": "40d6db6029efcb2e68d4df2b4cdf1b3644a771bb",
+    "message": "DEV: Add a way to observe stores (#1307)\n\n* dev: Add a way to observe stores, export DEV object\r\n\r\nAdds a dev-only ability to observe stores by adding a new `$ON_UPDATE` symbol.\r\nAdd off the dev APIs are bundled into DEV object, as in core module\r\nSome typings got impored too\r\nAdded a jsdoc comment to `unwrap` as well\r\n\r\n* Correct changed produce types\r\n\r\n* Change the OnStoreNodeUpdate arguments\r\n\r\n* Change to global listener for stoes, add test",
+    "author": "thetarnav",
+    "committer": "web-flow",
+    "date": "2022-11-11T08:40:11+00:00",
+    "url": "https://github.com/solidjs/solid/commit/40d6db6029efcb2e68d4df2b4cdf1b3644a771bb"
+  },
+  {
+    "sha": "5dac82efa39521fb938e22f91d52d7ff76057abd",
+    "message": "fix #1344 falsey spreads",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-11-11T06:44:54+00:00",
+    "url": "https://github.com/solidjs/solid/commit/5dac82efa39521fb938e22f91d52d7ff76057abd"
+  },
+  {
+    "sha": "e9b42507575c7bac883e640d8266a988fc9f44e1",
+    "message": "fix #1324, fix #1325, fix #1345 - compiler fixes and stop global leak",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-11-11T06:19:31+00:00",
+    "url": "https://github.com/solidjs/solid/commit/e9b42507575c7bac883e640d8266a988fc9f44e1"
+  },
+  {
+    "sha": "3c37e23613b4a32354b297102653d2a574ec38f3",
+    "message": "improve error handling in `untrack` (#1335)",
+    "author": "mdynnl",
+    "committer": "web-flow",
+    "date": "2022-11-05T03:33:52+00:00",
+    "url": "https://github.com/solidjs/solid/commit/3c37e23613b4a32354b297102653d2a574ec38f3"
+  },
+  {
+    "sha": "763adf442c898adc4e6d6ae4a94e840338f17e7c",
+    "message": "v1.6.1",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-10-30T07:06:25+00:00",
+    "url": "https://github.com/solidjs/solid/commit/763adf442c898adc4e6d6ae4a94e840338f17e7c"
+  },
+  {
+    "sha": "1be8c617d5c015e484e838e03fab1ea82e9d44ee",
+    "message": "fix #1301, fix #1316, weirdness around spreads",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-10-30T07:01:21+00:00",
+    "url": "https://github.com/solidjs/solid/commit/1be8c617d5c015e484e838e03fab1ea82e9d44ee"
+  },
+  {
+    "sha": "f6ac6800aaebe2d96bb676f6a7c277b5f5d3c441",
+    "message": "fix #1314 boolean spreads",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-10-30T05:06:36+00:00",
+    "url": "https://github.com/solidjs/solid/commit/f6ac6800aaebe2d96bb676f6a7c277b5f5d3c441"
+  },
+  {
+    "sha": "454ed51f139219630a80d60570ed455a9b0fdc41",
+    "message": "fix resource state (#1315)",
+    "author": "mdynnl",
+    "committer": "web-flow",
+    "date": "2022-10-29T03:37:20+00:00",
+    "url": "https://github.com/solidjs/solid/commit/454ed51f139219630a80d60570ed455a9b0fdc41"
+  },
+  {
+    "sha": "3e98356c21e6b470f362dfeed17451588304def8",
+    "message": "splitProps - make prop configurable by default (fix:#1301) (#1305)",
+    "author": "LiQuidProQuo",
+    "committer": "web-flow",
+    "date": "2022-10-28T17:57:02+00:00",
+    "url": "https://github.com/solidjs/solid/commit/3e98356c21e6b470f362dfeed17451588304def8"
+  },
+  {
+    "sha": "cafc51f6fc2e3ddf24b40cae00b77cf879051c9e",
+    "message": "v1.6.0",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-10-20T07:27:45+00:00",
+    "url": "https://github.com/solidjs/solid/commit/cafc51f6fc2e3ddf24b40cae00b77cf879051c9e"
+  },
+  {
+    "sha": "53a8111bdfcce82047b14d1b4c06e110e16b73d6",
+    "message": "update changelog",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-10-20T07:27:07+00:00",
+    "url": "https://github.com/solidjs/solid/commit/53a8111bdfcce82047b14d1b4c06e110e16b73d6"
+  },
+  {
+    "sha": "3051c7cef56fffae2ea826872f98e446b7a009d7",
+    "message": "chore: only allow pnpm (#1285)",
+    "author": "shengxinjing",
+    "committer": "web-flow",
+    "date": "2022-10-20T07:05:53+00:00",
+    "url": "https://github.com/solidjs/solid/commit/3051c7cef56fffae2ea826872f98e446b7a009d7"
+  },
+  {
+    "sha": "a1a192a12715a3c080d16c19e209fbaaad9c0156",
+    "message": "Solid v1.6 (#1286)\n\n* better spreads and better partial hydration\r\n\r\n* splitProps/mergeProps only use proxy if they have to.\r\n\r\n* fix  #1224 ssrStyle, fix 1265 insertBefore\r\n\r\n* v1.6.0-beta.0\r\n\r\n* Add options argument to `createContext` for naming (#1266)\r\n\r\n* fix mutable proxy descriptor\r\n\r\n* upgrade from writable\r\n\r\n* update changelog\r\n\r\n* v1.6.0-beta.1\r\n\r\n* fix messup\r\n\r\n* fix `exactOptionalPropertyTypes` with css modules, fix Hydration\r\n\r\n* v1.6.0-beta.3\r\n\r\n* <Portal/> make host property configurable on the container element. (#1284)\r\n\r\n* add hook for islands streaming, fix treeshaking\r\n\r\n* v1.6.0-beta.4\r\n\r\n* addEventListener to client mocks\r\n\r\n* update deps\r\n\r\nCo-authored-by: Damian Tarnawski <gthetarnav@gmail.com>\r\nCo-authored-by: LiQuidProQuo <105608035+LiQuidProQuo@users.noreply.github.com>",
+    "author": "ryansolid",
+    "committer": "web-flow",
+    "date": "2022-10-20T05:53:30+00:00",
+    "url": "https://github.com/solidjs/solid/commit/a1a192a12715a3c080d16c19e209fbaaad9c0156"
+  },
+  {
+    "sha": "e5a879caa2f92e6f9625db9d511fd4b1b3642501",
+    "message": "fix publish to wrong label",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-10-17T18:38:20+00:00",
+    "url": "https://github.com/solidjs/solid/commit/e5a879caa2f92e6f9625db9d511fd4b1b3642501"
+  },
+  {
+    "sha": "ef0c349fbe24d1082b0815db081c491f0960e80d",
+    "message": "v1.5.8",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-10-17T06:42:21+00:00",
+    "url": "https://github.com/solidjs/solid/commit/ef0c349fbe24d1082b0815db081c491f0960e80d"
+  },
+  {
+    "sha": "53ae6ffbb31637edd6d885a415e23d4fe957a6d1",
+    "message": "better transition fix",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-10-17T06:37:57+00:00",
+    "url": "https://github.com/solidjs/solid/commit/53ae6ffbb31637edd6d885a415e23d4fe957a6d1"
+  },
+  {
+    "sha": "e664c0f37a6afd33e19ae7fd27b5ea97b0b5c508",
+    "message": "fix transition resuming",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-10-04T06:59:29+00:00",
+    "url": "https://github.com/solidjs/solid/commit/e664c0f37a6afd33e19ae7fd27b5ea97b0b5c508"
+  },
+  {
+    "sha": "43e7a96e139231758c03b891b28eb922b275a5d9",
+    "message": "export Memo insterface from signal.ts (#1261)",
+    "author": "thetarnav",
+    "committer": "web-flow",
+    "date": "2022-10-03T04:39:04+00:00",
+    "url": "https://github.com/solidjs/solid/commit/43e7a96e139231758c03b891b28eb922b275a5d9"
+  },
+  {
+    "sha": "a3b81cf1e5f6c9164ec31c3d534c8273d1673d96",
+    "message": "v1.5.7",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-09-29T00:01:31+00:00",
+    "url": "https://github.com/solidjs/solid/commit/a3b81cf1e5f6c9164ec31c3d534c8273d1673d96"
+  },
+  {
+    "sha": "05a55650991c835bc04399f25db443789c4d7de0",
+    "message": "try raising worker condition priority, because browser first for workers?!",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-09-28T23:46:32+00:00",
+    "url": "https://github.com/solidjs/solid/commit/05a55650991c835bc04399f25db443789c4d7de0"
+  },
+  {
+    "sha": "50ae27107587935053863f2f5ccee7f4842921cb",
+    "message": "fix #1257: weird spread behavior",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-09-28T23:42:33+00:00",
+    "url": "https://github.com/solidjs/solid/commit/50ae27107587935053863f2f5ccee7f4842921cb"
+  },
+  {
+    "sha": "fb756286daf68c53f5bda5e8e1c5578c0f6050eb",
+    "message": "fix `Dynamic` type (#1248)\n\n* fix `Dynamic` type\r\n\r\n* inline type",
+    "author": "mdynnl",
+    "committer": "web-flow",
+    "date": "2022-09-28T23:32:14+00:00",
+    "url": "https://github.com/solidjs/solid/commit/fb756286daf68c53f5bda5e8e1c5578c0f6050eb"
+  },
+  {
+    "sha": "ea2c976add11b20798267c1fa218672189955ef6",
+    "message": "Handle early Transition cancellation",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-09-27T08:00:19+00:00",
+    "url": "https://github.com/solidjs/solid/commit/ea2c976add11b20798267c1fa218672189955ef6"
+  },
+  {
+    "sha": "cfc87a0429636584998e5825da3db67cb33203a0",
+    "message": "Streamline transition effect queuing, fix #1249",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-09-27T05:48:09+00:00",
+    "url": "https://github.com/solidjs/solid/commit/cfc87a0429636584998e5825da3db67cb33203a0"
+  },
+  {
+    "sha": "b7485d0f7defdaba9829e61fb68360513af17cc9",
+    "message": "add benchmark disclaimer",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-09-26T17:17:57+00:00",
+    "url": "https://github.com/solidjs/solid/commit/b7485d0f7defdaba9829e61fb68360513af17cc9"
+  },
+  {
+    "sha": "dcfd8ceeedb3e5d98e548a83cf2063c16b18926a",
+    "message": "reset bench file",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-09-22T22:33:57+00:00",
+    "url": "https://github.com/solidjs/solid/commit/dcfd8ceeedb3e5d98e548a83cf2063c16b18926a"
+  },
+  {
+    "sha": "5fa517489c1950efc6e27e08533cd4f5069f9576",
+    "message": "update benchmarks, add preact signal/usignal. More notes on results.",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-09-22T22:31:17+00:00",
+    "url": "https://github.com/solidjs/solid/commit/5fa517489c1950efc6e27e08533cd4f5069f9576"
+  },
+  {
+    "sha": "940780249be1e93edacdebb1be505a5ad0e10217",
+    "message": "v1.5.6",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-09-22T06:40:24+00:00",
+    "url": "https://github.com/solidjs/solid/commit/940780249be1e93edacdebb1be505a5ad0e10217"
+  },
+  {
+    "sha": "c52a3e316e69c4628d00a356f601a497adf6c827",
+    "message": "Add worker and deno export conditions",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-09-22T05:27:05+00:00",
+    "url": "https://github.com/solidjs/solid/commit/c52a3e316e69c4628d00a356f601a497adf6c827"
+  },
+  {
+    "sha": "92d00b0ca4d06ed58e580f500ae8af2c9a0a9140",
+    "message": "fix #1229, fix #1235, spread fixes",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-09-22T04:46:37+00:00",
+    "url": "https://github.com/solidjs/solid/commit/92d00b0ca4d06ed58e580f500ae8af2c9a0a9140"
+  },
+  {
+    "sha": "7d8c8bac85d041ca5f5ea016772feaffbbb95046",
+    "message": "v1.5.5",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-09-15T13:18:14+00:00",
+    "url": "https://github.com/solidjs/solid/commit/7d8c8bac85d041ca5f5ea016772feaffbbb95046"
+  },
+  {
+    "sha": "e97b64b4c91e2985e5a71ee94183776fb62c98be",
+    "message": "fix SSR spread on native element, client spread children/ref entanglement",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-09-15T13:17:29+00:00",
+    "url": "https://github.com/solidjs/solid/commit/e97b64b4c91e2985e5a71ee94183776fb62c98be"
+  },
+  {
+    "sha": "850b117a73fe8227c32f18674ea9193bbc99cf5c",
+    "message": "perf: change single quotes to double quotes (#1216)",
+    "author": "yzqzy",
+    "committer": "web-flow",
+    "date": "2022-09-09T17:28:01+00:00",
+    "url": "https://github.com/solidjs/solid/commit/850b117a73fe8227c32f18674ea9193bbc99cf5c"
+  },
+  {
+    "sha": "10c9d618a95eb4038e265e8ec9177c79845ce567",
+    "message": "fix: createResource null check failing on load (#1213)",
+    "author": "lxsmnsyc",
+    "committer": "web-flow",
+    "date": "2022-09-08T04:21:08+00:00",
+    "url": "https://github.com/solidjs/solid/commit/10c9d618a95eb4038e265e8ec9177c79845ce567"
+  },
+  {
+    "sha": "b8e8cef59ded854c5557c8551f2ef1539f037a72",
+    "message": "chore: add pnpm and prettier to gitpod.yml (#1205)",
+    "author": "thetarnav",
+    "committer": "web-flow",
+    "date": "2022-09-04T08:43:05+00:00",
+    "url": "https://github.com/solidjs/solid/commit/b8e8cef59ded854c5557c8551f2ef1539f037a72"
+  },
+  {
+    "sha": "e77293d08d59cfdef642e00370a62def93d1e4ec",
+    "message": "switch `npm` to `pnpm` in the PR template (#1203)",
+    "author": "thetarnav",
+    "committer": "web-flow",
+    "date": "2022-09-04T08:42:30+00:00",
+    "url": "https://github.com/solidjs/solid/commit/e77293d08d59cfdef642e00370a62def93d1e4ec"
+  },
+  {
+    "sha": "6a522afa6bc9e2513581211ad321a675e71eca94",
+    "message": "DEV: Assign components props to its owner node (#1204)\n\n* assign props to component owner node\r\n\r\n* improve DevComponent types",
+    "author": "thetarnav",
+    "committer": "web-flow",
+    "date": "2022-09-04T08:41:30+00:00",
+    "url": "https://github.com/solidjs/solid/commit/6a522afa6bc9e2513581211ad321a675e71eca94"
+  },
+  {
+    "sha": "e73aea06effdb82ec87c714a5092a273318e1f80",
+    "message": "v1.5.4",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-09-02T08:52:25+00:00",
+    "url": "https://github.com/solidjs/solid/commit/e73aea06effdb82ec87c714a5092a273318e1f80"
+  },
+  {
+    "sha": "4072cccd3b31e605d052fa21996cc8fef0ee382a",
+    "message": "stop top-level tracking in webcomponents",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-09-02T08:47:38+00:00",
+    "url": "https://github.com/solidjs/solid/commit/4072cccd3b31e605d052fa21996cc8fef0ee382a"
+  },
+  {
+    "sha": "0c48aaaab6e92c0dac63c494311e2593cd81596c",
+    "message": "client side api stubs",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-09-02T07:16:45+00:00",
+    "url": "https://github.com/solidjs/solid/commit/0c48aaaab6e92c0dac63c494311e2593cd81596c"
+  },
+  {
+    "sha": "08962063c4d7e3f6ccaf8d477a868636fcfa3730",
+    "message": "Fixed small typo in comment (#1198)",
+    "author": "ubaidisaev",
+    "committer": "web-flow",
+    "date": "2022-09-01T21:21:53+00:00",
+    "url": "https://github.com/solidjs/solid/commit/08962063c4d7e3f6ccaf8d477a868636fcfa3730"
+  },
+  {
+    "sha": "5764dc8b16883973658f79ec314a680409571418",
+    "message": "fix #1103 from signal can be undefined",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-09-01T08:31:41+00:00",
+    "url": "https://github.com/solidjs/solid/commit/5764dc8b16883973658f79ec314a680409571418"
+  },
+  {
+    "sha": "c1e2c57b92b4a79be641786cd1f95e6e28d689e2",
+    "message": "fix missing track export",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-09-01T05:17:04+00:00",
+    "url": "https://github.com/solidjs/solid/commit/c1e2c57b92b4a79be641786cd1f95e6e28d689e2"
+  },
+  {
+    "sha": "258a2b89b7b73dcf7bda8115d09d8d83642cf873",
+    "message": "v1.5.3",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-08-31T09:47:17+00:00",
+    "url": "https://github.com/solidjs/solid/commit/258a2b89b7b73dcf7bda8115d09d8d83642cf873"
+  },
+  {
+    "sha": "aa67bef94d98954e63ffa52e7dfecb458577a558",
+    "message": "fix cloudflare with lazy preload",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-08-31T09:46:40+00:00",
+    "url": "https://github.com/solidjs/solid/commit/aa67bef94d98954e63ffa52e7dfecb458577a558"
+  },
+  {
+    "sha": "eb63706ab4fa566478486b2b3b47ec6d39e0d4bc",
+    "message": "update css types, fix unsetting context",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-08-31T00:06:46+00:00",
+    "url": "https://github.com/solidjs/solid/commit/eb63706ab4fa566478486b2b3b47ec6d39e0d4bc"
+  },
+  {
+    "sha": "279ac0a174165bbfe07e72184e60d1261279f5e2",
+    "message": "v1.5.2",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-08-29T20:54:21+00:00",
+    "url": "https://github.com/solidjs/solid/commit/279ac0a174165bbfe07e72184e60d1261279f5e2"
+  },
+  {
+    "sha": "641cfa69abad4d442fa2c46c9c23dab2d3ec9499",
+    "message": "fix #1185 parcel and non-esm sub-bundling",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-08-29T20:48:24+00:00",
+    "url": "https://github.com/solidjs/solid/commit/641cfa69abad4d442fa2c46c9c23dab2d3ec9499"
+  },
+  {
+    "sha": "e8abdb6cbf6e05061ac94cf26bd6741deafad307",
+    "message": "tweak types",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-08-29T20:20:07+00:00",
+    "url": "https://github.com/solidjs/solid/commit/e8abdb6cbf6e05061ac94cf26bd6741deafad307"
+  },
+  {
+    "sha": "065e37c6275b7ee3bb443b8441576922f3b17298",
+    "message": "fix: `mutate` callback of createResource with initialValue has undefined | T  previous value (#1182)",
+    "author": "riccardoperra",
+    "committer": "web-flow",
+    "date": "2022-08-29T20:17:14+00:00",
+    "url": "https://github.com/solidjs/solid/commit/065e37c6275b7ee3bb443b8441576922f3b17298"
+  },
+  {
+    "sha": "3c7185abceecb75af45a9a074c373390b2fc2941",
+    "message": "fix #1186, fix #1188, fix#1189, fix #1190, fix #1193",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-08-29T20:16:02+00:00",
+    "url": "https://github.com/solidjs/solid/commit/3c7185abceecb75af45a9a074c373390b2fc2941"
+  },
+  {
+    "sha": "c6fb4b754410e5b364ab49f71acea384d0621257",
+    "message": "perf: with createMemo typings (#1192)\n\nCo-authored-by: linhao <linhao1@duiba.com.cn>",
+    "author": "Highnesslin",
+    "committer": "web-flow",
+    "date": "2022-08-29T07:57:06+00:00",
+    "url": "https://github.com/solidjs/solid/commit/c6fb4b754410e5b364ab49f71acea384d0621257"
+  },
+  {
+    "sha": "b579e9d45db458838cc4994d068dc606c4767166",
+    "message": "Fix a typo in the benchmarks (#1183)",
+    "author": null,
+    "committer": "web-flow",
+    "date": "2022-08-27T05:20:07+00:00",
+    "url": "https://github.com/solidjs/solid/commit/b579e9d45db458838cc4994d068dc606c4767166"
+  },
+  {
+    "sha": "eed39f1e140671ae83ecf60edb1cd030ddfd6aac",
+    "message": "v1.5.1",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-08-26T09:18:38+00:00",
+    "url": "https://github.com/solidjs/solid/commit/eed39f1e140671ae83ecf60edb1cd030ddfd6aac"
+  },
+  {
+    "sha": "6206265188a91e4320a4fa2f61fe13e9e778e5e1",
+    "message": "remove unnecessary queue execution",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-08-26T09:13:51+00:00",
+    "url": "https://github.com/solidjs/solid/commit/6206265188a91e4320a4fa2f61fe13e9e778e5e1"
+  },
+  {
+    "sha": "052a92a121a3f0551439ea36b653232aedf8af53",
+    "message": "bump for release",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-08-26T03:23:11+00:00",
+    "url": "https://github.com/solidjs/solid/commit/052a92a121a3f0551439ea36b653232aedf8af53"
+  },
+  {
+    "sha": "a209b35b878b0522b007db30b56ebffc4dcac312",
+    "message": "Solid 1.5 (#1176)\n\n* new batching, fix #1001, fix #1062\r\n\r\n* fix #1019, resource state\r\n\r\n* pluggable storage on resource\r\n\r\n* Fix createMutable to handle reactivity in case element is undefined\r\n\r\n* Added tests\r\n\r\n* better fixes, ssr spread improvements\r\n\r\n* Add `has` trap for accurate `in` with stores and mutables (#1109)\r\n\r\n* Add `has` trap for accurate `in` with stores and mutables\r\n\r\nFixes #1107\r\n\r\n* Fix ?. typo\r\n\r\n* Remove optional chaining ?.\r\n\r\n* fix(types): fix mergeProps type when spreading array as params (#1028)\r\n\r\nThis fixes the return type of mergeProps when an array is spread as params: `mergeProps(...propsArray)`, `mergeProps(...propsArray, props)`, and `mergeProps(props1, ...propsArray, props2)`. Previously these calls would ignore the type of the array being spread and all props after the spread e.g.:\r\n\r\n```ts\r\nconst merged = mergeProps({ a: 1 }, ...[{ b: 2 }], { c: 3 }); // { a: 1 }\r\n```\r\n\r\n- Allow mergeProps to be called with all manner of spread params and return the correct type.\r\n- As a consequence of the above, mergeProps' type allows calling it with no params.\r\n- Brought back `Simplify`, since it doesn't interfere with generics and improves readability of the result type.\r\n- Simplified and added comments for component.ts type tests.\r\n\r\nAdditionally:\r\n- Improved types when generic props are present.\r\n\r\nIssues:\r\n- This doesn't correctly type spreading multiple arrays however, since typescript doesn't allow two \"rest\" params: `someFn(...[1], ...[\"2\"], 3)` is inferred as `T = [...(string | number)[], number]` and not `T = [...number[], ...string[], number]`. In this case the union of types in the array is merged into a single type, which may not be entirely accurate.\r\n\r\n* Fix `Dynamic` types (#1116)\r\n\r\n* Fix `Dynamic` types\r\n\r\n* Fix `component` type\r\n\r\n* Fix `DynamicProps`, `ComponentProps`; Add `ValidComponent`\r\n\r\n* Fix `Dynamic` test for type fix\r\n\r\n* Fix `Dynamic` test to use `id` instead of `title` for DOM compatibility\r\n\r\n* Fix `component` to be required property\r\n\r\n* fix #1112 fix built in functions on proxy failing pass through\r\n\r\n* v1.5.0-beta.0\r\n\r\n* cleanups on the server\r\n\r\n* update and rework build system\r\n\r\n* tweak turbo commands\r\n\r\n* remove clean command\r\n\r\n* update ci\r\n\r\n* decrease dependency on symlink\r\n\r\n* update lockfile\r\n\r\n* more type issues\r\n\r\n* fix build\r\n\r\n* SSR performance improvement\r\n\r\n* fix bug with ssr resolve\r\n\r\n* bump\r\n\r\n* Add build instructions to CONTRIBUTING (#1136)\r\n\r\n* Add pnpm build instructions to CONTRIBUTING\r\n\r\n* Fix Turbo link\r\n\r\n* fix: add explicit extensions and exports fields\r\n\r\n* errors on server while not flushed, many bug fixes\r\n\r\n* feat(types): createResource improvements (#1130)\r\n\r\n* feat(types): createResource improvements\r\n\r\n- Add typable `refetching`/`refetch` with default type `unknown` for backwards compatibility.\r\n- Remove unneeded generics.\r\n- Refactor `createResource` parameters to reduce casting.\r\n- Remove unneeded instances of casting, non-null assertations and `any`.\r\n- Fix `onHydrated` type, removing `refetching`.\r\n- Add `InitializedResource` types for overloads which define `initialValue`.\r\n- Changed `Error` to return `never` instead of `undefined`, since reading resources in such a state throws, so the values will never be used.\r\n- Updated docs slightly.\r\n- Fixed a test slightly (type of an unused parameter from `string` to `unknown`).\r\n\r\nPotential Issues:\r\n- Adding the initialized types might slightly break userland functions. However adding them is necessary to differentiate `{ initialValue: undefined }` from omitting `initialValue`, and for cases where `T` includes `undefined` to be typed correctly.\r\n- `store` should not need to accept `undefined` if `initialValue` is provided, but in order to make passing a generic `createSignal`-typed function work without an error, `init` and the type of the signal returned must be the same.\r\n- In various places `undefined` can still appear if a resource errors and refetches. As such `mutate` and `store` also need to handle `undefined` correctly. This might break typing for existing `mutate` calls which are typed without `undefined`.\r\n\r\n* test(types): add tests for createResource types\r\n\r\n* refactor(types): fix and clean up createResource types\r\n\r\n- Add `NoInfer` for options so that only the fetcher is used to infer the type of the resource\r\n- Remove some unneeded casting\r\n\r\n* feat(types): export initialized resource types\r\n\r\nCo-authored-by: Ryan Carniato <ryansolid@gmail.com>\r\n\r\n* simplify batching, reduce createComputed, fix #1122 enable transitions.\r\n\r\n* bump\r\n\r\n* remove computed from SuspenseList\r\n\r\n* Remove computed from createProvider\r\n\r\n* Remove a console.log (#1146)\r\n\r\n* fixes to suspenselist\r\n\r\n* useInitialValue on resources\r\n\r\n* fix #1138 dialog type, fix #1147 untrack ref, fix #1151 untrack cleanup\r\n\r\n* keyed control flow updates\r\n\r\n* bump\r\n\r\n* improve createSelector perf\r\n\r\n* draft 1.5 changelog\r\n\r\n* fix falsy check\r\n\r\n* faster asset rendering\r\n\r\n* children.toArray\r\n\r\n* refactor(types): change `createStore` types for a clearer error message (#1157)\r\n\r\nSpecifically, this change targets these differences:\r\n\r\n- Initializing a store with a generic type which is not restricted to `object` now shows `Argument of type 'T' is not assignable to parameter of type 'object | undefined'. Type 'T' is not assignable to type 'object'` instead of `Argument of type '[T]' is not assignable to parameter of type '{} extends T ? [store?: T | undefined, options?: { name?: string | undefined; } | undefined] : [store: object & T, options?: { name?: string | undefined; } | undefined]'`.\r\n\r\n- Initializing a store with a non-generic, non-object type now shows that the expected parameter type is `object | undefined` instead of `never` (or `{} | undefiend` if trying to use `null`).\r\n\r\n* `resource.value` and small tweaks to resources\r\n\r\n* bump\r\n\r\n* experimenting with nodenext\r\n\r\n* fix\r\n\r\n* delete resource.value, defer to further deliberation\r\n\r\n* small naming tweaks\r\n\r\n* bump\r\n\r\n* update packages\r\n\r\n* bump\r\n\r\n* docs: add quotes to snippets (#1153)\r\n\r\n* better option naming for resource\r\n\r\n* add missing deps\r\n\r\n* Update Readme (#1137)\r\n\r\n* add missing type exports\r\n\r\n* bump\r\n\r\n* small updates\r\n\r\n* untrack JSON.stringify to avoid reactive side-effects on serialization. (#1177)\r\n\r\n* untrack JSON.stringify to avoid reactive side-effects on serialization.\r\n\r\n* untrack JSON.stringify to avoid reactive side-effects on serialization.\r\n\r\n* keep immdiately evaluated module code, below its indirect declared let dependencies.\r\n\r\nCo-authored-by: Ryan Carniato <ryansolid@gmail.com>\r\n\r\nCo-authored-by: Paolo Ricciuti <ricciutipaolo@gmail.com>\r\nCo-authored-by: Erik Demaine <edemaine@mit.edu>\r\nCo-authored-by: Xavier Loh <42372774+otonashixav@users.noreply.github.com>\r\nCo-authored-by: Alexis H. Munsayac <alexis.munsayac@gmail.com>\r\nCo-authored-by: modderme123 <modderme123@gmail.com>\r\nCo-authored-by: Kirill Mironov <k.mironov@tinkoff.ru>\r\nCo-authored-by: Milo <modderme123@users.noreply.github.com>\r\nCo-authored-by: Seanghay Yath <seanghay.dev@gmail.com>\r\nCo-authored-by: Mathieu Decaffmeyer <5883963+mathieuprog@users.noreply.github.com>\r\nCo-authored-by: LiQuidProQuo <105608035+LiQuidProQuo@users.noreply.github.com>",
+    "author": "ryansolid",
+    "committer": "web-flow",
+    "date": "2022-08-26T03:17:02+00:00",
+    "url": "https://github.com/solidjs/solid/commit/a209b35b878b0522b007db30b56ebffc4dcac312"
+  },
+  {
+    "sha": "12b969d36e3db7eb93c9449208ad926fcc9b833f",
+    "message": "Adding two additional sponsor slots to balance out the grid.",
+    "author": "davedbase",
+    "committer": "web-flow",
+    "date": "2022-08-03T14:41:18+00:00",
+    "url": "https://github.com/solidjs/solid/commit/12b969d36e3db7eb93c9449208ad926fcc9b833f"
+  },
+  {
+    "sha": "74c9871e623ddb0227964ab7d013b1bde6fdd2c6",
+    "message": "Add links to solid-docs-next in CONTRIBUTING.md",
+    "author": "Jutanium",
+    "committer": "web-flow",
+    "date": "2022-07-28T12:31:48+00:00",
+    "url": "https://github.com/solidjs/solid/commit/74c9871e623ddb0227964ab7d013b1bde6fdd2c6"
+  },
+  {
+    "sha": "e7f60ab9ac33e0666d966b4ba50371f2a683a574",
+    "message": "v1.4.8",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-07-24T03:52:44+00:00",
+    "url": "https://github.com/solidjs/solid/commit/e7f60ab9ac33e0666d966b4ba50371f2a683a574"
+  },
+  {
+    "sha": "fd6cdf1f8f9ea93868d978df646d7a3d8a8ec6ca",
+    "message": "fix multi-lines in tagged template literals",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-07-24T02:37:13+00:00",
+    "url": "https://github.com/solidjs/solid/commit/fd6cdf1f8f9ea93868d978df646d7a3d8a8ec6ca"
+  },
+  {
+    "sha": "f0f5623e4348ccf36520a5151ea1a0ab6fb03f1a",
+    "message": "fix: `observable()` typings (#1118)",
+    "author": "jorroll",
+    "committer": "web-flow",
+    "date": "2022-07-17T06:48:24+00:00",
+    "url": "https://github.com/solidjs/solid/commit/f0f5623e4348ccf36520a5151ea1a0ab6fb03f1a"
+  },
+  {
+    "sha": "ee3052327cdc82e34a12998a3fbdbec5ded1ddcc",
+    "message": "fix: server `lazy` shouldn't run import fn without Component (#1113)\n\n* fix: server `lazy` shouldn't run import fn without Component\r\n\r\n* change behaviour in dev only\r\n\r\n* fix types\r\n\r\n* fix types again",
+    "author": "nksaraf",
+    "committer": "web-flow",
+    "date": "2022-07-14T08:32:35+00:00",
+    "url": "https://github.com/solidjs/solid/commit/ee3052327cdc82e34a12998a3fbdbec5ded1ddcc"
+  },
+  {
+    "sha": "03444b05805a6952caca3292d40941397b52d304",
+    "message": "fix: handle `observable()` w/o getOwner (#1115)\n\nUpdates the observable() function to support usage outside a Solidjs context. Also updates ObservableObserver to make the \"next\" property in an observer object optional to align with RXJS.\r\nfixes #1110",
+    "author": "jorroll",
+    "committer": "web-flow",
+    "date": "2022-07-14T08:31:49+00:00",
+    "url": "https://github.com/solidjs/solid/commit/03444b05805a6952caca3292d40941397b52d304"
+  },
+  {
+    "sha": "cf51350b9eea4a27e3c3a8459caa6a75c36a4894",
+    "message": "Added growth team",
+    "author": "davedbase",
+    "committer": "web-flow",
+    "date": "2022-07-13T14:53:27+00:00",
+    "url": "https://github.com/solidjs/solid/commit/cf51350b9eea4a27e3c3a8459caa6a75c36a4894"
+  },
+  {
+    "sha": "b2873ffbbb73ef76214d32db86a8f676722fb1c2",
+    "message": "v1.4.7",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-07-07T19:35:47+00:00",
+    "url": "https://github.com/solidjs/solid/commit/b2873ffbbb73ef76214d32db86a8f676722fb1c2"
+  },
+  {
+    "sha": "93da6c91dd5375b39bc83692b715136b2ae2493c",
+    "message": "bump deps",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-07-07T16:55:12+00:00",
+    "url": "https://github.com/solidjs/solid/commit/93da6c91dd5375b39bc83692b715136b2ae2493c"
+  },
+  {
+    "sha": "e53fd154f97e3163a5cf53ab8cc424cb3e170a7d",
+    "message": "fix a bunch SSR race conditions",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-07-07T16:22:34+00:00",
+    "url": "https://github.com/solidjs/solid/commit/e53fd154f97e3163a5cf53ab8cc424cb3e170a7d"
+  },
+  {
+    "sha": "9dc1ba00f653c924cae926ef8a1f1c3da8f41bb5",
+    "message": "v1.4.6",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-07-03T07:11:56+00:00",
+    "url": "https://github.com/solidjs/solid/commit/9dc1ba00f653c924cae926ef8a1f1c3da8f41bb5"
+  },
+  {
+    "sha": "2414f8901192cc3f3396d47c5324746d5c157d22",
+    "message": "fix #1095 - error boundary effects not being queued.",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-07-03T06:16:19+00:00",
+    "url": "https://github.com/solidjs/solid/commit/2414f8901192cc3f3396d47c5324746d5c157d22"
+  },
+  {
+    "sha": "7c2957cddf9204b965903a2a2f9142a5163b5546",
+    "message": "fix #1083, fix #1085, fix #1091 - compilation fixes",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-07-03T05:01:33+00:00",
+    "url": "https://github.com/solidjs/solid/commit/7c2957cddf9204b965903a2a2f9142a5163b5546"
+  },
+  {
+    "sha": "238dad714e04809496aea6b5c67a5a03ebca9217",
+    "message": "Declare @babel/core as peer dependency of babel-preset-solid (#1098)",
+    "author": "sugar700",
+    "committer": "web-flow",
+    "date": "2022-07-03T00:00:40+00:00",
+    "url": "https://github.com/solidjs/solid/commit/238dad714e04809496aea6b5c67a5a03ebca9217"
+  },
+  {
+    "sha": "9e210d1206a3d09d0706741ad2bac2acb5c8750f",
+    "message": "Export `Owner` type (#1096)\n\nExport the `Owner` type so that people can consume the return type of `getOwner` and `runWithOwner` properly.",
+    "author": "nksaraf",
+    "committer": "web-flow",
+    "date": "2022-07-03T00:00:01+00:00",
+    "url": "https://github.com/solidjs/solid/commit/9e210d1206a3d09d0706741ad2bac2acb5c8750f"
+  },
+  {
+    "sha": "d3c1c83448919026f6e98c9cb483041de799659b",
+    "message": "Export ResourceOptions from solid (#1092)\n\n`ResourceReturn` is half-unusable without `ResourceOptions` as it is a required second argument of `ResourceReturn`.\r\n\r\nExport `ResourceOptions` so users don't have to redefine it in their code.",
+    "author": "rasendubi",
+    "committer": "web-flow",
+    "date": "2022-07-02T04:07:40+00:00",
+    "url": "https://github.com/solidjs/solid/commit/d3c1c83448919026f6e98c9cb483041de799659b"
+  },
+  {
+    "sha": "e4e02f74620bc3c3deedec7b809f5a93916b773e",
+    "message": "fix #1084 multi-trigger createMutable",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-06-29T06:54:48+00:00",
+    "url": "https://github.com/solidjs/solid/commit/e4e02f74620bc3c3deedec7b809f5a93916b773e"
+  },
+  {
+    "sha": "2c2252d6e4bd0d59f9164da32d6b6afc65dd4220",
+    "message": "v1.4.5",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-06-28T03:06:33+00:00",
+    "url": "https://github.com/solidjs/solid/commit/2c2252d6e4bd0d59f9164da32d6b6afc65dd4220"
+  },
+  {
+    "sha": "8676533ede71ebbac98181266ba23ecfb839ed4e",
+    "message": "fix #1082: not tracking registry changes",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-06-28T02:59:24+00:00",
+    "url": "https://github.com/solidjs/solid/commit/8676533ede71ebbac98181266ba23ecfb839ed4e"
+  },
+  {
+    "sha": "77f5bf900d4c7b0fb5ec8e2e7709a6037c1c6b8d",
+    "message": "fix #1080: nested root disposal during Transitions",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-06-27T02:40:36+00:00",
+    "url": "https://github.com/solidjs/solid/commit/77f5bf900d4c7b0fb5ec8e2e7709a6037c1c6b8d"
+  },
+  {
+    "sha": "06873b0576b97293cc6bef2cb99c5c26ff3207e2",
+    "message": "add `_$afterCreateRoot` hook to handle new roots in dev (#1067)\n\n* add `_$afterCreateRoot` to handle new roots in dev\r\n\r\n* add AfterCreateRoot Hook test",
+    "author": "thetarnav",
+    "committer": "web-flow",
+    "date": "2022-06-26T04:26:51+00:00",
+    "url": "https://github.com/solidjs/solid/commit/06873b0576b97293cc6bef2cb99c5c26ff3207e2"
+  },
+  {
+    "sha": "dbacad12a091316a330168cfebeb65cdbb2187ee",
+    "message": "fix #1066, #1079 - ssr fragment text, fix #1071 - error on nested fragments",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-06-26T04:12:23+00:00",
+    "url": "https://github.com/solidjs/solid/commit/dbacad12a091316a330168cfebeb65cdbb2187ee"
+  },
+  {
+    "sha": "5dc833a117053b86b8381ce103c75a97a2815fc8",
+    "message": "Fixes the value for 'sideEffects' must be a boolean or an array [package.json] error (#1081)",
+    "author": "DeusProx",
+    "committer": "web-flow",
+    "date": "2022-06-25T22:13:19+00:00",
+    "url": "https://github.com/solidjs/solid/commit/5dc833a117053b86b8381ce103c75a97a2815fc8"
+  },
+  {
+    "sha": "f4e4b95fe2c902647093ab5c6ace64b883acda71",
+    "message": "Document store/mutable batching in changelog (#1074)",
+    "author": "edemaine",
+    "committer": "web-flow",
+    "date": "2022-06-23T00:21:31+00:00",
+    "url": "https://github.com/solidjs/solid/commit/f4e4b95fe2c902647093ab5c6ace64b883acda71"
+  },
+  {
+    "sha": "30c5f6b2cf7eeaa4d0fa3aadfcae9ec16c97f41a",
+    "message": "Adds project/people links to CONTRIBUTING.md (#1068)\n\n* add links to community projects\r\n\r\n* add links to people in team-structure",
+    "author": "thetarnav",
+    "committer": "web-flow",
+    "date": "2022-06-22T03:56:57+00:00",
+    "url": "https://github.com/solidjs/solid/commit/30c5f6b2cf7eeaa4d0fa3aadfcae9ec16c97f41a"
+  },
+  {
+    "sha": "b328bed26d277d7172533d3fa91c27478170e7c5",
+    "message": "fix(types): fix allowed values for createStore's first parameter (#1053)\n\nBased on https://github.com/solidjs/solid/blob/5f929b06ac9bab68895b49bd5555aaff09a2b4f0/packages/solid/store/src/store.ts#L415 and https://github.com/solidjs/solid/blob/5f929b06ac9bab68895b49bd5555aaff09a2b4f0/packages/solid/store/src/store.ts#L417, `createStore` should actually be able to accept falsy and function values. As such:\r\n\r\n- `createStore<T>()` is allowed if all of T's top-level properties are optional. If the generic is not provided the store is typed as `{}`.\r\n- Removed a `TODO` in type tests that wanted functions to produce an error.",
+    "author": "otonashixav",
+    "committer": "web-flow",
+    "date": "2022-06-12T07:03:05+00:00",
+    "url": "https://github.com/solidjs/solid/commit/b328bed26d277d7172533d3fa91c27478170e7c5"
+  },
+  {
+    "sha": "2d5fb4924b45d48f59e84c5be1bacd808f35d758",
+    "message": "fix(types): Fix store types slightly (#1052)\n\n- Slightly improve interactions with generic types\r\n- Remove `void` as a possible return type for a store setter (not sure why it was there to begin with)\r\n\r\nChanges in where errors occur are marked with `// !!! changed`:\r\n\r\nOld: https://tsplay.dev/WPRZ5N\r\nNew: https://tsplay.dev/NlEvxm\r\n\r\n(Some `SetStoreFunction` overloads are commented out to improve loading times)\r\n\r\nFor reference here is why `void` should not be valid: https://playground.solidjs.com/?hash=-1986110315&version=1.4.1",
+    "author": "otonashixav",
+    "committer": "web-flow",
+    "date": "2022-06-12T06:57:13+00:00",
+    "url": "https://github.com/solidjs/solid/commit/2d5fb4924b45d48f59e84c5be1bacd808f35d758"
+  },
+  {
+    "sha": "9f1de6b3cea905aa0857789a0e4738cae73cb1b1",
+    "message": "v1.4.4",
+    "author": "ryansolid",
+    "committer": "ryansolid",
+    "date": "2022-06-10T06:52:29+00:00",
+    "url": "https://github.com/solidjs/solid/commit/9f1de6b3cea905aa0857789a0e4738cae73cb1b1"
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "full_name": "mlflow/mlflow",
+  "description": "The open source developer platform to build AI/LLM applications and models with confidence. Enhance your AI applications with end-to-end tracking, observability, and evaluations, all in one integrated platform.",
+  "language": "Python",
+  "created_at": "2018-06-05T16:05:58+00:00",
+  "updated_at": "2025-10-22T18:17:04+00:00",
+  "stargazers": 22606,
+  "forks": 4917,
+  "url": "https://github.com/mlflow/mlflow",
+  "organization": "mlflow"
+}

@@ -1,0 +1,4002 @@
+[
+  {
+    "sha": "89931f062b6cb723340f35ff43ab13768cb7d349",
+    "message": "clean pip3.8 in Dockerfile.develop.npu (#75893)\n\n* clean pip3.8 in Dockerfile.develop.npu\n\n* fix\n\n* fix",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-10-23T00:34:33+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/89931f062b6cb723340f35ff43ab13768cb7d349"
+  },
+  {
+    "sha": "2b9ba85d9c512c05e20b38ea822dc808e410609f",
+    "message": "[Compat] Try import `tvm_ffi` when enable torch proxy (#75991)",
+    "author": "SigureMo",
+    "committer": "web-flow",
+    "date": "2025-10-22T15:27:14+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/2b9ba85d9c512c05e20b38ea822dc808e410609f"
+  },
+  {
+    "sha": "1f842921520eef4d579d091eb87862d3829f1631",
+    "message": "add tensorrt 10 support int64 (#75951)\n\n* add tensorrt 10 support int64\n\n* fix",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-10-22T11:33:29+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/1f842921520eef4d579d091eb87862d3829f1631"
+  },
+  {
+    "sha": "a84cc0ebbcb0b08863a2619f7104ac4c29ffef5a",
+    "message": "[Bug Fix] add missing header include in ir_context.h (#75927)",
+    "author": "youge325",
+    "committer": "web-flow",
+    "date": "2025-10-22T09:54:22+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/a84cc0ebbcb0b08863a2619f7104ac4c29ffef5a"
+  },
+  {
+    "sha": "2bb10977606a7c79e65ff8b1c53d2d9f0a62b897",
+    "message": "【UnitTestFix No.3】fix test_conv3d_transpose_op.py (#75945)",
+    "author": "scyyh11",
+    "committer": "web-flow",
+    "date": "2025-10-22T09:48:42+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/2bb10977606a7c79e65ff8b1c53d2d9f0a62b897"
+  },
+  {
+    "sha": "d2f87b7a47597a73e7213a8faece41100d349405",
+    "message": "4th-batch-17-代码限制多设备场景(补充修复) (#75959)\n\n* 1012\n\n* 1012\n\n* 1020",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-10-22T09:44:51+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/d2f87b7a47597a73e7213a8faece41100d349405"
+  },
+  {
+    "sha": "5ec5c07b5167e521f30da63dd22202432e7e59ca",
+    "message": "4th-batch-19-代码调用错误 (#75759)\n\n* 1012\n\n* 1014\n\n* 1014\n\n* 1016\n\n* 1016\n\n* 1017\n\n* 1017\n\n* 1018\n\n* 1018",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-10-22T09:41:56+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/5ec5c07b5167e521f30da63dd22202432e7e59ca"
+  },
+  {
+    "sha": "3e31bf49e54240f5ed134a0e09faf4f9330a801b",
+    "message": "Revert test_activation_op.py to fix bug caused by commit deed9d360d (#75937)\n\n* Revert test_activation_op.py to fix bug caused by commit deed9d360d\n\n* fix: Update max_relative_error in TestSigmoid_Complex64 to improve gradient checking accuracy",
+    "author": "scyyh11",
+    "committer": "web-flow",
+    "date": "2025-10-22T09:38:13+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/3e31bf49e54240f5ed134a0e09faf4f9330a801b"
+  },
+  {
+    "sha": "05439b17dfe119ee375c9af136a2b2b984b66290",
+    "message": "4th-batch-68-代码梯度计算错误 (#75787)\n\n* 1013\n\n* 1015\n\n* 1015\n\n* 1015\n\n* 1015\n\n* 1015\n\n* 1016\n\n* 1016\n\n* 1017",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-10-22T09:37:48+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/05439b17dfe119ee375c9af136a2b2b984b66290"
+  },
+  {
+    "sha": "e1ffaed2bd6f29e67a77b7c753dd8f889d73d7e0",
+    "message": "[Bug Fix] Improve error handling and compatibility in TensorRT engine tests (#75948)\n\n- 在 test_tensorrt_engine_instruction.cc 里，原先直接用 TensorRT 的 `FullyConnected` 层，现在改成手工搭建 Shuffle → Constant → MatrixMultiply → ElementWise → Shuffle 的子网，等价地实现带 bias 的全连接。这样做主要是规避 TensorRT 里旧版 FC 层的限制，并能更清楚地控制动态形状和推理流程。\n- 每一步都补充了更具体的 `PADDLE_ENFORCE_NOT_NULL` 抛错信息，比如提示 reshape、常量层、矩阵乘、加法等各环节可能失败的原因，便于在引擎生成失败时快速定位问题。\n- 针对 TensorRT 8.6 之后 `ICudaEngine` API 的变化，新增了 `IS_TRT_VERSION_GE(8600)` 的分支，在新老版本之间分别检查 `getNbIOTensors()` 或 `getNbBindings()`，保证测试在不同 TensorRT 版本下都能正确校验。\n- 动态 shape 的测试把 Shuffle 失败时的报错信息改得更精准，明确指出是运行时 shape 绑定的问题。\n- 插件测试同样完善了插件创建、层加入失败时的提示，并加入了前述的 TensorRT 版本兼容检查，使调试自定义插件时的可诊断性更好。",
+    "author": "youge325",
+    "committer": "web-flow",
+    "date": "2025-10-22T09:18:25+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/e1ffaed2bd6f29e67a77b7c753dd8f889d73d7e0"
+  },
+  {
+    "sha": "31870e623fd5cb9f0a6718e1287741a068f275db",
+    "message": "revert_mkl_num_threads (#75985)",
+    "author": "zhengshengning",
+    "committer": "web-flow",
+    "date": "2025-10-22T09:01:51+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/31870e623fd5cb9f0a6718e1287741a068f275db"
+  },
+  {
+    "sha": "c7a658d4532637e6442a40c04448c50e505a5bc5",
+    "message": "[Bug Fix] Fix missing header include in activation_offloader.h (#75936)",
+    "author": "youge325",
+    "committer": "web-flow",
+    "date": "2025-10-22T08:06:45+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/c7a658d4532637e6442a40c04448c50e505a5bc5"
+  },
+  {
+    "sha": "e0069362f0e4d3a3c3e79aeea8ee3f901db95b76",
+    "message": "fix test_dynamic_engine (#75943)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-10-22T07:52:56+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/e0069362f0e4d3a3c3e79aeea8ee3f901db95b76"
+  },
+  {
+    "sha": "ab39b91189982a55ce9f31e11570540583e9d3be",
+    "message": "clean IS_TRT_VERSION_LT(8000) in tensorrt plugin (#75920)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-10-22T07:32:45+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/ab39b91189982a55ce9f31e11570540583e9d3be"
+  },
+  {
+    "sha": "4648625e4a48bb832a17b4335b39832daf451ba6",
+    "message": "clean get_cuda_version() < 11020 in test_variable_length_memory_efficient_attention.py (#75600)\n\n* clean get_cuda_version() < 11020 in test_variable_length_memory_efficient_attention.py\n\n* fix",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-10-22T07:32:28+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/4648625e4a48bb832a17b4335b39832daf451ba6"
+  },
+  {
+    "sha": "19e538800b3ff3ee88e5acbafb51538d9c41c400",
+    "message": "clean get_cuda_version() < 11020 - part (#75618)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-10-22T07:31:19+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/19e538800b3ff3ee88e5acbafb51538d9c41c400"
+  },
+  {
+    "sha": "c09079ff1f6d6c585e9ec2e4a1b78ed03e72f016",
+    "message": "clean get_cuda_version < 8100 (#75895)\n\n* clean get_cuda_version < 8100\n\n* fix",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-10-22T07:30:28+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/c09079ff1f6d6c585e9ec2e4a1b78ed03e72f016"
+  },
+  {
+    "sha": "5f1ea8a88ccef601d4a5f2ea8f369a8ddb726d21",
+    "message": "clean some IS_TRT_VERSION_LT(8000) (#75919)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-10-22T07:29:40+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/5f1ea8a88ccef601d4a5f2ea8f369a8ddb726d21"
+  },
+  {
+    "sha": "05af9c27c82f3e3bee962e93b73e74c5e6d2ec4e",
+    "message": "clean some IS_TRT_VERSION_GE(8000) (#75944)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-10-22T07:27:41+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/05af9c27c82f3e3bee962e93b73e74c5e6d2ec4e"
+  },
+  {
+    "sha": "7a31a7e721ad8b9d81498f287c0066ce15dde281",
+    "message": "clean some IS_TRT_VERSION_GE(5130) (#75946)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-10-22T07:26:46+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/7a31a7e721ad8b9d81498f287c0066ce15dde281"
+  },
+  {
+    "sha": "bd5058a61c00fbeed2baaffc042ac9f463f8e440",
+    "message": "fix _get_arch_info (#75921)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-10-22T07:23:16+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/bd5058a61c00fbeed2baaffc042ac9f463f8e440"
+  },
+  {
+    "sha": "c46e8c74573d36d6a9ac1c7875aed8843dd06230",
+    "message": "fix typo disable_loggling -> disable_logging (#75978)\n\n* fix typo disable_loggling -> disable_logging\n\n* fix\n\n* fix",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-10-22T07:01:25+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/c46e8c74573d36d6a9ac1c7875aed8843dd06230"
+  },
+  {
+    "sha": "d05a775aa8b4d3eda7dd68407b02a8f03daef49c",
+    "message": "fix shape=int for size_args_decorator (#75983)",
+    "author": "HydrogenSulfate",
+    "committer": "web-flow",
+    "date": "2025-10-22T03:34:33+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/d05a775aa8b4d3eda7dd68407b02a8f03daef49c"
+  },
+  {
+    "sha": "449eb7e6ac1e54bc721583610f7bbdef0c5e2ecf",
+    "message": "Support md5 checksum for API output tensor (#75835)\n\n* support md5 checksum\n\n* fix build\n\n* fix build\n\n* fix build\n\n* fix build\n\n* dump the md5 check sum to file\n\n* fix err\n\n* add switch and full support md5\n\n* add flags to control precision and refine test\n\n* rm useless commit\n\n* add ut\n\n* add ut",
+    "author": "DanielSun11",
+    "committer": "web-flow",
+    "date": "2025-10-22T02:38:59+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/449eb7e6ac1e54bc721583610f7bbdef0c5e2ecf"
+  },
+  {
+    "sha": "4b0215acb0b54ca2e284ceeb8e4767ad834b6c6f",
+    "message": "[CppExtension] Support `os.PathLike` in `CppExtension`/`CUDAExtension` and expose `IS_WINDOWS` to `paddle.utils.cpp_extension` (#75976)",
+    "author": "SigureMo",
+    "committer": "web-flow",
+    "date": "2025-10-22T01:05:23+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/4b0215acb0b54ca2e284ceeb8e4767ad834b6c6f"
+  },
+  {
+    "sha": "3836c2dd33b97ee8bbfb078d00229da37abfc99b",
+    "message": "[DLPack] Implement dtype and device exchange protocol (#75973)",
+    "author": "SigureMo",
+    "committer": "web-flow",
+    "date": "2025-10-21T17:19:08+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/3836c2dd33b97ee8bbfb078d00229da37abfc99b"
+  },
+  {
+    "sha": "1f00e2178ad3249ecd8bb83e59bc6ac1ebcac413",
+    "message": "[Compat] Define the macro `CHECK` only when it is not already defined (#75963)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-10-21T15:55:33+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/1f00e2178ad3249ecd8bb83e59bc6ac1ebcac413"
+  },
+  {
+    "sha": "011e42d977169416122ec8b44ba8e4636911c6c5",
+    "message": "Revert \"Revert \"Disable NVIDIA_TF32_OVERRIDE by default for better precision.…\" (#75972)\n\nThis reverts commit 945ea69657591c6f702cbb9ccee0d9eefe9bf5f7.",
+    "author": "A-nnonymous",
+    "committer": "web-flow",
+    "date": "2025-10-21T08:43:34+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/011e42d977169416122ec8b44ba8e4636911c6c5"
+  },
+  {
+    "sha": "e1061427cd04ecd216de0bbbfd7133c26540d9b0",
+    "message": "fix blas for custom device (#75969)",
+    "author": "YqGe585",
+    "committer": "web-flow",
+    "date": "2025-10-21T06:07:23+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/e1061427cd04ecd216de0bbbfd7133c26540d9b0"
+  },
+  {
+    "sha": "03781197953adf550a2be430271ef6c907db3ebb",
+    "message": "fix custom device save error (#75961)",
+    "author": "YqGe585",
+    "committer": "web-flow",
+    "date": "2025-10-21T06:06:31+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/03781197953adf550a2be430271ef6c907db3ebb"
+  },
+  {
+    "sha": "b381231fcb26c2ed80f33c66264e40ab33118926",
+    "message": "[CUDAGraph] Remove CUDAGraph replay after capture and use the same device context in CUDA Graph (#75954)",
+    "author": "DrRyanHuang",
+    "committer": "web-flow",
+    "date": "2025-10-21T03:25:20+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/b381231fcb26c2ed80f33c66264e40ab33118926"
+  },
+  {
+    "sha": "9f7f2ba67b57c46a56e43b7a5e8e7ec1e0e4a6ab",
+    "message": "4th-batch-109-增加长度检查 (#75774)\n\n* 1012\n\n* 1014\n\n* 1016\n\n* 1016",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-10-21T02:22:18+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/9f7f2ba67b57c46a56e43b7a5e8e7ec1e0e4a6ab"
+  },
+  {
+    "sha": "52c493c1689f33a02ac1b608dea327a9bfebbd1d",
+    "message": "4th-batch-92-防止因配置错误或状态不同步导致的梯度缓冲区错配问题 (#75812)",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-10-21T02:21:57+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/52c493c1689f33a02ac1b608dea327a9bfebbd1d"
+  },
+  {
+    "sha": "3c66d04eafe24d83012301f266b4af9d79f6bd5f",
+    "message": "4th-batch-97-变量命名失误 (#75820)",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-10-21T02:21:27+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/3c66d04eafe24d83012301f266b4af9d79f6bd5f"
+  },
+  {
+    "sha": "d8be320873c406117fce0dad5dc37009a59bb5e4",
+    "message": "4th-batch-101-检查不严谨可能导致分片行为不一致 (#75823)\n\n* 1013\n\n* 101\n\n* 1015\n\n* 1015\n\n* 1016\n\n* 1016\n\n* 1017\n\n* 1017",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-10-21T02:21:02+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/d8be320873c406117fce0dad5dc37009a59bb5e4"
+  },
+  {
+    "sha": "a59ca033b57bc4dea1a15b5ac379ab4b23a27f59",
+    "message": "【CUDA Kernel No.46】cvm算子Kernel修复 -part  (#75703)\n\n* Add gpu/cvm_kernel.h\n\n* CI",
+    "author": "Le-soleile",
+    "committer": "web-flow",
+    "date": "2025-10-21T02:19:19+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/a59ca033b57bc4dea1a15b5ac379ab4b23a27f59"
+  },
+  {
+    "sha": "8f6b9df3e6703abab74440dd453772a85a6d1192",
+    "message": "fix: Enhance matmul_grad to ensure output shape matches original input shape for 1-D tensors in both forward and backward passes. This includes adjustments in the `details.h` and `matmul_grad_kernel_impl.h` files to handle reshaping of gradients appropriately. (#75909)",
+    "author": "scyyh11",
+    "committer": "web-flow",
+    "date": "2025-10-21T02:19:12+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/8f6b9df3e6703abab74440dd453772a85a6d1192"
+  },
+  {
+    "sha": "696c6c60168328e737850da0b9e0a2e33a795183",
+    "message": "[AutoParallel] Add dense2dist in op_ad_func (#75691)",
+    "author": "waliwali777",
+    "committer": "web-flow",
+    "date": "2025-10-20T11:55:58+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/696c6c60168328e737850da0b9e0a2e33a795183"
+  },
+  {
+    "sha": "a1345b23ac8fd4324935e3f419dc5828a1e05663",
+    "message": "[Precision Depth Alignment] Modify the negative_slope parameter of the paddle.nn.functional.leaky_relu API to double (#75547)",
+    "author": "zrr1999",
+    "committer": "web-flow",
+    "date": "2025-10-20T09:06:52+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/a1345b23ac8fd4324935e3f419dc5828a1e05663"
+  },
+  {
+    "sha": "0a58d746d2e9fe96f084e7a7263ed9355746129c",
+    "message": "[XPU] use xpudnn interface for pool2d and pool2d_grad (#75630)",
+    "author": "cqulilujia",
+    "committer": "web-flow",
+    "date": "2025-10-20T07:07:48+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/0a58d746d2e9fe96f084e7a7263ed9355746129c"
+  },
+  {
+    "sha": "ab79f8c222174b6aa94ecf2a20233d0afacceb39",
+    "message": "[big tensor] Paddle/paddle/phi/kernels/funcs gpuBigtensor (#75856)\n\n* fix funcs\n\n* gpu\n\n* fix\n\n* fix\n\n* 修改PADDLE_ENFORCE信息\n\n* fix cpu error\n\n* fix dcu\n\n* fix dcu\n\n* fix",
+    "author": "cszdrg",
+    "committer": "web-flow",
+    "date": "2025-10-20T06:39:23+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/ab79f8c222174b6aa94ecf2a20233d0afacceb39"
+  },
+  {
+    "sha": "29f9ea297908ee44e6ba3055e6140c5afc8d4514",
+    "message": "Disable PaddleX in DCU/NPU (#75958)",
+    "author": "tianshuo78520a",
+    "committer": "web-flow",
+    "date": "2025-10-20T06:38:12+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/29f9ea297908ee44e6ba3055e6140c5afc8d4514"
+  },
+  {
+    "sha": "0017da8fa5acb73d05e33b2fd6b0549112d79888",
+    "message": "【UnitTestFix No.16】test_reducescatter 单测修复 (#75886)",
+    "author": "tjujingzong",
+    "committer": "web-flow",
+    "date": "2025-10-20T04:06:43+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/0017da8fa5acb73d05e33b2fd6b0549112d79888"
+  },
+  {
+    "sha": "33eff5257af7f7f93a4470536c6826fb1afdfbee",
+    "message": "4th-batch-55-日志打印信息错误 (#75786)\n\n* 1013\n\n* 1014\n\n* 1014\n\n* 1015\n\n* 1015\n\n* 1016\n\n* 1016\n\n* 1017\n\n* 1017",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-10-20T02:43:43+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/33eff5257af7f7f93a4470536c6826fb1afdfbee"
+  },
+  {
+    "sha": "945ea69657591c6f702cbb9ccee0d9eefe9bf5f7",
+    "message": "Revert \"Disable NVIDIA_TF32_OVERRIDE by default for better precision.\" (#75907)\n\n* Revert \"Disable CUBLAS TF32 for default for better precision. (#75476)\"\n\nThis reverts commit fcf3c3f74a70937f13175c83d6ea96da9f65b361.\n\n* Update __init__.py\n\ntest=document_fix",
+    "author": "A-nnonymous",
+    "committer": "web-flow",
+    "date": "2025-10-19T04:56:31+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/945ea69657591c6f702cbb9ccee0d9eefe9bf5f7"
+  },
+  {
+    "sha": "5458524472904ec077aef232d86e4b113825b7e2",
+    "message": "4th-batch-16-函数变量未被使用 (#75756)\n\n* 1012\n\n* 1012",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-10-18T02:58:12+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/5458524472904ec077aef232d86e4b113825b7e2"
+  },
+  {
+    "sha": "d2f4afd4256e21b18f93e071965e61d6cd801279",
+    "message": "[Precision Depth Alignment] fix eps of paddle.logit from float to double (#75816)\n\n* accuracy_stable_logit\n\n* add LogitOpTranscriber\n\n* fix coverage\n\n* fix 0yaml",
+    "author": "zhengshengning",
+    "committer": "web-flow",
+    "date": "2025-10-17T14:06:07+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/d2f4afd4256e21b18f93e071965e61d6cd801279"
+  },
+  {
+    "sha": "8e58cb929265a02e120d6c9beabb9da739212905",
+    "message": "[Precision Depth Alignment]  paddle.log aligns with torch precision (#75799)\n\n* accuracy_stable_log\n\n* accuracy_stable_log\n\n* fix\n\n* fix\n\n* fix\n\n* fix\n\n* fix5",
+    "author": "zhengshengning",
+    "committer": "web-flow",
+    "date": "2025-10-17T09:04:42+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/8e58cb929265a02e120d6c9beabb9da739212905"
+  },
+  {
+    "sha": "3289717810e096b4dbafc7b50f3991f0e136bbf5",
+    "message": "[TVM FFI] Bump tvm ffi to `0.1.0b20` in unittests (#75902)",
+    "author": "SigureMo",
+    "committer": "web-flow",
+    "date": "2025-10-17T07:36:02+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/3289717810e096b4dbafc7b50f3991f0e136bbf5"
+  },
+  {
+    "sha": "b91c61d8209aaa7be8ccc3a1e23826847e32d374",
+    "message": "Fix dnn related tests for custom device (#75609)\n\n* fix cudnn related tests for custom device\n\n* fix compile error\n\n* add dnn available for custom device\n\n* add header\n\n* fix index_add",
+    "author": "YqGe585",
+    "committer": "web-flow",
+    "date": "2025-10-17T07:35:03+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/b91c61d8209aaa7be8ccc3a1e23826847e32d374"
+  },
+  {
+    "sha": "984aee4cb6f8a5e397c9d7ab464ff7c59e9dacc1",
+    "message": "fix errors caused by gpu in conditions (#75551)",
+    "author": "YqGe585",
+    "committer": "web-flow",
+    "date": "2025-10-17T07:34:48+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/984aee4cb6f8a5e397c9d7ab464ff7c59e9dacc1"
+  },
+  {
+    "sha": "37f7dbe00a3b2dbbc6634cd7842a2b06f9883a6d",
+    "message": "[Precision Depth Alignment] paddle.log_sigmoid (#75898)\n\n* accuracy_stable_log_sigmoid\n\n* fix test_activation_stride_op.py",
+    "author": "zhengshengning",
+    "committer": "web-flow",
+    "date": "2025-10-17T07:14:52+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/37f7dbe00a3b2dbbc6634cd7842a2b06f9883a6d"
+  },
+  {
+    "sha": "6eb55884001bb808b81bf133754c0aaaa7dc3cf2",
+    "message": "clean get_cuda_version() < 11020 in tests (#75811)\n\n* fix\n\n* fix",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-10-17T06:46:41+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/6eb55884001bb808b81bf133754c0aaaa7dc3cf2"
+  },
+  {
+    "sha": "66483e07fa143aeb5d8809efddb1b0edfab4be72",
+    "message": "replace trt_version in tensorrt/impls (#75826)\n\n* update python/paddle/tensorrt/impls to support tensorrt 10\n\n* fix",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-10-17T06:45:57+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/66483e07fa143aeb5d8809efddb1b0edfab4be72"
+  },
+  {
+    "sha": "dd19cfb614b520844b58a5144f74c6bfbac1ba1c",
+    "message": "update test/cpp/inference/infer_ut/CMakeLists.txt (#75858)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-10-17T06:45:08+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/dd19cfb614b520844b58a5144f74c6bfbac1ba1c"
+  },
+  {
+    "sha": "01cfb0cd4cd480beb895552013e692164892af2a",
+    "message": "clean some IS_TRT_VERSION_GE(7000) (#75863)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-10-17T06:36:48+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/01cfb0cd4cd480beb895552013e692164892af2a"
+  },
+  {
+    "sha": "ceeaeaa0d1a3afd5a6f1098ae60d98859833a0c5",
+    "message": "clean some IS_TRT_VERSION_GE(7200) (#75864)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-10-17T06:33:06+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/ceeaeaa0d1a3afd5a6f1098ae60d98859833a0c5"
+  },
+  {
+    "sha": "0481988f0421bfa5d5598ca320effa3a52f05a0f",
+    "message": "clean some CUDA_VERSION >= 11020 (#75865)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-10-17T06:23:09+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/0481988f0421bfa5d5598ca320effa3a52f05a0f"
+  },
+  {
+    "sha": "45f3410d3dcb2c7c1420b63c8c11e0a39e3d4b92",
+    "message": "fix value_grad ele_size error (#75903)",
+    "author": "changeyoung98",
+    "committer": "web-flow",
+    "date": "2025-10-17T06:20:21+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/45f3410d3dcb2c7c1420b63c8c11e0a39e3d4b92"
+  },
+  {
+    "sha": "57d59ba6c9daec646fe0cd6eff28b22eabf8f0b4",
+    "message": "[Auto Parallel] Add co_shard spmd_rule for bmm (#75555)",
+    "author": "ooooo-create",
+    "committer": "web-flow",
+    "date": "2025-10-17T06:08:29+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/57d59ba6c9daec646fe0cd6eff28b22eabf8f0b4"
+  },
+  {
+    "sha": "1f1b56d6ec2734f36160e2034dee2da2f54a69b7",
+    "message": "set MKL_NUM_THREADS (#75880)\n\n* MKL_NUM_THREADS\n\n* fix\n\n* str(os.cpu_count())\n\n* fix2",
+    "author": "zhengshengning",
+    "committer": "web-flow",
+    "date": "2025-10-17T05:49:40+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/1f1b56d6ec2734f36160e2034dee2da2f54a69b7"
+  },
+  {
+    "sha": "c34161d3c3f63511ec096157291544756b521a6d",
+    "message": "[Compat] Fix `transpose` implementation and add negative indexing support for `size` (#75900)",
+    "author": "SigureMo",
+    "committer": "web-flow",
+    "date": "2025-10-17T03:04:05+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/c34161d3c3f63511ec096157291544756b521a6d"
+  },
+  {
+    "sha": "c5e8259e05af244eba8c3552907d8e91a5ae685e",
+    "message": "Support `model.to` with `device=tensor.place` (#75867)\n\n* support model.to with device=tensor.place\n\n* simplify code",
+    "author": "HydrogenSulfate",
+    "committer": "web-flow",
+    "date": "2025-10-17T02:57:53+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/c5e8259e05af244eba8c3552907d8e91a5ae685e"
+  },
+  {
+    "sha": "9999342243a6f024cef845ecfe1721dd50e7a46c",
+    "message": "fix unused variable (#75862)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-10-17T02:29:41+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/9999342243a6f024cef845ecfe1721dd50e7a46c"
+  },
+  {
+    "sha": "5dbecdcb0e4ddd3488927f49082dfb66c794f9e7",
+    "message": "[XPU] Update XHPC to 20251014 and add some dim check in FlashAttnKernel of xpu. (#75872)",
+    "author": "ZibinGuo",
+    "committer": "web-flow",
+    "date": "2025-10-16T08:37:34+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/5dbecdcb0e4ddd3488927f49082dfb66c794f9e7"
+  },
+  {
+    "sha": "fd95abaec0133b2e2f0ab83684925cd62a18150d",
+    "message": "[Compat] Add missing interfaces for PyTorch compat (#75874)",
+    "author": "SigureMo",
+    "committer": "web-flow",
+    "date": "2025-10-16T06:32:52+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/fd95abaec0133b2e2f0ab83684925cd62a18150d"
+  },
+  {
+    "sha": "6ca20eb92a474095c6373470e40b375cdc66e308",
+    "message": "[Auto-Paralllel] fix shard_dataloader with no-tensor (#75252)",
+    "author": "Xing-lil",
+    "committer": "web-flow",
+    "date": "2025-10-16T06:25:33+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/6ca20eb92a474095c6373470e40b375cdc66e308"
+  },
+  {
+    "sha": "cf1335f5a919fc7e01e457c664e99937064493bc",
+    "message": "[AutoParallel] Adapt auto parallel for double grad and triple grad (#75689)",
+    "author": "waliwali777",
+    "committer": "web-flow",
+    "date": "2025-10-16T05:25:20+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/cf1335f5a919fc7e01e457c664e99937064493bc"
+  },
+  {
+    "sha": "5225a064fb312d6b5e80cc6d277f50d3433f7e9b",
+    "message": "【CUDA Kernel No.60】Add gru_kernel.h -part (#75845)",
+    "author": "algorithm1832",
+    "committer": "web-flow",
+    "date": "2025-10-16T04:04:52+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/5225a064fb312d6b5e80cc6d277f50d3433f7e9b"
+  },
+  {
+    "sha": "1aa4a8601fd157399b02bdd9790c2b86f980d9fb",
+    "message": "【CUDA Kernel No.103】seed算子Kernel修复 -part  (#75577)\n\n* Add seed_kernel.h\n\n* Add include\n\n* Use Context\n\n* Change to gpu\n\n* chore: re-trigger CI pipeline\n\n* chore: re-trigger CI pipeline\n\n* Fix code style",
+    "author": "Le-soleile",
+    "committer": "web-flow",
+    "date": "2025-10-16T03:48:36+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/1aa4a8601fd157399b02bdd9790c2b86f980d9fb"
+  },
+  {
+    "sha": "dce6f6c267aeef1f27506612779d0e9da288e92b",
+    "message": "[Bug Fix] Allow float16/bfloat16 Scalar to be converted to complex types (#75808)\n\n- 针对 `ScalarBase::to<RT>()` 的 `FLOAT16` 和 `BFLOAT16` 分支加了特判。\n- 原来这两个分支直接 `static_cast<RT>(data_.f16/bf16)`，当 `RT` 是 `phi::complex64/128` 时既不合法也会丢掉虚部信息，编译和运行都会出问题。\n- 现在先把半精/脑浮点数转成对应精度的实数，再用 `phi::complex64/128` 构造出实部正确、虚部为 0 的复数；其它目标类型仍走原来的 `static_cast`。\n- 效果是让半精度 / bfloat16 的标量能安全地转换成复数标量，后面像数据类型转换、新增的 Cast/测试代码才能顺利通过编译并得到预期数值。",
+    "author": "youge325",
+    "committer": "web-flow",
+    "date": "2025-10-16T03:04:23+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/dce6f6c267aeef1f27506612779d0e9da288e92b"
+  },
+  {
+    "sha": "e27e524f7a7637d641af96776967d856f7425885",
+    "message": "fix enable_custom_device (#75873)",
+    "author": "YqGe585",
+    "committer": "web-flow",
+    "date": "2025-10-16T02:31:25+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/e27e524f7a7637d641af96776967d856f7425885"
+  },
+  {
+    "sha": "038cc70bf9770bea77e9a2e703844e05896b3d82",
+    "message": " 4th-batch-93to94-未校验数据有效性 (#75813)",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-10-16T02:01:36+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/038cc70bf9770bea77e9a2e703844e05896b3d82"
+  },
+  {
+    "sha": "e58582be0429c918353f89799b83b757b416c903",
+    "message": "4th-batch-89-未对元素进行检查 (#75803)",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-10-16T02:01:07+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/e58582be0429c918353f89799b83b757b416c903"
+  },
+  {
+    "sha": "bd295b566fe47b1b1bb41aba518e1d100ac5335f",
+    "message": "[CppExtension] Keep hirachey in build directory (#75866)",
+    "author": "SigureMo",
+    "committer": "web-flow",
+    "date": "2025-10-16T01:41:34+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/bd295b566fe47b1b1bb41aba518e1d100ac5335f"
+  },
+  {
+    "sha": "254cf3ab286b3b0056d27350646a9b2f851aa307",
+    "message": "Add new/malloc operation to release memory check (#75875)\n\n* test\n\n* no cc",
+    "author": "swgu98",
+    "committer": "web-flow",
+    "date": "2025-10-15T13:10:12+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/254cf3ab286b3b0056d27350646a9b2f851aa307"
+  },
+  {
+    "sha": "c7d4e2363fd9e5a9dcd89ab662b039c6f8f70190",
+    "message": "4th-batch-98-字典语法使用错误 (#75822)",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-10-15T12:27:55+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/c7d4e2363fd9e5a9dcd89ab662b039c6f8f70190"
+  },
+  {
+    "sha": "2717d4f95f2354d2681e150a48ee07b1761d87a1",
+    "message": "API、Tensor and GradNode support unique name  (#75752)\n\n* support api tensor out name\n\n* support tensor forward and backward tensor name\n\n* tensor has default name\n\n* manual api support name\n\n* fix build\n\n* rm clear name when set_impl\n\n* refine\n\n* rm default name\n\n* fix string concat for performance\n\n* add unit test and support defualt tensor name\n\n* refine\n\n* fix build for windows",
+    "author": "DanielSun11",
+    "committer": "web-flow",
+    "date": "2025-10-15T09:08:47+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/2717d4f95f2354d2681e150a48ee07b1761d87a1"
+  },
+  {
+    "sha": "be8a65c8407a3605da6559168fe77383e1f4f41f",
+    "message": "use getTensorIOMode to fix bind_index (#75833)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-10-15T06:02:15+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/be8a65c8407a3605da6559168fe77383e1f4f41f"
+  },
+  {
+    "sha": "7a56f63ceceea926722c4322c9d1ff5fe8c63eac",
+    "message": "[Bug fix] Fix isinf misidentifying NaN as Inf in bfloat16.h (#75807)\n\n更新把 bfloat16.h 中 `isinf` 的判定从 `(a.x & 0x7F80) == 0x7F80` 改成 `(a.x & 0x7FFF) == 0x7F80`，意义在于：\n\n- 旧实现只屏蔽掉最高位的符号位，同时也在掩码里清除了 7 位尾数。当遇到 NaN（指数全 1、尾数非 0）时 `(a.x & 0x7F80)` 仍然等于 `0x7F80`，误把 NaN 判断成 Inf。\n- 新实现在保留尾数位的情况下再比较，当尾数非零时与 `0x7F80` 不相等，因此能正确地区分 NaN 与 Inf。这让 `isinf` 只在尾数为 0 的 ±∞ 上返回 true，不会再误报 NaN。\n\n这个改动修复了 bfloat16 类型上 `isinf` 对 NaN 的误判，提高了数值检查的准确性。",
+    "author": "youge325",
+    "committer": "web-flow",
+    "date": "2025-10-15T04:49:26+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/7a56f63ceceea926722c4322c9d1ff5fe8c63eac"
+  },
+  {
+    "sha": "3303cf5517dcf84700b40002da3db61c48da4e1c",
+    "message": "update trt_version in conv.py (#75591)\n\n* rename test_analyzer_quant2_mobilenetv1_mkldnn\n\n* update trt_version in conv.py",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-10-15T04:09:46+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/3303cf5517dcf84700b40002da3db61c48da4e1c"
+  },
+  {
+    "sha": "5b2b1858b45905d32f617db5f14cbf101dc41b41",
+    "message": "update trt_version in tensorrt linalg.py (#75793)\n\n* update trt_version in tensorrt linalg.py\n\n* fix\n\n* fix",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-10-15T04:09:29+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/5b2b1858b45905d32f617db5f14cbf101dc41b41"
+  },
+  {
+    "sha": "02bdf9a30e3e52e26682b3e12d0365fce1a1802b",
+    "message": "clean CUDA_VERSION >= 11020 in cusparseLt.h (#75814)\n\n* clean some CUDA_VERSION >= 11020\n\n* fix",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-10-15T04:09:11+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/02bdf9a30e3e52e26682b3e12d0365fce1a1802b"
+  },
+  {
+    "sha": "f734c6f5edb7d8974fd86c824a1364119b367596",
+    "message": "clean TENSORRT_MAJOR_VERSION EQUAL 7 check (#75844)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-10-15T04:06:17+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/f734c6f5edb7d8974fd86c824a1364119b367596"
+  },
+  {
+    "sha": "b7e55f55644e44271b09218cc7655238bba15fc3",
+    "message": "clean get_cuda_version() < 11020 in tests - part (#75839)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-10-15T04:05:59+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/b7e55f55644e44271b09218cc7655238bba15fc3"
+  },
+  {
+    "sha": "0729a587377bea3b4b7d2905deccbabd8ac2aff2",
+    "message": "fix test_sum_op (#75849)",
+    "author": "YqGe585",
+    "committer": "web-flow",
+    "date": "2025-10-15T03:54:51+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/0729a587377bea3b4b7d2905deccbabd8ac2aff2"
+  },
+  {
+    "sha": "6f808ba7d4742305a3a84de5cd299b8b76adfe5c",
+    "message": "[DLPack] Bump DLPack to v1.2 and implement C functions exchange API (#75650)",
+    "author": "SigureMo",
+    "committer": "web-flow",
+    "date": "2025-10-15T03:20:13+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/6f808ba7d4742305a3a84de5cd299b8b76adfe5c"
+  },
+  {
+    "sha": "8e37ed685ebafce23ff17d7bed49de063eea960e",
+    "message": "replace Mkldnn to Onednn in compute_propagate_scales_onednn_pass (#75834)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-10-15T02:49:27+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/8e37ed685ebafce23ff17d7bed49de063eea960e"
+  },
+  {
+    "sha": "8f2955d87bbda4f597fcfc85942821b7e9586347",
+    "message": "4th-batch-139-容器返回值比较错误 (#75749)",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-10-15T02:48:28+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/8f2955d87bbda4f597fcfc85942821b7e9586347"
+  },
+  {
+    "sha": "13d9cf70b2f457db549132fc972375716fd300ee",
+    "message": "fix typos plateform platform (#75806)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-10-15T02:45:09+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/13d9cf70b2f457db549132fc972375716fd300ee"
+  },
+  {
+    "sha": "a103d8c31d9df5b71551fb12f62a3f2c3bca90f7",
+    "message": "4th-batch-21-代码未正确验证变量 (#75762)",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-10-15T02:34:49+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/a103d8c31d9df5b71551fb12f62a3f2c3bca90f7"
+  },
+  {
+    "sha": "4971c3ce0e6f722659c442e71bb37f10b3248407",
+    "message": "【FlexCheckpoint】fix_the_layer_id_macro (#75556)\n\n* fix_the_layer_id_macro\n\n* fix the ctest\n\n* add expert_id_macro\n\n* fix the assert bug\n\n* fix the code style",
+    "author": "zty-king",
+    "committer": "web-flow",
+    "date": "2025-10-15T02:33:56+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/4971c3ce0e6f722659c442e71bb37f10b3248407"
+  },
+  {
+    "sha": "d1af165cd205ada9653576167e9d4b22784e182f",
+    "message": "[Compat] add device.XXX and cuda.XXX (#75744)\n\n* test/legacy_test/test_tensor_constructor.py",
+    "author": "fxyfxy777",
+    "committer": "web-flow",
+    "date": "2025-10-15T02:24:11+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/d1af165cd205ada9653576167e9d4b22784e182f"
+  },
+  {
+    "sha": "04ae6172628d8217c91a96540a27fe59332d2d3e",
+    "message": "fix memory leak bugs (#75852)",
+    "author": "sneaxiy",
+    "committer": "web-flow",
+    "date": "2025-10-15T02:00:23+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/04ae6172628d8217c91a96540a27fe59332d2d3e"
+  },
+  {
+    "sha": "3d7a91a24dba319ee41b68e2769898f679b708f5",
+    "message": "Implement `__cuda_stream__` protocol (#75854)",
+    "author": "SigureMo",
+    "committer": "web-flow",
+    "date": "2025-10-15T01:03:31+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/3d7a91a24dba319ee41b68e2769898f679b708f5"
+  },
+  {
+    "sha": "a19482d12d579ce7857135874dd2808a0c20089a",
+    "message": "[CINN] Fix get static value for arange strategy (#75837)",
+    "author": "SigureMo",
+    "committer": "web-flow",
+    "date": "2025-10-15T00:24:38+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/a19482d12d579ce7857135874dd2808a0c20089a"
+  },
+  {
+    "sha": "47699dd459fdc8e525beac030d5c939b42128057",
+    "message": "4th-batch-43-代码参数定义存在冲突 (#75781)",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-10-14T13:32:33+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/47699dd459fdc8e525beac030d5c939b42128057"
+  },
+  {
+    "sha": "fc6250a5bace5ffae2f3e57b5640a2c33260f6ee",
+    "message": " 4th-batch-31-代码检测对象错误 (#75770)",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-10-14T13:04:55+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/fc6250a5bace5ffae2f3e57b5640a2c33260f6ee"
+  },
+  {
+    "sha": "fb24b3859326f6579e946343bc69f70d286b6657",
+    "message": "4th-batch-96-可能导致访问不存在的属性引发运行时异常 (#75819)",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-10-14T12:07:14+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/fb24b3859326f6579e946343bc69f70d286b6657"
+  },
+  {
+    "sha": "098a8402cba9ffe5657f8a86ec1f01f617673616",
+    "message": "4th-batch-106-缓存机制失效造成性能浪费 (#75779)",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-10-14T11:59:22+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/098a8402cba9ffe5657f8a86ec1f01f617673616"
+  },
+  {
+    "sha": "903f7c79619d7bfde1cd0a163040d0398a99d953",
+    "message": "[SOT] Allow user specify a region to safe capture control flow (#75548)",
+    "author": "SigureMo",
+    "committer": "web-flow",
+    "date": "2025-10-14T11:52:19+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/903f7c79619d7bfde1cd0a163040d0398a99d953"
+  },
+  {
+    "sha": "352133c40926f365b25b9d0f71e8568e758316a6",
+    "message": "4th-batch-28-代码变量赋值逻辑错误(#75764)",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-10-14T11:48:09+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/352133c40926f365b25b9d0f71e8568e758316a6"
+  },
+  {
+    "sha": "8c5f78df81df898f4983031e36739cc1b5bb3bb9",
+    "message": "4th-batch-17-代码限制多设备场景 (#75757)\n\n* 1012\n\n* 1012",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-10-14T11:42:32+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/8c5f78df81df898f4983031e36739cc1b5bb3bb9"
+  },
+  {
+    "sha": "11ca89481e84f08b93e53dbd74c0aeef1c289cdb",
+    "message": " 4th-batch-80-反向传播查找梯度时可能缺失关键映射 (#75798)",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-10-14T11:21:41+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/11ca89481e84f08b93e53dbd74c0aeef1c289cdb"
+  },
+  {
+    "sha": "f285cfa9d11016ddf8e8715ae0b27b6fdf4ba5a6",
+    "message": "4th-batch-111to113-修复一些代码逻辑问题 (#75771)",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-10-14T11:21:08+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/f285cfa9d11016ddf8e8715ae0b27b6fdf4ba5a6"
+  },
+  {
+    "sha": "ae8f3fc669dfcb00ba7637b1f94f2fa9b3e94610",
+    "message": "4th-batch-117-可能的静默失败 (#75768)",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-10-14T11:20:42+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/ae8f3fc669dfcb00ba7637b1f94f2fa9b3e94610"
+  },
+  {
+    "sha": "a17b4a3f715a638fb3d3a06493a14d9c4cf4eb70",
+    "message": "4th-batch-73-代码存在逻辑缺失 (#75790)",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-10-14T11:20:19+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/a17b4a3f715a638fb3d3a06493a14d9c4cf4eb70"
+  },
+  {
+    "sha": "16e0275f52e2e9fa10c40a0b908371de4eed5c07",
+    "message": "[Bug fix] Fix missing instantiation of isfinite/isinf/isnan kernels on Windows (#75817)\n\n三处改动都是为了解决 Windows 平台上 `isfinite` 系列算子在编译/链接阶段缺失实例化的问题，让 CPU/GPU 的显式模板实例都能正常生成：\n\n- isfinite_kernel.h：在 `_WIN32` 分支补充了 `INSTANTIATE_ISFINITE_KERNEL_Isfinite` 宏定义。之前只有 `isinf` 和 `isnan` 的显式实例化宏，Windows 链接时会缺少 `IsfiniteKernel` 的实例。\n- isfinite_kernel.cc：在 Windows 条件编译区新增了 `IsfiniteKernel` 对各数据类型（包含 float/bfloat16 与复数）的显式模板实例化，避免 Windows 链接缺符号；顺带补齐了 `Isinf/Isnan` 的复数类型实例。\n- isfinite_kernel.cu：同样在 Windows 分支补充了 GPU 侧 `IsfiniteKernel` 的显式实例化，确保在 GPU 后端也不会漏掉相应符号。\n\n整体效果是在 Windows 编译器不会自动生成这些内联模板的场景下，手动提供所需实例，消除 `isfinite`/`isinf`/`isnan` 内核的链接缺失问题。",
+    "author": "youge325",
+    "committer": "web-flow",
+    "date": "2025-10-14T11:08:23+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/16e0275f52e2e9fa10c40a0b908371de4eed5c07"
+  },
+  {
+    "sha": "d49968f701457bce76efd5866ebe1273bebc6d7a",
+    "message": "清理废弃函数1013 (#75802)",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-10-14T08:37:27+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/d49968f701457bce76efd5866ebe1273bebc6d7a"
+  },
+  {
+    "sha": "1a45628b9b94a5f9e58b1f219dc7dc52897f0fa9",
+    "message": "clean IS_TRT_VERSION_GE(6000) (#75809)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-10-14T08:13:38+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/1a45628b9b94a5f9e58b1f219dc7dc52897f0fa9"
+  },
+  {
+    "sha": "e499bfb5f7981d0c7a03f6930c7c78739e18a03c",
+    "message": "4th-batch-36-代码方法使用不当 (#75772)",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-10-14T08:11:52+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/e499bfb5f7981d0c7a03f6930c7c78739e18a03c"
+  },
+  {
+    "sha": "7de025666041285e61070d150fa682da176e3df6",
+    "message": "4th-batch-37-代码逻辑错误 (#75775)",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-10-14T08:10:09+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/7de025666041285e61070d150fa682da176e3df6"
+  },
+  {
+    "sha": "6364dc7eb0129f74ca6b20ac3090f23e605369fe",
+    "message": "clean some CUDA_VERSION >= 10020 (#75815)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-10-14T08:08:00+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/6364dc7eb0129f74ca6b20ac3090f23e605369fe"
+  },
+  {
+    "sha": "35d684ec81cdd80c9e64287b6a9585a41a41e386",
+    "message": "4th-batch-15-获取参数缺乏条件判断可能导致错误 (#75755)\n\n* 1012\n\n* 1012\n\n* 1012",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-10-14T08:07:11+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/35d684ec81cdd80c9e64287b6a9585a41a41e386"
+  },
+  {
+    "sha": "f9beaa3bddddd4b5c52454be951ee15b00fba819",
+    "message": " 4th-batch-38-日志信息错误 (#75776)",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-10-14T07:41:13+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/f9beaa3bddddd4b5c52454be951ee15b00fba819"
+  },
+  {
+    "sha": "0a235a3ce9ea5af1eabe6a7b38c48c3fec6980f2",
+    "message": "[Auto Parallel] Add co_shard spmd_rule for tile (#75246)",
+    "author": "ooooo-create",
+    "committer": "web-flow",
+    "date": "2025-10-14T06:47:21+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/0a235a3ce9ea5af1eabe6a7b38c48c3fec6980f2"
+  },
+  {
+    "sha": "89f4bd92f49e15a9e1803a9e582526b2b8e4557d",
+    "message": "4th-batch-49-代码存在梯度暂存与恢复问题 (#75783)",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-10-14T03:03:14+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/89f4bd92f49e15a9e1803a9e582526b2b8e4557d"
+  },
+  {
+    "sha": "c3760418021059bd03ca85d144d63ee5a5e1931b",
+    "message": "4th-batch-47-代码存在多进程独立性问题 (#75782)",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-10-14T03:02:35+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/c3760418021059bd03ca85d144d63ee5a5e1931b"
+  },
+  {
+    "sha": "331a6a63f7fc010f3c703ff6c436fe5bf2eba07d",
+    "message": "4th-batch-50-分布式训练初始化一致性问题 (#75784)",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-10-14T03:02:13+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/331a6a63f7fc010f3c703ff6c436fe5bf2eba07d"
+  },
+  {
+    "sha": "bb2460b209d0a52b753c0ab38fbd316390152546",
+    "message": "4th-batch-53-多进程处理异常 (#75785)",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-10-14T02:59:21+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/bb2460b209d0a52b753c0ab38fbd316390152546"
+  },
+  {
+    "sha": "19de988eb6a4b924cb92bc3ccf8f3801045e64c9",
+    "message": "4th-batch-30-代码检测对象错误 (#75766)",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-10-14T02:58:55+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/19de988eb6a4b924cb92bc3ccf8f3801045e64c9"
+  },
+  {
+    "sha": "492c28f94ba8e7015defca9438b26e64a33306a9",
+    "message": "4th-batch-41-代码运算逻辑错误 (#75780)",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-10-14T02:56:52+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/492c28f94ba8e7015defca9438b26e64a33306a9"
+  },
+  {
+    "sha": "06aa08693d701125a52a65e1176b04874fefed06",
+    "message": "4th-batch-29-变量名拼写错误 (#75765)",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-10-14T02:52:58+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/06aa08693d701125a52a65e1176b04874fefed06"
+  },
+  {
+    "sha": "4b8a279dc2f72cf69837a0110509d53ffbf3adf2",
+    "message": "4th-batch-125-多线程析构问题 (#75769)",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-10-14T02:51:55+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/4b8a279dc2f72cf69837a0110509d53ffbf3adf2"
+  },
+  {
+    "sha": "7d65bd16a8c76aa72f2b3feb1cd52477d5cd16ca",
+    "message": " 4th-batch-128-增加对返回值的检查 (#75767)",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-10-14T02:50:13+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/7d65bd16a8c76aa72f2b3feb1cd52477d5cd16ca"
+  },
+  {
+    "sha": "b15dcca9932bf788cdca86be9d7122f664d54a60",
+    "message": "4th-batch-132to133-内存越界风险 (#75750)",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-10-14T02:47:25+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/b15dcca9932bf788cdca86be9d7122f664d54a60"
+  },
+  {
+    "sha": "15627042cc3eb0e5ed133551adecd4ec69cb40b3",
+    "message": "4th-batch-75-代码存在拼写错误 (#75792)",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-10-14T02:47:03+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/15627042cc3eb0e5ed133551adecd4ec69cb40b3"
+  },
+  {
+    "sha": "8c646f521a07d7c06a51bd18207e4f543dae44b5",
+    "message": "4th-batch-74-链接存在安全和失效风险 (#75791)",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-10-14T02:46:36+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/8c646f521a07d7c06a51bd18207e4f543dae44b5"
+  },
+  {
+    "sha": "e2c11806e193b0f0fe0e70a312c37de8277095fa",
+    "message": "4th-batch-72-描述文本错误 (#75789)",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-10-14T02:45:00+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/e2c11806e193b0f0fe0e70a312c37de8277095fa"
+  },
+  {
+    "sha": "7cf854025b4b3187f670e53693862bf33dd3284f",
+    "message": "4th-batch-70-代码数值精度错误 (#75788)",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-10-14T02:41:35+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/7cf854025b4b3187f670e53693862bf33dd3284f"
+  },
+  {
+    "sha": "938be7a7180e29a08875031dd2f8b765d4f79677",
+    "message": "4th-batch-39-代码使用了已被弃置地函数 (#75777)",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-10-14T02:40:56+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/938be7a7180e29a08875031dd2f8b765d4f79677"
+  },
+  {
+    "sha": "4f4f4edf8ac641c65e97f90d4f12d8a8df02a9bd",
+    "message": "4th-batch-14-条件判断代码逻辑错误 (#75754)",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-10-14T02:39:12+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/4f4f4edf8ac641c65e97f90d4f12d8a8df02a9bd"
+  },
+  {
+    "sha": "bac79fee02c51ba5c797a81225a098bf1aa7d97e",
+    "message": "【stride】Set value when dstplace != srcplace and one tenosr is not contiguous should add check (#75794)\n\n* add log\n\n* fix bug\n\n* fix\n\n* delete\n\n* fix conflict\n\n* fix test",
+    "author": "xiaoguoguo626807",
+    "committer": "web-flow",
+    "date": "2025-10-14T01:13:34+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/bac79fee02c51ba5c797a81225a098bf1aa7d97e"
+  },
+  {
+    "sha": "2171de2249622cbe2c8d7f315257657ad6f30184",
+    "message": "up_grade fc (#75613)\n\nfix and add test\n\nfix\n\nfix\n\nfix\n\nfix cmakelists\n\nadd notion",
+    "author": "xingmingyyj",
+    "committer": "web-flow",
+    "date": "2025-10-13T13:48:52+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/2171de2249622cbe2c8d7f315257657ad6f30184"
+  },
+  {
+    "sha": "deed9d360d080b2373f5dd18961cd40fce6b15d5",
+    "message": "[Precision Depth Alignment]  fix beta and threshold of paddle.nn.functional.softplus  to double (#75426)\n\n* fix beta and threshold of Softplus to double\n\n* fix test_softplus_activation_fuse_pass v1\n\n* fix test_activation_zero\n\n* fix flaot of SoftplusDoubleGradKernel to double\n\n* add op_patches for softplus\n\n* add yaml for ops/yaml/legacy\n\n* fix infershape/operator for FLOAT64\n\n* fix\n\n* add SoftPlusOpTranscriber\n\n* fix\n\n* fix\n\n* fix1\n\n* fix2\n\n* fix coverage\n\n* fix coverage2",
+    "author": "zhengshengning",
+    "committer": "web-flow",
+    "date": "2025-10-13T12:57:10+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/deed9d360d080b2373f5dd18961cd40fce6b15d5"
+  },
+  {
+    "sha": "0ee973079cfa713d0148979f74f62ed5442c1068",
+    "message": "4th-batch-13-统计代码逻辑错误 (#75753)\n\n* 1011\n\n* 1012\n\n* 1012",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-10-13T10:43:46+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/0ee973079cfa713d0148979f74f62ed5442c1068"
+  },
+  {
+    "sha": "01c1b097e161eb7fd39f4b6962c4c17f9d4fc27c",
+    "message": "新增 cross 别名 (#75743)",
+    "author": "aztice",
+    "committer": "web-flow",
+    "date": "2025-10-13T10:22:06+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/01c1b097e161eb7fd39f4b6962c4c17f9d4fc27c"
+  },
+  {
+    "sha": "67f10620305b5b170d11a736460f7a79495f46ff",
+    "message": "remove unused variable in activation.py (#75795)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-10-13T09:55:19+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/67f10620305b5b170d11a736460f7a79495f46ff"
+  },
+  {
+    "sha": "cc367e8767d49819b5100f22e279cd62a1587670",
+    "message": "【UnitTestFix No.15】test_allgather 单测 修复 (#75748)",
+    "author": "tjujingzong",
+    "committer": "web-flow",
+    "date": "2025-10-13T08:45:58+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/cc367e8767d49819b5100f22e279cd62a1587670"
+  },
+  {
+    "sha": "11e3a280044fa18da71af0e313c992c073b02f80",
+    "message": "clean IS_TRT_VERSION_GE(6000) (#75683)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-10-13T07:32:38+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/11e3a280044fa18da71af0e313c992c073b02f80"
+  },
+  {
+    "sha": "44222dfe013c841dd1050e8b13af68868551b7e8",
+    "message": "clean some IS_TRT_VERSION_GE (#75682)\n\n* clean some IS_TRT_VERSION_GE\n\n* fix",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-10-13T07:32:23+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/44222dfe013c841dd1050e8b13af68868551b7e8"
+  },
+  {
+    "sha": "6cbb11fbcb324164b3996fa6b546e86d771915e7",
+    "message": "clean IS_TRT_VERSION_GE(6000) in paddle/fluid/platform/tensorrt (#75733)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-10-13T07:32:06+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/6cbb11fbcb324164b3996fa6b546e86d771915e7"
+  },
+  {
+    "sha": "fb6e6ac013f2f817f0760ed869a2220362854113",
+    "message": "clean IS_TRT_VERSION_GE(6000) - part (#75734)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-10-13T07:31:35+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/fb6e6ac013f2f817f0760ed869a2220362854113"
+  },
+  {
+    "sha": "b38cd1e1a4d6d6eb7f2bbea08ed98f370da12b92",
+    "message": "clean IS_TRT_VERSION_GE(6000) - part (#75735)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-10-13T07:31:13+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/b38cd1e1a4d6d6eb7f2bbea08ed98f370da12b92"
+  },
+  {
+    "sha": "1e7d6bfffd4ff194ad42179fdc369af24aa853bc",
+    "message": "fix field_name.compare (#75681)\n\n* fix field_name.compare\n\n* ci",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-10-13T07:30:13+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/1e7d6bfffd4ff194ad42179fdc369af24aa853bc"
+  },
+  {
+    "sha": "721ed68277b31650d58c28bd9f5d628df58915ff",
+    "message": "rename mkldnn to onednn in paddle/fluid/inference/goapi/ (#75604)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-10-13T07:29:48+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/721ed68277b31650d58c28bd9f5d628df58915ff"
+  },
+  {
+    "sha": "5efc7b78b5dbd4fd0a7c9bba7abfe55bc2660f02",
+    "message": "[Stride] Add new stride op into list (#75719)\n\n* [Stride] Add new stride op into list\n\n* refine\n\n* add split and concat_grad\n\n* refine mul_grad\n\n* refine\n\n* refine\n\n* refine\n\n* refine\n\n* Update eager_gen.py",
+    "author": "Eddie-Wang1120",
+    "committer": "web-flow",
+    "date": "2025-10-13T06:55:12+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/5efc7b78b5dbd4fd0a7c9bba7abfe55bc2660f02"
+  },
+  {
+    "sha": "4edb367a8dfed964e45e449afea87bcb945819e6",
+    "message": "[Compat] add device.XXX and cuda.XXX (#75692)\n\n* add device.device cuda.device\n\n* reset_max_memory_allocated reset_max_memory_reserved",
+    "author": "fxyfxy777",
+    "committer": "web-flow",
+    "date": "2025-10-13T06:40:18+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/4edb367a8dfed964e45e449afea87bcb945819e6"
+  },
+  {
+    "sha": "0af06ea9bd3e744afcd12e70dffd21ae9d0ae626",
+    "message": "add comment for unused variables (#75489)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-10-13T06:21:48+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/0af06ea9bd3e744afcd12e70dffd21ae9d0ae626"
+  },
+  {
+    "sha": "169e64c3a00869f974cef196b66424bf99074ab3",
+    "message": "【UnitTestFix No.1】fix test_activation_op.py (#75553)\n\n* fix: eliminate warning \"API \"paddle.base.dygraph.tensor_patch_methods.gradient\" is deprecated since 2.1.0, and will be removed in future versions. Reason: Please use tensor.grad, which returns the tensor value of the gradient.\"\n\n* fix: skip unsupported integer gradient checks for ceil/floor prim tests\n\n* fix: Added paddle.pir_utils import and wrapped legacy-only tests (TestPow_API, TestRelu6APIWarnings) with OldIrGuard plus fresh Program guards. Adjusted TestRelu_NanInput to convert the NaN-count tensor to a host scalar before asserting, sidestepping PIR’s static bool(Tensor) restriction.\n\n* fix: improve activation tests for PIR compatibility and shape handling\n\n- Fix shape comparison in TestSinhAPI and TestCoshAPI by converting shapes to lists\n- Disable gradient check for TestRelu_NanInput class to handle NaN input cases\n- Refactor TestSqrtOutAndAlias to use PIR-compatible API with positional arguments\n- Simplify test execution by removing unnecessary startup program call\n- Update variable naming and data feeding for better PIR support\n\n* fix: improve activation op tests for type compatibility and PIR support\n\n- Enable int32 input support for sqrt, tanh, sinh, cosh ops with auto-cast to float32\n- Fix shape comparison in TestTanAPI by converting shapes to lists\n- Refactor TestRelu_NanInput to support both static and dygraph execution modes\n- Update test comments to reflect new int32 input support capabilities\n\n* refactor: remove TestSoftRelu class from activation tests\n\n- Deleted the TestSoftRelu class to streamline activation operation tests.\n- Updated test creation calls to exclude TestSoftRelu for both FP16 and BF16 classes.\n\n* fix: update TestRelu_NanInput to prevent base class method call\n\n- Added a test_check_output method to override the base class behavior.\n- Refactored NaN count calculation to use numpy's isnan method for clarity.\n\n* fix: update activation op tests to disable check_prim_pir\n\n- Set check_prim_pir to False in TestSigmoidBF16 and TestPow classes to improve compatibility with PIR.\n- Adjusted test configurations to ensure consistent behavior across activation operation tests.\n\n* fix: correct TestPow FP16 prim checker configuration\n\nThe TestPow FP16 test was failing because it incorrectly expected the pow\noperation to be decomposed in PIR mode (check_prim_pir=True). However,\npow is a primitive operation and should not be decomposed. Changed the\nconfiguration to check_prim_pir=False to match the primitive nature\nof the pow operation.\n\n* fix:\n- Remove unnecessary comments and clean up code.\n- Adjusted assertions in TestPow_API for clarity and consistency.\n\n* refactor: optimize import\n\n* fix: remove OldIr related test case. revert modified check_prim_pir back to True for sigmoid and pow test(need fix).\n\n* fix:\n- skip check_static_comp for prim operator in prim_op_test.py\n- refactor the prim_op_type for TestPow and TestSigmoidBF16 in test_activation_op.py since they are both primitive operators.\n\n* fix: reset check_static_comp\n\n* fix: add new TestSigmoidFp32_Comp to verify forward decomposition correctness\n  of sigmoid under FP32\n\n* fix: add TestPowFp64_Comp to verify forward decomposition correctness and gradient checks for pow operation in FP64 precision",
+    "author": "scyyh11",
+    "committer": "web-flow",
+    "date": "2025-10-13T06:20:06+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/169e64c3a00869f974cef196b66424bf99074ab3"
+  },
+  {
+    "sha": "31f801d3b98c280601701964995f0a1f96f088d1",
+    "message": "fix (#75605)",
+    "author": "cszdrg",
+    "committer": "web-flow",
+    "date": "2025-10-13T05:59:13+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/31f801d3b98c280601701964995f0a1f96f088d1"
+  },
+  {
+    "sha": "a02d1aa31fe3f19e85731add8a1d01b46ae77fd0",
+    "message": "[深度对齐] dot (#75717)\n\n* fix\n\n* fix\n\n* fix dcu",
+    "author": "cszdrg",
+    "committer": "web-flow",
+    "date": "2025-10-13T05:59:00+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/a02d1aa31fe3f19e85731add8a1d01b46ae77fd0"
+  },
+  {
+    "sha": "1990bcc2efa8202a6e82cff49ea22fa476f9bd9d",
+    "message": "[DeepEP] support  M2N (#75582)",
+    "author": "zhoutianzi666",
+    "committer": "web-flow",
+    "date": "2025-10-13T05:57:56+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/1990bcc2efa8202a6e82cff49ea22fa476f9bd9d"
+  },
+  {
+    "sha": "e9f291016a2dd5f5b860359e39a123eced11b4ba",
+    "message": "【UnitTestFix No.4】Fix unittest `test_dropout_op` (#75729)\n\n* fix: using latest API\n\n* switch check_prim_pir ON\n\n* fix: Code Style Issue\n\n* remove: useless whitelist.\n\n* fix: code-style issue.\n\n* Update test/legacy_test/test_dropout_op.py\n\nCo-authored-by: Nyakku Shigure <sigure.qaq@gmail.com>\n\n* fix: code-style issue.\n\n---------\n\nCo-authored-by: Nyakku Shigure <sigure.qaq@gmail.com>",
+    "author": "aztice",
+    "committer": "web-flow",
+    "date": "2025-10-13T04:12:07+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/e9f291016a2dd5f5b860359e39a123eced11b4ba"
+  },
+  {
+    "sha": "290c4da4b2aefc6e9911949cf3eb303d2d7402d1",
+    "message": "time string format in progress bar (#75736)",
+    "author": "MayYouBeProsperous",
+    "committer": "web-flow",
+    "date": "2025-10-13T03:59:34+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/290c4da4b2aefc6e9911949cf3eb303d2d7402d1"
+  },
+  {
+    "sha": "5beed3914026da591c3154240ed153f6311219b1",
+    "message": "clean py3.8 in dockerfile (#75732)\n\n* clean py3.8 in dockerfile - part\n\n* fix",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-10-13T03:55:54+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/5beed3914026da591c3154240ed153f6311219b1"
+  },
+  {
+    "sha": "7a868367942a29ec3bd7db9a38a218c30a7bb49e",
+    "message": "replace mkldnn to onednn in strings (#75745)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-10-13T03:47:28+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/7a868367942a29ec3bd7db9a38a218c30a7bb49e"
+  },
+  {
+    "sha": "7975fafc4616502c3cce3464391f4699109a3b68",
+    "message": "cuda13 almalinux trt (#75695)",
+    "author": "swgu98",
+    "committer": "web-flow",
+    "date": "2025-10-13T02:37:11+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/7975fafc4616502c3cce3464391f4699109a3b68"
+  },
+  {
+    "sha": "402b9771f8cd218e09b102e76ac7299998d2254b",
+    "message": "[XPU] Auto bump XHPC to 20251010 (#75751)",
+    "author": "paddle-xpu-bot",
+    "committer": "web-flow",
+    "date": "2025-10-13T02:25:06+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/402b9771f8cd218e09b102e76ac7299998d2254b"
+  },
+  {
+    "sha": "822488856e63efb3d269ba0980923b0cba708492",
+    "message": "【pipeparellal】 PipelineParallel  support  dynamic_shape (#75724)\n\n* add log\n\n* support dynamic_shape",
+    "author": "xiaoguoguo626807",
+    "committer": "web-flow",
+    "date": "2025-10-13T02:02:20+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/822488856e63efb3d269ba0980923b0cba708492"
+  },
+  {
+    "sha": "fcf3c3f74a70937f13175c83d6ea96da9f65b361",
+    "message": "Disable CUBLAS TF32 for default for better precision. (#75476)",
+    "author": "A-nnonymous",
+    "committer": "web-flow",
+    "date": "2025-10-13T01:56:47+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/fcf3c3f74a70937f13175c83d6ea96da9f65b361"
+  },
+  {
+    "sha": "cf92c0c52e6d19901ddfd9387bbe3263a911bcd9",
+    "message": "[CI] Add Report Preview URLs Workflow (#75687)",
+    "author": "ooooo-create",
+    "committer": "web-flow",
+    "date": "2025-10-12T18:29:05+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/cf92c0c52e6d19901ddfd9387bbe3263a911bcd9"
+  },
+  {
+    "sha": "08fe857fc95e081b3fb8ac46c3ecf964edcd73c2",
+    "message": "[SOT] Support builtin dispatch for `is_compiled_with_onednn` (#75747)\n\n\n\n---------\n\nCo-authored-by: Nyakku Shigure <sigure.qaq@gmail.com>",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-10-12T12:33:28+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/08fe857fc95e081b3fb8ac46c3ecf964edcd73c2"
+  },
+  {
+    "sha": "67594476d7ef14ee668939c7d5e2bbf2c279562e",
+    "message": "Replace `mkldnn` with `onednn` in `test_build_strategy.py` (#75746)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-10-12T09:52:46+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/67594476d7ef14ee668939c7d5e2bbf2c279562e"
+  },
+  {
+    "sha": "2c02b6c9182ea3b8d19d0c9dbde86df0ce0e656a",
+    "message": "[Test] Move cpp unittests to test directory (#75632)\n\n---------\n\nCo-authored-by: copilot-swe-agent[bot] <198982749+Copilot@users.noreply.github.com>\nCo-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>",
+    "author": "SigureMo",
+    "committer": "web-flow",
+    "date": "2025-10-11T15:16:12+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/2c02b6c9182ea3b8d19d0c9dbde86df0ce0e656a"
+  },
+  {
+    "sha": "4f3effe6fc3f1a2618ef93848f105be936106c84",
+    "message": " rename test_mkldnn_matmul_elementwise_add_fuse_pass [fluid_ops] (#75572)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-10-11T11:00:47+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/4f3effe6fc3f1a2618ef93848f105be936106c84"
+  },
+  {
+    "sha": "91a4c15f330b79a90ad650b9df17ce2ecf4977a4",
+    "message": "Fix im2col cpu (#75731)\n\n* fix: prevent memcpy over-read in im2col_sh1sw1dh1dw1ph1pw1 NCHW branches\n\n- Add bounds clamping for all memcpy operations in the specialized fast path\n- Add zero-fill for shortfall cases to ensure complete output tensor coverage\n- Maintain performance by using memcpy when safe, falling back to element-wise operations only when necessary\n\n* fix: prevent memcpy over-read in filter_width==1 case of im2col_sh1sw1dh1dw1ph1pw1\n\n- Fix unsafe memcpy in NCHW path when filter_width == 1\n- Prevent negative size_t conversion when output_width < plw + prw\n- Clamp copy size to available source span (im_width) to avoid over-read\n- Add zero-fill for shortfall cases to ensure complete output coverage\n\n* fix: enhance im2col_common to prevent overflow in arithmetic operations\n\n- Convert dimensions to 64-bit integers to avoid overflow during calculations\n- Update index calculations for col and im arrays to use 64-bit arithmetic\n- Ensure safe access to tensor data by checking bounds before indexing",
+    "author": "scyyh11",
+    "committer": "web-flow",
+    "date": "2025-10-11T09:09:35+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/91a4c15f330b79a90ad650b9df17ce2ecf4977a4"
+  },
+  {
+    "sha": "f556d044daab995d0e6b4211dfd49c7d29f44243",
+    "message": "[XPU] support index_elementwise_get kernel (#75486)",
+    "author": "cqulilujia",
+    "committer": "web-flow",
+    "date": "2025-10-11T07:59:43+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/f556d044daab995d0e6b4211dfd49c7d29f44243"
+  },
+  {
+    "sha": "ea2cc9728b79ac21e36a0c9c591f5fc837c01c1e",
+    "message": "refractor & fix moe_permute (#75725)\n\n* refractor & fix moe_permute\n\n* refractor",
+    "author": "A-nnonymous",
+    "committer": "web-flow",
+    "date": "2025-10-11T07:56:45+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/ea2cc9728b79ac21e36a0c9c591f5fc837c01c1e"
+  },
+  {
+    "sha": "fe2a8fcfffb98c394996b01bd9a8fdc0f36b8829",
+    "message": "【CUDA Kernel No.132】moe_gate_dispatch_permute_grad算子Kernel修复 -part (#75711)",
+    "author": "Le-soleile",
+    "committer": "web-flow",
+    "date": "2025-10-11T06:20:16+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/fe2a8fcfffb98c394996b01bd9a8fdc0f36b8829"
+  },
+  {
+    "sha": "fabaa950eb50137b949350eae62915ef01255ddd",
+    "message": "add python3.13 in build_utils.sh (#75723)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-10-11T03:39:03+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/fabaa950eb50137b949350eae62915ef01255ddd"
+  },
+  {
+    "sha": "abb153b8da77c2cf792988c4f4ae069176cc6a42",
+    "message": "python2.7 change to python in pyCov_multithreading (#75669)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-10-11T03:37:40+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/abb153b8da77c2cf792988c4f4ae069176cc6a42"
+  },
+  {
+    "sha": "d30a353b7e5967c1874cf3c418b55623260e6857",
+    "message": "【CUDA Kernel No.81】moe_unpermute算子Kernel修复 -part  (#75644)\n\n* Add moe_unpermute_kernel.h\n\n* 修复typo",
+    "author": "Le-soleile",
+    "committer": "web-flow",
+    "date": "2025-10-11T02:55:28+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/d30a353b7e5967c1874cf3c418b55623260e6857"
+  },
+  {
+    "sha": "3dd52c5b86a1e78d3dfab1ffeb034523dc4f7f7b",
+    "message": "【CUDA Kernel No.39】collect_fpn_proposals算子Kernel修复 -part (#75665)\n\n* 【CUDA Kernel No.39】collect_fpn_proposals算子Kernel修复\n\n* fix index path",
+    "author": "youge325",
+    "committer": "web-flow",
+    "date": "2025-10-11T02:54:45+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/3dd52c5b86a1e78d3dfab1ffeb034523dc4f7f7b"
+  },
+  {
+    "sha": "474d1ab1f2ee9339f4cafb9cbbaf64473868e2e4",
+    "message": "fix comparison warning (#75652)\n\n* fix comparison warning\n\n* fix",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-10-11T02:37:28+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/474d1ab1f2ee9339f4cafb9cbbaf64473868e2e4"
+  },
+  {
+    "sha": "3c407fa2f527fb4c5f6ab94b50fe52f654c1262d",
+    "message": "[Test] Remove deprecated uts (part3) (#75730)",
+    "author": "SigureMo",
+    "committer": "web-flow",
+    "date": "2025-10-11T02:25:50+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/3c407fa2f527fb4c5f6ab94b50fe52f654c1262d"
+  },
+  {
+    "sha": "d0c2788e04670a484ffd70a2be7ed36ca4244921",
+    "message": "del deprecated uts part2 (#75726)",
+    "author": "swgu98",
+    "committer": "web-flow",
+    "date": "2025-10-10T16:41:33+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/d0c2788e04670a484ffd70a2be7ed36ca4244921"
+  },
+  {
+    "sha": "ee159d05944b4aff3ad1f300d968e76a7f1ebc91",
+    "message": "【CUDA Kernel No.53】fused_token_prune算子Kernel修复 -part (#75701)",
+    "author": "Le-soleile",
+    "committer": "web-flow",
+    "date": "2025-10-10T13:17:12+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/ee159d05944b4aff3ad1f300d968e76a7f1ebc91"
+  },
+  {
+    "sha": "129fab3f0dd04775b96386b1a8e862dc69bace3d",
+    "message": "[XPU] Auto bump XHPC to 20251007 (#75688)",
+    "author": "paddle-xpu-bot",
+    "committer": "web-flow",
+    "date": "2025-10-10T12:29:06+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/129fab3f0dd04775b96386b1a8e862dc69bace3d"
+  },
+  {
+    "sha": "451814ca62092d1cc2616ce93bb46c603f591c36",
+    "message": "【CUDA Kernel No.57】global_scatter算子Kernel修复 -part (#75699)",
+    "author": "Le-soleile",
+    "committer": "web-flow",
+    "date": "2025-10-10T12:13:16+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/451814ca62092d1cc2616ce93bb46c603f591c36"
+  },
+  {
+    "sha": "0f34ab60df59c52c7302df1c63f53d20b87e916b",
+    "message": "【CUDA Kernel No.122】expand_modality_expert_id算子Kernel修复 -part (#75708)",
+    "author": "Le-soleile",
+    "committer": "web-flow",
+    "date": "2025-10-10T12:12:54+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/0f34ab60df59c52c7302df1c63f53d20b87e916b"
+  },
+  {
+    "sha": "317fd38c7dbfdcf8c449dfe614500e4b9744f24d",
+    "message": "fix docstring about icdf and cdf (#75594)",
+    "author": "Echo-Nie",
+    "committer": "web-flow",
+    "date": "2025-10-10T11:40:32+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/317fd38c7dbfdcf8c449dfe614500e4b9744f24d"
+  },
+  {
+    "sha": "cc7c203c3a2dd5c44b4b7b71af3baed7b53e616c",
+    "message": "[Stride] Add New Flag to Force Contig Output (#75679)\n\n* [Stride] Add New Flag to Force Contig Output\n\n* refine\n\n* refine\n\n* refine\n\n* add scale",
+    "author": "Eddie-Wang1120",
+    "committer": "web-flow",
+    "date": "2025-10-10T11:27:34+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/cc7c203c3a2dd5c44b4b7b71af3baed7b53e616c"
+  },
+  {
+    "sha": "156d91584ff00df3afa0c673206545bbba2453e7",
+    "message": "【CUDA Kernel No.118】yolo_box_post算子Kernel修复-part (#75636)\n\n* Add gpu/yolo_box_post_kernel.h\n\n* Delete struct",
+    "author": "Le-soleile",
+    "committer": "web-flow",
+    "date": "2025-10-10T11:08:11+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/156d91584ff00df3afa0c673206545bbba2453e7"
+  },
+  {
+    "sha": "315380dd06352367677f1c5e8ab23102f424f4f1",
+    "message": "【CUDA Kernel No.16】masked_multihead_attention算子Kernel修复 -part (#75706)",
+    "author": "Le-soleile",
+    "committer": "web-flow",
+    "date": "2025-10-10T11:07:30+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/315380dd06352367677f1c5e8ab23102f424f4f1"
+  },
+  {
+    "sha": "5fee75b9b6fa3ae4cc2cbe98423862ed35ed121b",
+    "message": "【CUDA Kernel No.121】cal_aux_loss算子Kernel修复-part (#75639)\n\n* Add cal_aux_loss_kernel.h\n\n* Delete",
+    "author": "Le-soleile",
+    "committer": "web-flow",
+    "date": "2025-10-10T11:06:04+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/5fee75b9b6fa3ae4cc2cbe98423862ed35ed121b"
+  },
+  {
+    "sha": "f63c8696dfabab2ecbdda0c6fe81650fa6badb9f",
+    "message": "【CUDA Kernel No.23】ap_trivial_fusion_end算子Kernel修复 (#75661)",
+    "author": "youge325",
+    "committer": "web-flow",
+    "date": "2025-10-10T11:05:45+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/f63c8696dfabab2ecbdda0c6fe81650fa6badb9f"
+  },
+  {
+    "sha": "9728363292c6d84662598dc7b4f09b3305da831c",
+    "message": "【CUDA Kernel No.45】cvm_grad算子Kernel修复 -part (#75704)",
+    "author": "Le-soleile",
+    "committer": "web-flow",
+    "date": "2025-10-10T11:05:28+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/9728363292c6d84662598dc7b4f09b3305da831c"
+  },
+  {
+    "sha": "eec809417761edaeae193c3ca9641c0e5ab0af99",
+    "message": "【CUDA Kernel No.17】qkv_unpack_mha算子Kernel修复 -part (#75707)",
+    "author": "Le-soleile",
+    "committer": "web-flow",
+    "date": "2025-10-10T11:03:40+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/eec809417761edaeae193c3ca9641c0e5ab0af99"
+  },
+  {
+    "sha": "a8e795e9cc53e1418bb435a415242d174bac049b",
+    "message": "【CUDA Kernel No.133】moe_gate_dispatch_permute算子Kernel修复-part (#75713)",
+    "author": "Le-soleile",
+    "committer": "web-flow",
+    "date": "2025-10-10T11:03:20+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/a8e795e9cc53e1418bb435a415242d174bac049b"
+  },
+  {
+    "sha": "ffa1da05f444720b9a2af90f75c348fc51e319da",
+    "message": "【CUDA Kernel No.10】fused_softmax_mask算子Kernel修复 (#75655)",
+    "author": "youge325",
+    "committer": "web-flow",
+    "date": "2025-10-10T09:05:37+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/ffa1da05f444720b9a2af90f75c348fc51e319da"
+  },
+  {
+    "sha": "41d039969c243db78e23ca398607fff596774d47",
+    "message": " 【CUDA Kernel No.123】ext_build_src_rank_and_local_expert_id算子Kernel修复 -part (#75709)",
+    "author": "Le-soleile",
+    "committer": "web-flow",
+    "date": "2025-10-10T09:05:18+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/41d039969c243db78e23ca398607fff596774d47"
+  },
+  {
+    "sha": "9fdd9da944a760808dbc79c8b208c612a094675d",
+    "message": "Bigtensor排查修复[Paddle/paddle/phi/kernels/funcs] (#75523)\n\n* fix\n\n* fix",
+    "author": "cszdrg",
+    "committer": "web-flow",
+    "date": "2025-10-10T08:34:43+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/9fdd9da944a760808dbc79c8b208c612a094675d"
+  },
+  {
+    "sha": "f1d40b3ba7fd4ea9e742153595cf6cf84c2f83b0",
+    "message": "remove unused variable in test_standalone_custom_event.py (#75617)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-10-10T08:01:00+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/f1d40b3ba7fd4ea9e742153595cf6cf84c2f83b0"
+  },
+  {
+    "sha": "4fbf4f3be2023eab67689d566f0d5c92e149fb68",
+    "message": "change to python3.10 in tools/externalError/start.sh (#75686)\n\n* change to python3.9 in tools/externalError/start.sh\n\n* fix\n\n* ci",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-10-10T08:00:31+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/4fbf4f3be2023eab67689d566f0d5c92e149fb68"
+  },
+  {
+    "sha": "f3c8f1594c20d7b4c9ee8bf69abce48971b36339",
+    "message": "【CUDA Kernel No.56】global_gather算子Kernel修复 -part (#75700)",
+    "author": "Le-soleile",
+    "committer": "web-flow",
+    "date": "2025-10-10T07:59:30+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/f3c8f1594c20d7b4c9ee8bf69abce48971b36339"
+  },
+  {
+    "sha": "c2ee5668eb4c7b402362cb38bd97d2f4fae4a8eb",
+    "message": "fix(test): Refine type promotion check in logical_op test (#75702)",
+    "author": "LiaoYFBH",
+    "committer": "web-flow",
+    "date": "2025-10-10T07:58:52+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/c2ee5668eb4c7b402362cb38bd97d2f4fae4a8eb"
+  },
+  {
+    "sha": "28d8a05fc40301b3e78b46f278db19ae2867a7ad",
+    "message": "【CUDA Kernel No.124】fp8_quant_blockwise算子Kernel修复 -part (#75710)",
+    "author": "Le-soleile",
+    "committer": "web-flow",
+    "date": "2025-10-10T07:57:48+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/28d8a05fc40301b3e78b46f278db19ae2867a7ad"
+  },
+  {
+    "sha": "6a0df8892be3dbf76627591d67633293a48653c4",
+    "message": "【CUDA Kernel No.35】Add c_scatter_kernel.h -part (#75653)",
+    "author": "algorithm1832",
+    "committer": "web-flow",
+    "date": "2025-10-10T07:29:28+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/6a0df8892be3dbf76627591d67633293a48653c4"
+  },
+  {
+    "sha": "f35180ff821fd53b080e0aca84f8111dbcfdda0e",
+    "message": "【CUDA Kernel No.107】shuffle_channel算子Kernel修复 -part  (#75608)\n\n* ShuffleChannelOpCUDAKernel->ShuffleChannelOpKernel\n\n* Add gpu/shuffle_channel_kernel.h",
+    "author": "Le-soleile",
+    "committer": "web-flow",
+    "date": "2025-10-10T07:28:54+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/f35180ff821fd53b080e0aca84f8111dbcfdda0e"
+  },
+  {
+    "sha": "184c375402ff5f5b159a710a9aa98b7ca62f5133",
+    "message": "【CUDA Kernel No.135】moe_ops_partial_nosoftmaxtopk算子Kernel修复-part (#75715)",
+    "author": "Le-soleile",
+    "committer": "web-flow",
+    "date": "2025-10-10T07:27:52+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/184c375402ff5f5b159a710a9aa98b7ca62f5133"
+  },
+  {
+    "sha": "6be5cf3ad702df59a202fe6fa53313ab8cece9a5",
+    "message": "【CUDA Kernel No.134】moe_ops_partial_nosoftmaxtopk_grad算子Kernel修复-part (#75714)",
+    "author": "Le-soleile",
+    "committer": "web-flow",
+    "date": "2025-10-10T07:24:55+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/6be5cf3ad702df59a202fe6fa53313ab8cece9a5"
+  },
+  {
+    "sha": "b8e0be6a6de085ab26c36aafdadc2d5ba537621c",
+    "message": "fix enable_use_gpu cases for custom device (#75694)",
+    "author": "YqGe585",
+    "committer": "web-flow",
+    "date": "2025-10-10T07:23:03+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/b8e0be6a6de085ab26c36aafdadc2d5ba537621c"
+  },
+  {
+    "sha": "32c9a2e42f913d7e9f38d01ede42baf9ed6869b6",
+    "message": "Fix skip cases for custom device (#75524)\n\n* random case skip custom device",
+    "author": "YqGe585",
+    "committer": "web-flow",
+    "date": "2025-10-10T06:47:57+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/32c9a2e42f913d7e9f38d01ede42baf9ed6869b6"
+  },
+  {
+    "sha": "f46666d01523a44dacf86611686ba993bc246057",
+    "message": "【CUDA Kernel No.42】correlation_grad_kernel算子Kernel修复-part (#75633)\n\n* 【CUDA Kernel No.42】correlation_grad_kernel算子Kernel修复\n\n* Rename CorrelationGradKernel to CorrelationCUDAGradKernel\n\n* Fix formatting of CorrelationCUDAGradKernel function",
+    "author": "tjujingzong",
+    "committer": "web-flow",
+    "date": "2025-10-10T06:47:44+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/f46666d01523a44dacf86611686ba993bc246057"
+  },
+  {
+    "sha": "2030952797831e789c2a567f4a7a64a3e1c783e7",
+    "message": "delete deprecated uts part1 (#75712)\n\n* delete deprecated uts part1\n\n* import `convert` from test/rnn\n\n* empty commit\n\n---------\n\nCo-authored-by: SigureMo <sigure.qaq@gmail.com>",
+    "author": "swgu98",
+    "committer": "web-flow",
+    "date": "2025-10-10T06:29:05+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/2030952797831e789c2a567f4a7a64a3e1c783e7"
+  },
+  {
+    "sha": "abc3817312824e26e9dd02c4e5d40e930f4786aa",
+    "message": "fix misused pinned memory for custom device (#75593)",
+    "author": "YqGe585",
+    "committer": "web-flow",
+    "date": "2025-10-10T06:10:10+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/abc3817312824e26e9dd02c4e5d40e930f4786aa"
+  },
+  {
+    "sha": "f684ab119ba7d85a0b5a4677bb7f7c8a8fc332df",
+    "message": "[Fix] Fix segmentation fault in im2col fast path due to unsafe memcpy over-read (#75716)\n\n* fix: prevent memcpy over-read in im2col_sh1sw1dh1dw1ph1pw1 NCHW branches\n\n- Add bounds clamping for all memcpy operations in the specialized fast path\n- Add zero-fill for shortfall cases to ensure complete output tensor coverage\n- Maintain performance by using memcpy when safe, falling back to element-wise operations only when necessary\n\n* fix: prevent memcpy over-read in filter_width==1 case of im2col_sh1sw1dh1dw1ph1pw1\n\n- Fix unsafe memcpy in NCHW path when filter_width == 1\n- Prevent negative size_t conversion when output_width < plw + prw\n- Clamp copy size to available source span (im_width) to avoid over-read\n- Add zero-fill for shortfall cases to ensure complete output coverage",
+    "author": "scyyh11",
+    "committer": "web-flow",
+    "date": "2025-10-10T04:58:35+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/f684ab119ba7d85a0b5a4677bb7f7c8a8fc332df"
+  },
+  {
+    "sha": "88e39898fff94abf5335b21fd123bce3fee1b77d",
+    "message": "add support for CUDA 13 on Windows (#75654)",
+    "author": "youge325",
+    "committer": "web-flow",
+    "date": "2025-10-10T03:41:54+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/88e39898fff94abf5335b21fd123bce3fee1b77d"
+  },
+  {
+    "sha": "f1cef4394b177dbd055ab2680fd492ccba7e7e3e",
+    "message": "[Stride] Support Strided Grad Functions (#75678)\n\n* [Stride] Support Strided Grad Functions\n\n* refine\n\n* refine\n\n* refine",
+    "author": "Eddie-Wang1120",
+    "committer": "web-flow",
+    "date": "2025-10-10T03:12:40+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/f1cef4394b177dbd055ab2680fd492ccba7e7e3e"
+  },
+  {
+    "sha": "2350890dcfbf436792ada7f3a4c3dcc66996d36d",
+    "message": "[Stride] Refine Implementation of Strided Matmul & Indexing Kernel (#75673)\n\n* init\n\n* refine\n\n* add index && reduce grad\n\n* add eager_gen\n\n* refine\n\n* add matmul and indexing support for stride\n\n* refine\n\n* refine\n\n* refine",
+    "author": "Eddie-Wang1120",
+    "committer": "web-flow",
+    "date": "2025-10-10T03:11:39+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/2350890dcfbf436792ada7f3a4c3dcc66996d36d"
+  },
+  {
+    "sha": "fbeed8d964055335c570e0d61ae920792c4c8d78",
+    "message": "[Stride] Add Strided Compute kernel into strided_compute_op_list (#75528)\n\n* init\n\n* refine\n\n* refine\n\n* refine",
+    "author": "Eddie-Wang1120",
+    "committer": "web-flow",
+    "date": "2025-10-10T03:10:43+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/fbeed8d964055335c570e0d61ae920792c4c8d78"
+  },
+  {
+    "sha": "9afda94bcc425c9714dccbe39b7f863c8214118d",
+    "message": "remove unused variables (#75656)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-10-10T03:04:21+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/9afda94bcc425c9714dccbe39b7f863c8214118d"
+  },
+  {
+    "sha": "de17be0acae1666e09f3d9ff3c3f74bf52294e28",
+    "message": "clean non-existent tests in static_mode_white_list (#75670)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-10-10T03:02:09+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/de17be0acae1666e09f3d9ff3c3f74bf52294e28"
+  },
+  {
+    "sha": "0e68532246509e32f20ca923ceea04972cf9fd3b",
+    "message": "clean py3.8 in install_python.sh (#75685)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-10-10T03:00:29+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/0e68532246509e32f20ca923ceea04972cf9fd3b"
+  },
+  {
+    "sha": "063bf3a26b4df376f154fb4e20b6622a1f8ad90e",
+    "message": "[深度对齐] mod (#75588)\n\n* fix\n\n* fix\n\n* fix\n\n* fix",
+    "author": "cszdrg",
+    "committer": "web-flow",
+    "date": "2025-10-10T02:54:47+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/063bf3a26b4df376f154fb4e20b6622a1f8ad90e"
+  },
+  {
+    "sha": "4fec86b19d2e36ec7d07c6350c285135e861ff34",
+    "message": "【CUDA Kernel No.12】fused_stack_transpose_quant_kernel算子Kernel修复 (#75658)",
+    "author": "youge325",
+    "committer": "web-flow",
+    "date": "2025-10-10T02:49:18+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/4fec86b19d2e36ec7d07c6350c285135e861ff34"
+  },
+  {
+    "sha": "e7a189892bebcb8e7457fad71c6b26c01dfdeeef",
+    "message": "【CUDA Kernel No.21】ap_facade算子Kernel修复 (#75659)",
+    "author": "youge325",
+    "committer": "web-flow",
+    "date": "2025-10-10T02:48:51+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/e7a189892bebcb8e7457fad71c6b26c01dfdeeef"
+  },
+  {
+    "sha": "25088b24d1ee96671dcbb3abb43f4745db9d7ef1",
+    "message": "【CUDA Kernel No.x22】ap_trivial_fusion_begin算子Kernel修复 -part (#75660)",
+    "author": "youge325",
+    "committer": "web-flow",
+    "date": "2025-10-10T02:48:32+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/25088b24d1ee96671dcbb3abb43f4745db9d7ef1"
+  },
+  {
+    "sha": "e5c465c235f2879656b50099d2d7a8db15d85742",
+    "message": "【CUDA Kernel No.24】ap_variadic算子Kernel修复 -part (#75662)\n\n* 【CUDA Kernel No.24】ap_variadic算子Kernel修复 -part\n\n* fix correlation kernel declaration",
+    "author": "youge325",
+    "committer": "web-flow",
+    "date": "2025-10-10T02:47:42+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/e5c465c235f2879656b50099d2d7a8db15d85742"
+  },
+  {
+    "sha": "d270dc6c7dac107bc354d19a675aa4df899f415a",
+    "message": "【CUDA Kernel No.26】barrier算子Kernel修复 (#75663)",
+    "author": "youge325",
+    "committer": "web-flow",
+    "date": "2025-10-10T02:47:11+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/d270dc6c7dac107bc354d19a675aa4df899f415a"
+  },
+  {
+    "sha": "aa04fc84b5f845619c8bf886da9cdf883d51b767",
+    "message": "【CUDA Kernel No.36】c_softmax_with_cross_entropy_grad算子Kernel修复 (#75664)",
+    "author": "youge325",
+    "committer": "web-flow",
+    "date": "2025-10-10T02:46:41+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/aa04fc84b5f845619c8bf886da9cdf883d51b767"
+  },
+  {
+    "sha": "eb7a13ab8f79546a6721aa1dd9a5f2c60c21a32c",
+    "message": "【CUDA Kernel No.40】comm_init_all算子Kernel修复 -part (#75666)",
+    "author": "youge325",
+    "committer": "web-flow",
+    "date": "2025-10-10T02:44:58+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/eb7a13ab8f79546a6721aa1dd9a5f2c60c21a32c"
+  },
+  {
+    "sha": "882c41e98c4ded63d6e97bd7a4b57186b209044b",
+    "message": "【CUDA Kernel No.43】correlation算子Kernel修复 -part (#75667)\n\n* 【CUDA Kernel No.43】correlation算子Kernel修复\n\n* fix index path",
+    "author": "youge325",
+    "committer": "web-flow",
+    "date": "2025-10-10T02:42:42+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/882c41e98c4ded63d6e97bd7a4b57186b209044b"
+  },
+  {
+    "sha": "73bdf47cfd21ac2c16eb037f79c300e57bf27a78",
+    "message": "【CUDA Kernel No.120】cal_aux_loss_grad算子Kernel修复-part (#75637)",
+    "author": "Le-soleile",
+    "committer": "web-flow",
+    "date": "2025-10-10T02:32:54+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/73bdf47cfd21ac2c16eb037f79c300e57bf27a78"
+  },
+  {
+    "sha": "b4f9f2a30d5eabbe7c3be90165fd73638a10a215",
+    "message": "【CUDA Kernel No.91】partial_recv算子Kernel修复 -part (#75641)",
+    "author": "Le-soleile",
+    "committer": "web-flow",
+    "date": "2025-10-10T02:32:34+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/b4f9f2a30d5eabbe7c3be90165fd73638a10a215"
+  },
+  {
+    "sha": "63fd5a7547cef8ed70733b3336feeb6e9aea7863",
+    "message": "【CUDA Kernel No.66】l1_norm_grad算子Kernel修复 -part (#75647)",
+    "author": "Le-soleile",
+    "committer": "web-flow",
+    "date": "2025-10-10T02:32:10+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/63fd5a7547cef8ed70733b3336feeb6e9aea7863"
+  },
+  {
+    "sha": "f042d76489fc87a44d1733995c24d5a9b07fd212",
+    "message": "【CUDA Kernel No.33】Add c_concat_kernel.h -part (#75648)",
+    "author": "algorithm1832",
+    "committer": "web-flow",
+    "date": "2025-10-10T02:31:45+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/f042d76489fc87a44d1733995c24d5a9b07fd212"
+  },
+  {
+    "sha": "1f15c626fde879725390441a4f1517a7d6afbb82",
+    "message": "【UnitTestFix No.6】test_gather_op 单测 优化及新增特性 (#75621)\n\n* feat: 增加特性以及新增特性\n\n* fix: some bugs..\n\n* fix: ruff",
+    "author": "aztice",
+    "committer": "web-flow",
+    "date": "2025-10-10T02:30:41+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/1f15c626fde879725390441a4f1517a7d6afbb82"
+  },
+  {
+    "sha": "4083e6dfb68a7218a74cdc8f20271e0ef1a123de",
+    "message": "clean unused variables in test/prim/pir_prim/ (#75619)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-10-10T02:26:46+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/4083e6dfb68a7218a74cdc8f20271e0ef1a123de"
+  },
+  {
+    "sha": "1be943e12b5be37b97bda1910eb24dcb2f00cf3c",
+    "message": "[Compat] Allow user temporary disable torch proxy by guard (#75651)",
+    "author": "SigureMo",
+    "committer": "web-flow",
+    "date": "2025-10-09T15:23:22+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/1be943e12b5be37b97bda1910eb24dcb2f00cf3c"
+  },
+  {
+    "sha": "d4c07737855b8ca69ee9db79d143c488142594d6",
+    "message": "[XPU] Auto bump XHPC to 20251002 (#75674)",
+    "author": "paddle-xpu-bot",
+    "committer": "web-flow",
+    "date": "2025-10-09T06:54:48+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/d4c07737855b8ca69ee9db79d143c488142594d6"
+  },
+  {
+    "sha": "84ac555230286b8539a443d25875bdd96edec47f",
+    "message": "【CUDA Kernel No.4 】fused_bias_dropout_residual_layer_norm_kernel算子Kernel修复 -part(#75625)",
+    "author": "wanglezz",
+    "committer": "web-flow",
+    "date": "2025-10-09T03:47:24+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/84ac555230286b8539a443d25875bdd96edec47f"
+  },
+  {
+    "sha": "37488b854cf2d300c068fde5adf592aeaa20da65",
+    "message": "【CUDA Kernel No.5 】fused_embedding_eltwise_layernorm_kernel算子Kernel修复 -part (#75626)",
+    "author": "wanglezz",
+    "committer": "web-flow",
+    "date": "2025-10-09T03:45:54+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/37488b854cf2d300c068fde5adf592aeaa20da65"
+  },
+  {
+    "sha": "3b674aa2f0db8b9cb41c6d0738e3ebfebab993cd",
+    "message": "【Fix: test_compare_op.py】修复错误API (#75628)",
+    "author": "aztice",
+    "committer": "web-flow",
+    "date": "2025-10-09T03:38:53+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/3b674aa2f0db8b9cb41c6d0738e3ebfebab993cd"
+  },
+  {
+    "sha": "b51d97ff7ff0bdac6a16380ee90100b787979b05",
+    "message": "[CI] Fix framework unittests exit with code `0xc000007b` on windows inference (#75631)",
+    "author": "swgu98",
+    "committer": "web-flow",
+    "date": "2025-09-30T11:41:45+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/b51d97ff7ff0bdac6a16380ee90100b787979b05"
+  },
+  {
+    "sha": "410bf3323a1fe4ebff2dba3b15e5c0e0c586e004",
+    "message": "[Test] Use `dygraph.guard` to switch to dygraph mode in `legacy_test` (#75627)",
+    "author": "aztice",
+    "committer": "web-flow",
+    "date": "2025-09-30T11:21:10+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/410bf3323a1fe4ebff2dba3b15e5c0e0c586e004"
+  },
+  {
+    "sha": "4e50073f3b82863d36f51b2c240b4842528d4dc4",
+    "message": "cuda13 test problem (#75509)\n\n* cuda13\n\n* fix",
+    "author": "swgu98",
+    "committer": "web-flow",
+    "date": "2025-09-30T08:02:35+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/4e50073f3b82863d36f51b2c240b4842528d4dc4"
+  },
+  {
+    "sha": "208fb7687a43f8c4e9e493e545f07b2d560f4749",
+    "message": "【CUDA Kernel No.102】row_conv算子Kernel修复 -part  (#75562)\n\n* Fix row_conv_kernel\n\n* Delete grad",
+    "author": "Le-soleile",
+    "committer": "web-flow",
+    "date": "2025-09-30T06:24:27+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/208fb7687a43f8c4e9e493e545f07b2d560f4749"
+  },
+  {
+    "sha": "4c654b4d6cfafacec7ee78ff54037dd109436d0a",
+    "message": "【CUDA Kernel No.3 】fused_bias_dropout_residual_layer_norm_grad_kernel算子Kernel修复 -part (#75601)",
+    "author": "wanglezz",
+    "committer": "web-flow",
+    "date": "2025-09-30T06:23:13+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/4c654b4d6cfafacec7ee78ff54037dd109436d0a"
+  },
+  {
+    "sha": "c43a0dfe16ad20fccda14f810ac3f1af730c5bc0",
+    "message": "【CUDA Kernel No.112】stft_grad算子Kernel修复-part (#75614)\n\n* Add include\n\n* Add stft_grad_kernel.h",
+    "author": "Le-soleile",
+    "committer": "web-flow",
+    "date": "2025-09-30T06:20:38+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/c43a0dfe16ad20fccda14f810ac3f1af730c5bc0"
+  },
+  {
+    "sha": "e8e7feffe36147c6cb587d4abb7b95ce0a5022d5",
+    "message": "【UnitTestFix No.17】test_flash_attention 单测 修复 (#75620)",
+    "author": "aztice",
+    "committer": "web-flow",
+    "date": "2025-09-30T06:20:20+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/e8e7feffe36147c6cb587d4abb7b95ce0a5022d5"
+  },
+  {
+    "sha": "bf19e3c7940ec48cf27a76d9996521f981f7256d",
+    "message": "【CUDA Kernel No.101】row_conv_grad算子Kernel修复 -part  (#75554)\n\n* Update __init__.py\n\nadd lu_solve\n\n* fix\n\n* Revert \"Update __init__.py\"\n\nThis reverts commit 481c6e9119a77c6d6dfc2290373888362ffb67fd.\n\n* Fix row_conv_grad_kernel\n\n* Trigger CI\n\n* Fix row_conv_grad_kernel.h",
+    "author": "Le-soleile",
+    "committer": "web-flow",
+    "date": "2025-09-30T06:18:11+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/bf19e3c7940ec48cf27a76d9996521f981f7256d"
+  },
+  {
+    "sha": "7201cc24d2362111174e666ea6e0104eacdabd19",
+    "message": "fix moe_permute and moe_unpermute OOB error (#75607)",
+    "author": "sneaxiy",
+    "committer": "web-flow",
+    "date": "2025-09-30T05:25:28+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/7201cc24d2362111174e666ea6e0104eacdabd19"
+  },
+  {
+    "sha": "c5b1fa242cd413df3bfc2079ace2ad07acd53e9f",
+    "message": "【CUDA Kernel No.115】uniform_random_batch_size_like算子Kernel修复-part (#75615)",
+    "author": "Le-soleile",
+    "committer": "web-flow",
+    "date": "2025-09-30T03:56:08+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/c5b1fa242cd413df3bfc2079ace2ad07acd53e9f"
+  },
+  {
+    "sha": "0c7d24285bd916043bc154584080ba99b64e4ac0",
+    "message": "【UnitTestFix No.12】test_transformer_api 单测 优化 (#75610)",
+    "author": "aztice",
+    "committer": "web-flow",
+    "date": "2025-09-30T03:20:36+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/0c7d24285bd916043bc154584080ba99b64e4ac0"
+  },
+  {
+    "sha": "b417df60f628fa1161706300848db68708f0a4c9",
+    "message": "【CUDA Kernel No.104】sequence_expand算子Kernel修复 -part  (#75578)\n\n* Add include\n\n* Delet grad",
+    "author": "Le-soleile",
+    "committer": "web-flow",
+    "date": "2025-09-30T03:00:09+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/b417df60f628fa1161706300848db68708f0a4c9"
+  },
+  {
+    "sha": "c75c6147ad4adf8bcd60f0e9b25479e9eecc84a8",
+    "message": "Fix bug for backward vlog(#75590)",
+    "author": "DanielSun11",
+    "committer": "web-flow",
+    "date": "2025-09-30T02:23:02+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/c75c6147ad4adf8bcd60f0e9b25479e9eecc84a8"
+  },
+  {
+    "sha": "74f65f4f0301cc5dccad819578f50d53b7f7bd37",
+    "message": "【CUDA Kernel No.32】Add .h file for box_clip_kernel -part (#75592)\n\n* add and include .h file for box_clip_kernel\n\n* move gpu kernel box_clip_kernel and update includes",
+    "author": "algorithm1832",
+    "committer": "web-flow",
+    "date": "2025-09-30T02:07:34+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/74f65f4f0301cc5dccad819578f50d53b7f7bd37"
+  },
+  {
+    "sha": "f9b74fc7678de4890ad2744438da56e15172e675",
+    "message": "rename mkldnn to onednn in test/onednn/ (#75603)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-29T11:52:22+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/f9b74fc7678de4890ad2744438da56e15172e675"
+  },
+  {
+    "sha": "a5eff5140da69ae3918429c0e14269018fd37988",
+    "message": "rename mkldnn to onednn in test/quantization (#75599)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-29T11:51:00+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/a5eff5140da69ae3918429c0e14269018fd37988"
+  },
+  {
+    "sha": "66f89099023b184bcac7b6a7e15f339b46322c67",
+    "message": "【UnitTestFix No.2】test_adam_op 单测 优化 (#75494)\n\n* feat: 简化并优化代码\n\n基于 `adam_step`，将 `adam_step` 以及 `adamw_step` 合并\r\n移除 `adamw_step`\r\n将 `TestSparseAdamOp` class 的 逐元素比较缩短\n\n* feat: 种子随机化、配置合并为类\n\n1. 种子随机化\r\n2. 配置合并为类，适合拓展\n\n* moved: 移动至新PR\n\n* fix: Missing Parameter issue.\n\n* update: 减少函数使用\n\n* fixed: atol调整2e-5\n\n新改动1e-5过于严格\r\n改为2e-5避免报错\n\n* feat: 检测编译是否包含 WITH_CUDNN_FRONTEND\n\n不包含 WITH_CUDNN_FRONTEND，会报 kernel未注册错误。\r\nTherefore，增加检测机制。\n\n* moved: 移动至新PR\n\n单独文件单独PR\r\n非常抱歉，那个又搞错了...\n\n* special: Re-Testing\n\n* fix: ruff\n\n* remove: useless words",
+    "author": "aztice",
+    "committer": "web-flow",
+    "date": "2025-09-29T11:49:37+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/66f89099023b184bcac7b6a7e15f339b46322c67"
+  },
+  {
+    "sha": "5df86dc08f52274090b3da5dfbfaea91bb1490c3",
+    "message": "fix pp sync (#75365)",
+    "author": "Waynezee",
+    "committer": "web-flow",
+    "date": "2025-09-29T09:00:49+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/5df86dc08f52274090b3da5dfbfaea91bb1490c3"
+  },
+  {
+    "sha": "51769d30b977910a64319d9d4cfb5ec6f6e69af0",
+    "message": "【CUDA Kernel No.108】soft_relu_grad算子Kernel修复 -part (#75581)",
+    "author": "Le-soleile",
+    "committer": "web-flow",
+    "date": "2025-09-29T07:03:00+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/51769d30b977910a64319d9d4cfb5ec6f6e69af0"
+  },
+  {
+    "sha": "964e859d08ef17600b69ad4c1fc487d4496e161a",
+    "message": "fix input strided tensor in getitem (#75596)",
+    "author": "zhanghonggeng",
+    "committer": "web-flow",
+    "date": "2025-09-29T07:02:32+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/964e859d08ef17600b69ad4c1fc487d4496e161a"
+  },
+  {
+    "sha": "700c40ff85862986c628e6ee392ee3fd6e9a6f6c",
+    "message": "rename mkldnn in tools directory (#75595)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-29T06:47:05+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/700c40ff85862986c628e6ee392ee3fd6e9a6f6c"
+  },
+  {
+    "sha": "5195e11b692fc119e4b3e923d20849f494a57463",
+    "message": "fix namespace (#75589)",
+    "author": "YqGe585",
+    "committer": "web-flow",
+    "date": "2025-09-29T03:57:08+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/5195e11b692fc119e4b3e923d20849f494a57463"
+  },
+  {
+    "sha": "f2817437939b49d71b5789878d6207d0393e36eb",
+    "message": "change incubate_lbfgs (#75586)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-29T03:44:01+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/f2817437939b49d71b5789878d6207d0393e36eb"
+  },
+  {
+    "sha": "7c60675c2123f7855de73806052f7708df3276ef",
+    "message": "【CUDA Kernel No.106】shuffle_channel_grad算子Kernel修复 -part (#75580)",
+    "author": "Le-soleile",
+    "committer": "web-flow",
+    "date": "2025-09-29T03:42:12+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/7c60675c2123f7855de73806052f7708df3276ef"
+  },
+  {
+    "sha": "d7b6075fc25335a3e46b317e2c9fdc8d8772894d",
+    "message": "Replace deprecated paddle.dataset.uci_housing with paddle.text.datasets.UCIHousing in unittests (#75512)\n\nCo-authored-by: co63oc <co63oc@users.noreply.github.com>",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-29T03:38:07+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/d7b6075fc25335a3e46b317e2c9fdc8d8772894d"
+  },
+  {
+    "sha": "a988041577f4f37be1c89e03dfb65441128a79f7",
+    "message": "rename mkldnn to onednn in test/cpp/inference/ (#75575)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-29T03:36:29+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/a988041577f4f37be1c89e03dfb65441128a79f7"
+  },
+  {
+    "sha": "9bc562b249abc18cff21c1fb5e99708fb598c26c",
+    "message": "modify UCIHousing in test_fit_a_line_deprecated (#75576)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-29T03:35:58+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/9bc562b249abc18cff21c1fb5e99708fb598c26c"
+  },
+  {
+    "sha": "563953641ee80d6d16f5108eeac680bb6b5cbdfb",
+    "message": "rename mkldnn to onednn in test names (#75573)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-29T03:14:06+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/563953641ee80d6d16f5108eeac680bb6b5cbdfb"
+  },
+  {
+    "sha": "e584e37effc2845279676a84daa6cec9f4eadb5f",
+    "message": "【UnitTestFix No.22】test_fused_dconv_drelu_dbn_op 单测 优化 (#75507)\n\n* feat: 随机种子测试、配置管理类\n\n* feat: WITH_CUDNN_FRONTEND 检测机制\n\n由于编译未开启 WITH_CUDNN_FRONTEND 会报错算子未注册，这里添加检测代码，防止这个问题。\n\n* fix: 语法修正\n\n* fix: Code Style Issue\n\n* fix: ruff",
+    "author": "aztice",
+    "committer": "web-flow",
+    "date": "2025-09-29T02:15:11+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/e584e37effc2845279676a84daa6cec9f4eadb5f"
+  },
+  {
+    "sha": "8f96f8f59f019ae4c61ac9a9edfe0d215993a0e2",
+    "message": "3rd-batch-08-函数语义错误导致提前结束 (#75519)\n\n* 3rd-batch-08\n\n* 925\n\n* 925\n\n* 928",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-09-29T02:13:53+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/8f96f8f59f019ae4c61ac9a9edfe0d215993a0e2"
+  },
+  {
+    "sha": "4468fe2d6e85832817e8b7b88306754c94f8552d",
+    "message": "[XPU] Auto bump XHPC to 20250926 (#75569)",
+    "author": "paddle-xpu-bot",
+    "committer": "web-flow",
+    "date": "2025-09-28T09:54:24+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/4468fe2d6e85832817e8b7b88306754c94f8552d"
+  },
+  {
+    "sha": "9b203c81d7cb7cd243173d7859f01306eb7d10d7",
+    "message": "3rd-batch-09-修改void函数的return语句 (#75518)",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-09-28T08:46:31+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/9b203c81d7cb7cd243173d7859f01306eb7d10d7"
+  },
+  {
+    "sha": "61bb46dbb03cd206f09556a76312d4996217f8c2",
+    "message": "fix find_package PythonInterp (#75478)\n\n* use find_package Python\n\n* ci\n\n---------\n\nCo-authored-by: co63oc <co63oc@users.noreply.github.com>",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-28T08:45:51+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/61bb46dbb03cd206f09556a76312d4996217f8c2"
+  },
+  {
+    "sha": "ccc91720b2aa660d219fd54cb394a426375dc0d8",
+    "message": " update check_py_version (#75513)\n\n* update check_py_version\n\n* fix\n\n* fix\n\n* fix\n\n---------\n\nCo-authored-by: co63oc <co63oc@users.noreply.github.com>",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-28T08:45:32+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/ccc91720b2aa660d219fd54cb394a426375dc0d8"
+  },
+  {
+    "sha": "4d87dda8374113bbc6d18cf8cfa54846680fec46",
+    "message": "[CI] Skip nightly coverage test on forked repo (#75567)",
+    "author": "SigureMo",
+    "committer": "web-flow",
+    "date": "2025-09-28T07:41:09+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/4d87dda8374113bbc6d18cf8cfa54846680fec46"
+  },
+  {
+    "sha": "c66d19453833a738e0cd066fe6d99db4be789a93",
+    "message": "[Precision Depth Alignment] fix precision for  paddle.expm1 (#75549)\n\n* accuracy_stable_expm1\n\n* fix",
+    "author": "zhengshengning",
+    "committer": "web-flow",
+    "date": "2025-09-28T07:27:28+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/c66d19453833a738e0cd066fe6d99db4be789a93"
+  },
+  {
+    "sha": "7b78d5bceca7f6241e4757feb3f511fc71cd9595",
+    "message": "[Precision Depth Alignment] fix precision for float16 of paddle.tan backward (#75525)\n\n* fix precision for float16 of paddle.tan backward\n\n* fix else branch of CudaTanGradFunctor",
+    "author": "zhengshengning",
+    "committer": "web-flow",
+    "date": "2025-09-28T07:10:39+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/7b78d5bceca7f6241e4757feb3f511fc71cd9595"
+  },
+  {
+    "sha": "d5612c3b20bc291878553a88a7ec7c170d0ddd10",
+    "message": "[Compat] Allow register fake interface when torch proxy enabled (#75502)",
+    "author": "SigureMo",
+    "committer": "web-flow",
+    "date": "2025-09-28T07:05:41+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/d5612c3b20bc291878553a88a7ec7c170d0ddd10"
+  },
+  {
+    "sha": "31a84f99c99991636a5e57bb9fcb24ab4da2ed3b",
+    "message": "2nd_batch_25 (#75440)",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-09-28T06:56:06+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/31a84f99c99991636a5e57bb9fcb24ab4da2ed3b"
+  },
+  {
+    "sha": "1afb0e215933b5fd8caac4266bf15bd00c798111",
+    "message": "Update night coverage (#75535)\n\n* Update night coverage\n\n* Update\n\n* Update\n\n* Update\n\n* Update\n\n* update\n\n---------\n\nCo-authored-by: SigureMo <sigure.qaq@gmail.com>",
+    "author": "tianshuo78520a",
+    "committer": "web-flow",
+    "date": "2025-09-28T06:54:44+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/1afb0e215933b5fd8caac4266bf15bd00c798111"
+  },
+  {
+    "sha": "ce96a90b28b508a0a18cb6cba0230140ae16f400",
+    "message": "[深度对齐]Divide (#75379)\n\n* fix\n\n* fix\n\n* fix\n\n* fix\n\n* fix",
+    "author": "cszdrg",
+    "committer": "web-flow",
+    "date": "2025-09-28T06:53:44+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/ce96a90b28b508a0a18cb6cba0230140ae16f400"
+  },
+  {
+    "sha": "973074a409272b21bc9ab8123062cd7a5e1bf3a4",
+    "message": "[Docathon][Fix Doc Format No.5、6] Fix example code format in `paddle.linalg.lu_solve` and `paddle.tensor_split` (#75527)\n\n* fix doc tensor_split_cn lu_solve_cn,test=document_fix\n\n* fix doc paddle.linalg.lu_solve,test=document_fix",
+    "author": "wanglezz",
+    "committer": "web-flow",
+    "date": "2025-09-28T06:43:07+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/973074a409272b21bc9ab8123062cd7a5e1bf3a4"
+  },
+  {
+    "sha": "f7bcd42e73698563c86a93b8cffd5f6c816de2b5",
+    "message": "handle_missing_edge_cases_in_fc (#75413)",
+    "author": "zty-king",
+    "committer": "web-flow",
+    "date": "2025-09-28T04:00:00+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/f7bcd42e73698563c86a93b8cffd5f6c816de2b5"
+  },
+  {
+    "sha": "279400c6299e8c0cee891070e4a081a0d9fa2601",
+    "message": "Cuda13 linux nvshmem (#75557)\n\n* nvshmem cuda13\n\n* cuda13\n\n* templete bypass",
+    "author": "swgu98",
+    "committer": "web-flow",
+    "date": "2025-09-28T03:51:07+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/279400c6299e8c0cee891070e4a081a0d9fa2601"
+  },
+  {
+    "sha": "d2b1778bdba06eeba5ed40d6afba9ee91922d7b2",
+    "message": "rename directory test/mkldnn/ to test/onednn/ (#75126)\n\n* rename test/mkldnn\n\n* fix\n\n---------\n\nCo-authored-by: co63oc <co63oc@users.noreply.github.com>",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-28T03:35:42+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/d2b1778bdba06eeba5ed40d6afba9ee91922d7b2"
+  },
+  {
+    "sha": "ae87866ac15ae937cfc587903c6d9fc0552938ed",
+    "message": "[Compat] Fix device api (#75530)\n\n* fix some bug\n\n* improfve api code\n\n* improfve api code\n\n* improfve api code\n\n* mv func to device from paddle",
+    "author": "fxyfxy777",
+    "committer": "web-flow",
+    "date": "2025-09-28T03:33:41+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/ae87866ac15ae937cfc587903c6d9fc0552938ed"
+  },
+  {
+    "sha": "87feed6e313fb4155745134a41978b93beac56d1",
+    "message": "fix typo run_and_statistics (#75432)\n\nCo-authored-by: co63oc <co63oc@users.noreply.github.com>",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-28T03:29:26+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/87feed6e313fb4155745134a41978b93beac56d1"
+  },
+  {
+    "sha": "880099fc2b1633e585042990949899639523590d",
+    "message": "change ::phi::float16 to phi::float16 (#75564)\n\n* change ::phi::float16 to phi::float16\n\n* fix\n\n---------\n\nCo-authored-by: co63oc <co63oc@users.noreply.github.com>",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-28T03:01:11+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/880099fc2b1633e585042990949899639523590d"
+  },
+  {
+    "sha": "21931cc674089058bbacfee7f14e6bb63deafecf",
+    "message": "fix typo WARPCTC_PATHCH_ROCM_COMMAND WARPCTC_PATCH_ROCM_COMMAND (#75521)\n\nCo-authored-by: co63oc <co63oc@users.noreply.github.com>",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-28T02:50:38+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/21931cc674089058bbacfee7f14e6bb63deafecf"
+  },
+  {
+    "sha": "5e8faee79dc2aa828309401036fb282be1f58473",
+    "message": "[Metax] fix 'python/paddle/base/framework.py/_get_paddle_place' api bug (#75501)",
+    "author": "StareAtYou",
+    "committer": "web-flow",
+    "date": "2025-09-28T02:48:38+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/5e8faee79dc2aa828309401036fb282be1f58473"
+  },
+  {
+    "sha": "b744e0b1959cb935225df513573eacb132d2c631",
+    "message": "modified allocation type in kernels to support custom device (#75477)",
+    "author": "YqGe585",
+    "committer": "web-flow",
+    "date": "2025-09-28T02:48:02+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/b744e0b1959cb935225df513573eacb132d2c631"
+  },
+  {
+    "sha": "9e739a94be8ef67ff303714077b334f83cc2956e",
+    "message": "add dtype interface (#75427)\n\n* add datatype",
+    "author": "yongqiangma",
+    "committer": "web-flow",
+    "date": "2025-09-28T01:53:32+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/9e739a94be8ef67ff303714077b334f83cc2956e"
+  },
+  {
+    "sha": "2588f4899106cd27bdfcc84ba4c2f5f7aac570ab",
+    "message": "【CUDA Kernel No.13】fused_transpose_split_quant算子Kernel修复 -part (#75539)\n\n* 【CUDA Kernel No.13】fused_transpose_split_quant算子Kernel修复 -part\n\n* fix 仅在gpu中发现此kernel，把头文件和kernel实现放在同级目录下",
+    "author": "SpongeBob0318",
+    "committer": "web-flow",
+    "date": "2025-09-27T01:24:02+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/2588f4899106cd27bdfcc84ba4c2f5f7aac570ab"
+  },
+  {
+    "sha": "8ddd6e0c3025744d3a102f2e26493d46f179ee92",
+    "message": "【CUDA Kernel No.15】fusion_group算子Kernel修复 -part (#75541)\n\n* 【CUDA Kernel No.15】fusion_group算子Kernel修复 -part\n\n* fix 仅在gpu中发现此kernel，把头文件和kernel实现放在同级目录下",
+    "author": "SpongeBob0318",
+    "committer": "web-flow",
+    "date": "2025-09-26T17:22:56+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/8ddd6e0c3025744d3a102f2e26493d46f179ee92"
+  },
+  {
+    "sha": "e6eafee25664c65d9231dad71633ec72555ba303",
+    "message": "【CUDA Kernel No.20】affine_channel算子Kernel修复 -part (#75545)",
+    "author": "SpongeBob0318",
+    "committer": "web-flow",
+    "date": "2025-09-26T17:09:51+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/e6eafee25664c65d9231dad71633ec72555ba303"
+  },
+  {
+    "sha": "21e188f9ea0e06fce06c98f62f57fd54c8368922",
+    "message": "【CUDA Kernel No.18】skip_layernorm算子Kernel修复 -part (#75542)\n\n* 【CUDA Kernel No.18】skip_layernorm算子Kernel修复 -part\n\n* fix 仅在gpu中发现此kernel，把头文件和kernel实现放在同级目录下",
+    "author": "SpongeBob0318",
+    "committer": "web-flow",
+    "date": "2025-09-26T15:56:10+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/21e188f9ea0e06fce06c98f62f57fd54c8368922"
+  },
+  {
+    "sha": "7e7a9e3918b5f60a26e7db24dafed9516fdf53c7",
+    "message": "【CUDA Kernel No.9】fused_softmax_mask_grad算子Kernel修复 -part (#75538)",
+    "author": "SpongeBob0318",
+    "committer": "web-flow",
+    "date": "2025-09-26T15:42:26+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/7e7a9e3918b5f60a26e7db24dafed9516fdf53c7"
+  },
+  {
+    "sha": "7fb1efbc2acd7450861e57d71d7150083af1d103",
+    "message": "【UnitTestFix No.8】fix test_mean_op.py (#75457)\n\n* fix TestMeanOp_Complex64ZeroSize\n\n* v2: Increased the number of input elements in TestMeanOp_ImagNanInput\n\n* v3: Fix gradient check for MeanOp with NaN inputs in ImagNanInput, RealNanInput, RealValuedNanInput, ZeroSize\n\n* v4: Removed all  related content\n\n* v5: Remove all mean_all and fix RealValuedNanInput\n\n* v6: Fixed reduce error and mean not supporting int type error\n\n* v7: Remove redundant int types",
+    "author": "WanRui37",
+    "committer": "web-flow",
+    "date": "2025-09-26T13:04:54+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/7fb1efbc2acd7450861e57d71d7150083af1d103"
+  },
+  {
+    "sha": "3166e667a91a8a195b9059427731a0cdd4c62de3",
+    "message": "【CUDA Kernel No.19】affine_channel_grad_kernel算子Kernel修复 -part (#75543)",
+    "author": "SpongeBob0318",
+    "committer": "web-flow",
+    "date": "2025-09-26T12:50:01+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/3166e667a91a8a195b9059427731a0cdd4c62de3"
+  },
+  {
+    "sha": "0d9763bf69fa279b5c941077ca68229fa91f39f0",
+    "message": "clean paddle::PlaceType (#75492)\n\n* Change to not use PlaceType\n\n* ci\n\n---------\n\nCo-authored-by: co63oc <co63oc@users.noreply.github.com>",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-26T11:22:42+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/0d9763bf69fa279b5c941077ca68229fa91f39f0"
+  },
+  {
+    "sha": "d4a45ced77283bfc23d3124feffd0074d6f855ec",
+    "message": "【CUDA Kernel No.8】fused_seqpool_cvm算子Kernel修复 -part (#75537)",
+    "author": "SpongeBob0318",
+    "committer": "web-flow",
+    "date": "2025-09-26T11:20:38+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/d4a45ced77283bfc23d3124feffd0074d6f855ec"
+  },
+  {
+    "sha": "bc557572988104e17773f4e35f978ecc3cd89efc",
+    "message": "【CUDA Kernel No.14】fused_transpose_wlch_split_quant算子Kernel修复 -part (#75540)\n\n* 【CUDA Kernel No.14】fused_transpose_wlch_split_quant算子Kernel修复 -part\n\n* fix 仅在gpu中发现此kernel，把头文件和kernel实现放在同级目录下",
+    "author": "SpongeBob0318",
+    "committer": "web-flow",
+    "date": "2025-09-26T11:18:44+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/bc557572988104e17773f4e35f978ecc3cd89efc"
+  },
+  {
+    "sha": "71981a1d7a964c4abd22dc1d018113ec30862be0",
+    "message": "【CUDA Kernel No.2】fused_bias_act算子Kernel修复 -part  (#75506)\n\n* Update __init__.py\n\nadd lu_solve\n\n* fix\n\n* Revert \"Update __init__.py\"\n\nThis reverts commit 481c6e9119a77c6d6dfc2290373888362ffb67fd.",
+    "author": "Le-soleile",
+    "committer": "web-flow",
+    "date": "2025-09-26T09:49:09+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/71981a1d7a964c4abd22dc1d018113ec30862be0"
+  },
+  {
+    "sha": "291831b8ce35ee1c6c5a3c88458fad04dea52a9d",
+    "message": "【CUDA Kernel No.7】fused_seqpool_cvm_grad算子Kernel修复 -part (#75536)",
+    "author": "SpongeBob0318",
+    "committer": "web-flow",
+    "date": "2025-09-26T09:46:26+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/291831b8ce35ee1c6c5a3c88458fad04dea52a9d"
+  },
+  {
+    "sha": "9bf1244cbdd2ffe22d3202ec6b9fe1d037c99d0f",
+    "message": "2nd-batch-26to29-修复数值类型和精度的错误问题 (#75441)\n\n* 2nd_batch_26to29\n\n* 923\n\n* 923",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-09-26T08:21:00+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/9bf1244cbdd2ffe22d3202ec6b9fe1d037c99d0f"
+  },
+  {
+    "sha": "ae56778b2059c4b631b313a8eaedb855b34c48dd",
+    "message": "3rd-batch-04-插桩系统回调函数错误 (#75517)",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-09-26T08:11:40+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/ae56778b2059c4b631b313a8eaedb855b34c48dd"
+  },
+  {
+    "sha": "4823538cdf863419d9d1765503258504252f4048",
+    "message": "init (#75533)",
+    "author": "Eddie-Wang1120",
+    "committer": "web-flow",
+    "date": "2025-09-26T06:15:48+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/4823538cdf863419d9d1765503258504252f4048"
+  },
+  {
+    "sha": "7e21dc4214cba3fa2db6c00a60e016eaa56d7886",
+    "message": "3rd-batch-07 (#75520)",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-09-26T06:13:56+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/7e21dc4214cba3fa2db6c00a60e016eaa56d7886"
+  },
+  {
+    "sha": "9a0d78c65d51ef3bb530df2b2d30a7be56611936",
+    "message": "【CUDA Kernel No.6】fused_layernorm_kernel修复 -part (#75532)",
+    "author": "WanRui37",
+    "committer": "web-flow",
+    "date": "2025-09-26T04:06:26+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/9a0d78c65d51ef3bb530df2b2d30a7be56611936"
+  },
+  {
+    "sha": "92523ea8b7a2a9691648ee555826eb0f53faf62a",
+    "message": "2nd_batch_34 (#75445)",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-09-26T02:47:37+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/92523ea8b7a2a9691648ee555826eb0f53faf62a"
+  },
+  {
+    "sha": "79901c7b03faa99160a573b8fc05c7af91bd2e4b",
+    "message": "[fix] 修复复数log二阶导数计算错误 (#75463)\n\n* fix: remove composite implementations for log_grad and log_double_grad\n\n- Remove composite entries from backward.yaml to use correct kernel implementations.\n\n* fix: fix complex log higher-order grads via conj in composite\n\n- Add conj to prim api.yaml\n- Use conj(x) in composite log_grad and log_double_grad\n- Re-enable composite entries in backward.yaml to keep higher-order grads working\n\n* reset: Reset backward.yaml to commit 676eb2a6c1d8bc19dffed1b8aae7ac1f58b17a5e",
+    "author": "scyyh11",
+    "committer": "web-flow",
+    "date": "2025-09-26T02:45:48+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/79901c7b03faa99160a573b8fc05c7af91bd2e4b"
+  },
+  {
+    "sha": "0945b4b2afa3c247d0389e8361c16d2c56336d15",
+    "message": "rename mkldnn in test/cpp/inference/infer_ut (#75510)\n\nCo-authored-by: co63oc <co63oc@users.noreply.github.com>",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-26T02:35:53+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/0945b4b2afa3c247d0389e8361c16d2c56336d15"
+  },
+  {
+    "sha": "4e9e48b5d7929a6e91d59b115ef3b543f7449d96",
+    "message": "rename test_onednn_matmulv2_op [fluid_ops] (#75466)\n\n* rename test_onednn_matmulv2_op\n\n* fix\n\n* fix\n\n---------\n\nCo-authored-by: co63oc <co63oc@users.noreply.github.com>",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-26T02:33:53+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/4e9e48b5d7929a6e91d59b115ef3b543f7449d96"
+  },
+  {
+    "sha": "b955fdc047fef06f7d0c2c3ef8412ff2a4be8ada",
+    "message": "2nd-batch-36-修复特殊情况检查缺失 (#75449)\n\n* 2nd_batch_36\n\n* 924\n\n* 924",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-09-26T02:18:11+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/b955fdc047fef06f7d0c2c3ef8412ff2a4be8ada"
+  },
+  {
+    "sha": "5af846e33d3b6dccd4f66b36b88825715115bae3",
+    "message": "2nd-batch-37-修复报错信息问题 (#75450)\n\n* 2nd_batch_36\n\n* 2nd_batch_37\n\n* 923\n\n* 923\n\n* 924\n\n* 924\n\n* 925\n\n* 925",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-09-26T02:17:45+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/5af846e33d3b6dccd4f66b36b88825715115bae3"
+  },
+  {
+    "sha": "a1c5494c7f002956337ca5135b9dc87c9fc0867a",
+    "message": "2nd-batch-39to40-代码条件判断逻辑错误 (#75451)\n\n* 2nd_batch_39to40\n\n* 923",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-09-26T02:15:21+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/a1c5494c7f002956337ca5135b9dc87c9fc0867a"
+  },
+  {
+    "sha": "7c43c1e505b99c30e6d70897bd284e3b6a60df26",
+    "message": "[SOT][DynamicShape] Cast dynamic dim to float64 at divide operation (#75526)",
+    "author": "SigureMo",
+    "committer": "web-flow",
+    "date": "2025-09-25T15:49:48+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/7c43c1e505b99c30e6d70897bd284e3b6a60df26"
+  },
+  {
+    "sha": "3c37d05fc52811666c4b52250606658d0e4320d3",
+    "message": "[API compatibility] add _cur_sdpa_kernel_backends for testing (#75500)\n\n* add _cur_sdpa_kernel_backends\n\n* add test\n\n* remove from __all__",
+    "author": "LLSGYN",
+    "committer": "web-flow",
+    "date": "2025-09-25T12:03:20+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/3c37d05fc52811666c4b52250606658d0e4320d3"
+  },
+  {
+    "sha": "01738f6f868060a52762f5ffa325017ea89960ce",
+    "message": "[Auto Parallel] Add co_shard spmd_rules for ElementwiseUnary Grad (#75265)\n\n* [Auto Parallel] Add co_shard spmd_rules for ElementwiseUnary Grad\n\n* Fix tests\n\n* Fix tests",
+    "author": "ooooo-create",
+    "committer": "web-flow",
+    "date": "2025-09-25T11:39:55+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/01738f6f868060a52762f5ffa325017ea89960ce"
+  },
+  {
+    "sha": "8fbdb16b4e0f04eb8006f24ca363cc18a17c2a48",
+    "message": "[Compat] Support `tuple` or `vector` output in torch library and add missing interfaces in compat module (#75504)",
+    "author": "SigureMo",
+    "committer": "web-flow",
+    "date": "2025-09-25T11:01:35+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/8fbdb16b4e0f04eb8006f24ca363cc18a17c2a48"
+  },
+  {
+    "sha": "8a97e1a44235dae22b305e7da1153cb3c034a4b1",
+    "message": "3rd_batch_02to03 (#75516)",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-09-25T10:38:37+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/8a97e1a44235dae22b305e7da1153cb3c034a4b1"
+  },
+  {
+    "sha": "9eb28de3e91b61b167291a8dd2d1c51bc6ba8efb",
+    "message": "3rd-batch-01-未显式检查是否包含有效张量 (#75498)\n\n* 3rd-batch-01\n\n* 925\n\n* 925\n\n* 925",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-09-25T10:37:55+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/9eb28de3e91b61b167291a8dd2d1c51bc6ba8efb"
+  },
+  {
+    "sha": "6ada93738932a756ced907fa977fcc181e2f211a",
+    "message": "remove check cuda >= 10.0 (#75511)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-25T09:23:55+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/6ada93738932a756ced907fa977fcc181e2f211a"
+  },
+  {
+    "sha": "3a1d657fca94155c79925b6aea07ecf9962c9e49",
+    "message": "2nd-batch-54-代码获取参数逻辑错误 (#75469)",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-09-25T09:23:19+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/3a1d657fca94155c79925b6aea07ecf9962c9e49"
+  },
+  {
+    "sha": "6e219d12bddc94c86ef6afaefc58eeda13626c16",
+    "message": "[SOT][DynamicShape] Avoid skip adding shape alias caused by #73509 (#75378)",
+    "author": "SigureMo",
+    "committer": "web-flow",
+    "date": "2025-09-25T09:12:00+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/6e219d12bddc94c86ef6afaefc58eeda13626c16"
+  },
+  {
+    "sha": "d419da1ce37fb424d8dd26635aef60760bf7bf49",
+    "message": "2nd_batch_16 (#75349)",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-09-25T08:23:17+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/d419da1ce37fb424d8dd26635aef60760bf7bf49"
+  },
+  {
+    "sha": "3d16c6b2081f6e2292e35fe6fa7ee5b51afc2bbe",
+    "message": "2nd-batch-04\\05\\06\\07-去除无用死代码 (#75334)\n\n* 2nd_batch_04\n\n* 2nd_batch_04",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-09-25T08:20:47+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/3d16c6b2081f6e2292e35fe6fa7ee5b51afc2bbe"
+  },
+  {
+    "sha": "ca2b41e854ebd0e7f43d58cce9e9f0af8712c50f",
+    "message": "update disable_ut_xpu_kl3.local (#75490)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-25T08:07:52+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/ca2b41e854ebd0e7f43d58cce9e9f0af8712c50f"
+  },
+  {
+    "sha": "833f833da1af2890531b85219aaed28ed0e8763b",
+    "message": "rename test/deprecated/mkldnn (#75488)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-25T08:07:13+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/833f833da1af2890531b85219aaed28ed0e8763b"
+  },
+  {
+    "sha": "54690d76d0ea3d1cb9f844e21be8301599f9336a",
+    "message": "2nd-batch-32to33-提取虚部浮点值错误 (#75444)\n\n* 2nd_batch_32\n\n* 2nd_batch_32to33",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-09-25T06:52:34+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/54690d76d0ea3d1cb9f844e21be8301599f9336a"
+  },
+  {
+    "sha": "f44d9e6c91c7c290c50dc9a82bdc44d4f635384e",
+    "message": "[Precision Depth Alignment] paddle.sin and paddle.cos aligns with torch precision. (#75503)\n\n* accuracy_stable_sin\n\n* accuracy_stable_cos",
+    "author": "zhengshengning",
+    "committer": "web-flow",
+    "date": "2025-09-25T03:35:18+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/f44d9e6c91c7c290c50dc9a82bdc44d4f635384e"
+  },
+  {
+    "sha": "84a2f9ac19d739583c9b0b9d2990758122865b7a",
+    "message": "Add nigth coverage (#75348)\n\n* Add ALL Coverage\n\n* Add night all Coverage",
+    "author": "tianshuo78520a",
+    "committer": "web-flow",
+    "date": "2025-09-25T03:21:21+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/84a2f9ac19d739583c9b0b9d2990758122865b7a"
+  },
+  {
+    "sha": "7363f3b8c4d01c89c80fbf513fab0ea654ac255b",
+    "message": "Add tf32 switch apis for Custom Device (#75462)\n\n* add tf32 apis\n\n* fix header\n\n* fix cpu error",
+    "author": "YqGe585",
+    "committer": "web-flow",
+    "date": "2025-09-25T02:12:14+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/7363f3b8c4d01c89c80fbf513fab0ea654ac255b"
+  },
+  {
+    "sha": "c0e898b5f6aaf1699a32fcd36883c17172a0d233",
+    "message": "Replace deprecated `paddle.dataset.uci_housing` with `paddle.text.datasets.UCIHousing` in unittests (#75487)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-24T13:27:24+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/c0e898b5f6aaf1699a32fcd36883c17172a0d233"
+  },
+  {
+    "sha": "c9b8fd42675ff9e71513cf74411de41f4ab5e4d8",
+    "message": "[Compat] Unified some cuda/device apis (#75455)\n\n* add set/get rng_state get_device_module",
+    "author": "fxyfxy777",
+    "committer": "web-flow",
+    "date": "2025-09-24T11:23:08+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/c9b8fd42675ff9e71513cf74411de41f4ab5e4d8"
+  },
+  {
+    "sha": "964c6c92cee905ea6398f7ff0898890541bdd334",
+    "message": "[Stride] Support Matmul Kernel with Transposed Input (#75452)\n\n* matmul init\n\n* refine\n\n* refine\n\n* refine\n\n* refine\n\n* refine\n\n* refine\n\n* refine",
+    "author": "Eddie-Wang1120",
+    "committer": "web-flow",
+    "date": "2025-09-24T11:15:30+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/964c6c92cee905ea6398f7ff0898890541bdd334"
+  },
+  {
+    "sha": "aa1c511d02c31a381e00bb36f2b5d41ed34af917",
+    "message": "Fix dtype api en doc (#74603)\n\n* fix docstring\n\n* fix typo",
+    "author": "Difers",
+    "committer": "web-flow",
+    "date": "2025-09-24T10:55:54+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/aa1c511d02c31a381e00bb36f2b5d41ed34af917"
+  },
+  {
+    "sha": "15ee6b27f5151f3ab0154179992f35b2071bbb9b",
+    "message": "Add 7 api under paddle.cuda (#75342)\n\n* add 7 api under paddle.cuda",
+    "author": "YqGe585",
+    "committer": "web-flow",
+    "date": "2025-09-24T10:21:51+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/15ee6b27f5151f3ab0154179992f35b2071bbb9b"
+  },
+  {
+    "sha": "ad6dc33fefd45cb2e0965051de5a6840fdd85bd2",
+    "message": "【UnitTestFix No.9】: Fix test_memcpy_op unittest error and support PIR API compatibility (#75395)\n\n* fix: Fix test_memcpy_op unittest error and support PIR API compatibility\n\nPR Category\nOperator Mechanism\n\nPR Types\nBug fixes\n\nDescription\nFix test_memcpy_op unittest error and support PIR API compatibility.\nThe Paddle framework has migrated from old IR to new PIR (Program IR), causing API compatibility issues in static graph tests.\ntest_memcpy_op unit test now supports PIR API and uses dynamic graph mode for better compatibility.\nFixed data type checking issues where paddle.float32 corresponds to different objects in different contexts.\n\n* refactor: Replace Chinese comments with English comments in test_memcpy_op.py\n\n- Replace all Chinese comments with English equivalents\n- Improve code readability for international developers\n- Maintain consistent comment language throughout the codebase\n\n* Fix test_memcpy_op unittest compatibility with PIR API\n\n- Replace static graph API with dynamic graph mode to avoid PIR compatibility issues\n- Fix create_var and append_op calls that are not available in PIR API\n- Add CUDA fallback handling for CPU-only environments\n- Ensure all tests pass in both CUDA and CPU environments\n- Maintain original test logic and assertions\n\nPR Category: Operator Mechanism\nPR Types: Bug fixes\nDescription: Fix memcpy unittest error and support PIR API compatibility. The test now uses dynamic graph mode to avoid PIR API compatibility issues while maintaining the same test coverage.\n\n* Fix test_memcpy_op.py for GPU environment compatibility\n\n- Remove dependency on op_test module to fix import errors\n- Add local get_device_place function implementation\n- Fix static graph mode issues in API test\n- Ensure all tests pass in GPU environment with CUDA support\n\nAll 5 tests now pass successfully:\n- test_gpu_copy_to_pinned: GPU to GPU Pinned memory copy\n- test_pinned_copy_gpu: GPU Pinned memory to GPU copy\n- test_hip_copy_bool_value: HIP environment bool value copy\n- test_SELECTED_ROWS: SELECTED_ROWS type error handling\n- test_api: API functionality test\n\n* chore: fix EOF newline for test_memcpy_op.py via pre-commit end-of-file-fixer\n\n* test(legacy): replace get_device_place with base.CUDAPlace(0); fix EOF newline",
+    "author": "Dayuxiaoshui",
+    "committer": "web-flow",
+    "date": "2025-09-24T09:47:03+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/ad6dc33fefd45cb2e0965051de5a6840fdd85bd2"
+  },
+  {
+    "sha": "fb193132dd0e5965052ed19ff1add9a565504eb9",
+    "message": "修复fix_any.h在cpplint上的报错 (#75438)\n\n* fix_any.h\n\n* test2\n\n* test3\n\n* test4\n\n* test5\n\n* test6",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-09-24T09:31:33+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/fb193132dd0e5965052ed19ff1add9a565504eb9"
+  },
+  {
+    "sha": "251b02c7d60f581ab755ef28c895f218eb10cee9",
+    "message": "2nd-batch-35-修复代码语法错误 (#75448)\n\n* 2nd_batch_35\n\n* 923\n\n* 923",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-09-24T09:28:36+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/251b02c7d60f581ab755ef28c895f218eb10cee9"
+  },
+  {
+    "sha": "c91d35461266f9c5cdfd8f476fc527a6648804fb",
+    "message": "2nd_batch_31 (#75442)",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-09-24T09:28:14+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/c91d35461266f9c5cdfd8f476fc527a6648804fb"
+  },
+  {
+    "sha": "767963f7f931a678183d828117eca20bc38be548",
+    "message": "Update README.md (#75232)\n\nupdate numbers of developers and companies.",
+    "author": "qjyyy77",
+    "committer": "web-flow",
+    "date": "2025-09-24T07:14:44+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/767963f7f931a678183d828117eca20bc38be548"
+  },
+  {
+    "sha": "2d300fdb574bcceba3698ea3dbb3bc49188ff34a",
+    "message": "Update README_cn.md (#75233)\n\nupdate numbers of developers and companies.",
+    "author": "qjyyy77",
+    "committer": "web-flow",
+    "date": "2025-09-24T06:51:31+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/2d300fdb574bcceba3698ea3dbb3bc49188ff34a"
+  },
+  {
+    "sha": "dafa8a1f0af47561f0b694c561162210b9086a4c",
+    "message": "Update README_ja.md (#75234)\n\nupdate numbers of developers and companies.",
+    "author": "qjyyy77",
+    "committer": "web-flow",
+    "date": "2025-09-24T06:46:00+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/dafa8a1f0af47561f0b694c561162210b9086a4c"
+  },
+  {
+    "sha": "ca33db8fbf213b22dca4a44abe07941ec668184d",
+    "message": "add include nvtx3/nvToolxExt.h (#75479)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-24T06:43:25+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/ca33db8fbf213b22dca4a44abe07941ec668184d"
+  },
+  {
+    "sha": "7545ee9a3f302f126f4d6e954847db6aabcd7859",
+    "message": "feat: Add ComplexType support for Softplus and CudaSoftplus functors (#75484)\n\n- Implemented SoftplusFunctor and CudaSoftplusFunctor for ComplexType<T>.\n- Added attributes beta and threshold to both functors.\n- Enhanced operator() methods to handle complex number calculations for softplus activation.",
+    "author": "scyyh11",
+    "committer": "web-flow",
+    "date": "2025-09-24T06:33:57+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/7545ee9a3f302f126f4d6e954847db6aabcd7859"
+  },
+  {
+    "sha": "51ec8efc7ad086341e8f050f478bd76583934b3b",
+    "message": "2nd-batch-42to43-代码执行流逻辑错误 (#75453)",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-09-24T04:13:48+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/51ec8efc7ad086341e8f050f478bd76583934b3b"
+  },
+  {
+    "sha": "a98433b6944d536385f9de9775ac3a64943d099f",
+    "message": "2nd-batch-24-修复函数命名和预期语义 (#75439)",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-09-24T04:13:17+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/a98433b6944d536385f9de9775ac3a64943d099f"
+  },
+  {
+    "sha": "52a743f6f0cec025d564a52a1a8f31b37def11e6",
+    "message": "remove check cuda >= 10.0 (#75263)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-24T04:07:18+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/52a743f6f0cec025d564a52a1a8f31b37def11e6"
+  },
+  {
+    "sha": "67c20acb16398f60318786e399106ce0a4b92c3e",
+    "message": "paddle.tanh Grad and torch alignment (float16) (#75454)",
+    "author": "zhengshengning",
+    "committer": "web-flow",
+    "date": "2025-09-24T03:52:19+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/67c20acb16398f60318786e399106ce0a4b92c3e"
+  },
+  {
+    "sha": "2b0190be330fec8ccaf1ec234f7b3d564a87fca4",
+    "message": "use paddle.set_device(place) in test_dropout_op (#75471)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-24T03:42:33+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/2b0190be330fec8ccaf1ec234f7b3d564a87fca4"
+  },
+  {
+    "sha": "151a67518104e827393129c913b401ff30be7385",
+    "message": "use op_test.get_places in test_logical_op (#75470)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-24T03:41:55+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/151a67518104e827393129c913b401ff30be7385"
+  },
+  {
+    "sha": "4ebd491713e905d58dac0fbecf983b5072c047ef",
+    "message": "rename test/cpp/fluid/mkldnn/ (#75465)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-24T03:40:43+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/4ebd491713e905d58dac0fbecf983b5072c047ef"
+  },
+  {
+    "sha": "28a04e0f359772861d3852c6a589263471029fd6",
+    "message": "rename analyzer_detect_functional_mkldnn_tester_deprecated (#75464)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-24T03:40:09+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/28a04e0f359772861d3852c6a589263471029fd6"
+  },
+  {
+    "sha": "038ec23d2209e5f866859861374fa6beffdf1892",
+    "message": "update XPU ReLU grad callers to the new API signature (#75321)",
+    "author": "bigwhite37",
+    "committer": "web-flow",
+    "date": "2025-09-23T14:09:23+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/038ec23d2209e5f866859861374fa6beffdf1892"
+  },
+  {
+    "sha": "1833545091d910ccc8c173409848d43940f2a2e2",
+    "message": "Fix get mem info (#75381)\n\n* fix int arg for get_mem_info\n\n* fix UT\n\n* fix for UT cov\n\n* fix UT",
+    "author": "HydrogenSulfate",
+    "committer": "web-flow",
+    "date": "2025-09-23T12:37:22+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/1833545091d910ccc8c173409848d43940f2a2e2"
+  },
+  {
+    "sha": "e70536a2dd2d56cc2eb3f1376eacbcf5740a757f",
+    "message": "Add the test about the sharded_state_dict of optimizer  (#75067)\n\n* fix the share_weight_bug\n\n* add note\n\n* add the unit test\n\n* set the timeout\n\n* add more test\n\n* Trigger CI rebuild\n\n* fix the CmakeLists",
+    "author": "zty-king",
+    "committer": "web-flow",
+    "date": "2025-09-23T08:01:24+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/e70536a2dd2d56cc2eb3f1376eacbcf5740a757f"
+  },
+  {
+    "sha": "b039588a142c6266187289dcf4b610a1ec6d2fd2",
+    "message": "[compat]add set/get rng_state get_device_module (#75435)\n\n* add set/get rng_state get_device_module",
+    "author": "fxyfxy777",
+    "committer": "web-flow",
+    "date": "2025-09-23T07:22:09+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/b039588a142c6266187289dcf4b610a1ec6d2fd2"
+  },
+  {
+    "sha": "e92c447bf319f64bd022da053f35aaa840af3588",
+    "message": "correlation supports big tensor (#75383)\n\n* fix\n\n* fix test\n\n* fix",
+    "author": "cszdrg",
+    "committer": "web-flow",
+    "date": "2025-09-23T06:36:58+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/e92c447bf319f64bd022da053f35aaa840af3588"
+  },
+  {
+    "sha": "e3eb4d5bf007cfb5a1b0a7e3ae101ab21688318f",
+    "message": "rename test_mkldnn_conv3d_op test_onednn_conv3d_op [fluid_ops] (#75133)\n\n* rename test_dequantize_mkldnn_op\n\n* rename test_matmul_bf16_mkldnn_op\n\n* rename test_matmul_v2_mkldnn_op\n\n* ci",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-23T06:07:29+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/e3eb4d5bf007cfb5a1b0a7e3ae101ab21688318f"
+  },
+  {
+    "sha": "0848b10ac087456bca54ccf3740312f94959c242",
+    "message": "rename mkldnn_data_type in test_expand_v2_onednn_op (#75430)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-23T05:52:20+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/0848b10ac087456bca54ccf3740312f94959c242"
+  },
+  {
+    "sha": "973926d5c9072f7f24e53cad0f00a9aa82f7b447",
+    "message": "rename MklDNN in some test cases (#75431)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-23T05:51:39+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/973926d5c9072f7f24e53cad0f00a9aa82f7b447"
+  },
+  {
+    "sha": "f0523fe07b5e88e75b6c56f23961897e1c50714f",
+    "message": "[Distributed] Add PipelineDatasetPreprocessor to aviod mem leaks in pipeline parallel (#75446)",
+    "author": "zhangyuqin1998",
+    "committer": "web-flow",
+    "date": "2025-09-23T02:44:21+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/f0523fe07b5e88e75b6c56f23961897e1c50714f"
+  },
+  {
+    "sha": "a8b4de5f6260e598d6426f7778364d1277b2ad76",
+    "message": "[INFERENCE]make internode_ll_two_stages supports clear_buffer when mixed_infer (#75324)\n\n* [INFERENCE]make internode_ll_two_stages supports clear_buffer when mixed_infer\n\n* [INFERENCE]make internode_ll_two_stages supports clear_buffer when mixed_infer\n\n* [INFERENCE]make internode_ll_two_stages supports clear_buffer when mixed_infer",
+    "author": "carryyu",
+    "committer": "web-flow",
+    "date": "2025-09-22T09:50:41+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/a8b4de5f6260e598d6426f7778364d1277b2ad76"
+  },
+  {
+    "sha": "3ec80aecb2a4667d9f750a89e308c0432e42b781",
+    "message": "remove CUDA_VERSION >= 10000 (#75260)\n\n* remove check CUDA_VERSION >= 10000\n\n* ci",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-22T09:34:02+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/3ec80aecb2a4667d9f750a89e308c0432e42b781"
+  },
+  {
+    "sha": "23018c5bf7d444c73236272b33217b036327fb5a",
+    "message": "[CMake4] Adapt some inference demos and tests (#75428)",
+    "author": "ooooo-create",
+    "committer": "web-flow",
+    "date": "2025-09-22T09:22:12+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/23018c5bf7d444c73236272b33217b036327fb5a"
+  },
+  {
+    "sha": "834096be299fe1a032989a98a98572900a760a60",
+    "message": "【UnitTestFix No.10】fix test_normal.py (#75274)\n\n* fix test_normal.py\n\n* fix bug",
+    "author": "Echo-Nie",
+    "committer": "web-flow",
+    "date": "2025-09-22T09:11:15+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/834096be299fe1a032989a98a98572900a760a60"
+  },
+  {
+    "sha": "5d1846ae16a8cecad8545b83d53a56e1a0eebe73",
+    "message": "[Compat]add cuda apis (#75366)\n\n* add 2 apis",
+    "author": "fxyfxy777",
+    "committer": "web-flow",
+    "date": "2025-09-22T08:11:19+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/5d1846ae16a8cecad8545b83d53a56e1a0eebe73"
+  },
+  {
+    "sha": "6aa8e05ad1c3abcf0a55d15f41b68042eca56577",
+    "message": "CUDA 13 support on Linux (#75372)\n\n* cuda13 linux\n\n* cuda_graph\n\n* multi archs\n\n* fix\n\n* windows cpu fix\n\n* windows cpu fix",
+    "author": "swgu98",
+    "committer": "web-flow",
+    "date": "2025-09-22T07:56:18+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/6aa8e05ad1c3abcf0a55d15f41b68042eca56577"
+  },
+  {
+    "sha": "9778e1177154a895094a8bf05834b83768660577",
+    "message": "[Precision Depth Alignment] paddle.tan reverse calculation: dx = dout *(1 + tan(x)^2) (#75335)\n\n* Tan reverse calculation: dx = dout *(1 + tan(x)^2)",
+    "author": "zhengshengning",
+    "committer": "web-flow",
+    "date": "2025-09-22T07:49:26+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/9778e1177154a895094a8bf05834b83768660577"
+  },
+  {
+    "sha": "1aad21e19a5d69fa2eddfec901ad27854010bbbb",
+    "message": "replace use_mkldnn in test_mkldnn_matmul_activation_fuse_pass.py (#75045)\n\n* replace use_mkldnn in test_mkldnn_matmul_activation_fuse_pass.py\n\n* fix\n\n* fix",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-22T07:23:42+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/1aad21e19a5d69fa2eddfec901ad27854010bbbb"
+  },
+  {
+    "sha": "d6d6327ef8b7defceff417450ec6ed7e94fb48b3",
+    "message": "fix comparison warning in add_norm_fuse_pass.cc (#75236)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-22T07:20:46+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/d6d6327ef8b7defceff417450ec6ed7e94fb48b3"
+  },
+  {
+    "sha": "c9be274727b69724ccd49c472971f73a0b8ec17a",
+    "message": "[Auto Parallel] Add co_shard spmd_rule for matmul (#75095)\n\n* [Auto Parallel] Add co_shard spmd_rule for matual\n\n* compact\n\n* Add ShardingMergeForTensorsMatmul\n\n* Fix ShardingMergeForTensorsMatmul\n\n* Fix tests for matmul spmd\n\n* Fix matmul_grad spmd && add tests\n\n* Fix pre tests\n\n* Fix some tests about matmul\n\n* fix typos\n\n* fix tests for matmul spmd",
+    "author": "ooooo-create",
+    "committer": "web-flow",
+    "date": "2025-09-22T07:13:45+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/c9be274727b69724ccd49c472971f73a0b8ec17a"
+  },
+  {
+    "sha": "743ecaa490b49cb9fa27474a1a0977beb41ec252",
+    "message": "[CodeStyle][Typos] Bump `typos` version to `v1.36.2` (#75429)",
+    "author": "SigureMo",
+    "committer": "web-flow",
+    "date": "2025-09-22T06:26:16+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/743ecaa490b49cb9fa27474a1a0977beb41ec252"
+  },
+  {
+    "sha": "f97f6c8af435f2a6411de50ff1a0d105412e4d8c",
+    "message": "accuracy_stable_sqrt (#75367)\n\npaddle.sqrt and paddle.rsqrt accuracy and torch alignment",
+    "author": "zhengshengning",
+    "committer": "web-flow",
+    "date": "2025-09-22T06:06:16+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/f97f6c8af435f2a6411de50ff1a0d105412e4d8c"
+  },
+  {
+    "sha": "2a60a6ad5b644f834547b9035c2645a951560b81",
+    "message": "[CMake4] Add `CMAKE_POLICY_VERSION_MINIMUM=3.5` to some third_party (#75384)",
+    "author": "ooooo-create",
+    "committer": "web-flow",
+    "date": "2025-09-22T03:32:04+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/2a60a6ad5b644f834547b9035c2645a951560b81"
+  },
+  {
+    "sha": "9b38ec8334c38367285e6856477550e9c23fcc7f",
+    "message": "fix several tests (#75382)",
+    "author": "YqGe585",
+    "committer": "web-flow",
+    "date": "2025-09-22T02:50:13+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/9b38ec8334c38367285e6856477550e9c23fcc7f"
+  },
+  {
+    "sha": "ae06f38b8e5df8e7b22a825677ea3184bcf88044",
+    "message": "[Precision Depth Alignment] Add support for CUDNN to paddle.nn.functional.grid_sample to align with torch accuracy.  (#75355)\n\n* accuracy_stable_grid_sample\n\n* fix",
+    "author": "zhengshengning",
+    "committer": "web-flow",
+    "date": "2025-09-22T02:36:54+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/ae06f38b8e5df8e7b22a825677ea3184bcf88044"
+  },
+  {
+    "sha": "a89a80be3c21410f172f3bcc43406a70c036983f",
+    "message": "Refactor device API (#75239)\n\n* refactor device API",
+    "author": "YqGe585",
+    "committer": "web-flow",
+    "date": "2025-09-22T02:02:50+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/a89a80be3c21410f172f3bcc43406a70c036983f"
+  },
+  {
+    "sha": "97d9c2a110e945cdcbdf19e1c5bbb69242b441ae",
+    "message": "[CI] Pin cmake version to `3.27.7` in mac_cpu workflow (#75423)",
+    "author": "ooooo-create",
+    "committer": "web-flow",
+    "date": "2025-09-21T14:02:49+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/97d9c2a110e945cdcbdf19e1c5bbb69242b441ae"
+  },
+  {
+    "sha": "7b3ac4b89331f85f797d6e4c22f2b7799f3b37d9",
+    "message": "Softplus accuracy and torch alignment 1 (#75363)",
+    "author": "zhengshengning",
+    "committer": "web-flow",
+    "date": "2025-09-21T12:58:48+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/7b3ac4b89331f85f797d6e4c22f2b7799f3b37d9"
+  },
+  {
+    "sha": "c3a89b6dacf25b3312bf9ce13eb4f4a62f5b179d",
+    "message": "[CI] Bump ci-bypass to v2 (#75412)",
+    "author": "SigureMo",
+    "committer": "web-flow",
+    "date": "2025-09-21T11:02:53+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/c3a89b6dacf25b3312bf9ce13eb4f4a62f5b179d"
+  },
+  {
+    "sha": "2c1a28a709f4b2346e836a8eba0c18743ebbf071",
+    "message": "【FlexCheckpoint】Upgrade some macros and optimize load_state_dict communication (#75282)\n\n* upgrad macros and load_state_dict comm task\n\nfix\n\nfix\n\nsupport 0-d tensor\n\nfix\n\nbalance save and fix\n\n* fix test",
+    "author": "xingmingyyj",
+    "committer": "web-flow",
+    "date": "2025-09-21T06:44:54+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/2c1a28a709f4b2346e836a8eba0c18743ebbf071"
+  },
+  {
+    "sha": "ebd95782cd5d5f78a0e7bd3e72f8c80e5331fa6d",
+    "message": "[API compatibility] Add paddle.randperm, paddle.nn.attention.sdpa_kernel (#75344)\n\n* add apis\n\n* fix typing import\n\n* fix test, add necessary skips\n\n* discard randint changes\n\n* improve test coverage",
+    "author": "LLSGYN",
+    "committer": "web-flow",
+    "date": "2025-09-20T15:07:55+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/ebd95782cd5d5f78a0e7bd3e72f8c80e5331fa6d"
+  },
+  {
+    "sha": "9ef92028e9639ad352781180b69d5c5074eca55b",
+    "message": "[CodeStyle][Ruff] fix some `noqa: B017` (#75301)",
+    "author": "gouzil",
+    "committer": "web-flow",
+    "date": "2025-09-20T09:37:12+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/9ef92028e9639ad352781180b69d5c5074eca55b"
+  },
+  {
+    "sha": "8bf725e283ad82a58ebed4867a3cbf025c6e9777",
+    "message": "[Inference]Fix gpu error when run multi thread (#75360)\n\n* fix gpu when run multi thread\n\n* update\n\n* update",
+    "author": "YuanRisheng",
+    "committer": "web-flow",
+    "date": "2025-09-19T11:41:29+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/8bf725e283ad82a58ebed4867a3cbf025c6e9777"
+  },
+  {
+    "sha": "fc13e29fb98166a3b61692b13bc28b8cca30f6ce",
+    "message": "[CMake4] Add `CMAKE_POLICY_VERSION_MINIMUM=3.5` to some third_party (linux cpu) (#75346)\n\n* cmake-4.x: Force CMAKE_POLICY_VERSION_MINIMUM to some third_party (linux cpu)\n\n* make cmake_minimum_required to 3.18",
+    "author": "ooooo-create",
+    "committer": "web-flow",
+    "date": "2025-09-19T09:52:04+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/fc13e29fb98166a3b61692b13bc28b8cca30f6ce"
+  },
+  {
+    "sha": "df1ef229076d9b1a0c3ac763851f4e09a3e2a888",
+    "message": "cmake: fix CMP0153 warning when with_cpu in windows (#75305)",
+    "author": "ooooo-create",
+    "committer": "web-flow",
+    "date": "2025-09-19T09:51:47+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/df1ef229076d9b1a0c3ac763851f4e09a3e2a888"
+  },
+  {
+    "sha": "c2d99b9fab3bb94c554f76c97e1ba5b806257094",
+    "message": "cmake: fix CMP0175 warning when with_cpu in windows (#75306)",
+    "author": "ooooo-create",
+    "committer": "web-flow",
+    "date": "2025-09-19T09:51:34+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/c2d99b9fab3bb94c554f76c97e1ba5b806257094"
+  },
+  {
+    "sha": "01edb453af3806410971c20148c93e813c40b7af",
+    "message": "[CMake4] Set cmake_policy CMP0026 to New (#75310)\n\n* cmake: fix CMP0026 when cmake version gt 4\n\n* cmake: fix bugs from Configure-Time to Build-Time\n\n* docs: fix CMP0026 policy comments to match actual NEW setting",
+    "author": "ooooo-create",
+    "committer": "web-flow",
+    "date": "2025-09-19T09:02:14+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/01edb453af3806410971c20148c93e813c40b7af"
+  },
+  {
+    "sha": "0541f0c69daa617de4a8f4007a4d60b2f5e32f1f",
+    "message": "Add  paddle.base.core.set_vlog_level api  (#75368)\n\n* support  set_vlog_level\n\n* refine the params and\n\n* fix doc\n\n* fix doc\n\n* fix py::arg",
+    "author": "DanielSun11",
+    "committer": "web-flow",
+    "date": "2025-09-19T08:25:28+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/0541f0c69daa617de4a8f4007a4d60b2f5e32f1f"
+  },
+  {
+    "sha": "4e1581348c4dbf6fa25475c8ec5320b923b34aa3",
+    "message": "fix (#75362)",
+    "author": "HydrogenSulfate",
+    "committer": "web-flow",
+    "date": "2025-09-19T07:49:14+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/4e1581348c4dbf6fa25475c8ec5320b923b34aa3"
+  },
+  {
+    "sha": "969d138eb2c2aaac67025ab0127465b79b1e34ea",
+    "message": "2nd_batch_23 (#75353)",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-09-19T06:34:36+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/969d138eb2c2aaac67025ab0127465b79b1e34ea"
+  },
+  {
+    "sha": "700976bf26e466065d66b0fcb460c927b2dbae2c",
+    "message": "2nd-batch-12-越界访问和资源泄漏 (#75340)\n\n* 2nd_batch_12\n\n* 2nd_batch_12",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-09-19T06:34:12+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/700976bf26e466065d66b0fcb460c927b2dbae2c"
+  },
+  {
+    "sha": "5a3310974f6a6cfa37e3122899a9efabc66d8d6c",
+    "message": "fix typos (#75327)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-19T06:19:46+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/5a3310974f6a6cfa37e3122899a9efabc66d8d6c"
+  },
+  {
+    "sha": "80e6f58b15eb690c5e10b586fc594894c254cc56",
+    "message": "use get_places to reduce code (#75369)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-19T06:19:01+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/80e6f58b15eb690c5e10b586fc594894c254cc56"
+  },
+  {
+    "sha": "01450930ffc7d90fd75765e7acde1b13ec6ce57c",
+    "message": "2nd_batch_11 (#75339)",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-09-19T06:08:03+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/01450930ffc7d90fd75765e7acde1b13ec6ce57c"
+  },
+  {
+    "sha": "72af793bd1868eb068fab6b3e27fbfa36c2df60f",
+    "message": "2nd_batch_09 (#75338)",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-09-19T06:07:18+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/72af793bd1868eb068fab6b3e27fbfa36c2df60f"
+  },
+  {
+    "sha": "52f8303fdd14ef4ff7bf9f9ea55031696a12c59d",
+    "message": "2nd_batch_03 (#75332)",
+    "author": "ApricityXX",
+    "committer": "web-flow",
+    "date": "2025-09-19T06:06:27+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/52f8303fdd14ef4ff7bf9f9ea55031696a12c59d"
+  },
+  {
+    "sha": "55136bf3bf1b12f4f01bf6a3c7c250a98c02ab9d",
+    "message": "【UnitTestFix No.20】fix test_pyramid_hash_op.py (#75289)",
+    "author": "Echo-Nie",
+    "committer": "web-flow",
+    "date": "2025-09-19T03:36:45+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/55136bf3bf1b12f4f01bf6a3c7c250a98c02ab9d"
+  },
+  {
+    "sha": "3251050a494684a70f2c3e84039ae319cbaa1b79",
+    "message": "[Auto Parallel] Add co_shard spmd_rule for index_select (#75050)\n\n* [Auto Parallel] Add co_shard spmd_rule for index_select\n\n* close grad check",
+    "author": "ooooo-create",
+    "committer": "web-flow",
+    "date": "2025-09-18T11:25:59+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/3251050a494684a70f2c3e84039ae319cbaa1b79"
+  },
+  {
+    "sha": "0086d2f7460f255d2c7a7c30a003d9f089dc9a0c",
+    "message": "clean CUDA version 11.0 notes (#75231)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-18T10:41:01+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/0086d2f7460f255d2c7a7c30a003d9f089dc9a0c"
+  },
+  {
+    "sha": "924fc9ead713c35fd60e8150cfa3f90b3d2c19a3",
+    "message": "fix cuda_virtual_mem_allocator.cc (#75316)\n\n* remove some check for CUDA_VERSION >= 10020\n\n* fix\n\n* fix",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-18T10:40:37+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/924fc9ead713c35fd60e8150cfa3f90b3d2c19a3"
+  },
+  {
+    "sha": "9d174583773ffb589652edb3e6335e68c033c973",
+    "message": "use onednn_data_type in test_fusion_gru_bf16_onednn_op (#75196)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-18T10:25:43+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/9d174583773ffb589652edb3e6335e68c033c973"
+  },
+  {
+    "sha": "a557f78187298913005a491524b40d5dfcc56df4",
+    "message": "format test_index_sample_op.py (#75303)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-18T10:19:16+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/a557f78187298913005a491524b40d5dfcc56df4"
+  },
+  {
+    "sha": "2c9f0c86457de41088d32577479e4adc694ebbea",
+    "message": "fix unused ElementType (#75345)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-18T10:04:11+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/2c9f0c86457de41088d32577479e4adc694ebbea"
+  },
+  {
+    "sha": "23a24c6e61790d81c2d99c7767f1f236f94f7b05",
+    "message": "[API Compatiblity] Support `conv1d`, `conv2d`, `conv3d` (#75259)\n\n* support cmp for conv\n\n* refine\n\n* fix test\n\n* support conv1d\n\n* fix dilations\n\n* fix conv3d_forward_naive\n\n* fix accuracy error in xpu\n\n* fix tests",
+    "author": "cangtianhuang",
+    "committer": "web-flow",
+    "date": "2025-09-18T09:06:08+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/23a24c6e61790d81c2d99c7767f1f236f94f7b05"
+  },
+  {
+    "sha": "9358d8c607f2bd6300ff40b74a88445c9f235401",
+    "message": "backup proxy environment when launch distributed env (#75204)\n\n* only warnings rather than remove when proxy in env\n\n* fix\n\n* restore\n\n* fix",
+    "author": "HydrogenSulfate",
+    "committer": "web-flow",
+    "date": "2025-09-18T09:05:36+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/9358d8c607f2bd6300ff40b74a88445c9f235401"
+  },
+  {
+    "sha": "e9804bf71a0015f3be6419d0e960ad61b47ea379",
+    "message": "[Distributed] Refine pipeline detail messages (#75173)",
+    "author": "zhangyuqin1998",
+    "committer": "web-flow",
+    "date": "2025-09-18T07:23:35+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/e9804bf71a0015f3be6419d0e960ad61b47ea379"
+  },
+  {
+    "sha": "676eb2a6c1d8bc19dffed1b8aae7ac1f58b17a5e",
+    "message": "[API compatibility] Add paddle.Tensor.random_ (#75174)\n\n* [API compatibility] Add paddle.Tensor.random_\n\n* update\n\n* update\n\n* update\n\n* update\n\n* update ci coverage",
+    "author": "zhanghonggeng",
+    "committer": "web-flow",
+    "date": "2025-09-18T06:40:57+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/676eb2a6c1d8bc19dffed1b8aae7ac1f58b17a5e"
+  },
+  {
+    "sha": "1cfb850b274d9ec7b441bd1e3a140b8b986d33a9",
+    "message": "[API compatibility] Added trunc_divide kernel (#75030)\n\n* update\n\n* fix ci\n\n* update\n\n* update\n\n* update\n\n* update test_infer_symbolic_shape",
+    "author": "zhanghonggeng",
+    "committer": "web-flow",
+    "date": "2025-09-18T06:40:45+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/1cfb850b274d9ec7b441bd1e3a140b8b986d33a9"
+  },
+  {
+    "sha": "366b80c2f56741a4b8c67259cff09c057e3f20c1",
+    "message": "GLOG info management and support for exporting backward graphs of dynamic graph and call stack of GradNode (#75240)\n\n* tmp stage\n\n* tmp stage\n\n* graph support call stack\n\n* support export dot\n\n* support foward and backward graph\n\n* add unit test\n\n* reformat edgelabel\n\n* support FLAGS_dump_grad_node_forward_stack_path\n\n* fix save path on windows\n\n* fix\n\n* fix\n\n* refine unit test\n\n* add unit test for vlog\n\n* save call stack to same file\n\n* fix\n\n* refine\n\n* tmp stage\n\n* fix backward demo code\n\n* tmp stage\n\n* adjust glog level for some file\n\n* fix manual ops and add unit test",
+    "author": "DanielSun11",
+    "committer": "web-flow",
+    "date": "2025-09-18T06:16:33+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/366b80c2f56741a4b8c67259cff09c057e3f20c1"
+  },
+  {
+    "sha": "cbf4bbe3ae66a6310efc749ecffd2a5a7c15c9f3",
+    "message": "fix CudaSigmoidGradFunctor and CudaSiluGradFunctor (#75341)",
+    "author": "zrr1999",
+    "committer": "web-flow",
+    "date": "2025-09-18T06:09:06+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/cbf4bbe3ae66a6310efc749ecffd2a5a7c15c9f3"
+  },
+  {
+    "sha": "819828052cc9e186dae0204c3876572e25fc6a87",
+    "message": "Update coverage list (#75297)\n\n* Update coverage list\n\n* update cinn",
+    "author": "tianshuo78520a",
+    "committer": "web-flow",
+    "date": "2025-09-18T06:08:11+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/819828052cc9e186dae0204c3876572e25fc6a87"
+  },
+  {
+    "sha": "2eec0c8de0d6a5f1a80d540c78fe1f852c40baa2",
+    "message": "[Compat] Addressing the issue of CUDA circular references (#75308)",
+    "author": "fxyfxy777",
+    "committer": "web-flow",
+    "date": "2025-09-18T03:16:41+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/2eec0c8de0d6a5f1a80d540c78fe1f852c40baa2"
+  },
+  {
+    "sha": "f4c31a8b60e2aee05c16b7465ca786f0ab92edb1",
+    "message": "Revert \"update tensor_copy.cc (#75219)\" (#75330)\n\nThis reverts commit 0e5b5a9adabca718a56f2e6d450a13b31a48fd66.",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-18T03:14:20+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/f4c31a8b60e2aee05c16b7465ca786f0ab92edb1"
+  },
+  {
+    "sha": "2dfc418bb7012ba1a95c5b9bcb475bfcf9025554",
+    "message": "FlashMask v2: add support for head dimension in (64, 96] (#75307)\n\n* FlashMask v2: add support for head dimension in (64, 96]\n\n* fix causal setting for flashmaskv2 when seqlen_q == 1",
+    "author": "umiswing",
+    "committer": "web-flow",
+    "date": "2025-09-18T03:07:42+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/2dfc418bb7012ba1a95c5b9bcb475bfcf9025554"
+  },
+  {
+    "sha": "334d350df280ad69e8c86d7a57ae5833818aaa9e",
+    "message": "unittest fix: test_elementwise_div_op (#75288)",
+    "author": "ooooo-create",
+    "committer": "web-flow",
+    "date": "2025-09-18T03:00:30+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/334d350df280ad69e8c86d7a57ae5833818aaa9e"
+  },
+  {
+    "sha": "cdf250e1c334978300ead38e2653e636e5e2a7f9",
+    "message": "[Compat] Support `register_fake` with call (#75343)",
+    "author": "SigureMo",
+    "committer": "web-flow",
+    "date": "2025-09-18T02:39:18+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/cdf250e1c334978300ead38e2653e636e5e2a7f9"
+  },
+  {
+    "sha": "a19f985a25cca41237763bbe1224d67357334cb7",
+    "message": "[API compatibility] C Sink API `paddle.nn.functional.gelu` to support parameter alias and usage diff (#75210)\n\n* feat(api sink): support paddle.sigmoid\n\n* feat(api sink): support paddle.sigmoid\n\n* feat(api sink): fix sigmoid doc\n\n* feat(api sink): support paddle.sigmoid\n\n* feat(sigmoid api sink): delete unused unit test\n\n* feat(api sink): support paddle.tensor_split by decorator\n\n* feat(api sink): support paddle.sigmoid\n\n* feat(api sink): support paddle.tensor_split by decorator\n\n* feat(api sink): support paddle.tensor_split by decorator\n\n* feat(gelu Compatibility): add gelu API sink to support differences of alias and usage\n\n* feat(gelu Compatibility): delete utest\n\n* feat(gelu Compatibility): delete utest\n\n* feat(gelu Compatibility): fix doc\n\n* feat(gelu Compatibility): delete utest\n\n* fix(add_doc_and_signature): add funcs_map and nn_funcs_map",
+    "author": "hushenwei2000",
+    "committer": "web-flow",
+    "date": "2025-09-18T02:35:28+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/a19f985a25cca41237763bbe1224d67357334cb7"
+  },
+  {
+    "sha": "2b1309e504b5fc59d7f274ce2c4d03daaf5b121c",
+    "message": "[API Compatibility] Add __reduce_ex__ for paddle.Tensor (#75298)\n\n* Add __reduce_ex__ for paddle.Tensor\n\n* change dtype to str\n\n* Fix unittest\n\n* Refine type hit for _rebuild_tensor\n\n* Remove pin mem on GPU-unsupported device\n\n* refine\n\n* Fix xpu test error\n\n* Remove complex test for hard to test",
+    "author": "LittleHeroZZZX",
+    "committer": "web-flow",
+    "date": "2025-09-18T02:09:02+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/2b1309e504b5fc59d7f274ce2c4d03daaf5b121c"
+  },
+  {
+    "sha": "39f20042493d65f743e995a860258c926e4ec564",
+    "message": "[CI] windows clone third-party need  username (#75287)\n\n* test\n\n* test\n\n* test\n\n* no token  just disable thirdparty openvino\n\n* sccache\n\n* tp clone\n\n* sccache",
+    "author": "swgu98",
+    "committer": "web-flow",
+    "date": "2025-09-17T13:09:41+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/39f20042493d65f743e995a860258c926e4ec564"
+  },
+  {
+    "sha": "aa2cd7af05753cc0b906e311a375330b0a89868b",
+    "message": "fix c++ uts on windows (#75251)",
+    "author": "swgu98",
+    "committer": "web-flow",
+    "date": "2025-09-17T12:07:51+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/aa2cd7af05753cc0b906e311a375330b0a89868b"
+  },
+  {
+    "sha": "48eeb171f8477f305d0898fb8ebcdf4b76f3f831",
+    "message": "Improve `forward inplace` and `backward no_need_buffer` api generation logic (#75105)\n\n* improve inplace\n\nformat\n\nupdate\n\n* imporve output style",
+    "author": "zrr1999",
+    "committer": "web-flow",
+    "date": "2025-09-17T11:21:21+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/48eeb171f8477f305d0898fb8ebcdf4b76f3f831"
+  },
+  {
+    "sha": "5a765fe1798749f0b172945aac1d10ca55caf877",
+    "message": "Revert \"remove some check for CUDA_VERSION >= 10020 (#75270)\" (#75314)\n\nThis reverts commit bd2201a9815d97b20c0829861224a0a3949e1628.",
+    "author": "luotao1",
+    "committer": "web-flow",
+    "date": "2025-09-17T10:37:56+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/5a765fe1798749f0b172945aac1d10ca55caf877"
+  },
+  {
+    "sha": "8e3d549c6b5a9c7a98432cb27ad0fb25e7d01c72",
+    "message": "LinspaceKernel uses the dtype of 'self' as the type of 'step' when tensor is floating (#75238)\n\n* align LinspaceKernel\n\n* update meta\n\n* update gpu kernel\n\n* fix LinspaceKernelInner\n\n* improve kernel",
+    "author": "zrr1999",
+    "committer": "web-flow",
+    "date": "2025-09-17T09:10:07+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/8e3d549c6b5a9c7a98432cb27ad0fb25e7d01c72"
+  },
+  {
+    "sha": "b1add4109f7abedfc561f25003c69f0df1304161",
+    "message": "init (#75312)",
+    "author": "Eddie-Wang1120",
+    "committer": "web-flow",
+    "date": "2025-09-17T08:32:12+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/b1add4109f7abedfc561f25003c69f0df1304161"
+  },
+  {
+    "sha": "e7844b4e1ea20f62506963aff99dc832892d5caa",
+    "message": "Add no_need_buffer for index_elementwise_get_grad,index_elementwise_put_grad,index_elementwise_put_with_tensor_grad (#75326)",
+    "author": "zhanghonggeng",
+    "committer": "web-flow",
+    "date": "2025-09-17T08:31:45+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/e7844b4e1ea20f62506963aff99dc832892d5caa"
+  },
+  {
+    "sha": "ac491ee9b703889bfd258d1778a963a5bafe1d65",
+    "message": "[API Compatiblity] fix py::enum conflict with torch (#75315)\n\n* fix\n\n* fix UT\n\n* fix",
+    "author": "HydrogenSulfate",
+    "committer": "web-flow",
+    "date": "2025-09-17T08:07:47+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/ac491ee9b703889bfd258d1778a963a5bafe1d65"
+  },
+  {
+    "sha": "443f029b39ac959740347ccf8de57a8bb808f992",
+    "message": "[API Compatiblity] Sink sum to c (#75179)\n\n* delete OldIrGuard\n\n* sink sum\n\n* add sum test\n\n* fix test_reduce_op\n\n* rm ignore\n\n* add missing import `Tensor`\n\n* sum add out\n\n* fix\n\n* fix\n\n* fix\n\n---------\n\nCo-authored-by: SigureMo <sigure.qaq@gmail.com>",
+    "author": "zhengshengning",
+    "committer": "web-flow",
+    "date": "2025-09-17T06:28:26+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/443f029b39ac959740347ccf8de57a8bb808f992"
+  },
+  {
+    "sha": "7f1b61f2ccf42657abd57ddd4568eecbde93e0ac",
+    "message": "Optimize im2col_common index calculation (#75261)\n\n* refactor: im2col_cfo_cpu.h refactoring work\n\n* refactor: reformat long if condition in im2col_cfo_cpu.h",
+    "author": "scyyh11",
+    "committer": "web-flow",
+    "date": "2025-09-17T03:46:15+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/7f1b61f2ccf42657abd57ddd4568eecbde93e0ac"
+  },
+  {
+    "sha": "e2f684919a9a88ae1f6f1e18c0d172cce846d73a",
+    "message": "Add out for remainder api (#75317)",
+    "author": "DanielSun11",
+    "committer": "web-flow",
+    "date": "2025-09-17T03:43:06+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/e2f684919a9a88ae1f6f1e18c0d172cce846d73a"
+  },
+  {
+    "sha": "9c9b40e0535cddae5c41f515164804e378424a74",
+    "message": "fix _get_places for custom device (#75286)",
+    "author": "YqGe585",
+    "committer": "web-flow",
+    "date": "2025-09-17T02:51:03+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/9c9b40e0535cddae5c41f515164804e378424a74"
+  },
+  {
+    "sha": "46a53d974466331811229e30586777ad6b3b0059",
+    "message": "[DLPack] Bump dlpack to v1.1 and follow the latest array API standard (#75205)",
+    "author": "SigureMo",
+    "committer": "web-flow",
+    "date": "2025-09-17T02:04:08+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/46a53d974466331811229e30586777ad6b3b0059"
+  },
+  {
+    "sha": "ea9c905182f8de3d80d1d835ae81291934aa7bc1",
+    "message": "[API compatibility] is_floating_point, is_tensor, isin (#75150)\n\n* [API compatibility] is_floating_point, is_tensor, isin\n\n* fix",
+    "author": "DongBaiYue",
+    "committer": "web-flow",
+    "date": "2025-09-17T01:34:42+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/ea9c905182f8de3d80d1d835ae81291934aa7bc1"
+  },
+  {
+    "sha": "b6e98ab0704c18fab4f234a063a29be9432c0dc4",
+    "message": "[API Compatiblity] fix doc of `paddle.isfinite` (#75248)",
+    "author": "zhengshengning",
+    "committer": "web-flow",
+    "date": "2025-09-16T12:08:49+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/b6e98ab0704c18fab4f234a063a29be9432c0dc4"
+  },
+  {
+    "sha": "7699e287939f768363a9631c423b4726594a58a1",
+    "message": "[API Compatibilities] Add eq, ne, not_equal, lt, less_than, le, less_equal, gt, greater, ge, greater_equal, Tensor.eq, Tensor.ne, Tensor.not_equal, Tensor.lt, Tensor.less, Tensor.le, Tensor.less_equal, Tensor.gt, Tensor.greater, Tensor.ge, Tensor.greater, from_numpy (#75206)\n\n* See pr\n\n* Refine typo, add todo before gt, add new api from_numpy\n\n* Refine typo, add todo before gt, add new api from_numpy\n\n* Refine on comments\n\n* Implement less as alias for less_than\n\n* Add type hint for out and type check in numpy\n\n* Remove gt for old ir\n\n* fix typing parse error and fix example code\n\n---------\n\nCo-authored-by: SigureMo <sigure.qaq@gmail.com>",
+    "author": "LittleHeroZZZX",
+    "committer": "web-flow",
+    "date": "2025-09-16T11:36:11+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/7699e287939f768363a9631c423b4726594a58a1"
+  },
+  {
+    "sha": "4f1410b987cbc26a70ea2bc982e0ab7f446854dc",
+    "message": "[API compatibility] create functional module and add alias methods for split,  unique_consecutive (#75211)\n\n* add functional module and fix the to(copy=True) in static graph\n\n* support Module.to and change the alias for paddle.functional.split\n\n* update functional",
+    "author": "zeroRains",
+    "committer": "web-flow",
+    "date": "2025-09-16T07:42:26+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/4f1410b987cbc26a70ea2bc982e0ab7f446854dc"
+  },
+  {
+    "sha": "78c06fc5634f962238619a41710ef8ccb59d0ded",
+    "message": "Disable XPU (#75311)",
+    "author": "tianshuo78520a",
+    "committer": "web-flow",
+    "date": "2025-09-16T06:49:52+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/78c06fc5634f962238619a41710ef8ccb59d0ded"
+  },
+  {
+    "sha": "1255548a7b9973c52a948f9f11699585a02d30b3",
+    "message": "【Comm】add scatter commOp wwhen compiled with FlagCX (#75215)",
+    "author": "mikethegoblin",
+    "committer": "web-flow",
+    "date": "2025-09-16T06:15:55+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/1255548a7b9973c52a948f9f11699585a02d30b3"
+  },
+  {
+    "sha": "df61e3f557502e15ed91aec8e7769c170ad75a92",
+    "message": "feat(layer_norm API Compatibility): Add decorator for nn.functional.layer_norm (#75257)",
+    "author": "hushenwei2000",
+    "committer": "web-flow",
+    "date": "2025-09-16T06:02:34+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/df61e3f557502e15ed91aec8e7769c170ad75a92"
+  },
+  {
+    "sha": "52826dd5a6489a54de19ce2956c0294bbbedda93",
+    "message": "[Compat] Add 6 api to support flashinfer (#75075)",
+    "author": "YqGe585",
+    "committer": "web-flow",
+    "date": "2025-09-16T03:14:14+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/52826dd5a6489a54de19ce2956c0294bbbedda93"
+  },
+  {
+    "sha": "dfcf662b48298c4b410a296a0a62061c5a4fad27",
+    "message": "[API compatibility]The remainder api supports parameter aliases and the input type of y is Scalar (#75163)\n\n* support alias and scalar\n\n* fix doc\n\n* using paddle.full instead of to_tensor",
+    "author": "DanielSun11",
+    "committer": "web-flow",
+    "date": "2025-09-16T02:49:46+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/dfcf662b48298c4b410a296a0a62061c5a4fad27"
+  },
+  {
+    "sha": "b2386f00321ffe934110b4e87b0977226d3dc48c",
+    "message": "[Flex CP]Fix merge_sharded_state_dict with aoa and offload (#75062)\n\n* fix merge_state_dict with aoa and offload\n\n* add tests\n\n* refine\n\n* fix\n\n* fix\n\n* add log\n\n* fix\n\n* fix",
+    "author": "changeyoung98",
+    "committer": "web-flow",
+    "date": "2025-09-15T11:27:50+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/b2386f00321ffe934110b4e87b0977226d3dc48c"
+  },
+  {
+    "sha": "e42e1a1bceb946b63a6d34a90b5b4a16e1f029d6",
+    "message": "refine some error message to avoid linking words together (#75268)",
+    "author": "ooooo-create",
+    "committer": "web-flow",
+    "date": "2025-09-15T10:05:24+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/e42e1a1bceb946b63a6d34a90b5b4a16e1f029d6"
+  },
+  {
+    "sha": "f01efa891274d7b38b54114b02bc9dfeaa225fc7",
+    "message": "unittest fix: test_stack_op (#75275)",
+    "author": "ooooo-create",
+    "committer": "web-flow",
+    "date": "2025-09-15T09:54:44+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/f01efa891274d7b38b54114b02bc9dfeaa225fc7"
+  },
+  {
+    "sha": "0e5b5a9adabca718a56f2e6d450a13b31a48fd66",
+    "message": "update tensor_copy.cc (#75219)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-15T09:49:20+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/0e5b5a9adabca718a56f2e6d450a13b31a48fd66"
+  },
+  {
+    "sha": "7261ad65b8253eaa7771cbe55b46aed53ae22457",
+    "message": "remove cuda version check in cuda_graph_with_memory_pool.cc (#75272)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-15T09:42:13+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/7261ad65b8253eaa7771cbe55b46aed53ae22457"
+  },
+  {
+    "sha": "bd2201a9815d97b20c0829861224a0a3949e1628",
+    "message": "remove some check for CUDA_VERSION >= 10020 (#75270)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-15T09:41:49+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/bd2201a9815d97b20c0829861224a0a3949e1628"
+  },
+  {
+    "sha": "b406610ddf878aa5ccc0b12d5c0d9dffefa550aa",
+    "message": "remove cuda check in allocator_facade.cc (#75271)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-15T09:40:59+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/b406610ddf878aa5ccc0b12d5c0d9dffefa550aa"
+  },
+  {
+    "sha": "ae4afdf1f2c9b62cb5baf0e4844825a645dd6173",
+    "message": "rename test_expand_v2_mkldnn_op [fluid_ops] (#75119)\n\n* rename test_expand_v2_mkldnn_op\n\n* fix\n\n* ci",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-15T08:04:28+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/ae4afdf1f2c9b62cb5baf0e4844825a645dd6173"
+  },
+  {
+    "sha": "7940ee68b7cbeb6338f1ce92fbfd9205b8688cdc",
+    "message": "rename test_mkldnn_conv_hard_sigmoid_fuse_pass (#75171)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-15T08:03:27+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/7940ee68b7cbeb6338f1ce92fbfd9205b8688cdc"
+  },
+  {
+    "sha": "1f07b1cb01fb0bb9c7f9b735397909cbec5e882f",
+    "message": "rename test_mkldnn_mish_op.py (#75195)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-15T08:01:37+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/1f07b1cb01fb0bb9c7f9b735397909cbec5e882f"
+  },
+  {
+    "sha": "91ddc8ce7ec74b1f93e1da77a9ee50bf9174f28b",
+    "message": "[XPU] update xhpc to 20250909 (#75188)",
+    "author": "cqulilujia",
+    "committer": "web-flow",
+    "date": "2025-09-15T06:44:37+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/91ddc8ce7ec74b1f93e1da77a9ee50bf9174f28b"
+  },
+  {
+    "sha": "4585c7a1dcbbdaa37d31f1e7408e211831fb5a6d",
+    "message": "[Custom Device] Modified tests to support Custom Device (#75155)\n\n* fixed by metax\n\n* ut support custom device\n\n* fix bugs\n\n* fix id number\n\n* fix mac error\n\n* fix dist error\n\n* fix codestyle",
+    "author": "YqGe585",
+    "committer": "web-flow",
+    "date": "2025-09-15T04:15:37+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/4585c7a1dcbbdaa37d31f1e7408e211831fb5a6d"
+  },
+  {
+    "sha": "5a3cbadc8c530e3ff945940d9a9b05f38236feaa",
+    "message": "【Hackathon 9th No.8】Fix 0-size for as_strided grad and add bound check for as_strided (#74860)\n\n* Fix 0-size for as_strided grad and add bound check for as_strided\n\n* fix bugs\n\n* fix bugs\n\n* fix bugs\n\n* refine code\n\n* refine code\n\n* refine code\n\n* refine code to pass coverage ci",
+    "author": "ooooo-create",
+    "committer": "web-flow",
+    "date": "2025-09-15T03:19:36+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/5a3cbadc8c530e3ff945940d9a9b05f38236feaa"
+  },
+  {
+    "sha": "253e9e0e371e931d18b6dac0d57246efcd1c7a97",
+    "message": "fix negative -1 in ir_backward (#75243)\n\n* fix negative -1 in ir_backward\n\n* add UT",
+    "author": "HydrogenSulfate",
+    "committer": "web-flow",
+    "date": "2025-09-15T02:45:08+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/253e9e0e371e931d18b6dac0d57246efcd1c7a97"
+  },
+  {
+    "sha": "2feb9e484505d06db59459c0627efd069b22f811",
+    "message": "[Dy2St][CUDAGraph] Set undefined place for CUDAGraph OP outputs before lowering to avoid unnecessary `memcpy` (#75078)",
+    "author": "DrRyanHuang",
+    "committer": "web-flow",
+    "date": "2025-09-15T02:38:59+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/2feb9e484505d06db59459c0627efd069b22f811"
+  },
+  {
+    "sha": "bb3127ed6c22079e2d475634b61a0b51d4c12982",
+    "message": "[CodeStyle][Ruff] Bump ruff to v0.13.0, fix some `B017` - part 3 (#75277)",
+    "author": "gouzil",
+    "committer": "web-flow",
+    "date": "2025-09-14T15:29:06+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/bb3127ed6c22079e2d475634b61a0b51d4c12982"
+  },
+  {
+    "sha": "743275897d476ab1d5fc6ba2330c227b3ee5e452",
+    "message": "[CodeStyle][Ruff] Bump ruff to v0.13.0, fix some `B017` - part 2 (#75273)",
+    "author": "gouzil",
+    "committer": "web-flow",
+    "date": "2025-09-13T20:12:43+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/743275897d476ab1d5fc6ba2330c227b3ee5e452"
+  },
+  {
+    "sha": "e6e8846ab47d07fd635cc6e6d0e87bcaa8a00580",
+    "message": "[XPU] support bool for fill_any op (#75249)",
+    "author": "cqulilujia",
+    "committer": "web-flow",
+    "date": "2025-09-13T15:25:54+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/e6e8846ab47d07fd635cc6e6d0e87bcaa8a00580"
+  },
+  {
+    "sha": "c303627c00080fb723eb9e9b70cac8e5a28d1e62",
+    "message": "[CodeStyle][Ruff] Bump ruff to v0.13.0, fix `PYI061` and `FURB116` - part 1 (#75266)",
+    "author": "gouzil",
+    "committer": "web-flow",
+    "date": "2025-09-13T07:02:00+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/c303627c00080fb723eb9e9b70cac8e5a28d1e62"
+  },
+  {
+    "sha": "17210606870a6da481daa89bf6825bd5d2178a19",
+    "message": "Del PRECISION_TEST For Coverage (#75245)",
+    "author": "tianshuo78520a",
+    "committer": "web-flow",
+    "date": "2025-09-12T12:22:57+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/17210606870a6da481daa89bf6825bd5d2178a19"
+  },
+  {
+    "sha": "5b995f7aeeababe73ed92b78a2224da38746aab4",
+    "message": "[CINN] Update `cinn/runtime/cuda/float16.h` (#75090)",
+    "author": "feixi21",
+    "committer": "web-flow",
+    "date": "2025-09-12T10:50:33+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/5b995f7aeeababe73ed92b78a2224da38746aab4"
+  },
+  {
+    "sha": "382f7f0fc3efe1cbf68033f1dcd90b8abed0a9d9",
+    "message": "CallScalarFunction uses the dtype of 'self' as the type of 'other' when opotype is 'div'(#75237)",
+    "author": "zrr1999",
+    "committer": "web-flow",
+    "date": "2025-09-12T10:36:22+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/382f7f0fc3efe1cbf68033f1dcd90b8abed0a9d9"
+  },
+  {
+    "sha": "7cc27eb9fefe0f4fe47bdc4c916df9df968b77ab",
+    "message": "Optimize DygraphShardingOptimizerV2 by changing clear_color to set (#75198)\n\n* Changed DygraphShardingOptimizerV2.clear_color from list to set",
+    "author": "DongBaiYue",
+    "committer": "web-flow",
+    "date": "2025-09-12T08:35:47+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/7cc27eb9fefe0f4fe47bdc4c916df9df968b77ab"
+  },
+  {
+    "sha": "752bc4830404bce50dc4b68f3127d81a85a4374d",
+    "message": "[Infra] Refine Linux-build re-run condition (#75214)",
+    "author": "ooooo-create",
+    "committer": "web-flow",
+    "date": "2025-09-12T07:57:32+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/752bc4830404bce50dc4b68f3127d81a85a4374d"
+  },
+  {
+    "sha": "508b03afb6df39ba04e1887ae035f4d4e8007e48",
+    "message": "[xpu] embedding support in_size=0 (#75201)",
+    "author": "zhupengyang",
+    "committer": "web-flow",
+    "date": "2025-09-12T06:39:46+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/508b03afb6df39ba04e1887ae035f4d4e8007e48"
+  },
+  {
+    "sha": "ba92516bcf4671111381be397ae6be69ebd8ef77",
+    "message": "update ScalarBase to reduce if statement (#75218)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-12T06:10:59+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/ba92516bcf4671111381be397ae6be69ebd8ef77"
+  },
+  {
+    "sha": "a44e1422f0a20d90e991efbe517de42530be236f",
+    "message": "update tensor_utils.cc (#75221)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-12T06:10:46+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/a44e1422f0a20d90e991efbe517de42530be236f"
+  },
+  {
+    "sha": "6dcba4493bf0df56c0223baede730fc22460f2cf",
+    "message": "remove Tensor(const Place &place) as indicated in the message (#75222)\n\n* remove Tensor(const Place &place) as indicated in the message\n\n* fix",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-12T06:10:25+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/6dcba4493bf0df56c0223baede730fc22460f2cf"
+  },
+  {
+    "sha": "98e53e646795401a78829ee570f37495b3d4ce3c",
+    "message": "[ThirdParty] Fix libuv write to source dir (#75241)",
+    "author": "SigureMo",
+    "committer": "web-flow",
+    "date": "2025-09-12T05:54:26+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/98e53e646795401a78829ee570f37495b3d4ce3c"
+  },
+  {
+    "sha": "822e6ce729fd261caf8d13cd06335f5bb9d1f115",
+    "message": "add chunk offload optimizer (#75152)\n\n* add chunk offload optimizer\n\n* fix dtype num\n\n* add get_group_size",
+    "author": "Wennie396",
+    "committer": "web-flow",
+    "date": "2025-09-12T05:37:11+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/822e6ce729fd261caf8d13cd06335f5bb9d1f115"
+  },
+  {
+    "sha": "b3ca185e8dfcb0a8b84acb86059af30c5571b09c",
+    "message": "add moe_gate_dispatch_kernel.h (#75230)",
+    "author": "YqGe585",
+    "committer": "web-flow",
+    "date": "2025-09-12T04:12:25+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/b3ca185e8dfcb0a8b84acb86059af30c5571b09c"
+  },
+  {
+    "sha": "08ba16bab8078ca84a1402e4d2de83d415c519ea",
+    "message": "python3 use sys.maxsize to replace sys.maxint (#75223)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-12T03:45:51+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/08ba16bab8078ca84a1402e4d2de83d415c519ea"
+  },
+  {
+    "sha": "8739da4b9ec5231bd0d9894beab0588c0d31c0cb",
+    "message": "rename test_multi_gru_mkldnn_op [fluid_ops] (#75167)\n\n* rename test_reduce_bf16_mkldnn_op\n\n* rename test_multi_gru_mkldnn_op",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-12T03:40:47+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/8739da4b9ec5231bd0d9894beab0588c0d31c0cb"
+  },
+  {
+    "sha": "3690b7c42a08efcf9a11cf7962c9adaca07c44f9",
+    "message": "rename test_flags_use_mkldnn (#75110)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-12T03:40:32+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/3690b7c42a08efcf9a11cf7962c9adaca07c44f9"
+  },
+  {
+    "sha": "97f98fd7a808657fe094dc3e2356afe438e24779",
+    "message": "rename test_mkldnn_conv3d_bias_fuse_pass (#75169)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-12T03:40:16+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/97f98fd7a808657fe094dc3e2356afe438e24779"
+  },
+  {
+    "sha": "efbbff1628692e74b0eb2aa81d81fd2eda619dd1",
+    "message": "fix comparison warning (#75216)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-12T03:38:57+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/efbbff1628692e74b0eb2aa81d81fd2eda619dd1"
+  },
+  {
+    "sha": "e8ebb8f26c5fcf5e6b18865425dd677cf1ef8f0c",
+    "message": "fix repeated log (#75224)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-12T03:34:14+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/e8ebb8f26c5fcf5e6b18865425dd677cf1ef8f0c"
+  },
+  {
+    "sha": "489683832ef5e7250f21502568839592072da183",
+    "message": "[AutoParallel] fix intermediate api pipe hook tuple object bug (#75081)",
+    "author": "GITD245",
+    "committer": "web-flow",
+    "date": "2025-09-12T02:58:18+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/489683832ef5e7250f21502568839592072da183"
+  },
+  {
+    "sha": "e705b2af71851f2673cdc3adef18c8e85ec319d7",
+    "message": "[PIR][Dy2St] math op patch Unified description `Value` -> `Tensor` (#75235)\n\n* [PIR] math op patch Unified description `Value` -> `Tensor`\n\n* fix test",
+    "author": "gouzil",
+    "committer": "web-flow",
+    "date": "2025-09-12T02:52:23+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/e705b2af71851f2673cdc3adef18c8e85ec319d7"
+  },
+  {
+    "sha": "0a6fa0f88d49145fe207e7ca4bc2483d2638a912",
+    "message": "add dnnattr functions in customcontext (#75100)",
+    "author": "YqGe585",
+    "committer": "web-flow",
+    "date": "2025-09-12T02:16:06+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/0a6fa0f88d49145fe207e7ca4bc2483d2638a912"
+  },
+  {
+    "sha": "931f6dc3911e269fdbe7cc58bc27647eba6abebe",
+    "message": "place.get_dtype_type is not supported anymore (#75084)\n\n* place.get_dtype_type is not supported anymore",
+    "author": "YqGe585",
+    "committer": "web-flow",
+    "date": "2025-09-12T02:15:38+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/931f6dc3911e269fdbe7cc58bc27647eba6abebe"
+  },
+  {
+    "sha": "5f3464f47f4708bf5405572eb59b884c2cc82996",
+    "message": "[API Compatiblity] support `paddle.cuda.cudart` (#75159)\n\n* support paddle.cuda.cudart\n\n* fix\n\n* only compile in CUDA or HIP\n\n* fix\n\n* fix circular import\n\n* remove cuda from paddle/__init__.py\n\n* skip device rather than CUDA\n\n* fix doc\n\n* remove some doc\n\n* skip\n\n* fix doc\n\n* remove HIP",
+    "author": "HydrogenSulfate",
+    "committer": "web-flow",
+    "date": "2025-09-12T01:34:01+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/5f3464f47f4708bf5405572eb59b884c2cc82996"
+  },
+  {
+    "sha": "25f987d8903d7945a567587a8fee9ccabb58f18f",
+    "message": "[CI] dcu support resnet50 with cinn (#75202)",
+    "author": "ZhangX-21",
+    "committer": "web-flow",
+    "date": "2025-09-11T11:54:15+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/25f987d8903d7945a567587a8fee9ccabb58f18f"
+  },
+  {
+    "sha": "a52286e61930b0c79cefd634532d4856a35ea4c0",
+    "message": "[Auto Parallel] refine softmax co_shard (#75036)\n\n* refine softmax co_shard\n\n* refine softmax co_shard\n\n* refine softmax co_shard\n\n* refine softmax co_shard\n\n* test: add more tests to pass coverage ci\n\n* test: open backward tests for softmax\n\n* Fix GetAxesSizes with_broadcast\n\n* close grad check",
+    "author": "ooooo-create",
+    "committer": "web-flow",
+    "date": "2025-09-11T11:41:18+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/a52286e61930b0c79cefd634532d4856a35ea4c0"
+  },
+  {
+    "sha": "cef097b1bddf39aa08714d781254056c9ba8ae04",
+    "message": "[API Compatibility] add `paddle.Tensor.get_device` (#75154)\n\n* update\n\n* update\n\n* update\n\n* add fake get_device for pir\n\n* fix\n\n* update\n\n* update",
+    "author": "aquagull",
+    "committer": "web-flow",
+    "date": "2025-09-11T11:14:50+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/cef097b1bddf39aa08714d781254056c9ba8ae04"
+  },
+  {
+    "sha": "87a03c24bb2924d50ac7fdbf780bce55b1eaa78f",
+    "message": "[Compatiblity]Paddle device update (#75180)",
+    "author": "fxyfxy777",
+    "committer": "web-flow",
+    "date": "2025-09-11T08:45:46+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/87a03c24bb2924d50ac7fdbf780bce55b1eaa78f"
+  },
+  {
+    "sha": "84c18b42eab45caf0ca31f8ef951d6326e08bc6e",
+    "message": "Update fleety branch ci (#75228)",
+    "author": "tianshuo78520a",
+    "committer": "web-flow",
+    "date": "2025-09-11T08:33:09+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/84c18b42eab45caf0ca31f8ef951d6326e08bc6e"
+  },
+  {
+    "sha": "ba2d93557aeb865537a0b7ed5217c1694e12ebb3",
+    "message": "use phi::float8_e4m3fn to replace phi::dtype::float8_e4m3fn (#75185)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-11T06:43:16+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/ba2d93557aeb865537a0b7ed5217c1694e12ebb3"
+  },
+  {
+    "sha": "f9c79073a2522b386440f723a7cf70a1ac01bd3c",
+    "message": "refactor trilinear_interp_np to simplify the code (#75213)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-11T06:33:42+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/f9c79073a2522b386440f723a7cf70a1ac01bd3c"
+  },
+  {
+    "sha": "8eeb48971058f1ee1bf0e7135d745302b4d6c667",
+    "message": "remove unnecessary header file inclusion of float8_e4m3fn.h (#75184)",
+    "author": "co63oc",
+    "committer": "web-flow",
+    "date": "2025-09-11T06:12:12+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/8eeb48971058f1ee1bf0e7135d745302b4d6c667"
+  },
+  {
+    "sha": "45d5ab4c330fba0657a96ad7c915358112e6e132",
+    "message": "warpctc cuda arch (#75203)\n\n* warpctc cuda arch\n\n* cuda_graph dep onednn",
+    "author": "swgu98",
+    "committer": "web-flow",
+    "date": "2025-09-11T06:12:05+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/45d5ab4c330fba0657a96ad7c915358112e6e132"
+  },
+  {
+    "sha": "7227979ee884f33484cc18c196e430fcdb2228d5",
+    "message": "[API compatibility]Add paddle.sub/paddle.Tensor.sub/paddle.Tensor.sub_ and update paddle.subtract (#75181)",
+    "author": "zhanghonggeng",
+    "committer": "web-flow",
+    "date": "2025-09-11T03:55:24+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/7227979ee884f33484cc18c196e430fcdb2228d5"
+  },
+  {
+    "sha": "3ddc7cd961bbee9e8d52747f6f8cb6397d329d6f",
+    "message": "[Auto Parallel] Add co_shard spmd_rule for argsort (#75044)\n\n* [Auto Parallel] Add co_shard spmd_rule for argsort\n\n* close grad check",
+    "author": "ooooo-create",
+    "committer": "web-flow",
+    "date": "2025-09-11T03:10:55+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/3ddc7cd961bbee9e8d52747f6f8cb6397d329d6f"
+  },
+  {
+    "sha": "cd2ef1c572ecf2ab2fb22a16c9cfdb7b6192b060",
+    "message": "[API-Compat] Added paddle.compat.pad and unittests (#75200)",
+    "author": "Enigmatisms",
+    "committer": "web-flow",
+    "date": "2025-09-11T02:26:38+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/cd2ef1c572ecf2ab2fb22a16c9cfdb7b6192b060"
+  },
+  {
+    "sha": "65cbe54093d70409213ba92daede7cdd3fbd8201",
+    "message": "[TVM FFI] Support `__tvm_ffi_env_stream__` protocol (#75193)",
+    "author": "SigureMo",
+    "committer": "web-flow",
+    "date": "2025-09-11T00:58:25+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/65cbe54093d70409213ba92daede7cdd3fbd8201"
+  },
+  {
+    "sha": "9c27b599ea2cbed9fb8beecfed59e2c71cc0b3f2",
+    "message": "[API-Compat] `scatter`/`gather` API with overload spec (#75187)",
+    "author": "Enigmatisms",
+    "committer": "web-flow",
+    "date": "2025-09-10T18:55:20+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/9c27b599ea2cbed9fb8beecfed59e2c71cc0b3f2"
+  },
+  {
+    "sha": "f38d3cb07d0e728b4cf36c7722e6387bc9a71211",
+    "message": "[API Compatibility] add `paddle.random.initial_seed` (#75183)\n\n* update\n\n* udpate\n\n* update\n\n* fix\n\n* update\n\n* fix\n\n* update\n\n* update",
+    "author": "aquagull",
+    "committer": "web-flow",
+    "date": "2025-09-10T13:13:19+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/f38d3cb07d0e728b4cf36c7722e6387bc9a71211"
+  },
+  {
+    "sha": "2008f339e5a6c687c7d3c5688ae892b56524c89e",
+    "message": "【Hackathon 9th No.4】fix index_add 0-size (#74831)\n\n* fix\n\n* fix\n\n* fix\n\n* fix\n\n* fix\n\n* fix\n\n* fix\n\n* fix\n\n* fix\n\n* fix",
+    "author": "enkilee",
+    "committer": "web-flow",
+    "date": "2025-09-10T11:10:41+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/2008f339e5a6c687c7d3c5688ae892b56524c89e"
+  },
+  {
+    "sha": "d5cbb02772713ee564a087adc5cdcda9deb02121",
+    "message": "add dtype and out attrs for vector_norm (#75146)",
+    "author": "zeroRains",
+    "committer": "web-flow",
+    "date": "2025-09-10T10:48:20+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/d5cbb02772713ee564a087adc5cdcda9deb02121"
+  },
+  {
+    "sha": "301127846ff8ccd4ef8111ffef060d77bbbaef63",
+    "message": "[CustomOp] Relax output count checks for inplace outputs (#75086)",
+    "author": "DrRyanHuang",
+    "committer": "web-flow",
+    "date": "2025-09-10T10:33:58+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/301127846ff8ccd4ef8111ffef060d77bbbaef63"
+  },
+  {
+    "sha": "2a23ff890d3a052497f71c6eaf97864d72fcfddd",
+    "message": "[API compatibility] Compatible with size properties and methods (#75028)\n\n* Compatible with size properties and methods\n\n* update\n\n* update\n\n* move patch to patch file\n\n* update\n\n* fix the  monkey patch\n\n* update size()\n\n* update test\n\n* update Value.size()\n\n* update test case\n\n* update\n\n* update TensorSize",
+    "author": "zeroRains",
+    "committer": "web-flow",
+    "date": "2025-09-10T10:12:25+00:00",
+    "url": "https://github.com/PaddlePaddle/Paddle/commit/2a23ff890d3a052497f71c6eaf97864d72fcfddd"
+  }
+]

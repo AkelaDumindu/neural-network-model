@@ -1,0 +1,394 @@
+[
+  {
+    "sha": "c6596a10df7a0aebd7dc2a5433dc56d67064c8f7",
+    "message": "chore(asf.yml): Flag GitHub Discussions as enabled (#528)",
+    "author": "dpogue",
+    "committer": "web-flow",
+    "date": "2025-03-17T19:01:59+00:00",
+    "url": "https://github.com/apache/cordova/commit/c6596a10df7a0aebd7dc2a5433dc56d67064c8f7"
+  },
+  {
+    "sha": "4fa53ac70c0567d8aba46e5bc30931aeb565fb21",
+    "message": "tweet: survey announcement (#456)",
+    "author": "NiklasMerz",
+    "committer": "web-flow",
+    "date": "2023-11-29T15:49:20+00:00",
+    "url": "https://github.com/apache/cordova/commit/4fa53ac70c0567d8aba46e5bc30931aeb565fb21"
+  },
+  {
+    "sha": "ab28f5e681060d368077fd7a23a74d1a57f81a79",
+    "message": "Discussions go to issues list",
+    "author": "purplecabbage",
+    "committer": "web-flow",
+    "date": "2023-07-10T19:05:43+00:00",
+    "url": "https://github.com/apache/cordova/commit/ab28f5e681060d368077fd7a23a74d1a57f81a79"
+  },
+  {
+    "sha": "3903fe7751db133eb3ee0700181fffe89534886a",
+    "message": "Add .asf.yaml (#420)",
+    "author": "purplecabbage",
+    "committer": "web-flow",
+    "date": "2023-06-29T02:06:36+00:00",
+    "url": "https://github.com/apache/cordova/commit/3903fe7751db133eb3ee0700181fffe89534886a"
+  },
+  {
+    "sha": "501525763fc07813cc3b6561a634a8deb2c3d14c",
+    "message": "tweet: android 12 & cli 12 announcement (#402)",
+    "author": "erisu",
+    "committer": "web-flow",
+    "date": "2023-05-24T08:09:44+00:00",
+    "url": "https://github.com/apache/cordova/commit/501525763fc07813cc3b6561a634a8deb2c3d14c"
+  },
+  {
+    "sha": "c6cde7d8f1fb6c9d1471e21cc8f04ede3f7340b8",
+    "message": "tweet: Cordova Browser 7.0.0 announcement (#396)",
+    "author": "breautek",
+    "committer": "web-flow",
+    "date": "2023-05-19T01:20:39+00:00",
+    "url": "https://github.com/apache/cordova/commit/c6cde7d8f1fb6c9d1471e21cc8f04ede3f7340b8"
+  },
+  {
+    "sha": "c01aeaf4a5d91c23167638f9e4bcd886d15823a6",
+    "message": "Create cordova-ios-6.3.0.tweet (#389)",
+    "author": "NiklasMerz",
+    "committer": "web-flow",
+    "date": "2023-04-17T17:43:53+00:00",
+    "url": "https://github.com/apache/cordova/commit/c01aeaf4a5d91c23167638f9e4bcd886d15823a6"
+  },
+  {
+    "sha": "c7ae5513facf248027ca9ddd29082169932fcf02",
+    "message": "Create cordova-plugin-screen-orientation-3.0.3.tweet (#382)",
+    "author": "NiklasMerz",
+    "committer": "web-flow",
+    "date": "2023-02-24T14:55:35+00:00",
+    "url": "https://github.com/apache/cordova/commit/c7ae5513facf248027ca9ddd29082169932fcf02"
+  },
+  {
+    "sha": "c4c5d044e8766c3dbb1a5c4586d10eecb01fe14b",
+    "message": "add slack digest for the last 2 years (#368)",
+    "author": "purplecabbage",
+    "committer": "web-flow",
+    "date": "2022-12-17T19:03:39+00:00",
+    "url": "https://github.com/apache/cordova/commit/c4c5d044e8766c3dbb1a5c4586d10eecb01fe14b"
+  },
+  {
+    "sha": "f14adf4869e07d66112c471d073857bbb44259d3",
+    "message": "removed SUPPORT_QUESTIONS as its now covered in config.yml",
+    "author": "purplecabbage",
+    "committer": "purplecabbage",
+    "date": "2022-11-23T08:39:38+00:00",
+    "url": "https://github.com/apache/cordova/commit/f14adf4869e07d66112c471d073857bbb44259d3"
+  },
+  {
+    "sha": "bc361ad1068f5a37624d5ce4ebb145996f8d775e",
+    "message": "add issue_template config",
+    "author": "purplecabbage",
+    "committer": "purplecabbage",
+    "date": "2022-11-23T08:26:02+00:00",
+    "url": "https://github.com/apache/cordova/commit/bc361ad1068f5a37624d5ce4ebb145996f8d775e"
+  },
+  {
+    "sha": "c2ac928dd45239468706ab5bccdf08eb29ed75e7",
+    "message": "tweet: cordova-android@11.0.0 & cordova-plugin-media@6.1.0 (#347)",
+    "author": "erisu",
+    "committer": "web-flow",
+    "date": "2022-10-12T01:51:45+00:00",
+    "url": "https://github.com/apache/cordova/commit/c2ac928dd45239468706ab5bccdf08eb29ed75e7"
+  },
+  {
+    "sha": "eb022e74043db33ccf8ddaf22a9d44c45edaa726",
+    "message": "doc: update README.md (#343)\n\n* doc: update README.md\r\n\r\n* Sort all lists in ascending order\r\n* Move Windows & OSX platform under deprecated\r\n* Move Electron platform under active section\r\n* Remove Experimental Platform section\r\n* Create Other Platform section and move cordova-test-platform to it\r\n* Move whitelist plugin under deprecated\r\n* Added cordova-eslint under other section",
+    "author": "erisu",
+    "committer": "web-flow",
+    "date": "2022-09-10T06:53:27+00:00",
+    "url": "https://github.com/apache/cordova/commit/eb022e74043db33ccf8ddaf22a9d44c45edaa726"
+  },
+  {
+    "sha": "b223cd77264ee38301f6d02bf327d0dad19a5d52",
+    "message": "deprecate windows",
+    "author": "purplecabbage",
+    "committer": "web-flow",
+    "date": "2022-07-12T21:57:04+00:00",
+    "url": "https://github.com/apache/cordova/commit/b223cd77264ee38301f6d02bf327d0dad19a5d52"
+  },
+  {
+    "sha": "5e6dff33496da4f7d10ca830d33cd0cae4438bd6",
+    "message": "tweet: media@6.0.0 & media-capture@4.0.0 release (#336)",
+    "author": "erisu",
+    "committer": "web-flow",
+    "date": "2022-06-08T08:19:59+00:00",
+    "url": "https://github.com/apache/cordova/commit/5e6dff33496da4f7d10ca830d33cd0cae4438bd6"
+  },
+  {
+    "sha": "4adb8dc89998709239485da535dd59535ba2e796",
+    "message": "tweet: cordova-electron 3.1.0 release (#335)",
+    "author": "erisu",
+    "committer": "web-flow",
+    "date": "2022-06-08T08:19:24+00:00",
+    "url": "https://github.com/apache/cordova/commit/4adb8dc89998709239485da535dd59535ba2e796"
+  },
+  {
+    "sha": "ae813308876126a38d7169690e586aae914b8773",
+    "message": "chore: improve the issue tracker process (#210)\n\n* chore: add stale bot process\r\n* chore: add request-info bot process\r\n* chore: add lock bot process\r\n* chore: add no-response bot process",
+    "author": "erisu",
+    "committer": "web-flow",
+    "date": "2022-05-23T16:53:28+00:00",
+    "url": "https://github.com/apache/cordova/commit/ae813308876126a38d7169690e586aae914b8773"
+  },
+  {
+    "sha": "3ed30de14d12f80e7e4c54b9de6ad807e86cd317",
+    "message": "tweet: file and device release (#326)",
+    "author": "NiklasMerz",
+    "committer": "web-flow",
+    "date": "2022-04-12T09:04:20+00:00",
+    "url": "https://github.com/apache/cordova/commit/3ed30de14d12f80e7e4c54b9de6ad807e86cd317"
+  },
+  {
+    "sha": "65930c114f931df00287ff1c812f944fd1a4ee84",
+    "message": "Tweet osx deprecation (#325)",
+    "author": "NiklasMerz",
+    "committer": "web-flow",
+    "date": "2022-03-30T06:33:31+00:00",
+    "url": "https://github.com/apache/cordova/commit/65930c114f931df00287ff1c812f944fd1a4ee84"
+  },
+  {
+    "sha": "3cb9fd1a250cd7ae95f8ba8ff283917117102ddf",
+    "message": "Add osx to deprecated list",
+    "author": "NiklasMerz",
+    "committer": "NiklasMerz",
+    "date": "2022-03-19T15:42:37+00:00",
+    "url": "https://github.com/apache/cordova/commit/3cb9fd1a250cd7ae95f8ba8ff283917117102ddf"
+  },
+  {
+    "sha": "30ea0baeef1f885968ae5468973af762a6f10e56",
+    "message": "Create twitter-community.tweet (#321)",
+    "author": "NiklasMerz",
+    "committer": "web-flow",
+    "date": "2022-03-01T20:29:48+00:00",
+    "url": "https://github.com/apache/cordova/commit/30ea0baeef1f885968ae5468973af762a6f10e56"
+  },
+  {
+    "sha": "7678830ff6dff36a39834f9261c655caacc26bc5",
+    "message": "chore: move wkwebview-engine to deprecated list (#274)",
+    "author": "erisu",
+    "committer": "web-flow",
+    "date": "2021-02-09T02:28:03+00:00",
+    "url": "https://github.com/apache/cordova/commit/7678830ff6dff36a39834f9261c655caacc26bc5"
+  },
+  {
+    "sha": "7b67417454b49742c7f5db7e4486c035a00de7ec",
+    "message": "Add wkwebview-engine plugin to deprecated list (#273)",
+    "author": "breautek",
+    "committer": "web-flow",
+    "date": "2021-02-08T21:50:01+00:00",
+    "url": "https://github.com/apache/cordova/commit/7b67417454b49742c7f5db7e4486c035a00de7ec"
+  },
+  {
+    "sha": "569a889bf69ca7cb708c0d22720107f1ba0230c5",
+    "message": "(twitter): cordova-ios 6.2.0 announcement tweet (#270)",
+    "author": "NiklasMerz",
+    "committer": "web-flow",
+    "date": "2021-02-05T06:37:45+00:00",
+    "url": "https://github.com/apache/cordova/commit/569a889bf69ca7cb708c0d22720107f1ba0230c5"
+  },
+  {
+    "sha": "91bd89a8cc99d9f8da999543823575ac5210620d",
+    "message": "Removed deprecation text for plugins that have been undeprecated (#269)\n\n* Removed deprecation text for file transfer\r\n\r\n* Removed cordova-plugin-device-motion & cordova-plugin-device-orientation from the deprecation list",
+    "author": "breautek",
+    "committer": "web-flow",
+    "date": "2021-02-02T03:55:37+00:00",
+    "url": "https://github.com/apache/cordova/commit/91bd89a8cc99d9f8da999543823575ac5210620d"
+  },
+  {
+    "sha": "93c72820a6db3d81533d634f58531c2658200679",
+    "message": "Add dependency overview to README.md (#240)",
+    "author": "raphinesse",
+    "committer": "web-flow",
+    "date": "2020-09-22T21:55:37+00:00",
+    "url": "https://github.com/apache/cordova/commit/93c72820a6db3d81533d634f58531c2658200679"
+  },
+  {
+    "sha": "4ad65ee99420a4b675bee4ee07f239717beb1f33",
+    "message": "chore: update active plugin list (#243)",
+    "author": "erisu",
+    "committer": "web-flow",
+    "date": "2020-09-07T17:00:02+00:00",
+    "url": "https://github.com/apache/cordova/commit/4ad65ee99420a4b675bee4ee07f239717beb1f33"
+  },
+  {
+    "sha": "749d9e000760428b2eb4905f9411092ab238d63a",
+    "message": "Merge pull request #241 from apache/ios611\n\nCreate cordova-ios@6.1.1 tweet",
+    "author": "dpogue",
+    "committer": "web-flow",
+    "date": "2020-09-01T19:30:45+00:00",
+    "url": "https://github.com/apache/cordova/commit/749d9e000760428b2eb4905f9411092ab238d63a"
+  },
+  {
+    "sha": "2dcafc0f7cca80e52150e221019751176d589572",
+    "message": "Create cordova-ios@6.1.1 tweet",
+    "author": "dpogue",
+    "committer": "web-flow",
+    "date": "2020-09-01T19:13:29+00:00",
+    "url": "https://github.com/apache/cordova/commit/2dcafc0f7cca80e52150e221019751176d589572"
+  },
+  {
+    "sha": "aa488d7845dd693dd63b48b7e3f6aac6c21f5fd5",
+    "message": "Create \"Goodbye Phonegap\" tweet. (#235)\n\nCo-authored-by: エリス <erisu@users.noreply.github.com>",
+    "author": "NiklasMerz",
+    "committer": "web-flow",
+    "date": "2020-08-15T05:03:56+00:00",
+    "url": "https://github.com/apache/cordova/commit/aa488d7845dd693dd63b48b7e3f6aac6c21f5fd5"
+  },
+  {
+    "sha": "a90cfd13ea69ce5d8de349414c2ba19fd8820fda",
+    "message": "Merge pull request #234 from apache/purplecabbage-welcome\n\nCreate welcome.tweet",
+    "author": "purplecabbage",
+    "committer": "web-flow",
+    "date": "2020-08-12T08:31:04+00:00",
+    "url": "https://github.com/apache/cordova/commit/a90cfd13ea69ce5d8de349414c2ba19fd8820fda"
+  },
+  {
+    "sha": "7a8c8923e33d60ef8b41e715f8f4a9af3a8ec9d1",
+    "message": "Create welcome.tweet",
+    "author": "purplecabbage",
+    "committer": "web-flow",
+    "date": "2020-08-12T08:29:35+00:00",
+    "url": "https://github.com/apache/cordova/commit/7a8c8923e33d60ef8b41e715f8f4a9af3a8ec9d1"
+  },
+  {
+    "sha": "748331409596248c84309e3437a2f641f3f7c7fc",
+    "message": "Update CONTRIBUTING.md",
+    "author": "NiklasMerz",
+    "committer": "NiklasMerz",
+    "date": "2020-04-13T12:49:08+00:00",
+    "url": "https://github.com/apache/cordova/commit/748331409596248c84309e3437a2f641f3f7c7fc"
+  },
+  {
+    "sha": "eff1e26306b37df5e20380615134fc39a92ee2d1",
+    "message": "Merge pull request #208 from apache/purplecabbage-patch-1\n\nfirst test of twitter together",
+    "author": "purplecabbage",
+    "committer": "web-flow",
+    "date": "2020-04-02T09:00:49+00:00",
+    "url": "https://github.com/apache/cordova/commit/eff1e26306b37df5e20380615134fc39a92ee2d1"
+  },
+  {
+    "sha": "17ad05855332f019facff580169d9be474a575a2",
+    "message": "first test of twitter together",
+    "author": "purplecabbage",
+    "committer": "web-flow",
+    "date": "2020-04-02T08:59:17+00:00",
+    "url": "https://github.com/apache/cordova/commit/17ad05855332f019facff580169d9be474a575a2"
+  },
+  {
+    "sha": "3c3381ae561cd17b86774af6edaf1d692ab1c713",
+    "message": "Merge pull request #207 from apache/twitter-together-setup\n\n🐦 twitter-together setup",
+    "author": "purplecabbage",
+    "committer": "web-flow",
+    "date": "2020-04-02T08:55:04+00:00",
+    "url": "https://github.com/apache/cordova/commit/3c3381ae561cd17b86774af6edaf1d692ab1c713"
+  },
+  {
+    "sha": "78dec54f3bebe66d286a57a07967e767a3435396",
+    "message": "twitter-together setup",
+    "author": "github-actions[bot]",
+    "committer": "web-flow",
+    "date": "2020-04-02T08:53:51+00:00",
+    "url": "https://github.com/apache/cordova/commit/78dec54f3bebe66d286a57a07967e767a3435396"
+  },
+  {
+    "sha": "75f17b31c24d39f7ea10c6c5d7f7abadc3c59aef",
+    "message": "integrate action for twitter together",
+    "author": "purplecabbage",
+    "committer": "web-flow",
+    "date": "2020-04-02T08:53:29+00:00",
+    "url": "https://github.com/apache/cordova/commit/75f17b31c24d39f7ea10c6c5d7f7abadc3c59aef"
+  },
+  {
+    "sha": "7a96fb02c254e13881fee090ada2c71ba3276553",
+    "message": "link other deprecated repositories, link contribute/deprecation",
+    "author": "janpio",
+    "committer": "web-flow",
+    "date": "2019-04-16T17:04:08+00:00",
+    "url": "https://github.com/apache/cordova/commit/7a96fb02c254e13881fee090ada2c71ba3276553"
+  },
+  {
+    "sha": "f4d7fd0bbf0e032288859d0a49980d123356fba1",
+    "message": "Add or update GitHub pull request and issue template",
+    "author": "janpio",
+    "committer": "janpio",
+    "date": "2019-02-11T17:33:14+00:00",
+    "url": "https://github.com/apache/cordova/commit/f4d7fd0bbf0e032288859d0a49980d123356fba1"
+  },
+  {
+    "sha": "092dbb1f866d9cdf80805e062d7cd3322d9d7aa0",
+    "message": "move file from cordova-deprecated (which will be removed)",
+    "author": "janpio",
+    "committer": "web-flow",
+    "date": "2018-11-30T19:00:59+00:00",
+    "url": "https://github.com/apache/cordova/commit/092dbb1f866d9cdf80805e062d7cd3322d9d7aa0"
+  },
+  {
+    "sha": "c54755133e4722b8a7be0234f09e5aa7449f0e60",
+    "message": "add link to cordova-status page and hide deprecated repos (#34)\n\n* add link to cordova-status page and hide deprecated repos\r\n\r\n* add this repo as well",
+    "author": "janpio",
+    "committer": "web-flow",
+    "date": "2018-11-06T18:54:31+00:00",
+    "url": "https://github.com/apache/cordova/commit/c54755133e4722b8a7be0234f09e5aa7449f0e60"
+  },
+  {
+    "sha": "700fc05bc43a621345a34f1573dd1c17f1b0af0f",
+    "message": "Deprecate template-reference in favor of app-hello-world (#11)",
+    "author": "raphinesse",
+    "committer": "web-flow",
+    "date": "2018-09-12T11:52:19+00:00",
+    "url": "https://github.com/apache/cordova/commit/700fc05bc43a621345a34f1573dd1c17f1b0af0f"
+  },
+  {
+    "sha": "85b3696290c18c70446786b1473096a1ad5ffa98",
+    "message": "update README with generated markdown\n\nfrom http://cordova.betamo.de/cordova-github-repositories_markdown.php",
+    "author": "janpio",
+    "committer": "web-flow",
+    "date": "2018-09-05T11:05:31+00:00",
+    "url": "https://github.com/apache/cordova/commit/85b3696290c18c70446786b1473096a1ad5ffa98"
+  },
+  {
+    "sha": "27c0011992011ea16966708cdba9a0b5c10e6a7d",
+    "message": "add cordova-contribute",
+    "author": "janpio",
+    "committer": "web-flow",
+    "date": "2018-09-05T10:52:02+00:00",
+    "url": "https://github.com/apache/cordova/commit/27c0011992011ea16966708cdba9a0b5c10e6a7d"
+  },
+  {
+    "sha": "eefc30f9253d8d1b6c0d0afdb6e20329c1b78191",
+    "message": "Update README.md",
+    "author": "shazron",
+    "committer": "web-flow",
+    "date": "2018-08-23T06:00:05+00:00",
+    "url": "https://github.com/apache/cordova/commit/eefc30f9253d8d1b6c0d0afdb6e20329c1b78191"
+  },
+  {
+    "sha": "a385f3e3fff1507d0f993b9c58908d5c545dcce7",
+    "message": "polish\n\n- add website link\r\n- better intro, headlines\r\n- grouping for tools/ing\r\n- order plugins alphabetically",
+    "author": "janpio",
+    "committer": "web-flow",
+    "date": "2018-03-01T19:32:55+00:00",
+    "url": "https://github.com/apache/cordova/commit/a385f3e3fff1507d0f993b9c58908d5c545dcce7"
+  },
+  {
+    "sha": "9066db3fef0c62e3e8fc91c14a0d0ec1a8ef3454",
+    "message": "grouped list of all github repos (#1)\n\n* a grouped list of all github repos\r\n* add coho/docs under docs\r\n* move osx, make electron experimental\r\n* move medic to deprecated",
+    "author": "janpio",
+    "committer": "web-flow",
+    "date": "2018-02-28T10:14:27+00:00",
+    "url": "https://github.com/apache/cordova/commit/9066db3fef0c62e3e8fc91c14a0d0ec1a8ef3454"
+  },
+  {
+    "sha": "607978aaf6333a5d2cf92702939790878ead3141",
+    "message": "Create README.md",
+    "author": "janpio",
+    "committer": "web-flow",
+    "date": "2018-02-21T21:23:00+00:00",
+    "url": "https://github.com/apache/cordova/commit/607978aaf6333a5d2cf92702939790878ead3141"
+  }
+]

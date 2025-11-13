@@ -1,0 +1,11 @@
+{
+  "full_name": "mongodb/mongo",
+  "description": "The MongoDB Database",
+  "language": "C++",
+  "created_at": "2009-01-15T16:15:18+00:00",
+  "updated_at": "2025-10-22T16:48:39+00:00",
+  "stargazers": 27673,
+  "forks": 5699,
+  "url": "https://github.com/mongodb/mongo",
+  "organization": "mongodb"
+}
